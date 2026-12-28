@@ -1,0 +1,52 @@
+{
+  "lesson_id": 14,
+  "title": "Bài tập về đồ thị chất khí",
+  "voice": "VieNeu-TTS (Giọng Thầy Kiếm — Clone)",
+  "total_duration": 100.67,
+  "poster": "assets/videos/vatly12/bai_14_poster.png",
+  "vtt": "assets/videos/vatly12/bai_14.vtt",
+  "chapters": [
+    {
+      "index": 1,
+      "start": 0.0,
+      "duration": 5.68,
+      "label": "Intro TeenSchools",
+      "narration": "Chào mừng các em đến với TeenSchools, hệ thống luyện thi theo mục tiêu tám, chín, mười điểm."
+    },
+    {
+      "index": 2,
+      "start": 5.68,
+      "duration": 15.49,
+      "label": "Giới thiệu bài học",
+      "narration": "Trong bài giảng Vật Lý 12 hôm nay, thầy trò chúng ta cùng tìm hiểu Bài 14: Bài tập về đồ thị chất khí. Nội dung chính gồm 2 phần: 1. Bảng đối chiếu hình dạng các đẳng quá trình trên ba hệ trục; 2. Phương pháp so sánh thông số và vẽ chuyển hệ trục."
+    },
+    {
+      "index": 3,
+      "start": 21.17,
+      "duration": 24.69,
+      "label": "1. Bảng đối chiếu hình dạng các đẳng quá trình trên ba hệ trục",
+      "narration": "Phần 1: Bảng đối chiếu hình dạng các đẳng quá trình trên ba hệ trục. Quá trình Hệ (p trừ V) Hệ (V trừ T) Hệ (p trừ T). Đẳng nhiệt ( T bằng không đổi ) Hypebol Thẳng vuông góc với OT Thẳng vuông góc với OT. Đẳng áp ( p bằng không đổi ) Thẳng vuông góc với Op Thẳng qua gốc O Thẳng vuông góc với Op. Đẳng tích ( V bằng không đổi ) Thẳng vuông góc với OV Thẳng vuông góc với OV Thẳng qua gốc O."
+    },
+    {
+      "index": 4,
+      "start": 45.86,
+      "duration": 32.72,
+      "label": "2. Phương pháp so sánh thông số và vẽ chuyển hệ trục",
+      "narration": "Phần 2: Phương pháp so sánh thông số và vẽ chuyển hệ trục. Muốn biết trên một đoạn thẳng bất kỳ thì thông số thứ ba tăng hay giảm, kẻ hai đường đẳng quá trình chuẩn đi qua điểm đầu và điểm cuối (ví dụ trên (p trừ T) kẻ hai tia xuất phát từ gốc O : tia nào nằm cao hơn/dốc hơn có thể tích V nhỏ hơn). Công khí thực hiện trên đồ thị (p trừ V) có độ lớn bằng diện tích phần giới hạn dưới đường biểu diễn và trục OV : giãn nở ( V 2 lớn hơn V 1 ) sinh công A nhỏ hơn 0, nén ( V 2 nhỏ hơn V 1 ) nhận công A lớn hơn 0."
+    },
+    {
+      "index": 5,
+      "start": 78.58,
+      "duration": 14.57,
+      "label": "Tổng kết & Chặng tiếp theo",
+      "narration": "Như vậy chúng ta vừa hoàn thành phần lý thuyết trọng tâm của Bài 14: Bài tập về đồ thị chất khí. Các em hãy bấm đánh dấu hoàn thành chặng Lý thuyết và chuyển sang Chặng 2: Phân dạng và Ví dụ mẫu để luyện giải bài tập cùng TeenSchools nhé!"
+    },
+    {
+      "index": 6,
+      "start": 93.15,
+      "duration": 7.52,
+      "label": "TeenSchools • Luyện thi mục tiêu 8, 9, 10 điểm",
+      "narration": "TeenSchools, hệ thống luyện thi theo mục tiêu tám, chín, mười điểm. Chúc các em học tập thật hiệu quả và chinh phục điểm cao nhất!"
+    }
+  ]
+}

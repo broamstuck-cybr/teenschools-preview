@@ -1,0 +1,470 @@
+{
+  "status": "success",
+  "game": "VẬT LÝ VƯƠNG",
+  "mode": 10,
+  "grade": "11",
+  "questions": [
+    {
+      "id": 207,
+      "grade": 11,
+      "level": 1,
+      "topic": "Vật lý 11 - Tụ điện",
+      "question": "Đơn vị đo điện dung của tụ điện trong hệ SI là gì?",
+      "options": {
+        "A": "Henry (H)",
+        "B": "Vôn (V)",
+        "C": "Cu-lông (C)",
+        "D": "Fara (F)"
+      },
+      "answer": "D",
+      "explanation": "Điện dung C = Q / U của tụ điện có đơn vị là Fara (F), đặt theo tên Michael Faraday.",
+      "newton_hint": "Đơn vị mang tên nhà bác học Michael Faraday, viết tắt là chữ F in hoa."
+    },
+    {
+      "id": 201,
+      "grade": 11,
+      "level": 1,
+      "topic": "Vật lý 11 - Định luật Ôm",
+      "question": "Đơn vị đo điện trở của vật dẫn trong hệ SI là gì?",
+      "options": {
+        "A": "Vôn (V)",
+        "B": "Ampe (A)",
+        "C": "Fara (F)",
+        "D": "Ôm (Ω)"
+      },
+      "answer": "D",
+      "explanation": "Điện trở đặc trưng cho mức độ cản trở dòng điện của vật dẫn, có đơn vị là Ôm (Ω), đặt theo tên Georg Ohm.",
+      "newton_hint": "Định luật I = U/R nổi tiếng mang họ nhà vật lý Georg Ohm."
+    },
+    {
+      "id": 208,
+      "grade": 11,
+      "level": 1,
+      "topic": "Vật lý 11 - Cường độ điện trường",
+      "question": "Đơn vị đo cường độ điện trường E trong hệ SI là:",
+      "options": {
+        "A": "Vôn trên mét (V/m)",
+        "B": "Niu-tơn trên mét (N/m)",
+        "C": "Ampe trên mét (A/m)",
+        "D": "Vôn nhân mét (V·m)"
+      },
+      "answer": "A",
+      "explanation": "Cường độ điện trường E = U / d có đơn vị đo chuẩn là Vôn trên mét (V/m).",
+      "newton_hint": "Điện áp Vôn chia cho khoảng cách mét ra cường độ điện trường V/m."
+    },
+    {
+      "id": 209,
+      "grade": 11,
+      "level": 1,
+      "topic": "Vật lý 11 - Sóng dừng",
+      "question": "Trong hiện tượng sóng dừng trên một sợi dây đàn hồi, khoảng cách giữa hai nút sóng liên tiếp bằng:",
+      "options": {
+        "A": "Một phần tư bước sóng (λ/4)",
+        "B": "Một bước sóng (λ)",
+        "C": "Hai bước sóng (2λ)",
+        "D": "Một nửa bước sóng (λ/2)"
+      },
+      "answer": "D",
+      "explanation": "Trong sóng dừng, khoảng cách giữa hai nút liên tiếp (hoặc hai bụng liên tiếp) luôn bằng λ/2.",
+      "newton_hint": "Mỗi bó sóng dừng có chiều dài đúng bằng một nửa bước sóng."
+    },
+    {
+      "id": 219,
+      "grade": 11,
+      "level": 2,
+      "topic": "Vật lý 11 - Con lắc đơn",
+      "question": "Chu kì dao động điều hòa với biên độ nhỏ của con lắc đơn chiều dài l tại nơi có gia tốc rơi tự do g phụ thuộc vào:",
+      "options": {
+        "A": "Chiều dài dây treo l và gia tốc rơi tự do g",
+        "B": "Vận tốc ban đầu tại vị trí cân bằng",
+        "C": "Khối lượng quả nặng m và chiều dài l",
+        "D": "Khối lượng quả nặng m và biên độ góc"
+      },
+      "answer": "A",
+      "explanation": "Chu kì dao động nhỏ của con lắc đơn T = 2π√(l/g), chỉ phụ thuộc chiều dài l và gia tốc trọng trường g, không phụ thuộc khối lượng m.",
+      "newton_hint": "Dù treo quả nặng 100 g hay 500 g vào dây cùng chiều dài thì chu kì dao động nhỏ vẫn như nhau."
+    },
+    {
+      "id": 218,
+      "grade": 11,
+      "level": 2,
+      "topic": "Vật lý 11 - Định luật Jun - Len-xơ",
+      "question": "Nhiệt lượng Q tỏa ra trên một vật dẫn có điện trở R khi có dòng điện I chạy qua trong thời gian t là:",
+      "options": {
+        "A": "Q = I·R·t",
+        "B": "Q = I·R²·t",
+        "C": "Q = 0.5·I²·R·t",
+        "D": "Q = I²·R·t"
+      },
+      "answer": "D",
+      "explanation": "Định luật Jun - Len-xơ: Q = I²·R·t (Joule), nhiệt lượng tỉ lệ thuận với bình phương cường độ dòng điện.",
+      "newton_hint": "Nhiệt lượng phụ thuộc vào bình phương cường độ dòng điện I² nhân điện trở R và thời gian t."
+    },
+    {
+      "id": 214,
+      "grade": 11,
+      "level": 2,
+      "topic": "Vật lý 11 - Toàn mạch",
+      "question": "Nguồn điện có E = 12 V, r = 1 Ω mắc với điện trở mạch ngoài R = 5 Ω thành mạch kín. Cường độ dòng điện là:",
+      "options": {
+        "A": "3.0 A",
+        "B": "2.0 A",
+        "C": "1.2 A",
+        "D": "2.4 A"
+      },
+      "answer": "B",
+      "explanation": "Định luật Ôm cho toàn mạch: I = E / (R + r) = 12 / (5 + 1) = 2.0 A.",
+      "newton_hint": "Lấy suất điện động 12 V chia cho tổng trở ngoài và trong (5 + 1 = 6 Ω)."
+    },
+    {
+      "id": 216,
+      "grade": 11,
+      "level": 2,
+      "topic": "Vật lý 11 - Cơ năng dao động điều hòa",
+      "question": "Một vật khối lượng m dao động điều hòa với tần số góc ω và biên độ A. Cơ năng của vật được tính bằng:",
+      "options": {
+        "A": "W = m·ω²·A²",
+        "B": "W = 0,5·m·ω·A²",
+        "C": "W = m·ω·A",
+        "D": "W = 0,5·m·ω²·A²"
+      },
+      "answer": "D",
+      "explanation": "Cơ năng dao động điều hòa bằng động năng cực đại: W = 0,5·m·v_max² = 0,5·m·ω²·A², bảo toàn khi không có ma sát.",
+      "newton_hint": "Thay vận tốc cực đại v_max = ωA vào công thức động năng 0,5·m·v²."
+    },
+    {
+      "id": 229,
+      "grade": 11,
+      "level": 3,
+      "topic": "Vật lý 11 - Thang sóng điện từ",
+      "question": "Sắp xếp các bức xạ sau theo thứ tự bước sóng GIẢM DẦN trong chân không:",
+      "options": {
+        "A": "Tia X, ánh sáng nhìn thấy, tia hồng ngoại, sóng vô tuyến",
+        "B": "Sóng vô tuyến, tia hồng ngoại, ánh sáng nhìn thấy, tia X",
+        "C": "Ánh sáng nhìn thấy, sóng vô tuyến, tia hồng ngoại, tia X",
+        "D": "Sóng vô tuyến, tia X, ánh sáng nhìn thấy, tia hồng ngoại"
+      },
+      "answer": "B",
+      "explanation": "Trong thang sóng điện từ, bước sóng giảm dần (tần số tăng dần) theo thứ tự: sóng vô tuyến → vi sóng → tia hồng ngoại → ánh sáng nhìn thấy → tia tử ngoại → tia X → tia gamma.",
+      "newton_hint": "Sóng vô tuyến có bước sóng lớn nhất (hàng mét đến km), còn tia X có bước sóng siêu ngắn."
+    },
+    {
+      "id": 231,
+      "grade": 11,
+      "level": 3,
+      "topic": "Vật lý 11 - Động năng và thế năng dao động",
+      "question": "Một chất điểm dao động điều hòa với biên độ A. Tại vị trí li độ x = A/2, tỉ số giữa động năng và thế năng (Wđ / Wt) của vật bằng:",
+      "options": {
+        "A": "4",
+        "B": "2",
+        "C": "3",
+        "D": "1/3"
+      },
+      "answer": "C",
+      "explanation": "Vì Wt / W = (x / A)² = (1/2)² = 1/4 nên Wđ = 3/4 W. Vậy tỉ số Wđ / Wt = 3.",
+      "newton_hint": "Tại x = A/2, thế năng chiếm 1/4 cơ năng, còn lại 3/4 là động năng."
+    }
+  ],
+  "backup_pool": {
+    "easy": [
+      {
+        "id": 204,
+        "grade": 11,
+        "level": 1,
+        "topic": "Vật lý 11 - Bước sóng",
+        "question": "Bước sóng λ của một sóng cơ hình sin được định nghĩa là:",
+        "options": {
+          "A": "Khoảng cách giữa hai điểm ngược pha gần nhất",
+          "B": "Thời gian sóng truyền qua một mét",
+          "C": "Quãng đường sóng truyền được trong một chu kì",
+          "D": "Khoảng cách giữa hai nút sóng liên tiếp"
+        },
+        "answer": "C",
+        "explanation": "Bước sóng λ = v·T là quãng đường mà sóng truyền đi được trong một chu kì dao động (cũng là khoảng cách giữa hai điểm gần nhau nhất trên cùng phương truyền sóng dao động cùng pha).",
+        "newton_hint": "Bước sóng chính là khoảng cách mà sóng truyền đi trong trọn vẹn một chu kì T."
+      },
+      {
+        "id": 211,
+        "grade": 11,
+        "level": 1,
+        "topic": "Vật lý 11 - Cộng hưởng cơ",
+        "question": "Hiện tượng cộng hưởng cơ xảy ra khi tần số của ngoại lực cưỡng bức tuần hoàn:",
+        "options": {
+          "A": "Nhỏ hơn rất nhiều tần số riêng của hệ",
+          "B": "Lớn gấp đôi tần số riêng của hệ",
+          "C": "Bằng không",
+          "D": "Bằng tần số riêng của hệ dao động"
+        },
+        "answer": "D",
+        "explanation": "Khi tần số ngoại lực cưỡng bức f bằng tần số riêng f₀ của hệ dao động thì biên độ dao động cưỡng bức tăng đột ngột đạt giá trị cực đại (cộng hưởng).",
+        "newton_hint": "Đẩy xích đu đúng nhịp dao động tự nhiên của nó thì xích đu lên cao nhất."
+      },
+      {
+        "id": 210,
+        "grade": 11,
+        "level": 1,
+        "topic": "Vật lý 11 - Suất điện động",
+        "question": "Đại lượng đặc trưng cho khả năng thực hiện công của nguồn điện khi dịch chuyển điện tích gọi là:",
+        "options": {
+          "A": "Điện thế",
+          "B": "Cường độ dòng điện",
+          "C": "Điện trở trong",
+          "D": "Suất điện động của nguồn"
+        },
+        "answer": "D",
+        "explanation": "Suất điện động E = A / q đặc trưng cho khả năng sinh công của nguồn điện, có đơn vị là Vôn (V).",
+        "newton_hint": "Kí hiệu là chữ E hoặc chữ E hoa nghệ thuật, ghi trên thân pin như 1.5V hay 9V."
+      },
+      {
+        "id": 206,
+        "grade": 11,
+        "level": 1,
+        "topic": "Vật lý 11 - Sóng điện từ",
+        "question": "Tốc độ truyền của mọi sóng điện từ trong chân không có giá trị xấp xỉ bằng:",
+        "options": {
+          "A": "3·10⁵ m/s",
+          "B": "340 m/s",
+          "C": "1,5·10⁸ m/s",
+          "D": "3·10⁸ m/s"
+        },
+        "answer": "D",
+        "explanation": "Trong chân không, mọi sóng điện từ đều truyền với tốc độ ánh sáng c ≈ 3·10⁸ m/s.",
+        "newton_hint": "Đó chính là tốc độ ánh sáng trong chân không: 300 000 km mỗi giây."
+      },
+      {
+        "id": 205,
+        "grade": 11,
+        "level": 1,
+        "topic": "Vật lý 11 - Sóng ngang và sóng dọc",
+        "question": "Sóng ngang là sóng trong đó các phần tử của môi trường dao động theo phương:",
+        "options": {
+          "A": "Vuông góc với phương truyền sóng",
+          "B": "Thẳng đứng hướng lên trên",
+          "C": "Nằm ngang song song mặt đất",
+          "D": "Trùng với phương truyền sóng"
+        },
+        "answer": "A",
+        "explanation": "Sóng ngang có phương dao động của các phần tử môi trường vuông góc với phương truyền sóng (truyền trong chất rắn và trên bề mặt chất lỏng).",
+        "newton_hint": "Chữ 'ngang' thể hiện phương dao động cắt ngang (vuông góc) với đường truyền sóng."
+      },
+      {
+        "id": 202,
+        "grade": 11,
+        "level": 1,
+        "topic": "Vật lý 11 - Định luật Cu-lông",
+        "question": "Lực tương tác tĩnh điện giữa hai điện tích điểm đứng yên trong chân không tuân theo định luật nào?",
+        "options": {
+          "A": "Định luật Ampe",
+          "B": "Định luật Jun - Len-xơ",
+          "C": "Định luật Faraday",
+          "D": "Định luật Cu-lông (Coulomb)"
+        },
+        "answer": "D",
+        "explanation": "Định luật Cu-lông: F = k·|q1·q2| / r², lực tương tác tỉ lệ thuận với tích độ lớn điện tích và tỉ lệ nghịch với bình phương khoảng cách.",
+        "newton_hint": "Công thức lực này giống hệt lực hấp dẫn của tôi, chỉ thay khối lượng bằng điện tích."
+      }
+    ],
+    "medium": [
+      {
+        "id": 213,
+        "grade": 11,
+        "level": 2,
+        "topic": "Vật lý 11 - Giao thoa ánh sáng Y-âng",
+        "question": "Trong thí nghiệm Y-âng về giao thoa với ánh sáng đơn sắc bước sóng λ, khoảng cách giữa hai khe là a, khoảng cách từ mặt phẳng hai khe đến màn là D. Khoảng vân i được tính bằng:",
+        "options": {
+          "A": "i = λ·a / D",
+          "B": "i = a·D / λ",
+          "C": "i = λ·D / a",
+          "D": "i = λ / (a·D)"
+        },
+        "answer": "C",
+        "explanation": "Khoảng vân giao thoa giữa hai vân sáng (hoặc hai vân tối) liên tiếp là i = λ·D / a.",
+        "newton_hint": "Bước sóng λ nhân khoảng cách màn D rồi chia cho khoảng cách hai khe a."
+      },
+      {
+        "id": 215,
+        "grade": 11,
+        "level": 2,
+        "topic": "Vật lý 11 - Sóng dừng hai đầu cố định",
+        "question": "Một sợi dây đàn hồi hai đầu cố định đang có sóng dừng với 4 bụng sóng. Số nút sóng trên dây (kể cả hai đầu) là:",
+        "options": {
+          "A": "6",
+          "B": "3",
+          "C": "5",
+          "D": "4"
+        },
+        "answer": "C",
+        "explanation": "Trên dây hai đầu cố định, số nút sóng luôn nhiều hơn số bụng sóng 1 đơn vị: 4 + 1 = 5 nút sóng.",
+        "newton_hint": "Hai đầu cố định luôn là 2 nút, kẹp giữa 4 bụng có thêm 3 nút trong, tổng cộng là 5 nút."
+      },
+      {
+        "id": 217,
+        "grade": 11,
+        "level": 2,
+        "topic": "Vật lý 11 - Mắc song song",
+        "question": "Ba điện trở giống nhau R1 = R2 = R3 = 6 Ω được mắc song song. Điện trở tương đương là:",
+        "options": {
+          "A": "18 Ω",
+          "B": "2 Ω",
+          "C": "3 Ω",
+          "D": "6 Ω"
+        },
+        "answer": "B",
+        "explanation": "Mắc song song: 1/Rtd = 1/R1 + 1/R2 + 1/R3 = 3/6 => Rtd = 6/3 = 2 Ω.",
+        "newton_hint": "Khi n điện trở giống nhau mắc song song, lấy giá trị 1 điện trở chia cho số nhánh (6 chia 3)."
+      },
+      {
+        "id": 212,
+        "grade": 11,
+        "level": 2,
+        "topic": "Vật lý 11 - Con lắc lò xo",
+        "question": "Chu kì dao động điều hòa của con lắc lò xo có khối lượng m và độ cứng k là:",
+        "options": {
+          "A": "T = 2π·m·k",
+          "B": "T = 0,5π√(m/k)",
+          "C": "T = 2π√(m/k)",
+          "D": "T = 2π√(k/m)"
+        },
+        "answer": "C",
+        "explanation": "Tần số góc của con lắc lò xo là ω = √(k/m), nên chu kì dao động T = 2π/ω = 2π√(m/k).",
+        "newton_hint": "Vật càng nặng (m lớn) thì dao động càng chậm (chu kì T lớn), nên m nằm ở tử số trong căn."
+      },
+      {
+        "id": 221,
+        "grade": 11,
+        "level": 2,
+        "topic": "Vật lý 11 - Dao động tắt dần",
+        "question": "Bộ phận giảm xóc (phuộc nhún) ở ô tô và xe máy là ứng dụng thực tế của hiện tượng nào?",
+        "options": {
+          "A": "Dao động tắt dần",
+          "B": "Sóng dừng",
+          "C": "Cộng hưởng cơ",
+          "D": "Giao thoa sóng"
+        },
+        "answer": "A",
+        "explanation": "Giảm xóc lợi dụng lực cản của dầu nhớt để tạo dao động tắt dần nhanh, giúp xe nhanh chóng ổn định sau khi đi qua chỗ xóc.",
+        "newton_hint": "Mục đích của giảm xóc là dập tắt rung lắc của xe càng nhanh càng tốt."
+      },
+      {
+        "id": 220,
+        "grade": 11,
+        "level": 2,
+        "topic": "Vật lý 11 - Gia tốc trong dao động điều hòa",
+        "question": "Trong dao động điều hòa của một chất điểm, vectơ gia tốc luôn hướng về vị trí cân bằng và có mối liên hệ với li độ x là:",
+        "options": {
+          "A": "a = ω·x²",
+          "B": "a = -ω·x",
+          "C": "a = -ω²·x",
+          "D": "a = ω²·x"
+        },
+        "answer": "C",
+        "explanation": "Gia tốc a = x''(t) = -ω²·x, luôn ngược dấu (ngược pha) với li độ x và có độ lớn tỉ lệ với độ lớn li độ.",
+        "newton_hint": "Gia tốc luôn kéo vật về vị trí cân bằng nên mang dấu trừ ngược chiều với li độ x."
+      }
+    ],
+    "hard": [
+      {
+        "id": 227,
+        "grade": 11,
+        "level": 3,
+        "topic": "Vật lý 11 - Cường độ điện trường điểm",
+        "question": "Một điện tích điểm Q = 4·10⁻⁸ C đặt trong chân không (k = 9·10⁹ N·m²/C²). Cường độ điện trường tại điểm M cách Q một đoạn r = 20 cm có độ lớn là:",
+        "options": {
+          "A": "1800 V/m",
+          "B": "900 V/m",
+          "C": "9000 V/m",
+          "D": "4500 V/m"
+        },
+        "answer": "C",
+        "explanation": "Cường độ điện trường E = k·|Q| / r² = (9·10⁹ · 4·10⁻⁸) / (0,2)² = 360 / 0,04 = 9000 V/m.",
+        "newton_hint": "Đổi r = 20 cm = 0,2 m rồi bình phương lên thành 0,04; lấy 360 chia 0,04 ra 9000 V/m."
+      },
+      {
+        "id": 224,
+        "grade": 11,
+        "level": 3,
+        "topic": "Vật lý 11 - Công suất nguồn cực đại",
+        "question": "Nguồn điện (E, r) cung cấp điện cho mạch ngoài có điện trở R biến thiên. Công suất tiêu thụ trên R cực đại khi:",
+        "options": {
+          "A": "R = 2r",
+          "B": "R = r",
+          "C": "R tiến tới vô cùng",
+          "D": "R = 0"
+        },
+        "answer": "B",
+        "explanation": "Công suất P = E²·R / (R + r)². Áp dụng bất đẳng thức Cô-si ở mẫu số, P max khi R = r.",
+        "newton_hint": "Định lý phối hợp trở kháng: điện trở ngoài cân bằng đúng bằng điện trở trong."
+      },
+      {
+        "id": 230,
+        "grade": 11,
+        "level": 3,
+        "topic": "Vật lý 11 - Hiệu suất nguồn điện",
+        "question": "Nguồn điện E = 6 V, r = 1 Ω nối với biến trở R. Khi dòng điện trong mạch là I = 2 A thì hiệu suất của nguồn điện là:",
+        "options": {
+          "A": "33.3%",
+          "B": "66.7%",
+          "C": "80%",
+          "D": "50%"
+        },
+        "answer": "B",
+        "explanation": "Hiệu điện thế mạch ngoài U = E - I·r = 6 - 2·1 = 4 V. Hiệu suất H = U / E = 4 / 6 = 2/3 ≈ 66.7%.",
+        "newton_hint": "Nguồn 6 V bị tiêu hao bên trong 2 V nên chỉ cấp ra ngoài 4 V, hiệu suất đạt 4/6 = 66.7%."
+      },
+      {
+        "id": 223,
+        "grade": 11,
+        "level": 3,
+        "topic": "Vật lý 11 - Hệ thức độc lập thời gian",
+        "question": "Một vật dao động điều hòa với tần số góc ω = 10 rad/s. Khi vật có li độ x = 3 cm thì tốc độ của vật là v = 40 cm/s. Biên độ dao động A của vật là:",
+        "options": {
+          "A": "10 cm",
+          "B": "7 cm",
+          "C": "5 cm",
+          "D": "4 cm"
+        },
+        "answer": "C",
+        "explanation": "Áp dụng hệ thức độc lập thời gian: A = √(x² + v²/ω²) = √(3² + (40/10)²) = √(9 + 16) = 5 cm.",
+        "newton_hint": "Tính v/ω = 4 cm, kết hợp với x = 3 cm tạo bộ ba Pytago 3-4-5!"
+      },
+      {
+        "id": 226,
+        "grade": 11,
+        "level": 3,
+        "topic": "Vật lý 11 - Sóng dừng tính tốc độ truyền sóng",
+        "question": "Một sợi dây dài 1,2 m có hai đầu cố định đang có sóng dừng với 3 bụng sóng khi tần số sóng là 50 Hz. Tốc độ truyền sóng trên dây là:",
+        "options": {
+          "A": "80 m/s",
+          "B": "40 m/s",
+          "C": "20 m/s",
+          "D": "60 m/s"
+        },
+        "answer": "B",
+        "explanation": "Điều kiện sóng dừng 2 đầu cố định: L = k·(λ/2) => 1,2 = 3·(λ/2) => λ = 0,8 m. Tốc độ truyền sóng v = λ·f = 0,8 · 50 = 40 m/s.",
+        "newton_hint": "3 bụng sóng dài 1,2 m nên 1 bó sóng dài 0,4 m => bước sóng λ = 0,8 m, nhân với f = 50 Hz."
+      },
+      {
+        "id": 233,
+        "grade": 11,
+        "level": 3,
+        "topic": "Vật lý 11 - Điện trở và công suất điện",
+        "question": "Một bóng đèn sợi đốt ghi (220 V – 100 W) sáng bình thường ở hiệu điện thế 220 V. Điện trở của dây tóc bóng đèn khi đó là:",
+        "options": {
+          "A": "2,2 Ω",
+          "B": "220 Ω",
+          "C": "484 Ω",
+          "D": "440 Ω"
+        },
+        "answer": "C",
+        "explanation": "Từ công suất P = U² / R => R = U² / P = 220² / 100 = 48400 / 100 = 484 Ω.",
+        "newton_hint": "Bình phương hiệu điện thế 220² = 48400 rồi chia cho công suất 100 W."
+      }
+    ]
+  },
+  "guest_trial": {
+    "is_logged_in": false,
+    "plays_used": 1,
+    "max_plays": 1,
+    "limit_reached": true
+  }
+}

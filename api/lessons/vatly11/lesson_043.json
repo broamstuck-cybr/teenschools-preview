@@ -1,0 +1,383 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 43,
+    "number": 12,
+    "number_label": "Đề số 12",
+    "lesson_type": "mock_exam",
+    "chapter_index": 0,
+    "category": "ÔN TẬP HỌC KỲ 1",
+    "title": "Đề ôn tập Cuối kỳ 1 - Vật lý 11 - Đề số 12",
+    "subtitle": "28 câu chuẩn Bộ GD&ĐT (40% Biết • 30% Hiểu • 30% Vận dụng) — 50 phút",
+    "theory_sections": [],
+    "method_types": [],
+    "sample_exercises": [],
+    "practice_exercises": [],
+    "homework": {
+      "essay_exercises": [],
+      "exam": null
+    },
+    "exam": {
+      "title": "Đề ôn tập Cuối kỳ 1 - Vật lý 11 - Đề số 12",
+      "time_limit_minutes": 50,
+      "mcq_points_per_question": 0.25,
+      "short_points_per_question": 0.25,
+      "mcq_questions": [
+        {
+          "level": "Nhận biết",
+          "question": "Chuyển động lên xuống của pít-tông trong xi-lanh động cơ đốt trong (hình bên) khi trục khuỷu quay đều gần đúng là loại chuyển động nào?",
+          "image": "assets/vatly11/ck1/tp3_image6.png",
+          "options": [
+            "Chuyển động rơi tự do.",
+            "Chuyển động tròn đều.",
+            "Chuyển động thẳng biến đổi đều.",
+            "Dao động điều hòa quanh vị trí cân bằng."
+          ],
+          "id": 1
+        },
+        {
+          "id": 102,
+          "level": "Nhận biết",
+          "topic": "Dao động điều hòa",
+          "question": "Độ dịch chuyển lớn nhất của vật dao động điều hòa so với vị trí cân bằng là",
+          "options": [
+            "biên độ.",
+            "li độ.",
+            "chu kì.",
+            "pha ban đầu."
+          ]
+        },
+        {
+          "id": 103,
+          "level": "Vận dụng",
+          "topic": "Mô tả DĐĐH",
+          "question": "Một vật dao động điều hòa với biên độ $A$ và chu kì $3\\text{ s}$. Thời gian ngắn nhất để vật đi từ vị trí có li độ $\\dfrac{A}{2}$ đến vị trí có li độ $A$ bằng",
+          "options": [
+            "$0{,}25\\text{ s}$.",
+            "$0{,}5\\text{ s}$.",
+            "$0{,}75\\text{ s}$.",
+            "$1\\text{ s}$."
+          ]
+        },
+        {
+          "id": 104,
+          "level": "Nhận biết",
+          "topic": "Vận tốc & Gia tốc",
+          "question": "Một vật dao động điều hòa với tần số góc $10\\text{ rad/s}$, tốc độ cực đại $30\\text{ cm/s}$. Biên độ dao động của vật bằng",
+          "options": [
+            "$0{,}3\\text{ cm}$.",
+            "$6\\text{ cm}$.",
+            "$3\\text{ cm}$.",
+            "$1{,}5\\text{ cm}$."
+          ]
+        },
+        {
+          "id": 105,
+          "level": "Vận dụng",
+          "topic": "Vận tốc & Gia tốc",
+          "question": "Tốc độ cực đại và độ lớn gia tốc cực đại của một vật dao động điều hòa lần lượt là $30\\text{ cm/s}$ và $80\\text{ cm/s}^2$. Biên độ dao động của vật bằng",
+          "options": [
+            "$2{,}67\\text{ cm}$.",
+            "$3{,}75\\text{ cm}$.",
+            "$22{,}5\\text{ cm}$.",
+            "$11{,}25\\text{ cm}$."
+          ]
+        },
+        {
+          "id": 106,
+          "level": "Nhận biết",
+          "topic": "Dao động điều hòa",
+          "question": "Một vật dao động điều hòa thực hiện được $10$ dao động toàn phần trong $8\\text{ s}$. Chu kì dao động của vật bằng",
+          "options": [
+            "$0{,}8\\text{ s}$.",
+            "$1{,}25\\text{ s}$.",
+            "$1{,}6\\text{ s}$.",
+            "$0{,}4\\text{ s}$."
+          ]
+        },
+        {
+          "level": "Vận dụng",
+          "question": "Một vật dao động điều hòa trên trục $Ox$ có đồ thị li độ - thời gian như hình bên. Pha ban đầu và tần số góc của dao động lần lượt là",
+          "image": "assets/vatly11/ck1/tp3_image4.jpeg",
+          "options": [
+            "$-\\frac{2\\pi}{3}\\text{ rad}$ và $5\\pi\\text{ rad/s}$.",
+            "$-\\frac{2\\pi}{3}\\text{ rad}$ và $10\\pi\\text{ rad/s}$.",
+            "$+\\frac{2\\pi}{3}\\text{ rad}$ và $10\\pi\\text{ rad/s}$.",
+            "$-\\frac{\\pi}{3}\\text{ rad}$ và $5\\pi\\text{ rad/s}$."
+          ],
+          "id": 7
+        },
+        {
+          "id": 108,
+          "level": "Hiểu",
+          "topic": "Tắt dần & Cộng hưởng",
+          "question": "Một con lắc dao động tắt dần, sau mỗi chu kì biên độ giảm $3\\%$. Phần cơ năng bị mất đi sau một chu kì bằng",
+          "options": [
+            "$3\\%$.",
+            "$5{,}91\\%$.",
+            "$6{,}59\\%$.",
+            "$9\\%$."
+          ]
+        },
+        {
+          "id": 109,
+          "level": "Hiểu",
+          "topic": "Chuyển hóa năng lượng",
+          "question": "Một con lắc lò xo có độ cứng $40\\text{ N/m}$, vật nặng $400\\text{ g}$ dao động điều hòa với biên độ $3\\text{ cm}$. Tốc độ của vật khi qua vị trí cân bằng",
+          "options": [
+            "$300\\text{ cm/s}$.",
+            "$15\\text{ cm/s}$.",
+            "$30\\text{ cm/s}$.",
+            "$13\\text{ cm/s}$."
+          ]
+        },
+        {
+          "id": 10,
+          "level": "Vận dụng",
+          "topic": "Mô tả sóng",
+          "question": "Nguồn sóng tại O dao động theo phương trình $u_{0}=4\\cos\\left(2\\pi.t+\\dfrac{\\pi}{2}\\right)\\left(cm\\right)$ . Sóng truyền ra môi trường xung quanh với tốc độ 6 m/s. Phương trình sóng tại điểm M cách nguồn một khoảng 4 m là",
+          "options": [
+            "$u_{M}=4\\cos\\left(2\\pi.t-\\dfrac{5\\pi}{6}\\right)cm$ .",
+            "$u_{M}=4\\cos\\left(2\\pi.t-\\dfrac{11\\pi}{6}\\right)cm$ .",
+            "$u_{M}=4\\cos\\left(2\\pi.t+\\dfrac{5\\pi}{6}\\right)cm$ .",
+            "$u_{M}=4\\cos\\left(2\\pi.t+\\dfrac{11\\pi}{6}\\right)cm$ ."
+          ]
+        },
+        {
+          "id": 111,
+          "level": "Hiểu",
+          "topic": "Sóng ngang & Sóng dọc",
+          "question": "Một sóng cơ có bước sóng $40\\text{ cm}$ và tần số $10\\text{ Hz}$. Trong $2\\text{ s}$, sóng truyền được quãng đường bằng",
+          "options": [
+            "$4\\text{ m}$.",
+            "$0{,}8\\text{ m}$.",
+            "$16\\text{ m}$.",
+            "$8\\text{ m}$."
+          ]
+        },
+        {
+          "id": 112,
+          "level": "Nhận biết",
+          "topic": "Thực hành sóng âm",
+          "question": "Trên màn hình dao động kí, một chu kì của tín hiệu âm chiếm $6$ ô theo phương ngang, thang thời gian đặt ở $1\\text{ ms/ô}$. Chu kì của âm bằng",
+          "options": [
+            "$6\\text{ ms}$.",
+            "$0{,}17\\text{ ms}$.",
+            "$12\\text{ ms}$.",
+            "$3\\text{ ms}$."
+          ]
+        },
+        {
+          "id": 113,
+          "level": "Nhận biết",
+          "topic": "Sóng điện từ",
+          "question": "Lò vi sóng làm nóng thức ăn nhờ",
+          "options": [
+            "tia X.",
+            "sóng vi ba.",
+            "tia tử ngoại.",
+            "sóng siêu âm."
+          ]
+        },
+        {
+          "id": 14,
+          "level": "Hiểu",
+          "topic": "Giao thoa ánh sáng Y-âng",
+          "question": "Trong thí nghiệm giao thoa ánh sáng qua khe Y-âng, hai khe cách nhau $a = 1{,}5\\text{ mm}$, màn quan sát cách mặt phẳng chứa hai khe $D = 2{,}0\\text{ m}$. Dùng ánh sáng đơn sắc có bước sóng $\\lambda = 0{,}6\\ \\mu\\text{m}$. Khoảng cách từ vân sáng trung tâm đến vân tối thứ $3$ là:",
+          "options": [
+            "$1{,}6\\text{ mm}$.",
+            "$2{,}0\\text{ mm}$.",
+            "$2{,}4\\text{ mm}$.",
+            "$1{,}2\\text{ mm}$."
+          ]
+        },
+        {
+          "id": 115,
+          "level": "Nhận biết",
+          "topic": "Tổng hợp Chương II",
+          "question": "Trong giao thoa của hai nguồn cùng pha, điểm dao động với biên độ cực đại có hiệu đường đi bằng",
+          "options": [
+            "số lẻ lần nửa bước sóng.",
+            "số lẻ lần một phần tư bước sóng.",
+            "số nguyên lần bước sóng.",
+            "nửa bước sóng."
+          ]
+        },
+        {
+          "id": 116,
+          "level": "Nhận biết",
+          "topic": "Sóng dừng",
+          "question": "Điều kiện để có sóng dừng trên dây dài $l$ hai đầu cố định là",
+          "options": [
+            "$l = n\\lambda$.",
+            "$l = (2n+1)\\dfrac{\\lambda}{4}$.",
+            "$l = n\\dfrac{\\lambda}{4}$.",
+            "$l = n\\dfrac{\\lambda}{2}$."
+          ]
+        },
+        {
+          "id": 117,
+          "level": "Vận dụng",
+          "topic": "Bài tập sóng",
+          "question": "Một sóng cơ có biên độ $3\\text{ cm}$ và tần số $15\\text{ Hz}$. Tốc độ dao động cực đại của các phần tử môi trường bằng",
+          "options": [
+            "$90\\pi\\text{ cm/s}$.",
+            "$45\\pi\\text{ cm/s}$.",
+            "$180\\pi\\text{ cm/s}$.",
+            "$10\\pi\\text{ cm/s}$."
+          ]
+        },
+        {
+          "id": 118,
+          "level": "Hiểu",
+          "topic": "Đo tốc độ truyền âm",
+          "question": "Trong thí nghiệm đo tốc độ truyền âm bằng ống cộng hưởng, hai vị trí liên tiếp của pit-tông cho âm to nhất ứng với cột khí dài $20{,}5\\text{ cm}$ và $68\\text{ cm}$. Bước sóng của âm bằng",
+          "options": [
+            "$47{,}5\\text{ cm}$.",
+            "$95\\text{ cm}$.",
+            "$190\\text{ cm}$.",
+            "$88{,}5\\text{ cm}$."
+          ]
+        }
+      ],
+      "true_false_questions": [
+        {
+          "level": "Vận dụng",
+          "question": "Một vật dao động điều hòa dọc theo trục $Ox$ có đồ thị li độ - thời gian $x(t)$ như hình vẽ bên. Xét tính đúng/sai của các phát biểu sau:",
+          "image": "assets/vatly11/ck1/c1_image49.png",
+          "items": [
+            {
+              "id": "a",
+              "text": "Biên độ dao động của vật bằng $8\\text{ cm}$."
+            },
+            {
+              "id": "b",
+              "text": "Chu kì dao động của vật là $0{,}7\\text{ s}$."
+            },
+            {
+              "id": "c",
+              "text": "Tần số góc của dao động bằng $\\frac{10\\pi}{3}\\text{ rad/s}$."
+            },
+            {
+              "id": "d",
+              "text": "Li độ ban đầu $x_0$ của vật tại $t = 0$ bằng $4\\sqrt{3}\\text{ cm}$."
+            }
+          ],
+          "id": 1
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "topic": "Tắt dần & Cộng hưởng",
+          "question": "Con lắc lò xo gồm vật nhỏ khối lượng 20 gam gắn vào đầu một lò xo có độ cứng 1 N/m. Vật được gắn trên một giá đỡ cố định nằm dọc theo trục lò xo. Hệ dao động theo phương nằm ngang. Biết hệ số ma sát giữa vật và giá đỡ là 0,1. Kéo vật khỏi vị trí cân bằng một khoảng 10 cm theo chiều dương rồi thả cho vật dao động không vận tốc đầu. Lấy g = 10 $\\text{m/s}^2$.",
+          "items": [
+            {
+              "id": "a",
+              "text": "vị trí cân bằng tạm thời trong $\\dfrac{1}{2}$ chu kỳ dao động đầu cách vị trí cân bằng một khoảng 1 cm."
+            },
+            {
+              "id": "b",
+              "text": "biên độ sau $\\dfrac{1}{4}$ chu kỳ dao động đầu tiên là 10 cm."
+            },
+            {
+              "id": "c",
+              "text": "độ giảm biên độ dao động trong mỗi chu kì dao động là 8 cm."
+            },
+            {
+              "id": "d",
+              "text": "tốc độ lớn nhất mà vật đạt được trong quá trình dao động là $40\\sqrt{2}$ (cm/s)"
+            }
+          ]
+        },
+        {
+          "id": 103,
+          "level": "Hiểu",
+          "topic": "Mô tả sóng",
+          "question": "Một sóng cơ có tần số $5\\text{ Hz}$ truyền dọc theo một sợi dây dài với tốc độ $2\\text{ m/s}$.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Bước sóng là $20\\text{ cm}$."
+            },
+            {
+              "id": "b",
+              "text": "Trong 1 s, mỗi phần tử dây thực hiện $10$ dao động."
+            },
+            {
+              "id": "c",
+              "text": "Hai điểm trên dây cách nhau $20\\text{ cm}$ dao động cùng pha."
+            },
+            {
+              "id": "d",
+              "text": "Trong $2\\text{ s}$, sóng truyền được $4\\text{ m}$."
+            }
+          ]
+        },
+        {
+          "level": "Hiểu",
+          "question": "Một sóng ngang hình sin có chu kì $T = 0{,}2\\text{ s}$ đang lan truyền dọc theo trục $Ox$. Đồ thị li độ $u(x)$ tại một thời điểm $t$ được cho như hình bên. Xét các nhận định sau:",
+          "image": "assets/vatly11/ck1/c2_image33.png",
+          "items": [
+            {
+              "id": "a",
+              "text": "Tần số của sóng bằng $5\\text{ Hz}$."
+            },
+            {
+              "id": "b",
+              "text": "Bước sóng trên dây là $5\\text{ cm}$."
+            },
+            {
+              "id": "c",
+              "text": "Tốc độ truyền sóng bằng $50\\text{ cm/s}$."
+            },
+            {
+              "id": "d",
+              "text": "Biên độ dao động của mỗi phần tử dây là $8\\text{ cm}$."
+            }
+          ],
+          "id": 4
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 101,
+          "level": "Hiểu",
+          "topic": "Bài tập DĐĐH",
+          "question": "Một vật dao động điều hòa với chu kì $0{,}5\\text{ s}$. Số lần vật đi qua vị trí cân bằng trong $16\\text{ s}$ (không kể trường hợp lúc đầu vật ở vị trí cân bằng) bằng bao nhiêu lần?"
+        },
+        {
+          "level": "Nhận biết",
+          "question": "Một con lắc lò xo nằm ngang có độ cứng $k = 200\\text{ N/m}$ dao động điều hòa từ $-3\\text{ cm}$ đến $+3\\text{ cm}$ như hình vẽ. Cơ năng dao động của con lắc bằng bao nhiêu mJ?",
+          "image": "assets/vatly11/ck1/c1_image95.png",
+          "id": 2
+        },
+        {
+          "id": 103,
+          "level": "Vận dụng",
+          "topic": "Chuyển hóa năng lượng",
+          "question": "Một con lắc lò xo dao động điều hòa với chu kì $0{,}6\\text{ s}$. Khoảng thời gian giữa hai lần liên tiếp động năng bằng thế năng bằng bao nhiêu $\\text{s}$?"
+        },
+        {
+          "id": 104,
+          "level": "Hiểu",
+          "topic": "Thực hành: Đo tần số của sóng âm",
+          "question": "Khi đo tần số âm bằng dao động kí với thang thời gian $1\\text{ ms/ô}$, một chu kì của tín hiệu chiếm $2{,}5$ ô ngang. Tần số của âm bằng bao nhiêu $\\text{Hz}$?"
+        },
+        {
+          "id": 105,
+          "level": "Nhận biết",
+          "topic": "Giao thoa sóng",
+          "question": "Trong thí nghiệm Young, hai khe cách nhau $1\\text{ mm}$, màn cách hai khe $1{,}2\\text{ m}$, ánh sáng có bước sóng $0{,}45\\ \\mu\\text{m}$. Khoảng vân bằng bao nhiêu $\\text{mm}$?"
+        },
+        {
+          "id": 6,
+          "level": "Vận dụng",
+          "topic": "Sóng điện từ",
+          "question": "Một trạm không gian đo được cường độ của bức xạ điện từ phát ra từ một ngôi sao bằng $6\\cdot 10^{3}$ W/$m^{2}$. Cho biết công suất bức xạ trung bình của ngôi sao này bằng $30\\cdot 10^{25}$ W. Giả sử ngôi sao này phát bức xạ đẳng hướng. Khoảng cách từ ngôi sao này đến trạm không gian có giá trị là bao nhiêu $10^{9}$ m?"
+        }
+      ]
+    }
+  },
+  "media": null,
+  "pass_score": 7.5
+}

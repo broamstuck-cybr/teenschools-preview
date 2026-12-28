@@ -1,0 +1,359 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 55,
+    "number": 6,
+    "number_label": "Đề số 06",
+    "lesson_type": "mock_exam",
+    "chapter_index": 0,
+    "category": "ÔN TẬP HỌC KỲ 1",
+    "title": "Đề ôn tập Cuối kỳ 1 - Vật lý 10 - Đề số 06",
+    "subtitle": "28 câu chuẩn Bộ GD&ĐT (40% Biết • 30% Hiểu • 30% Vận dụng) — 50 phút",
+    "theory_sections": [],
+    "method_types": [],
+    "sample_exercises": [],
+    "practice_exercises": [],
+    "homework": {
+      "essay_exercises": [],
+      "exam": null
+    },
+    "exam": {
+      "title": "Đề ôn tập Cuối kỳ 1 - Vật lý 10 - Đề số 06",
+      "time_limit_minutes": 50,
+      "mcq_points_per_question": 0.25,
+      "short_points_per_question": 0.25,
+      "mcq_questions": [
+        {
+          "id": 101,
+          "question": "Hai nhóm đo gia tốc rơi tự do: nhóm 1 được $9{,}8 \\pm 0{,}1\\text{ m/s}^2$, nhóm 2 được $9{,}7 \\pm 0{,}3\\text{ m/s}^2$. Kết luận đúng là",
+          "options": [
+            "kết quả nhóm 2 chính xác hơn.",
+            "hai kết quả phù hợp nhau trong phạm vi sai số.",
+            "hai kết quả mâu thuẫn nhau.",
+            "nhóm 2 chắc chắn làm sai."
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "question": "Khi sử dụng nguồn điện pin hoặc ắc-quy trong thí nghiệm, hành vi nào sau đây gây hiện tượng đoản mạch (ngắn mạch)?",
+          "options": [
+            "Nối pin qua một điện trở $100\\,\\Omega$.",
+            "Lắp công tắc ở trạng thái mở ngắt mạch.",
+            "Nối trực tiếp hai cực dương và cực âm của pin bằng dây dẫn có điện trở rất nhỏ mà không qua tải tiêu thụ.",
+            "Nối pin qua một bóng đèn nhỏ đang sáng."
+          ]
+        },
+        {
+          "id": 3,
+          "level": "Nhận biết",
+          "question": "Một học sinh đo đường kính viên bi thép bằng thước kẹp được $d = 12,45 \\pm 0,02\\text{ mm}$. Sai số tuyệt đối của phép đo là bao nhiêu?",
+          "options": [
+            "$12,45\\text{ mm}$.",
+            "$12,47\\text{ mm}$.",
+            "$12,43\\text{ mm}$.",
+            "$0,02\\text{ mm}$."
+          ]
+        },
+        {
+          "id": 4,
+          "level": "Hiểu",
+          "question": "Đo hiệu điện thế $U$ được $\\bar{U} = 12\\text{ V}$ với $\\delta U = 2\\%$. Sai số tuyệt đối $\\Delta U$ bằng bao nhiêu?",
+          "options": [
+            "$0,24\\text{ V}$.",
+            "$2,4\\text{ V}$.",
+            "$0,12\\text{ V}$.",
+            "$0,02\\text{ V}$."
+          ]
+        },
+        {
+          "id": 105,
+          "question": "Hệ thức độc lập với thời gian của chuyển động thẳng biến đổi đều là",
+          "options": [
+            "$v^2 - v_0^2 = 2ad$.",
+            "$v^2 + v_0^2 = 2ad$.",
+            "$v - v_0 = 2ad$.",
+            "$v^2 - v_0^2 = ad$."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "level": "Hiểu",
+          "question": "Bạn Nam đi xe đạp từ nhà (N) qua trạm xăng (C) tới siêu thị (S) theo đường thẳng minh họa như hình vẽ. Quãng đường đi được và độ dịch chuyển của bạn Nam khi đi từ trạm xăng tới siêu thị lần lượt là",
+          "image": "assets/vatly10/ck1/ck1_map_nha_truong.png",
+          "options": [
+            "$800\\text{ m}$ và $800\\text{ m}$.",
+            "$200\\text{ m}$ và $400\\text{ m}$.",
+            "$400\\text{ m}$ và $400\\text{ m}$.",
+            "$800\\text{ m}$ và $400\\text{ m}$."
+          ],
+          "id": 6
+        },
+        {
+          "id": 7,
+          "level": "Nhận biết",
+          "question": "Vận tốc của gió đối với đất là $10\\text{ m/s}$ theo hướng Đông. Một ô tô chuyển động theo hướng Đông với vận tốc $15\\text{ m/s}$ đối với đất. Vận tốc của gió đối với ô tô là:",
+          "options": [
+            "$5\\text{ m/s}$ theo hướng Đông.",
+            "$25\\text{ m/s}$ theo hướng Đông.",
+            "$10\\text{ m/s}$ theo hướng Tây.",
+            "$5\\text{ m/s}$ theo hướng Tây."
+          ]
+        },
+        {
+          "id": 108,
+          "question": "Đồ thị độ dịch chuyển – thời gian của một vật là đoạn thẳng nối điểm $(0\\text{ s};\\ 1\\text{ m})$ với điểm $(10\\text{ s};\\ 26\\text{ m})$. Vận tốc của vật bằng",
+          "options": [
+            "$2{,}9\\text{ m/s}$.",
+            "$2{,}5\\text{ m/s}$.",
+            "$25\\text{ m/s}$.",
+            "$2{,}7\\text{ m/s}$."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 109,
+          "question": "Đại lượng cho biết sự thay đổi nhanh hay chậm của vận tốc là",
+          "options": [
+            "quãng đường.",
+            "độ dịch chuyển.",
+            "tốc độ trung bình.",
+            "gia tốc."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 110,
+          "question": "Hai bến sông cách nhau $40\\text{ km}$. Ca nô có tốc độ $18\\text{ km/h}$ so với nước, dòng nước chảy $2\\text{ km/h}$ so với bờ. Tổng thời gian ca nô đi xuôi dòng rồi quay về bến cũ bằng",
+          "options": [
+            "$4{,}5\\text{ h}$.",
+            "$4{,}74\\text{ h}$.",
+            "$2{,}6\\text{ h}$.",
+            "$2\\text{ h}$."
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 111,
+          "question": "Đơn vị của vận tốc trong hệ SI là",
+          "options": [
+            "$\\text{m/s}$.",
+            "$\\text{m/s}^2$.",
+            "$\\text{km/h}$.",
+            "$\\text{m·s}$."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 12,
+          "level": "Vận dụng",
+          "question": "Một xe chuyển động thẳng nhanh dần đều với vận tốc đầu 5 m/s và gia tốc 2 m/s². Quãng đường xe đi được trong 3 s đầu tiên là:",
+          "options": [
+            "24 m",
+            "15 m",
+            "18 m",
+            "33 m"
+          ]
+        },
+        {
+          "level": "Vận dụng",
+          "question": "Trong bài thực hành đo gia tốc rơi tự do, nếu quãng đường rơi $s = 0,75\\text{ m}$ có sai số tỉ đối $1,0\\%$ và thời gian rơi $\\bar{t} = 0,39\\text{ s}$ có sai số tỉ đối $2,0\\%$ thì sai số tỉ đối của $g = \\frac{2s}{t^2}$ là",
+          "options": [
+            "$3,0\\%$.",
+            "$5,0\\%$.",
+            "$4,0\\%$.",
+            "$2,0\\%$."
+          ],
+          "id": 13
+        },
+        {
+          "id": 114,
+          "question": "Áp lực của quyển sách lên mặt bàn và lực của mặt bàn đỡ quyển sách là",
+          "options": [
+            "cặp lực trực đối theo định luật III Newton.",
+            "hai lực cùng chiều.",
+            "hai lực cân bằng.",
+            "hai lực khác bản chất."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "level": "Vận dụng",
+          "question": "Phân tích lực $\\vec{F}$ thành hai lực thành phần $\\vec{F}_1$ và $\\vec{F}_2$ vuông góc với nhau. Biết độ lớn $F = 100\\text{ N}$ và $F_1 = 60\\text{ N}$. Độ lớn của lực thành phần $F_2$ là",
+          "options": [
+            "64 N.",
+            "40 N.",
+            "160 N.",
+            "80 N."
+          ],
+          "id": 15
+        },
+        {
+          "id": 116,
+          "question": "Hai lực cân bằng có tổng vectơ bằng",
+          "options": [
+            "$2\\vec F$.",
+            "$\\vec F$.",
+            "$\\vec 0$.",
+            "$-\\vec F$."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 117,
+          "question": "Trong thí nghiệm tổng hợp hai lực đồng quy, muốn kiểm tra quy tắc hình bình hành cần xác định",
+          "options": [
+            "chỉ độ lớn của hợp lực.",
+            "thời gian kéo lực kế.",
+            "độ lớn và phương, chiều của hai lực thành phần và hợp lực.",
+            "chỉ góc giữa hai lực."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 118,
+          "question": "Vật khối lượng $1{,}5\\text{ kg}$ chịu hợp lực có độ lớn $6\\text{ N}$. Gia tốc của vật có độ lớn bằng",
+          "options": [
+            "$4\\text{ m/s}^2$.",
+            "$0{,}25\\text{ m/s}^2$.",
+            "$4{,}6\\text{ m/s}^2$.",
+            "$9\\text{ m/s}^2$."
+          ],
+          "level": "Hiểu"
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "question": "Xét các khẳng định về đối tượng, mục tiêu và phương pháp nghiên cứu của môn Vật lí:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Vật lí nghiên cứu các dạng vận động của vật chất (chất, trường) và năng lượng."
+            },
+            {
+              "id": "b",
+              "text": "Phương pháp thực nghiệm dùng thí nghiệm để kiểm chứng giả thuyết khoa học."
+            },
+            {
+              "id": "c",
+              "text": "Mô hình chất điểm chỉ áp dụng khi vật đứng yên và có kích thước rất lớn."
+            },
+            {
+              "id": "d",
+              "text": "Việc sử dụng mô hình vật lí và mô hình toán học giúp đơn giản hóa và giải quyết bài toán hiệu quả."
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "level": "Hiểu",
+          "question": "Đồ thị độ dịch chuyển – thời gian ($d - t$) trong chuyển động thẳng của một vật được biểu diễn như hình bên:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Trong $4\\text{ s}$ đầu tiên, độ dịch chuyển của vật bằng $8\\text{ m}$."
+            },
+            {
+              "id": "b",
+              "text": "Từ thời điểm $t = 2\\text{ s}$ đến $t = 4\\text{ s}$, vật đứng yên."
+            },
+            {
+              "id": "c",
+              "text": "Từ thời điểm $t = 4\\text{ s}$ đến $t = 8\\text{ s}$, vật chuyển động thẳng đều theo chiều âm."
+            },
+            {
+              "id": "d",
+              "text": "Tốc độ của vật trong khoảng từ $t = 4\\text{ s}$ đến $t = 8\\text{ s}$ là $2\\text{ m/s}$."
+            }
+          ],
+          "image": "assets/vatly10/ck1/ck1_dt_4m_10s.png"
+        },
+        {
+          "id": 103,
+          "level": "Hiểu",
+          "question": "Một người đi bộ từ nhà thẳng về phía Đông $450\\text{ m}$ trong $300\\text{ s}$, sau đó quay lại đi về phía Tây $150\\text{ m}$ trong $100\\text{ s}$:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Quãng đường người đó đã đi là $600\\text{ m}$."
+            },
+            {
+              "id": "b",
+              "text": "Độ dịch chuyển có độ lớn $300\\text{ m}$, hướng về phía Đông."
+            },
+            {
+              "id": "c",
+              "text": "Tốc độ trung bình trên cả hành trình xấp xỉ $1{,}5\\text{ m/s}$."
+            },
+            {
+              "id": "d",
+              "text": "Độ lớn vận tốc trung bình bằng tốc độ trung bình."
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "level": "Vận dụng",
+          "question": "Một xe ô tô khối lượng $1,5\\text{ tấn}$ đang chạy trên đường thẳng ngang với vận tốc $18\\text{ m/s}$ thì người lái tắt máy và tác dụng một lực hãm không đổi có độ lớn $4500\\text{ N}$ ngược chiều chuyển động (bỏ qua các lực khác).",
+          "items": [
+            {
+              "id": "a",
+              "text": "Độ lớn gia tốc hãm của ô tô là $3\\text{ m/s}^2$."
+            },
+            {
+              "id": "b",
+              "text": "Thời gian để ô tô dừng hẳn kể từ lúc bắt đầu hãm là $6\\text{ s}$."
+            },
+            {
+              "id": "c",
+              "text": "Quãng đường ô tô đi được trong giai đoạn hãm cho đến khi dừng hẳn là $54\\text{ m}$."
+            },
+            {
+              "id": "d",
+              "text": "Sau $4\\text{ s}$ hãm, tốc độ của ô tô còn lại $9\\text{ m/s}$."
+            }
+          ]
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 101,
+          "question": "Một hình chữ nhật có hai cạnh được đo với sai số tỉ đối lần lượt là $2{,}5\\%$ và $1{,}5\\%$. Sai số tỉ đối của diện tích bằng bao nhiêu phần trăm?",
+          "level": "Hiểu"
+        },
+        {
+          "id": 102,
+          "question": "Tấm chắn sáng rộng $2\\text{ cm}$ gắn trên xe đi qua cổng quang điện trong $0{,}08\\text{ s}$. Tốc độ của xe khi qua cổng bằng bao nhiêu $\\text{m/s}$?",
+          "level": "Hiểu"
+        },
+        {
+          "level": "Hiểu",
+          "question": "Một canô chạy qua khúc sông rộng $200\\text{ m}$ hướng mũi vuông góc với bờ với tốc độ riêng $v_{12} = 5\\text{ m/s}$, nước chảy xuôi dòng với tốc độ $v_{23} = 12\\text{ m/s}$ như hình vẽ. Độ lớn vận tốc của canô so với bờ là bao nhiêu $\\text{m/s}$?",
+          "image": "assets/vatly10/ck1/ck1_svg_sa_river_2.svg?v=1798279507",
+          "id": 3
+        },
+        {
+          "level": "Vận dụng",
+          "question": "Từ một sân thượng cao $80\\text{ m}$, một người thả rơi tự do hòn sỏi (1). Một giây sau, người này ném thẳng đứng hướng xuống hòn sỏi (2) với vận tốc đầu $v_0$. Hai hòn sỏi chạm đất cùng lúc (lấy $g = 10\\text{ m/s}^2$). Giá trị $v_0$ bằng bao nhiêu $\\text{m/s}$ (làm tròn đến 1 chữ số thập phân)?",
+          "id": 4
+        },
+        {
+          "level": "Nhận biết",
+          "question": "Một vật được ném ngang với vận tốc ban đầu $v_0 = 30\\text{ m/s}$ từ độ cao $h = 80\\text{ m}$, lấy $g = 10\\text{ m/s}^2$, bỏ qua sức cản không khí. Tầm bay xa của vật bằng bao nhiêu mét?",
+          "id": 5
+        },
+        {
+          "level": "Vận dụng",
+          "question": "Hai xe lăn A ($m_1 = 2\\text{ kg}$) và B ($m_2 = 6\\text{ kg}$) tương tác trực diện trên đệm khí ngang qua hai cảm biến lực như hình vẽ. Nếu độ lớn gia tốc xe B thu được khi tách nhau là $1,5\\text{ m/s}^2$ thì độ lớn gia tốc của xe A lúc đó bằng bao nhiêu $\\text{m/s}^2$?",
+          "image": "assets/vatly10/ck1/ck1_svg_sa_dl3.svg?v=1798279507",
+          "id": 6
+        }
+      ]
+    }
+  },
+  "media": null,
+  "pass_score": 7.5
+}

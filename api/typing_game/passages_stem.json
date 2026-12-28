@@ -1,0 +1,30 @@
+{
+  "status": "success",
+  "category": "stem",
+  "passages": [
+    {
+      "id": "stem_2",
+      "title": "Bảo Toàn Năng Lượng",
+      "category": "stem",
+      "text": "Năng lượng không tự nhiên sinh ra và cũng không tự nhiên mất đi, nó chỉ chuyển hóa từ dạng này sang dạng khác hoặc truyền từ vật này sang vật khác trong một hệ kín."
+    },
+    {
+      "id": "stem_4",
+      "title": "Phản Ứng Hóa Học & Năng Lượng",
+      "category": "stem",
+      "text": "Sự biến đổi liên kết hóa học giữa các nguyên tử giải phóng hoặc hấp thụ năng lượng, tạo nên các chất mới phục vụ đời sống con người và thúc đẩy công nghiệp xanh."
+    },
+    {
+      "id": "stem_1",
+      "title": "Định Luật Vạn Vật Hấp Dẫn",
+      "category": "stem",
+      "text": "Mọi vật trong vũ trụ đều hút lẫn nhau với một lực tỉ lệ thuận với tích khối lượng của chúng và tỉ lệ nghịch với bình phương khoảng cách giữa hai tâm của các vật thể đó."
+    },
+    {
+      "id": "stem_3",
+      "title": "Kỳ Diệu Của Tế Bào",
+      "category": "stem",
+      "text": "Tế bào là đơn vị cấu trúc và chức năng cơ bản của mọi sinh vật sống. Cấu trúc xoắn kép của phân tử ADN mang mật mã di truyền kỳ diệu nuôi dưỡng sự sống trên Trái Đất."
+    }
+  ]
+}

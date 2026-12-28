@@ -1,0 +1,261 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 79,
+    "number": 79,
+    "number_label": "Nguyễn Khuyến 4",
+    "lesson_type": "mock_exam",
+    "semester": 1,
+    "chapter_index": 0,
+    "category": "ÔN TẬP HỌC KỲ 1",
+    "title": "Đề minh họa 4 Nguyễn Khuyến 2026",
+    "subtitle": "Đề minh họa Cuối kỳ 1 — THCS & THPT Nguyễn Khuyến (12 TN × 0,5đ + 2 Đ/S × 1,0đ + 4 TLN × 0,5đ • 45 phút)",
+    "theory_sections": [],
+    "method_types": [],
+    "sample_exercises": [],
+    "practice_exercises": [],
+    "exam": {
+      "title": "Đề minh họa 4 Nguyễn Khuyến 2026",
+      "time_limit_minutes": 45,
+      "mcq_points_per_question": 0.5,
+      "tf_points_per_question": 1,
+      "short_points_per_question": 0.5,
+      "mcq_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "An toàn phòng thực hành",
+          "question": "Trong các hoạt động dưới đây:\n1. Sử dụng phương tiện phòng hộ cá nhân như quần áo phòng hộ, mũ, găng tay, áo chì.\n2. Tẩy xạ khi bị nhiễm bẩn phóng xạ theo quy định.\n3. Kiểm tra sức khỏe định kì.\n4. Ăn uống, trang điểm trong phòng làm việc có chứa chất phóng xạ.\n5. Đổ rác thải phóng xạ tại các khu tập trung rác thải sinh hoạt.\nHoạt động <strong>không</strong> tuân thủ nguyên tắc an toàn khi làm việc với các nguồn phóng xạ là",
+          "options": [
+            "$1, 3$.",
+            "$4, 5$.",
+            "$2, 4$.",
+            "$3, 5$."
+          ]
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "topic": "An toàn phòng thực hành",
+          "question": "Biển báo dưới đây mang ý nghĩa:",
+          "options": [
+            "Nơi nguy hiểm về điện.",
+            "Lưu ý cẩn thận.",
+            "Cẩn thận sét đánh.",
+            "Cảnh báo tia laser."
+          ],
+          "image": "assets/vatly10/cac_truong/nk4_p1_c2_sign.png"
+        },
+        {
+          "id": 3,
+          "level": "Nhận biết",
+          "topic": "An toàn phòng thực hành",
+          "question": "Chọn câu <strong>sai</strong>. Những hoạt động nào <strong>có thể</strong> gây nguy hiểm cho học sinh khi học tập trong phòng thí nghiệm?",
+          "options": [
+            "Xảy ra sự cố chập điện hoặc cháy nổ do lửa.",
+            "Có trang bị các biển cảnh báo nguy hiểm trong phòng thí nghiệm.",
+            "Sử dụng các vật sắc nhọn hoặc thủy tinh trong quá trình thí nghiệm không đúng cách.",
+            "Không đảm bảo quy tắc an toàn khi sử dụng điện."
+          ]
+        },
+        {
+          "id": 4,
+          "level": "Nhận biết",
+          "topic": "Sai số phép đo",
+          "question": "Cách ghi kết quả đo của một đại lượng vật lí",
+          "options": [
+            "$x = \\bar{x} \\pm \\Delta x$.",
+            "$x = \\dfrac{x_1 + x_2 + \\dots + x_n}{n}$.",
+            "$x = \\dfrac{\\Delta x}{\\bar{x}}$.",
+            "$x = \\Delta x\\cdot \\bar{x}$."
+          ]
+        },
+        {
+          "id": 5,
+          "level": "Hiểu",
+          "topic": "Tổng hợp vận tốc",
+          "question": "Một người có thể bơi với vận tốc $2{,}5\\text{ m/s}$ khi nước sông không chảy. Khi nước sông chảy với vận tốc $1{,}2\\text{ m/s}$ theo hướng bắc nam thì sẽ làm thay đổi vận tốc của người bơi. Tìm vận tốc tổng hợp của người đó khi bơi ngược dòng chảy.",
+          "options": [
+            "$3{,}7\\text{ m/s}$ theo hướng Nam.",
+            "$3{,}7\\text{ m/s}$ theo hướng Bắc.",
+            "$1{,}3\\text{ m/s}$ theo hướng Bắc.",
+            "$1{,}3\\text{ m/s}$ theo hướng Nam."
+          ]
+        },
+        {
+          "id": 6,
+          "level": "Nhận biết",
+          "topic": "Chuyển động biến đổi đều",
+          "question": "Trong các phương trình mô tả vận tốc $v\\text{ (m/s)}$ của vật theo thời gian $t\\text{ (s)}$ dưới đây, phương trình nào mô tả chuyển động thẳng biến đổi đều?",
+          "options": [
+            "$v = 7$.",
+            "$v = 6t^2 + 2t - 2$.",
+            "$v = 5t - 4$.",
+            "$v = 6t^2 - 2$."
+          ]
+        },
+        {
+          "id": 7,
+          "level": "Nhận biết",
+          "topic": "Sự rơi tự do",
+          "question": "Chọn phát biểu đúng khi nói về vật rơi tự do.",
+          "options": [
+            "Vị trí thả vật càng cao, gia tốc của vật càng lớn.",
+            "Chuyển động rơi tự do có gia tốc tăng dần đều.",
+            "Vật rơi tự do có vận tốc tăng dần đều.",
+            "Ở cùng một nơi, vật nặng rơi nhanh hơn vật nhẹ."
+          ]
+        },
+        {
+          "id": 8,
+          "level": "Hiểu",
+          "topic": "Chuyển động ném",
+          "question": "Một vận động viên đẩy tạ như hình dưới. Các vận động viên phải dùng hết sức để đẩy một quả tạ sao cho nó có tầm xa nhất. Yếu tố nào ảnh hưởng chính đến tầm xa.",
+          "options": [
+            "Vận tốc ném ban đầu.",
+            "Góc ném (góc hợp bởi phương ngang và phương của vận tốc ban đầu).",
+            "Độ cao của vị trí ném vật.",
+            "Cả $3$ yếu tố trên."
+          ],
+          "image": "assets/vatly10/cac_truong/nk4_p1_c8_shotput.png"
+        },
+        {
+          "id": 9,
+          "level": "Hiểu",
+          "topic": "Tổng hợp và phân tích lực",
+          "question": "Có hai lực đồng quy $\\vec{F}_1$ và $\\vec{F}_2$. Gọi $\\alpha$ là góc hợp bởi $\\vec{F}_1$ và $\\vec{F}_2$; $\\vec{F} = \\vec{F}_1 + \\vec{F}_2$. Nếu $F = \\sqrt{F_1^2 + F_2^2}$ thì",
+          "options": [
+            "$\\alpha = 0^\\circ$.",
+            "$\\alpha = 90^\\circ$.",
+            "$\\alpha = 180^\\circ$.",
+            "$0 < \\alpha < 90^\\circ$."
+          ]
+        },
+        {
+          "id": 10,
+          "level": "Hiểu",
+          "topic": "Định luật 2 Newton",
+          "question": "Một lực có độ lớn $3\\text{ N}$ tác dụng vào một vật có khối lượng $1{,}5\\text{ kg}$ lúc đầu đứng yên. Xác định quãng đường mà vật đi được trong khoảng thời gian $2\\text{ s}$.",
+          "options": [
+            "$4\\text{ m}$.",
+            "$2\\text{ m}$.",
+            "$0\\text{ m}$.",
+            "$6\\text{ m}$."
+          ]
+        },
+        {
+          "id": 11,
+          "level": "Nhận biết",
+          "topic": "Định luật 1 Newton",
+          "question": "Theo định luật I Newton thì",
+          "options": [
+            "lực là nguyên nhân duy trì chuyển động.",
+            "một vật sẽ giữ nguyên trạng thái đứng yên hoặc chuyển động thẳng đều nếu nó không chịu tác dụng của lực nào.",
+            "một vật không thể chuyển động được nếu hợp lực tác dụng lên nó bằng $0$.",
+            "mọi vật đang chuyển động đều có xu hướng dừng lại do quán tính."
+          ]
+        },
+        {
+          "id": 12,
+          "level": "Nhận biết",
+          "topic": "Định luật 3 Newton",
+          "question": "Lực và phản lực luôn",
+          "options": [
+            "khác nhau về bản chất.",
+            "xuất hiện và mất đi đồng thời.",
+            "cùng hướng với nhau.",
+            "cân bằng nhau."
+          ]
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "level": "Hiểu",
+          "topic": "Độ dịch chuyển và quãng đường",
+          "question": "An đi xe đạp từ nhà qua trạm xăng rồi tới siêu thị mua đồ, rồi quay về nhà cất đồ. Sau đó đi xe đến trường. Chọn hệ toạ độ có gốc là vị trí nhà bạn An, trục $Ox$ trùng với đường đi từ nhà An tới trường.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Quãng đường đi được của An khi đi từ trạm xăng tới siêu thị là $800\\text{ m}$."
+            },
+            {
+              "id": "b",
+              "text": "Độ dịch chuyển của An khi đi từ trạm xăng tới siêu thị $400\\text{ m}$."
+            },
+            {
+              "id": "c",
+              "text": "Độ dịch chuyển của bạn An khi đi từ nhà qua trạm xăng rồi tới siêu thị mua đồ, rồi quay về nhà cất đồ là $1600\\text{ m}$."
+            },
+            {
+              "id": "d",
+              "text": "Quãng đường đi được và độ dịch chuyển của An trong cả chuyến đi trên là bằng nhau."
+            }
+          ],
+          "image": "assets/vatly10/cac_truong/nk4_p2_c1_path.png"
+        },
+        {
+          "id": 2,
+          "level": "Hiểu",
+          "topic": "Sự rơi tự do",
+          "question": "Một vật rơi tự do tại một địa điểm có độ cao $500\\text{ m}$, biết $g = 10\\text{ m/s}^2$.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Vận tốc vật trước khi chạm đất là $110\\text{ m/s}$."
+            },
+            {
+              "id": "b",
+              "text": "Thời gian vật rơi hết quãng đường là $10\\text{ s}$."
+            },
+            {
+              "id": "c",
+              "text": "Quãng đường vật rơi được trong $5\\text{ s}$ đầu tiên là $125\\text{ m}$."
+            },
+            {
+              "id": "d",
+              "text": "Quãng đường vật rơi trong hai giây cuối cùng là $95\\text{ m}$."
+            }
+          ]
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "level": "Hiểu",
+          "topic": "Chuyển động biến đổi đều",
+          "question": "Một đoàn tàu đang chạy với tốc độ $36\\text{ km/h}$ thì hãm phanh. Sau $2\\text{ phút}$ thì tàu dừng lại ở sân ga. Quãng đường mà tàu đi được trong khoảng thời gian trên bằng bao nhiêu mét?"
+        },
+        {
+          "id": 2,
+          "level": "Vận dụng",
+          "topic": "Tổng hợp và phân tích lực",
+          "question": "Một quả cầu đồng chất có khối lượng $5\\text{ kg}$ được treo vào tường nhờ một sợi dây. Dây làm với tường một góc $\\alpha = 60^\\circ$. Bỏ qua ma sát ở chỗ tiếp xúc giữa quả cầu với tường. Hãy xác định lực căng của dây theo đơn vị Niu-tơn. Lấy $g = 10\\text{ m/s}^2$.",
+          "image": "assets/vatly10/cac_truong/nk4_p3_c2_sphere.png"
+        },
+        {
+          "id": 3,
+          "level": "Hiểu",
+          "topic": "Định luật 2 Newton",
+          "question": "Lần lượt tác dụng các lực có độ lớn $F_1$ và $F_2$ lên một vật khối lượng $m$, vật thu được gia tốc có độ lớn lần lượt là $a_1$ và $a_2$. Biết $3a_1 = 2a_2$. Bỏ qua mọi ma sát. Tỉ số $\\dfrac{F_1}{F_2}$ bằng bao nhiêu? (Kết quả làm tròn đến hai chữ số thập phân)"
+        },
+        {
+          "id": 4,
+          "level": "Vận dụng",
+          "topic": "Định luật 2 Newton",
+          "question": "Quả bóng khối lượng $200\\text{ g}$ bay với vận tốc $36\\text{ km/h}$ đến đập vuông góc vào một bức tường rồi bật trở lại theo phương cũ với vận tốc $18\\text{ km/h}$. Thời gian va chạm là $0{,}05\\text{ s}$. Lực do tường tác dụng lên quả bóng có độ lớn bằng bao nhiêu $\\text{N}$?"
+        }
+      ]
+    },
+    "homework": {
+      "essay": [],
+      "exam": {
+        "mcq_questions": [],
+        "true_false_questions": [],
+        "short_answer_questions": []
+      }
+    }
+  },
+  "media": null,
+  "pass_score": 7.5
+}

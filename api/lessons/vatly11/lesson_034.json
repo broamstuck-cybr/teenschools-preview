@@ -1,0 +1,383 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 34,
+    "number": 3,
+    "number_label": "Đề số 03",
+    "lesson_type": "mock_exam",
+    "chapter_index": 0,
+    "category": "ÔN TẬP HỌC KỲ 1",
+    "title": "Đề ôn tập Cuối kỳ 1 - Vật lý 11 - Đề số 03",
+    "subtitle": "28 câu chuẩn Bộ GD&ĐT (40% Biết • 30% Hiểu • 30% Vận dụng) — 50 phút",
+    "theory_sections": [],
+    "method_types": [],
+    "sample_exercises": [],
+    "practice_exercises": [],
+    "homework": {
+      "essay_exercises": [],
+      "exam": null
+    },
+    "exam": {
+      "title": "Đề ôn tập Cuối kỳ 1 - Vật lý 11 - Đề số 03",
+      "time_limit_minutes": 50,
+      "mcq_points_per_question": 0.25,
+      "short_points_per_question": 0.25,
+      "mcq_questions": [
+        {
+          "id": 101,
+          "level": "Nhận biết",
+          "topic": "Mô tả DĐĐH",
+          "question": "Chuyển động nào sau đây là dao động cơ?",
+          "options": [
+            "Chuyển động của ô tô trên đường thẳng.",
+            "Chuyển động của quả lắc đồng hồ treo tường.",
+            "Chuyển động của viên bi rơi tự do.",
+            "Chuyển động của tàu hỏa vào ga."
+          ]
+        },
+        {
+          "id": 102,
+          "level": "Vận dụng",
+          "topic": "Mô tả DĐĐH",
+          "question": "Một vật dao động điều hòa với biên độ $A$ và chu kì $1{,}8\\text{ s}$. Thời gian ngắn nhất để vật đi từ vị trí có li độ $\\dfrac{A}{2}$ đến vị trí có li độ $A$ bằng",
+          "options": [
+            "$0{,}15\\text{ s}$.",
+            "$0{,}45\\text{ s}$.",
+            "$0{,}3\\text{ s}$.",
+            "$0{,}6\\text{ s}$."
+          ]
+        },
+        {
+          "id": 103,
+          "level": "Nhận biết",
+          "topic": "Vận tốc & Gia tốc",
+          "question": "Vectơ vận tốc của vật dao động điều hòa luôn",
+          "options": [
+            "hướng về vị trí cân bằng.",
+            "hướng ra xa vị trí cân bằng.",
+            "ngược hướng với gia tốc.",
+            "cùng hướng với hướng chuyển động của vật."
+          ]
+        },
+        {
+          "id": 104,
+          "level": "Nhận biết",
+          "topic": "Bài tập DĐĐH",
+          "question": "Hệ thức độc lập với thời gian giữa li độ, vận tốc và biên độ của dao động điều hòa là",
+          "options": [
+            "$A^2 = x^2+\\dfrac{v^2}{\\omega^2}$.",
+            "$A^2 = x^2+\\omega^2v^2$.",
+            "$A^2 = v^2+\\dfrac{x^2}{\\omega^2}$.",
+            "$A = x+\\dfrac{v}{\\omega}$."
+          ]
+        },
+        {
+          "id": 105,
+          "level": "Hiểu",
+          "topic": "Bài tập DĐĐH",
+          "question": "Một vật dao động điều hòa với biên độ $3\\text{ cm}$ và chu kì $0{,}8\\text{ s}$. Tốc độ trung bình của vật trong một chu kì bằng",
+          "options": [
+            "$7{,}5\\text{ cm/s}$.",
+            "$15\\text{ cm/s}$.",
+            "$3{,}75\\text{ cm/s}$.",
+            "$0{,}1\\text{ cm/s}$."
+          ]
+        },
+        {
+          "id": 106,
+          "level": "Nhận biết",
+          "topic": "Động năng & Thế năng",
+          "question": "Tại vị trí biên, năng lượng của vật dao động điều hòa tồn tại dưới dạng",
+          "options": [
+            "động năng.",
+            "nhiệt năng.",
+            "thế năng.",
+            "một nửa động năng, một nửa thế năng."
+          ]
+        },
+        {
+          "id": 107,
+          "level": "Vận dụng",
+          "topic": "Động năng & Thế năng",
+          "question": "Một vật khối lượng $200\\text{ g}$ dao động điều hòa với tần số góc $10\\text{ rad/s}$, biên độ $4\\text{ cm}$. Cơ năng của vật bằng",
+          "options": [
+            "$32\\text{ mJ}$.",
+            "$8\\text{ mJ}$.",
+            "$24\\text{ mJ}$.",
+            "$16\\text{ mJ}$."
+          ]
+        },
+        {
+          "id": 8,
+          "level": "Vận dụng",
+          "topic": "Tắt dần & Cộng hưởng",
+          "question": "Con lắc lò xo gồm vật nhỏ khối lượng 0,5 kg gắn vào đầu một lò xo có độ cứng 50 N/m. Vật được gắn trên một giá đỡ cố định nằm dọc theo trục lò xo. Hệ dao động theo phương nằm ngang. Biết hệ số ma sát giữa vật và giá đỡ là 0,1. Kéo vật khỏi vị trí cân bằng một khoảng 20 cm theo chiều dương rồi thả cho vật dao động không vận tốc đầu. Lấy g = 10 $\\text{m/s}^2$. Số dao động vật thực hiện được từ lúc bắt đầu dao động đến khi dừng lại là",
+          "options": [
+            "6 dao động.",
+            "5 dao động.",
+            "4 dao động.",
+            "10 dao động."
+          ]
+        },
+        {
+          "id": 109,
+          "level": "Hiểu",
+          "topic": "Chuyển hóa năng lượng",
+          "question": "Hai con lắc lò xo cùng độ cứng dao động với biên độ $A$ và $3A$. Tỉ số cơ năng của con lắc thứ hai so với con lắc thứ nhất là",
+          "options": [
+            "9.",
+            "3.",
+            "$\\sqrt 3$.",
+            "$\\dfrac{1}{9}$."
+          ]
+        },
+        {
+          "id": 110,
+          "level": "Nhận biết",
+          "topic": "Mô tả sóng",
+          "question": "Sóng cơ là",
+          "options": [
+            "sự chuyển động của các phần tử môi trường đi xa nguồn.",
+            "dao động cơ lan truyền trong môi trường vật chất.",
+            "dao động của một vật riêng lẻ.",
+            "sự truyền dao động cơ trong chân không."
+          ]
+        },
+        {
+          "id": 111,
+          "level": "Vận dụng",
+          "topic": "Mô tả sóng",
+          "question": "Một sóng truyền theo trục Ox có phương trình $u = 5\\cos\\left(4\\pi t - \\dfrac{2\\pi x}{30}\\right)$ ($u$, $x$ tính bằng cm, $t$ tính bằng s). Tốc độ truyền sóng bằng",
+          "options": [
+            "$120\\text{ cm/s}$.",
+            "$15\\text{ cm/s}$.",
+            "$60\\text{ cm/s}$.",
+            "$20\\text{ cm/s}$."
+          ]
+        },
+        {
+          "id": 112,
+          "level": "Nhận biết",
+          "topic": "Sóng ngang & Sóng dọc",
+          "question": "Cường độ sóng có đơn vị là",
+          "options": [
+            "J.",
+            "W.",
+            "J/m.",
+            "W/m²."
+          ]
+        },
+        {
+          "id": 113,
+          "level": "Nhận biết",
+          "topic": "Sóng điện từ",
+          "question": "Bức xạ nào sau đây có bước sóng ngắn nhất?",
+          "options": [
+            "Tia gamma.",
+            "Tia hồng ngoại.",
+            "Ánh sáng nhìn thấy.",
+            "Sóng vô tuyến."
+          ]
+        },
+        {
+          "id": 14,
+          "level": "Hiểu",
+          "topic": "Sóng điện từ",
+          "question": "Bước sóng của bức xạ da cam trong chân không là 600 nm thì tần số của bức xạ đó là",
+          "options": [
+            "$5\\cdot 10^{15}$Hz.",
+            "$5\\cdot 10^{12}$Hz.",
+            "$5\\cdot 10^{13}$Hz.",
+            "$5\\cdot 10^{14}$Hz."
+          ]
+        },
+        {
+          "id": 115,
+          "level": "Hiểu",
+          "topic": "Giao thoa sóng",
+          "question": "Trong thí nghiệm Young, thay ánh sáng đỏ bằng ánh sáng lam, giữ nguyên các điều kiện khác thì khoảng vân",
+          "options": [
+            "tăng.",
+            "giảm.",
+            "không đổi.",
+            "tăng gấp đôi."
+          ]
+        },
+        {
+          "level": "Vận dụng",
+          "question": "Trong thí nghiệm giao thoa sóng mặt nước (hình bên) với hai nguồn đồng bộ $S_1 S_2 = 20\\text{ cm}$, bước sóng $\\lambda = 4\\text{ cm}$. Trên đoạn thẳng $S_1 S_2$ có bao nhiêu điểm dao động với biên độ cực đại?",
+          "image": "assets/vatly11/ck1/svg_vl11_08_water_interference.svg?v=1798279507",
+          "options": [
+            "$7$ điểm.",
+            "$9$ điểm.",
+            "$10$ điểm.",
+            "$11$ điểm."
+          ],
+          "id": 16
+        },
+        {
+          "level": "Nhận biết",
+          "question": "Thí nghiệm tạo sóng dừng trên dây đàn hồi thẳng đứng nhờ máy rung tần số ổn định được bố trí như hình vẽ. Khoảng cách giữa hai điểm bụng sóng liên tiếp trên dây bằng",
+          "image": "assets/vatly11/ck1/c2_image56.png",
+          "options": [
+            "Hai bước sóng $2\\lambda$.",
+            "Một bước sóng $\\lambda$.",
+            "Nửa bước sóng $\\frac{\\lambda}{2}$.",
+            "Một phần tư bước sóng $\\frac{\\lambda}{4}$."
+          ],
+          "id": 17
+        },
+        {
+          "id": 118,
+          "level": "Hiểu",
+          "topic": "Đo tốc độ truyền âm",
+          "question": "Đo tốc độ truyền âm trong không khí ba lần được $338\\text{ m/s}$; $344\\text{ m/s}$; $341\\text{ m/s}$. Giá trị trung bình của tốc độ truyền âm bằng",
+          "options": [
+            "$333\\text{ m/s}$.",
+            "$682\\text{ m/s}$.",
+            "$341\\text{ m/s}$.",
+            "$171\\text{ m/s}$."
+          ]
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 101,
+          "level": "Nhận biết",
+          "topic": "Mô tả DĐĐH",
+          "question": "Một chất điểm dao động điều hòa trên đoạn thẳng dài $16\\text{ cm}$, thực hiện $40$ dao động toàn phần trong $20\\text{ s}$.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Biên độ dao động là $16\\text{ cm}$."
+            },
+            {
+              "id": "b",
+              "text": "Tần số dao động là $2\\text{ Hz}$."
+            },
+            {
+              "id": "c",
+              "text": "Tốc độ trung bình trong một chu kì là $64\\text{ cm/s}$."
+            },
+            {
+              "id": "d",
+              "text": "Thời gian ngắn nhất để vật đi từ biên này đến biên kia là $0{,}5\\text{ s}$."
+            }
+          ],
+          "image": ""
+        },
+        {
+          "id": 102,
+          "level": "Hiểu",
+          "topic": "Chuyển hóa năng lượng",
+          "question": "Một con lắc lò xo gồm vật nặng $400\\text{ g}$ và lò xo có độ cứng $160\\text{ N/m}$ dao động điều hòa với biên độ $10\\text{ cm}$ trên mặt phẳng ngang.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Tần số góc của con lắc tăng khi biên độ tăng."
+            },
+            {
+              "id": "b",
+              "text": "Cơ năng của con lắc là $1600\\text{ mJ}$."
+            },
+            {
+              "id": "c",
+              "text": "Tại li độ $5\\text{ cm}$, động năng của vật là $600\\text{ mJ}$."
+            },
+            {
+              "id": "d",
+              "text": "Khi vật đi từ biên về vị trí cân bằng, cơ năng tăng dần."
+            }
+          ]
+        },
+        {
+          "level": "Vận dụng",
+          "question": "Một dây đàn dài $\\ell = 60\\text{ cm}$ được giữ cố định hai đầu $A$ và $D$. Khi gảy đàn, trên dây xuất hiện sóng dừng ổn định với $3$ bó sóng ở tần số $f = 330\\text{ Hz}$ như hình vẽ. Xét các kết luận sau:",
+          "image": "assets/vatly11/ck1/svg_vl11_06_standing_wave.svg?v=1798279507",
+          "items": [
+            {
+              "id": "a",
+              "text": "Bước sóng truyền trên dây đàn bằng $40\\text{ cm}$."
+            },
+            {
+              "id": "b",
+              "text": "Khoảng cách giữa hai nút sóng liên tiếp là $40\\text{ cm}$."
+            },
+            {
+              "id": "c",
+              "text": "Tốc độ truyền sóng trên dây đàn bằng $132\\text{ m/s}$."
+            },
+            {
+              "id": "d",
+              "text": "Nếu giữ nguyên độ căng dây và tăng tần số lên $440\\text{ Hz}$ thì trên dây có $4$ bó sóng."
+            }
+          ],
+          "id": 3
+        },
+        {
+          "level": "Hiểu",
+          "question": "Xét sự truyền sóng cơ học (như sóng âm) từ môi trường này sang môi trường khác trong thực tế, ví dụ âm thanh truyền từ không khí đi vào nước biển. Các nhận định sau đúng hay sai?",
+          "items": [
+            {
+              "id": "a",
+              "text": "Tần số của sóng âm giữ nguyên không đổi khi truyền từ không khí xuống nước."
+            },
+            {
+              "id": "b",
+              "text": "Sóng âm có thể truyền được trong môi trường chân không ngoài vũ trụ."
+            },
+            {
+              "id": "c",
+              "text": "Tốc độ truyền âm trong nước lớn hơn tốc độ truyền âm trong không khí."
+            },
+            {
+              "id": "d",
+              "text": "Bước sóng của sóng âm tăng lên khi đi từ không khí vào nước."
+            }
+          ],
+          "id": 4
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "level": "Hiểu",
+          "question": "Đồ thị li độ - thời gian của một con lắc đồng hồ dao động điều hòa được cho như hình vẽ. Tổng quãng đường vật đi được trong thời gian $4\\text{ s}$ bằng bao nhiêu cm?",
+          "image": "assets/vatly11/ck1/tp2_image4.jpeg",
+          "id": 1
+        },
+        {
+          "id": 102,
+          "level": "Nhận biết",
+          "topic": "Vận tốc & Gia tốc",
+          "question": "Một vật dao động điều hòa với tần số góc $5\\text{ rad/s}$, tốc độ cực đại $72\\text{ cm/s}$. Biên độ dao động của vật bằng bao nhiêu $\\text{cm}$?"
+        },
+        {
+          "id": 103,
+          "level": "Vận dụng",
+          "topic": "Tắt dần & Cộng hưởng",
+          "question": "Một con lắc dao động tắt dần có cơ năng ban đầu $4\\text{ J}$. Khi biên độ chỉ còn $40\\%$ biên độ ban đầu thì phần cơ năng đã chuyển thành nhiệt bằng bao nhiêu $\\text{J}$?"
+        },
+        {
+          "id": 104,
+          "level": "Vận dụng",
+          "topic": "Thực hành đo tần số sóng âm",
+          "question": "Đo tần số một âm thoa được giá trị trung bình $512\\text{ Hz}$ với sai số tỉ đối $1{,}5\\%$. Sai số tuyệt đối của phép đo tần số bằng bao nhiêu $\\text{Hz}$?"
+        },
+        {
+          "id": 105,
+          "level": "Nhận biết",
+          "topic": "Giao thoa sóng",
+          "question": "Hai nguồn kết hợp cùng pha trên mặt nước tạo sóng có bước sóng $1{,}6\\text{ cm}$. Khoảng cách giữa hai điểm dao động với biên độ cực đại liên tiếp trên đoạn nối hai nguồn bằng bao nhiêu $\\text{cm}$?"
+        },
+        {
+          "id": 106,
+          "level": "Hiểu",
+          "topic": "Đo tốc độ truyền âm",
+          "question": "Khi xác định tốc độ truyền âm bằng công thức $v = \\lambda f$, sai số tỉ đối của bước sóng là $1{,}5\\%$ và của tần số là $1\\%$. Sai số tỉ đối của tốc độ bằng bao nhiêu phần trăm?"
+        }
+      ]
+    }
+  },
+  "media": null,
+  "pass_score": 7.5
+}

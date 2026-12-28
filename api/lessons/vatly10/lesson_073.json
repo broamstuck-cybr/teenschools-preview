@@ -1,0 +1,261 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 73,
+    "number": 73,
+    "number_label": "Phan Châu Trinh 1",
+    "lesson_type": "mock_exam",
+    "semester": 1,
+    "chapter_index": 0,
+    "category": "ÔN TẬP HỌC KỲ 1",
+    "title": "Đề minh họa 1 Phan Châu Trinh 2026",
+    "subtitle": "Đề minh họa Cuối kỳ 1 — THPT Phan Châu Trinh (12 TN × 0,5đ + 2 Đ/S × 1,0đ + 4 TLN × 0,5đ • 45 phút)",
+    "theory_sections": [],
+    "method_types": [],
+    "sample_exercises": [],
+    "practice_exercises": [],
+    "exam": {
+      "title": "Đề minh họa 1 Phan Châu Trinh 2026",
+      "time_limit_minutes": 45,
+      "mcq_points_per_question": 0.5,
+      "tf_points_per_question": 1,
+      "short_points_per_question": 0.5,
+      "mcq_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Độ dịch chuyển và quãng đường",
+          "question": "Độ dịch chuyển và quãng đường đi được của vật có độ lớn bằng nhau khi vật",
+          "options": [
+            "chuyển động tròn.",
+            "chuyển động thẳng và không đổi chiều.",
+            "chuyển động thẳng và chỉ đổi chiều $1$ lần.",
+            "chuyển động thẳng và chỉ đổi chiều $2$ lần."
+          ]
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "topic": "Độ dịch chuyển và quãng đường",
+          "question": "Phát biểu nào sau đây là đúng khi nói về độ dịch chuyển?",
+          "options": [
+            "Vectơ độ dịch chuyển thay đổi phương liên tục khi vật chuyển động.",
+            "Vectơ độ dịch chuyển có độ lớn luôn bằng quãng đường đi được của vật.",
+            "Trong chuyển động thẳng, độ dịch chuyển bằng độ biến thiên tọa độ.",
+            "Độ dịch chuyển có giá trị luôn dương."
+          ]
+        },
+        {
+          "id": 3,
+          "level": "Vận dụng",
+          "topic": "Tổng hợp vận tốc",
+          "question": "Một chiếc thuyền đi từ $A$ đến $B$ cách nhau $6\\text{ km}$ rồi quay về $A$. Vận tốc thuyền trong nước yên lặng là $5\\text{ km/h}$, vận tốc dòng nước là $1\\text{ km/h}$. Thời gian chuyển động là",
+          "options": [
+            "$2\\text{h}30'$.",
+            "$2\\text{h}$.",
+            "$1\\text{h}30'$.",
+            "$5\\text{ h}$."
+          ]
+        },
+        {
+          "id": 4,
+          "level": "Hiểu",
+          "topic": "Đồ thị d - t",
+          "question": "Đồ thị độ dịch chuyển – thời gian của một chiếc xe như hình vẽ. Trong khoảng thời gian nào xe chuyển động thẳng đều?",
+          "options": [
+            "Từ $0$ đến $t_1$.",
+            "Từ $t_1$ đến $t_2$.",
+            "Từ $0$ đến $t_2$.",
+            "Không có lúc nào."
+          ],
+          "image": "assets/vatly10/cac_truong/pct1_p1_c4_dt.png"
+        },
+        {
+          "id": 5,
+          "level": "Nhận biết",
+          "topic": "Sự rơi tự do",
+          "question": "Chuyển động nào sau đây được coi là rơi tự do?",
+          "options": [
+            "Người nhảy dù.",
+            "Thả rơi sợi chỉ.",
+            "Lá rơi.",
+            "Thả rơi viên sỏi."
+          ]
+        },
+        {
+          "id": 6,
+          "level": "Nhận biết",
+          "topic": "Sự rơi tự do",
+          "question": "Trong thí nghiệm rơi tự do, đại lượng có thể bỏ qua là",
+          "options": [
+            "Quãng đường.",
+            "Sức cản không khí.",
+            "Thời gian.",
+            "Vận tốc."
+          ]
+        },
+        {
+          "id": 7,
+          "level": "Nhận biết",
+          "topic": "Chuyển động ném",
+          "question": "Công thức tính thời gian của vật ném ngang là",
+          "options": [
+            "$t = \\sqrt{\\dfrac{2h}{g}}$.",
+            "$t = \\sqrt{\\dfrac{h}{2g}}$.",
+            "$t = \\sqrt{\\dfrac{h}{g}}$.",
+            "$t = \\sqrt{2hg}$."
+          ]
+        },
+        {
+          "id": 8,
+          "level": "Nhận biết",
+          "topic": "Tổng hợp và phân tích lực",
+          "question": "Hai lực kéo $\\vec{F}_1$ và $\\vec{F}_2$ có tổng hợp lực lớn nhất khi",
+          "options": [
+            "vuông góc.",
+            "ngược chiều.",
+            "cùng chiều.",
+            "hợp góc $60^\\circ$."
+          ]
+        },
+        {
+          "id": 9,
+          "level": "Nhận biết",
+          "topic": "Định luật 2 Newton",
+          "question": "Theo định luật II Newton, gia tốc của vật",
+          "options": [
+            "tỉ lệ nghịch với khối lượng.",
+            "tỉ lệ thuận với khối lượng.",
+            "tỉ lệ nghịch với lực tác dụng.",
+            "không phụ thuộc lực tác dụng."
+          ]
+        },
+        {
+          "id": 10,
+          "level": "Nhận biết",
+          "topic": "Trọng lực và lực căng",
+          "question": "Câu nào sau đây <strong>sai</strong> khi nói về lực căng dây?",
+          "options": [
+            "Là lực đàn hồi.",
+            "Điểm đặt tại đầu dây.",
+            "Phương trùng với dây, hướng vào giữa.",
+            "Có thể là lực nén."
+          ]
+        },
+        {
+          "id": 11,
+          "level": "Nhận biết",
+          "topic": "Lực ma sát",
+          "question": "Lực ma sát trượt có độ lớn",
+          "options": [
+            "$F_{\\text{mst}} = \\dfrac{N}{\\mu}$.",
+            "$F_{\\text{mst}} = \\mu N^2$.",
+            "$F_{\\text{mst}} = \\mu^2 N$.",
+            "$F_{\\text{mst}} = \\mu N$."
+          ]
+        },
+        {
+          "id": 12,
+          "level": "Nhận biết",
+          "topic": "Lực ma sát",
+          "question": "Hệ số ma sát trượt",
+          "options": [
+            "phụ thuộc tốc độ.",
+            "phụ thuộc vào áp lực.",
+            "không có đơn vị.",
+            "phụ thuộc diện tích tiếp xúc."
+          ]
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "level": "Hiểu",
+          "topic": "Đồ thị d - t",
+          "question": "Dựa vào đồ thị hình bên xác định tính đúng/sai của các phát biểu sau:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Tổng quãng đường của hai vật sau $3\\text{ giờ}$ là $240\\text{ km}$."
+            },
+            {
+              "id": "b",
+              "text": "Vận tốc của vật $1$ là $80\\text{ km/h}$."
+            },
+            {
+              "id": "c",
+              "text": "Vận tốc của vật $2$ là $20\\text{ km/h}$."
+            },
+            {
+              "id": "d",
+              "text": "Phương trình độ dịch chuyển của vật $1$ là $d_1 = 20t$ ($\\text{km}$)."
+            }
+          ],
+          "image": "assets/vatly10/cac_truong/pct1_p2_c1_dt.png"
+        },
+        {
+          "id": 2,
+          "level": "Hiểu",
+          "topic": "Trọng lực và lực căng",
+          "question": "Một bóng đèn khối lượng $500\\text{ g}$ được treo thẳng đứng bằng dây và đang cân bằng (lấy $g = 9{,}8\\text{ m/s}^2$).",
+          "items": [
+            {
+              "id": "a",
+              "text": "Lực căng dây cùng chiều với trọng lực của bóng đèn."
+            },
+            {
+              "id": "b",
+              "text": "Trọng lực của bóng đèn là $4{,}9\\text{ N}$."
+            },
+            {
+              "id": "c",
+              "text": "Lực căng dây có độ lớn là $5{,}5\\text{ N}$."
+            },
+            {
+              "id": "d",
+              "text": "Khi treo bóng đèn thì dây không đứt."
+            }
+          ],
+          "image": "assets/vatly10/cac_truong/pct1_p2_c2_bulb.png"
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "level": "Vận dụng",
+          "topic": "Chuyển động biến đổi đều",
+          "question": "Một tàu hỏa đang chuyển động với vận tốc $60\\text{ km/h}$ thì hãm phanh và chuyển động chậm dần đều. Sau khi đi thêm được $450\\text{ m}$, vận tốc của tàu chỉ còn $15\\text{ km/h}$. Hỏi quãng đường tàu còn đi thêm được cho đến khi dừng hẳn là bao nhiêu mét?"
+        },
+        {
+          "id": 2,
+          "level": "Hiểu",
+          "topic": "Chuyển động ném",
+          "question": "Một quả bóng được ném theo phương ngang với vận tốc ban đầu có độ lớn $v_0 = 20\\text{ m/s}$ và rơi xuống đất sau $3\\text{ s}$. Lấy $g = 10\\text{ m/s}^2$, bỏ qua sức cản của không khí. Hỏi tầm bay xa (theo phương ngang) của quả bóng là bao nhiêu mét?"
+        },
+        {
+          "id": 3,
+          "level": "Hiểu",
+          "topic": "Định luật 2 Newton",
+          "question": "Một ô tô đang chuyển động đều với vận tốc $36\\text{ km/h}$ thì tài xế tăng vận tốc lên đến $72\\text{ km/h}$ trong thời gian $10\\text{ s}$. Biết xe có khối lượng $5\\text{ tấn}$. Tính lực kéo của động cơ theo đơn vị Niu-tơn (lực cản không đáng kể)."
+        },
+        {
+          "id": 4,
+          "level": "Vận dụng",
+          "topic": "Tổng hợp và phân tích lực",
+          "question": "Một chiếc đèn có khối lượng $3\\text{ kg}$ được treo vào điểm chính giữa của sợi dây $AB$ dài $8\\text{ m}$. Biết độ dài đoạn $CD = 3\\text{ m}$ (hình vẽ). Tính lực kéo của mỗi nửa sợi dây theo đơn vị $\\text{N}$. Lấy $g = 10\\text{ m/s}^2$.",
+          "image": "assets/vatly10/cac_truong/pct1_p3_c4_lamp.png"
+        }
+      ]
+    },
+    "homework": {
+      "essay": [],
+      "exam": {
+        "mcq_questions": [],
+        "true_false_questions": [],
+        "short_answer_questions": []
+      }
+    }
+  },
+  "media": null,
+  "pass_score": 7.5
+}

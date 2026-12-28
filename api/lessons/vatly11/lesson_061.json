@@ -1,0 +1,258 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 61,
+    "number": 61,
+    "number_label": "Đề tham khảo 3",
+    "lesson_type": "mock_exam",
+    "semester": 1,
+    "chapter_index": 0,
+    "category": "ÔN TẬP HỌC KỲ 1",
+    "title": "Đề MH3 -Phan Châu Trinh 2027",
+    "subtitle": "Trích từ Đề số 3 Hướng dẫn ôn tập CKI Vật lí 11 (2026–2027) • 12 TN (6,0đ) + 2 Đ/S (2,0đ) + 4 TLN (2,0đ) • 45 phút",
+    "theory_sections": [],
+    "method_types": [],
+    "sample_exercises": [],
+    "practice_exercises": [],
+    "exam": {
+      "title": "Đề tham khảo 3 CKI 2026–2027",
+      "time_limit_minutes": 45,
+      "mcq_points_per_question": 0.5,
+      "tf_points_per_question": 1,
+      "short_points_per_question": 0.5,
+      "mcq_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Đồ thị li độ – thời gian",
+          "question": "Đồ thị li độ theo thời gian của dao động điều hòa là một",
+          "options": [
+            "đoạn thẳng.",
+            "đường thẳng.",
+            "đường hình sin.",
+            "đường tròn."
+          ]
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "topic": "Pha dao động",
+          "question": "Một chất điểm dao động điều hòa trên trục $Ox$ theo phương trình $x = 2\\pi\\cos(\\pi t + 1{,}5\\pi)\\text{ cm}$, với $t$ là thời gian. Pha dao động là",
+          "options": [
+            "$1{,}5\\pi$.",
+            "$\\pi$.",
+            "$2\\pi$.",
+            "$\\pi t + 1{,}5\\pi$."
+          ]
+        },
+        {
+          "id": 3,
+          "level": "Nhận biết",
+          "topic": "Cơ năng trong dao động điều hòa",
+          "question": "Cơ năng của một vật dao động điều hòa",
+          "options": [
+            "biến thiên tuần hoàn theo thời gian với chu kỳ bằng một nửa chu kỳ dao động của vật.",
+            "tăng gấp đôi khi biên độ dao động của vật tăng gấp đôi.",
+            "bằng động năng của vật khi vật tới vị trí cân bằng.",
+            "biến thiên điều hòa theo thời gian với chu kỳ bằng chu kỳ dao động của vật."
+          ]
+        },
+        {
+          "id": 4,
+          "level": "Nhận biết",
+          "topic": "Dao động tắt dần",
+          "question": "Trong dao động tắt dần của một con lắc đơn trong không khí, lực nào sau đây là một trong những nguyên nhân dẫn đến sự tắt dần này?",
+          "options": [
+            "Trọng lực của Trái Đất.",
+            "Lực căng của sợi dây.",
+            "Lực cản của không khí.",
+            "Thành phần hướng tâm của trọng lực."
+          ]
+        },
+        {
+          "id": 5,
+          "level": "Hiểu",
+          "topic": "Hiện tượng cộng hưởng cơ",
+          "question": "Một hệ dao động điều hòa với tần số dao động riêng $4\\text{ Hz}$. Tác dụng vào hệ dao động đó một ngoại lực có biểu thức $F = F_0\\cos\\left(8\\pi t + \\frac{\\pi}{3}\\right)\\text{ N}$ thì",
+          "options": [
+            "hệ sẽ dao động cưỡng bức với tần số dao động là $8\\text{ Hz}$.",
+            "hệ sẽ dao động với biên độ cực đại vì khi đó xảy ra hiện tượng cộng hưởng.",
+            "hệ sẽ ngừng dao động vì do hiệu tần số của ngoại lực cưỡng bức và tần số dao động riêng bằng $0$.",
+            "hệ sẽ dao động với biên độ giảm dần rất nhanh do ngoại lực tác dụng cản trở dao động."
+          ]
+        },
+        {
+          "id": 6,
+          "level": "Nhận biết",
+          "topic": "Định nghĩa sóng cơ",
+          "question": "Theo định nghĩa, sóng cơ là",
+          "options": [
+            "sự truyền chuyển động cơ trong không khí.",
+            "sự co dãn tuần hoàn giữa các phần tử môi trường.",
+            "chuyển động tương đối của vật này so với vật khác.",
+            "những dao động cơ lan truyền trong môi trường đàn hồi."
+          ]
+        },
+        {
+          "id": 7,
+          "level": "Hiểu",
+          "topic": "Thực hành đo tần số sóng âm bằng dao động kí",
+          "question": "Một sóng âm được hiển thị trên màn của một dao động kí điện tử như hình vẽ. Bộ điều chỉnh thời gian được đặt sao cho giá trị của mỗi độ chia trên màn hình là $0{,}005\\text{ s}$. Tần số của sóng âm bằng",
+          "image": "assets/vatly11/thamkhao_cki/tk3_p1_c7_daodongki.svg?v=1798279507",
+          "options": [
+            "$0{,}015\\text{ Hz}$.",
+            "$66{,}67\\text{ Hz}$.",
+            "$200\\text{ Hz}$.",
+            "$100\\text{ Hz}$."
+          ]
+        },
+        {
+          "id": 8,
+          "level": "Nhận biết",
+          "topic": "Sóng điện từ",
+          "question": "Phát biểu nào sau đây <strong>sai</strong> khi nói về sóng điện từ?",
+          "options": [
+            "Sóng điện từ là điện từ trường lan truyền trong không gian.",
+            "Sóng Viba là sóng điện từ.",
+            "Sóng điện từ là sóng ngang.",
+            "Sóng điện từ không lan truyền được trong chân không."
+          ]
+        },
+        {
+          "id": 9,
+          "level": "Hiểu",
+          "topic": "Thang sóng điện từ – Tia hồng ngoại",
+          "question": "Khi nói về tia hồng ngoại, phát biểu nào sau đây <strong>sai</strong>?",
+          "options": [
+            "Tia hồng ngoại có khả năng gây một số phản ứng hóa học.",
+            "Bản chất của tia hồng ngoại là sóng điện từ.",
+            "Tia hồng ngoại có bước sóng nhỏ hơn bước sóng của tia X.",
+            "Tính chất nổi bật của tia hồng ngoại là tác dụng nhiệt."
+          ]
+        },
+        {
+          "id": 110,
+          "level": "Nhận biết",
+          "topic": "Giao thoa sóng",
+          "question": "Trong thí nghiệm Young, hai khe cách nhau $0{,}5\\text{ mm}$, màn cách hai khe $1{,}2\\text{ m}$, ánh sáng có bước sóng $0{,}5\\ \\mu\\text{m}$. Khoảng vân bằng",
+          "options": [
+            "$0{,}21\\text{ mm}$.",
+            "$2{,}4\\text{ mm}$.",
+            "$1{,}2\\text{ mm}$.",
+            "$0{,}6\\text{ mm}$."
+          ]
+        },
+        {
+          "id": 11,
+          "level": "Nhận biết",
+          "topic": "Sóng dừng",
+          "question": "Trong sóng dừng nút sóng và bụng sóng liên tiếp cách nhau",
+          "options": [
+            "một nửa bước sóng.",
+            "một bước sóng.",
+            "một phần tư bước sóng.",
+            "hai lần một phần tư bước sóng."
+          ]
+        },
+        {
+          "id": 12,
+          "level": "Hiểu",
+          "topic": "Điều kiện sóng dừng hai đầu cố định",
+          "question": "Một sợi dây đàn hồi chiều dài $L$ có hai đầu cố định, bước sóng của sóng trên dây là $\\lambda$. Khi có sóng dừng trên dây, chiều dài $L$ được xác định theo công thức",
+          "options": [
+            "$L = n\\frac{\\lambda}{2}$ với ($n = 1, 2, 3, \\dots$).",
+            "$L = n\\frac{\\lambda}{4}$ với ($n = 1, 2, 3, \\dots$).",
+            "$L = (2n + 1)\\frac{\\lambda}{4}$ với ($n = 0, 1, 2, 3, \\dots$).",
+            "$L = (2n + 1)\\frac{\\lambda}{2}$ với ($n = 1, 2, 3, \\dots$)."
+          ]
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "level": "Vận dụng",
+          "topic": "Đồ thị gia tốc – li độ",
+          "question": "Đồ thị hình bên mô tả mối liên hệ giữa gia tốc và li độ của một vật dao động điều hòa.",
+          "image": "assets/vatly11/thamkhao_cki/tk3_p2_c1_dothi_ax.svg?v=1798279507",
+          "items": [
+            {
+              "id": "a",
+              "text": "Biên độ dao động của vật bằng $16\\text{ cm}$."
+            },
+            {
+              "id": "b",
+              "text": "Gia tốc cực đại của vật bằng $40\\text{ m/s}^2$."
+            },
+            {
+              "id": "c",
+              "text": "Tần số góc dao động của vật bằng $5\\text{ rad/s}$."
+            },
+            {
+              "id": "d",
+              "text": "Khi li độ của vật bằng $7\\text{ cm}$ gia tốc có giá trị $-34\\text{ m/s}^2$."
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "level": "Vận dụng",
+          "topic": "Giao thoa sóng cơ hai nguồn cùng pha",
+          "question": "Trên mặt thoáng chất lỏng có hai nguồn kết hợp $u_A = u_B = 3\\cos(40\\pi t)\\text{ (cm)}$. Tốc độ truyền sóng trên mặt chất lỏng là $2\\text{ m/s}$. Xét tính đúng/sai trong các nhận định sau:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Bước sóng của sóng có giá trị $10\\text{ cm}$."
+            },
+            {
+              "id": "b",
+              "text": "Phần tử nước tại điểm $N$ cách hai nguồn $A, B$ lần lượt là $35\\text{ cm}$ và $15\\text{ cm}$ dao động với biên độ cực tiểu."
+            },
+            {
+              "id": "c",
+              "text": "Các phần tử nước nằm trên đường trung trực của đoạn thẳng $AB$ dao động với biên độ cực đại và bằng $6\\text{ cm}$."
+            },
+            {
+              "id": "d",
+              "text": "Khoảng cách giữa $4$ cực tiểu liên tiếp nằm trên đoạn thẳng nối hai nguồn là $20\\text{ cm}$."
+            }
+          ]
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "level": "Vận dụng",
+          "topic": "Tốc độ trung bình trong dao động điều hòa",
+          "question": "Một vật (được coi là chất điểm) dao động điều hòa trên một quỹ đạo thẳng có chiều dài $16\\text{ cm}$. Biết trong $10\\text{ s}$ vật thực hiện được $5$ dao động. Tốc độ trung bình của vật trong $1$ chu kì bằng bao nhiêu $\\text{m/s}$?"
+        },
+        {
+          "id": 2,
+          "level": "Vận dụng",
+          "topic": "Sóng dừng hai đầu cố định",
+          "question": "Trên một sợi dây dài $1{,}2\\text{ m}$ có một hệ sóng dừng kể cả hai đầu dây thì trên dây có tất cả $4$ nút sóng. Biết tốc độ truyền sóng trên dây là $80\\text{ m/s}$. Tần số dao động của dây bằng bao nhiêu héc ($\\text{Hz}$)?"
+        },
+        {
+          "id": 3,
+          "level": "Vận dụng",
+          "topic": "Ứng dụng sóng điện từ – Radar",
+          "question": "Một anten radar phát ra những sóng điện từ đến vật đang chuyển động về phía radar. Thời gian từ lúc anten phát sóng đến lúc nhận sóng phản xạ từ vật trở lại là $80\\,\\mu\\text{s}$. Sau hai giây, đo lần thứ hai, thời gian từ lúc phát đến lúc nhận lần này là $76\\,\\mu\\text{s}$. Coi tốc độ của sóng điện từ trong không khí bằng $3\\cdot 10^8\\text{ m/s}$. Tốc độ trung bình của vật bằng bao nhiêu $\\text{m/s}$?"
+        },
+        {
+          "id": 4,
+          "level": "Vận dụng",
+          "topic": "Giao thoa sóng mặt nước",
+          "question": "Thí nghiệm giao thoa sóng trên mặt nước, hai nguồn sóng có cùng phương trình dao động $u = 4\\cos(40\\pi t)\\text{ (cm)}$. Xét về một phía so với đường trung trực của đoạn nối hai nguồn ta thấy cực đại thứ $k$ có hiệu đường truyền sóng là $10\\text{ cm}$ và cực đại thứ $(k + 3)$ có hiệu đường truyền sóng là $25\\text{ cm}$. Tốc độ truyền sóng trên mặt nước bằng bao nhiêu $\\text{m/s}$?"
+        }
+      ]
+    },
+    "homework": {
+      "essay": [],
+      "exam": null
+    },
+    "_overrides": {
+      "lesson_meta:0": "2026-12-11 09:19:51"
+    }
+  },
+  "media": null,
+  "pass_score": 7.5
+}

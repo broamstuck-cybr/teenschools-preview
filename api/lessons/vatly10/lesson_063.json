@@ -1,0 +1,359 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 63,
+    "number": 14,
+    "number_label": "Đề số 14",
+    "lesson_type": "mock_exam",
+    "chapter_index": 0,
+    "category": "ÔN TẬP HỌC KỲ 1",
+    "title": "Đề ôn tập Cuối kỳ 1 - Vật lý 10 - Đề số 14",
+    "subtitle": "28 câu chuẩn Bộ GD&ĐT (40% Biết • 30% Hiểu • 30% Vận dụng) — 50 phút",
+    "theory_sections": [],
+    "method_types": [],
+    "sample_exercises": [],
+    "practice_exercises": [],
+    "homework": {
+      "essay_exercises": [],
+      "exam": null
+    },
+    "exam": {
+      "title": "Đề ôn tập Cuối kỳ 1 - Vật lý 10 - Đề số 14",
+      "time_limit_minutes": 50,
+      "mcq_points_per_question": 0.25,
+      "short_points_per_question": 0.25,
+      "mcq_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "question": "Trong cơ học cổ điển, các quy luật chuyển động được hệ thống hóa hoàn chỉnh bởi nhà khoa học nào?",
+          "options": [
+            "James Clerk Maxwell.",
+            "Isaac Newton.",
+            "Albert Einstein.",
+            "Niels Bohr."
+          ]
+        },
+        {
+          "id": 102,
+          "question": "Trong một phép đo chiều dài, sai số ngẫu nhiên trung bình là $0{,}7\\text{ mm}$ và sai số dụng cụ là $1\\text{ mm}$. Sai số tuyệt đối của phép đo bằng",
+          "options": [
+            "$0{,}3\\text{ mm}$.",
+            "$1{,}7\\text{ mm}$.",
+            "$1\\text{ mm}$.",
+            "$0{,}7\\text{ mm}$."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 3,
+          "level": "Nhận biết",
+          "question": "Sai số tỉ đối $\\delta A$ của phép đo được định nghĩa bằng công thức nào?",
+          "options": [
+            "$\\delta A = \\frac{\\bar{A}}{\\Delta A} \\times 100\\%$.",
+            "$\\delta A = (\\bar{A} + \\Delta A) \\times 100\\%$.",
+            "$\\delta A = (\\bar{A} - \\Delta A) \\times 100\\%$.",
+            "$\\delta A = \\frac{\\Delta A}{\\bar{A}} \\times 100\\%$."
+          ]
+        },
+        {
+          "id": 104,
+          "question": "Đo quãng đường và thời gian của một xe được $s = 200 \\pm 3\\text{ cm}$ và $t = 5 \\pm 0{,}1\\text{ s}$. Sai số tỉ đối của tốc độ $v = \\dfrac{s}{t}$ bằng",
+          "options": [
+            "$1{,}55\\%$.",
+            "$2{,}5\\%$.",
+            "$3{,}5\\%$.",
+            "$1{,}7\\%$."
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 5,
+          "level": "Hiểu",
+          "question": "Một người bơi ngang sông từ bờ Nam sang bờ Bắc rộng $40\\text{ m}$. Nước chảy làm người đó dạt xuôi về phía Đông $30\\text{ m}$. Độ lớn độ dịch chuyển của người đó là",
+          "options": [
+            "$40\\text{ m}$.",
+            "$50\\text{ m}$.",
+            "$70\\text{ m}$.",
+            "$10\\text{ m}$."
+          ]
+        },
+        {
+          "id": 6,
+          "level": "Nhận biết",
+          "question": "Một canô đi xuôi dòng nước từ A đến B cách nhau $40\\text{ km}$ hết $2\\text{ h}$. Biết vận tốc dòng nước là $3\\text{ km/h}$. Vận tốc của canô đối với nước là:",
+          "options": [
+            "$20\\text{ km/h}$.",
+            "$14\\text{ km/h}$.",
+            "$17\\text{ km/h}$.",
+            "$23\\text{ km/h}$."
+          ]
+        },
+        {
+          "id": 7,
+          "level": "Nhận biết",
+          "question": "Tốc độ trung bình trên đoạn đường dốc lên là $30\\text{ km/h}$, khi xuống dốc quay về là $60\\text{ km/h}$. Tốc độ trung bình trên toàn bộ chuyến đi cả lên và xuống dốc là:",
+          "options": [
+            "$45\\text{ km/h}$.",
+            "$50\\text{ km/h}$.",
+            "$36\\text{ km/h}$.",
+            "$40\\text{ km/h}$."
+          ]
+        },
+        {
+          "id": 8,
+          "level": "Vận dụng",
+          "question": "Vận tốc âm ($v < 0$) trong chuyển động thẳng có ý nghĩa vật lí là:",
+          "options": [
+            "Vật chuyển động theo chiều ngược với chiều dương đã chọn của trục tọa độ.",
+            "Vật chuyển động chậm dần và sắp dừng lại.",
+            "Vật đang đứng yên hoàn toàn.",
+            "Độ lớn vận tốc nhỏ hơn không."
+          ]
+        },
+        {
+          "id": 109,
+          "question": "Một vật rơi tự do trong tổng thời gian $2{,}5\\text{ s}$, lấy $g = 10\\text{ m/s}^2$. Quãng đường vật rơi trong giây cuối cùng bằng",
+          "options": [
+            "$25\\text{ m}$.",
+            "$31{,}25\\text{ m}$.",
+            "$20\\text{ m}$.",
+            "$5\\text{ m}$."
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 10,
+          "level": "Nhận biết",
+          "question": "Một vật chuyển động có đồ thị vận tốc – thời gian như hình vẽ. Quãng đường đi được trong giai đoạn chuyển động thẳng chậm dần đều là",
+          "options": [
+            "37,5m",
+            "100m",
+            "62,5m",
+            "75m"
+          ],
+          "image": "assets/vatly10/svg/l9_vt_hw1.svg?v=1798279507"
+        },
+        {
+          "id": 111,
+          "question": "Một viên đá rơi tự do từ độ cao $28{,}8\\text{ m}$, lấy $g = 10\\text{ m/s}^2$. Tốc độ của viên đá ngay trước khi chạm đất bằng",
+          "options": [
+            "$576\\text{ m/s}$.",
+            "$288\\text{ m/s}$.",
+            "$24\\text{ m/s}$.",
+            "$16{,}97\\text{ m/s}$."
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "level": "Hiểu",
+          "question": "Một vật rơi tự do từ độ cao $80\\text{ m}$ xuống đất tại nơi có $g = 10\\text{ m/s}^2$. Tốc độ của vật ngay trước khi chạm đất là",
+          "options": [
+            "$40\\text{ m/s}$.",
+            "$80\\text{ m/s}$.",
+            "$16\\text{ m/s}$.",
+            "$20\\text{ m/s}$."
+          ],
+          "id": 12
+        },
+        {
+          "level": "Hiểu",
+          "question": "Một vật có khối lượng $M$ được ném ngang với vận tốc ban đầu $v_0$ ở độ cao $h$, bỏ qua lực cản không khí. Thời gian rơi của vật tới mặt đất",
+          "options": [
+            "chỉ phụ thuộc vào khối lượng $M$.",
+            "chỉ phụ thuộc vào độ cao $h$ (tại nơi có $g$ xác định).",
+            "phụ thuộc vào cả $v_0$ và $h$.",
+            "phụ thuộc vào cả $M$, $v_0$ và $h$."
+          ],
+          "id": 13
+        },
+        {
+          "id": 114,
+          "question": "Vật khối lượng $5\\text{ kg}$ chịu hợp lực có độ lớn $12\\text{ N}$. Gia tốc của vật có độ lớn bằng",
+          "options": [
+            "$0{,}42\\text{ m/s}^2$.",
+            "$7{,}1\\text{ m/s}^2$.",
+            "$60\\text{ m/s}^2$.",
+            "$2{,}4\\text{ m/s}^2$."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "level": "Vận dụng",
+          "question": "Hai lực đồng quy $\\vec{F}_1$ và $\\vec{F}_2$ cùng có độ lớn $10\\text{ N}$, hợp với nhau góc $\\alpha = 60^\\circ$ như hình vẽ. Độ lớn hợp lực của hai lực này bằng",
+          "image": "assets/vatly10/ck1/ck1_svg_force_60deg.svg?v=1798279507",
+          "options": [
+            "$20\\text{ N}$.",
+            "$10\\sqrt{2}\\text{ N}$.",
+            "$10\\text{ N}$.",
+            "$10\\sqrt{3}\\text{ N}$."
+          ],
+          "id": 15
+        },
+        {
+          "id": 116,
+          "question": "Một vật khối lượng $600\\text{ g}$ treo đứng yên ở đầu sợi dây nhẹ, lấy $g = 10\\text{ m/s}^2$. Lực căng dây có độ lớn bằng",
+          "options": [
+            "$6\\text{ N}$.",
+            "$6000\\text{ N}$.",
+            "$60\\text{ N}$.",
+            "$0{,}6\\text{ N}$."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 17,
+          "level": "Nhận biết",
+          "question": "Hai hòn bi A và B va chạm trực diện với nhau. Bi A tác dụng lên bi B một lực có độ lớn 150 N. Theo Định luật 3 Newton, bi B tác dụng ngược lại lên bi A một phản lực có độ lớn:",
+          "options": [
+            "75 N",
+            "150 N",
+            "0 N",
+            "300 N"
+          ]
+        },
+        {
+          "id": 18,
+          "level": "Nhận biết",
+          "question": "Cặp \"lực và phản lực\" trong Định luật 3 Newton có đặc điểm nào sau đây?",
+          "options": [
+            "Là hai lực cân bằng vì có cùng độ lớn và ngược chiều.",
+            "Tác dụng lên cùng một vật nên triệt tiêu nhau.",
+            "Tác dụng lên hai vật khác nhau, cùng giá, ngược chiều và cùng độ lớn.",
+            "Chỉ xuất hiện khi hai vật đứng yên tiếp xúc với nhau."
+          ]
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 101,
+          "level": "Hiểu",
+          "question": "Xét các đại lượng và đơn vị trong hệ SI:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Độ Celsius là đơn vị cơ bản của nhiệt độ trong hệ SI."
+            },
+            {
+              "id": "b",
+              "text": "$1\\text{ nm} = 10^{-9}\\text{ m}$."
+            },
+            {
+              "id": "c",
+              "text": "Đơn vị của lực có thể viết là $\\text{kg·m/s}^2$."
+            },
+            {
+              "id": "d",
+              "text": "Hai vế của một công thức vật lí đúng phải có cùng đơn vị."
+            }
+          ]
+        },
+        {
+          "id": 102,
+          "level": "Hiểu",
+          "question": "Đồ thị độ dịch chuyển – thời gian của một xe gồm ba đoạn thẳng nối các điểm $(0;\\,0)$, $(4\\text{ s};\\,20\\text{ m})$, $(6\\text{ s};\\,20\\text{ m})$ và $(16\\text{ s};\\,0)$:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Trong đoạn đầu xe chuyển động nhanh dần đều."
+            },
+            {
+              "id": "b",
+              "text": "Xe đứng yên trong $2\\text{ s}$ ở đoạn giữa."
+            },
+            {
+              "id": "c",
+              "text": "Ở đoạn cuối xe chuyển động ngược chiều dương với tốc độ $2\\text{ m/s}$."
+            },
+            {
+              "id": "d",
+              "text": "Tổng quãng đường xe đã đi bằng 0."
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "level": "Vận dụng",
+          "question": "Một viên bi được thả rơi tự do từ độ cao $h = 45\\text{ m}$ xuống mặt đất tại nơi có $g = 10\\text{ m/s}^2$. Xét tính đúng sai của các nhận định sau:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Thời gian để viên bi rơi tới mặt đất là $3\\text{ s}$."
+            },
+            {
+              "id": "b",
+              "text": "Tốc độ của viên bi ngay trước khi chạm đất là $30\\text{ m/s}$."
+            },
+            {
+              "id": "c",
+              "text": "Quãng đường viên bi rơi được trong $2\\text{ s}$ đầu tiên là $20\\text{ m}$."
+            },
+            {
+              "id": "d",
+              "text": "Quãng đường viên bi rơi được trong giây cuối cùng trước khi chạm đất là $15\\text{ m}$."
+            }
+          ]
+        },
+        {
+          "id": 104,
+          "level": "Vận dụng",
+          "question": "Một vật khối lượng $5\\text{ kg}$ đang đứng yên thì chịu tác dụng của hợp lực không đổi $20\\text{ N}$ trong $3\\text{ s}$:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Gia tốc của vật là $4\\text{ m/s}^2$."
+            },
+            {
+              "id": "b",
+              "text": "Vận tốc của vật sau thời gian đó là $12\\text{ m/s}$."
+            },
+            {
+              "id": "c",
+              "text": "Quãng đường vật đi được là $36\\text{ m}$."
+            },
+            {
+              "id": "d",
+              "text": "Sau khi hợp lực thôi tác dụng, vật chuyển động thẳng đều."
+            }
+          ]
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "question": "Đo vận tốc một ô tô được $v = 20\\text{ m/s}$ với sai số tuyệt đối $\\Delta v = 0,5\\text{ m/s}$. Sai số tỉ đối của phép đo bằng bao nhiêu phần trăm (%)? (Nhập số thập phân)",
+          "unit": "%",
+          "level": "Nhận biết"
+        },
+        {
+          "level": "Vận dụng",
+          "question": "Trong thí nghiệm đo tốc độ trung bình của một vật chuyển động, kết quả đo quãng đường và thời gian là $s = 1,045 \\pm 0,003\\text{ m}$ và $t = 1,250 \\pm 0,040\\text{ s}$. Sai số tỉ đối của phép đo tốc độ trung bình là bao nhiêu phần trăm (làm tròn đến 2 chữ số thập phân)?",
+          "id": 2
+        },
+        {
+          "level": "Nhận biết",
+          "question": "Dựa vào đồ thị độ dịch chuyển – thời gian ($d - t$) của một người đi bộ như hình vẽ, hãy cho biết tốc độ của người đó trong $4\\text{ s}$ đầu tiên là bao nhiêu $\\text{m/s}$?",
+          "image": "assets/vatly10/ck1/ck1_svg_sa_dt_5.svg?v=1798279507",
+          "id": 3
+        },
+        {
+          "level": "Hiểu",
+          "question": "Một vật có khối lượng $200\\text{ g}$ đang chuyển động thẳng đều thì chịu tác dụng một lực cùng hướng chuyển động có độ lớn $F = 0,1\\text{ N}$ (bỏ qua lực cản). Độ lớn gia tốc mà vật thu được là bao nhiêu $\\text{m/s}^2$?",
+          "id": 4
+        },
+        {
+          "level": "Vận dụng",
+          "question": "Một ô tô khởi hành thẳng nhanh dần đều với gia tốc $1,2\\text{ m/s}^2$. Sau $10\\text{ s}$ chuyển động, quãng đường ô tô đi được là bao nhiêu mét?",
+          "id": 5
+        },
+        {
+          "id": 106,
+          "question": "Một vật có thể tích $4\\text{ dm}^3$ chìm hoàn toàn trong nước, khối lượng riêng của nước là $1000\\text{ kg/m}^3$, lấy $g = 10\\text{ m/s}^2$. Lực đẩy Archimedes tác dụng lên vật có độ lớn bằng bao nhiêu $\\text{N}$?",
+          "level": "Hiểu"
+        }
+      ]
+    }
+  },
+  "media": null,
+  "pass_score": 7.5
+}

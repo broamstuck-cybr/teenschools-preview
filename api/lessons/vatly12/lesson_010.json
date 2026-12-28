@@ -1,0 +1,882 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 10,
+    "number": 10,
+    "number_label": "Bài 10",
+    "lesson_type": "lesson",
+    "chapter_index": 2,
+    "slug": "bai-10-vatly12",
+    "category": "CHƯƠNG II: KHÍ LÍ TƯỞNG",
+    "title": "Định luật Charles",
+    "subtitle": "Quá trình đẳng áp, phát biểu – công thức Định luật Charles và đồ thị (V–T) (SGK KNTT — Bài 10)",
+    "theory_sections": [
+      {
+        "heading": "1. Quá trình đẳng áp và Định luật Charles",
+        "content": "<div class=\"p-4 rounded-xl bg-slate-950/75 border border-slate-800 space-y-2.5\">\n<p><strong class=\"text-sky-300\">Quá trình đẳng áp</strong> là quá trình biến đổi trạng thái của một lượng khí xác định khi <strong>áp suất không đổi</strong> ($p = \\text{const}$).</p>\n<p><strong>Định luật Charles:</strong> Trong quá trình đẳng áp của một lượng khí nhất định, thể tích tỉ lệ thuận với nhiệt độ tuyệt đối:</p><div class=\"p-3 rounded-lg bg-sky-950/35 border border-sky-700/40 text-center my-2\">$$\\frac{V_1}{T_1} = \\frac{V_2}{T_2} \\quad \\text{hay} \\quad \\frac{V}{T} = \\text{hằng số} \\quad (T = t^\\circ\\text{C} + 273)$$</div></div>"
+      },
+      {
+        "heading": "2. Đường đẳng áp trong hệ tọa độ",
+        "content": "<div class=\"p-4 rounded-xl bg-slate-950/75 border border-slate-800 space-y-2.5\">\n<ul class=\"list-disc pl-5 space-y-1\">\n<li>Trong hệ $(V - T)$ với $T$ tính theo Kelvin: đường đẳng áp là <strong>đường thẳng kéo dài đi qua gốc tọa độ $O$</strong>.</li>\n<li>Nếu đường đẳng áp nằm dốc hơn (góc nghiêng lớn hơn đối với trục $OT$) thì áp suất $p$ của quá trình đó <strong>nhỏ hơn</strong> (vì $V/T \\propto 1/p$).</li>\n</ul></div>"
+      }
+    ],
+    "method_types": [
+      {
+        "id": 1,
+        "type_number": 1,
+        "type_title": "Dạng 1: Tính thể tích, chiều dịch chuyển pit-tông trong quá trình đẳng áp",
+        "method_html": "<ul class='list-disc pl-5 space-y-1'><li>Khi pit-tông di chuyển tự do không ma sát, áp suất khí bên trong luôn bằng áp suất khí quyển cộng áp suất pit-tông (không đổi) $\\Rightarrow$ đẳng áp.</li><li>Đổi nhiệt độ sang Kelvin rồi tính $V_2 = V_1 \\frac{T_2}{T_1}$.</li></ul>",
+        "example": {
+          "title": "Ví dụ 1",
+          "badge": "Hiểu",
+          "question": "Một xilanh chứa khí lí tưởng ở $27^\\circ\\text{C}$ có thể tích $4{,}5\\text{ lít}$, đậy bởi pit-tông nhẹ chuyển động tự do không ma sát. Hơ nóng đẳng áp khối khí lên đến $127^\\circ\\text{C}$, thể tích khí tăng thêm bao nhiêu lít?",
+          "solution": "<p>$T_1 = 27 + 273 = 300\\text{ K}$; $T_2 = 127 + 273 = 400\\text{ K}$.<br>$V_2 = V_1 \\frac{T_2}{T_1} = 4{,}5 \\cdot \\frac{400}{300} = 6\\text{ lít}$. Vậy thể tích tăng thêm $6 - 4{,}5 = 1{,}5\\text{ lít}$.</p>"
+        }
+      },
+      {
+        "id": 2,
+        "type_number": 2,
+        "type_title": "Dạng 2: Bài toán áp kế khí / cột thủy ngân di chuyển khi hơ nóng ống nằm ngang",
+        "method_html": "<ul class='list-disc pl-5 space-y-1'><li>Nếu ống đặt nằm ngang hở một đầu, áp suất khí luôn bằng $p_0$ nên khi tăng nhiệt độ chiều dài cột khí tỉ lệ thuận $T$: $\\frac{l_1}{T_1} = \\frac{l_2}{T_2}$.</li></ul>",
+        "example": {
+          "title": "Ví dụ 2",
+          "badge": "Vận dụng",
+          "question": "Trong một ống thủy tinh đặt nằm ngang, một giọt thủy ngân ngắn nhốt một cột khí ở $17^\\circ\\text{C}$ cách đầu kín $29\\text{ cm}$. Khi nhiệt độ tăng lên tới $47^\\circ\\text{C}$, giọt thủy ngân dịch chuyển một đoạn bao nhiêu cm?",
+          "solution": "<p>$T_1 = 290\\text{ K}$; $T_2 = 320\\text{ K}$.<br>$l_2 = l_1 \\frac{T_2}{T_1} = 29 \\cdot \\frac{320}{290} = 32\\text{ cm}$. Độ dịch chuyển: $\\Delta l = 32 - 29 = 3\\text{ cm}$.</p>"
+        }
+      }
+    ],
+    "sample_exercises": [
+      {
+        "title": "Ví dụ 1",
+        "badge": "Hiểu",
+        "question": "Một xilanh chứa khí lí tưởng ở $27^\\circ\\text{C}$ có thể tích $4{,}5\\text{ lít}$, đậy bởi pit-tông nhẹ chuyển động tự do không ma sát. Hơ nóng đẳng áp khối khí lên đến $127^\\circ\\text{C}$, thể tích khí tăng thêm bao nhiêu lít?",
+        "solution": "<p>$T_1 = 27 + 273 = 300\\text{ K}$; $T_2 = 127 + 273 = 400\\text{ K}$.<br>$V_2 = V_1 \\frac{T_2}{T_1} = 4{,}5 \\cdot \\frac{400}{300} = 6\\text{ lít}$. Vậy thể tích tăng thêm $6 - 4{,}5 = 1{,}5\\text{ lít}$.</p>"
+      },
+      {
+        "title": "Ví dụ 2",
+        "badge": "Vận dụng",
+        "question": "Trong một ống thủy tinh đặt nằm ngang, một giọt thủy ngân ngắn nhốt một cột khí ở $17^\\circ\\text{C}$ cách đầu kín $29\\text{ cm}$. Khi nhiệt độ tăng lên tới $47^\\circ\\text{C}$, giọt thủy ngân dịch chuyển một đoạn bao nhiêu cm?",
+        "solution": "<p>$T_1 = 290\\text{ K}$; $T_2 = 320\\text{ K}$.<br>$l_2 = l_1 \\frac{T_2}{T_1} = 29 \\cdot \\frac{320}{290} = 32\\text{ cm}$. Độ dịch chuyển: $\\Delta l = 32 - 29 = 3\\text{ cm}$.</p>"
+      }
+    ],
+    "practice_exercises": [
+      {
+        "id": 1,
+        "type_number": 1,
+        "level": "Nhận biết",
+        "title": "Bài 1: Nung nóng đẳng áp",
+        "description": "Một khối khí có thể tích $10\\text{ lít}$ ở $27^\\circ\\text{C}$. Cần đun nóng đẳng áp tới nhiệt độ bao nhiêu $^\\circ\\text{C}$ để thể tích khí đạt $15\\text{ lít}$?",
+        "hint": "T2 = T1 . (V2 / V1), sau đó trừ 273."
+      },
+      {
+        "id": 2,
+        "type_number": 2,
+        "level": "Hiểu",
+        "title": "Bài 2: Quả khinh khí cầu hở đáy",
+        "description": "Không khí trong một khinh khí cầu hở đáy ở nhiệt độ $27^\\circ\\text{C}$ được đốt nóng đẳng áp lên $177^\\circ\\text{C}$. Khi đó khối lượng riêng của không khí trong khí cầu thay đổi bao nhiêu lần?",
+        "hint": "Với khí áp suất p không đổi: ρ = m/V tỉ lệ nghịch với T."
+      }
+    ],
+    "exam": {
+      "title": "Bài kiểm tra kết thúc Bài 10: Định luật Charles (28 câu — 50 phút)",
+      "time_limit_minutes": 50,
+      "mcq_points_per_question": 0.25,
+      "tf_points_per_question": 1,
+      "short_points_per_question": 0.25,
+      "mcq_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Định luật Charles",
+          "question": "Đơn vị đo nhiệt độ tuyệt đối là gì?",
+          "options": [
+            "Độ C",
+            "Kelvin (K)",
+            "Độ F",
+            "Joule (J)"
+          ],
+          "image": ""
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "topic": "Định luật Charles",
+          "question": "Quá trình biến đổi trạng thái trong đó áp suất được giữ không đổi gọi là quá trình",
+          "options": [
+            "đẳng áp",
+            "đẳng tích.",
+            "đẳng nhiệt",
+            "đoạn nhiệt."
+          ],
+          "image": ""
+        },
+        {
+          "id": 3,
+          "level": "Nhận biết",
+          "topic": "Định luật Charles",
+          "question": "Trong định luật Charles, nhiệt độ được đo bằng đơn vị:",
+          "options": [
+            "Độ C",
+            "Độ F",
+            "Kelvin (K)",
+            "Joule (J)"
+          ],
+          "image": ""
+        },
+        {
+          "id": 4,
+          "level": "Hiểu",
+          "topic": "Định luật Charles",
+          "question": "Nung nóng đẳng áp một lượng khí xác định từ nhiệt độ tuyệt đối $300$ K lên $450$ K. Biết thể tích ban đầu của khí là $6$ lít, thể tích lúc sau của khối khí là:",
+          "options": [
+            "4 lít.",
+            "7 lít.",
+            "9 lít.",
+            "12 lít."
+          ],
+          "image": ""
+        },
+        {
+          "id": 5,
+          "level": "Hiểu",
+          "topic": "Định luật Charles",
+          "question": "Nung nóng đẳng áp một lượng khí xác định từ nhiệt độ tuyệt đối $300$ K lên $450$ K. Biết thể tích ban đầu của khí là $8$ lít, thể tích lúc sau của khối khí là:",
+          "options": [
+            "16 lít.",
+            "5,3 lít.",
+            "9 lít.",
+            "12 lít."
+          ],
+          "image": ""
+        },
+        {
+          "id": 6,
+          "level": "Nhận biết",
+          "topic": "Bài tập khí lí tưởng",
+          "question": "Phát biểu nào sau đây đúng khi nói về nội dung định luật Charles?",
+          "options": [
+            "Khi áp suất của một khối lượng khí thay đổi thì thể tích của khí tỉ lệ nghịch với nhiệt độ tuyệt đối của nó.",
+            "Khi áp suất của một khối lượng khí thay đổi thì thể tích của khí tỉ lệ thuận với nhiệt độ tuyệt đối của nó.",
+            "Khi áp suất của một khối lượng khí xác định giữ không đổi thì thể tích của khí tỉ lệ nghịch với nhiệt độ tuyệt đối của nó.",
+            "Khi áp suất của một khối lượng khí xác định giữ không đổi thì thể tích của khí tỉ lệ thuận với nhiệt độ tuyệt đối của nó."
+          ],
+          "image": ""
+        },
+        {
+          "id": 7,
+          "level": "Nhận biết",
+          "topic": "Mô hình động học chất khí",
+          "question": "Khi nói về các tính chất của chất khí, phát biểu đúng là",
+          "options": [
+            "bành trướng là chiếm một phần thể tích của bình chứa.",
+            "khi áp suất tác dụng lên một lượng khí tăng thì thể tích của khí tăng đáng kể.",
+            "chất khí có khối lượng riêng lớn so với chất rắn và chất lỏng.",
+            "chất khí có tính dễ nén."
+          ],
+          "image": ""
+        },
+        {
+          "id": 8,
+          "level": "Hiểu",
+          "topic": "Định luật Charles",
+          "question": "Thể tích của một khối lượng khí xác định tăng thêm 10% khi nhiệt độ của nó được tăng tới 47 $^{o}$C mà áp suất không đổi. Nhiệt độ ban đầu của lượng khí đó bằng",
+          "options": [
+            "51,7 $^{o}$C.",
+            "17,9 $^{o}$C.",
+            "9,4 $^{o}$C.",
+            "27 $^{o}$C."
+          ],
+          "image": ""
+        },
+        {
+          "id": 9,
+          "level": "Hiểu",
+          "topic": "Định luật Charles",
+          "question": "Nếu thể tích của một lượng khí lý tưởng ở 0°C là 10 lít, thể tích của nó sẽ là bao nhiêu khi nhiệt độ tăng lên 273°C ở áp suất không đổi?",
+          "options": [
+            "10 lít",
+            "20 lít",
+            "30 lít",
+            "40 lít"
+          ],
+          "image": ""
+        },
+        {
+          "id": 10,
+          "level": "Hiểu",
+          "topic": "Định luật Charles",
+          "question": "Trong quá trình nung nóng đẳng áp một khối lượng khí xác định, khoảng cách giữa các phân tử khí",
+          "options": [
+            "tăng lên.",
+            "giảm đi.",
+            "không đổi.",
+            "giảm đến cực tiểu rồi tăng lên."
+          ],
+          "image": ""
+        },
+        {
+          "id": 11,
+          "level": "Hiểu",
+          "topic": "Định luật Charles",
+          "question": "Định luật Charles liên quan đến mối quan hệ giữa:",
+          "options": [
+            "Áp suất và thể tích",
+            "Thể tích và nhiệt độ",
+            "Áp suất và nhiệt độ",
+            "Khối lượng và thể tích"
+          ],
+          "image": ""
+        },
+        {
+          "id": 12,
+          "level": "Hiểu",
+          "topic": "Định luật Charles",
+          "question": "Định luật Charles nói về mối liên hệ giữa hai thông số trạng thái nào dưới đây?",
+          "options": [
+            "Thể tích V và nhiệt độ tuyệt đối T$^{}$(K).",
+            "Áp suất p và nhiệt độ t$^{0}$C.",
+            "Áp suất p và thể tích V.",
+            "Áp suất p và nhiệt độ tuyệt đối T(K)."
+          ],
+          "image": ""
+        },
+        {
+          "id": 13,
+          "level": "Hiểu",
+          "topic": "Định luật Charles",
+          "question": "Một lượng khí được làm nóng từ 300 K đến 600 K. Nếu ban đầu thể tích của nó là 1 lít, thể tích cuối cùng sẽ là: (ở áp suất không đổi).",
+          "options": [
+            "0.5 lít",
+            "1 lít",
+            "2 lít",
+            "3 lít"
+          ],
+          "image": ""
+        },
+        {
+          "id": 14,
+          "level": "Vận dụng",
+          "topic": "Định luật Charles",
+          "question": "Một lượng khí lí tưởng ở trạng thái (1) có áp suất $p_{1}$ , thể tích $V_{1}$ , nhiệt độ tuyệt đối $T_{1}$ thực hiện một quá trình biến đổi trạng thái đến trạng thái (2) có áp suất $p_{2}$ , thể tích $V_{2}$ , nhiệt độ tuyệt đối $T_{2}$ . Phương trình nào mô tả đúng định luật Charles?",
+          "options": [
+            "$p_{1} V_{1}=p_{2} V_{2}$",
+            "$\\frac{V_{1}}{T_{1}}=\\frac{V_{2}}{T_{2}}$",
+            "$\\frac{p_{1}}{T_{1}}=\\frac{p_{2}}{T_{2}}$",
+            "$\\frac{p_{1} V_{1}}{T_{1}}=\\frac{p_{2} V_{2}}{T_{2}}$"
+          ],
+          "image": ""
+        },
+        {
+          "id": 15,
+          "level": "Vận dụng",
+          "topic": "Định luật Charles",
+          "question": "Đồ thị nào sau đây không phù hợp với quá trình đẳng áp?",
+          "options": [
+            "Hình 3",
+            "Hình 1",
+            "Hình 2",
+            "Hình 4"
+          ],
+          "image": "assets/vatly12/v12c2_aea1ff_ca501a6a73.png"
+        },
+        {
+          "id": 16,
+          "level": "Vận dụng",
+          "topic": "Định luật Charles",
+          "question": "Một ống thủy tinh có chiều cao 30 cm, một đầu kín và một đầu ngăn bởi giọt thủy ngân. Nếu nhiệt độ trong ống thủy tinh tăng từ 27°C lên 47°C, chiều cao của cột không khí bên trong ống sau khi tăng nhiệt độ tăng lên bao nhiêu phần trăm?",
+          "options": [
+            "25,9%.",
+            "74,1%.",
+            "83,23%.",
+            "6,67%."
+          ],
+          "image": ""
+        },
+        {
+          "id": 17,
+          "level": "Vận dụng",
+          "topic": "Định luật Charles",
+          "question": "Một xilanh chứa 0,16 dm$^{3}$ khí nitrogen ở nhiệt độ phòng 25 $^{o}$C và áp suất 1,2 atm. Hơ nóng xilanh từ từ sao cho áp suất khí trong xilanh không đổi đến khi thể tích khí trong xilanh là 0,2 dm$^{3}$ thì nhiệt độ của khí trong xilanh đó bằng",
+          "options": [
+            "99,5 $^{o}$C.",
+            "37,5 $^{o}$C.",
+            "27 $^{o}$C.",
+            "31,25 $^{o}$C."
+          ],
+          "image": ""
+        },
+        {
+          "id": 18,
+          "level": "Vận dụng",
+          "topic": "Định luật Charles",
+          "question": "Một áp kế gồm một bình cầu thủy tinh có thể tích 270 cm$^{3}$ gắn với ống nhỏ AB nằm ngang có tiết diện 0,1 cm$^{2}$, trong ống có một giọt thủy ngân như hình bên. Khi nhiệt độ trong bình là 0 $^{o}$C thì giọt thủy ngân cách A 30 cm. Khi nhiệt độ trong bình là 10 $^{o}$C thì giọt thủy ngân di chuyển đi một đoạn bao nhiêu? Coi dung tích của bình không đổi.",
+          "options": [
+            "130 cm.",
+            "100 cm.",
+            "60 cm.",
+            "160 cm."
+          ],
+          "image": "assets/vatly12/v12c2_aea1ff_b3a833a4f5.png"
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "level": "Hiểu",
+          "topic": "Định luật Charles",
+          "question": "Một khối khí lí tưởng xác định thực hiện quá trình biến đổi đẳng áp từ thể tích $V_1 = 4\\text{ lít}$ ở nhiệt độ $27^\\circ\\text{C}$ lên thể tích $V_2 = 6\\text{ lít}$:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Trong quá trình đẳng áp của một lượng khí xác định, thể tích tỉ lệ thuận với nhiệt độ tuyệt đối $T$."
+            },
+            {
+              "id": "b",
+              "text": "Nhiệt độ tuyệt đối ban đầu của khối khí là $T_1 = 300\\text{ K}$."
+            },
+            {
+              "id": "c",
+              "text": "Nhiệt độ của khối khí ở trạng thái cuối là $40{,}5^\\circ\\text{C}$."
+            },
+            {
+              "id": "d",
+              "text": "Trong hệ tọa độ $(V, T)$, đường đẳng áp là đường thẳng kéo dài đi qua gốc tọa độ."
+            }
+          ],
+          "image": ""
+        },
+        {
+          "id": 2,
+          "level": "Hiểu",
+          "topic": "Định luật Charles",
+          "question": "Làm lạnh đẳng áp một lượng khí xác định đựng trong xi lanh có pit-tông nhẹ di chuyển tự do từ nhiệt độ $127^\\circ\\text{C}$ xuống còn $27^\\circ\\text{C}$, biết thể tích ban đầu của khí là $8\\text{ lít}$:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Áp suất của khối khí không đổi trong suốt quá trình làm lạnh."
+            },
+            {
+              "id": "b",
+              "text": "Thể tích của khối khí ở $27^\\circ\\text{C}$ giảm xuống còn $6\\text{ lít}$."
+            },
+            {
+              "id": "c",
+              "text": "Khi nhiệt độ giảm, thể tích khí tăng lên do lực đẩy giữa các phân tử tăng."
+            },
+            {
+              "id": "d",
+              "text": "Mật độ phân tử khí trong xi lanh ở $27^\\circ\\text{C}$ lớn hơn so với ở $127^\\circ\\text{C}$."
+            }
+          ],
+          "image": ""
+        },
+        {
+          "id": 3,
+          "level": "Hiểu",
+          "topic": "Định luật Charles",
+          "question": "Một khí lý tưởng đang thực hiện một quá trình đẳng áp (áp suất không đổi) từ trạng thái ban đầu $V_{1}$ ​ và $T_{1}$ ​ đến trạng thái cuối cùng $V_{2}$ ​ và $T_{2}$ ​. Hãy xem xét các nhận định sau:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Thể tích của khí tăng khi nhiệt độ tăng."
+            },
+            {
+              "id": "b",
+              "text": "Công thực hiện bởi khí trong quá trình này có độ lớn tỉ lệ nghịch với thể tích cuối $V_{2}$ ​."
+            },
+            {
+              "id": "c",
+              "text": "Nội năng của khí tăng khi nhiệt độ tăng."
+            },
+            {
+              "id": "d",
+              "text": "Nhiệt độ của khí tăng 2 lần khi thể tích tăng 2 lần trong quá trình đẳng áp."
+            }
+          ],
+          "image": ""
+        },
+        {
+          "id": 4,
+          "level": "Vận dụng",
+          "topic": "Định luật Charles",
+          "question": "Một khối khí có áp suất $p_{1}=3.10^{3} Pa$ , thể tích $V_{1}=0,005 m^{3}$ , nhiệt độ $t_{1}=27^{\\circ}C$ được nung nóng đẳng áp đến nhiệt độ $t_{2}=177^{\\circ}C$ .",
+          "items": [
+            {
+              "id": "a",
+              "text": "Áp suất của khí ở trạng thái (2) lớn hơn áp suất của khí ở trạng thái (1)."
+            },
+            {
+              "id": "b",
+              "text": "Thể tích của khí ở trạng thái (2) bằng $7,5\\cdot 10^{-3} m^{3}$ ."
+            },
+            {
+              "id": "c",
+              "text": "Công mà khối khí thực hiện được có độ lớn bằng $7,5 J$ ."
+            },
+            {
+              "id": "d",
+              "text": "Nếu nhiệt lượng mà khí nhận được là 20 J thì độ biến thiên nội năng của khí là $27,5 J$"
+            }
+          ],
+          "image": ""
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Định luật Charles",
+          "question": "Một bình khí lý tưởng chứa 2 mol khí ở nhiệt độ 27°C và áp suất 2 atm. Sau khi nung nóng đẳng áp, thể tích của khí tăng lên 2.5 lần. Nhiệt độ sau cùng là bao nhiêu độ C.",
+          "image": ""
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "topic": "Định luật Charles",
+          "question": "Một lượng khí xác định ở điều kiện chuẩn (0°C, 1 atm) có thể tích là 10,0 lít. Tính thể tích theo lít của khí khi nhiệt độ tăng lên 50°C và áp suất không đổi.",
+          "image": ""
+        },
+        {
+          "id": 3,
+          "level": "Hiểu",
+          "topic": "Định luật Charles",
+          "question": "Hỏi khi nhiệt độ trong phòng tăng lên 30°C, khối lượng không khí đã thoát ra ngoài là bao nhiêu kg? Biết khối lượng riêng của không khí là 1.29 kg/m³. Lưu ý: chỉ làm tròn 2 số thập phân ở kết quả cuối cùng.",
+          "image": ""
+        },
+        {
+          "id": 4,
+          "level": "Hiểu",
+          "topic": "Định luật Charles",
+          "question": "Một khối khí xác định biến đổi từ trạng thái (1) có thể tích 5 lít sang trạng thái (2) có thể tích 10 lít. Biết nhiệt độ ở trạng thái (1) là $27^{0}C$ . Khi ở trạng thái (2) nhiệt độ tăng thêm bao nhiều độ C.",
+          "image": ""
+        },
+        {
+          "id": 5,
+          "level": "Vận dụng",
+          "topic": "Định luật Charles",
+          "question": "Một xilanh thẳng đứng, tiết diện S, chứa không khí ở nhiệt độ 7 $^{o}$C. Pittông đặt cách đáy xilanh một đoạn h = 40 cm. Khi không khí trong xilanh được nung nóng đến bao nhiêu $^{o}$C thì pittông được nâng lên một khoảng là 45 cm",
+          "image": ""
+        },
+        {
+          "id": 6,
+          "level": "Vận dụng",
+          "topic": "Định luật Charles",
+          "question": "Một bình chứa không khí ban đầu ở nhiệt độ 25°C, áp suất 1 atm và thể tích $V_{1}$ lít. Khi nhiệt độ tăng lên 50°C, thì thể tích của chất khi tăng lên thêm 1,1 lít. Nếu áp suất không đổi thì thể tích của không khí trong bình lúc đó gần đúng là bao nhiêu (kết quả làm tròn 1 số thập phân)?",
+          "image": ""
+        }
+      ]
+    },
+    "homework": {
+      "essay": [
+        {
+          "title": "Bài tập về nhà 1",
+          "description": "Giảm nhiệt độ đẳng áp của một lượng khí từ $127^\\circ\\text{C}$ xuống $27^\\circ\\text{C}$ làm thể tích giảm đi $2{,}5\\text{ lít}$. Tính thể tích ban đầu của khối khí.",
+          "hint": "(V1 - 2,5)/V1 = T2/T1 = 300/400."
+        },
+        {
+          "title": "Bài tập về nhà 2",
+          "description": "Tại sao không được viết định luật Charles dưới dạng $\\frac{V_1}{t_1} = \\frac{V_2}{t_2}$ với nhiệt độ $t(^\\circ\\text{C})$?",
+          "hint": "Xét điểm t = 0°C."
+        }
+      ],
+      "exam": {
+        "title": "BTVN Trắc nghiệm mở rộng — Bài 10: Định luật Charles (28 câu — 50 phút)",
+        "time_limit_minutes": 50,
+        "mcq_points_per_question": 0.25,
+        "tf_points_per_question": 1,
+        "short_points_per_question": 0.25,
+        "mcq_questions": [
+          {
+            "id": 1,
+            "level": "Nhận biết",
+            "topic": "Định luật Charles",
+            "question": "Một bình chứa khí lý tưởng có thể tích ban đầu là 2 lít ở nhiệt độ 27°C và áp suất không đổi. Khi thể tích của khí tăng lên đến 3 lít, nhiệt độ của khí sẽ là bao nhiêu?",
+            "options": [
+              "450°C",
+              "177°C",
+              "40,5°C",
+              "313.5°C"
+            ],
+            "image": ""
+          },
+          {
+            "id": 2,
+            "level": "Nhận biết",
+            "topic": "Định luật Charles",
+            "question": "Nhiệt độ của một lượng khí tăng từ 250 K đến 500 K và áp suất không đổi thì thể tích của khí",
+            "options": [
+              "tăng lên gấp đôi.",
+              "giảm đi một nửa.",
+              "không đổi.",
+              "tăng lên gấp bốn."
+            ],
+            "image": ""
+          },
+          {
+            "id": 3,
+            "level": "Nhận biết",
+            "topic": "Định luật Charles",
+            "question": "Một khối khí lý tưởng có thể tích V và khối lượng riêng ρ tại nhiệt độ T và áp suất không đổi. Khi nhiệt độ tăng lên ba lần, thể tích của khối khí sẽ như thế nào và khối lượng riêng sẽ thay đổi ra sao?",
+            "options": [
+              "Thể tích tăng ba lần, khối lượng riêng giảm ba lần",
+              "Thể tích không thay đổi, khối lượng riêng không thay đổi",
+              "Thể tích giảm ba lần, khối lượng riêng tăng ba lần",
+              "Thể tích tăng ba lần, khối lượng riêng tăng ba lần"
+            ],
+            "image": ""
+          },
+          {
+            "id": 4,
+            "level": "Nhận biết",
+            "topic": "Định luật Charles",
+            "question": "Một xilanh chứa 0,5 m³ khí ở nhiệt độ 20°C và áp suất không đổi. Khi nhiệt độ khí tăng lên 80°C, thể tích của khí thay đổi bao nhiêu phần trăm?",
+            "options": [
+              "33,3%",
+              "20,5%",
+              "25%",
+              "75%"
+            ],
+            "image": ""
+          },
+          {
+            "id": 5,
+            "level": "Nhận biết",
+            "topic": "Định luật Charles",
+            "question": "Đồ thị nào sau đây biểu diễn định luật Charles?",
+            "options": [
+              "(1) và (2).",
+              "(1) và (3).",
+              "(3) và (4).",
+              "(2) và (3)."
+            ],
+            "image": "assets/vatly12/v12c0_9e1ad0_1be28fb84e.png"
+          },
+          {
+            "id": 6,
+            "level": "Nhận biết",
+            "topic": "Định luật Charles",
+            "question": "Đối với một khối lượng khí xác định, quá trình nào sau đây là đẳng áp?",
+            "options": [
+              "Nhiệt độ tăng, thể tích tăng tỉ lệ thuận với nhiệt độ.",
+              "Nhiệt độ không đổi, thể tích giảm.",
+              "Nhiệt độ không đổi, thể tích tăng.",
+              "Nhiệt độ tăng, thể tích tăng tỉ lệ nghịch với nhiệt độ."
+            ],
+            "image": ""
+          },
+          {
+            "id": 7,
+            "level": "Nhận biết",
+            "topic": "Định luật Charles",
+            "question": "Đồ thị nào sau đây phù hợp với quá trình đẳng áp?\n<div class=\"overflow-x-auto my-2\"><table class=\"w-full text-xs sm:text-sm border-collapse border border-slate-500/40\"><tr><th class=\"px-2.5 py-1.5 border border-slate-500/40 font-bold bg-sky-500/10 text-center\"></th><th class=\"px-2.5 py-1.5 border border-slate-500/40 font-bold bg-sky-500/10 text-center\"></th><th class=\"px-2.5 py-1.5 border border-slate-500/40 font-bold bg-sky-500/10 text-center\"></th><th class=\"px-2.5 py-1.5 border border-slate-500/40 font-bold bg-sky-500/10 text-center\"></th></tr><tr><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">Hình 1</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">Hình 2</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">Hình 3</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">Hình 4</td></tr></table></div>",
+            "options": [
+              "hình 2",
+              "hình 1",
+              "hình 4",
+              "hình 3"
+            ],
+            "image": "assets/vatly12/v12c2_aea1ff_447393eefa.png"
+          },
+          {
+            "id": 8,
+            "level": "Hiểu",
+            "topic": "Định luật Charles",
+            "question": "Trong quá trình nung nóng đẳng áp của một lượng khí nhất định thì khoảng cách trung bình giữa các phân tử khí",
+            "options": [
+              "tăng lên.",
+              "giảm đi.",
+              "không đổi.",
+              "giảm tới khoảng cách nhỏ nhất rồi tăng lên."
+            ],
+            "image": ""
+          },
+          {
+            "id": 9,
+            "level": "Hiểu",
+            "topic": "Định luật Charles",
+            "question": "Giữ áp suất của một khối lượng khí nhất định không đổi và giảm nhiệt độ thì khối lượng riêng của khí",
+            "options": [
+              "tăng lên.",
+              "giảm đi.",
+              "không đổi.",
+              "tăng đến cực đại rồi giảm đi."
+            ],
+            "image": ""
+          },
+          {
+            "id": 10,
+            "level": "Hiểu",
+            "topic": "Định luật Charles",
+            "question": "Trong một quá trình đẳng áp, nếu nhiệt độ của khí tăng từ 300 K lên 600 K, thể tích sẽ:",
+            "options": [
+              "Giảm một nửa",
+              "Không đổi",
+              "Tăng gấp đôi",
+              "Giảm gấp đôi"
+            ],
+            "image": ""
+          },
+          {
+            "id": 11,
+            "level": "Hiểu",
+            "topic": "Định luật Charles",
+            "question": "Một xi lanh chứa khí lý tưởng với pittông có thể di chuyển tự do để giữ áp suất không đổi. Khi xi lanh được làm lạnh, điều gì xảy ra với thể tích của khí bên trong?",
+            "options": [
+              "Thể tích tăng",
+              "Thể tích không thay đổi",
+              "Thể tích giảm",
+              "Áp suất tăng"
+            ],
+            "image": ""
+          },
+          {
+            "id": 12,
+            "level": "Hiểu",
+            "topic": "Định luật Charles",
+            "question": "Một lượng khí lý tưởng có thể tích 0,25 m³ ở 0°C và áp suất không đổi. Khi thể tích khí tăng lên 0,5 m³, nhiệt độ của khí là bao nhiêu?",
+            "options": [
+              "273°C",
+              "546°C",
+              "819°C",
+              "137°C"
+            ],
+            "image": ""
+          },
+          {
+            "id": 13,
+            "level": "Hiểu",
+            "topic": "Định luật Charles",
+            "question": "Công thức $\\frac{V}{T}=hằng số$ áp dụng cho quá trình biến đổi trạng thái nào của một khối khí xác định?",
+            "options": [
+              "Quá trình bất kì",
+              "Quá trình đẳng nhiệt",
+              "Quá trình đẳng tích",
+              "Quá trình đẳng áp"
+            ],
+            "image": ""
+          },
+          {
+            "id": 14,
+            "level": "Vận dụng",
+            "topic": "Định luật Charles",
+            "question": "Một lượng khí 12 gam có thể tích 4 lít ở 7 $^{o}$C. Sau khi được nung nóng đẳng áp thì khối lượng riêng của khí là 1,2 gam/lít. Nhiệt độ của khí sau khi nung nóng bằng",
+            "options": [
+              "70 $^{o}$C.",
+              "17,5 $^{o}$C.",
+              "427 $^{o}$C.",
+              "700 $^{o}$C."
+            ],
+            "image": ""
+          },
+          {
+            "id": 15,
+            "level": "Vận dụng",
+            "topic": "Định luật Charles",
+            "question": "Trên đồ thị p – T biểu diễn hai trạng thái (1) và (2) của cùng một khối lượng khí xác định. Gọi thể tích của các trạng thái (1), (2) lần lượt là V$_{1}$, V$_{2}$. Thông tin nào sau đây là đúng?",
+            "options": [
+              "V$_{1}$ > V$_{2}$.",
+              "V$_{1}$ < V$_{2}$.",
+              "V$_{1}$ = V$_{2}$.",
+              "V$_{1}$ ≤ V$_{2}$."
+            ],
+            "image": "assets/vatly12/v12c2_aea1ff_462b38c10f.png"
+          },
+          {
+            "id": 16,
+            "level": "Vận dụng",
+            "topic": "Định luật Charles",
+            "question": "Biểu thức nào sau đây phù hợp với quá trình đẳng áp của một khối khí xác định.",
+            "options": [
+              "$V_{1}T_{1}=V_{2}T_{2}$ .",
+              "$V.T=$ hằng số.",
+              "$VT^{2}=$ hằng số.",
+              "$V_{1}T_{2}=V_{2}T_{1}$ ."
+            ],
+            "image": ""
+          },
+          {
+            "id": 17,
+            "level": "Vận dụng",
+            "topic": "Định luật Charles",
+            "question": "Một bình khí lý tưởng chứa 20 lít khí ở nhiệt độ 25°C và áp suất 2 atm. Khí thoát ra khỏi bình qua một ống dẫn hình trụ có đường kính 2 cm. Khi khí thoát ra khỏi bình, nhiệt độ của khí giảm xuống 0°C và áp suất không đổi. Khối lượng riêng của khí là 1.25 kg/m³. Tính khối lượng khí thoát ra.",
+            "options": [
+              "0.40 kg",
+              "2,1 g",
+              "0,4 g",
+              "2,1 kg"
+            ],
+            "image": ""
+          },
+          {
+            "id": 18,
+            "level": "Vận dụng",
+            "topic": "Định luật Charles",
+            "question": "Đồ thị nào sau đây không mô tả quá trình đẳng áp?",
+            "options": [
+              "Hình 4.",
+              "Hình 1.",
+              "Hình 2.",
+              "Hình 3."
+            ],
+            "image": "assets/vatly12/v12c0_26dd71_d435425381.png"
+          }
+        ],
+        "true_false_questions": [
+          {
+            "id": 1,
+            "level": "Nhận biết",
+            "topic": "Định luật Charles",
+            "question": "Một bình khí lý tưởng chứa khí ở nhiệt độ 20°C và áp suất không đổi. Khi nhiệt độ của khí tăng lên đến 60°C, thể tích của khí cũng thay đổi theo.",
+            "items": [
+              {
+                "id": "a",
+                "text": "Khi nhiệt độ của khí tăng từ 20°C lên 60°C, thể tích của khí sẽ tăng lên."
+              },
+              {
+                "id": "b",
+                "text": "Nhiệt độ tăng từ 20°C lên 60°C làm cho thể tích của khí tăng lên gấp ba"
+              },
+              {
+                "id": "c",
+                "text": "Để duy trì áp suất không đổi khi nhiệt độ tăng, thể tích của khí phải tăng theo tỷ lệ thuận với nhiệt độ tuyệt đối."
+              },
+              {
+                "id": "d",
+                "text": "Nếu nhiệt độ của khí giảm xuống 2 lần, thể tích của khí sẽ giảm 2 lần"
+              }
+            ],
+            "image": ""
+          },
+          {
+            "id": 2,
+            "level": "Nhận biết",
+            "topic": "Định luật Charles",
+            "question": "Một khối khí xác định biến đổi từ trạng thái (1) sang trạng thái (2) được biểu diễn trên hệ tọa độ V – T như hình bên. Ở trạng thái (1), khi nhiệt độ bằng 27 $^{o}$C, khối khí có thể tích 6 lít; thể tích của khối khí đó ở trạng thái (2) là 10 lít.",
+            "items": [
+              {
+                "id": "a",
+                "text": "Đây là quá trình nung nóng đẳng áp."
+              },
+              {
+                "id": "b",
+                "text": "Khoảng cách trung bình giữa các phân tử giảm."
+              },
+              {
+                "id": "c",
+                "text": "Độ lớn trung bình của lực tương tác giữa các phân tử tăng ."
+              },
+              {
+                "id": "d",
+                "text": "Nhiệt độ của khí ở trạng thái (2) bằng 300 $^{o}$C."
+              }
+            ],
+            "image": "assets/vatly12/v12c2_aea1ff_fc3d7e82ca.png"
+          },
+          {
+            "id": 3,
+            "level": "Hiểu",
+            "topic": "Định luật Charles",
+            "question": "Cho 0,02 mol khí nhốt trong một xilanh có pittông kín (hình vẽ) ở áp suất 10$^{5}$ Pa, tiết diện của xilanh là 20cm$^{2}$. Ban đầu, chiều cao cột khí trong xilanh bằng 25 cm, nhiệt độ của khí trong xilanh bằng 27 $^{o}$C. Người ta hơ nóng xilanh sao cho áp suất khí không đổi tới khi nhiệt độ của khí bằng 97 $^{o}$C. Nhiệt dung riêng phân tử (c) của chất khí đó bằng 20,8 J/mol.K.",
+            "items": [
+              {
+                "id": "a",
+                "text": "Nội năng của khối khí tăng một lượng bằng 25 J."
+              },
+              {
+                "id": "b",
+                "text": "Chiều cao của cột khí trong xilanh sau nung bằng 20,5 cm."
+              },
+              {
+                "id": "c",
+                "text": "Công do khối khí thực hiện bằng 15 J."
+              },
+              {
+                "id": "d",
+                "text": "Nhiệt lượng mà khối khí nhận được bằng 17,45 J."
+              }
+            ],
+            "image": "assets/vatly12/v12c2_aea1ff_d2ddea36a5.png"
+          },
+          {
+            "id": 4,
+            "level": "Vận dụng",
+            "topic": "Định luật Charles",
+            "question": "Một khối khí xác định biến đổi từ trạng thái (1) sang trạng thái (2) được biểu diễn trên hệ tọa độ p – T như hình . Biết thể tích của khối khí ở trạng thái (1) bằng 2 lít.",
+            "items": [
+              {
+                "id": "a",
+                "text": "Quá trình biến đổi từ trạng thái (1) sang trạng thái (2) không phải là đẳng quá trình."
+              },
+              {
+                "id": "b",
+                "text": "Có thể biến đổi đẳng nhiệt từ trạng thái (1) sang trạng thái (3) và đẳng áp từ trạng thái (3) sang trạng thái (2)."
+              },
+              {
+                "id": "c",
+                "text": "Thể tích ở trạng thái (3) bằng 5 lít."
+              },
+              {
+                "id": "d",
+                "text": "Thể tích ở trạng thái (2) bằng 7,5 lít."
+              }
+            ],
+            "image": "assets/vatly12/v12c2_aea1ff_dd48ae2298.png"
+          }
+        ],
+        "short_answer_questions": [
+          {
+            "id": 1,
+            "level": "Hiểu",
+            "topic": "Định luật Charles",
+            "question": "Đun nóng đẳng áp $4$ lít khí từ $300$ K lên $450$ K. Thể tích khí lúc sau bằng bao nhiêu lít?",
+            "image": ""
+          },
+          {
+            "id": 102,
+            "level": "Nhận biết",
+            "topic": "Mô hình động học chất khí",
+            "question": "Khối lượng mol của khí nitrogen là $28\\text{ g/mol}$. Khối lượng của $2{,}5\\text{ mol}$ khí nitrogen bằng bao nhiêu $\\text{g}$?",
+            "image": ""
+          },
+          {
+            "id": 103,
+            "level": "Hiểu",
+            "topic": "Định luật Charles",
+            "question": "Một lượng khí có thể tích 2 lít ở 27 °C được nung nóng đẳng áp đến 177 °C. Thể tích của khí khi đó bằng bao nhiêu lít?",
+            "image": ""
+          },
+          {
+            "id": 104,
+            "level": "Hiểu",
+            "topic": "Mô hình động học chất khí",
+            "question": "Trong một bình kín có $1{,}505\\cdot 10^{23}$ phân tử khí, lấy $N_A = 6{,}02\\cdot 10^{23}\\text{ mol}^{-1}$. Số mol khí trong bình bằng bao nhiêu $\\text{mol}$?",
+            "image": ""
+          },
+          {
+            "id": 105,
+            "level": "Hiểu",
+            "topic": "Định luật Charles",
+            "question": "Một lượng khí có thể tích 10 lít ở nhiệt độ 400 K được làm lạnh đẳng áp đến khi thể tích còn 7,5 lít. Nhiệt độ của khí khi đó bằng bao nhiêu K?",
+            "image": ""
+          },
+          {
+            "id": 106,
+            "level": "Hiểu",
+            "topic": "Định luật Charles",
+            "question": "Một lượng khí ở 27 °C được nung nóng đẳng áp cho đến khi thể tích tăng thêm 20%. Nhiệt độ của khí khi đó bằng bao nhiêu °C?",
+            "image": ""
+          }
+        ]
+      }
+    }
+  },
+  "media": {
+    "video_url": "assets/videos/vatly12/bai_10.mp4",
+    "video_title": "Video Bài giảng Lý thuyết — Bài 10: Định luật Charles",
+    "duration_min": 1,
+    "is_ai_video": true,
+    "video_visible": true
+  },
+  "pass_score": 7.5
+}

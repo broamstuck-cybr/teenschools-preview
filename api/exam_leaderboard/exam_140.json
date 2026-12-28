@@ -1,0 +1,66 @@
+{
+  "success": true,
+  "exam": {
+    "id": 140,
+    "title": "ĐỀ 1 - LUYỆN ĐỀ 8 ĐIỂM - VẬT LÝ 10 - TRẮC NGHIỆM",
+    "class_name": "VẬT LÝ 10 (FPT)",
+    "duration": 20,
+    "target_score": "8.0",
+    "start_time_text": "Mở tự do",
+    "end_time_text": "Không giới hạn"
+  },
+  "stats": {
+    "total_candidates": 3,
+    "achieved_count": 1,
+    "top_score": "9",
+    "avg_score": "7.5"
+  },
+  "current_user_rank": null,
+  "leaderboard": [
+    {
+      "rank": 1,
+      "student_id": 1637,
+      "student_name": "N. H. MY",
+      "student_code": "HOANGMY",
+      "student_avatar": "",
+      "score": "9.00",
+      "max": 10,
+      "score_text": "9.00",
+      "duration_seconds": 520,
+      "duration_text": "08 phút 40 giây",
+      "submitted_at_text": "18:30 - 22/10/2026",
+      "target_achieved": true,
+      "is_current_user": false
+    },
+    {
+      "rank": 2,
+      "student_id": 1635,
+      "student_name": "N. B. BÌNH",
+      "student_code": "BINH",
+      "student_avatar": "assets/avatars/mascot_star.svg",
+      "score": "7.00",
+      "max": 10,
+      "score_text": "7.00",
+      "duration_seconds": 1202,
+      "duration_text": "20 phút 02 giây",
+      "submitted_at_text": "16:57 - 22/10/2026",
+      "target_achieved": false,
+      "is_current_user": false
+    },
+    {
+      "rank": 3,
+      "student_id": 1638,
+      "student_name": "PHIUC",
+      "student_code": "PHUC",
+      "student_avatar": "",
+      "score": "6.50",
+      "max": 10,
+      "score_text": "6.50",
+      "duration_seconds": 613,
+      "duration_text": "10 phút 13 giây",
+      "submitted_at_text": "19:55 - 23/10/2026",
+      "target_achieved": false,
+      "is_current_user": false
+    }
+  ]
+}

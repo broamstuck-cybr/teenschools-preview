@@ -1,0 +1,874 @@
+{
+  "id": 13,
+  "slug": "pham-vi-cua-bien-local-global",
+  "number": "13",
+  "title": "Phạm vi hoạt động của biến (local & global)",
+  "subtitle": "Biến cục bộ, biến toàn cục, từ khóa global, lỗi UnboundLocalError và quy tắc viết hàm sạch",
+  "category": "CHƯƠNG 4: HÀM & PHẠM VI BIẾN",
+  "sgk_ref": "SGK Tin học 10 KNTT – Bài 28",
+  "xp": 85,
+  "summary": "Hiểu thấu đáo phạm vi hoạt động của biến trong và ngoài hàm: phân biệt biến cục bộ (local) với biến toàn cục (global), dùng đúng từ khóa `global`, tránh lỗi `UnboundLocalError` và ưu tiên thiết kế hàm thuần khiết.",
+  "objectives": {
+    "knowledge": [
+      "Trình bày được ý nghĩa phạm vi biến, phân biệt biến cục bộ (tạo trong hàm) và biến toàn cục (tạo ngoài hàm).",
+      "Hiểu khi nào cần dùng từ khóa `global` và giải thích được lỗi `UnboundLocalError`."
+    ],
+    "skills": [
+      "Truy vết chính xác giá trị biến trong/ngoài hàm; biết chuyển đổi đoạn mã dùng `global` sang truyền tham số và `return` an toàn."
+    ],
+    "attitude": [
+      "Rèn kỷ luật tổ chức biến chặt chẽ, hạn chế tác dụng phụ toàn cục."
+    ]
+  },
+  "theory_sections": [
+    {
+      "heading": "1. Không gian Toàn cục (Global) và Không gian Cục bộ (Local)",
+      "content": "<ul class=\"list-disc pl-5 space-y-1.5 text-slate-200\"><li><strong>Biến cục bộ (Local):</strong> Được tạo bên trong hàm (bao gồm cả tham số của hàm). Chỉ sống trong thân hàm và bị hủy ngay khi thoát hàm; truy cập từ ngoài sẽ gây <code>NameError</code>.</li><li><strong>Biến toàn cục (Global):</strong> Khởi tạo bên ngoài mọi hàm. Bên trong hàm có thể <strong>đọc trực tiếp</strong> biến toàn cục.</li><li><strong>Từ khóa <code>global</code>:</strong> Muốn <em>thay đổi giá trị</em> biến toàn cục bên trong hàm, bắt buộc khai báo <code>global &lt;tên_biến&gt;</code> trên dòng riêng trước khi gán.</li></ul><figure class=\"my-4 p-3 rounded-2xl bg-slate-950/90 border border-slate-800/90 text-center\"><img src=\"assets/images/python/hinh_py_b13.svg\" alt=\"Hình 13.1: Phạm vi Toàn cục (Global Scope) bao bọc Phạm vi Cục bộ (Local Scope)\" class=\"mx-auto rounded-xl max-w-full shadow-lg\" loading=\"lazy\"><figcaption class=\"caption-text italic text-slate-400 mt-2\">Hình 13.1: Phạm vi Toàn cục (Global Scope) bao bọc Phạm vi Cục bộ (Local Scope)</figcaption></figure>"
+    },
+    {
+      "heading": "2. Tránh lỗi UnboundLocalError và chuẩn viết hàm sạch",
+      "content": "<div class=\"p-3 rounded-xl bg-slate-900/90 border border-slate-700 text-xs text-slate-200 mb-2\"><strong>Bẫy hay gặp:</strong> Nếu ngoài hàm có <code>x = 10</code>, mà trong hàm viết <code>x = x + 1</code> (không có <code>global x</code>), Python báo <code>UnboundLocalError</code>!</div><p class=\"leading-relaxed\"><strong>Lời khuyên lập trình chuyên nghiệp:</strong> Chỉ dùng biến toàn cục cho các hằng số cấu hình chỉ đọc (như <code>PI = 3.14159</code>). Để cập nhật dữ liệu, ưu tiên truyền tham số và trả giá trị mới qua <code>return</code>.</p>",
+      "code_sample": "# Minh họa sự khác biệt giữa biến cục bộ và từ khóa global\ndiem = 100\n\ndef thu_cuc_bo():\n    diem = 50  # Biến cục bộ mới, KHÔNG đổi biến ngoài\n    print(\"Trong thu_cuc_bo:\", diem)\n\ndef cap_nhat_global(cong):\n    global diem\n    diem += cong\n\nthu_cuc_bo()\nprint(\"Ngoai ham sau thu_cuc_bo:\", diem)\ncap_nhat_global(25)\nprint(\"Ngoai ham sau cap_nhat_global:\", diem)",
+      "sample_output": "Trong thu_cuc_bo: 50\nNgoai ham sau thu_cuc_bo: 100\nNgoai ham sau cap_nhat_global: 125"
+    }
+  ],
+  "practice": {
+    "code_samples": [
+      {
+        "title": "Code mẫu 1: Hằng toàn cục chỉ đọc kết hợp biến cục bộ",
+        "description": "Dùng hằng số toàn cục VAT = 0.1 để tính hóa đơn gọn gàng, không cần từ khóa global.",
+        "code": "VAT = 0.1\n\ndef tinh_gia_sau_thue(gia_goc):\n    thue = gia_goc * VAT\n    return int(gia_goc + thue)\n\ng = int(input())\nprint(\"Tong thanh toan:\", tinh_gia_sau_thue(g))",
+        "sample_stdin": "200000\n",
+        "output": "Tong thanh toan: 220000"
+      },
+      {
+        "title": "Code mẫu 2: Quản lý bộ đếm toàn cục với từ khóa global",
+        "description": "Minh họa cập nhật biến toàn cục qua nhiều lần gọi hàm.",
+        "code": "so_lan = 0\n\ndef ghi_nhan(ten):\n    global so_lan\n    so_lan += 1\n    print(f\"Luot {so_lan}: {ten}\")\n\nghi_nhan(\"An\")\nghi_nhan(\"Binh\")\nprint(\"Tong luot:\", so_lan)",
+        "sample_stdin": "",
+        "output": "Luot 1: An\nLuot 2: Binh\nTong luot: 2"
+      }
+    ],
+    "exercises": [
+      {
+        "id": 1,
+        "level": "Mức 1 (Nhận biết)",
+        "title": "Bài 1: Đọc hằng số toàn cục tính chu vi hình tròn",
+        "description": "Khai báo hằng số toàn cục `PI = 3.14`. Viết hàm `chu_vi(r)` đọc hằng `PI` đó và trả về `2 * PI * r`. Nhập bán kính `r` (số thực), in chu vi làm tròn 2 chữ số thập phân.",
+        "sample_input": "5",
+        "sample_output": "31.40",
+        "starter_code": "PI = 3.14\n\ndef chu_vi(r):\n    return 2 * PI * r\n\nr = float(input())\n# Gọi hàm và in 2 chữ số thập phân:\n",
+        "hint": "print(f\"{chu_vi(r):.2f}\")",
+        "test_cases": [
+          {
+            "input": "5\n",
+            "expected": "31.40"
+          },
+          {
+            "input": "2.5\n",
+            "expected": "15.70"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "level": "Mức 2 (Thông hiểu)",
+        "title": "Bài 2: Cập nhật ví tiền toàn cục bằng từ khóa global",
+        "description": "Khởi tạo biến toàn cục `so_du = 0`. Viết hai hàm `nap(x)` (tăng `so_du` thêm `x`) và `rut(x)` (nếu `x <= so_du` thì trừ `so_du` đi `x`) sử dụng `global so_du`. Nhập 2 số nguyên `a` (nạp) và `b` (rút) trên 2 dòng, gọi `nap(a)`, `rut(b)` rồi in `so_du` cuối cùng.",
+        "sample_input": "500\n180",
+        "sample_output": "320",
+        "starter_code": "so_du = 0\n\ndef nap(x):\n    global so_du\n    so_du += x\n\ndef rut(x):\n    # Viết tiếp dùng global so_du:\n    pass\n\na = int(input())\nb = int(input())\nnap(a)\nrut(b)\nprint(so_du)",
+        "hint": "Trong rut(x): khai báo `global so_du`; nếu x <= so_du thì so_du -= x.",
+        "test_cases": [
+          {
+            "input": "500\n180\n",
+            "expected": "320"
+          },
+          {
+            "input": "100\n250\n",
+            "expected": "100"
+          },
+          {
+            "input": "300\n300\n",
+            "expected": "0"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "level": "Mức 3 (Vận dụng thấp)",
+        "title": "Bài 3: Tái cấu trúc bỏ từ khóa global sang hàm thuần khiết",
+        "description": "Thay vì dùng `global`, hãy viết hàm thuần khiết `cap_nhat_diem(diem_hien_tai, cong)` trả về `min(100, diem_hien_tai + cong)`. Nhập 3 số nguyên `diem_goc`, `cong1`, `cong2` trên 3 dòng, gọi hàm 2 lần liên tiếp và in điểm cuối cùng.",
+        "sample_input": "70\n15\n25",
+        "sample_output": "100",
+        "starter_code": "def cap_nhat_diem(diem_hien_tai, cong):\n    # Trả về giá trị mới không vượt quá 100:\n    pass\n\nd = int(input())\nc1 = int(input())\nc2 = int(input())\n# Gọi 2 lần và in kết quả:\n",
+        "hint": "d = cap_nhat_diem(d, c1); d = cap_nhat_diem(d, c2); print(d).",
+        "test_cases": [
+          {
+            "input": "70\n15\n25\n",
+            "expected": "100"
+          },
+          {
+            "input": "40\n20\n15\n",
+            "expected": "75"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "level": "Mức 4 (Vận dụng)",
+        "title": "Bài 4: Đếm số lần gọi hàm kiểm tra điều kiện",
+        "description": "Khởi tạo biến toàn cục `dem_chan = 0`. Viết hàm `kiem_tra(x)` dùng `global dem_chan`: nếu `x % 2 == 0` thì tăng `dem_chan` lên 1. Nhập danh sách số nguyên trên 1 dòng, gọi `kiem_tra(x)` cho từng phần tử rồi in `dem_chan`.",
+        "sample_input": "3 8 11 4 6 9 2",
+        "sample_output": "4",
+        "starter_code": "dem_chan = 0\n\ndef kiem_tra(x):\n    # Cập nhật global dem_chan nếu x chẵn:\n    pass\n\na = list(map(int, input().split()))\nfor x in a:\n    kiem_tra(x)\nprint(dem_chan)",
+        "hint": "Trong kiem_tra(x): global dem_chan; if x % 2 == 0: dem_chan += 1.",
+        "test_cases": [
+          {
+            "input": "3 8 11 4 6 9 2\n",
+            "expected": "4"
+          },
+          {
+            "input": "1 3 5 7\n",
+            "expected": "0"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "level": "Mức 5 (Vận dụng cao)",
+        "title": "Bài 5: Mô phỏng chuỗi giao dịch gửi/rút có lịch sử",
+        "description": "Khởi tạo `so_du = 0` và `so_gd_hop_le = 0` ở cấp toàn cục. Nhập một dòng các số nguyên giao dịch (số dương là nạp tiền, số âm là rút `|x|` đồng nếu `so_du >= |x|`, ngược lại bỏ qua). Dùng hàm `xu_ly_gd(x)` với `global so_du, so_gd_hop_le` để xử lý lần lượt, cuối cùng in dòng 1 là `so_du`, dòng 2 là `so_gd_hop_le`.",
+        "sample_input": "200 -50 -300 100 -80",
+        "sample_output": "170\n4",
+        "starter_code": "so_du = 0\nso_gd_hop_le = 0\n\ndef xu_ly_gd(x):\n    global so_du, so_gd_hop_le\n    # Xử lý x > 0 (nạp) và x < 0 (rút nếu đủ số dư):\n    pass\n\nds = list(map(int, input().split()))\nfor x in ds:\n    xu_ly_gd(x)\nprint(so_du)\nprint(so_gd_hop_le)",
+        "hint": "Nếu x > 0: so_du += x; so_gd_hop_le += 1; elif x < 0 and so_du + x >= 0: so_du += x; so_gd_hop_le += 1.",
+        "test_cases": [
+          {
+            "input": "200 -50 -300 100 -80\n",
+            "expected": "170\n4"
+          },
+          {
+            "input": "-100 50 -50\n",
+            "expected": "0\n2"
+          }
+        ]
+      }
+    ]
+  },
+  "exam": {
+    "mcq_questions": [
+      {
+        "id": 1,
+        "question": "Phạm vi hoạt động của biến (variable scope) là gì?",
+        "options": [
+          "Vùng trong chương trình mà ở đó biến có hiệu lực và có thể được truy cập, sử dụng",
+          "Thư mục chứa tệp .py trên ổ cứng",
+          "Số lượng chữ cái trong tên biến",
+          "Giá trị lớn nhất mà biến có thể lưu"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 2,
+        "question": "Biến được khởi tạo BÊN TRONG thân một hàm (không khai báo `global`) được gọi là gì?",
+        "options": [
+          "Biến toàn cục (global variable)",
+          "Hằng số",
+          "Biến hệ thống",
+          "Biến cục bộ (local variable)"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 3,
+        "question": "Biến được khởi tạo BÊN NGOÀI mọi hàm (ở cấp chương trình chính) được gọi là gì?",
+        "options": [
+          "Tham số ẩn",
+          "Biến toàn cục (global variable)",
+          "Biến tạm",
+          "Biến cục bộ (local variable)"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 4,
+        "question": "Điều gì xảy ra nếu ở ngoài hàm ta in ra một biến cục bộ được tạo bên trong hàm?\n```python\ndef f():\n    k = 10\nf()\nprint(k)\n```",
+        "options": [
+          "In ra None",
+          "In ra 10",
+          "In ra 0",
+          "Báo lỗi NameError: name 'k' is not defined"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 5,
+        "question": "Bên trong thân hàm, có thể ĐỌC (lấy giá trị mà không gán sửa) một biến toàn cục mà không cần từ khóa `global` không?",
+        "options": [
+          "Chỉ đọc được nếu biến đó là số 0",
+          "Có, hoàn toàn đọc được bình thường",
+          "Phải dùng từ khóa `read`",
+          "Không, luôn báo lỗi NameError"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 6,
+        "question": "Muốn THAY ĐỔI (gán lại giá trị) một biến toàn cục từ bên trong thân hàm, ta phải dùng từ khóa nào?",
+        "options": [
+          "extern",
+          "global",
+          "local",
+          "public"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 7,
+        "question": "Đoạn mã sau in ra kết quả nào?\n```python\nx = 10\ndef f():\n    x = 25\n    print(x, end=\" \")\nf()\nprint(x)\n```",
+        "options": [
+          "10 10",
+          "10 25",
+          "25 10",
+          "25 25"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 8,
+        "question": "Đoạn mã sau in ra kết quả nào?\n```python\nx = 10\ndef f():\n    global x\n    x = 25\nf()\nprint(x)\n```",
+        "options": [
+          "Báo lỗi",
+          "25",
+          "10",
+          "35"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 9,
+        "question": "Khi chạy đoạn mã sau, Python báo lỗi gì?\n```python\nx = 10\ndef f():\n    x = x + 5\nf()\n```",
+        "options": [
+          "In ra 15",
+          "x ngoài hàm thành 15",
+          "UnboundLocalError (biến cục bộ x được tham chiếu trước khi gán)",
+          "SyntaxError"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 10,
+        "question": "Tham số hình thức của hàm (ví dụ `a, b` trong `def tinh(a, b):`) có phạm vi hoạt động như thế nào?",
+        "options": [
+          "Là biến toàn cục dùng được ở mọi nơi",
+          "Tồn tại vĩnh viễn sau khi tắt chương trình",
+          "Là biến cục bộ, chỉ có hiệu lực bên trong thân hàm đó",
+          "Không phải là biến"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 11,
+        "question": "Đoạn mã sau in ra gì?\n```python\ntong = 100\ndef xem():\n    print(tong + 20)\nxem()\n```",
+        "options": [
+          "120",
+          "20",
+          "Báo lỗi UnboundLocalError",
+          "100"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 12,
+        "question": "Trong thực tế lập trình chuyên nghiệp, vì sao nên HẠN CHẾ lạm dụng từ khóa `global`?",
+        "options": [
+          "Vì nhiều hàm cùng sửa ngầm biến toàn cục làm chương trình khó theo dõi luồng dữ liệu và dễ sinh lỗi ẩn; nên ưu tiên truyền tham số và dùng return",
+          "Vì biến global chạy chậm hơn 1000 lần",
+          "Vì từ khóa global bị cấm trong Python 3",
+          "Vì biến global không lưu được số nguyên"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 13,
+        "question": "Đoạn mã sau in ra giá trị bao nhiêu?\n```python\ndem = 0\ndef tang():\n    global dem\n    dem += 1\ntang()\ntang()\ntang()\nprint(dem)\n```",
+        "options": [
+          "0",
+          "Báo lỗi",
+          "1",
+          "3"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 14,
+        "question": "Hai hàm khác nhau `def f1(): x = 5` và `def f2(): x = 9` cùng dùng tên biến cục bộ `x` thì có bị xung đột không?",
+        "options": [
+          "Cả hai cùng có giá trị 14",
+          "Có, gây lỗi trùng tên biến",
+          "Không, vì phạm vi cục bộ của mỗi hàm hoàn toàn tách biệt nhau",
+          "Biến x của f2 sẽ ghi đè biến x của f1"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 15,
+        "question": "Biến cục bộ trong hàm được giải phóng (kết thúc vòng đời) vào lúc nào?",
+        "options": [
+          "Không bao giờ bị giải phóng",
+          "Ngay khi hàm kết thúc việc thực thi (trả về nơi gọi)",
+          "Trước khi hàm bắt đầu chạy",
+          "Chỉ khi khởi động lại máy tính"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 16,
+        "question": "Đoạn mã sau in ra gì?\n```python\na = 5\ndef f(a):\n    a = a * 2\n    return a\nprint(f(a), a)\n```",
+        "options": [
+          "5 10",
+          "10 10",
+          "5 5",
+          "10 5"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 17,
+        "question": "Quy tắc tìm kiếm tên biến LEGB trong Python tra cứu theo thứ tự nào?",
+        "options": [
+          "Ngẫu nhiên",
+          "Local (Cục bộ) → Enclosing (Bao ngoài) → Global (Toàn cục) → Built-in (Có sẵn)",
+          "Built-in → Global → Local",
+          "Global → Local → Built-in"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 18,
+        "question": "Nếu viết `global x = 10` trên cùng một dòng trong hàm, Python sẽ xử lý thế nào?",
+        "options": [
+          "Báo lỗi cú pháp SyntaxError — phải viết tách 2 dòng: `global x` rồi mới `x = 10`",
+          "Gán x = None",
+          "Hợp lệ và gán x = 10",
+          "Tạo biến cục bộ x = 10"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 19,
+        "question": "Đoạn mã sau in ra gì?\n```python\ns = \"A\"\ndef doi():\n    global s\n    s = s + \"B\"\ndoi()\nprint(s)\n```",
+        "options": [
+          "B",
+          "A",
+          "AB",
+          "Báo lỗi"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 20,
+        "question": "Cách sửa CHUẨN (không dùng `global`) cho đoạn mã lỗi:\n```python\nx = 10\ndef tang():\n    x = x + 5\n```là gì?",
+        "options": [
+          "Truyền tham số và trả về: `def tang(x): return x + 5` rồi gọi `x = tang(x)`",
+          "Xóa dòng `x = 10`",
+          "Thêm dấu chấm phẩy",
+          "Đổi tên hàm"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 21,
+        "question": "Trong Python, biến được tạo bên trong câu lệnh `if` hoặc vòng lặp `for` ở chương trình chính (không nằm trong `def`) có phạm vi gì?",
+        "options": [
+          "Là biến cục bộ chỉ dùng được trong if/for đó",
+          "Tự xóa ngay sau vòng lặp",
+          "Vẫn thuộc phạm vi toàn cục (Global), vì Python chỉ tạo phạm vi cục bộ mới cho hàm/lớp",
+          "Báo lỗi NameError sau vòng lặp"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 22,
+        "question": "Đoạn mã:\n```python\npi = 3.14\ndef chu_vi(r):\n    return 2 * pi * r\nprint(chu_vi(5))\n```in ra kết quả nào?",
+        "options": [
+          "31.400000000000002 (hoặc ~31.4)",
+          "None",
+          "0",
+          "Báo lỗi vì thiếu global pi"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 23,
+        "question": "Cho `x = 1`. Nếu trong hàm `def f(): global y; y = 9`, sau khi gọi `f()` thì bên ngoài hàm có in được `y` không?",
+        "options": [
+          "In ra None",
+          "In ra 1",
+          "Không, luôn báo NameError",
+          "Có, in ra 9 vì `global y` đã tạo biến toàn cục `y`"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 24,
+        "question": "Đoạn mã:\n```python\na, b = 3, 4\ndef f():\n    a = 10\n    return a + b\nprint(f(), a)\n```in ra gì?",
+        "options": [
+          "14 10",
+          "7 10",
+          "7 3",
+          "14 3"
+        ],
+        "level": "Vận dụng"
+      }
+    ],
+    "true_false_questions": [
+      {
+        "id": 1,
+        "question": "Xét các quy tắc về phạm vi biến cục bộ (local) và toàn cục (global) trong Python:",
+        "context": "Xét các quy tắc về phạm vi biến cục bộ (local) và toàn cục (global) trong Python:",
+        "items": [
+          {
+            "id": "a",
+            "text": "Biến tạo bên trong hàm là biến cục bộ và không truy cập được từ ngoài hàm.",
+            "statement": "Biến tạo bên trong hàm là biến cục bộ và không truy cập được từ ngoài hàm."
+          },
+          {
+            "id": "b",
+            "text": "Bên trong hàm có thể ĐỌC giá trị biến toàn cục mà không cần từ khóa `global`.",
+            "statement": "Bên trong hàm có thể ĐỌC giá trị biến toàn cục mà không cần từ khóa `global`."
+          },
+          {
+            "id": "c",
+            "text": "Muốn gán thay đổi giá trị biến toàn cục bên trong hàm, ta viết `global <tên_biến>` trên một dòng riêng trước khi gán.",
+            "statement": "Muốn gán thay đổi giá trị biến toàn cục bên trong hàm, ta viết `global <tên_biến>` trên một dòng riêng trước khi gán."
+          },
+          {
+            "id": "d",
+            "text": "Viết `x = 5` trong hàm (khi ngoài hàm đã có `x = 1` và không dùng `global`) sẽ tự động đổi biến ngoài hàm thành `5`.",
+            "statement": "Viết `x = 5` trong hàm (khi ngoài hàm đã có `x = 1` và không dùng `global`) sẽ tự động đổi biến ngoài hàm thành `5`."
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "question": "Cho đoạn chương trình:\n```python\ndiem = 50\ndef cong_diem(x):\n    global diem\n    thuong = x * 2\n    diem += thuong\ncong_diem(10)\n```",
+        "context": "Cho đoạn chương trình:\n```python\ndiem = 50\ndef cong_diem(x):\n    global diem\n    thuong = x * 2\n    diem += thuong\ncong_diem(10)\n```",
+        "items": [
+          {
+            "id": "a",
+            "text": "Biến `diem` là biến toàn cục, biến `thuong` là biến cục bộ.",
+            "statement": "Biến `diem` là biến toàn cục, biến `thuong` là biến cục bộ."
+          },
+          {
+            "id": "b",
+            "text": "Sau lời gọi `cong_diem(10)`, biến toàn cục `diem` có giá trị bằng `70`.",
+            "statement": "Sau lời gọi `cong_diem(10)`, biến toàn cục `diem` có giá trị bằng `70`."
+          },
+          {
+            "id": "c",
+            "text": "Nếu viết `print(thuong)` ngay sau dòng `cong_diem(10)` ở ngoài hàm thì chương trình in ra `20`.",
+            "statement": "Nếu viết `print(thuong)` ngay sau dòng `cong_diem(10)` ở ngoài hàm thì chương trình in ra `20`."
+          },
+          {
+            "id": "d",
+            "text": "Nếu gọi `cong_diem(5)` thêm một lần nữa thì `diem` trở thành `80`.",
+            "statement": "Nếu gọi `cong_diem(5)` thêm một lần nữa thì `diem` trở thành `80`."
+          }
+        ]
+      }
+    ],
+    "short_answer_questions": [
+      {
+        "id": 1,
+        "question": "Đoạn mã sau in ra tổng bao nhiêu?\n```python\nx = 7\ndef f():\n    x = 20\n    return x\nprint(f() + x)\n```"
+      },
+      {
+        "id": 2,
+        "question": "Đoạn mã sau in ra giá trị bao nhiêu?\n```python\nn = 5\ndef g():\n    global n\n    n *= 3\ng()\ng()\nprint(n)\n```"
+      },
+      {
+        "id": 3,
+        "question": "Đoạn mã sau in ra số mấy?\n```python\na = 10\nb = 4\ndef h():\n    b = 6\n    return a * b\nprint(h() + b)\n```"
+      },
+      {
+        "id": 4,
+        "question": "Đoạn mã sau in ra kết quả nào?\n```python\ns = 2\ndef add(k):\n    global s\n    s += k\nfor i in range(1, 5):\n    add(i)\nprint(s)\n```"
+      }
+    ]
+  },
+  "homework": {
+    "essay": [
+      {
+        "id": 1,
+        "title": "Bài 1: Chuyển đổi tiền tệ dùng tỉ giá toàn cục",
+        "description": "Khai báo `TI_GIA_USD = 25000`. Viết hàm `doi_vnd(usd)` trả về số tiền VND tương ứng. Nhập số USD (số thực), in số VND nguyên.",
+        "question": "Khai báo `TI_GIA_USD = 25000`. Viết hàm `doi_vnd(usd)` trả về số tiền VND tương ứng. Nhập số USD (số thực), in số VND nguyên.",
+        "sample_input": "12.5\n",
+        "sample_output": "312500",
+        "hint": "Đọc trực tiếp TI_GIA_USD trong hàm."
+      },
+      {
+        "id": 2,
+        "title": "Bài 2: Tích lũy điểm thưởng toàn cục",
+        "description": "Dùng `tong_diem = 0` và hàm `cong_bai(d)` dùng `global tong_diem`: nếu `d >= 9.0` cộng 2, nếu `d >= 7.5` cộng 1. Nhập 1 dòng điểm số thực, xử lý và in `tong_diem`.",
+        "question": "Dùng `tong_diem = 0` và hàm `cong_bai(d)` dùng `global tong_diem`: nếu `d >= 9.0` cộng 2, nếu `d >= 7.5` cộng 1. Nhập 1 dòng điểm số thực, xử lý và in `tong_diem`.",
+        "sample_input": "9.5 8.0 6.5 9.0\n",
+        "sample_output": "5",
+        "hint": "Duyệt danh sách điểm và gọi cong_bai(d)."
+      },
+      {
+        "id": 3,
+        "title": "Bài 3: So sánh cách viết dùng global và cách viết không dùng global",
+        "description": "Viết hàm `tang_gia_tri(x, k)` không dùng `global` để cộng `k` vào `x` và trả về kết quả mới. Nhập `x, k`, in kết quả trước và sau khi cập nhật `x = tang_gia_tri(x, k)`.",
+        "question": "Viết hàm `tang_gia_tri(x, k)` không dùng `global` để cộng `k` vào `x` và trả về kết quả mới. Nhập `x, k`, in kết quả trước và sau khi cập nhật `x = tang_gia_tri(x, k)`.",
+        "sample_input": "10\n7\n",
+        "sample_output": "10\n17",
+        "hint": "Hàm chỉ `return x + k`."
+      }
+    ],
+    "exam": {
+      "mcq_questions": [
+        {
+          "id": 1,
+          "question": "Biến `k` trong `def tinh(m): k = m + 1; return k` có phạm vi nào?",
+          "options": [
+            "Cục bộ (chỉ trong hàm tinh)",
+            "Toàn cục",
+            "Có sẵn (built-in)",
+            "Cả chương trình"
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 2,
+          "question": "Cả `m` và `k` trong câu trên thuộc loại phạm vi nào?",
+          "options": [
+            "m không có phạm vi",
+            "Đều là biến cục bộ của hàm tinh",
+            "m toàn cục, k cục bộ",
+            "Cả hai toàn cục"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 3,
+          "question": "Đoạn mã `a = 8; def f(): print(a); f()` in ra gì?",
+          "options": [
+            "8",
+            "0",
+            "Lỗi NameError",
+            "None"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 4,
+          "question": "Đoạn mã `a = 8; def f(): a = 3; f(); print(a)` in ra gì?",
+          "options": [
+            "11",
+            "Lỗi",
+            "8",
+            "3"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 5,
+          "question": "Đoạn mã `a = 8; def f(): global a; a = 3; f(); print(a)` in ra gì?",
+          "options": [
+            "Lỗi",
+            "8",
+            "3",
+            "11"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 6,
+          "question": "Đoạn mã `x = 1; def f(): x += 1; f()` gây ra lỗi gì?",
+          "options": [
+            "UnboundLocalError",
+            "TypeError",
+            "IndexError",
+            "SyntaxError"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 7,
+          "question": "Để khai báo nhiều biến toàn cục cùng lúc trong một hàm, cú pháp nào ĐÚNG?",
+          "options": [
+            "global a, b",
+            "global [a, b]",
+            "global a = 1, b = 2",
+            "globals(a, b)"
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 8,
+          "question": "Nếu ở chương trình chính viết `for i in range(3): s = i * 2`, sau vòng lặp lệnh `print(s)` in ra gì?",
+          "options": [
+            "0",
+            "4",
+            "6",
+            "Báo lỗi NameError"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 9,
+          "question": "Trong đoạn mã:\n```python\nx = 100\ndef f():\n    x = 5\n    return x\n```nếu in `x` ngoài hàm sau khi gọi `f()` thì ra gì?",
+          "options": [
+            "Lỗi",
+            "100",
+            "5",
+            "105"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 10,
+          "question": "Vì sao đặt tên biến cục bộ trùng với tên hàm built-in như `sum = 10` ở cấp toàn cục là thói quen xấu?",
+          "options": [
+            "Vì nó che khuất hàm có sẵn `sum()` khiến lời gọi `sum([1, 2])` sau đó bị lỗi TypeError",
+            "Vì số 10 biến thành chuỗi",
+            "Không ảnh hưởng gì",
+            "Vì Python báo SyntaxError ngay lập tức"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 11,
+          "question": "Hàm không phụ thuộc và không thay đổi biến toàn cục (chỉ nhận tham số và `return` kết quả) được gọi là hàm gì?",
+          "options": [
+            "Hàm toàn cục",
+            "Hàm thuần khiết / hàm độc lập (dễ kiểm thử và tái sử dụng nhất)",
+            "Hàm ẩn",
+            "Hàm lỗi"
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 12,
+          "question": "Đoạn mã:\n```python\nk = 2\ndef f(n):\n    return n * k\nk = 5\nprint(f(3))\n```in ra bao nhiêu?",
+          "options": [
+            "15",
+            "10",
+            "Lỗi",
+            "6"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 13,
+          "question": "Đoạn mã:\n```python\ndef tao():\n    msg = \"Hi\"\ntao()\nprint(msg)\n```báo lỗi nào?",
+          "options": [
+            "SyntaxError",
+            "TypeError",
+            "ValueError",
+            "NameError"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 14,
+          "question": "Từ khóa `nonlocal` trong Python được dùng trong trường hợp nào?",
+          "options": [
+            "Khi một hàm lồng bên trong một hàm khác muốn thay đổi biến của hàm bao ngoài nó",
+            "Xóa biến cục bộ",
+            "Tạo biến toàn cục",
+            "Thay thế cho print()"
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 15,
+          "question": "Cho `a = [1, 2]`. Trong hàm `def f(): a.append(3)` (KHÔNG viết `global a`), khi gọi `f()` có bị lỗi không?",
+          "options": [
+            "Báo lỗi SyntaxError",
+            "`a` vẫn là [1, 2]",
+            "Không lỗi, vì ta chỉ gọi phương thức `.append()` trên danh sách toàn cục chứ không gán lại biến `a = ...`",
+            "Báo lỗi UnboundLocalError"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 16,
+          "question": "Cho `x = 4; def f(): global x; x = x + 6; return x`. Giá trị `f() + x` là bao nhiêu?",
+          "options": [
+            "14",
+            "10",
+            "16",
+            "20"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 17,
+          "question": "Lệnh `del x` trên một biến toàn cục `x` có tác dụng gì?",
+          "options": [
+            "Chuyển x sang cục bộ",
+            "In giá trị x",
+            "Xóa tên biến `x` khỏi không gian tên hiện tại",
+            "Gán x = 0"
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 18,
+          "question": "Biến toàn cục thích hợp nhất để dùng cho mục đích nào sau đây?",
+          "options": [
+            "Lưu kết quả tạm trong từng bước tính nhỏ",
+            "Thay thế hoàn toàn tham số hàm",
+            "Lưu biến đếm `i` của mọi vòng lặp",
+            "Lưu hằng số cấu hình chung chỉ đọc (như `PI = 3.14159`, `THUE_VAT = 0.1`)"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 19,
+          "question": "Cho `n = 10; def f(n): n += 5; return n`. Sau lệnh `k = f(n)`, giá trị của `(n, k)` là gì?",
+          "options": [
+            "(15, 10)",
+            "(15, 15)",
+            "(10, 15)",
+            "(10, 10)"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 20,
+          "question": "Đoạn mã:\n```python\nx = 2\ndef a():\n    global x\n    x *= 3\ndef b():\n    global x\n    x += 4\na(); b(); print(x)\n```in ra gì?",
+          "options": [
+            "6",
+            "18",
+            "2",
+            "10"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 21,
+          "question": "Nếu đổi thứ tự gọi câu trên thành `b(); a(); print(x)` thì kết quả lại ra `18`! Điều này minh họa nhược điểm nào của biến `global`?",
+          "options": [
+            "Python chạy ngẫu nhiên",
+            "Kết quả phụ thuộc vào thứ tự gọi hàm khiến chương trình dễ phát sinh lỗi khó lường",
+            "Biến global tính sai phép nhân",
+            "Không gọi được 2 hàm liên tiếp"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 22,
+          "question": "Trong hàm `def f(): x = 1; y = 2`, có bao nhiêu biến cục bộ?",
+          "options": [
+            "2 biến toàn cục",
+            "1 biến cục bộ",
+            "0 biến cục bộ",
+            "2 biến cục bộ (x và y)"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 23,
+          "question": "Kết quả của:\n```python\nt = 5\ndef g():\n    return t * 2\nprint(g() + t)\n```là bao nhiêu?",
+          "options": [
+            "20",
+            "10",
+            "Lỗi",
+            "15"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 24,
+          "question": "Cách tốt nhất để hàm cập nhật một biến đếm `dem` ở chương trình chính mà không cần dùng `global` là gì?",
+          "options": [
+            "Không thể làm được nếu thiếu `global`",
+            "Truyền `dem` làm tham số, trả về giá trị mới `return dem + 1` và gán `dem = tang(dem)`",
+            "Gán `dem = 0` trong hàm",
+            "Dùng lệnh `print(dem + 1)`"
+          ],
+          "level": "Vận dụng"
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "question": "Xét đoạn mã kiểm tra hiểu biết về phạm vi biến:\n```python\nGIA_GOC = 10000\ndef tinh_tong(so_luong):\n    thanh_tien = so_luong * GIA_GOC\n    return thanh_tien\n```",
+          "context": "Xét đoạn mã kiểm tra hiểu biết về phạm vi biến:\n```python\nGIA_GOC = 10000\ndef tinh_tong(so_luong):\n    thanh_tien = so_luong * GIA_GOC\n    return thanh_tien\n```",
+          "items": [
+            {
+              "id": "a",
+              "text": "`GIA_GOC` là biến/hằng toàn cục và hàm `tinh_tong` đọc được nó mà không cần từ khóa `global`.",
+              "statement": "`GIA_GOC` là biến/hằng toàn cục và hàm `tinh_tong` đọc được nó mà không cần từ khóa `global`."
+            },
+            {
+              "id": "b",
+              "text": "`so_luong` và `thanh_tien` đều là biến cục bộ của hàm `tinh_tong`.",
+              "statement": "`so_luong` và `thanh_tien` đều là biến cục bộ của hàm `tinh_tong`."
+            },
+            {
+              "id": "c",
+              "text": "Sau khi gọi `tinh_tong(3)`, ta có thể viết `print(thanh_tien)` ở chương trình chính.",
+              "statement": "Sau khi gọi `tinh_tong(3)`, ta có thể viết `print(thanh_tien)` ở chương trình chính."
+            },
+            {
+              "id": "d",
+              "text": "Đây là thiết kế tốt vì hàm không làm biến đổi ngầm dữ liệu toàn cục.",
+              "statement": "Đây là thiết kế tốt vì hàm không làm biến đổi ngầm dữ liệu toàn cục."
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "question": "Xét đoạn mã có lỗi phổ biến:\n```python\nso_du = 500\ndef rut_tien(x):\n    so_du = so_du - x\nrut_tien(100)\n```",
+          "context": "Xét đoạn mã có lỗi phổ biến:\n```python\nso_du = 500\ndef rut_tien(x):\n    so_du = so_du - x\nrut_tien(100)\n```",
+          "items": [
+            {
+              "id": "a",
+              "text": "Khi chạy đoạn mã trên, Python báo lỗi `UnboundLocalError`.",
+              "statement": "Khi chạy đoạn mã trên, Python báo lỗi `UnboundLocalError`."
+            },
+            {
+              "id": "b",
+              "text": "Thêm dòng `global so_du` ngay đầu thân hàm sẽ giúp chương trình chạy và cập nhật `so_du = 400`.",
+              "statement": "Thêm dòng `global so_du` ngay đầu thân hàm sẽ giúp chương trình chạy và cập nhật `so_du = 400`."
+            },
+            {
+              "id": "c",
+              "text": "Một cách sửa sạch hơn nữa là viết `def rut_tien(so_du, x): return so_du - x` rồi gán `so_du = rut_tien(so_du, 100)`.",
+              "statement": "Một cách sửa sạch hơn nữa là viết `def rut_tien(so_du, x): return so_du - x` rồi gán `so_du = rut_tien(so_du, 100)`."
+            },
+            {
+              "id": "d",
+              "text": "Nếu viết `global so_du = 500` trong thân hàm thì Python vẫn chấp nhận.",
+              "statement": "Nếu viết `global so_du = 500` trong thân hàm thì Python vẫn chấp nhận."
+            }
+          ]
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "question": "Đoạn mã sau in ra bao nhiêu?\n```python\nx = 3\ndef f():\n    global x\n    x = x * 2 + 1\nf()\nf()\nprint(x)\n```"
+        },
+        {
+          "id": 2,
+          "question": "Đoạn mã sau in ra bao nhiêu?\n```python\na = 12\ndef g():\n    a = 5\n    return a * 3\nprint(g() + a)\n```"
+        },
+        {
+          "id": 3,
+          "question": "Đoạn mã sau in ra số mấy?\n```python\nk = 4\ndef h(x):\n    return x + k\nk = 6\nprint(h(10))\n```"
+        },
+        {
+          "id": 4,
+          "question": "Đoạn mã:\n```python\ns = 10\ndef tru(v):\n    global s\n    s -= v\ntru(3)\ntru(2)\nprint(s)\n```in ra bao nhiêu?"
+        }
+      ]
+    }
+  }
+}

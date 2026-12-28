@@ -1,0 +1,47 @@
+{
+  "status": "success",
+  "timeframe": "today",
+  "scope": "school",
+  "count": 3,
+  "leaderboard": [
+    {
+      "player_name": "D. H. Long",
+      "class_name": "",
+      "user_role": "student",
+      "wpm": "14",
+      "cpm": "72",
+      "accuracy": "100.00",
+      "score": "140",
+      "mode": "99s",
+      "category": "lesson_12",
+      "created_at": "2026-12-26 10:12:42",
+      "is_me": false
+    },
+    {
+      "player_name": "D. Khải",
+      "class_name": "",
+      "user_role": "student",
+      "wpm": "9",
+      "cpm": "43",
+      "accuracy": "99.40",
+      "score": "89",
+      "mode": "224s",
+      "category": "lesson_5",
+      "created_at": "2026-12-26 10:10:43",
+      "is_me": false
+    },
+    {
+      "player_name": "M. Khôi",
+      "class_name": "",
+      "user_role": "student",
+      "wpm": "6",
+      "cpm": "30",
+      "accuracy": "100.00",
+      "score": "60",
+      "mode": "213s",
+      "category": "lesson_7",
+      "created_at": "2026-12-26 09:28:37",
+      "is_me": false
+    }
+  ]
+}

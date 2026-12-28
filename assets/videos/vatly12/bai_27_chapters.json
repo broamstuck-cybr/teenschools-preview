@@ -1,0 +1,73 @@
+{
+  "lesson_id": 27,
+  "title": "Ôn tập kết thúc Chương II: Khí lí tưởng",
+  "voice": "VieNeu-TTS (Giọng Thầy Kiếm — Clone)",
+  "total_duration": 430.25,
+  "poster": "assets/videos/vatly12/bai_27_poster.png",
+  "vtt": "assets/videos/vatly12/bai_27.vtt",
+  "chapters": [
+    {
+      "index": 1,
+      "start": 0.0,
+      "duration": 5.5,
+      "label": "Intro TeenSchools",
+      "narration": "Chào mừng các em đến với TeenSchools, hệ thống luyện thi theo mục tiêu tám, chín, mười điểm."
+    },
+    {
+      "index": 2,
+      "start": 5.5,
+      "duration": 18.88,
+      "label": "Giới thiệu tổng kết chương",
+      "narration": "Trong bài giảng tổng kết Vật Lý 12 hôm nay, thầy trò chúng ta cùng hệ thống hóa toàn bộ kiến thức Ôn tập kết thúc Chương II: Khí lí tưởng. Nội dung gồm ba trụ cột: Sổ tay công thức & kiến thức trọng tâm Chương II; Chiến thuật & lưu ý quan trọng khi giải bài tập Chương II; 5 bẫy thường gặp cần tránh trong bài toán Chương II."
+    },
+    {
+      "index": 3,
+      "start": 24.38,
+      "duration": 78.72,
+      "label": "Công thức trọng tâm (Phần 1/2)",
+      "narration": "Phần một A: Boyle, Charles, Đẳng tích & Clapeyron. p 1 V 1 chia cho T 1 bằng p 2 V 2 chia cho T 2, ( Đẳng nhiệt: p 1V 1 bằng p 2V 2 Đẳng áp: V 1 chia cho T 1 bằng V 2 chia cho T 2 ). p V bằng n R T bằng m chia cho M R T, (R bằng 8 phẩy 31 J/(mol nhân K) ). Đẳng tích: p 1 chia cho T 1 bằng p 2 chia cho T 2. Trong công thức pV bằng nRT với R bằng 8 phẩy 31, bắt buộc dùng chuẩn SI: p ( Pa ), V ( m lập phương ), T ( K ). Đổi: 1 atm xấp xỉ 1 phẩy 013 nhân 10 mũ 5 Pa; 1 lít bằng 10 mũ trừ 3 m lập phương. Áp suất khí & Động năng tịnh tiến trung bình. p bằng 1 chia cho 3 muy m không v bình phương trung bình bằng 2 chia cho 3 muy E đ trung bình bằng 1 chia cho 3 rô v bình phương trung bình. E đ trung bình bằng 3 chia cho 2 k T, (k bằng 1 phẩy 38 nhân 10 mũ trừ 23 J/K ) p bằng muy k T. v rms bằng căn bậc hai của v bình phương trung bình bằng căn bậc hai của 3kT chia cho m không bằng căn bậc hai của 3RT chia cho M. Động năng trung bình E đ trung bình của phân tử khí lí tưởng chỉ phụ thuộc vào nhiệt độ tuyệt đối T ( E đ trung bình tỉ lệ với T ), không phụ thuộc bản chất khí hay áp suất."
+    },
+    {
+      "index": 4,
+      "start": 103.1,
+      "duration": 68.26,
+      "label": "Công thức trọng tâm (Phần 2/2)",
+      "narration": "Phần một B: Nhận dạng nhanh đường đẳng nhiệt, đẳng tích, đẳng áp. Đẳng nhiệt (p trừ V): Hypebol (pV bằng hằng số ), xa gốc dẫn tới T lớn hơn. Đẳng áp (V trừ T): Đường thẳng qua gốc O, tang an-pha tỉ lệ thuận với 1 chia cho p. Đẳng tích (p trừ T): Đường thẳng qua gốc O, tang an-pha tỉ lệ thuận với 1 chia cho V. Trên (V trừ T) hoặc (p trừ T) dùng T( K ), đường kéo dài đi qua gốc tọa độ O(0 phẩy 0). Nếu dùng t( độ C ), đường kéo dài cắt trục hoành tại âm 273 độ C. Cân bằng áp suất & Bảo toàn số mol. p khí bằng p không cộng trừ h (mmHg), hoặc, p khí bằng p không cộng trừ mg chia cho S. Nối bình / bơm khí ( T bằng const): p 1V 1 cộng p 2V 2 bằng p chung (V 1 cộng V 2 ). Nội năng khí đơn nguyên tử: U bằng 3 chia cho 2 n R T. Khi thông hai bình khác nhiệt độ T 1 khác T 2, bảo toàn tổng số mol: n bằng n 1 cộng n 2 dẫn tới p 1V 1 chia cho T 1 cộng p 2V 2 chia cho T 2 bằng p' 1 V 1 chia cho T' 1 cộng p' 2 V 2 chia cho T' 2."
+    },
+    {
+      "index": 5,
+      "start": 171.36,
+      "duration": 87.73,
+      "label": "Chiến thuật & lưu ý quan trọng khi giải bài tập Chương II",
+      "narration": "Phần hai: Những chú ý và chiến thuật giải nhanh bài tập. Chiến thuật 1: Lập bảng tóm tắt trạng thái (p 1, V 1, T 1 ) dẫn tới (p 2, V 2, T 2 ). Mọi bài biến đổi khí đều nên viết hai cột Trạng thái 1 và Trạng thái 2 kèm nhiệt độ tuyệt đối T bằng t cộng 273. So sánh xem đại lượng nào không đổi để chọn định luật nhanh hoặc dùng thẳng p 1V 1 chia cho T 1 bằng p 2V 2 chia cho T 2. Chiến thuật 2: Bài toán bơm khí: tính tổng thể tích ban đầu V 1. Nếu bơm N lần vào bình dung tích V, mỗi lần hút thể tích V không ở áp suất khí quyển p không, khi T không đổi: p 1 V 1 cộng N p không V không bằng p 2 V (lưu ý xem lúc đầu bình đã chứa khí ở p không hay là bình chân không p 1 bằng 0 ). Chiến thuật 3: Chuyển trục tọa độ khi đọc đồ thị chu trình kín. Để so sánh hai đường đẳng nhiệt trên đồ thị (p trừ V), kẻ đường V bằng V không song song trục Op : đường nào cắt ở p cao hơn thì T cao hơn. Tương tự trên (V trừ T), kẻ T bằng T không : đường cắt ở V lớn hơn thì p nhỏ hơn. Chiến thuật 4: Kiểm tra khối lượng mol M ( kg/mol ) khi tính v rms. Trong v rms bằng căn bậc hai của 3RT chia cho M, phải đổi M từ g/mol sang kg/mol (nhân 10 mũ trừ 3 ). Ví dụ khí O 2 có M bằng 32 nhân 10 mũ trừ 3 kg/mol; N 2 là 28 nhân 10 mũ trừ 3; He là 4 nhân 10 mũ trừ 3."
+    },
+    {
+      "index": 6,
+      "start": 259.09,
+      "duration": 87.58,
+      "label": "Tránh bẫy thường gặp (1/2)",
+      "narration": "BẪY 01. THAY NHIỆT ĐỘ CELSIUS t( độ C ) VÀO ĐỊNH LUẬT CHARLES / ĐẲNG TÍCH. Dễ nhầm là Viết V 1 chia cho t 1 bằng V 2 chia cho t 2 và kết luận nhiệt độ từ 20 độ C lên 40 độ C thì thể tích tăng gấp đôi.. Bản chất đúng là Bắt buộc dùng Kelvin T bằng t cộng 273 : V 2 chia cho V 1 bằng 40 cộng 273 chia cho 20 cộng 273 bằng 313 chia cho 293 xấp xỉ 1 phẩy 068. BẪY 02. ĐỔI NHẦM mmHg VỚI m NƯỚC HOẶC ÁP SUẤT PIT-TÔNG. Dễ nhầm là Cộng trực tiếp p không bằng 10 mũ 5 Pa với chiều cao h bằng 76 cm thủy ngân thành 10 mũ 5 cộng 76.. Bản chất đúng là Phải cùng đơn vị: cùng quy về cmHg ( 1 atm bằng 76 cmHg bằng 760 mmHg ) hoặc cùng quy về Pa ( p Hg bằng rô g h ). BẪY 03. QUÊN V 1 cộng V không HAY BỎ SÓT LƯỢNG KHÍ ĐÃ CÓ SẴN TRONG BÌNH KHI BƠM. Dễ nhầm là Chỉ tính lượng khí từ N lần bơm N p không V không bằng p V, quên lượng khí p không V có sẵn trong quả bóng/bình ban đầu.. Bản chất đúng là Nếu bình ban đầu chứa sẵn không khí ở p không : p không V cộng N p không V không bằng p 2 V. Chỉ không cộng p không V nếu ban đầu bình hút chân không hoặc bóng xẹp hoàn toàn ( V đầu xấp xỉ 0 )."
+    },
+    {
+      "index": 7,
+      "start": 346.67,
+      "duration": 55.96,
+      "label": "Tránh bẫy thường gặp (2/2)",
+      "narration": "BẪY 04. NHẦM TRUNG BÌNH BÌNH PHƯƠNG VẬN TỐC v bình phương trung bình VỚI ( v trung bình ) bình phương. Dễ nhầm là Tính trung bình vận tốc v trung bình bằng v 1 cộng v 2 cộng vân vân cộng v N chia cho N rồi bình phương lên để thay vào p bằng 1 chia cho 3 muy m không v bình phương trung bình.. Bản chất đúng là v bình phương trung bình bằng v 1 bình phương cộng v 2 bình phương cộng vân vân cộng v N bình phương chia cho N lớn hơn hoặc bằng ( v trung bình ) bình phương. Cần bình phương từng giá trị trước rồi mới lấy trung bình cộng. BẪY 05. DÙNG PHƯƠNG TRÌNH pV chia cho T bằng HẰNG SỐ KHI LƯỢNG KHÍ BỊ RÒ RỈ (THOÁT RA). Dễ nhầm là Mở van xả bớt khí ra ngoài nhưng vẫn áp dụng p 1 V 1 chia cho T 1 bằng p 2 V 2 chia cho T 2.. Bản chất đúng là Khi khối lượng m (hoặc số mol n ) thay đổi, phải dùng Clapeyron cho từng trạng thái: p 1 V 1 chia cho m 1 T 1 bằng p 2 V 2 chia cho m 2 T 2."
+    },
+    {
+      "index": 8,
+      "start": 402.63,
+      "duration": 19.28,
+      "label": "Tổng kết & Chặng tiếp theo",
+      "narration": "Như vậy chúng ta vừa hệ thống lại toàn bộ công thức, lưu ý giải bài tập và các bẫy thường gặp trong Ôn tập kết thúc Chương II: Khí lí tưởng. Các em hãy chuyển sang Chặng 2 để luyện tập bộ 50 câu trắc nghiệm, 10 câu đúng sai, 20 câu trả lời ngắn và chinh phục Bài kiểm tra kết thúc chương đạt điểm cao nhất nhé!"
+    },
+    {
+      "index": 9,
+      "start": 421.91,
+      "duration": 8.34,
+      "label": "TeenSchools • Luyện thi mục tiêu 8, 9, 10 điểm",
+      "narration": "TeenSchools, hệ thống luyện thi theo mục tiêu tám, chín, mười điểm. Chúc các em học tập thật hiệu quả và chinh phục điểm cao nhất!"
+    }
+  ]
+}

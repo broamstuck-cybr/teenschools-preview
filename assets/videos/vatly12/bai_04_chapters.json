@@ -1,0 +1,59 @@
+{
+  "lesson_id": 4,
+  "title": "Nhiệt dung riêng",
+  "voice": "VieNeu-TTS (Giọng Thầy Kiếm — Clone)",
+  "total_duration": 111.81,
+  "poster": "assets/videos/vatly12/bai_04_poster.png",
+  "vtt": "assets/videos/vatly12/bai_04.vtt",
+  "chapters": [
+    {
+      "index": 1,
+      "start": 0.0,
+      "duration": 5.92,
+      "label": "Intro TeenSchools",
+      "narration": "Chào mừng các em đến với TeenSchools, hệ thống luyện thi theo mục tiêu tám, chín, mười điểm."
+    },
+    {
+      "index": 2,
+      "start": 5.92,
+      "duration": 16.82,
+      "label": "Giới thiệu bài học",
+      "narration": "Trong bài giảng Vật Lý 12 hôm nay, thầy trò chúng ta cùng tìm hiểu Bài 4: Nhiệt dung riêng. Nội dung chính gồm 3 phần: 1. Nhiệt dung riêng ( c ) và công thức nhiệt lượng; 2. Phương trình cân bằng nhiệt & Nguồn nhiệt điện; 3. Phương án thí nghiệm đo nhiệt dung riêng của nước."
+    },
+    {
+      "index": 3,
+      "start": 22.74,
+      "duration": 33.03,
+      "label": "1. Nhiệt dung riêng ($c$) và công thức nhiệt lượng",
+      "narration": "Phần 1: Nhiệt dung riêng ( c ) và công thức nhiệt lượng. Nhiệt dung riêng c của một chất là nhiệt lượng cần truyền cho 1 kg chất đó để làm cho nhiệt độ của nó tăng thêm 1 K (hoặc 1 độ C ). Đơn vị SI: J/(kg nhân K). Q bằng m nhân c nhân đen-ta T bằng m nhân c nhân (T 2 trừ T 1 ). Nước có nhiệt dung riêng rất lớn ( c nước xấp xỉ 4180 4200 J/(kg nhân K) ) nên giữ nhiệt tốt, giúp điều hòa khí hậu và được dùng làm chất tải nhiệt trong động cơ, bộ tản nhiệt."
+    },
+    {
+      "index": 4,
+      "start": 55.77,
+      "duration": 14.75,
+      "label": "2. Phương trình cân bằng nhiệt & Nguồn nhiệt điện",
+      "narration": "Phần 2: Phương trình cân bằng nhiệt & Nguồn nhiệt điện. Trong hệ cô lập chỉ có sự truyền nhiệt (chưa chuyển thể): Q thu bằng Q tỏa. Nếu đun bằng bếp điện công suất P, thời gian đen-ta t, hiệu suất H : Q có ích bằng H nhân P nhân đen-ta t."
+    },
+    {
+      "index": 5,
+      "start": 70.52,
+      "duration": 19.71,
+      "label": "3. Phương án thí nghiệm đo nhiệt dung riêng của nước",
+      "narration": "Phần 3: Phương án thí nghiệm đo nhiệt dung riêng của nước. Dùng nhiệt lượng kế có dây nung công suất P (đo bằng oát kế/oát-kế điện tử), cân khối lượng nước m, theo dõi nhiệt độ T theo thời gian tô. Bỏ qua nhiệt lượng hấp thụ bởi bình và môi trường:. c bằng P nhân ( tô 2 trừ tô 1 ) chia cho m nhân (T 2 trừ T 1 )."
+    },
+    {
+      "index": 6,
+      "start": 90.23,
+      "duration": 13.81,
+      "label": "Tổng kết & Chặng tiếp theo",
+      "narration": "Như vậy chúng ta vừa hoàn thành phần lý thuyết trọng tâm của Bài 4: Nhiệt dung riêng. Các em hãy bấm đánh dấu hoàn thành chặng Lý thuyết và chuyển sang Chặng 2: Phân dạng và Ví dụ mẫu để luyện giải bài tập cùng TeenSchools nhé!"
+    },
+    {
+      "index": 7,
+      "start": 104.04,
+      "duration": 7.77,
+      "label": "TeenSchools • Luyện thi mục tiêu 8, 9, 10 điểm",
+      "narration": "TeenSchools, hệ thống luyện thi theo mục tiêu tám, chín, mười điểm. Chúc các em học tập thật hiệu quả và chinh phục điểm cao nhất!"
+    }
+  ]
+}

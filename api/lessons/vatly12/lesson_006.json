@@ -1,0 +1,882 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 6,
+    "number": 6,
+    "number_label": "Bài 6",
+    "lesson_type": "lesson",
+    "chapter_index": 1,
+    "slug": "bai-6-vatly12",
+    "category": "CHƯƠNG I: VẬT LÍ NHIỆT",
+    "title": "Nhiệt hóa hơi riêng",
+    "subtitle": "Khái niệm nhiệt hóa hơi riêng L, thí nghiệm đo L của nước, quá trình đun sôi & làm mát bay hơi (SGK KNTT — Bài 6)",
+    "theory_sections": [
+      {
+        "heading": "1. Khái niệm và công thức Nhiệt hóa hơi riêng ($L$)",
+        "content": "<div class=\"p-4 rounded-xl bg-slate-950/75 border border-slate-800 space-y-2.5\">\n<p><strong class=\"text-sky-300\">Nhiệt hóa hơi riêng $L$</strong> của một chất lỏng là nhiệt lượng cần truyền cho $1\\text{ kg}$ chất lỏng đó chuyển hoàn toàn thành thể hơi ở nhiệt độ sôi (hoặc nhiệt độ xác định). Đơn vị: $\\text{J/kg}$.</p><div class=\"p-3 rounded-lg bg-sky-950/35 border border-sky-700/40 text-center my-2\">$$Q_{\\text{hh}} = L \\cdot m$$</div>\n<p class=\"text-xs sm:text-sm text-slate-300\">Ví dụ: Nước ở $100^\\circ\\text{C}$ và $1\\text{ atm}$ có $L \\approx 2{,}26\\times 10^6\\text{ J/kg}$ (gấp gần $7$ lần nhiệt nóng chảy riêng của nước đá!). Do $L$ rất lớn, hơi nước ở $100^\\circ\\text{C}$ ngưng tụ trên da gây bỏng nặng hơn nhiều so với nước sôi $100^\\circ\\text{C}$.</p></div>"
+      },
+      {
+        "heading": "2. Thí nghiệm đo nhiệt hóa hơi riêng của nước",
+        "content": "<div class=\"p-4 rounded-xl bg-slate-950/75 border border-slate-800 space-y-2.5\">\n<p>Đặt ấm đun siêu tốc (đã mở nắp, công suất $P$) trên cân điện tử. Khi nước đang sôi ổn định ở $100^\\circ\\text{C}$, ghi số chỉ khối lượng $m_1$ tại thời điểm $\\tau_1$ và $m_2$ tại thời điểm $\\tau_2$. Độ giảm khối lượng trên cân chính là lượng hơi thoát ra $\\Delta m = m_1 - m_2$:</p><div class=\"p-3 rounded-lg bg-sky-950/35 border border-sky-700/40 text-center my-2\">$$L = \\frac{P \\cdot (\\tau_2 - \\tau_1)}{m_1 - m_2}$$</div><div class=\"p-3 rounded-lg bg-amber-950/35 border border-amber-700/40 text-xs sm:text-sm text-amber-200\">💡 Lưu ý thực nghiệm: Chỉ bắt đầu bấm giờ đo $L$ sau khi nước đã <strong>sôi ổn định</strong> (nhiệt độ giữ ở $100^\\circ\\text{C}$) để nhiệt lượng cung cấp hoàn toàn chuyển hóa thành hơi.</div></div>"
+      }
+    ],
+    "method_types": [
+      {
+        "id": 1,
+        "type_number": 1,
+        "type_title": "Dạng 1: Tính nhiệt lượng làm sôi và hóa hơi một phần / toàn bộ nước",
+        "method_html": "<ul class='list-disc pl-5 space-y-1'><li>Nếu nước ban đầu chưa sôi ($t_1 < 100^\\circ\\text{C}$): tính $Q_1 = m c (100 - t_1)$ rồi cộng $Q_2 = L \\cdot m_{\\text{hóa hơi}}$.</li><li>Lưu ý phân biệt khối lượng ban đầu $m$ và khối lượng phần thực sự hóa hơi $m_{\\text{hóa hơi}} = k \\cdot m$.</li></ul>",
+        "example": {
+          "title": "Ví dụ 1",
+          "badge": "Hiểu",
+          "question": "Đặt $2\\text{ lít}$ nước ở $20^\\circ\\text{C}$ lên bếp điện có công suất có ích $2000\\text{ W}$. Cho $c = 4200\\text{ J/(kg}\\cdot\\text{K)}$, $L = 2{,}26\\times 10^6\\text{ J/kg}$. Sau $20\\text{ phút}$ đun, còn lại bao nhiêu gam nước trong ấm?",
+          "solution": "<p>Tổng nhiệt bếp truyền trong $20\\text{ phút} = 1200\\text{ s}$: $Q_{\\text{tổng}} = 2000 \\cdot 1200 = 2{,}4\\times 10^6\\text{ J}$.<br>Nhiệt làm nước tăng lên $100^\\circ\\text{C}$: $Q_1 = 2 \\cdot 4200 \\cdot (100 - 20) = 672\\,000\\text{ J}$.<br>Nhiệt dùng để hóa hơi: $Q_2 = 2{,}4\\times 10^6 - 672\\,000 = 1\\,728\\,000\\text{ J}$.<br>Lượng nước đã hóa hơi: $\\Delta m = \\frac{1\\,728\\,000}{2{,}26\\times 10^6} \\approx 0{,}7646\\text{ kg} = 764{,}6\\text{ g}$. Lượng còn lại: $2000 - 764{,}6 = 1235{,}4\\text{ g}$.</p>"
+        }
+      },
+      {
+        "id": 2,
+        "type_number": 2,
+        "type_title": "Dạng 2: Cơ chế điều hòa thân nhiệt bằng mồ hôi và ngưng tụ hơi nước",
+        "method_html": "<ul class='list-disc pl-5 space-y-1'><li>Khi hơi nước ngưng tụ ở $100^\\circ\\text{C}$, nó <strong>tỏa ra</strong> nhiệt lượng $Q = L m_{\\text{hơi}}$ trước khi tiếp tục hạ nhiệt độ xuống $t_{\\text{cb}}$.</li><li>Khi cơ thể đổ mồ hôi bay hơi, lượng nhiệt thoát ra làm mát cơ thể là $Q = L_{\\text{37}^\\circ\\text{C}} \\cdot m_{\\text{mồ hôi}}$.</li></ul>",
+        "example": {
+          "title": "Ví dụ 2",
+          "badge": "Vận dụng",
+          "question": "Sục $100\\text{ g}$ hơi nước ở $100^\\circ\\text{C}$ vào bình cách nhiệt chứa $1\\text{ kg}$ nước ở $20^\\circ\\text{C}$. Cho $c = 4200\\text{ J/(kg}\\cdot\\text{K)}$, $L = 2{,}26\\times 10^6\\text{ J/kg}$. Tính nhiệt độ cân bằng?",
+          "solution": "<p>Kiểm tra $Q_{\\text{ngưng tụ}} = 0{,}1 \\cdot 2{,}26\\times 10^6 = 226\\,000\\text{ J}$, còn nước lạnh cần $1 \\cdot 4200 \\cdot 80 = 336\\,000\\text{ J}$ để lên $100^\\circ\\text{C}$. Vì $226\\,000 < 336\\,000$ nên hơi nước ngưng tụ hết:<br>$0{,}1 \\cdot 2{,}26\\times 10^6 + 0{,}1 \\cdot 4200 \\cdot (100 - t) = 1 \\cdot 4200 \\cdot (t - 20)$<br>$\\Leftrightarrow 226000 + 42000 - 420t = 4200t - 84000 \\Leftrightarrow 4620t = 352000 \\Rightarrow t \\approx 76{,}19^\\circ\\text{C}$.</p>"
+        }
+      }
+    ],
+    "sample_exercises": [
+      {
+        "title": "Ví dụ 1",
+        "badge": "Hiểu",
+        "question": "Đặt $2\\text{ lít}$ nước ở $20^\\circ\\text{C}$ lên bếp điện có công suất có ích $2000\\text{ W}$. Cho $c = 4200\\text{ J/(kg}\\cdot\\text{K)}$, $L = 2{,}26\\times 10^6\\text{ J/kg}$. Sau $20\\text{ phút}$ đun, còn lại bao nhiêu gam nước trong ấm?",
+        "solution": "<p>Tổng nhiệt bếp truyền trong $20\\text{ phút} = 1200\\text{ s}$: $Q_{\\text{tổng}} = 2000 \\cdot 1200 = 2{,}4\\times 10^6\\text{ J}$.<br>Nhiệt làm nước tăng lên $100^\\circ\\text{C}$: $Q_1 = 2 \\cdot 4200 \\cdot (100 - 20) = 672\\,000\\text{ J}$.<br>Nhiệt dùng để hóa hơi: $Q_2 = 2{,}4\\times 10^6 - 672\\,000 = 1\\,728\\,000\\text{ J}$.<br>Lượng nước đã hóa hơi: $\\Delta m = \\frac{1\\,728\\,000}{2{,}26\\times 10^6} \\approx 0{,}7646\\text{ kg} = 764{,}6\\text{ g}$. Lượng còn lại: $2000 - 764{,}6 = 1235{,}4\\text{ g}$.</p>"
+      },
+      {
+        "title": "Ví dụ 2",
+        "badge": "Vận dụng",
+        "question": "Sục $100\\text{ g}$ hơi nước ở $100^\\circ\\text{C}$ vào bình cách nhiệt chứa $1\\text{ kg}$ nước ở $20^\\circ\\text{C}$. Cho $c = 4200\\text{ J/(kg}\\cdot\\text{K)}$, $L = 2{,}26\\times 10^6\\text{ J/kg}$. Tính nhiệt độ cân bằng?",
+        "solution": "<p>Kiểm tra $Q_{\\text{ngưng tụ}} = 0{,}1 \\cdot 2{,}26\\times 10^6 = 226\\,000\\text{ J}$, còn nước lạnh cần $1 \\cdot 4200 \\cdot 80 = 336\\,000\\text{ J}$ để lên $100^\\circ\\text{C}$. Vì $226\\,000 < 336\\,000$ nên hơi nước ngưng tụ hết:<br>$0{,}1 \\cdot 2{,}26\\times 10^6 + 0{,}1 \\cdot 4200 \\cdot (100 - t) = 1 \\cdot 4200 \\cdot (t - 20)$<br>$\\Leftrightarrow 226000 + 42000 - 420t = 4200t - 84000 \\Leftrightarrow 4620t = 352000 \\Rightarrow t \\approx 76{,}19^\\circ\\text{C}$.</p>"
+      }
+    ],
+    "practice_exercises": [
+      {
+        "id": 1,
+        "type_number": 1,
+        "level": "Nhận biết",
+        "title": "Bài 1: Tính nhiệt hóa hơi từ thí nghiệm cân điện tử",
+        "description": "Trong thí nghiệm đo $L$, dùng ấm công suất thực tế $P = 1200\\text{ W}$ đun nước đang sôi. Sau $180\\text{ s}$, số chỉ cân giảm đi $96\\text{ g}$. Xác định giá trị đo được của nhiệt hóa hơi riêng.",
+        "hint": "L = P.Δt / Δm với Δm = 0,096 kg."
+      },
+      {
+        "id": 2,
+        "type_number": 2,
+        "level": "Vận dụng",
+        "title": "Bài 2: Tỏa nhiệt khi hoạt động thể thao",
+        "description": "Một vận động viên chạy bộ tiêu hao công suất tỏa nhiệt dư cần giải phóng $400\\text{ W}$ liên tục trong $30\\text{ phút}$ chủ yếu qua sự bay hơi mồ hôi ($L \\approx 2{,}4\\times 10^6\\text{ J/kg}$ ở nhiệt độ da). Tính lượng mồ hôi đã bay hơi tối thiểu.",
+        "hint": "m = Q / L = P.t / L."
+      }
+    ],
+    "exam": {
+      "title": "Bài kiểm tra kết thúc Bài 6: Nhiệt hóa hơi riêng (28 câu — 50 phút)",
+      "time_limit_minutes": 50,
+      "mcq_points_per_question": 0.25,
+      "tf_points_per_question": 1,
+      "short_points_per_question": 0.25,
+      "mcq_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Nhiệt hóa hơi riêng",
+          "question": "Một động cơ hơi nước cần một nồi hơi \"súp de\" để đun nước sôi tạo hơi. Việc giãn nở của hơi tạo áp lực đẩy lên pit-tông hay các cánh turbine, khi đó chuyển động thẳng được chuyển thành chuyển động quay để quay bánh xe hay truyền động cho các bộ phận cơ khí khác. Động cơ này có nguyên tắc hoạt động dựa trên.",
+          "options": [
+            "Định luật I của nhiệt động lực học.",
+            "Mô hình động học phân tử về cấu tạo chất.",
+            "Định luật II Newton.",
+            "Định luật Jun Len xơ."
+          ],
+          "image": ""
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "topic": "Nhiệt hóa hơi riêng",
+          "question": "Chọn câu đúng. Trong quá trình hóa hơi một lượng chất lỏng ở nhiệt độ sôi:",
+          "options": [
+            "nhiệt độ chất lỏng không thay đổi.",
+            "thể tích khối chất lỏng không thay đổi.",
+            "nhiệt độ của vật tăng liên tục.",
+            "nhiệt độ của chất lỏng giảm liên tục."
+          ],
+          "image": ""
+        },
+        {
+          "id": 3,
+          "level": "Nhận biết",
+          "topic": "Cấu trúc của chất & Sự chuyển thể",
+          "question": "Quá trình một chất chuyển từ thể lỏng sang thể rắn được gọi là quá trình",
+          "options": [
+            "đông đặc.",
+            "ngưng tụ.",
+            "ngưng kết.",
+            "hóa hơi."
+          ],
+          "image": ""
+        },
+        {
+          "id": 4,
+          "level": "Hiểu",
+          "topic": "Nhiệt hóa hơi riêng",
+          "question": "Biết nhiệt hóa hơi riêng của nước ở $100^\\circ$C là $L = 2{,}3\\cdot 10^6\\text{ J/kg}$. Nhiệt lượng cần cung cấp để làm hóa hơi hoàn toàn $0,6\\text{ kg}$ nước ở $100^\\circ$C là:",
+          "options": [
+            "2760 kJ.",
+            "600 kJ.",
+            "1380 kJ.",
+            "690 kJ."
+          ],
+          "image": ""
+        },
+        {
+          "id": 5,
+          "level": "Nhận biết",
+          "topic": "Nhiệt hóa hơi riêng",
+          "question": "Đơn vị đo nhiệt hóa hơi riêng trong hệ SI là:",
+          "options": [
+            "$\\text{J/(kg}\\cdot\\text{K)}$.",
+            "$\\text{J/kg}$.",
+            "$\\text{J/K}$.",
+            "$\\text{kg/J}$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 6,
+          "level": "Nhận biết",
+          "topic": "Cấu trúc của chất & Sự chuyển thể",
+          "question": "Quá trình mà một chất chuyển trực tiếp từ thể lỏng sang thể rắn được gọi là quá trình nào sau đây?",
+          "options": [
+            "Nóng chảy.",
+            "Ngưng tụ.",
+            "Đông đặc.",
+            "Ngưng kết."
+          ],
+          "image": ""
+        },
+        {
+          "id": 7,
+          "level": "Hiểu",
+          "topic": "Nhiệt hóa hơi riêng",
+          "question": "Một ấm siêu tốc chứa đầy $1{,}7\\text{ lít}$ nước ở $25^\\circ\\text{C}$. Biết nước có khối lượng riêng $1000\\text{ kg/m}^3$ và nhiệt dung riêng $4200\\text{ J/(kg}\\cdot\\text{K)}$. Nhiệt lượng cần thiết để đun sôi lượng nước trên (ở $100^\\circ\\text{C}$) là:",
+          "options": [
+            "$535,5 kJ$ .",
+            "315 kJ.",
+            "420 kJ.",
+            "714 kJ."
+          ],
+          "image": ""
+        },
+        {
+          "id": 8,
+          "level": "Hiểu",
+          "topic": "Nhiệt hóa hơi riêng",
+          "question": "Theo thang nhiệt độ Celsius, khoảng cách giữa nhiệt độ đóng băng đến nhiệt độ sôi của nước tinh khiết được chia thành",
+          "options": [
+            "100 phần bằng nhau, mỗi phần ứng với $1^{\\circ}C$",
+            "100 phần bằng nhau, mỗi phần ứng với 1 K .",
+            "100 phần bằng nhau, mỗi phần ứng với $1^{\\circ}F$ .",
+            "10 phần bằng nhau, mỗi phần ứng với $1^{\\circ}C$"
+          ],
+          "image": ""
+        },
+        {
+          "id": 9,
+          "level": "Hiểu",
+          "topic": "Nhiệt hóa hơi riêng",
+          "question": "Theo thang nhiệt độ Celsius, từ nhiệt độ đông đặc đến nhiệt độ sôi của nước tinh khiết ở áp suất tiêu chuẩn được chia thành",
+          "options": [
+            "100 phần bằng nhau, mỗi phần ứng với $1 ^{\\circ}C$ .",
+            "100 phần bằng nhau, mỗi phần ứng với $1 ^{\\circ}F$ .",
+            "99 phần bằng nhau, mỗi phần ứng với $1 K$ .",
+            "10 phần bằng nhau, mỗi phần ứng với $1 ^{\\circ}C$ ."
+          ],
+          "image": ""
+        },
+        {
+          "id": 10,
+          "level": "Hiểu",
+          "topic": "Nhiệt hóa hơi riêng",
+          "question": "Sự hóa hơi có thể xảy ra dưới hình thức nào?",
+          "options": [
+            "Bay hơi và sôi.",
+            "Bay hơi và nóng chảy.",
+            "Nóng chảy và thăng hoa.",
+            "Sôi và đông đặc."
+          ],
+          "image": ""
+        },
+        {
+          "id": 11,
+          "level": "Hiểu",
+          "topic": "Nhiệt hóa hơi riêng",
+          "question": "Điểm đóng băng và sôi của nước theo thang Kelvin là",
+          "options": [
+            "$0\\text{ K}$ và $100\\text{ K}$.",
+            "$100 ^{0}F$ và $200 ^{0}F$ .",
+            "$32 ^{0}F$ và $212 ^{0}F$ .",
+            "$273\\text{ K}$ và $373\\text{ K}$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 12,
+          "level": "Hiểu",
+          "topic": "Nhiệt hóa hơi riêng",
+          "question": "Khi chất đang ở nhiệt độ hóa hơi",
+          "options": [
+            "ta có thể làm thí nghiệm xác định nhiệt dung riêng của chất đó.",
+            "ta có thể làm thí nghiệm để xác định nhiệt hóa hơi riêng của chất đó.",
+            "ta có thể làm thí nghiệm để xác định được cả nhiệt dung riêng và nhiệt hóa hơi riêng của chất đó.",
+            "ta không thể làm thí nghiệm để xác định được nhiệt dung riêng hay nhiệt hóa hơi riêng của chất đó."
+          ],
+          "image": ""
+        },
+        {
+          "id": 13,
+          "level": "Vận dụng",
+          "topic": "Nhiệt hóa hơi riêng",
+          "question": "Để xác định nhiệt độ của một lò nung, người ta đưa vào trong lò một miếng sắt có khối lượng 50 g. Khi miếng sắt có nhiệt độ bằng nhiệt độ của lò, người ta lấy ra và thả nó vào một nhiệt lượng kế chứa 900 g nước ở nhiệt độ $17^{\\circ}C$ . Khi đó nhiệt độ của nước tăng lên đến $23^{\\circ}C$ , biết nhiệt dung riêng của sắt là $460 J/(kg$ . K), của nước là $4200 J/(kg$ . K). Nhiệt độ của lò xấp xỉ bằng bao nhiêu (không xét đến hiện tượng hóa hơi)?",
+          "options": [
+            "$986^{\\circ}C$",
+            "1009 K .",
+            "986 K.",
+            "$1009^{\\circ}C$"
+          ],
+          "image": ""
+        },
+        {
+          "id": 14,
+          "level": "Hiểu",
+          "topic": "Nhiệt hóa hơi riêng",
+          "question": "Biết nhiệt hóa hơi riêng của nước ở $100^\\circ$C là $L = 2{,}3\\cdot 10^6\\text{ J/kg}$. Nhiệt lượng cần cung cấp để làm hóa hơi hoàn toàn $1,6\\text{ kg}$ nước ở $100^\\circ$C là:",
+          "options": [
+            "1840 kJ.",
+            "7360 kJ.",
+            "1600 kJ.",
+            "3680 kJ."
+          ],
+          "image": ""
+        },
+        {
+          "id": 15,
+          "level": "Vận dụng",
+          "topic": "Nhiệt hóa hơi riêng",
+          "question": "Hình bên dưới là đường biểu diễn sự thay đổi nhiệt độ theo thời gian của nước khi được đun nóng và để nguội. Thời gian xảy ra sự sôi là",
+          "options": [
+            "8 phút.",
+            "2 phút.",
+            "4 phút.",
+            "6 phút."
+          ],
+          "image": "assets/vatly12/v12c0_05842a_39d935a833.png"
+        },
+        {
+          "id": 16,
+          "level": "Vận dụng",
+          "topic": "Nhiệt hóa hơi riêng",
+          "question": "Lấy 0,01 kg hơi nước ở 100$^{0}$C cho ngưng tụ trong bình nhiệt lượng kế chứa 0,2kg nước ở 9,5$^{0}$C. Nhiệt độ cuối cùng đo được là 40$^{0}$C. Cho nhiệt dung riêng của nước là C = 4180J/kg.K. Hãy tính nhiệt hóa hơi của nước?",
+          "options": [
+            "6,9.10$^{6}$ J/kg.",
+            "2,3.10$^{6}$ J/kg",
+            "4,6.10$^{6}$ J/kg.",
+            "3,2.10$^{6}$ J/kg."
+          ],
+          "image": ""
+        },
+        {
+          "id": 17,
+          "level": "Vận dụng",
+          "topic": "Nhiệt hóa hơi riêng",
+          "question": "Ấm nhôm khối lượng 500 g đựng 2 kg nước ở $20^{\\circ}C$ . Biết nhiệt dung riêng của nước và nhôm lần lượt là $4200 J/kg$ .K và $920 J/kg$ .K. Nhiệt lượng cần cung cấp để nước đạt đến nhiệt độ sôi $100^{\\circ}C$ khi áp suất ở điều kiện tiêu chuẩn là",
+          "options": [
+            "$36,8 kJ$ .",
+            "$708,8 kJ$ .",
+            "672 kJ .",
+            "$635,2 kJ$"
+          ],
+          "image": ""
+        },
+        {
+          "id": 18,
+          "level": "Vận dụng",
+          "topic": "Nhiệt hóa hơi riêng",
+          "question": "Khi nước đang sôi trong một ấm điện, ấm cung cấp cho nước $240\\text{ kJ}$ thì số chỉ của cân đặt dưới ấm giảm $100\\text{ g}$. Bỏ qua hao phí, giá trị nhiệt hoá hơi riêng của nước thu được từ phép đo này là",
+          "options": [
+            "$4{,}2\\cdot 10^6\\text{ J/kg}$.",
+            "$2{,}4\\cdot 10^3\\text{ J/kg}$.",
+            "$2{,}4\\cdot 10^6\\text{ J/kg}$.",
+            "$2{,}4\\cdot 10^4\\text{ J/kg}$."
+          ],
+          "image": ""
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Cấu trúc của chất & Sự chuyển thể",
+          "question": "Chất rắn vô định hình có đặc điểm và tính chất là:",
+          "items": [
+            {
+              "id": "a",
+              "text": "có tính đẳng hướng."
+            },
+            {
+              "id": "b",
+              "text": "có cấu trúc tinh thể."
+            },
+            {
+              "id": "c",
+              "text": "có dạng hình học xác định."
+            },
+            {
+              "id": "d",
+              "text": "có nhiệt độ nóng chảy không xác định."
+            }
+          ],
+          "image": ""
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "topic": "Cấu trúc của chất & Sự chuyển thể",
+          "question": "Khi cho hai vật tiếp xúc với nhau thì",
+          "items": [
+            {
+              "id": "a",
+              "text": "nhiệt lượng luôn tự truyền từ vật có nhiệt độ cao hơn sang vật có nhiệt độ thấp hơn."
+            },
+            {
+              "id": "b",
+              "text": "hai vật không trao đổi nhiệt với nhau nếu khối lượng của chúng bằng nhau."
+            },
+            {
+              "id": "c",
+              "text": "nhiệt lượng luôn tự truyền từ vật có nội năng lớn hơn sang vật có nội năng nhỏ hơn."
+            },
+            {
+              "id": "d",
+              "text": "hai vật không trao đổi nhiệt với nhau nếu nhiệt độ của chúng bằng nhau."
+            }
+          ],
+          "image": ""
+        },
+        {
+          "id": 3,
+          "level": "Hiểu",
+          "topic": "Nhiệt hóa hơi riêng",
+          "question": "Một ấm điện có công suất $500 W$ chứa $300 g$ nước ở $20 ^{\\circ}C$ . Biết nhiệt dung riêng và nhiệt hoá hơi riêng của nước lần lượt là $4180 J/kgK$ và $2,3\\cdot 10^{6} J/kg$ . Giả sử nước sôi ở điều kiện chuẩn và không có sự trao đổi nhiệt với môi trường xung quanh.",
+          "items": [
+            {
+              "id": "a",
+              "text": "[TH] Thời gian tối thiểu để đun sôi nước là 2 phút."
+            },
+            {
+              "id": "b",
+              "text": "[VD] Khi nước sôi, nếu tiếp tục đun thì khối lượng nước hoá hơi trong mỗi phút xấp xỉ $13 g .$"
+            },
+            {
+              "id": "c",
+              "text": "[NB] Trong quá trình nước sôi, nhiệt độ của nước không đổi."
+            },
+            {
+              "id": "d",
+              "text": "[TH] Nếu ấm điện chứa lượng nước trên được đun trên núi cao thì thời gian để nước trong ấm sôi sẽ lâu hơn so với trong điều kiện chuẩn."
+            }
+          ],
+          "image": ""
+        },
+        {
+          "id": 4,
+          "level": "Vận dụng",
+          "topic": "Nhiệt hóa hơi riêng",
+          "question": "Vận động viên chạy Marathon mất rất nhiều nước trong thi đấu. Các vận động viên thường chỉ có thể chuyển hoá khoảng $20\\%$ năng lượng hoá học dự trữ trong cơ thể thành năng lượng dùng cho các hoạt động của cơ thể, đặt biệt là hoạt động chạy. Phần năng lượng còn lại chuyển thành nhiệt thải ra ngoài nhờ sự bay hơi của nước qua hô hấp và da để giữ cho nhiệt độ của cơ thể không đổi. Một vận động viên đã dùng hết 11000 kJ trong cuộc thi. Coi nhiệt độ cơ thể của vận động viên hoàn toàn không đổi và nhiệt hoá hơi riêng của nước trong cơ thể vận động viên là $2,45\\cdot 10^{6} J/kg$ . Biết khối lượng riêng của nước là $1000 kg/m^{3}$",
+          "items": [
+            {
+              "id": "a",
+              "text": "Khi vận động viên thi đấu thì năng lượng hóa học trong cơ thể được giải phóng, năng lượng này dùng cho các hoạt động của cơ thể và làm nóng cơ thể, để đảm bảo nhiệt độ của cơ thể không thay đổi thì phần nhiệt năng này được giải phóng ra khỏi cơ thể nhờ sự bay hơi của nước."
+            },
+            {
+              "id": "b",
+              "text": "Có $70\\%$ năng lượng chuyển hoá thành nhiệt năng thải ra ngoài nhờ sự bay hơi của nước qua hô hấp và da để giữ cho nhiệt độ của cơ thể không đồi."
+            },
+            {
+              "id": "c",
+              "text": "Năng lượng dùng cho các hoạt động của cơ thể là 8800 kJ"
+            },
+            {
+              "id": "d",
+              "text": "Lượng nước thoát ra ngoài cơ thể vận động viên trong cuộc thi trên xấp xỉ 3,59 lít."
+            }
+          ],
+          "image": "assets/vatly12/v12c0_476c97_b19ec5d854.png"
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Nhiệt hóa hơi riêng",
+          "question": "Lượng nước sôi có trong một chiếc ấm có khối lượng m = 300 g. Đun nước tới nhiệt độ sôi, dưới áp suất khí quyển bằng 1atm. Cho nhiệt hóa hơi riêng của nước là 2,3.10$^{6}$ J/kg. Tính Nhiệt lượng cần thiết để có m’ = 100 g nước hóa thành hơi theo đơn vị kJ và làm tròn đến hàng đơn vị.",
+          "image": "assets/vatly12/v12c1_f81f75_cc146b6ebb.jpg"
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "topic": "Nhiệt hóa hơi riêng",
+          "question": "Tính nhiệt lượng cần thiết để đun 300g nước có nhiệt độ ban đầu 20$^{0}$C đến khi sôi ở áp suất tiêu chuẩn. Cho nhiệt dung riêng là 4180J/kg.K. (theo đơn vị kJ và làm tròn đến hàng đơn vị)",
+          "image": ""
+        },
+        {
+          "id": 3,
+          "level": "Hiểu",
+          "topic": "Nhiệt hóa hơi riêng",
+          "question": "Nhiệt dung riêng của nước 4180J/kg.K. Để 500g nước tăng lên 50$^{0}$C thì cần cung cấp bao nhiêu kJ nhiệt lượng? (làm tròn đến hàng đơn vị)",
+          "image": ""
+        },
+        {
+          "id": 4,
+          "level": "Hiểu",
+          "topic": "Nhiệt hóa hơi riêng",
+          "question": "Tính nhiệt lượng cần thiết để đun 100g nước có nhiệt độ ban đầu 30$^{0}$C đến khi sôi ở áp suất tiêu chuẩn. Cho nhiệt dung riêng là 4180J/kg.K (tính theo đơn vị kJ và làm tròn đến 1 chữ số thập phân)",
+          "image": ""
+        },
+        {
+          "id": 5,
+          "level": "Vận dụng",
+          "topic": "Nhiệt hóa hơi riêng",
+          "question": "Điểm cố định dưới (điểm đóng băng của nước tinh khiết ở áp suất 1 atm) và điểm cố định trên (điểm sôi của nước tinh khiết ở ở áp suất 1 atm) của một nhiệt kế hỏng lần lượt là $-2^{\\circ}C$ và $102^{\\circ}C$ . Nếu số chỉ nhiệt độ đo bởi nhiệt kế này là $50^{\\circ}C$ thì nhiệt độ này theo thang Celsius là bao nhiêu?",
+          "image": ""
+        },
+        {
+          "id": 6,
+          "level": "Vận dụng",
+          "topic": "Nhiệt hóa hơi riêng",
+          "question": "Nhiệt lượng cần cung cấp để làm hóa hơi hoàn toàn $200\\text{ g}$ nước ở $100^\\circ\\text{C}$ là bao nhiêu kJ? Cho biết nhiệt hóa hơi riêng của nước là $2{,}45\\cdot 10^6\\text{ J/kg}$.",
+          "image": "assets/vatly12/v12c1_f81f75_f73c2e6304.png"
+        }
+      ]
+    },
+    "homework": {
+      "essay": [
+        {
+          "title": "Bài tập về nhà 1",
+          "description": "Cần cung cấp bao nhiêu $\\text{kJ}$ để chuyển hoàn toàn $500\\text{ g}$ nước đá ở $0^\\circ\\text{C}$ thành hơi nước ở $100^\\circ\\text{C}$? Cho $\\lambda = 3{,}34\\times 10^5\\text{ J/kg}$, $c = 4200\\text{ J/(kg}\\cdot\\text{K)}$, $L = 2{,}26\\times 10^6\\text{ J/kg}$.",
+          "hint": "Cộng 3 giai đoạn: tan chảy 0°C -> đun 0 lên 100°C -> hóa hơi 100°C."
+        },
+        {
+          "title": "Bài tập về nhà 2",
+          "description": "Giải thích vì sao quạt máy không làm giảm nhiệt độ không khí trong phòng nhưng lại giúp người ngồi trước quạt cảm thấy mát hơn rõ rệt?",
+          "hint": "Quạt tăng tốc độ bay hơi mồ hôi trên bề mặt da, hút nhiệt hóa hơi L từ cơ thể."
+        }
+      ],
+      "exam": {
+        "title": "BTVN Trắc nghiệm mở rộng — Bài 6: Nhiệt hóa hơi riêng (28 câu — 50 phút)",
+        "time_limit_minutes": 50,
+        "mcq_points_per_question": 0.25,
+        "tf_points_per_question": 1,
+        "short_points_per_question": 0.25,
+        "mcq_questions": [
+          {
+            "id": 1,
+            "level": "Nhận biết",
+            "topic": "Nhiệt hóa hơi riêng",
+            "question": "Cách nào sau đây không làm chất lỏng bay hơi nhanh hơn?",
+            "options": [
+              "Tăng nhiệt độ môi trường.",
+              "Tăng diện tích bề mặt chất lỏng.",
+              "Tăng độ ẩm không khí.",
+              "Thổi không khí qua bề mặt chất lỏng."
+            ],
+            "image": ""
+          },
+          {
+            "id": 2,
+            "level": "Nhận biết",
+            "topic": "Nhiệt hóa hơi riêng",
+            "question": "Có 4 bình giống hệt nhau, vỏ dẫn nhiệt, chứa cùng một loại chất lỏng ở nhiệt độ ban đầu $6^{\\circ}C$ . Biết thể tích chất lỏng trong các bình I, II, III và IV lần lượt là 5 lít, 4 lít, 2 lít và 0,5 lít. Sử dụng các đèn cồn giống hệt nhau để đun nóng các bình trên. Sau thời gian 3 phút kể từ khi bắt đầu đun, chất lỏng trong các bình chưa sôi, người ta sử dụng các nhiệt kế giống nhau để đồng thời đo nhiệt độ của chất lỏng trong các bình. Giá trị nhiệt độ đo được ở bình nào là lớn nhất?",
+            "options": [
+              "Bình III.",
+              "Bình I.",
+              "Bình II",
+              "Bình IV."
+            ],
+            "image": "assets/vatly12/v12c0_063e5e_aa29135c70.png"
+          },
+          {
+            "id": 3,
+            "level": "Nhận biết",
+            "topic": "Nhiệt hóa hơi riêng",
+            "question": "Trong một nhà máy điện, nước được đun nóng từ $25^{\\circ}C$ đến $100^{\\circ}C$ , sau đó bay hơi để chạy tuabin. Biết rằng khối lượng nước là 10 kg , tính nhiệt lượng cần thiết để thực hiện quá trình này để nước bay hơi hoàn toàn. (Nhiệt dung riêng của nước là $4,18 kJ/kgK$ , nhiệt hóa hơi riêng của nước là $2260 kJ/kg$ )",
+            "options": [
+              "250 kJ",
+              "4180 kJ",
+              "251800 kJ",
+              "25735 kJ"
+            ],
+            "image": ""
+          },
+          {
+            "id": 4,
+            "level": "Nhận biết",
+            "topic": "Nhiệt hóa hơi riêng",
+            "question": "Một thước cm được đặt dọc theo một nhiệt kế thuỷ ngân chưa được chia vạch như hình bên dưới. Trên nhiệt kế chỉ đánh dấu điểm đóng băng và điểm sôi của nước tinh khiết ở áp suất tiêu chuẩn. Giá trị nhiệt độ đang hiển thị trên nhiệt kế là bao nhiêu?",
+            "options": [
+              "$44^{\\circ}C$ .",
+              "$56^{\\circ}C$ .",
+              "$60^{\\circ}C$ .",
+              "$66^{\\circ}C$ ."
+            ],
+            "image": "assets/vatly12/v12c0_7a0e30_1659d6c888.jpg"
+          },
+          {
+            "id": 5,
+            "level": "Nhận biết",
+            "topic": "Nhiệt hóa hơi riêng",
+            "question": "Nhiệt hóa hơi riêng của một chất lỏng là",
+            "options": [
+              "nhiệt lượng cần thiết để $1 kg$ chất lỏng đó hóa hơi hoàn toàn.",
+              "nhiệt lượng cần thiết để $1 kg$ chất lỏng đó hóa hơi hoàn toàn ở nhiệt độ sôi.",
+              "nhiệt lượng cần thiết để $1 g$ chất lỏng đó hóa hơi hoàn toàn ở nhiệt độ phòng.",
+              "nhiệt lượng cần thiết để một mẫu chất lỏng đó hóa hơi hoàn toàn ở nhiệt độ sôi."
+            ],
+            "image": ""
+          },
+          {
+            "id": 6,
+            "level": "Nhận biết",
+            "topic": "Nhiệt hóa hơi riêng",
+            "question": "Một nhà máy nhiệt điện sử dụng hơi nước để làm quay tua bin, mỗi giờ nhà máy sản xuất ra $6,5\\cdot 10^{5}kWh$ điện năng. Biết nhiệt hóa hơi riêng của nước là $2,3\\cdot 10^{6} J/kg$ và $35\\%$ năng lượng để làm nước hóa hơi ở nhiệt độ sôi chuyển thành điện năng. Khối lượng nước đã hóa hơi để tạo ra điện năng của nhà máy này trong 24 giờ xấp xỉ",
+            "options": [
+              "2, 4.10 $^{4}$ tấn.",
+              "$7,0.10^{4} kg$ .",
+              "$7,0.10^{4}$ tấn.",
+              "$2,4\\cdot 10^{4} kg$ ."
+            ],
+            "image": ""
+          },
+          {
+            "id": 7,
+            "level": "Nhận biết",
+            "topic": "Nhiệt hóa hơi riêng",
+            "question": "Để xác định nhiệt hóa hơi của nước, người ta làm thí nghiệm sau. Đưa l0g hơi nước ở nhiệt độ 100$^{0}$C vào một nhiệt lượng kế chứa 290g nước ở 20$^{0}$C. Nhiệt độ cuối của hệ là 40$^{0}$C. Hãy tính nhiệt hóa hơi của nước, cho biết nhiệt dung của nhiệt lượng kế là 46J/độ, nhiệt dung riêng của nước là 4,18J/g.độ.",
+            "options": [
+              "6900 J/g.",
+              "2265,6J/g",
+              "4600 J/g.",
+              "3200 J/g."
+            ],
+            "image": ""
+          },
+          {
+            "id": 8,
+            "level": "Hiểu",
+            "topic": "Nhiệt hóa hơi riêng",
+            "question": "Câu nào dưới đây là không đúng khi nói về sự bay hơi của các chất lỏng?",
+            "options": [
+              "Sự bay hơi là quá trình chuyển từ thể lỏng sang thể hơi (hay thể khí) xảy ra ở cả bên trong và trên bề mặt chất lỏng.",
+              "Sự bay hơi của chất lỏng xảy ra ở nhiệt độ bất kì.",
+              "Sự bay hơi là quá trình chuyển từ thể lỏng sang thể hơi (hay thể khí) xảy ra ở bề mặt chất long.",
+              "Quá trình chuyển từ thể khí sang thể lỏng là sự ngưng tụ."
+            ],
+            "image": ""
+          },
+          {
+            "id": 9,
+            "level": "Hiểu",
+            "topic": "Nhiệt hóa hơi riêng",
+            "question": "Chọn phát biểu đúng về định nghĩa của sự bay hơi?",
+            "options": [
+              "Sự chuyển từ thể rắn sang thể hơi gọi là sự bay hơi.",
+              "Sự chuyển từ thể hơi sang thể rắn gọi là sự bay hơi.",
+              "Sự chuyển từ thể lỏng sang thể hơi gọi là sự bay hơi.",
+              "Sự chuyển từ thể hơi sang thể lỏng gọi là sự bay hơi."
+            ],
+            "image": ""
+          },
+          {
+            "id": 10,
+            "level": "Hiểu",
+            "topic": "Nhiệt hóa hơi riêng",
+            "question": "Điểm đóng băng và sôi của nước theo thang Fahrenheit là",
+            "options": [
+              "$0 ^{0}F$ và $100 ^{0}F$ .",
+              "$100 ^{0}F$ và $200 ^{0}F$ .",
+              "$32 ^{0}F$ và $212 ^{0}F$ .",
+              "$22 ^{0}F$ và $202 ^{0}F$ ."
+            ],
+            "image": ""
+          },
+          {
+            "id": 11,
+            "level": "Hiểu",
+            "topic": "Nhiệt hóa hơi riêng",
+            "question": "Nhiệt độ sôi của nước biển ở điều kiện $1,0 atm$ xấp xỉ",
+            "options": [
+              "102 K.",
+              "$102^{\\circ}C$ .",
+              "$102^{\\circ}F$ .",
+              "102 J."
+            ],
+            "image": ""
+          },
+          {
+            "id": 12,
+            "level": "Hiểu",
+            "topic": "Nhiệt hóa hơi riêng",
+            "question": "Nhiệt hóa hơi riêng của nước là $2,3\\cdot 10^{6} J/kg$ . Câu nào dưới đây là đúng?",
+            "options": [
+              "Một lượng nước bất kỳ cần thu một nhiệt lượng là $2,3\\cdot 10^{6} J$ để bay hơi hoàn toàn.",
+              "Mỗi kilôgam nước cần thu một lượng nhiệt là $2,3\\cdot 10^{6} J$ để bay hơi hoàn toàn.",
+              "Mỗi kilôgam nước sẽ tỏa ra một lượng nhiệt là $2,3\\cdot 10^{6} J$ khi bay hơi hoàn toàn ở nhiệt độ sôi.",
+              "Mỗi kilôgam nước cần thu một lượng nhiệt là $2,3\\cdot 10^{6} J$ để bay hơi hoàn toàn ở nhiệt độ sôi và áp suất chuẩn."
+            ],
+            "image": ""
+          },
+          {
+            "id": 13,
+            "level": "Hiểu",
+            "topic": "Nhiệt hóa hơi riêng",
+            "question": "Biết nhiệt hoá hơi riêng của nước là $L=2,3\\cdot 10^{6} J/Kg$ . Nhiệt lượng cần cung cấp để làm bay hơi hoàn toàn 100 g nước ở $100^{\\circ}C$ là",
+            "options": [
+              "$23\\cdot 10^{6} J$ .",
+              "$2,3.10^{6}$ J.",
+              "$2,3\\cdot 10^{5} J$ .",
+              "$23\\cdot 10^{5}$ J."
+            ],
+            "image": ""
+          },
+          {
+            "id": 14,
+            "level": "Vận dụng",
+            "topic": "Nhiệt hóa hơi riêng",
+            "question": "Hình bên là giản đồ mô tả sự tăng nhiệt độ $\\left(^{\\circ}C\\right.$ ) theo thời gian (phút) của một hợp chất dưới áp suất khí quyển. Dựa vào bảng tra nhiệt độ sôi và nhiệt độ nóng chảy được cho sẵn, hãy xác định tên của hợp chất đó\n\nHình 1. Đồ thị $t^{\\circ}C-t$ (phút) của một hợp chất Bảng 2. Nhiệt độ nóng chảy và nhiệt\n<div class=\"overflow-x-auto my-2\"><table class=\"w-full text-xs sm:text-sm border-collapse border border-slate-500/40\"><tr><th class=\"px-2.5 py-1.5 border border-slate-500/40 font-bold bg-sky-500/10 text-center\">Hợp chất</th><th class=\"px-2.5 py-1.5 border border-slate-500/40 font-bold bg-sky-500/10 text-center\">Nhiệt độ nóng chảy</th><th class=\"px-2.5 py-1.5 border border-slate-500/40 font-bold bg-sky-500/10 text-center\">Nhiệt độ sôi</th></tr><tr><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">X</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">$20^{\\circ}C$</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">$140^{\\circ}C$</td></tr><tr><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">Y</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">$40^{\\circ}C$</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">$140^{\\circ}C$</td></tr><tr><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">Z</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">$70^{\\circ}C$</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">$180^{\\circ}C$</td></tr><tr><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">T</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">$70^{\\circ}C$</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">$140^{\\circ}C$</td></tr></table></div>",
+            "options": [
+              "Hợp chất này có thể là X",
+              "Hợp chất này có thể là Y",
+              "Hợp chất này có thể là $Z$",
+              "Hợp chất này có thể là $T$"
+            ],
+            "image": "assets/vatly12/v12c0_4c51cd_94a46b0854.png"
+          },
+          {
+            "id": 15,
+            "level": "Vận dụng",
+            "topic": "Nhiệt hóa hơi riêng",
+            "question": "Để diệt trừ các bào tử nấm và kích thích quá trình này mầm của hạt giống lúa, người nông dân đã sử dụng một kinh nghiệm dân gian là ngâm chúng vào trong nước ấm theo công thức \"hai sôi, ba lạnh\". Tức là nước ấm ở nhiệt độ $T_{A}\\left(^{\\circ}C\\right)$ sẽ đượ̛ tạ̣o ra bằng cách pha hai phần nước sôi $\\left(100^{\\circ}C\\right)$ với ba phần nước lạnh $T_{L}\\left(^{\\circ}C\\right)$ Chọn biểu thức đúng.",
+            "options": [
+              "$T_{A}=\\frac{200+3 T_{L}}{2}$",
+              "$T_{A}=\\frac{200+2 T_{L}}{3}$",
+              "$T_{A}=\\frac{100+3T_{L}}{2}$",
+              "$T_{A}=\\frac{200+3 T_{L}}{5}$"
+            ],
+            "image": ""
+          },
+          {
+            "id": 16,
+            "level": "Vận dụng",
+            "topic": "Nhiệt hóa hơi riêng",
+            "question": "Giả thiết rằng rượu ethylic có nhiệt hoá hơi riêng là $0,9\\cdot 10^{6} J/kg$ và khối lượng riêng là $0,8 kg/$ lít. Nhiệt lượng cần thiết để 10 lít rượu ethylic hoá hơi hoàn toàn ở nhiệt độ sôi là:",
+            "options": [
+              "$7,2.10^{3} J$",
+              "$7,2.10^{6} J$",
+              "$1,125.10^{5} J$",
+              "$9.10^{5} J$"
+            ],
+            "image": ""
+          },
+          {
+            "id": 17,
+            "level": "Vận dụng",
+            "topic": "Nhiệt hóa hơi riêng",
+            "question": "Biết nhiệt dung riêng của nước là $4200 J/(kg\\cdot K)$ , nhiệt hóa hơi riêng của nước ở $100^{\\circ}C$ là $2,26.10^{6} J/kg$ . Nhiệt lượng cần thiết để làm cho 500 g nước ở $20^{\\circ}C$ chuyển hoàn toàn thành hơi nước ở $100^{\\circ}C$ là",
+            "options": [
+              "1298 kJ .",
+              "1130 kJ .",
+              "168 kJ .",
+              "2596 kJ ."
+            ],
+            "image": ""
+          },
+          {
+            "id": 18,
+            "level": "Vận dụng",
+            "topic": "Nhiệt hóa hơi riêng",
+            "question": "Bạn Mạnh đun sôi 1 kg nước từ $25^{\\circ}C$ bằng một ấm điện. Sau khi nước sôi một thời gian, bạn Mạnh mới ngắt điện và rót hết lượng nước sôi còn lại trong ấm vào một phích nước. Biết rằng trong phích nước đã có sẵn 200 g nước ở $60^{\\circ}C$ và nhiệt độ nước trong phích khi cân bằng nhiệt là $92^{\\circ}C$ . Bỏ qua sự trao đổi nhiệt của nước với môi trường và ruột phích. Cho nhiệt dung riêng của nước $c=4200 J/(kg.K)$ , nhiệt hoá hơi của nước $L=2,3.10^{6} J/kg$ ; nước sôi ở $100^{\\circ}C$ ; phích nước có dung tích đủ lớn. Nhiệt lượng mà ấm đã cung cấp cho nước trong quá trình đun nói trên là",
+            "options": [
+              "775 kJ .",
+              "460 kJ .",
+              "315 kJ .",
+              "556 kJ ."
+            ],
+            "image": ""
+          }
+        ],
+        "true_false_questions": [
+          {
+            "id": 1,
+            "level": "Nhận biết",
+            "topic": "Nhiệt hóa hơi riêng",
+            "question": "Trong bữa ăn tối, một gia đình dùng bếp điện để chiên một lát thịt mỏng khối lượng 250 gam. Giả sử lượng nước trong lát thịt chiếm $70\\%$ tổng khối lượng. Biết rằng lát thịt chín khi $40\\%$ khối lượng nước bay hơi. Công suất điện của bếp là 1200 W . Cho rằng nhiệt lượng lát thịt thu vào (chiếm $80\\%$ nhiệt lượng do bếp tỏa ra) chủ yếu do nước trong lát thịt hấp thụ để bay hơi. Nhiệt hóa hơi riêng của nước trong lát thịt ở nhiệt độ bề mặt chảo đã nóng là $13,8\\cdot 10^{6} J/kg$ . Giả sử trong giai đoạn làm nóng chảo lượng nước trong lát thịt bay hơi không đáng kể.",
+            "items": [
+              {
+                "id": "a",
+                "text": "Khối lượng nước trong lát thịt là $0,25 kg$ ."
+              },
+              {
+                "id": "b",
+                "text": "Nhiệt lượng có ích để nấu chín lát thịt là $0,966MJ$ ."
+              },
+              {
+                "id": "c",
+                "text": "Điện năng bếp tiêu thụ để nấu chín lát thịt xấp xỉ $1,2MJ$ ."
+              },
+              {
+                "id": "d",
+                "text": "Thời gian để nấu chín lát thịt gần 17 phút."
+              }
+            ],
+            "image": ""
+          },
+          {
+            "id": 2,
+            "level": "Nhận biết",
+            "topic": "Nhiệt hóa hơi riêng",
+            "question": "Một vòi nước nóng trong nhà bếp nhà bạn Nam có thể cung cấp nước sôi ngay lập tức. Nước đi qua một bộ làm nóng bằng điện bên trong vòi. Nhiệt độ nước vào bộ phận làm nóng: $25^{\\circ}C$ , nhiệt độ nước sôi: $100^{\\circ}C$ . Khi mở vòi nước, Nam đo được cường độ dòng điện qua bộ làm nóng là 13 A , đồng thời điện áp ổn định là 230 V.",
+            "items": [
+              {
+                "id": "a",
+                "text": "Điểm sôi của nước luôn là $100^{\\circ}C$ ở mọi điều kiện."
+              },
+              {
+                "id": "b",
+                "text": "Dùng nhiệt kế đo nhiệt độ của nước trong cốc, Nam thu được kết quả thấp hơn $100^{\\circ}C$ . Nam kết luận rằng nguyên nhân là do thất thoát nhiệt ra môi trường, một phần truyền nhiệt ở vỏ ống nước, làm vỏ cốc chứa nước nóng lên."
+              },
+              {
+                "id": "c",
+                "text": "Nhiệt lượng từ bộ phận làm nóng toả ra trong 60 giây là 179400 J."
+              },
+              {
+                "id": "d",
+                "text": "Nhiệt dung riêng của nước: $4200 J/(kg$ . K). Khi đó khối lượng nước chảy qua bộ phận làm nóng trong 1 s là $9,5 g$ ."
+              }
+            ],
+            "image": "assets/vatly12/v12c0_26dd71_2fe06913f3.png"
+          },
+          {
+            "id": 3,
+            "level": "Hiểu",
+            "topic": "Nhiệt hóa hơi riêng",
+            "question": "Dùng một ấm điện có công suất không đổi để đun nóng một khối nước đá nặng 2 kg , ban đầu có nhiệt độ $t_{1}=-20^{\\circ}C$ , đồ thị sự thay đổi nhiệt độ của nước đá và nước theo thời gian được biểu diễn như hình bên. Bỏ qua mất mát nhiệt. Cho nhiệt dung riêng của nước đá và nước là $C_{1}=2,1 kJ/kg$ . K và $C_{2}=4,2 kJ/kg$ .K. Nhiệt hóa hơi của nước là $L=2300 kJ/kg$ .",
+            "items": [
+              {
+                "id": "a",
+                "text": "Nhiệt lượng cần cung cấp cho nước đá tăng từ $t_{1}=-20^{\\circ}C$ lên $0^{\\circ}C$ là 82 kJ ."
+              },
+              {
+                "id": "b",
+                "text": "Nhiệt nóng chảy riêng của nước đá là: $\\lambda =0,3402MJ/kg$ ."
+              },
+              {
+                "id": "c",
+                "text": "Thời điểm $T_{3}$ là 38,2 phút."
+              },
+              {
+                "id": "d",
+                "text": "Khối lượng nước còn ở thời điểm E là $1,8 kg$ ."
+              }
+            ],
+            "image": "assets/vatly12/v12c0_fc8437_3bb3ea5c3e.png"
+          },
+          {
+            "id": 4,
+            "level": "Vận dụng",
+            "topic": "Nhiệt hóa hơi riêng",
+            "question": "Dùng quạt hơi nước để làm mát căn phòng có kích thước $4 m\\times 5 m\\times 4 m$ . Khi quạt hoạt động, không khí trong phòng được quạt hút vào sau đó đi qua tấm làm mát đã được làm ướt tạo để ra hiện tượng bay hơi nước. Biết lưu lượng nước bay hơi từ quạt là $0,5 g/s$ ; nhiệt hóa hơi riêng của nước ở nhiệt độ phòng (không đổi) là $2,25.10^{6} J/kg$ ; khối lượng riêng của không khí trong phòng là $1,2 kg/m^{3}$ và nhiệt dung riêng của không khí là $1005 J/kg$ .K.",
+            "items": [
+              {
+                "id": "a",
+                "text": "Khối lượng của nước bay hơi trong thời gian 10 phút là $0,3 kg$ ."
+              },
+              {
+                "id": "b",
+                "text": "Khi nước bay hơi thì nước đã toả nhiệt ra không khí xung quanh."
+              },
+              {
+                "id": "c",
+                "text": "Khối lượng của không khí trong phòng là 65 kg ."
+              },
+              {
+                "id": "d",
+                "text": "Giả sử toàn bộ nhiệt lượng lấy từ không khí trong phòng dùng để làm bay hơi nước. Sau 10 phút mở quạt, nhiệt độ phòng giảm đi $7^{\\circ}C$ ."
+              }
+            ],
+            "image": "assets/vatly12/v12c0_b42845_a11d1edc94.png"
+          }
+        ],
+        "short_answer_questions": [
+          {
+            "id": 1,
+            "level": "Nhận biết",
+            "topic": "Nhiệt hóa hơi riêng",
+            "question": "Nhiệt dung riêng của nước 4200J/kg.K. Để 2kg nước tăng lên 20$^{0}$C thì cần cung cấp nhiệt lượng là bao nhiêu kJ?",
+            "image": ""
+          },
+          {
+            "id": 102,
+            "level": "Nhận biết",
+            "topic": "Nhiệt độ & Thang nhiệt độ",
+            "question": "Một chất khí có nhiệt độ $310\\text{ K}$. Lấy $T(\\text{K}) = t(^\\circ\\text{C})+273$. Nhiệt độ này theo thang Celsius bằng bao nhiêu $^\\circ\\text{C}$?",
+            "image": ""
+          },
+          {
+            "id": 103,
+            "level": "Hiểu",
+            "topic": "Nhiệt dung riêng",
+            "question": "Cần nhiệt lượng $23\\text{ kJ}$ để $1\\text{ kg}$ một chất tăng thêm $50\\text{ K}$. Nhiệt dung riêng của chất đó bằng bao nhiêu $\\text{J/(kg}\\cdot\\text{K)}$?",
+            "image": ""
+          },
+          {
+            "id": 104,
+            "level": "Hiểu",
+            "topic": "Nhiệt độ & Thang nhiệt độ",
+            "question": "Nhiệt độ của một vật tăng thêm $25\\,^\\circ\\text{C}$. Theo thang Fahrenheit, nhiệt độ của vật tăng thêm bằng bao nhiêu $^\\circ\\text{F}$?",
+            "image": ""
+          },
+          {
+            "id": 5,
+            "level": "Vận dụng",
+            "topic": "Nhiệt hóa hơi riêng",
+            "question": "Nước trong một ấm điện công suất 1000W có khối lượng 300g có nhiệt độ ban đầu 20$^{0}$C. Nếu để nước trong ấm sôi thêm 2 phút thì lượng nước còn lại trong ấm là bao nhiêu kg? Cho nhiệt dung riêng là 4200J/kg.K; nhiệt hoá hơi riêng của nước là 2,26.10$^{6}$ J/kg.",
+            "image": "assets/vatly12/v12c1_f81f75_e46f039eea.jpg"
+          },
+          {
+            "id": 6,
+            "level": "Vận dụng",
+            "topic": "Nhiệt hóa hơi riêng",
+            "question": "Nhiệt lượng cần cung cấp để làm bay hơi hoàn toàn $100\\text{ g}$ nước ở $100^\\circ\\text{C}$ là bao nhiêu kJ? Cho biết nhiệt hóa hơi riêng của nước là $2{,}3\\cdot 10^6\\text{ J/kg}$.",
+            "image": "assets/vatly12/v12c1_f81f75_24709b36b7.png"
+          }
+        ]
+      }
+    }
+  },
+  "media": {
+    "video_url": "assets/videos/vatly12/bai_06.mp4",
+    "video_title": "Video Bài giảng Lý thuyết — Bài 6: Nhiệt hóa hơi riêng",
+    "duration_min": 2,
+    "is_ai_video": true,
+    "video_visible": true
+  },
+  "pass_score": 7.5
+}

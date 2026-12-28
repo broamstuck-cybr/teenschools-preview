@@ -1,0 +1,360 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 67,
+    "number": 18,
+    "number_label": "Đề số 18",
+    "lesson_type": "mock_exam",
+    "chapter_index": 0,
+    "category": "ÔN TẬP HỌC KỲ 1",
+    "title": "Đề ôn tập Cuối kỳ 1 - Vật lý 10 - Đề số 18",
+    "subtitle": "28 câu chuẩn Bộ GD&ĐT (40% Biết • 30% Hiểu • 30% Vận dụng) — 50 phút",
+    "theory_sections": [],
+    "method_types": [],
+    "sample_exercises": [],
+    "practice_exercises": [],
+    "homework": {
+      "essay_exercises": [],
+      "exam": null
+    },
+    "exam": {
+      "title": "Đề ôn tập Cuối kỳ 1 - Vật lý 10 - Đề số 18",
+      "time_limit_minutes": 50,
+      "mcq_points_per_question": 0.25,
+      "short_points_per_question": 0.25,
+      "mcq_questions": [
+        {
+          "id": 101,
+          "question": "Đo đường kính một viên bi ba lần được $8{,}2\\text{ mm}$; $8{,}5\\text{ mm}$; $8{,}8\\text{ mm}$. Sai số tuyệt đối trung bình của ba lần đo bằng",
+          "options": [
+            "$0{,}3\\text{ mm}$.",
+            "$0{,}1\\text{ mm}$.",
+            "$0{,}2\\text{ mm}$.",
+            "$0{,}6\\text{ mm}$."
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "question": "Thiết bị bảo vệ nào trong mạng điện phòng thực hành có khả năng tự động ngắt mạch khi dòng điện bị rò rỉ ra vỏ kim loại chạm vào người?",
+          "options": [
+            "Cầu chì dây chì cổ điển.",
+            "Điện trở nhiệt.",
+            "Aptomat chống giật (ELCB / RCCB).",
+            "Công tắc quả nhót đơn giản."
+          ]
+        },
+        {
+          "id": 103,
+          "question": "Kết quả đo chiều dài một vật là $l = 40 \\pm 0{,}6\\text{ cm}$. Sai số tỉ đối của phép đo bằng",
+          "options": [
+            "$0{,}6\\%$.",
+            "$0{,}15\\%$.",
+            "$1{,}5\\%$.",
+            "$3\\%$."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 4,
+          "level": "Nhận biết",
+          "question": "Phép đo trực tiếp một đại lượng vật lí là gì?",
+          "options": [
+            "Phép so sánh trực tiếp đại lượng cần đo với dụng cụ đo có thang đo chuẩn.",
+            "Phép xác định đại lượng thông qua công thức toán học từ các đại lượng khác.",
+            "Phép ước lượng độ lớn bằng cảm tính bằng mắt thường.",
+            "Phép phỏng đoán số liệu theo lí thuyết."
+          ]
+        },
+        {
+          "id": 5,
+          "level": "Nhận biết",
+          "question": "Một chất điểm đứng yên tại vị trí cách gốc tọa độ O một khoảng $5\\text{ m}$. Độ dịch chuyển của chất điểm trong khoảng thời gian 10 giây bằng bao nhiêu?",
+          "options": [
+            "$50\\text{ m}$.",
+            "$0\\text{ m}$.",
+            "$5\\text{ m}$.",
+            "$10\\text{ m}$."
+          ]
+        },
+        {
+          "id": 6,
+          "level": "Nhận biết",
+          "question": "Một ô tô đi nửa thời gian đầu với tốc độ $60\\text{ km/h}$, nửa thời gian sau đi với tốc độ $40\\text{ km/h}$. Tốc độ trung bình trên toàn bộ hành trình là:",
+          "options": [
+            "$52\\text{ km/h}$.",
+            "$45\\text{ km/h}$.",
+            "$50\\text{ km/h}$.",
+            "$48\\text{ km/h}$."
+          ]
+        },
+        {
+          "id": 7,
+          "level": "Vận dụng",
+          "question": "Tốc độ ánh sáng trong chân không có giá trị xấp xỉ bằng:",
+          "options": [
+            "$3 \\times 10^5\\text{ m/s}$.",
+            "$340\\text{ m/s}$.",
+            "$3 \\times 10^6\\text{ m/s}$.",
+            "$3 \\times 10^8\\text{ m/s}$."
+          ]
+        },
+        {
+          "id": 108,
+          "question": "Một vật chuyển động thẳng nhanh dần đều với vận tốc đầu $4\\text{ m/s}$ và gia tốc $1{,}5\\text{ m/s}^2$. Vận tốc của vật sau $6\\text{ s}$ bằng",
+          "options": [
+            "$5{,}5\\text{ m/s}$.",
+            "$13\\text{ m/s}$.",
+            "$24\\text{ m/s}$.",
+            "$9\\text{ m/s}$."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 109,
+          "question": "Một ca nô chạy ngược dòng. Tốc độ của ca nô so với nước là $27\\text{ km/h}$, tốc độ dòng nước so với bờ là $5\\text{ km/h}$. Tốc độ của ca nô so với bờ bằng",
+          "options": [
+            "$27\\text{ km/h}$.",
+            "$32\\text{ km/h}$.",
+            "$22\\text{ km/h}$.",
+            "$5\\text{ km/h}$."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 110,
+          "question": "Một vật ném ngang từ độ cao $16{,}2\\text{ m}$, bỏ qua sức cản không khí, lấy $g = 10\\text{ m/s}^2$. Thời gian rơi của vật bằng",
+          "options": [
+            "$1{,}8\\text{ s}$.",
+            "$1{,}62\\text{ s}$.",
+            "$3{,}6\\text{ s}$.",
+            "$3{,}24\\text{ s}$."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 11,
+          "level": "Vận dụng",
+          "question": "Một xe chuyển động thẳng nhanh dần đều với vận tốc đầu 6 m/s và gia tốc 3 m/s². Quãng đường xe đi được trong 4 s đầu tiên là:",
+          "options": [
+            "24 m",
+            "72 m",
+            "60 m",
+            "48 m"
+          ]
+        },
+        {
+          "id": 112,
+          "question": "Đồ thị độ dịch chuyển – thời gian của một vật là đoạn thẳng nối điểm $(0\\text{ s};\\ 6\\text{ m})$ với điểm $(3\\text{ s};\\ 27\\text{ m})$. Vận tốc của vật bằng",
+          "options": [
+            "$9{,}1\\text{ m/s}$.",
+            "$11{,}2\\text{ m/s}$.",
+            "$21\\text{ m/s}$.",
+            "$7\\text{ m/s}$."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 113,
+          "question": "Một xe máy tăng tốc đều từ $0\\text{ m/s}$ lên $9\\text{ m/s}$ trong $4{,}5\\text{ s}$. Gia tốc của xe bằng",
+          "options": [
+            "$2{,}3\\text{ m/s}^2$.",
+            "$9\\text{ m/s}^2$.",
+            "$2{,}1\\text{ m/s}^2$.",
+            "$2\\text{ m/s}^2$."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "level": "Vận dụng",
+          "question": "Một vật được ném ngang với vận tốc ban đầu $10\\text{ m/s}$ từ độ cao lớn tại nơi có $g = 10\\text{ m/s}^2$ (bỏ qua sức cản không khí). Phương trình quỹ đạo của vật (chọn gốc tại điểm ném, $Ox$ ngang, $Oy$ hướng xuống) là",
+          "options": [
+            "$y = 0,2x^2$.",
+            "$y = 0,1x^2$.",
+            "$y = 0,05x^2$.",
+            "$y = 0,5x^2$."
+          ],
+          "id": 14
+        },
+        {
+          "id": 115,
+          "question": "Trong thí nghiệm đo gia tốc rơi tự do, vật rơi không vận tốc đầu quãng đường $0{,}196\\text{ m}$ trong $0{,}2\\text{ s}$. Gia tốc rơi tự do thu được từ số liệu này bằng",
+          "options": [
+            "$1{,}96\\text{ m/s}^2$.",
+            "$4{,}9\\text{ m/s}^2$.",
+            "$10{,}8\\text{ m/s}^2$.",
+            "$9{,}8\\text{ m/s}^2$."
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "level": "Nhận biết",
+          "question": "Hai lực đồng quy $\\vec{F}_1$ và $\\vec{F}_2$ vuông góc với nhau tác dụng vào chất điểm $O$ như hình vẽ. Biết $F_1 = 3\\text{ N}$ và $F_2 = 4\\text{ N}$. Độ lớn hợp lực $\\vec{F}$ bằng",
+          "image": "assets/vatly10/ck1/ck1_svg_force_perp_3_4.svg?v=1798279507",
+          "options": [
+            "$5\\text{ N}$.",
+            "$1\\text{ N}$.",
+            "$12\\text{ N}$.",
+            "$7\\text{ N}$."
+          ],
+          "id": 16
+        },
+        {
+          "id": 117,
+          "question": "Một vật khối lượng $450\\text{ g}$ treo đứng yên ở đầu sợi dây nhẹ, lấy $g = 10\\text{ m/s}^2$. Lực căng dây có độ lớn bằng",
+          "options": [
+            "$0{,}45\\text{ N}$.",
+            "$4500\\text{ N}$.",
+            "$4{,}5\\text{ N}$.",
+            "$45\\text{ N}$."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 118,
+          "question": "Một vật có thể tích $1{,}2\\text{ dm}^3$ chìm hoàn toàn trong nước, khối lượng riêng của nước là $1000\\text{ kg/m}^3$, lấy $g = 10\\text{ m/s}^2$. Lực đẩy Archimedes tác dụng lên vật có độ lớn bằng",
+          "options": [
+            "$12\\text{ N}$.",
+            "$1{,}2\\text{ N}$.",
+            "$1200\\text{ N}$.",
+            "$120\\text{ N}$."
+          ],
+          "level": "Hiểu"
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "level": "Vận dụng",
+          "question": "Từ mặt đất nằm ngang, một quả bóng được đá bay lên với vận tốc ban đầu $v_0 = 20\\text{ m/s}$ hợp với phương ngang một góc $\\alpha = 30^\\circ$. Bỏ qua sức cản không khí, lấy $g = 10\\text{ m/s}^2$.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Thành phần vận tốc ban đầu theo phương thẳng đứng của quả bóng là $10\\text{ m/s}$."
+            },
+            {
+              "id": "b",
+              "text": "Thời gian để quả bóng lên tới độ cao cực đại là $1\\text{ s}$."
+            },
+            {
+              "id": "c",
+              "text": "Độ cao cực đại mà quả bóng đạt được là $10\\text{ m}$."
+            },
+            {
+              "id": "d",
+              "text": "Tại điểm cao nhất của quỹ đạo, vận tốc của quả bóng bằng $0$."
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "level": "Hiểu",
+          "question": "Một xe đạp điện chuyển động trên đường thẳng có đồ thị độ dịch chuyển – thời gian ($d - t$) như hình vẽ:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Trong $3\\text{ s}$ đầu tiên, xe chuyển động thẳng đều với vận tốc $10\\text{ m/s}$."
+            },
+            {
+              "id": "b",
+              "text": "Từ $t = 3\\text{ s}$ đến $t = 6\\text{ s}$, xe tiếp tục chuyển động thẳng đều với tốc độ $10\\text{ m/s}$."
+            },
+            {
+              "id": "c",
+              "text": "Từ $t = 6\\text{ s}$ đến $t = 12\\text{ s}$, xe chuyển động với vận tốc $2,5\\text{ m/s}$."
+            },
+            {
+              "id": "d",
+              "text": "Tốc độ trung bình của xe trong suốt $12\\text{ s}$ là $3,75\\text{ m/s}$."
+            }
+          ],
+          "image": "assets/vatly10/ck1/ck1_svg_tf_dt_5.svg?v=1798279507"
+        },
+        {
+          "id": 3,
+          "level": "Nhận biết",
+          "question": "Xét các khẳng định về khối lượng, quán tính và Định luật I Newton dưới đây:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Lực là nguyên nhân làm thay đổi vận tốc của vật, không phải là nguyên nhân duy trì chuyển động."
+            },
+            {
+              "id": "b",
+              "text": "Mọi vật đều có xu hướng bảo toàn trạng thái đứng yên hoặc chuyển động thẳng đều nếu hợp lực tác dụng lên vật bằng $0$."
+            },
+            {
+              "id": "c",
+              "text": "Khối lượng của vật càng lớn thì mức quán tính của vật càng nhỏ."
+            },
+            {
+              "id": "d",
+              "text": "Khi xe buýt rẽ ngoặt gấp sang phải, người đứng trên xe có xu hướng nghiêng sang trái do quán tính."
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "level": "Hiểu",
+          "question": "Một ô tô khối lượng $m = 2000\\text{ kg}$ bắt đầu chuyển động thẳng nhanh dần đều từ trạng thái nghỉ dưới tác dụng của lực kéo $F = 3000\\text{ N}$ như hình vẽ (bỏ qua mọi lực cản):",
+          "items": [
+            {
+              "id": "a",
+              "text": "Gia tốc của ô tô có độ lớn bằng $1,5\\text{ m/s}^2$."
+            },
+            {
+              "id": "b",
+              "text": "Sau $10\\text{ s}$ chuyển động, tốc độ của ô tô đạt $15\\text{ m/s}$."
+            },
+            {
+              "id": "c",
+              "text": "Quãng đường ô tô đi được trong $10\\text{ s}$ đầu tiên là $150\\text{ m}$."
+            },
+            {
+              "id": "d",
+              "text": "Nếu giữ nguyên khối lượng nhưng tăng lực kéo lên $6000\\text{ N}$ thì gia tốc của ô tô tăng gấp đôi."
+            }
+          ],
+          "image": "assets/vatly10/ck1/ck1_svg_tf_dl2_2000kg.svg?v=1798279507"
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 101,
+          "question": "Đo thời gian rơi của một vật ba lần được $1{,}21\\text{ s}$; $1{,}24\\text{ s}$; $1{,}27\\text{ s}$. Giá trị trung bình của phép đo bằng bao nhiêu $\\text{s}$?",
+          "level": "Hiểu"
+        },
+        {
+          "id": 2,
+          "question": "Một thước đo chiều dài có độ chia nhỏ nhất là $1\\text{ mm}$. Sai số dụng cụ thường được lấy bằng nửa độ chia nhỏ nhất, tức bằng bao nhiêu milimét? (Nhập số thập phân)",
+          "unit": "mm",
+          "level": "Nhận biết"
+        },
+        {
+          "id": 3,
+          "question": "Chuyển động của một xe máy được mô tả bởi đồ thị độ dịch chuyển – thời gian ($d - t$) bên dưới. Tốc độ của xe trong $10\\text{ s}$ cuối là bao nhiêu $\\text{m/s}$?",
+          "level": "Hiểu",
+          "image": "assets/vatly10/online/v10_62789e9_1efc073b53.png"
+        },
+        {
+          "level": "Vận dụng",
+          "question": "Một tàu hỏa đang chạy với tốc độ $60\\text{ km/h}$ thì hãm phanh chuyển động thẳng chậm dần đều. Sau khi đi thêm $450\\text{ m}$, tốc độ tàu giảm còn $15\\text{ km/h}$. Quãng đường tàu còn đi thêm được từ lúc đó cho đến khi dừng hẳn là bao nhiêu mét (làm tròn đến hàng đơn vị)?",
+          "id": 4
+        },
+        {
+          "id": 105,
+          "question": "Một thanh cứng nhẹ có trục quay ở O. Đầu A cách O $0{,}3\\text{ m}$ treo vật nặng $100\\text{ N}$. Để thanh cân bằng nằm ngang, đầu B ở bên kia trục, cách O $1{,}5\\text{ m}$, phải chịu lực hướng xuống, vuông góc với thanh, có độ lớn bằng bao nhiêu $\\text{N}$?",
+          "level": "Vận dụng"
+        },
+        {
+          "id": 6,
+          "question": "Một vật có khối lượng $5\\text{ kg}$ đặt trên mặt sàn nằm ngang nhẵn (bỏ qua mọi ma sát). Kéo vật bằng lực không đổi theo phương ngang có độ lớn $20\\text{ N}$. Gia tốc của vật có độ lớn bằng bao nhiêu $\\text{m/s}^2$?",
+          "level": "Hiểu"
+        }
+      ]
+    }
+  },
+  "media": null,
+  "pass_score": 7.5
+}

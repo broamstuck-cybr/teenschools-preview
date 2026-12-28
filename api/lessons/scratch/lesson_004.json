@@ -1,0 +1,534 @@
+{
+  "id": 4,
+  "grade": "",
+  "source": "Tin học 4 - KNTT (Chủ đề F - Bài 12)",
+  "category": "Chương 2: Vòng lặp & Điều khiển",
+  "title": "Hệ tọa độ X-Y và điều khiển nhân vật chuyển động",
+  "subtitle": "Tìm hiểu vị trí tọa độ (x, y), lệnh đi tới điểm, lướt trong số giây và đổi hướng",
+  "objectives": {
+    "knowledge": [
+      "Hiểu được sân khấu Scratch là một mặt phẳng tọa độ: x nằm ngang (-240 đến 240), y thẳng đứng (-180 đến 180).",
+      "Nắm rõ vị trí tâm sân khấu có tọa độ x = 0, y = 0.",
+      "Phân biệt khối lệnh \"đi tới điểm x: () y: ()\" và khối lệnh \"lướt () giây tới x: () y: ()\"."
+    ],
+    "skills": [
+      "Xác định được tọa độ của nhân vật tại các vị trí khác nhau trên sân khấu.",
+      "Lập trình điều khiển nhân vật di chuyển chính xác đến tọa độ chỉ định.",
+      "Sử dụng khối lệnh lướt để tạo chuyển động mượt mà, tự nhiên."
+    ],
+    "attitude": [
+      "Yêu thích môn Toán học hình học qua trực quan hóa tọa độ máy tính.",
+      "Rèn luyện tư duy không gian và sự chuẩn xác trong thiết kế chuyển động.",
+      "Kiên trì tính toán khoảng cách và góc hướng của nhân vật."
+    ]
+  },
+  "theory_sections": [
+    {
+      "title": "1. Mặt phẳng tọa độ X-Y trên sân khấu Scratch",
+      "content": "Sân khấu Scratch có kích thước 480 bước chiều rộng và 360 bước chiều cao:\n- Trục X (nằm ngang): Sang phải là x dương (tối đa +240), sang trái là x âm (tối đa -240).\n- Trục Y (thẳng đứng): Lên trên là y dương (tối đa +180), xuống dưới là y âm (tối đa -180).\n- Vị trí chính giữa sân khấu là gốc tọa độ: x = 0, y = 0.",
+      "code_sample": "when green flag clicked\ngo to x: (0) y: (0)"
+    },
+    {
+      "title": "2. Khối lệnh Lướt và Bật lại nếu chạm cạnh",
+      "content": "- Khối lệnh \"lướt (1) giây tới x: (...) y: (...)\": Giúp nhân vật trượt từ từ và đều đặn từ vị trí hiện tại đến điểm đích, tạo hiệu ứng chuyển động chân thực.\n- Khối lệnh \"bật lại nếu chạm cạnh\": Giúp nhân vật khi đi chạm vào mép sân khấu sẽ tự động đổi hướng ngược lại mà không bị biến mất khỏi màn hình.",
+      "code_sample": "when green flag clicked\nglide (1) secs to x: (150) y: (100)"
+    }
+  ],
+  "practice": {
+    "code_samples": [
+      {
+        "title": "Mã nguồn minh họa 1: Lướt chéo sân khấu",
+        "description": "Xuất phát từ tâm sân khấu rồi lướt mượt mà lên góc trên bên phải.",
+        "code": "when green flag clicked\ngo to x: (0) y: (0)\nglide (1) secs to x: (150) y: (100)",
+        "output": "Chú mèo về tâm (0, 0) rồi lướt mượt mà trong 1 giây đến vị trí x=150, y=100."
+      },
+      {
+        "title": "Mã nguồn minh họa 2: Đi dạo và chạm cạnh bật lại",
+        "description": "Nhân vật bước đi xa và tự bật lại khi va vào đường biên sân khấu.",
+        "code": "when green flag clicked\ngo to x: (-200) y: (0)\nmove (100) steps\nif on edge, bounce",
+        "output": "Chú mèo xuất phát ở mép trái, tiến 100 bước và tự đảo hướng nếu chạm cạnh."
+      }
+    ],
+    "exercises": [
+      {
+        "level": "Mức 1 (Dễ)",
+        "title": "Đưa nhân vật về 4 góc sân khấu",
+        "task": "Lập trình để khi bấm cờ xanh, chú mèo di chuyển ngay đến vị trí góc trên bên phải có tọa độ x: 180, y: 120.",
+        "hint": "Sử dụng khối lệnh \"đi tới điểm x: (180) y: (120)\"."
+      },
+      {
+        "level": "Mức 2 (Trung bình)",
+        "title": "Lướt hình tam giác trên sân khấu",
+        "task": "Lập trình cho chú mèo lướt qua 3 đỉnh tam giác: Điểm 1 (0, 100) -> Điểm 2 (100, -50) -> Điểm 3 (-100, -50) -> Về lại Điểm 1.",
+        "hint": "Sử dụng 3 khối lệnh \"lướt (1) giây tới x: () y: ()\" liên tiếp nhau."
+      },
+      {
+        "level": "Mức 3 (Vận dụng)",
+        "title": "Mô phỏng quả bóng bay nảy trên sân khấu",
+        "task": "Chọn nhân vật quả bóng (Ball). Lập trình cho bóng xuất phát từ (0, 0), đổi hướng bất kỳ và liên tục di chuyển, chạm cạnh thì tự động bật lại.",
+        "hint": "Kết hợp khối \"đặt hướng bằng ()\", \"di chuyển () bước\" và \"bật lại nếu chạm cạnh\"."
+      }
+    ]
+  },
+  "exam": {
+    "title": "Kiểm tra kết thúc Hệ tọa độ X-Y và điều khiển nhân vật chuyển động",
+    "duration_minutes": 15,
+    "pass_score": 7.5,
+    "checkpoint_points": 10,
+    "questions": [
+      {
+        "id": 6,
+        "question": "Sau khi chạy kịch bản dưới đây, chú mèo sẽ ở vị trí tọa độ nào?",
+        "block_code": "when green flag clicked\ngo to x: (0) y: (0)\nglide (2) secs to x: (100) y: (50)",
+        "options": [
+          "Ở vị trí tọa độ x = 100, y = 50",
+          "Ở vị trí x = 50, y = 100",
+          "Ở vị trí x = 0, y = 0",
+          "Ở vị trí x = -100, y = -50"
+        ]
+      },
+      {
+        "id": 20,
+        "question": "Quan sát 4 kịch bản. Kịch bản nào làm nhân vật lướt từ tâm sân khấu (0,0) tới mép phải (200, 0) trong 1 giây?",
+        "scripts_grid": [
+          "when green flag clicked\ngo to x: (0) y: (0)\nglide (1) secs to x: (200) y: (0)",
+          "when green flag clicked\ngo to x: (200) y: (0)",
+          "when green flag clicked\nmove (200) steps",
+          "glide (1) secs to x: (200) y: (0)"
+        ],
+        "options": [
+          "Kịch bản 3",
+          "Kịch bản 4",
+          "Kịch bản 2",
+          "Kịch bản 1"
+        ],
+        "block_html": "<div class=\"grid grid-cols-1 sm:grid-cols-2 gap-3 my-1 w-full\"><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 1</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\ngo to x: (0) y: (0)\nglide (1) secs to x: (-200) y: (0)</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 2</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\ngo to x: (0) y: (0)\nglide (5) secs to x: (0) y: (150)</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 3</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\ngo to x: (200) y: (0)</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 4</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\ngo to x: (0) y: (0)\nglide (1) secs to x: (200) y: (0)</pre></div></div></div>"
+      },
+      {
+        "id": 18,
+        "question": "Khối lệnh 'thay đổi y một lượng (-10)' làm nhân vật di chuyển như thế nào?",
+        "options": [
+          "Rơi hoặc di chuyển thẳng xuống dưới 10 bước",
+          "Di chuyển sang trái 10 bước",
+          "Di chuyển lên trên 10 bước",
+          "Di chuyển sang phải 10 bước"
+        ]
+      },
+      {
+        "id": 7,
+        "question": "Trong Scratch, hướng 90 độ (point in direction 90) là nhân vật đang nhìn về hướng nào?",
+        "block_code": "when green flag clicked\npoint in direction (90)",
+        "options": [
+          "Hướng chúc đầu xuống dưới",
+          "Hướng sang bên trái màn hình",
+          "Hướng lên trên đỉnh màn hình",
+          "Hướng sang bên phải màn hình"
+        ]
+      },
+      {
+        "id": 8,
+        "question": "Khối lệnh nào dưới đây làm nhân vật hướng mặt lên phía trên đỉnh màn hình?",
+        "block_code": "when green flag clicked\npoint in direction (0)",
+        "options": [
+          "đặt hướng bằng -90",
+          "đặt hướng bằng 180",
+          "đặt hướng bằng 0",
+          "đặt hướng bằng 90"
+        ]
+      },
+      {
+        "id": 17,
+        "question": "Khối lệnh 'thay đổi x một lượng (10)' có tác dụng gì?",
+        "options": [
+          "Đặt tọa độ x cố định bằng 10",
+          "Dịch chuyển nhân vật lên trên 10 bước",
+          "Phóng to nhân vật thêm 10%",
+          "Dịch chuyển nhân vật sang phải 10 bước theo phương ngang bất kể hướng mặt"
+        ]
+      },
+      {
+        "id": 11,
+        "question": "Khối lệnh dưới đây có tác dụng gì khi nhân vật đi chạm vào mép màn hình?",
+        "block_code": "when green flag clicked\nmove (10) steps\nif on edge, bounce",
+        "options": [
+          "Dừng toàn bộ chương trình",
+          "Phát ra tiếng còi báo động",
+          "Tự động bật dội ngược lại vào trong sân khấu thay vì đi biến mất ra ngoài mép",
+          "Làm nhân vật biến mất vĩnh viễn"
+        ]
+      },
+      {
+        "id": 13,
+        "question": "Quan sát 4 kịch bản. Kịch bản nào đưa chú mèo về góc trên bên phải sân khấu (tọa độ x = 150, y = 100)?",
+        "scripts_grid": [
+          "when green flag clicked\ngo to x: (150) y: (100)",
+          "when green flag clicked\ngo to x: (-150) y: (100)",
+          "when green flag clicked\ngo to x: (150) y: (-100)",
+          "when green flag clicked\ngo to x: (0) y: (0)"
+        ],
+        "options": [
+          "Kịch bản 1",
+          "Kịch bản 4",
+          "Kịch bản 3",
+          "Kịch bản 2"
+        ],
+        "block_html": "<div class=\"grid grid-cols-1 sm:grid-cols-2 gap-3 my-1 w-full\"><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 1</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\ngo to x: (-150) y: (100)</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 2</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\ngo to x: (150) y: (100)</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 3</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\ngo to x: (150) y: (-100)</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 4</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\ngo to x: (-150) y: (-100)</pre></div></div></div>"
+      },
+      {
+        "id": 9,
+        "question": "Khối lệnh 'đặt hướng bằng (-90)' làm nhân vật quay mặt về hướng nào?",
+        "block_code": "when green flag clicked\npoint in direction (-90)",
+        "options": [
+          "Hướng sang bên phải màn hình",
+          "Hướng xuống dưới",
+          "Hướng lên trên",
+          "Hướng sang bên trái màn hình"
+        ]
+      },
+      {
+        "id": 15,
+        "question": "Giới hạn tọa độ hợp lệ của nhân vật trên sân khấu Scratch là trong khoảng nào?",
+        "options": [
+          "Không có giới hạn nào cả",
+          "Tọa độ x từ 0 đến 100, tọa độ y từ 0 đến 100",
+          "Tọa độ x từ -240 đến 240, tọa độ y từ -180 đến 180",
+          "Tọa độ x từ -1000 đến 1000, tọa độ y từ -1000 đến 1000"
+        ]
+      },
+      {
+        "id": 4,
+        "question": "Khi nhân vật di chuyển sang bên phải sân khấu, tọa độ x của nhân vật sẽ thay đổi như thế nào?",
+        "options": [
+          "Tọa độ x luôn bằng 0",
+          "Tọa độ x không thay đổi, chỉ có y thay đổi",
+          "Tọa độ x giảm dần và mang giá trị âm (< 0)",
+          "Tọa độ x tăng dần và mang giá trị dương (> 0)"
+        ]
+      },
+      {
+        "id": 12,
+        "question": "Khi nhân vật chạm cạnh bật lại và quay sang trái thường bị lộn ngược đầu (chân chổng lên trời), khối lệnh nào giải quyết được hiện tượng này?",
+        "block_code": "when green flag clicked\nset rotation style [left-right v]",
+        "options": [
+          "Khối 'xóa tất cả'",
+          "Khối 'đổi phông nền'",
+          "Khối 'đặt kiểu xoay [trái - phải]' (set rotation style left-right)",
+          "Khối 'di chuyển 100 bước'"
+        ]
+      },
+      {
+        "id": 5,
+        "question": "Khi nhân vật di chuyển lên phía trên đỉnh sân khấu, tọa độ y của nhân vật sẽ thay đổi như thế nào?",
+        "options": [
+          "Tọa độ y không đổi",
+          "Tọa độ y giảm dần và mang giá trị âm (< 0)",
+          "Tọa độ y giảm về 0",
+          "Tọa độ y tăng dần và mang giá trị dương (> 0)"
+        ]
+      },
+      {
+        "id": 3,
+        "question": "Kịch bản dưới đây đưa nhân vật chú mèo tới vị trí nào trên sân khấu?",
+        "block_code": "when green flag clicked\ngo to x: (0) y: (0)",
+        "options": [
+          "Đưa chú mèo về chính giữa tâm sân khấu",
+          "Đưa chú mèo ra góc màn hình",
+          "Làm chú mèo xoay tròn",
+          "Ẩn chú mèo đi"
+        ]
+      },
+      {
+        "id": 1,
+        "question": "Sân khấu của Scratch 3.0 có kích thước chiều rộng và chiều cao là bao nhiêu bước?",
+        "options": [
+          "Chiều rộng 100 bước, chiều cao 100 bước",
+          "Chiều rộng 360 bước, chiều cao 480 bước",
+          "Chiều rộng 480 bước, chiều cao 360 bước",
+          "Chiều rộng 1920 bước, chiều cao 1080 bước"
+        ]
+      },
+      {
+        "id": 14,
+        "question": "Quan sát 4 kịch bản. Kịch bản nào thiết lập chú mèo ở gốc tọa độ và hướng sang phải 90 độ?",
+        "scripts_grid": [
+          "when green flag clicked\ngo to x: (0) y: (0)\npoint in direction (90)",
+          "when green flag clicked\ngo to x: (100) y: (0)\npoint in direction (0)",
+          "when green flag clicked\ngo to x: (0) y: (100)\npoint in direction (-90)",
+          "point in direction (90)"
+        ],
+        "options": [
+          "Kịch bản 2",
+          "Kịch bản 4",
+          "Kịch bản 1",
+          "Kịch bản 3"
+        ],
+        "block_html": "<div class=\"grid grid-cols-1 sm:grid-cols-2 gap-3 my-1 w-full\"><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 1</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\ngo to x: (0) y: (0)\npoint in direction (-90)</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 2</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\ngo to x: (100) y: (0)\npoint in direction (0)</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 3</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\ngo to x: (0) y: (0)\npoint in direction (90)</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 4</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\ngo to x: (0) y: (100)\npoint in direction (180)</pre></div></div></div>"
+      },
+      {
+        "id": 2,
+        "question": "Gốc tọa độ (x = 0, y = 0) nằm ở vị trí nào trên sân khấu Scratch?",
+        "options": [
+          "Chính giữa trung tâm của sân khấu",
+          "Mép trên cùng của màn hình",
+          "Góc trên cùng bên phải",
+          "Góc dưới cùng bên trái"
+        ]
+      },
+      {
+        "id": 16,
+        "question": "Sau khi chạy kịch bản dưới đây, tọa độ x cuối cùng của chú mèo là bao nhiêu?",
+        "block_code": "when green flag clicked\ngo to x: (-150) y: (0)\nmove (100) steps",
+        "options": [
+          "x = 100",
+          "x = -50 (-150 + 100 = -50)",
+          "x = -250",
+          "x = -150"
+        ]
+      },
+      {
+        "id": 10,
+        "question": "Khối lệnh 'đặt hướng bằng (180)' làm nhân vật quay mặt về hướng nào?",
+        "block_code": "when green flag clicked\npoint in direction (180)",
+        "options": [
+          "Hướng xuống dưới đáy sân khấu",
+          "Hướng lên trên",
+          "Hướng sang phải",
+          "Hướng sang trái"
+        ]
+      },
+      {
+        "id": 19,
+        "question": "Muốn biết chính xác vị trí tọa độ hiện tại của nhân vật, em nhìn vào ô thông tin nào dưới sân khấu?",
+        "options": [
+          "Ô hiển thị hướng Direction",
+          "Ô hiển thị kích thước Size",
+          "Hai ô hiển thị giá trị x và y tại khu vực thuộc tính nhân vật",
+          "Ô tên nhân vật Sprite"
+        ]
+      }
+    ]
+  },
+  "homework": {
+    "practice_homework": [
+      {
+        "level": "Cơ bản tại nhà",
+        "title": "Tuần tra 4 điểm góc sân khấu",
+        "task": "Lập trình cho chú mèo lần lượt lướt qua 4 điểm: Điểm 1 (x: 150, y: 100) -> Điểm 2 (x: -150, y: 100) -> Điểm 3 (x: -150, y: -100) -> Điểm 4 (x: 150, y: -100) rồi trở về tâm (0, 0).",
+        "hint": "Ghép 4 khối lệnh \"lướt (1) giây tới điểm x: () y: ()\" liên tiếp nhau với các tọa độ tương ứng."
+      },
+      {
+        "level": "Nâng cao tại nhà",
+        "title": "Tạo hiệu ứng nhảy (Jump)",
+        "task": "Lập trình khi nhấn phím Mũi tên lên (Up arrow), nhân vật nhảy vút lên cao (thay đổi tọa độ y một lượng +60), đợi 0.2 giây rồi rơi xuống vị trí cũ (thay đổi y một lượng -60).",
+        "hint": "Sử dụng khối sự kiện phím, khối \"thay đổi y một lượng ()\" và khối \"đợi () giây\" trong nhóm Điều khiển."
+      }
+    ],
+    "quiz_homework": [
+      {
+        "id": 1,
+        "question": "Điểm chính giữa (tâm) của sân khấu Scratch 3.0 có tọa độ (x, y) là bao nhiêu?",
+        "options": [
+          "(240, 180)",
+          "(0, 0)",
+          "(100, 100)",
+          "(-240, -180)"
+        ]
+      },
+      {
+        "id": 5,
+        "question": "Khối lệnh dưới đây tạo hiệu ứng chuyển động gì cho nhân vật?",
+        "options": [
+          "Nhân vật quay tròn tại chỗ",
+          "Nhân vật lướt trượt mượt mà đến tọa độ (50, 50) trong 1 giây",
+          "Nhân vật dịch chuyển tức thời không thấy đường đi",
+          "Nhân vật biến mất khỏi sân khấu"
+        ],
+        "block_code": "glide (1) secs to x: (50) y: (50)"
+      },
+      {
+        "id": 3,
+        "question": "Trục đứng Y trên sân khấu Scratch có giới hạn giá trị từ bao nhiêu đến bao nhiêu?",
+        "options": [
+          "Từ -180 (mép dưới) đến +180 (mép trên)",
+          "Từ -240 đến +240",
+          "Từ 0 đến 360",
+          "Từ -50 đến +50"
+        ]
+      },
+      {
+        "id": 11,
+        "question": "Khối lệnh \"đặt hướng bằng (180)\" chỉ về hướng nào?",
+        "options": [
+          "Hướng lên trên",
+          "Hướng xuống dưới đáy sân khấu",
+          "Hướng sang phải",
+          "Hướng sang trái"
+        ]
+      },
+      {
+        "id": 10,
+        "question": "Khối lệnh nào quay hướng nhân vật thẳng lên đỉnh sân khấu?",
+        "options": [
+          "đặt hướng bằng 180",
+          "đặt hướng bằng 0",
+          "đặt hướng bằng -90",
+          "đặt hướng bằng 90"
+        ]
+      },
+      {
+        "id": 4,
+        "question": "Muốn nhân vật di chuyển thẳng đứng lên phía trên, em cần làm gì với tọa độ?",
+        "options": [
+          "Tăng giá trị của x",
+          "Giảm giá trị của tọa độ y",
+          "Tăng giá trị của tọa độ y (thay đổi y một lượng dương)",
+          "Giảm giá trị của x"
+        ]
+      },
+      {
+        "id": 6,
+        "question": "Kích thước tổng thể (rộng x cao) của sân khấu Scratch 3.0 là bao nhiêu?",
+        "options": [
+          "480 x 360 bước",
+          "1000 x 1000 bước",
+          "640 x 480 bước",
+          "100 x 100 bước"
+        ]
+      },
+      {
+        "id": 13,
+        "question": "Khối lệnh \"thay đổi y một lượng (-20)\" làm nhân vật di chuyển như thế nào?",
+        "options": [
+          "Di chuyển sang phải 20 bước",
+          "Di chuyển thẳng xuống dưới 20 bước",
+          "Di chuyển lên trên 20 bước",
+          "Xoay 20 độ"
+        ]
+      },
+      {
+        "id": 15,
+        "question": "Sự khác nhau giữa \"đi tới điểm x: (100) y: (0)\" và \"lướt trong (2) giây tới điểm x: (100) y: (0)\" là gì?",
+        "options": [
+          "\"đi tới\" dịch chuyển tức thời, còn \"lướt\" di chuyển từ từ nhìn thấy đường đi trong 2 giây",
+          "\"đi tới\" luôn mất 5 giây",
+          "Cả hai giống hệt nhau",
+          "\"lướt\" không thay đổi được tọa độ"
+        ]
+      },
+      {
+        "id": 2,
+        "question": "Trục ngang X trên sân khấu Scratch có giới hạn giá trị từ bao nhiêu đến bao nhiêu?",
+        "options": [
+          "Từ -100 đến +100",
+          "Từ -180 đến +180",
+          "Từ -240 (mép trái) đến +240 (mép phải)",
+          "Từ 0 đến 100"
+        ]
+      },
+      {
+        "id": 20,
+        "question": "Kịch bản dưới đây đưa nhân vật quay về đâu trước khi bắt đầu chuyển động?",
+        "options": [
+          "Ẩn nhân vật suốt chương trình",
+          "Đứng yên tại chỗ không di chuyển",
+          "Đưa về tâm sân khấu (0, 0), hướng sang phải 90 độ rồi lướt tới (120, 0)",
+          "Đưa về góc dưới trái (-240, -180)"
+        ],
+        "block_code": "when green flag clicked\ngo to x: (0) y: (0)\npoint in direction (90)\nglide (1) secs to x: (120) y: (0)"
+      },
+      {
+        "id": 8,
+        "question": "Kịch bản dưới đây đặt nhân vật ở góc phần tư nào của sân khấu?",
+        "options": [
+          "Chính giữa sân khấu",
+          "Góc trên bên trái",
+          "Góc trên bên phải",
+          "Góc dưới bên trái"
+        ],
+        "block_code": "when green flag clicked\ngo to x: (150) y: (120)"
+      },
+      {
+        "id": 18,
+        "question": "Nếu một nhân vật có tọa độ y = 200 (vượt giới hạn 180) thì nhân vật đang ở đâu?",
+        "options": [
+          "Ở sát mép trái",
+          "Ở sát mép dưới",
+          "Ở sát/vượt quá mép trên của sân khấu",
+          "Ở chính giữa tâm sân khấu"
+        ]
+      },
+      {
+        "id": 12,
+        "question": "Chú mèo đang ở điểm x = -100, y = 0, hướng 90 độ. Sau khi đi thêm 150 bước, tọa độ x mới bằng bao nhiêu?",
+        "options": [
+          "x = 50",
+          "x = -250",
+          "x = 150",
+          "x = 0"
+        ]
+      },
+      {
+        "id": 14,
+        "question": "Điểm có tọa độ x = -180, y = -120 nằm ở góc nào của sân khấu?",
+        "options": [
+          "Góc trên bên phải",
+          "Góc dưới bên trái",
+          "Góc dưới bên phải",
+          "Góc trên bên trái"
+        ]
+      },
+      {
+        "id": 16,
+        "question": "Kịch bản dưới đây giúp nhân vật tránh bị đi ra ngoài mép sân khấu bằng khối lệnh nào?",
+        "options": [
+          "bật lại nếu chạm cạnh (if on edge, bounce)",
+          "đợi 1 giây",
+          "nói Xin chào!",
+          "ẩn nhân vật"
+        ],
+        "block_code": "when green flag clicked\nmove (10) steps\nif on edge, bounce"
+      },
+      {
+        "id": 19,
+        "question": "Khối lệnh nào chỉ làm thay đổi hoành độ x mà không làm thay đổi tung độ y, bất kể hướng nhân vật?",
+        "options": [
+          "di chuyển 10 bước",
+          "lướt tới x: 0 y: 100",
+          "đặt hướng bằng 0",
+          "thay đổi x một lượng (10)"
+        ]
+      },
+      {
+        "id": 9,
+        "question": "Khối lệnh \"đặt hướng bằng (-90)\" làm nhân vật quay mặt về phía nào?",
+        "options": [
+          "Bên phải",
+          "Lên trên",
+          "Xuống dưới",
+          "Bên trái"
+        ],
+        "block_code": "point in direction (-90)"
+      },
+      {
+        "id": 7,
+        "question": "Để nhân vật đi sang bên phải màn hình, giá trị tọa độ x cần thay đổi như thế nào?",
+        "options": [
+          "Giảm giá trị y",
+          "Tăng giá trị x (thay đổi x một lượng dương)",
+          "Giảm giá trị x",
+          "Giữ nguyên x, tăng y"
+        ]
+      },
+      {
+        "id": 17,
+        "question": "Để xem trực tiếp vị trí x, y và hướng hiện tại của nhân vật đang chọn, em nhìn ở đâu?",
+        "options": [
+          "Ở menu Tập tin",
+          "Trong tab Âm thanh",
+          "Ở nút Quả địa cầu",
+          "Ở bảng thông tin thuộc tính nhân vật ngay phía dưới Sân khấu"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,891 @@
+{
+  "id": 4,
+  "slug": "bieu-thuc-logic-va-cau-lenh-re-nhanh-if",
+  "number": "04",
+  "title": "Biểu thức lôgic và câu lệnh rẽ nhánh if",
+  "subtitle": "Phép so sánh, toán tử and/or/not và cấu trúc if, if-else, if-elif-else",
+  "category": "CHƯƠNG 2: CẤU TRÚC ĐIỀU KHIỂN",
+  "sgk_ref": "SGK Tin học 10 KNTT – Bài 19",
+  "xp": 70,
+  "summary": "Nắm vững biểu thức lôgic (bool), các phép so sánh và toán tử and/or/not; vận dụng thành thạo cấu trúc rẽ nhánh if, if-else, if-elif-else để giải bài toán phân loại và kiểm tra điều kiện.",
+  "objectives": {
+    "knowledge": [
+      "Hiểu biểu thức lôgic trả về kiểu bool (True/False) từ các phép so sánh (<, <=, >, >=, ==, !=) và phép toán lôgic (and, or, not).",
+      "Nắm vững cú pháp và nguyên tắc thụt lề của câu lệnh if dạng thiếu, dạng đủ (if-else) và nhiều nhánh (if-elif-else)."
+    ],
+    "skills": [
+      "Viết được chương trình kiểm tra số chẵn/lẻ, năm nhuận, xếp loại học lực, tìm số lớn nhất, tính cước bậc thang."
+    ],
+    "attitude": [
+      "Rèn tư duy phân tích trường hợp đầy đủ, chặt chẽ, không bỏ sót điều kiện biên."
+    ]
+  },
+  "theory_sections": [
+    {
+      "heading": "1. Biểu thức so sánh và biểu thức lôgic",
+      "content": "<p class=\"leading-relaxed\">Biểu thức lôgic trong Python chỉ nhận một trong hai giá trị <code>True</code> hoặc <code>False</code> (kiểu <code>bool</code>).</p><ul class=\"list-disc pl-5 space-y-1.5 text-slate-200 mt-2\"><li><strong>6 phép so sánh:</strong> <code>==</code> (bằng), <code>!=</code> (khác), <code>&lt;</code>, <code>&lt;=</code>, <code>&gt;</code>, <code>&gt;=</code>.</li><li><strong>3 phép toán lôgic (ưu tiên <code>not</code> → <code>and</code> → <code>or</code>):</strong> <code>and</code> (đúng khi cả hai đúng), <code>or</code> (đúng khi ít nhất 1 đúng), <code>not</code> (đảo ngược).</li></ul><figure class=\"my-4 p-3 rounded-2xl bg-slate-950/90 border border-slate-800/90 text-center\"><img src=\"assets/images/python/hinh_py_b04.svg\" alt=\"Hình 4.1: Lưu đồ khối cấu trúc rẽ nhánh if, if-else và if-elif-else\" class=\"mx-auto rounded-xl max-w-full shadow-lg\" loading=\"lazy\"><figcaption class=\"caption-text italic text-slate-400 mt-2\">Hình 4.1: Lưu đồ khối cấu trúc rẽ nhánh if, if-else và if-elif-else</figcaption></figure>"
+    },
+    {
+      "heading": "2. Ba dạng câu lệnh rẽ nhánh trong Python",
+      "content": "<ul class=\"list-disc pl-5 space-y-2 text-slate-200\"><li><strong>Dạng thiếu (<code>if</code>):</strong> Thực hiện khối lệnh khi điều kiện đúng; sai thì bỏ qua.</li><li><strong>Dạng đủ (<code>if - else</code>):</strong> Chọn thực hiện 1 trong 2 nhánh tùy điều kiện đúng hay sai.</li><li><strong>Nhiều nhánh (<code>if - elif - else</code>):</strong> Kiểm tra lần lượt từ trên xuống, chỉ thực hiện <strong>nhánh đúng đầu tiên</strong>.</li></ul><div class=\"p-3 mt-2 rounded-xl bg-slate-900/90 border border-slate-700 text-xs text-slate-200\"><strong>Lỗi hay gặp:</strong> Quên dấu hai chấm <code>:</code> cuối dòng điều kiện, viết nhầm <code>=</code> thay vì <code>==</code>, hoặc thụt lề không thẳng hàng (<code>IndentationError</code>).</div>",
+      "code_sample": "# Xếp loại học lực theo điểm trung bình\ndiem = float(input())\nif diem >= 8.0:\n    print(\"Xep loai: Gioi\")\nelif diem >= 6.5:\n    print(\"Xep loai: Kha\")\nelif diem >= 5.0:\n    print(\"Xep loai: Dat\")\nelse:\n    print(\"Xep loai: Chua dat\")",
+      "sample_stdin": "7.8\n",
+      "sample_output": "Xep loai: Kha"
+    }
+  ],
+  "practice": {
+    "code_samples": [
+      {
+        "title": "Code mẫu 1: Kiểm tra năm nhuận dương lịch",
+        "description": "Kết hợp toán tử logic or, and và phép chia lấy dư %.",
+        "code": "nam = int(input())\nif (nam % 400 == 0) or (nam % 4 == 0 and nam % 100 != 0):\n    print(nam, \"la nam nhuan\")\nelse:\n    print(nam, \"khong phai nam nhuan\")",
+        "sample_stdin": "2024\n",
+        "output": "2024 la nam nhuan"
+      },
+      {
+        "title": "Code mẫu 2: Kiểm tra 3 cạnh của tam giác",
+        "description": "Áp dụng bất đẳng thức tam giác bằng điều kiện and.",
+        "code": "a = float(input())\nb = float(input())\nc = float(input())\nif a + b > c and a + c > b and b + c > a:\n    print(\"Lap thanh tam giac\")\nelse:\n    print(\"Khong lap thanh tam giac\")",
+        "sample_stdin": "3\n4\n5\n",
+        "output": "Lap thanh tam giac"
+      }
+    ],
+    "exercises": [
+      {
+        "id": 1,
+        "level": "Mức 1 (Nhận biết)",
+        "title": "Bài 1: Kiểm tra số chẵn hay lẻ",
+        "description": "Nhập một số nguyên `n`. Nếu `n` chẵn in `CHAN`, ngược lại in `LE`.",
+        "sample_input": "14",
+        "sample_output": "CHAN",
+        "starter_code": "n = int(input())\n# Kiểm tra chẵn lẻ:\n",
+        "hint": "Kiểm tra n % 2 == 0.",
+        "test_cases": [
+          {
+            "input": "14\n",
+            "expected": "CHAN"
+          },
+          {
+            "input": "7\n",
+            "expected": "LE"
+          },
+          {
+            "input": "0\n",
+            "expected": "CHAN"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "level": "Mức 2 (Thông hiểu)",
+        "title": "Bài 2: Phân loại số dương, âm hay bằng 0",
+        "description": "Nhập một số nguyên `n`. In `DUONG` nếu `n > 0`, in `AM` nếu `n < 0`, và in `KHONG` nếu `n == 0`.",
+        "sample_input": "-9",
+        "sample_output": "AM",
+        "starter_code": "n = int(input())\n# Dùng if - elif - else:\n",
+        "hint": "Kiểm tra lần lượt n > 0, n < 0 và nhánh else.",
+        "test_cases": [
+          {
+            "input": "-9\n",
+            "expected": "AM"
+          },
+          {
+            "input": "25\n",
+            "expected": "DUONG"
+          },
+          {
+            "input": "0\n",
+            "expected": "KHONG"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "level": "Mức 3 (Vận dụng thấp)",
+        "title": "Bài 3: Tìm số lớn nhất trong 3 số nguyên",
+        "description": "Nhập 3 số nguyên `a, b, c` trên 3 dòng riêng biệt. In ra số lớn nhất trong 3 số đó.",
+        "sample_input": "12\n29\n18",
+        "sample_output": "29",
+        "starter_code": "a = int(input())\nb = int(input())\nc = int(input())\n# Tìm và in số lớn nhất:\n",
+        "hint": "Giả sử lon_nhat = a; so sánh lần lượt với b và c.",
+        "test_cases": [
+          {
+            "input": "12\n29\n18\n",
+            "expected": "29"
+          },
+          {
+            "input": "-5\n-2\n-9\n",
+            "expected": "-2"
+          },
+          {
+            "input": "10\n10\n10\n",
+            "expected": "10"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "level": "Mức 4 (Vận dụng)",
+        "title": "Bài 4: Kiểm tra năm nhuận dương lịch",
+        "description": "Nhập một số nguyên `nam`. Nếu là năm nhuận in `NHUAN`, ngược lại in `KHONG NHUAN`.",
+        "sample_input": "2024",
+        "sample_output": "NHUAN",
+        "starter_code": "nam = int(input())\n# Kiểm tra năm nhuận:\n",
+        "hint": "(nam % 400 == 0) or (nam % 4 == 0 and nam % 100 != 0).",
+        "test_cases": [
+          {
+            "input": "2024\n",
+            "expected": "NHUAN"
+          },
+          {
+            "input": "1900\n",
+            "expected": "KHONG NHUAN"
+          },
+          {
+            "input": "2000\n",
+            "expected": "NHUAN"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "level": "Mức 5 (Vận dụng cao)",
+        "title": "Bài 5: Tính tiền điện bậc thang",
+        "description": "Nhập số điện tiêu thụ `kwh` (số nguyên không âm). Giá điện: 50 kWh đầu giá 1500đ/kWh; từ kWh thứ 51 đến 100 giá 2000đ/kWh; từ kWh thứ 101 trở lên giá 2500đ/kWh. In tổng tiền điện (số nguyên).",
+        "sample_input": "120",
+        "sample_output": "225000",
+        "starter_code": "kwh = int(input())\n# Tính tiền điện theo 3 bậc:\n",
+        "hint": "Bậc 1: <=50 -> kwh*1500; Bậc 2: <=100 -> 50*1500 + (kwh-50)*2000; Bậc 3: >100 -> 50*1500 + 50*2000 + (kwh-100)*2500.",
+        "test_cases": [
+          {
+            "input": "40\n",
+            "expected": "60000"
+          },
+          {
+            "input": "70\n",
+            "expected": "115000"
+          },
+          {
+            "input": "120\n",
+            "expected": "225000"
+          }
+        ]
+      }
+    ]
+  },
+  "exam": {
+    "mcq_questions": [
+      {
+        "id": 1,
+        "question": "Biểu thức lôgic trong Python chỉ nhận một trong hai giá trị nào?",
+        "options": [
+          "On hoặc Off",
+          "0 hoặc 2",
+          "True hoặc False",
+          "Yes hoặc No"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 2,
+        "question": "Trong Python, toán tử nào dùng để SO SÁNH BẰNG giữa hai giá trị?",
+        "options": [
+          "=",
+          "!=",
+          "==",
+          "==="
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 3,
+        "question": "Toán tử so sánh KHÁC NHAU trong Python được viết là gì?",
+        "options": [
+          "!=",
+          "=/=",
+          "<>",
+          "not="
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 4,
+        "question": "Kết quả của biểu thức `(5 > 3) and (10 < 8)` là gì?",
+        "options": [
+          "True",
+          "8",
+          "Báo lỗi",
+          "False"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 5,
+        "question": "Kết quả của biểu thức `(5 > 3) or (10 < 8)` là gì?",
+        "options": [
+          "None",
+          "True",
+          "False",
+          "5"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 6,
+        "question": "Kết quả của biểu thức `not (4 == 4)` là gì?",
+        "options": [
+          "True",
+          "False",
+          "4",
+          "0"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 7,
+        "question": "Cú pháp đúng của câu lệnh rẽ nhánh dạng thiếu `if` trong Python là gì?",
+        "options": [
+          "if <điều_kiện>:\n    <khối_lệnh>",
+          "if (<điều_kiện>) then <khối_lệnh>",
+          "when <điều_kiện>: <khối_lệnh>",
+          "if <điều_kiện> { <khối_lệnh> }"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 8,
+        "question": "Trong Python, cách nào xác định các câu lệnh thuộc về thân của khối `if` hoặc `else`?",
+        "options": [
+          "Đặt trong cặp từ khóa begin ... end",
+          "Đánh số thứ tự đầu dòng",
+          "Thụt lề (indentation) thẳng hàng nhau (chuẩn 4 dấu cách)",
+          "Đặt trong cặp ngoặc nhọn { ... }"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 9,
+        "question": "Biểu thức điều kiện kiểm tra số nguyên `n` là SỐ CHẴN trong Python là gì?",
+        "options": [
+          "n % 2 != 0",
+          "n / 2 == 0",
+          "n // 2 == 0",
+          "n % 2 == 0"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 10,
+        "question": "Biểu thức kiểm tra số nguyên `n` chia hết cho CẢ 3 và 5 là gì?",
+        "options": [
+          "n % 3 == 0 and n % 5 == 0",
+          "n % 3 == 0 or n % 5 == 0",
+          "n // 3 == 0 and n // 5 == 0",
+          "n % 3 == 5"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 11,
+        "question": "Từ khóa dùng để kiểm tra thêm các nhánh điều kiện phụ giữa `if` và `else` trong Python là gì?",
+        "options": [
+          "elseif",
+          "else if",
+          "orif",
+          "elif"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 12,
+        "question": "Điều kiện kiểm tra năm dương lịch `nam` là NĂM NHUẬN (chia hết cho 400, hoặc chia hết cho 4 nhưng không chia hết cho 100) là gì?",
+        "options": [
+          "nam % 4 == 0 and nam % 100 == 0",
+          "(nam % 400 == 0) or (nam % 4 == 0 and nam % 100 != 0)",
+          "nam % 400 != 0 and nam % 4 == 0",
+          "nam % 4 == 0 or nam % 100 != 0"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 13,
+        "question": "Đoạn mã sau in ra kết quả nào?\n```python\nx = 7\nif x > 10:\n    print(\"A\")\nelif x > 5:\n    print(\"B\")\nelse:\n    print(\"C\")\n```",
+        "options": [
+          "C",
+          "A",
+          "B",
+          "B và C"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 14,
+        "question": "Biểu thức kiểm tra `x` nằm trong đoạn từ 0 đến 10 (kể cả 0 và 10) nào ĐÚNG trong Python?",
+        "options": [
+          "x >= 0 or x <= 10",
+          "0 =< x =< 10",
+          "0 <= x <= 10",
+          "0 < x < 10"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 15,
+        "question": "Điều gì xảy ra nếu quên dấu hai chấm `:` ở cuối dòng `if a > b`?",
+        "options": [
+          "Python báo lỗi cú pháp (SyntaxError)",
+          "Chương trình vẫn chạy bình thường",
+          "Khối lệnh bên dưới luôn được thực hiện",
+          "Biến a tự gán bằng b"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 16,
+        "question": "Đoạn mã sau in ra kết quả nào?\n```python\na = 10\nif a % 2 == 0:\n    a += 5\nif a > 12:\n    a *= 2\nprint(a)\n```",
+        "options": [
+          "30",
+          "20",
+          "15",
+          "10"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 17,
+        "question": "Phép toán lôgic nào có độ ưu tiên CAO NHẤT trong 3 phép `and`, `or`, `not`?",
+        "options": [
+          "not",
+          "and",
+          "or",
+          "Cả ba có độ ưu tiên bằng nhau"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 18,
+        "question": "Kết quả của biểu thức `True or False and False` là gì?",
+        "options": [
+          "None",
+          "True",
+          "Báo lỗi",
+          "False"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 19,
+        "question": "Điều kiện kiểm tra 3 số dương `a, b, c` lập thành 3 cạnh của một tam giác là gì?",
+        "options": [
+          "a > b and b > c",
+          "a + b == c",
+          "a + b > c and a + c > b and b + c > a",
+          "a + b > c or a + c > b or b + c > a"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 20,
+        "question": "Đoạn mã sau in ra gì khi `diem = 8.0`?\n```python\nif diem >= 8.0:\n    print(\"Gioi\")\nelif diem >= 6.5:\n    print(\"Kha\")\nelse:\n    print(\"TB\")\n```",
+        "options": [
+          "Gioi",
+          "TB",
+          "Gioi và Kha",
+          "Kha"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 21,
+        "question": "Biểu thức điều kiện 1 dòng (ternary) `kq = \"Chan\" if n % 2 == 0 else \"Le\"` với `n = 9` cho `kq` bằng gì?",
+        "options": [
+          "\"Chan\"",
+          "False",
+          "1",
+          "\"Le\""
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 22,
+        "question": "Khi nào nhánh `else` trong cấu trúc `if - elif - else` được thực hiện?",
+        "options": [
+          "Khi TẤT CẢ các điều kiện của if và mọi elif phía trước đều có giá trị False",
+          "Luôn luôn được thực hiện sau if",
+          "Khi điều kiện if đầu tiên là True",
+          "Chỉ khi có ít nhất 2 nhánh elif"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 23,
+        "question": "Lỗi nào xảy ra nếu các dòng lệnh trong cùng một khối `if` thụt lề không đều nhau?",
+        "options": [
+          "ValueError",
+          "NameError",
+          "ZeroDivisionError",
+          "IndentationError"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 24,
+        "question": "Đoạn mã:\n```python\nx = -4\nif x < 0:\n    x = -x\nprint(x)\n```thực hiện chức năng toán học nào?",
+        "options": [
+          "Đổi mọi số thành số âm",
+          "Tính giá trị tuyệt đối |x|",
+          "Bình phương số x",
+          "Kiểm tra số nguyên tố"
+        ],
+        "level": "Hiểu"
+      }
+    ],
+    "true_false_questions": [
+      {
+        "id": 1,
+        "question": "Xét các biểu thức lôgic với `a = 6`, `b = 10`:",
+        "context": "Xét các biểu thức lôgic với `a = 6`, `b = 10`:",
+        "items": [
+          {
+            "id": "a",
+            "text": "Biểu thức `a != b` có giá trị là `True`.",
+            "statement": "Biểu thức `a != b` có giá trị là `True`."
+          },
+          {
+            "id": "b",
+            "text": "Biểu thức `a >= 6 and b < 10` có giá trị là `True`.",
+            "statement": "Biểu thức `a >= 6 and b < 10` có giá trị là `True`."
+          },
+          {
+            "id": "c",
+            "text": "Biểu thức `a % 2 == 0 or b % 3 == 0` có giá trị là `True`.",
+            "statement": "Biểu thức `a % 2 == 0 or b % 3 == 0` có giá trị là `True`."
+          },
+          {
+            "id": "d",
+            "text": "Biểu thức `not (a + b == 16)` có giá trị là `False`.",
+            "statement": "Biểu thức `not (a + b == 16)` có giá trị là `False`."
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "question": "Cho đoạn mã xét xếp loại học lực:\n```python\nd = float(input())\nif d >= 8.0:\n    xl = \"Gioi\"\nelif d >= 6.5:\n    xl = \"Kha\"\nelif d >= 5.0:\n    xl = \"Dat\"\nelse:\n    xl = \"Chua dat\"\nprint(xl)\n```",
+        "context": "Cho đoạn mã xét xếp loại học lực:\n```python\nd = float(input())\nif d >= 8.0:\n    xl = \"Gioi\"\nelif d >= 6.5:\n    xl = \"Kha\"\nelif d >= 5.0:\n    xl = \"Dat\"\nelse:\n    xl = \"Chua dat\"\nprint(xl)\n```",
+        "items": [
+          {
+            "id": "a",
+            "text": "Khi nhập `d = 8.0`, chương trình in ra `Gioi`.",
+            "statement": "Khi nhập `d = 8.0`, chương trình in ra `Gioi`."
+          },
+          {
+            "id": "b",
+            "text": "Khi nhập `d = 7.0`, chương trình in ra cả `Kha` và `Dat`.",
+            "statement": "Khi nhập `d = 7.0`, chương trình in ra cả `Kha` và `Dat`."
+          },
+          {
+            "id": "c",
+            "text": "Khi nhập `d = 4.9`, chương trình đi vào nhánh `else` và in `Chua dat`.",
+            "statement": "Khi nhập `d = 4.9`, chương trình đi vào nhánh `else` và in `Chua dat`."
+          },
+          {
+            "id": "d",
+            "text": "Trong Python, có thể có nhiều nhánh `elif` trong cùng một cấu trúc `if`.",
+            "statement": "Trong Python, có thể có nhiều nhánh `elif` trong cùng một cấu trúc `if`."
+          }
+        ]
+      }
+    ],
+    "short_answer_questions": [
+      {
+        "id": 1,
+        "question": "Cho đoạn mã:\n```python\na, b, c = 12, 25, 19\nm = a\nif b > m:\n    m = b\nif c > m:\n    m = c\nprint(m)\n```Kết quả in ra là bao nhiêu?"
+      },
+      {
+        "id": 2,
+        "question": "Cho `x = 15`. Kết quả in ra của đoạn mã sau là gì?\n```python\nif x % 3 == 0 and x % 5 == 0:\n    kq = 100\nelif x % 3 == 0:\n    kq = 50\nelse:\n    kq = 0\nprint(kq)\n```"
+      },
+      {
+        "id": 3,
+        "question": "Cho `n = 8`. Giá trị biến `y` sau đoạn mã:\n```python\ny = 10\nif n > 5:\n    y += 4\nif n % 2 == 0:\n    y *= 2\n```là bao nhiêu?"
+      },
+      {
+        "id": 4,
+        "question": "Biểu thức `kq = 30 if 7 * 3 > 20 else 10` gán giá trị bao nhiêu cho `kq`?"
+      }
+    ]
+  },
+  "homework": {
+    "essay": [
+      {
+        "id": 1,
+        "title": "Bài 1: Tính cước taxi theo quãng đường",
+        "description": "1 km đầu giá 12000đ, từ km thứ 2 trở đi giá 9000đ/km. Nhập số km nguyên dương `km`, in tổng tiền cước.",
+        "question": "1 km đầu giá 12000đ, từ km thứ 2 trở đi giá 9000đ/km. Nhập số km nguyên dương `km`, in tổng tiền cước.",
+        "sample_input": "5\n",
+        "sample_output": "48000",
+        "hint": "Nếu km == 1 thì 12000, ngược lại 12000 + (km - 1) * 9000."
+      },
+      {
+        "id": 2,
+        "title": "Bài 2: Số ngày của một tháng trong năm",
+        "description": "Nhập tháng (1..12) và năm dương lịch trên 2 dòng. In ra số ngày của tháng đó (tính cả năm nhuận cho tháng 2).",
+        "question": "Nhập tháng (1..12) và năm dương lịch trên 2 dòng. In ra số ngày của tháng đó (tính cả năm nhuận cho tháng 2).",
+        "sample_input": "2\n2024\n",
+        "sample_output": "29",
+        "hint": "Tháng 1,3,5,7,8,10,12 có 31 ngày; 4,6,9,11 có 30 ngày; tháng 2 tùy năm nhuận."
+      },
+      {
+        "id": 3,
+        "title": "Bài 3: Giải phương trình bậc nhất ax + b = 0",
+        "description": "Nhập hai số thực `a, b`. Nếu `a != 0` in nghiệm làm tròn 2 chữ số thập phân; nếu `a == 0` và `b == 0` in `VO SO NGHIEM`; ngược lại in `VO NGHIEM`.",
+        "question": "Nhập hai số thực `a, b`. Nếu `a != 0` in nghiệm làm tròn 2 chữ số thập phân; nếu `a == 0` và `b == 0` in `VO SO NGHIEM`; ngược lại in `VO NGHIEM`.",
+        "sample_input": "2\n-5\n",
+        "sample_output": "2.50",
+        "hint": "Xét a == 0 trước rồi lồng if b == 0."
+      }
+    ],
+    "exam": {
+      "mcq_questions": [
+        {
+          "id": 1,
+          "question": "Biểu thức `5 <= 5` trả về giá trị nào?",
+          "options": [
+            "True",
+            "Lỗi",
+            "False",
+            "5"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 2,
+          "question": "Trong Python, điều kiện kiểm tra số nguyên `x` là SỐ LẺ là gì?",
+          "options": [
+            "x % 2 == 0",
+            "x / 2 != 0",
+            "x // 2 == 1",
+            "x % 2 != 0"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 3,
+          "question": "Phép so sánh `\"a\" == \"A\"` trong Python trả về giá trị nào?",
+          "options": [
+            "Lỗi",
+            "True",
+            "False",
+            "0"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 4,
+          "question": "Với `x = 4`, đoạn mã:\n```python\nif x > 5:\n    print(1)\nprint(2)\n```in ra gì?",
+          "options": [
+            "1",
+            "2",
+            "1 và 2",
+            "Không in gì"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 5,
+          "question": "Toán tử nào dùng để phủ định một biểu thức lôgic trong Python?",
+          "options": [
+            "!",
+            "~",
+            "not",
+            "no"
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 6,
+          "question": "Giá trị của `not False` là gì?",
+          "options": [
+            "1",
+            "0",
+            "False",
+            "True"
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 7,
+          "question": "Với `a = 3, b = 3`, biểu thức `(a > b) or (a == b)` có giá trị là gì?",
+          "options": [
+            "True",
+            "False",
+            "6",
+            "3"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 8,
+          "question": "Điều kiện kiểm tra `x` là số dương nhỏ hơn 100 là gì?",
+          "options": [
+            "x >= 100",
+            "x < 0 and x < 100",
+            "x > 0 or x < 100",
+            "x > 0 and x < 100"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 9,
+          "question": "Đoạn mã nào giải đúng: nếu `a != 0` thì in `b / a`, ngược lại in `Vo nghiem`?",
+          "options": [
+            "if a == 0:\n    print(b / a)",
+            "if a != 0:\n    print(b / a)\nelse:\n    print(\"Vo nghiem\")",
+            "if a = 0:\n    print(\"Vo nghiem\")",
+            "if a != 0:\nprint(b / a)"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 10,
+          "question": "Nếu `n = 0`, đoạn mã:\n```python\nif n > 0:\n    print(\"Duong\")\nelif n < 0:\n    print(\"Am\")\nelse:\n    print(\"Khong\")\n```in ra gì?",
+          "options": [
+            "Không in gì",
+            "Khong",
+            "Am",
+            "Duong"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 11,
+          "question": "Trong phương trình bậc hai $ax^2 + bx + c = 0$ ($a \\neq 0$), điều kiện có 2 nghiệm phân biệt là gì?",
+          "options": [
+            "b**2 - 4*a*c == 0",
+            "b**2 - 4*a*c > 0",
+            "b**2 - 4*a*c < 0",
+            "a + b + c > 0"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 12,
+          "question": "Kết quả của `(10 > 5) and (3 != 3)` là gì?",
+          "options": [
+            "3",
+            "True",
+            "False",
+            "10"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 13,
+          "question": "Kết quả của `(10 < 5) or (3 == 3)` là gì?",
+          "options": [
+            "5",
+            "True",
+            "False",
+            "3"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 14,
+          "question": "Trong câu lệnh `if`, có thể lồng một câu lệnh `if` khác vào bên trong không?",
+          "options": [
+            "Chỉ lồng được tối đa 1 lệnh print",
+            "Chỉ lồng được trong nhánh else",
+            "Có, bằng cách thụt lề thêm một mức cho khối if bên trong",
+            "Không bao giờ được phép"
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 15,
+          "question": "Một hóa đơn điện tính 1500đ/kWh cho 50 kWh đầu; từ kWh thứ 51 tính 2000đ/kWh. Với `k = 70`, tiền điện là bao nhiêu?",
+          "options": [
+            "115000",
+            "105000",
+            "140000",
+            "125000"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 16,
+          "question": "Biểu thức nào kiểm tra kí tự `c` (chữ thường) là nguyên âm tiếng Anh?",
+          "options": [
+            "c in \"aeiou\"",
+            "c > \"a\"",
+            "c != \"a\"",
+            "c == \"aeiou\""
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 17,
+          "question": "Nếu viết `if x = 5:` thì Python báo lỗi gì?",
+          "options": [
+            "SyntaxError",
+            "TypeError",
+            "NameError",
+            "ZeroDivisionError"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 18,
+          "question": "Với `x = 20`, đoạn mã:\n```python\nif x % 4 == 0:\n    if x % 5 == 0:\n        print(\"OK\")\n```in ra gì?",
+          "options": [
+            "Lỗi",
+            "OK",
+            "20",
+            "Không in gì"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 19,
+          "question": "Phép so sánh `10 == 10.0` trong Python cho kết quả nào?",
+          "options": [
+            "Lỗi khác kiểu",
+            "False",
+            "10",
+            "True"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 20,
+          "question": "Tháng 2 của năm 2024 có bao nhiêu ngày (vì 2024 chia hết cho 4 và không chia hết cho 100)?",
+          "options": [
+            "30 ngày",
+            "28 ngày",
+            "31 ngày",
+            "29 ngày"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 21,
+          "question": "Câu lệnh `pass` bên trong nhánh `if` có ý nghĩa gì?",
+          "options": [
+            "Lệnh rỗng (không làm gì cả), dùng để giữ đúng cú pháp khối lệnh",
+            "Thoát khỏi chương trình",
+            "In chữ pass ra màn hình",
+            "Báo lỗi cú pháp"
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 22,
+          "question": "Cho `a = 5, b = 12`. Biểu thức `a if a > b else b` trả về giá trị nào?",
+          "options": [
+            "False",
+            "True",
+            "12",
+            "5"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 23,
+          "question": "Kết quả của `not (5 > 10 or 2 > 1)` là gì?",
+          "options": [
+            "1",
+            "10",
+            "True",
+            "False"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 24,
+          "question": "Cấu trúc nào phù hợp nhất khi có 4 mức xếp loại (Giỏi, Khá, Đạt, Chưa đạt)?",
+          "options": [
+            "Lệnh print() không điều kiện",
+            "Chỉ một lệnh if duy nhất",
+            "if - elif - elif - else",
+            "4 lệnh else liên tiếp"
+          ],
+          "level": "Hiểu"
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "question": "Xét điều kiện kiểm tra năm nhuận trong Python:",
+          "context": "Xét điều kiện kiểm tra năm nhuận trong Python:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Năm 2000 là năm nhuận vì chia hết cho 400.",
+              "statement": "Năm 2000 là năm nhuận vì chia hết cho 400."
+            },
+            {
+              "id": "b",
+              "text": "Năm 1900 là năm nhuận vì chia hết cho 4.",
+              "statement": "Năm 1900 là năm nhuận vì chia hết cho 4."
+            },
+            {
+              "id": "c",
+              "text": "Năm 2026 không phải năm nhuận.",
+              "statement": "Năm 2026 không phải năm nhuận."
+            },
+            {
+              "id": "d",
+              "text": "Chỉ cần viết `if nam % 4 == 0:` là đúng cho mọi năm thế kỉ.",
+              "statement": "Chỉ cần viết `if nam % 4 == 0:` là đúng cho mọi năm thế kỉ."
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "question": "Xét đoạn mã:\n```python\nx = 9\nif x % 2 == 0:\n    x = x // 2\nelse:\n    x = x * 3 + 1\n```",
+          "context": "Xét đoạn mã:\n```python\nx = 9\nif x % 2 == 0:\n    x = x // 2\nelse:\n    x = x * 3 + 1\n```",
+          "items": [
+            {
+              "id": "a",
+              "text": "Với `x = 9`, điều kiện `x % 2 == 0` có giá trị `False`.",
+              "statement": "Với `x = 9`, điều kiện `x % 2 == 0` có giá trị `False`."
+            },
+            {
+              "id": "b",
+              "text": "Chương trình thực hiện nhánh `else`.",
+              "statement": "Chương trình thực hiện nhánh `else`."
+            },
+            {
+              "id": "c",
+              "text": "Giá trị mới của `x` sau đoạn mã là `28`.",
+              "statement": "Giá trị mới của `x` sau đoạn mã là `28`."
+            },
+            {
+              "id": "d",
+              "text": "Nếu ban đầu `x = 8` thì kết quả cuối cùng là `25`.",
+              "statement": "Nếu ban đầu `x = 8` thì kết quả cuối cùng là `25`."
+            }
+          ]
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "question": "Với `k = 60` kWh (50 kWh đầu giá 1500đ, phần vượt giá 2000đ), tổng tiền điện là bao nhiêu đồng?"
+        },
+        {
+          "id": 2,
+          "question": "Cho `a = 14, b = 9, c = 21`. Giá trị nhỏ nhất trong 3 số này là bao nhiêu?"
+        },
+        {
+          "id": 3,
+          "question": "Đoạn mã:\n```python\nx = -12\nif x < 0:\n    x = -x + 5\nprint(x)\n```in ra số nào?"
+        },
+        {
+          "id": 4,
+          "question": "Cho `d = 7.2`. Đoạn mã `kq = 10 if d >= 8 else (8 if d >= 6.5 else 5)` gán `kq` bằng bao nhiêu?"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,886 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 1,
+    "number": 1,
+    "number_label": "Bài 1",
+    "lesson_type": "lesson",
+    "chapter_index": 1,
+    "slug": "bai-1-vatly12",
+    "category": "CHƯƠNG I: VẬT LÍ NHIỆT",
+    "title": "Cấu trúc của chất. Sự chuyển thể",
+    "subtitle": "Mô hình động học phân tử cấu tạo chất, 3 thể rắn–lỏng–khí, sự chuyển thể và nhiệt ẩn (SGK KNTT — Bài 1)",
+    "theory_sections": [
+      {
+        "heading": "1. Mô hình động học phân tử về cấu tạo chất",
+        "content": "<div class=\"p-4 rounded-xl bg-slate-950/75 border border-slate-800 space-y-2.5\">\n<p>Theo mô hình động học phân tử, mọi vật chất đều được cấu tạo từ một số rất lớn các hạt riêng biệt gọi là <strong class=\"text-sky-300\">phân tử</strong> (nguyên tử hoặc ion), giữa chúng có khoảng cách.</p>\n<ul class=\"list-disc pl-5 space-y-1.5\">\n<li>Các phân tử chuyển động nhiệt hỗn loạn không ngừng; nhiệt độ của vật càng cao thì tốc độ chuyển động nhiệt trung bình của các phân tử càng lớn.</li>\n<li>Giữa các phân tử đồng thời tồn tại cả <strong>lực hút</strong> và <strong>lực đẩy</strong> (lực tương tác phân tử). Khi khoảng cách rất nhỏ lực đẩy thắng thế, khi khoảng cách lớn hơn lực hút chiếm ưu thế.</li>\n</ul></div>"
+      },
+      {
+        "heading": "2. Đặc điểm cấu trúc ba thể Rắn – Lỏng – Khí",
+        "content": "<div class=\"p-4 rounded-xl bg-slate-950/75 border border-slate-800 space-y-2.5\">\n<div class=\"overflow-x-auto\"><table class=\"w-full text-xs sm:text-sm border-collapse border border-slate-700\">\n<thead><tr class=\"bg-slate-900 text-sky-300\"><th class=\"border border-slate-700 p-2 text-left\">Thể</th><th class=\"border border-slate-700 p-2 text-left\">Khoảng cách &amp; Lực tương tác</th><th class=\"border border-slate-700 p-2 text-left\">Chuyển động phân tử</th><th class=\"border border-slate-700 p-2 text-left\">Hình dạng &amp; Thể tích</th></tr></thead>\n<tbody>\n<tr><td class=\"border border-slate-700 p-2 font-bold\">Rắn</td><td class=\"border border-slate-700 p-2\">Rất gần, lực tương tác rất mạnh</td><td class=\"border border-slate-700 p-2\">Dao động quanh VTCB cố định</td><td class=\"border border-slate-700 p-2\">Xác định cả hai</td></tr>\n<tr><td class=\"border border-slate-700 p-2 font-bold\">Lỏng</td><td class=\"border border-slate-700 p-2\">Gần, lực tương tác trung bình</td><td class=\"border border-slate-700 p-2\">Dao động quanh VTCB di chuyển được</td><td class=\"border border-slate-700 p-2\">Thể tích xác định, hình dạng theo bình</td></tr>\n<tr><td class=\"border border-slate-700 p-2 font-bold\">Khí</td><td class=\"border border-slate-700 p-2\">Rất xa, lực tương tác rất yếu</td><td class=\"border border-slate-700 p-2\">Hỗn loạn về mọi phía</td><td class=\"border border-slate-700 p-2\">Chiếm toàn bộ thể tích bình chứa</td></tr>\n</tbody></table></div></div>"
+      },
+      {
+        "heading": "3. Sự chuyển thể của các chất",
+        "content": "<div class=\"p-4 rounded-xl bg-slate-950/75 border border-slate-800 space-y-2.5\">\n<ul class=\"list-disc pl-5 space-y-1.5\">\n<li><strong class=\"text-emerald-300\">Nóng chảy ($\\text{Rắn} \\to \\text{Lỏng}$) &amp; Đông đặc ($\\text{Lỏng} \\to \\text{Rắn}$):</strong> Chất rắn kết tinh nóng chảy ở một nhiệt độ xác định gọi là <em>nhiệt độ nóng chảy</em>; chất rắn vô định hình (thủy tinh, nhựa đường) mềm dần mà không có nhiệt độ nóng chảy cố định.</li>\n<li><strong class=\"text-emerald-300\">Hóa hơi ($\\text{Lỏng} \\to \\text{Khí}$) &amp; Ngưng tụ ($\\text{Khí} \\to \\text{Lỏng}$):</strong> Gồm <em>bay hơi</em> (xảy ra ở mặt thoáng tại mọi nhiệt độ) và <em>sôi</em> (xảy ra cả bên trong lòng chất lỏng và mặt thoáng ở nhiệt độ sôi xác định phụ thuộc áp suất trên mặt thoáng).</li>\n</ul><div class=\"p-3 rounded-lg bg-amber-950/35 border border-amber-700/40 text-xs sm:text-sm text-amber-200\">💡 Ghi nhớ: Trong suốt quá trình nóng chảy hoặc sôi của một chất tinh khiết ở áp suất không đổi, nhiệt lượng thu vào chỉ làm tăng thế năng tương tác (phá vỡ liên kết), <strong>nhiệt độ của vật giữ nguyên không đổi</strong>.</div></div>"
+      }
+    ],
+    "method_types": [
+      {
+        "id": 1,
+        "type_number": 1,
+        "type_title": "Dạng 1: Giải thích tính chất vĩ mô bằng mô hình động học phân tử",
+        "method_html": "<ul class='list-disc pl-5 space-y-1'><li>Xác định trạng thái tồn tại của chất (rắn, lỏng hay khí) và khoảng cách giữa các phân tử.</li><li>Liên kết ba yếu tố: <strong>mật độ/khoảng cách phân tử</strong>, <strong>lực liên kết</strong> và <strong>chuyển động nhiệt</strong> để giải thích độ nén, tính chảy, sự khuếch tán hay tính giữ hình dạng.</li></ul>",
+        "example": {
+          "title": "Ví dụ 1",
+          "badge": "Nhận biết",
+          "question": "Giải thích vì sao chất khí dễ nén hơn nhiều so với chất rắn và chất lỏng, đồng thời một giọt mực nhỏ vào cốc nước ấm lan tỏa nhanh hơn trong nước lạnh?",
+          "solution": "<p>• Ở thể khí, khoảng cách giữa các phân tử rất lớn so với kích thước phân tử và lực tương tác rất yếu nên khi nén ta dễ dàng làm giảm khoảng cách trung bình giữa chúng. Ngược lại, ở thể rắn và lỏng các phân tử đã xếp sát nhau và lực đẩy tăng rất nhanh khi ép lại gần.<br>• Trong nước ấm (nhiệt độ cao hơn), các phân tử nước và phân tử mực chuyển động nhiệt hỗn loạn nhanh hơn nên quá trình khuếch tán diễn ra mạnh và nhanh hơn.</p>"
+        }
+      },
+      {
+        "id": 2,
+        "type_number": 2,
+        "type_title": "Dạng 2: Phân tích đồ thị nhiệt độ theo thời gian khi đun nóng chuyển thể",
+        "method_html": "<ul class='list-disc pl-5 space-y-1'><li>Đoạn <strong>đồ thị đi lên (dốc)</strong>: vật đang ở một thể duy nhất và tăng nhiệt độ (tăng động năng trung bình).</li><li>Đoạn <strong>đồ thị nằm ngang</strong>: chất tinh khiết đang chuyển thể (nóng chảy hoặc sôi), nhiệt độ không đổi dù vẫn nhận nhiệt đều đặn.</li></ul>",
+        "example": {
+          "title": "Ví dụ 2",
+          "badge": "Hiểu",
+          "question": "Đun một khối băng tinh khiết từ $-10^\\circ\\text{C}$ đến $110^\\circ\\text{C}$ dưới áp suất chuẩn $1\\text{ atm}$. Mô tả các đoạn đặc trưng trên đồ thị nhiệt độ theo thời gian $t(\\tau)$?",
+          "solution": "<p>Đồ thị gồm 5 giai đoạn liên tiếp: (1) Đoạn nghiêng đi lên từ $-10^\\circ\\text{C}$ đến $0^\\circ\\text{C}$ (nước đá nóng lên); (2) Đoạn nằm ngang ở $0^\\circ\\text{C}$ (đá nóng chảy thành nước); (3) Đoạn nghiêng đi lên từ $0^\\circ\\text{C}$ đến $100^\\circ\\text{C}$ (nước lỏng nóng lên); (4) Đoạn nằm ngang ở $100^\\circ\\text{C}$ (nước sôi hóa hơi); (5) Đoạn nghiêng đi lên trên $100^\\circ\\text{C}$ (hơi nước quá nhiệt tăng nhiệt độ).</p>"
+        }
+      }
+    ],
+    "sample_exercises": [
+      {
+        "title": "Ví dụ 1",
+        "badge": "Nhận biết",
+        "question": "Giải thích vì sao chất khí dễ nén hơn nhiều so với chất rắn và chất lỏng, đồng thời một giọt mực nhỏ vào cốc nước ấm lan tỏa nhanh hơn trong nước lạnh?",
+        "solution": "<p>• Ở thể khí, khoảng cách giữa các phân tử rất lớn so với kích thước phân tử và lực tương tác rất yếu nên khi nén ta dễ dàng làm giảm khoảng cách trung bình giữa chúng. Ngược lại, ở thể rắn và lỏng các phân tử đã xếp sát nhau và lực đẩy tăng rất nhanh khi ép lại gần.<br>• Trong nước ấm (nhiệt độ cao hơn), các phân tử nước và phân tử mực chuyển động nhiệt hỗn loạn nhanh hơn nên quá trình khuếch tán diễn ra mạnh và nhanh hơn.</p>"
+      },
+      {
+        "title": "Ví dụ 2",
+        "badge": "Hiểu",
+        "question": "Đun một khối băng tinh khiết từ $-10^\\circ\\text{C}$ đến $110^\\circ\\text{C}$ dưới áp suất chuẩn $1\\text{ atm}$. Mô tả các đoạn đặc trưng trên đồ thị nhiệt độ theo thời gian $t(\\tau)$?",
+        "solution": "<p>Đồ thị gồm 5 giai đoạn liên tiếp: (1) Đoạn nghiêng đi lên từ $-10^\\circ\\text{C}$ đến $0^\\circ\\text{C}$ (nước đá nóng lên); (2) Đoạn nằm ngang ở $0^\\circ\\text{C}$ (đá nóng chảy thành nước); (3) Đoạn nghiêng đi lên từ $0^\\circ\\text{C}$ đến $100^\\circ\\text{C}$ (nước lỏng nóng lên); (4) Đoạn nằm ngang ở $100^\\circ\\text{C}$ (nước sôi hóa hơi); (5) Đoạn nghiêng đi lên trên $100^\\circ\\text{C}$ (hơi nước quá nhiệt tăng nhiệt độ).</p>"
+      }
+    ],
+    "practice_exercises": [
+      {
+        "id": 1,
+        "type_number": 1,
+        "level": "Nhận biết",
+        "title": "Bài 1: Bay hơi và Sôi",
+        "description": "Nêu hai điểm giống nhau và ba điểm khác nhau giữa sự bay hơi và sự sôi của cùng một chất lỏng tinh khiết.",
+        "hint": "So sánh chiều chuyển thể, thu/tỏa nhiệt, vị trí xảy ra và điều kiện nhiệt độ."
+      },
+      {
+        "id": 2,
+        "type_number": 2,
+        "level": "Hiểu",
+        "title": "Bài 2: Tốc độ bay hơi trong thực tiễn",
+        "description": "Vì sao khi phơi quần áo ướt người ta thường giũ phẳng, phơi nơi có nắng và gió thoáng? Giải thích dựa trên mô hình phân tử.",
+        "hint": "Xét tác động của nhiệt độ, diện tích mặt thoáng và luồng không khí lên mật độ hơi gần bề mặt."
+      }
+    ],
+    "exam": {
+      "title": "Bài kiểm tra kết thúc Bài 1: Cấu trúc của chất. Sự chuyển thể (28 câu — 50 phút)",
+      "time_limit_minutes": 50,
+      "mcq_points_per_question": 0.25,
+      "tf_points_per_question": 1,
+      "short_points_per_question": 0.25,
+      "mcq_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Cấu trúc của chất & Sự chuyển thể",
+          "question": "Quá trình một chất chuyển trực tiếp từ thể rắn sang thể lỏng được gọi là quá trình",
+          "options": [
+            "nóng chảy.",
+            "hóa hơi.",
+            "hóa lỏng.",
+            "đông đặc."
+          ],
+          "image": ""
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "topic": "Cấu trúc của chất & Sự chuyển thể",
+          "question": "Quá trình chuyển hóa nào sau đây là quá trình ngưng tụ?",
+          "options": [
+            "Từ thể lỏng sang thể rắn.",
+            "Từ thể rắn sang thể khí.",
+            "Từ thể lỏng sang thể khí.",
+            "Thể khí sang thể lỏng."
+          ],
+          "image": ""
+        },
+        {
+          "id": 3,
+          "level": "Nhận biết",
+          "topic": "Cấu trúc của chất. Sự chuyển thể",
+          "question": "Theo mô hình động học phân tử về cấu tạo chất, các chất được cấu tạo từ các hạt riêng biệt (nguyên tử, phân tử) luôn:",
+          "options": [
+            "chỉ chuyển động khi bị đun nóng trên $100^\\circ$C.",
+            "chuyển động hỗn loạn không ngừng.",
+            "đứng yên tuyệt đối tại mọi trạng thái.",
+            "hút nhau mà không bao giờ đẩy nhau."
+          ],
+          "image": ""
+        },
+        {
+          "id": 4,
+          "level": "Nhận biết",
+          "topic": "Cấu trúc của chất. Sự chuyển thể",
+          "question": "Đặc điểm nào đúng khi mô tả cấu trúc của chất RẮN kết tinh?",
+          "options": [
+            "Chất rắn không có hình dạng và thể tích xác định.",
+            "Lực liên kết giữa các phân tử hoàn toàn bằng không.",
+            "Các phân tử sắp xếp trật tự, lực liên kết mạnh, dao động quanh vị trí cân bằng cố định.",
+            "Các phân tử ở rất xa nhau và chuyển động tự do khắp bình chứa."
+          ],
+          "image": ""
+        },
+        {
+          "id": 5,
+          "level": "Nhận biết",
+          "topic": "Cấu trúc của chất. Sự chuyển thể",
+          "question": "Quá trình chất chuyển trực tiếp từ thể lỏng sang thể rắn được gọi là sự:",
+          "options": [
+            "nóng chảy.",
+            "ngưng tụ.",
+            "thăng hoa.",
+            "đông đặc."
+          ],
+          "image": ""
+        },
+        {
+          "id": 6,
+          "level": "Hiểu",
+          "topic": "Cấu trúc của chất & Sự chuyển thể",
+          "question": "Chất rắn vô định hình có đặc điểm nào sau đây?",
+          "options": [
+            "Có cấu trúc tinh thể và nhiệt độ nóng chảy xác định.",
+            "Không có cấu trúc tinh thể và không có nhiệt độ nóng chảy xác định.",
+            "Có cấu trúc tinh thể nhưng không có nhiệt độ nóng chảy xác định.",
+            "Chỉ tồn tại ở nhiệt độ dưới $0^\\circ\\text{C}$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 7,
+          "level": "Nhận biết",
+          "topic": "Cấu trúc của chất. Sự chuyển thể",
+          "question": "Sự hóa hơi xảy ra đồng thời cả ở bên trong lòng và trên mặt thoáng của chất lỏng ở một nhiệt độ xác định gọi là:",
+          "options": [
+            "sự sôi.",
+            "sự bay hơi.",
+            "sự ngưng tụ.",
+            "sự nóng chảy."
+          ],
+          "image": ""
+        },
+        {
+          "id": 8,
+          "level": "Hiểu",
+          "topic": "Cấu trúc của chất. Sự chuyển thể",
+          "question": "So sánh lực tương tác phân tử và khoảng cách giữa các phân tử ở ba thể Rắn, Lỏng, Khí của cùng một chất:",
+          "options": [
+            "Ở thể lỏng các phân tử sắp xếp có trật tự hơn hẳn thể rắn.",
+            "Lực tương tác giảm dần từ thể rắn $\\to$ thể lỏng $\\to$ thể khí.",
+            "Khoảng cách phân tử ở thể rắn lớn hơn ở thể khí.",
+            "Lực tương tác ở thể khí mạnh nhất."
+          ],
+          "image": ""
+        },
+        {
+          "id": 9,
+          "level": "Hiểu",
+          "topic": "Cấu trúc của chất & Sự chuyển thể",
+          "question": "Mây được tạo thành từ",
+          "options": [
+            "khói.",
+            "nước bay hơi.",
+            "nước đông đặc.",
+            "hơi nước ngưng tụ."
+          ],
+          "image": ""
+        },
+        {
+          "id": 10,
+          "level": "Nhận biết",
+          "topic": "Cấu trúc của chất & Sự chuyển thể",
+          "question": "Trong các quá trình chuyển thể sau đây, cặp quá trình nào vật đều thu nhiệt từ môi trường?",
+          "options": [
+            "Đông đặc và ngưng tụ.",
+            "Nóng chảy và đông đặc.",
+            "Nóng chảy và hóa hơi.",
+            "Ngưng tụ và hóa hơi."
+          ],
+          "image": ""
+        },
+        {
+          "id": 11,
+          "level": "Hiểu",
+          "topic": "Cấu trúc của chất & Sự chuyển thể",
+          "question": "Điểm khác biệt cơ bản giữa sự bay hơi và sự sôi của chất lỏng là:",
+          "options": [
+            "Sự bay hơi xảy ra ở mọi nhiệt độ trên mặt thoáng, còn sự sôi xảy ra ở nhiệt độ xác định trong cả lòng và mặt thoáng.",
+            "Sự bay hơi chỉ xảy ra ở $100^\\circ\\text{C}$, còn sự sôi xảy ra ở mọi nhiệt độ.",
+            "Sự bay hơi tỏa nhiệt, còn sự sôi thu nhiệt.",
+            "Khi sôi chất lỏng không cần cung cấp nhiệt năng."
+          ],
+          "image": ""
+        },
+        {
+          "id": 12,
+          "level": "Vận dụng",
+          "topic": "Cấu trúc của chất & Sự chuyển thể",
+          "question": "Cánh đồng muối Tam Hòa, xã Hòa Lộc, huyện Hậu Lộc là nơi sản xuất muối lớn của tỉnh Thanh Hóa hiện nay. Để làm ra được hạt muối, diêm dân ở đây phải trải qua nhiều công đoạn lao động vất vả, đầu tiên là xử lý nền đất cho thật chặt để hạn chế tối đa nước biển thấm xuống nền. Tiếp theo là công đoạn phơi cát đã được ngâm nước biển. Khi cát khô, trên từng hạt cát sẽ kết tinh những hạt muối nhỏ, người ta dùng xẻng xúc cát đã được phơi khô vào các hố và nén thật chặt. Sau đó, đổ nước biển vào và lắng lấy nước muối. Cuối cùng là đổ nước muối đã được lắng kỹ vào nền ruộng xi măng. Sau khi phơi nắng gần một ngày, muối sẽ lên hạt cũng là thời điểm thu hoạch. Sự hình thành muối hạt trong quy trình trên liên quan trực tiếp tới hiện tượng",
+          "options": [
+            "bay hơi.",
+            "ngưng kết.",
+            "ngưng tụ.",
+            "đông đặc."
+          ],
+          "image": ""
+        },
+        {
+          "id": 13,
+          "level": "Nhận biết",
+          "topic": "Cấu trúc của chất. Sự chuyển thể",
+          "question": "Sự ngưng tụ là quá trình chuyển thể:",
+          "options": [
+            "từ thể rắn sang thể lỏng.",
+            "từ thể lỏng sang thể hơi.",
+            "từ thể rắn sang thể khí.",
+            "từ thể khí (hơi) sang thể lỏng."
+          ],
+          "image": ""
+        },
+        {
+          "id": 14,
+          "level": "Hiểu",
+          "topic": "Cấu trúc của chất & Sự chuyển thể",
+          "question": "Trong suốt quá trình nước sôi ở áp suất không đổi, ta vẫn cung cấp nhiệt nhưng nhiệt độ của nước không tăng vì năng lượng nhận được dùng để",
+          "options": [
+            "làm giảm khối lượng của mỗi phân tử nước.",
+            "tăng kích thước của mỗi phân tử nước.",
+            "tăng động năng trung bình của các phân tử nước.",
+            "phá vỡ liên kết giữa các phân tử nước."
+          ],
+          "image": ""
+        },
+        {
+          "id": 15,
+          "level": "Hiểu",
+          "topic": "Cấu trúc của chất & Sự chuyển thể",
+          "question": "Mở nắp lọ nước hoa ở góc phòng, một lúc sau cả phòng đều ngửi thấy mùi thơm. Hiện tượng này chứng tỏ",
+          "options": [
+            "giữa các phân tử không có khoảng cách.",
+            "các phân tử khí đứng yên tại chỗ.",
+            "các phân tử nước hoa nhẹ hơn mọi phân tử không khí.",
+            "các phân tử chuyển động hỗn loạn không ngừng."
+          ],
+          "image": ""
+        },
+        {
+          "id": 16,
+          "level": "Vận dụng",
+          "topic": "Cấu trúc của chất & Sự chuyển thể",
+          "question": "Biết khối lượng mol của nước là $18\\text{ g/mol}$ và $N_A = 6{,}02\\cdot 10^{23}\\text{ mol}^{-1}$. Số phân tử có trong $9\\text{ g}$ nước là",
+          "options": [
+            "$5{,}42\\cdot 10^{24}$.",
+            "$3{,}01\\cdot 10^{23}$.",
+            "$6{,}02\\cdot 10^{23}$.",
+            "$1{,}20\\cdot 10^{24}$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 17,
+          "level": "Vận dụng",
+          "topic": "Cấu trúc của chất & Sự chuyển thể",
+          "question": "Đun nóng đều một chất rắn kết tinh, đồ thị nhiệt độ theo thời gian có đoạn nằm ngang đầu tiên từ phút thứ 4 đến phút thứ 10. Thời gian nóng chảy của chất đó là",
+          "options": [
+            "4 phút.",
+            "10 phút.",
+            "14 phút.",
+            "6 phút."
+          ],
+          "image": ""
+        },
+        {
+          "id": 18,
+          "level": "Vận dụng",
+          "topic": "Cấu trúc của chất & Sự chuyển thể",
+          "question": "Để quần áo ướt nhanh khô nhất, nên phơi quần áo",
+          "options": [
+            "gấp gọn, ở nơi râm mát và có gió.",
+            "trải rộng, ở nơi râm mát và kín gió.",
+            "gấp gọn, ở nơi có nắng và kín gió.",
+            "trải rộng, ở nơi có nắng và có gió."
+          ],
+          "image": ""
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Cấu trúc của chất & Sự chuyển thể",
+          "question": "Chọn đúng sai khi nói về cấu tạo chất:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Các chất được cấu tạo từ các hạt riêng gọi là nguyên tử, phân tử."
+            },
+            {
+              "id": "b",
+              "text": "Các nguyên tử, phân tử đứng sát nhau và giữa chúng không có khoảng cách."
+            },
+            {
+              "id": "c",
+              "text": "Lực tương tác giữa các phân tử ở thể rắn lớn hơn lực tương tác giữa các phân tử ở thể lỏng và thể khí."
+            },
+            {
+              "id": "d",
+              "text": "Các nguyên tử, phân tử chất lỏng dao động xung quanh các vị trí cân bằng không cố định."
+            }
+          ],
+          "image": ""
+        },
+        {
+          "id": 2,
+          "level": "Hiểu",
+          "topic": "Cấu trúc của chất. Sự chuyển thể",
+          "question": "Xét cấu tạo phân tử của chất và quá trình chuyển thể của nước ở áp suất khí quyển tiêu chuẩn ($1$ atm):",
+          "items": [
+            {
+              "id": "a",
+              "text": "Các phân tử nước luôn chuyển động hỗn loạn không ngừng ở cả thể rắn, lỏng và hơi."
+            },
+            {
+              "id": "b",
+              "text": "Ở thể hơi, các phân tử nước ở xa nhau và lực tương tác phân tử yếu hơn nhiều so với thể rắn."
+            },
+            {
+              "id": "c",
+              "text": "Khi nước đá đang tan ở $0^\\circ$C, nhiệt độ của hỗn hợp nước đá và nước tăng liên tục."
+            },
+            {
+              "id": "d",
+              "text": "Sự hóa hơi chỉ diễn ra trên mặt thoáng ở mọi nhiệt độ gọi là sự bay hơi."
+            }
+          ],
+          "image": ""
+        },
+        {
+          "id": 3,
+          "level": "Hiểu",
+          "topic": "Cấu trúc của chất & Sự chuyển thể",
+          "question": "So sánh cấu trúc và chuyển động phân tử của cùng một chất ở ba thể rắn, lỏng, khí:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Ở thể rắn, các phân tử sắp xếp có trật tự và chỉ dao động quanh vị trí cân bằng xác định."
+            },
+            {
+              "id": "b",
+              "text": "Lực tương tác giữa các phân tử ở thể khí lớn hơn nhiều so với ở thể rắn."
+            },
+            {
+              "id": "c",
+              "text": "Chất lỏng không có hình dạng riêng xác định mà có hình dạng của phần bình chứa nó."
+            },
+            {
+              "id": "d",
+              "text": "Chất khí luôn chiếm toàn bộ thể tích bình chứa và dễ nén hơn chất lỏng."
+            }
+          ],
+          "image": ""
+        },
+        {
+          "id": 4,
+          "level": "Hiểu",
+          "topic": "Cấu trúc của chất & Sự chuyển thể",
+          "question": "Xét quá trình đun nóng băng phiến tinh khiết (nhiệt độ nóng chảy $80^\\circ\\text{C}$) từ $20^\\circ\\text{C}$ đến $95^\\circ\\text{C}$:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Từ $20^\\circ\\text{C}$ đến $80^\\circ\\text{C}$, băng phiến ở thể rắn và nhiệt độ tăng dần."
+            },
+            {
+              "id": "b",
+              "text": "Trong suốt thời gian đang nóng chảy ở $80^\\circ\\text{C}$, nhiệt độ của băng phiến vẫn tiếp tục tăng."
+            },
+            {
+              "id": "c",
+              "text": "Khi đang nóng chảy ở $80^\\circ\\text{C}$, băng phiến tồn tại đồng thời cả thể rắn và thể lỏng."
+            },
+            {
+              "id": "d",
+              "text": "Khi nhiệt độ đạt $95^\\circ\\text{C}$, toàn bộ băng phiến đã chuyển sang thể lỏng."
+            }
+          ],
+          "image": ""
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Cấu trúc của chất & Sự chuyển thể",
+          "question": "Biết nhiệt hóa hơi riêng của nước ở $100^\\circ\\text{C}$ là $L = 2{,}3\\cdot 10^6\\text{ J/kg}$. Để làm hóa hơi hoàn toàn $2\\text{ kg}$ nước ở $100^\\circ\\text{C}$ thì cần cung cấp bao nhiêu $\\text{MJ}$ nhiệt lượng? (Viết kết quả gồm $1$ chữ số thập phân).",
+          "image": ""
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "topic": "Cấu trúc của chất & Sự chuyển thể",
+          "question": "Một cục nước đá có khối lượng $0{,}2\\text{ kg}$ ở $0^\\circ\\text{C}$ và áp suất tiêu chuẩn. Biết nhiệt nóng chảy riêng của nước đá là $\\lambda = 3{,}34\\cdot 10^5\\text{ J/kg}$. Nhiệt lượng cần thiết để làm nóng chảy hoàn toàn cục nước đá trên bằng bao nhiêu $\\text{kJ}$? (Làm tròn đến chữ số hàng phần mười).",
+          "image": ""
+        },
+        {
+          "id": 3,
+          "level": "Hiểu",
+          "topic": "Cấu trúc của chất & Sự chuyển thể",
+          "question": "Một người trưởng thành có thể tích phổi khi hít sâu là $V = 5{,}65\\text{ lít}$, không khí trong phổi ở nhiệt độ $37^\\circ\\text{C}$ ($310\\text{ K}$) và áp suất $p = 1\\text{ atm} = 1{,}013\\cdot 10^5\\text{ Pa}$. Biết khí oxygen chiếm $21\\%$ tổng số phân tử không khí, lấy $R = 8{,}31\\text{ J/(mol}\\cdot\\text{K)}$ và $N_A = 6{,}02\\cdot 10^{23}\\text{ mol}^{-1}$. Số phân tử oxygen có trong phổi là $x\\cdot 10^{22}$. Tìm $x$ (làm tròn kết quả đến chữ số hàng phần mười).",
+          "image": ""
+        },
+        {
+          "id": 4,
+          "level": "Hiểu",
+          "topic": "Cấu trúc của chất & Sự chuyển thể",
+          "question": "Trong thí nghiệm khảo sát sự nóng chảy của nước đá tinh khiết ở áp suất tiêu chuẩn ($1\\text{ atm}$), chất rắn bắt đầu nóng chảy ở nhiệt độ bao nhiêu $^\\circ\\text{C}$?",
+          "image": ""
+        },
+        {
+          "id": 5,
+          "level": "Hiểu",
+          "topic": "Cấu trúc của chất. Sự chuyển thể",
+          "question": "Nước lỏng tinh khiết ở áp suất tiêu chuẩn $1$ atm bắt đầu sôi ở nhiệt độ bao nhiêu $^\\circ$C?",
+          "image": ""
+        },
+        {
+          "id": 6,
+          "level": "Vận dụng",
+          "topic": "Cấu trúc của chất & Sự chuyển thể",
+          "question": "Biến đổi khí hậu là sự thay đổi lâu dài về nhiệt độ và các hình thái thời tiết. kể từ năm 1800 tới nay, nguyên nhân chính gây ra biến đổi khí hậu là do các hoạt động của con người, đặc biệt liên quan tới việc đốt các nguyên liệu hóa thạch như than đá, dầu mỏ, khí đốt,... làm tăng lượng khí nhà kính từ đó làm tăng nhiệt độ trái đất. Với tốc độ như hiện nay, nhiều tỉnh ven bển của Việt Nam sẽ bị xâm nhập mặn tăng, nhiều diện tích đất sẽ bị ngập nước mặn không còn sử dụng được nữa.\nHãy giải thích tại sao khi nhiệt độ trái đất tăng lên, mực nước biển sẽ dâng cao?\n1. Nhiệt độ Trái đất tăng lên làm cho nước biển sẽ giãn nở do nhiệt. 2. Một lượng lớn băng ở hai đầu cực bị tan chảy. 3. Nhiệt độ tăng cao nên hơi nước bay hơi nhiều dẫn tới tạo mưa nhiều.",
+          "image": "assets/vatly12/v12c1_db0911_8a2d94cb1d.jpg"
+        }
+      ]
+    },
+    "homework": {
+      "essay": [
+        {
+          "title": "Bài tập về nhà 1",
+          "description": "Phân biệt chất rắn kết tinh (như muối ăn, băng tinh khiết) và chất rắn vô định hình (như nhựa đường, thủy tinh) về cấu trúc mạng phân tử và tính chất nóng chảy.",
+          "hint": "Xem xét tính trật tự xa và đường biểu diễn nhiệt độ khi nung nóng."
+        },
+        {
+          "title": "Bài tập về nhà 2",
+          "description": "Tại sao trên đỉnh núi cao (ví dụ đỉnh Fansipan), nước lại sôi ở nhiệt độ thấp hơn $100^\\circ\\text{C}$ khiến việc luộc chín thức ăn bằng nồi thường mất nhiều thời gian hơn?",
+          "hint": "Liên hệ giữa áp suất khí quyển theo độ cao và nhiệt độ sôi của nước."
+        }
+      ],
+      "exam": {
+        "title": "BTVN Trắc nghiệm mở rộng — Bài 1: Cấu trúc của chất. Sự chuyển thể (28 câu — 50 phút)",
+        "time_limit_minutes": 50,
+        "mcq_points_per_question": 0.25,
+        "tf_points_per_question": 1,
+        "short_points_per_question": 0.25,
+        "mcq_questions": [
+          {
+            "id": 1,
+            "level": "Hiểu",
+            "topic": "Cấu trúc của chất. Sự chuyển thể",
+            "question": "Đặc điểm phân biệt sự bay hơi với sự sôi là:",
+            "options": [
+              "Sự bay hơi xảy ra ở mọi nhiệt độ và chỉ trên mặt thoáng của chất lỏng.",
+              "Sự bay hơi chỉ xảy ra ở $100^\\circ$C.",
+              "Khi bay hơi, chất lỏng tạo thành các bọt hơi từ đáy bình.",
+              "Tốc độ bay hơi không phụ thuộc diện tích mặt thoáng."
+            ],
+            "image": ""
+          },
+          {
+            "id": 102,
+            "level": "Nhận biết",
+            "topic": "Cấu trúc của chất. Sự chuyển thể",
+            "question": "Lực tương tác giữa các phân tử mạnh nhất khi chất ở",
+            "options": [
+              "thể rắn.",
+              "thể lỏng.",
+              "thể khí.",
+              "thể hơi."
+            ],
+            "image": ""
+          },
+          {
+            "id": 103,
+            "level": "Nhận biết",
+            "topic": "Cấu trúc của chất. Sự chuyển thể",
+            "question": "Các phân tử trong chất rắn kết tinh",
+            "options": [
+              "chuyển động hỗn loạn về mọi phía.",
+              "dao động quanh các vị trí cân bằng xác định.",
+              "đứng yên tuyệt đối.",
+              "trượt tự do lên nhau."
+            ],
+            "image": ""
+          },
+          {
+            "id": 4,
+            "level": "Nhận biết",
+            "topic": "Cấu trúc của chất & Sự chuyển thể",
+            "question": "Chuyển động Brown là chuyển động của các hạt phân hoa khi Brown làm thí\nnghiệm và quan sát chuyển động của các hạt phấn hoa rất nhỏ trong nước bằng kính hiển vi thấy chúng chuyển động",
+            "options": [
+              "thẳng biến đổi, không ngừng.",
+              "thẳng không ngừng",
+              "chậm dần rồi dừng lại.",
+              "hỗn loạn, không ngừng."
+            ],
+            "image": "assets/vatly12/v12c0_a390db_0e470c245f.jpg"
+          },
+          {
+            "id": 5,
+            "level": "Nhận biết",
+            "topic": "Cấu trúc của chất & Sự chuyển thể",
+            "question": "Thí nghiệm tán xạ hạt alpha đã chứng tỏ rằng",
+            "options": [
+              "các điện tích dương của nguyên tử tập trung ở một không gian rất nhỏ ở trung tâm nguyên tử.",
+              "các điện tích dương của nguyên tử phân bố đều trong nguyên tử.",
+              "các điện tích âm của nguyên tử tập trung ở một không gian rất nhỏ ở trung tâm nguyên tử.",
+              "các điện tích âm của nguyên tử phân bố đều trong nguyên tử."
+            ],
+            "image": ""
+          },
+          {
+            "id": 6,
+            "level": "Nhận biết",
+            "topic": "Cấu trúc của chất & Sự chuyển thể",
+            "question": "Để quá trình rã đông nhanh hơn, người nội trợ bỏ thêm một ít muối vào nước. Dưới góc độ vật lí, việc thêm muối vào nước có tác dụng chính là",
+            "options": [
+              "tăng nhiệt độ nóng chảy của băng.",
+              "tăng nhiệt dung riêng của miếng thực phẩm.",
+              "tăng nhiệt nóng chảy riêng của băng.",
+              "giảm nhiệt độ đóng băng của nước."
+            ],
+            "image": ""
+          },
+          {
+            "id": 7,
+            "level": "Nhận biết",
+            "topic": "Cấu trúc của chất & Sự chuyển thể",
+            "question": "Khi khoảng cách giữa các phân tử rất nhỏ, thì giữa các phân tử",
+            "options": [
+              "chỉ có lực hút.",
+              "chỉ có lực đẩy.",
+              "có cả lực hút và lực đẩy, nhưng lực đẩy lớn hơn lực hút.",
+              "có cả lực hút và lực đẩy, nhưng lực đẩy nhỏ hơn lực hút."
+            ],
+            "image": ""
+          },
+          {
+            "id": 8,
+            "level": "Hiểu",
+            "topic": "Cấu trúc của chất & Sự chuyển thể",
+            "question": "Thả quả bóng bàn bị móp nhưng chưa thủng vào cốc nước nóng thì quả bóng tròn trở lại. Trong quá trình đó, khí trong bóng có",
+            "options": [
+              "thể tích giảm.",
+              "số mol giảm.",
+              "nhiệt độ tăng.",
+              "khối lượng tăng."
+            ],
+            "image": ""
+          },
+          {
+            "id": 109,
+            "level": "Nhận biết",
+            "topic": "Cấu trúc của chất. Sự chuyển thể",
+            "question": "Sự bay hơi của chất lỏng xảy ra",
+            "options": [
+              "trong lòng chất lỏng ở nhiệt độ sôi.",
+              "chỉ ở nhiệt độ sôi.",
+              "ở mặt thoáng và ở mọi nhiệt độ.",
+              "chỉ khi áp suất bằng 0."
+            ],
+            "image": ""
+          },
+          {
+            "id": 10,
+            "level": "Hiểu",
+            "topic": "Cấu trúc của chất & Sự chuyển thể",
+            "question": "Một lực có độ lớn $F$ và cánh tay đòn đối với trục quay cố định là $d$ . Công thức tính moment lực M đối với trục quay này là",
+            "options": [
+              "$M=Fd$ .",
+              "$M=Fd^{2}$ .",
+              "$M=\\frac{F}{d}$ .",
+              "$M=\\frac{F}{d^{2}}$ ."
+            ],
+            "image": ""
+          },
+          {
+            "id": 11,
+            "level": "Hiểu",
+            "topic": "Cấu trúc của chất & Sự chuyển thể",
+            "question": "Phần năng lượng nhiệt mà vật này truyền cho vật kia hoặc vật này nhận từ vật kia gọi là",
+            "options": [
+              "nội năng.",
+              "thế năng.",
+              "nhiệt độ.",
+              "nhiệt lượng."
+            ],
+            "image": ""
+          },
+          {
+            "id": 112,
+            "level": "Nhận biết",
+            "topic": "Cấu trúc của chất. Sự chuyển thể",
+            "question": "Vật nào sau đây có cấu trúc tinh thể?",
+            "options": [
+              "Miếng nhựa đường.",
+              "Tấm kính cửa sổ.",
+              "Thanh sô cô la.",
+              "Viên muối ăn."
+            ],
+            "image": ""
+          },
+          {
+            "id": 113,
+            "level": "Hiểu",
+            "topic": "Cấu trúc của chất. Sự chuyển thể",
+            "question": "Những giọt nước bám bên ngoài cốc nước đá là do",
+            "options": [
+              "hơi nước trong không khí ngưng tụ khi gặp thành cốc lạnh.",
+              "nước trong cốc thấm qua thành cốc.",
+              "nước đá bay hơi ra ngoài.",
+              "thủy tinh nóng chảy."
+            ],
+            "image": ""
+          },
+          {
+            "id": 14,
+            "level": "Vận dụng",
+            "topic": "Cấu trúc của chất & Sự chuyển thể",
+            "question": "Tỉ số nén khí gas x của máy nén có giá trị là",
+            "options": [
+              "7,7.",
+              "6,9.",
+              "8,1.",
+              "9,3."
+            ],
+            "image": ""
+          },
+          {
+            "id": 15,
+            "level": "Vận dụng",
+            "topic": "Cấu trúc của chất & Sự chuyển thể",
+            "question": "Tập hợp các đại lượng nào sau đây là thông số trạng thái của một lượng khí?",
+            "options": [
+              "Áp suất, thể tích, khối lượng.",
+              "Áp suất, nhiệt độ, thể tích.",
+              "Thể tích, trọng lượng, áp suất.",
+              "Áp suất, nhiệt độ, khối lượng."
+            ],
+            "image": ""
+          },
+          {
+            "id": 16,
+            "level": "Vận dụng",
+            "topic": "Cấu trúc của chất & Sự chuyển thể",
+            "question": "Khi bác sĩ đang siêu âm người bệnh (hình bên), đầu dò của máy siêu âm phát ra",
+            "options": [
+              "Tia x.",
+              "Sóng siêu âm.",
+              "Sóng ánh sáng.",
+              "Tia gamma."
+            ],
+            "image": "assets/vatly12/v12c0_58e555_03a981a273.jpg"
+          },
+          {
+            "id": 17,
+            "level": "Vận dụng",
+            "topic": "Cấu trúc của chất & Sự chuyển thể",
+            "question": "Theo thuyết tương đối của Einstein, một hạt chuyển động với tốc độ v thì có khối lượng $m$ và năng lượng $E$ . Gọi $c$ là tốc độ ánh sáng trong chân không. Năng lượng $E$ và khối lượng $m$ của hạt liên hệ theo hệ thức nào sau đây?",
+            "options": [
+              "$E=mc^{2}$ .",
+              "$E=mc$ .",
+              "$E=m^{2}c$ .",
+              "$E=m^{2}c^{2}$ ."
+            ],
+            "image": ""
+          },
+          {
+            "id": 18,
+            "level": "Vận dụng",
+            "topic": "Cấu trúc của chất & Sự chuyển thể",
+            "question": "Hiện nay, công nghệ sạc không dây đang trở nên phổ biến vì tính an toàn và tiện lợi của nó. Hình vẽ bên mô tả nguyên lý hoạt động của sạc điện thoại không dây. Đế sạc trang bị cuộn dây $N_{A}$ , pin điện thoại tích hợp với cuộn dây $N_{B}$ . Cuộn dây $N_{A}$ gọi là",
+            "options": [
+              "Cuộn dây thứ cấp.",
+              "Cuộn dây roto.",
+              "Cuộn dây sơ cấp.",
+              "Cuộn dây stato và nguồn"
+            ],
+            "image": "assets/vatly12/v12c0_48d073_e88c7524e5.png"
+          }
+        ],
+        "true_false_questions": [
+          {
+            "id": 101,
+            "level": "Hiểu",
+            "topic": "Cấu trúc của chất. Sự chuyển thể",
+            "question": "Đun nóng một chất rắn kết tinh, đo được nhiệt độ nóng chảy $327\\,^\\circ\\text{C}$. Bếp cung cấp nhiệt với công suất $200\\text{ W}$, quá trình nóng chảy kéo dài $5$ phút.",
+            "items": [
+              {
+                "id": "a",
+                "text": "Trong quá trình nóng chảy, nhiệt độ của chất tăng dần đến $337\\,^\\circ\\text{C}$."
+              },
+              {
+                "id": "b",
+                "text": "Nhiệt lượng bếp cung cấp trong thời gian nóng chảy là $60\\text{ kJ}$."
+              },
+              {
+                "id": "c",
+                "text": "Trong khi nóng chảy, nhiệt nhận vào chỉ làm tăng động năng phân tử."
+              },
+              {
+                "id": "d",
+                "text": "Sau khi nóng chảy hết, nếu tiếp tục đun thì nhiệt độ vẫn không đổi."
+              }
+            ],
+            "image": ""
+          },
+          {
+            "id": 102,
+            "level": "Hiểu",
+            "topic": "Cấu trúc của chất. Sự chuyển thể",
+            "question": "So sánh cấu trúc của chất ở các thể rắn, lỏng, khí theo mô hình động học phân tử.",
+            "items": [
+              {
+                "id": "a",
+                "text": "Chất khí dễ nén hơn chất lỏng vì khoảng cách giữa các phân tử khí lớn."
+              },
+              {
+                "id": "b",
+                "text": "Khi nhiệt độ của vật tăng, các phân tử chuyển động chậm lại."
+              },
+              {
+                "id": "c",
+                "text": "Phân tử chất lỏng dao động quanh các vị trí cân bằng cố định."
+              },
+              {
+                "id": "d",
+                "text": "Vật rắn giữ được hình dạng riêng vì lực liên kết giữa các phân tử rất mạnh."
+              }
+            ],
+            "image": ""
+          },
+          {
+            "id": 3,
+            "level": "Hiểu",
+            "topic": "Cấu trúc của chất & Sự chuyển thể",
+            "question": "Nồi áp suất là một thiết bị gia dụng trong gia đình, được sử dụng để ninh, hầm thực phẩm.",
+            "items": [
+              {
+                "id": "a",
+                "text": "Khi đun nóng, áp suất bên trong nồi luôn không đổi."
+              },
+              {
+                "id": "b",
+                "text": "Trong quá trình đun nóng, khối khí trong nồi có thể tích không đổi."
+              },
+              {
+                "id": "c",
+                "text": "Trong quá trình đun nóng, áp suất khí trong nồi lớn hơn áp suất khí quyển nên nước trong nồi sôi ở nhiệt độ cao hơn $100^{0}C$ ."
+              },
+              {
+                "id": "d",
+                "text": "Các nồi áp suất đều có van xả, để tránh trường hợp áp suất trong nồi lên cao quá mức có thể gây nguy hiểm."
+              }
+            ],
+            "image": ""
+          },
+          {
+            "id": 104,
+            "level": "Hiểu",
+            "topic": "Cấu trúc của chất. Sự chuyển thể",
+            "question": "Đun một cốc nước đá đang tan ở áp suất tiêu chuẩn cho đến khi nước sôi.",
+            "items": [
+              {
+                "id": "a",
+                "text": "Khi sôi, nước hoá hơi cả trong lòng và trên mặt thoáng."
+              },
+              {
+                "id": "b",
+                "text": "Trong thời gian nước đá đang tan, nhiệt độ của hỗn hợp nước và nước đá không đổi."
+              },
+              {
+                "id": "c",
+                "text": "Nhiệt lượng nhận vào khi nóng chảy dùng để phá vỡ liên kết trong mạng tinh thể."
+              },
+              {
+                "id": "d",
+                "text": "Nước chỉ bay hơi khi đạt 100 °C."
+              }
+            ],
+            "image": ""
+          }
+        ],
+        "short_answer_questions": [
+          {
+            "id": 1,
+            "level": "Nhận biết",
+            "topic": "Cấu trúc của chất & Sự chuyển thể",
+            "question": "Khối lượng m$_{0}$ban đầu của khối chất lỏng là bao nhiêu gam?",
+            "image": ""
+          },
+          {
+            "id": 2,
+            "level": "Nhận biết",
+            "topic": "Cấu trúc của chất & Sự chuyển thể",
+            "question": "Đài phát thanh truyền hình TP Hồ Chí Minh sử dụng một máy phát sóng có công suất 10kW. Tại một vị trí M tại tỉnh Đồng Nai cách thành phố 50 km dùng một anten có tiết diện 0,4m$^{2}$. Giả sử sóng do đài phát ra truyền đẳng hướng ra không gian xung quanh. Công suất tín hiệu mà máy thu được là bao nhiêu $\\mu W$ ? (Làm tròn đến số thập phân thứ 2)",
+            "image": ""
+          },
+          {
+            "id": 3,
+            "level": "Hiểu",
+            "topic": "Cấu trúc của chất & Sự chuyển thể",
+            "question": "Thời gian nóng chảy diễn ra trong bao nhiêu phút?",
+            "image": ""
+          },
+          {
+            "id": 104,
+            "level": "Hiểu",
+            "topic": "Cấu trúc của chất. Sự chuyển thể",
+            "question": "Đun một chất kết tinh, nhiệt độ của nó tăng đều từ $20\\,^\\circ\\text{C}$ đến $95\\,^\\circ\\text{C}$ trong $10$ phút. Mỗi phút nhiệt độ của chất tăng thêm bằng bao nhiêu $^\\circ\\text{C}$?",
+            "image": ""
+          },
+          {
+            "id": 5,
+            "level": "Vận dụng",
+            "topic": "Cấu trúc của chất & Sự chuyển thể",
+            "question": "Hãy giải thích tại sao vật ở thể rắn có thể tích và có hình dạng xác định\n1. Ở thể rắn, các nguyên tử, phân tử dính chặt thành một khối.\n2. Lực tương tác giữa các nguyên tử, phân tử chất rắn rất mạnh\n3. Các nguyên tử, phân tử chỉ có thể dao động xung quanh các vị trí cân bằng xác định.\n4. Các nguyên tử, phân tử chỉ có thể dao động xung quanh các vị trí cân bằng nhưng những vị trí này không cố định mà di chuyển.",
+            "image": ""
+          },
+          {
+            "id": 6,
+            "level": "Vận dụng",
+            "topic": "Cấu trúc của chất & Sự chuyển thể",
+            "question": "Tốc độ của thanh MN khi vừa rời đường ray là bao nhiêu m/s?",
+            "image": ""
+          }
+        ]
+      }
+    }
+  },
+  "media": {
+    "video_url": "assets/videos/vatly12/bai_01.mp4",
+    "video_title": "Video Bài giảng Lý thuyết — Bài 1: Cấu trúc của chất. Sự chuyển thể",
+    "duration_min": 2,
+    "is_ai_video": true,
+    "video_visible": true
+  },
+  "pass_score": 7.5
+}

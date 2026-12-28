@@ -1,0 +1,882 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 9,
+    "number": 9,
+    "number_label": "Bài 9",
+    "lesson_type": "lesson",
+    "chapter_index": 2,
+    "slug": "bai-9-vatly12",
+    "category": "CHƯƠNG II: KHÍ LÍ TƯỞNG",
+    "title": "Định luật Boyle",
+    "subtitle": "Quá trình đẳng nhiệt, phát biểu – biểu thức Định luật Boyle, đường đẳng nhiệt và bài toán nén – bơm khí (SGK KNTT — Bài 9)",
+    "theory_sections": [
+      {
+        "heading": "1. Quá trình đẳng nhiệt và Định luật Boyle",
+        "content": "<div class=\"p-4 rounded-xl bg-slate-950/75 border border-slate-800 space-y-2.5\">\n<p><strong class=\"text-sky-300\">Quá trình đẳng nhiệt</strong> là quá trình biến đổi trạng thái của một khối lượng khí xác định trong đó <strong>nhiệt độ được giữ không đổi</strong> ($T = \\text{const}$).</p>\n<p><strong>Định luật Boyle:</strong> Ở nhiệt độ không đổi, áp suất của một lượng khí xác định tỉ lệ nghịch với thể tích của nó:</p><div class=\"p-3 rounded-lg bg-sky-950/35 border border-sky-700/40 text-center my-2\">$$p_1 V_1 = p_2 V_2 \\quad \\text{hay} \\quad p \\cdot V = \\text{hằng số}$$</div>\n<p class=\"text-xs sm:text-sm text-slate-300\">Trong hệ tọa độ $(p-V)$, đường đẳng nhiệt là một nhánh của <strong>đường hypebol</strong>; đường nào nằm xa gốc tọa độ hơn thì ứng với nhiệt độ $T$ cao hơn.</p></div>"
+      },
+      {
+        "heading": "2. Một số quy đổi áp suất thường gặp",
+        "content": "<div class=\"p-4 rounded-xl bg-slate-950/75 border border-slate-800 space-y-2.5\">\n<ul class=\"list-disc pl-5 space-y-1\">\n<li>$1\\text{ atm} = 1{,}013\\times 10^5\\text{ Pa} \\approx 10^5\\text{ Pa} = 760\\text{ mmHg} = 76\\text{ cmHg}$.</li>\n<li>Cột nước cao $10\\text{ m}$ gây áp suất thủy tĩnh $\\Delta p = \\rho g h \\approx 1000 \\cdot 10 \\cdot 10 = 10^5\\text{ Pa} \\approx 1\\text{ atm}$.</li>\n</ul></div>"
+      }
+    ],
+    "method_types": [
+      {
+        "id": 1,
+        "type_number": 1,
+        "type_title": "Dạng 1: Áp dụng $p_1V_1 = p_2V_2$ cho biến đổi đẳng nhiệt và cột thủy ngân",
+        "method_html": "<ul class='list-disc pl-5 space-y-1'><li>Xác định rõ áp suất và thể tích khí trong ống/xilanh ở hai tư thế (nằm ngang $p_1 = p_0$, thẳng đứng miệng hướng lên $p_2 = p_0 + h$, miệng hướng xuống $p_2 = p_0 - h$).</li><li>Giải $p_1 l_1 = p_2 l_2$ (vì tiết diện ống đều $V = S \\cdot l$).</li></ul>",
+        "example": {
+          "title": "Ví dụ 1",
+          "badge": "Hiểu",
+          "question": "Một ống thủy tinh tiết diện đều một đầu kín, đặt nằm ngang giam một cột không khí dài $l_1 = 20\\text{ cm}$ bằng cột thủy ngân dài $h = 15\\text{ cm}$, áp suất khí quyển $p_0 = 75\\text{ cmHg}$. Dựng ống thẳng đứng miệng hướng lên trên (nhiệt độ không đổi). Tính chiều dài cột khí mới?",
+          "solution": "<p>Đặt nằm ngang: $p_1 = p_0 = 75\\text{ cmHg}$, $l_1 = 20\\text{ cm}$.<br>Dựng thẳng đứng miệng lên: $p_2 = p_0 + h = 75 + 15 = 90\\text{ cmHg}$.<br>Theo định luật Boyle: $p_1 l_1 = p_2 l_2 \\Rightarrow l_2 = \\frac{75 \\cdot 20}{90} \\approx 16{,}67\\text{ cm}$.</p>"
+        }
+      },
+      {
+        "id": 2,
+        "type_number": 2,
+        "type_title": "Dạng 2: Bài toán bơm khí hoặc thông hai bình ở nhiệt độ không đổi",
+        "method_html": "<ul class='list-disc pl-5 space-y-1'><li><strong>Bơm $N$ lần</strong> mỗi lần hút $V_0$ ở $p_0$ vào bình dung tích $V$: $p_{\\text{đầu}}V + N p_0 V_0 = p_{\\text{sau}} V$.</li><li><strong>Nối hai bình</strong> qua van: $p_1 V_1 + p_2 V_2 = p (V_1 + V_2)$.</li></ul>",
+        "example": {
+          "title": "Ví dụ 2",
+          "badge": "Vận dụng",
+          "question": "Dùng bơm tay mỗi lần bơm được $50\\text{ cm}^3$ không khí ở áp suất khí quyển $p_0 = 1\\text{ atm}$ vào một quả bóng có dung tích không đổi $V = 2{,}5\\text{ lít}$ ban đầu không chứa khí (xẹp hoàn toàn). Sau $80$ lần bơm (nhiệt độ không đổi), áp suất khí trong bóng là bao nhiêu atm?",
+          "solution": "<p>Đổi $V = 2500\\text{ cm}^3$. Lượng khí đưa vào gồm $80$ lần bơm: $V_{\\text{tổng}} = 80 \\cdot 50 = 4000\\text{ cm}^3$ ở áp suất $p_0 = 1\\text{ atm}$.<br>Định luật Boyle: $p_0 V_{\\text{tổng}} = p V \\Rightarrow p = \\frac{1 \\cdot 4000}{2500} = 1{,}6\\text{ atm}$.</p>"
+        }
+      }
+    ],
+    "sample_exercises": [
+      {
+        "title": "Ví dụ 1",
+        "badge": "Hiểu",
+        "question": "Một ống thủy tinh tiết diện đều một đầu kín, đặt nằm ngang giam một cột không khí dài $l_1 = 20\\text{ cm}$ bằng cột thủy ngân dài $h = 15\\text{ cm}$, áp suất khí quyển $p_0 = 75\\text{ cmHg}$. Dựng ống thẳng đứng miệng hướng lên trên (nhiệt độ không đổi). Tính chiều dài cột khí mới?",
+        "solution": "<p>Đặt nằm ngang: $p_1 = p_0 = 75\\text{ cmHg}$, $l_1 = 20\\text{ cm}$.<br>Dựng thẳng đứng miệng lên: $p_2 = p_0 + h = 75 + 15 = 90\\text{ cmHg}$.<br>Theo định luật Boyle: $p_1 l_1 = p_2 l_2 \\Rightarrow l_2 = \\frac{75 \\cdot 20}{90} \\approx 16{,}67\\text{ cm}$.</p>"
+      },
+      {
+        "title": "Ví dụ 2",
+        "badge": "Vận dụng",
+        "question": "Dùng bơm tay mỗi lần bơm được $50\\text{ cm}^3$ không khí ở áp suất khí quyển $p_0 = 1\\text{ atm}$ vào một quả bóng có dung tích không đổi $V = 2{,}5\\text{ lít}$ ban đầu không chứa khí (xẹp hoàn toàn). Sau $80$ lần bơm (nhiệt độ không đổi), áp suất khí trong bóng là bao nhiêu atm?",
+        "solution": "<p>Đổi $V = 2500\\text{ cm}^3$. Lượng khí đưa vào gồm $80$ lần bơm: $V_{\\text{tổng}} = 80 \\cdot 50 = 4000\\text{ cm}^3$ ở áp suất $p_0 = 1\\text{ atm}$.<br>Định luật Boyle: $p_0 V_{\\text{tổng}} = p V \\Rightarrow p = \\frac{1 \\cdot 4000}{2500} = 1{,}6\\text{ atm}$.</p>"
+      }
+    ],
+    "practice_exercises": [
+      {
+        "id": 1,
+        "type_number": 1,
+        "level": "Nhận biết",
+        "title": "Bài 1: Nén khí trong xilanh ở nhiệt độ không đổi",
+        "description": "Một lượng khí lí tưởng có thể tích $12\\text{ lít}$ ở áp suất $1{,}2\\text{ atm}$. Nén đẳng nhiệt để thể tích còn $4\\text{ lít}$. Tính áp suất mới của khối khí.",
+        "hint": "p2 = p1.V1 / V2."
+      },
+      {
+        "id": 2,
+        "type_number": 2,
+        "level": "Vận dụng",
+        "title": "Bài 2: Bọt khí nổi lên từ đáy hồ",
+        "description": "Một bọt khí nổi từ đáy hồ sâu $20\\text{ m}$ lên sát mặt nước. Coi nhiệt độ hồ nước không đổi, áp suất khí quyển là $10^5\\text{ Pa}$, khối lượng riêng nước $1000\\text{ kg/m}^3$, $g = 10\\text{ m/s}^2$. Thể tích bọt khí khi tới sát mặt nước tăng gấp mấy lần so với lúc ở đáy?",
+        "hint": "p_đáy = p0 + ρgh."
+      }
+    ],
+    "exam": {
+      "title": "Bài kiểm tra kết thúc Bài 9: Định luật Boyle (28 câu — 50 phút)",
+      "time_limit_minutes": 50,
+      "mcq_points_per_question": 0.25,
+      "tf_points_per_question": 1,
+      "short_points_per_question": 0.25,
+      "mcq_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Định luật Boyle",
+          "question": "Gọi $p$ , $V$ và $T$ lần lượt là áp suất, thể tích và nhiệt độ tuyệt đối của một khối khí lý tưởng xác định. Công thức nào sau đây mô tả đúng định luật Boyle?",
+          "options": [
+            "$pV$ = hằng số.",
+            "$\\frac{V}{T}$ = hằng số.",
+            "$Vt$ = hằng số.",
+            "$\\frac{p}{t}$ = hằng số."
+          ],
+          "image": ""
+        },
+        {
+          "id": 2,
+          "level": "Hiểu",
+          "topic": "Định luật Boyle",
+          "question": "Trong hệ tọa độ $(p, V)$, đường biểu diễn quá trình đẳng nhiệt của một lượng khí lí tưởng xác định có dạng là:",
+          "options": [
+            "Đường thẳng đi qua gốc tọa độ.",
+            "Đường thẳng song song với trục hoành.",
+            "Một nhánh của đường hypebol.",
+            "Đường tròn tâm tại gốc tọa độ."
+          ],
+          "image": ""
+        },
+        {
+          "id": 3,
+          "level": "Nhận biết",
+          "topic": "Định luật Boyle",
+          "question": "Phát biểu nào sau đây là đúng với nội dung định luật Boyle?",
+          "options": [
+            "Trong quá trình đẳng nhiệt của một lượng khí nhất định áp suất tỉ lệ nghịch với thể tích.",
+            "Trong quá trình đẳng áp, nhiệt độ không đổi, tích của áp suất và thể tích của một khối lượng khí xác định là một hằng số.",
+            "Trong quá trình đẳng nhiệt của một lượng khí nhất định áp suất tỉ lệ thuận với thể tích.",
+            "Trong quá trình đẳng tích, ở nhiệt độ không đổi, tích của áp suất và thể tích của một lượng khí xác định là một hằng số."
+          ],
+          "image": ""
+        },
+        {
+          "id": 4,
+          "level": "Nhận biết",
+          "topic": "Định luật Boyle",
+          "question": "Trong quá trình đẳng nhiệt của một lượng khí nhất định, mật độ phân tử khí trong một đơn vị thể tích",
+          "options": [
+            "giảm tỉ lệ nghịch với áp suất.",
+            "luôn không đổi.",
+            "tăng tỉ lệ thuận với áp suất.",
+            "chưa đủ dữ kiện để kết luận."
+          ],
+          "image": ""
+        },
+        {
+          "id": 5,
+          "level": "Nhận biết",
+          "topic": "Định luật Boyle",
+          "question": "Khi một lượng khí dãn đẳng nhiệt thì số phân tử khí trong một đơn vị thể tích sẽ:",
+          "options": [
+            "Tăng, tỉ lệ nghịch với áp suất.",
+            "Tăng, không tỉ lệ với áp suất.",
+            "Giảm, tỉ lệ thuận với áp suất.",
+            "Không thay đổi."
+          ],
+          "image": ""
+        },
+        {
+          "id": 6,
+          "level": "Nhận biết",
+          "topic": "Định luật Boyle",
+          "question": "Đơn vị của thể tích có thể là:",
+          "options": [
+            "Bar",
+            "Lít",
+            "Kelvin",
+            "Pascal"
+          ],
+          "image": ""
+        },
+        {
+          "id": 7,
+          "level": "Nhận biết",
+          "topic": "Định luật Boyle",
+          "question": "Đơn vị của áp suất có thể là:",
+          "options": [
+            "Lít",
+            "Kelvin",
+            "Pascal",
+            "Joule"
+          ],
+          "image": ""
+        },
+        {
+          "id": 8,
+          "level": "Hiểu",
+          "topic": "Định luật Boyle",
+          "question": "Một khối khí lí tưởng chuyển từ trạng thái 1 (6 atm, 4l, 270K) sang trạng thái 2 (p, 3l, 270K). Giá trị của p là:",
+          "options": [
+            "2,5 atm.",
+            "4,5 atm.",
+            "8 atm.",
+            "6 atm."
+          ],
+          "image": ""
+        },
+        {
+          "id": 9,
+          "level": "Hiểu",
+          "topic": "Định luật Boyle",
+          "question": "Quá trình đẳng nhiệt là:",
+          "options": [
+            "quá trình biến đổi trạng thái trong đó nhiệt độ được giữ không đổi",
+            "quá trình biến đổi trạng thái trong đó áp suất được giữ không đổi.",
+            "quá trình biến đổi trạng thái trong đó nhiệt độ và thể tích được giữ không đổi.",
+            "quá trình biến đổi trạng thái trong đó thể tích được giữ không đổi."
+          ],
+          "image": ""
+        },
+        {
+          "id": 10,
+          "level": "Hiểu",
+          "topic": "Định luật Boyle",
+          "question": "Dưới áp suất 10$^{5}$Pa một lượng khí có thể tích 10 lít. Nếu nhiệt độ được giữ không đổi và áp suất tăng lên 25% so với ban đầu thì thể tích của lượng khí này là",
+          "options": [
+            "V$_{2}$= 12,5 lít.",
+            "V$_{2}$= 8 lít.",
+            "V$_{2}$= 2,5 lít.",
+            "V$_{2}$= 40 lít."
+          ],
+          "image": ""
+        },
+        {
+          "id": 11,
+          "level": "Hiểu",
+          "topic": "Định luật Boyle",
+          "question": "Khí được nén đẳng nhiệt từ thể tích 25 lít đến thể tích 15 lít, áp suất khí tăng thêm 0,8at. Tìm áp suất ban đầu của khí?",
+          "options": [
+            "2 at",
+            "3,8 at",
+            "1,2 at",
+            "1,5 at"
+          ],
+          "image": ""
+        },
+        {
+          "id": 12,
+          "level": "Hiểu",
+          "topic": "Định luật Boyle",
+          "question": "Gọi $p_{1}, V_{1}, T_{1}$ và $p_{2}, V_{2}, T_{2}$ là áp suất, thể tích và nhiệt độ tuyệt đối của một khối khí lí tưởng xác định ở hai trạng thái. Công thức nào mô tả đúng định luật Boyle?",
+          "options": [
+            "$V_{1} T_{2}=V_{2} T_{1}$ .",
+            "$V_{1} T_{1}=V_{2} T_{2}$ .",
+            "$P_{1} V_{2}=P_{2} V_{1}$ .",
+            "$P_{1} V_{1}=P_{2} V_{2}$"
+          ],
+          "image": ""
+        },
+        {
+          "id": 13,
+          "level": "Hiểu",
+          "topic": "Định luật Boyle",
+          "question": "Nếu nhiệt độ của khí giữ không đổi, mối quan hệ giữa áp suất và thể tích là:",
+          "options": [
+            "Tỉ lệ thuận",
+            "Tỉ lệ nghịch",
+            "Không liên quan",
+            "Tỉ lệ với bình phương của nhau"
+          ],
+          "image": ""
+        },
+        {
+          "id": 14,
+          "level": "Vận dụng",
+          "topic": "Định luật Boyle",
+          "question": "Một xilanh đang chứa một khối khí, khi đó pit-tông cách đáy xilanh một khoảng 20cm. Hỏi phải đẩy pít-tông theo chiều nào, một đoạn bằng bao nhiêu để áp suất khí trong xilanh tăng gấp 4 lần? Coi nhiệt độ của khí không đổi.",
+          "options": [
+            "Pit tông dịch sang trái một đoạn là 10 cm.",
+            "Pit tông dịch sang trái một đoạn là 15 cm.",
+            "Pit tông dịch sang phải một đoạn là 10 cm.",
+            "Pit tông dịch sang phải một đoạn là 15 cm."
+          ],
+          "image": ""
+        },
+        {
+          "id": 15,
+          "level": "Vận dụng",
+          "topic": "Định luật Boyle",
+          "question": "Khi nhiệt độ không đổi, khối lượng riêng của chất khí phụ thuộc vào áp suất khí theo hệ thức nào sau đây?",
+          "options": [
+            "$p_{1}D_{2}=p_{2}D_{1}$",
+            "$p_{1}D_{1}=p_{2}D_{2}$",
+            "$D~\\frac{1}{P}$",
+            "$pD=const$"
+          ],
+          "image": ""
+        },
+        {
+          "id": 16,
+          "level": "Vận dụng",
+          "topic": "Định luật Boyle",
+          "question": "Một bơm xe đạp có đường kính trong là 4 cm. Người ta dùng ngón tay bịt kín đầu vòi bơm và ấn pit-tông từ từ để nén không khí trong bơm sao cho nhiệt độ không thay đổi. Lấy áp suất khí quyển là $p_{0}=10^{5}$ Pa. Khi thể tích của không khí trong bơm giảm đi 5 lần thì áp lực của không khí trong bơm tác dụng lên pit-tông bằng bao nhiêu N?",
+          "options": [
+            "628 N",
+            "256 N",
+            "460 N",
+            "500 N"
+          ],
+          "image": ""
+        },
+        {
+          "id": 17,
+          "level": "Vận dụng",
+          "topic": "Định luật Boyle",
+          "question": "Người ta dùng một bơm tay có ống bơm dài 40 cm và đường kính trong 4 cm để bơm không khí vào một túi cao su sao cho túi phồng lên. Sau khi bơm, không khí trong túi có thể tích là 6,28 lít và áp suất không khí trong túi là 4 atm. Biết áp suất khí quyển là 1 atm và coi nhiệt độ của không khí được bơm vào túi không đổi . Số lần đẩy bơm là",
+          "options": [
+            "100 lần.",
+            "80 lần.",
+            "25 lần.",
+            "50 lần."
+          ],
+          "image": ""
+        },
+        {
+          "id": 18,
+          "level": "Vận dụng",
+          "topic": "Định luật Boyle",
+          "question": "Quả bóng có dung tích 4 lít bị xẹp. Dùng ống bơm mỗi lần đẩy được 40cm$^{3}$ không khí ở áp suất 1 atm vào quả bóng. Sau 20 lần bơm, áp suất khí trong quả bóng là bao nhiêu? Coi nhiệt độ không đổi trong quá trình bơm.",
+          "options": [
+            "0,2 atm",
+            "4,5atm",
+            "0,15 atm",
+            "$5\\text{ atm}$."
+          ],
+          "image": ""
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Định luật Boyle",
+          "question": "Nhận định sau là đúng hay sai",
+          "items": [
+            {
+              "id": "a",
+              "text": "Đường đẳng nhiệt trong hệ tọa độ (p,V) là một cung hypebol."
+            },
+            {
+              "id": "b",
+              "text": "Đường đẳng nhiệt trong hệ tọa độ (V, T) là một đoạn thẳng song song với trục OT ."
+            },
+            {
+              "id": "c",
+              "text": "Đường đẳng nhiệt trong hệ tọa độ (p, T) là một đoạn thẳng vuông góc với trục OT ."
+            },
+            {
+              "id": "d",
+              "text": "Ứng với các nhiệt độ khác nhau của cùng một lượng khí có các đường đẳng nhiệt là giống nhau ."
+            }
+          ],
+          "image": ""
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "topic": "Định luật Boyle",
+          "question": "Sự biến thiên của áp suất khi nấu nướng trong nồi áp suất.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Áp suất trong nồi áp suất tăng lên so với áp suất khí quyển bên ngoài khi nấu nướng. Điều này giúp nước đạt nhiệt độ sôi cao hơn và thực phẩm nấu chín nhanh hơn so với nấu truyền thống."
+            },
+            {
+              "id": "b",
+              "text": "Áp suất tăng lên trong nồi áp suất là do hơi nước được giữ lại bên trong nồi, làm tăng áp suất và nhiệt độ nấu nước"
+            },
+            {
+              "id": "c",
+              "text": "Định luật Boyle được áp dụng để giải thích sự tăng áp suất trong nồi áp suất."
+            },
+            {
+              "id": "d",
+              "text": "Khi sử dụng nồi áp suất, người nấu không cần phải quan tâm đến việc điều chỉnh nhiệt độ và thời gian nấu."
+            }
+          ],
+          "image": ""
+        },
+        {
+          "id": 3,
+          "level": "Hiểu",
+          "topic": "Định luật Boyle",
+          "question": "Một xilanh có thể tích 100 cm$^{3}$ chứa lượng khí lí tưởng có áp suất là 2.10$^{5}$ Pa. Coi nhiệt độ của khí không thay đổi.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Thể tích và áp suất của khối khí biến đổi theo phương trình: $\\left\\langle \\right \\rangle$"
+            },
+            {
+              "id": "b",
+              "text": "Nếu đẩy từ từ pittong làm giảm thể tích của khí trong xilanh xuống còn 75 cm$^{3}$ thì áp suất của khí trong xilanh lúc này bằng 1,67.10$^{5}$ Pa."
+            },
+            {
+              "id": "c",
+              "text": "Nếu tiếp tục đẩy pittong để thể tích của khí trong xilanh xuống còn 50 cm$^{3}$ thì áp suất lúc này tăng thêm một lượng 3.10$^{5}$ Pa so với trạng thái ban đầu."
+            },
+            {
+              "id": "d",
+              "text": "Trong (p,V) đường biểu diễn sự biến thiên của áp suất theo thể tích khi nhiệt độ được giữ không đổi, có dạng đường hyperbol."
+            }
+          ],
+          "image": ""
+        },
+        {
+          "id": 4,
+          "level": "Vận dụng",
+          "topic": "Định luật Boyle",
+          "question": "Một khối khí khi đặt ở điều kiện nhiệt độ không đổi thì có sự biến thiên của thể tích theo áp suất như hình vẽ",
+          "items": [
+            {
+              "id": "a",
+              "text": "Đường biểu diễn sự thiến thiên của thể tích theo áp suất khi nhiệt độ không đổi gọi là đường đẳng nhiệt."
+            },
+            {
+              "id": "b",
+              "text": "Quá trình biến đổi trạng thái của khối khí này là dãn nở đẳng nhiệt."
+            },
+            {
+              "id": "c",
+              "text": "Khi áp suất khối khí thay đổi từ 0,5 kN/m$^{2}$ đến 1,5 kN/m$^{2}$ thì thể tích của khối khí tăng một lượng 3,2 m$^{3}$."
+            },
+            {
+              "id": "d",
+              "text": "Khi áp suất khối khí có giá trị 0,50 kN/m$^{2}$ thì thể tích khối khí là 4,8 m$^{3}$."
+            }
+          ],
+          "image": "assets/vatly12/v12c2_efa946_09fbc7529d.png"
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Định luật Boyle",
+          "question": "Một ông thủy tinh hình trụ, một đầu kín một đầu hở, dài h (cm) chứa không khí với áp suất khí quyến 10$^{5}$N/m$^{2}$. Ẩn ống xuống chậu nước theo phương thẳng đứng, miệng ống ở dưới sao cho đầu kín ngang với mặt nước. Biết trọng lượng riêng của nước là: d = 10$^{4}$ N/m$^{3}$ và nước dần lên trong ống là 2,3cm. Chiều cao cột chứa không khí lúc đầu bao nhiêu cm?",
+          "image": ""
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "topic": "Định luật Boyle",
+          "question": "Người ta dùng bơm có pit-tông diện tích 8 cm$^{2}$ và khoảng chạy 25 cm bơm một quả bóng. Ban đầu quả bóng chứa không khí ở áp suất khí quyển p$_{0}$= 10$^{5}$ Pa và có thể tích là V$_{0}$ = 1500 cm$^{3}$. Sau 10 lần bơm thì thể tích của quả bóng là 2000 cm$^{3}$. Coi quá trình bơm nhiệt độ không đổi, áp suất khí trong quả bóng sau khi bơm là bao nhiêu 10$^{3}$Pa?\n(kết quả lấy 0 chữ số sau dấu phẩy thập phân)",
+          "image": ""
+        },
+        {
+          "id": 3,
+          "level": "Hiểu",
+          "topic": "Định luật Boyle",
+          "question": "Một lượng khí có thể tích 7 lít dưới áp suất 2 atm. Nếu nhiệt độ được giữ không đổi và áp suất tăng lên 75% so với ban đầu thì thể tích của lượng khí này là bao nhiêu lít?",
+          "image": ""
+        },
+        {
+          "id": 4,
+          "level": "Hiểu",
+          "topic": "Định luật Boyle",
+          "question": "Nén đẳng nhiệt $6$ lít khí ở áp suất $1$ atm xuống còn $2$ lít. Áp suất của khí sau khi nén là bao nhiêu atm?",
+          "image": ""
+        },
+        {
+          "id": 5,
+          "level": "Vận dụng",
+          "topic": "Định luật Boyle",
+          "question": "Nếu áp suất một lượng khí tăng thêm 2 atm thì thể tích biến đổi 3lít. Nếu áp suất tăng thêm 5 atm thì thể tích biến đổi 5lít. Áp suất ban đầu của khí là bao nhiêu atm?Biết nhiệt độ không đổi.\n(kết quả lấy 0 chữ số sau dấu phẩy thập phân)",
+          "image": ""
+        },
+        {
+          "id": 6,
+          "level": "Vận dụng",
+          "topic": "Định luật Boyle",
+          "question": "Để bơm đầy một khí cầu đến thể tích 150 m$^{3}$ có áp suất 0,2 atm ở nhiệt độ không đổi người ta dùng các ống khí hêli có thể tích 50 lít ở áp suất 100 atm. Số ống khí hêli cần để bơm khí cầu là bao nhiêu?\n(kết quả lấy 0 chữ số sau dấu phẩy thập phân)",
+          "image": ""
+        }
+      ]
+    },
+    "homework": {
+      "essay": [
+        {
+          "title": "Bài tập về nhà 1",
+          "description": "Một bình dung tích $10\\text{ lít}$ chứa khí $O_2$ nén ở áp suất $5\\text{ MPa}$ được nối qua khóa với bình chân không dung tích $40\\text{ lít}$. Mở khóa cho khí tràn sang (nhiệt độ giữ không đổi). Tính áp suất chung của hệ bình.",
+          "hint": "p1 V1 = p (V1 + V2)."
+        },
+        {
+          "title": "Bài tập về nhà 2",
+          "description": "Ống thủy tinh đặt thẳng đứng miệng quay xuống dưới có cột thủy ngân $h = 10\\text{ cm}$ giữ cột không khí dài $25\\text{ cm}$, áp suất khí quyển $p_0 = 76\\text{ cmHg}$. Nếu quay ống nằm ngang thì chiều dài cột không khí là bao nhiêu?",
+          "hint": "Đầu: p1 = p0 - h = 66 cmHg; ngang: p2 = p0 = 76 cmHg."
+        }
+      ],
+      "exam": {
+        "title": "BTVN Trắc nghiệm mở rộng — Bài 9: Định luật Boyle (28 câu — 50 phút)",
+        "time_limit_minutes": 50,
+        "mcq_points_per_question": 0.25,
+        "tf_points_per_question": 1,
+        "short_points_per_question": 0.25,
+        "mcq_questions": [
+          {
+            "id": 1,
+            "level": "Nhận biết",
+            "topic": "Định luật Boyle",
+            "question": "Trong các đại lượng sau đây, đại lượng nào không phải là thông số trạng thái của 1 lượng khí?",
+            "options": [
+              "Áp suất.",
+              "Thể tích.",
+              "Khối lượng.",
+              "Nhiệt độ tuyệt đối."
+            ],
+            "image": ""
+          },
+          {
+            "id": 2,
+            "level": "Nhận biết",
+            "topic": "Định luật Boyle",
+            "question": "Trong một ống nhỏ dài, một đầu kín, một đầu hở, tiết diện đều, ban đầu đặt ống thẳng đứng miệng ống hướng lên, trong ống về phía đáy có cột không khí dài 40cm và được ngăn cách với bên ngoài bằng cột thủy ngân dài h = 14cm. Áp suất khí quyển 76cmHg và nhiệt độ không đổi. Tính chiều cao của cột không khí trong ống của trường hợp ống thẳng đứng miệng ở dưới?",
+            "options": [
+              "25,15 cm",
+              "15,45 cm",
+              "58,065",
+              "70,25 cm Ống thẳng đứng miệng ở dưới"
+            ],
+            "image": ""
+          },
+          {
+            "id": 3,
+            "level": "Nhận biết",
+            "topic": "Định luật Boyle",
+            "question": "Một bơm không khí có thể tích 0,125 l và áp suất của bơm không khí trong bơm là 1 atm. Dùng bơm để bơm không khí vào một quả bóng có dung tích không đổi là 2,5 l. Giả sử ban đầu áp suất của khí trong bình là 1 atm và nhiệt độ của quả bóng là không thay đổi trong suốt quá trình bơm. Hãy xác định áp suất của khối khí trong bóng sau 12 lần bơm.",
+            "options": [
+              "5 atm",
+              "1,6 atm",
+              "0,5 atm",
+              "3,5 atm"
+            ],
+            "image": ""
+          },
+          {
+            "id": 4,
+            "level": "Nhận biết",
+            "topic": "Định luật Boyle",
+            "question": "Một bình chứa khí có thể tích 0.75 m³ ở áp suất 2 atm. Nếu áp suất tăng lên thêm 2 atm, thể tích sẽ là:",
+            "options": [
+              "0.75 m³",
+              "0.375 m³",
+              "1.5 m³",
+              "3 m³"
+            ],
+            "image": ""
+          },
+          {
+            "id": 5,
+            "level": "Nhận biết",
+            "topic": "Định luật Boyle",
+            "question": "Trên hình bên là hai đường đẳng nhiệt của cùng một lượng khí lý tưởng ở hai nhiệt độ khác nhau,\n\nThông tin đúng khi so sánh nhiệt độ T$_{1}$ và T$_{2}$ là",
+            "options": [
+              "$T_{2}>T_{1}.$",
+              "$T_{2}=T_{1}.$",
+              "$T_{2}<T_{1}.$",
+              "$T_{2}\\le T_{1}.$"
+            ],
+            "image": "assets/vatly12/v12c0_1c885a_6cdea9271a.png"
+          },
+          {
+            "id": 6,
+            "level": "Nhận biết",
+            "topic": "Định luật Boyle",
+            "question": "Một ống thủy tinh úp vào trong chậu thủy ngân như hình vẽ làm một cột không khí bị nhốt ở phần đáy trên có chiều dài l = 56mm, làm cột thủy ngân dâng lên h = 748 mmHg, áp suất khí quyển khi đó là 768 mmHg. Thay đổi áp suất khí quyển làm cột thủy ngân tụt xuống, coi nhiệt độ không đổi, tìm áp suất khí quyển khi cột thủy ngân chỉ dâng lên h’ = 734 mmHg:",
+            "options": [
+              "528mmHg",
+              "526mmHg",
+              "758mmHg",
+              "748,8 mmHg"
+            ],
+            "image": "assets/vatly12/v12c2_efa946_451a6173d6.png"
+          },
+          {
+            "id": 7,
+            "level": "Nhận biết",
+            "topic": "Định luật Boyle",
+            "question": "Dùng ống bơm bơm một quả bóng đang bị xẹp, mỗi lần bơm đẩy được 40cm3 không khí ở áp suất 1 atm vào quả bóng. Sau 30 lần bơm quả bóng có dung tích 2 lít, coi quá trình bơm nhiệt độ không đổi, áp suất khí trong quả bóng sau khi bơm là:",
+            "options": [
+              "1,25 atm",
+              "0,6 atm",
+              "2 atm",
+              "2,5 atm"
+            ],
+            "image": ""
+          },
+          {
+            "id": 8,
+            "level": "Hiểu",
+            "topic": "Định luật Boyle",
+            "question": "Một khối khí lý tưởng xác định có áp suất 2 atm được làm tăng áp suất đến 6 atm ở nhiệt độ không đổi thì thể tích biến đổi một lượng 2 lít. Thể tích ban đầu của khối khí đó là bao nhiêu?",
+            "options": [
+              "3 lít",
+              "4 lít",
+              "6 lít",
+              "8 lít"
+            ],
+            "image": ""
+          },
+          {
+            "id": 9,
+            "level": "Hiểu",
+            "topic": "Định luật Boyle",
+            "question": "Đẩy pit-tông của một xilanh đủ chậm để nén lượng khí chứa trong xilanh sao cho thể tích của lượng khí này giảm đi 2 lần ở nhiệt độ không đổi. Khi đó áp suất của khí trong xi lanh",
+            "options": [
+              "giảm đi 2 lần.",
+              "tăng thêm 4 lần.",
+              "tăng lên 2 lần.",
+              "không thay đổi."
+            ],
+            "image": ""
+          },
+          {
+            "id": 10,
+            "level": "Hiểu",
+            "topic": "Định luật Boyle",
+            "question": "Một khí có thể tích ban đầu là 6 lít và áp suất là 3 atm. Nếu thể tích giảm đi 4 lít, áp suất mới sẽ là bao nhiêu?",
+            "options": [
+              "6 atm",
+              "9 atm",
+              "12 atm",
+              "18 atm"
+            ],
+            "image": ""
+          },
+          {
+            "id": 11,
+            "level": "Hiểu",
+            "topic": "Định luật Boyle",
+            "question": "Một xilanh chứa 150cm$^{3}$ khí ở áp suất 2.10$^{5}$Pa. Pittông nén khí trong xilanh xuống còn 50cm$^{3}$. Tính áp suất khí trong xilanh lúc này. Coi nhiệt độ không đổi.",
+            "options": [
+              "5.10$^{5}$ Pa",
+              "4.10$^{5}$ Pa",
+              "6.10$^{5}$ Pa",
+              "9.10$^{5}$ Pa"
+            ],
+            "image": ""
+          },
+          {
+            "id": 12,
+            "level": "Hiểu",
+            "topic": "Định luật Boyle",
+            "question": "Một bình chứa khí có thể tích 15 lít và áp suất là 3 atm. Nếu thể tích tăng lên thêm 5 lít, áp suất sẽ thay đổi bao nhiêu?",
+            "options": [
+              "2.25 atm",
+              "2.5 atm",
+              "0,75 atm",
+              "3.6 atm"
+            ],
+            "image": ""
+          },
+          {
+            "id": 13,
+            "level": "Hiểu",
+            "topic": "Định luật Boyle",
+            "question": "Một bình có dung tích 5 lít chứa một chất khí dưới áp suất 30atm. Coi nhiệt độ của khí không đổi và áp suất của khí quyển là 1 atm. Nếu mở nút bình thì thể tích của chất khí là bao nhiêu?",
+            "options": [
+              "200 lít",
+              "180 lít",
+              "150 lít",
+              "250 lít"
+            ],
+            "image": ""
+          },
+          {
+            "id": 14,
+            "level": "Vận dụng",
+            "topic": "Định luật Boyle",
+            "question": "Dùng ống bơm bơm một quả bóng đang bị xẹp, mỗi lần bơm đẩy được 50cm$^{3}$ không khí ở áp suất 1 atm vào quả bóng. Sau 60 lần bơm quả bóng có dung tích 2 lít, coi quá trình bơm nhiệt độ không đổi, áp suất khí trong quả bóng sau khi bơm là:",
+            "options": [
+              "1,25 atm",
+              "1,5 atm",
+              "2 atm",
+              "2,5 atm"
+            ],
+            "image": ""
+          },
+          {
+            "id": 15,
+            "level": "Vận dụng",
+            "topic": "Định luật Boyle",
+            "question": "Cho ba thông số trạng thái của khối khí lí tưởng xác định: thể tích V, áp suất p và nhiệt độ tuyệt đối T. Hệ thức nào sau đây diễn tả sai định luật Boyle?",
+            "options": [
+              "$pV=$ hằng số.",
+              "$p_{1}V_{1}=p_{2}V_{2}$ .",
+              "$\\frac{p_{1}}{V_{1}}=\\frac{p_{2}}{V_{2}}$ .",
+              "$\\frac{p_{1}}{V_{2}}=\\frac{p_{2}}{V_{1}}$ ."
+            ],
+            "image": ""
+          },
+          {
+            "id": 16,
+            "level": "Vận dụng",
+            "topic": "Định luật Boyle",
+            "question": "Một bình đựng khí có dung tích 6.10$^{-3}$ m$^{3}$ đựng khí áp suất 2,41.10$^{6}$ Pa. Người ta dùng khí trong bình để thổi các quả bóng bay sao cho bóng có thể tích 3,3.10$^{-3}$ m$^{3}$ và khí trong bóng có áp suất 10$^{5}$ Pa. Nếu coi nhiệt độ của khí không đổi thì số lượng bóng thổi được là",
+            "options": [
+              "50 quả bóng.",
+              "42 quả bóng.",
+              "52 quả bóng.",
+              "49 quả bóng."
+            ],
+            "image": ""
+          },
+          {
+            "id": 17,
+            "level": "Vận dụng",
+            "topic": "Định luật Boyle",
+            "question": "Người ta điều chế khí hidro và chứa một bình lớn dưới áp suất 1atm ở nhiệt độ 20$^{0}$C. Tính thể tích khí, lấy từ bình lớn ra để nạp vào bình nhỏ thể tích là 20 lít dưới áp suất 15atm. Coi nhiệt độ không đổi.",
+            "options": [
+              "100 lít",
+              "150 lít",
+              "170 lít",
+              "300 lít"
+            ],
+            "image": ""
+          },
+          {
+            "id": 18,
+            "level": "Vận dụng",
+            "topic": "Định luật Boyle",
+            "question": "Trong thí nghiệm khảo sát quá trình đẳng nhiệt không có dụng cụ đo nào sau đây?",
+            "options": [
+              "Áp kế.",
+              "Pit-tông và xi-lanh.",
+              "Giá đỡ thí nghiệm.",
+              "Cân."
+            ],
+            "image": ""
+          }
+        ],
+        "true_false_questions": [
+          {
+            "id": 1,
+            "level": "Nhận biết",
+            "topic": "Định luật Boyle",
+            "question": "Một bơm tay có chiều cao h = 50cm, đường kính d = 5cm. Người ta dùng bơm này để đưa không khí vào trong săm xe đạp (chưa có không khí). Biết thời gian mỗi lần bơm là 1,5 s và áp suất khí quyển bằng 10$^{5}$Pa, trong khi bơm xem nhiệt độ của khí không đổi. Khi đưa vào săm 7 lít khí thì áp suất trong săm là 5.10$^{5}$Pa",
+            "items": [
+              {
+                "id": "a",
+                "text": "Thể tích không khí mỗi lần bơm vào săm xe đạp là 0,25 lít"
+              },
+              {
+                "id": "b",
+                "text": "Định luật Boyle được áp dụng cho quá trình biến đổi trạng thái này vì nhiệt độ không khí không thay đổi trong quá trình bơm."
+              },
+              {
+                "id": "c",
+                "text": "Thể tích không khí bơm vào săm xe là 30 lít"
+              },
+              {
+                "id": "d",
+                "text": "Thời gian để bơm xe là 60s"
+              }
+            ],
+            "image": "assets/vatly12/v12c2_efa946_124e04c354.png"
+          },
+          {
+            "id": 2,
+            "level": "Nhận biết",
+            "topic": "Định luật Boyle",
+            "question": "Một lượng khí xác định trải qua hai quá trình biến đổi trạng thái được mô tả trên đồ thị (p, V) như hình bên",
+            "items": [
+              {
+                "id": "a",
+                "text": "Khối khí chuyển đổi trạng thái bằng quá trình đẳng nhiệt."
+              },
+              {
+                "id": "b",
+                "text": "Nhiệt độ khối khí ở trạng thái (1) nhỏ hơn nhiệt độ của khối khí ở trạng thái (2)."
+              },
+              {
+                "id": "c",
+                "text": "Ở cùng một thể tích $V_{0}$ , áp suất của khối khí khi ở nhiệt độ $T_{1}$ nhỏ hơn áp suất của khối khí khi ở nhiệt độ $T_{2}$ ."
+              },
+              {
+                "id": "d",
+                "text": "Áp suất của khối khí dù ở nhiệt độ nào, luôn tỉ lệ nghịch với thể tích của nó."
+              }
+            ],
+            "image": "assets/vatly12/v12c2_efa946_f48be6c129.png"
+          },
+          {
+            "id": 103,
+            "level": "Hiểu",
+            "topic": "Định luật Boyle",
+            "question": "Một khối khí trong xilanh nhận nhiệt lượng $500\\text{ J}$ và dãn nở đẳng áp ở áp suất $10^5\\text{ Pa}$, thể tích tăng từ $1$ lít đến $5$ lít.",
+            "items": [
+              {
+                "id": "a",
+                "text": "Khí nhận công $400\\text{ J}$ từ môi trường."
+              },
+              {
+                "id": "b",
+                "text": "Nội năng của khí tăng $100\\text{ J}$."
+              },
+              {
+                "id": "c",
+                "text": "Theo quy ước $\\Delta U = A+Q$ thì $A > 0$."
+              },
+              {
+                "id": "d",
+                "text": "Nhiệt độ của khí tăng trong quá trình này."
+              }
+            ],
+            "image": ""
+          },
+          {
+            "id": 4,
+            "level": "Vận dụng",
+            "topic": "Định luật Boyle",
+            "question": "Một bọt khí có thể tích 2 cm³ được tạo ra bởi một tàu ngầm đang lặn ở độ sâu 150 m dưới mực nước biển. Giả sử nhiệt độ của bọt khí là không đổi. Cho khối lượng riêng của nước biển là 1.03 × 10³ kg/m³. Áp suất khí quyển là 1.02 × 10⁵ Pa, g = 9.8 m/s².",
+            "items": [
+              {
+                "id": "a",
+                "text": "Áp suất của bọt khí ở độ sâu 150m dưới mực nước biển là 16.16 × 10⁵ Pa."
+              },
+              {
+                "id": "b",
+                "text": "Khi bọt khí nổi lên mặt nước, áp suất của bọt khí nhỏ hơn áp suất khí quyển $P_{0}=1.02\\times10^{5}Pa$"
+              },
+              {
+                "id": "c",
+                "text": "Vì nhiệt độ của bọt khí là không đổi nên có thể áp dụng định luật Boyle đối với trạng thái ở trên mặt nước và dưới mặt nước 150 m."
+              },
+              {
+                "id": "d",
+                "text": "Khi bọt khí nổi lên mặt nước thì sẽ có thể tích là 23 cm³."
+              }
+            ],
+            "image": ""
+          }
+        ],
+        "short_answer_questions": [
+          {
+            "id": 1,
+            "level": "Nhận biết",
+            "topic": "Định luật Boyle",
+            "question": "Một bình chứa khí có thể tích 0.75 m³ ở áp suất 4 atm. Nếu áp suất tăng lên thêm 4 atm, thể tích sẽ là bao nhiêu lít?",
+            "image": ""
+          },
+          {
+            "id": 102,
+            "level": "Hiểu",
+            "topic": "Định luật Boyle",
+            "question": "Ở nhiệt độ không đổi, một khối khí có áp suất $100\\text{ kPa}$, thể tích $6$ lít. Khi áp suất là $80\\text{ kPa}$ thì thể tích khối khí bằng bao nhiêu lít?",
+            "image": ""
+          },
+          {
+            "id": 103,
+            "level": "Hiểu",
+            "topic": "Mô hình động học chất khí",
+            "question": "Số phân tử có trong $10\\text{ g}$ khí helium (khối lượng mol $4\\text{ g/mol}$) được viết là $X\\cdot 10^{23}$, lấy $N_A = 6{,}02\\cdot 10^{23}\\text{ mol}^{-1}$. Giá trị của $X$ bằng bao nhiêu?",
+            "image": ""
+          },
+          {
+            "id": 104,
+            "level": "Hiểu",
+            "topic": "Định luật Boyle",
+            "question": "Một lượng khí có thể tích 6 lít ở áp suất 1 atm được nén đẳng nhiệt đến thể tích 1,5 lít. Áp suất của khí sau khi nén bằng bao nhiêu atm?",
+            "image": ""
+          },
+          {
+            "id": 5,
+            "level": "Vận dụng",
+            "topic": "Định luật Boyle",
+            "question": "Nén khí đẳng nhiệt từ thể tích 10 lít đến thể tích 7 lít thì thấy áp suất tăng lên một lượng $\\Delta$p = 30 kPa. Áp suất ban đầu của khí là bao nhiêu kPa?\n(kết quả lấy 0 chữ số sau dấu phẩy thập phân)",
+            "image": ""
+          },
+          {
+            "id": 6,
+            "level": "Vận dụng",
+            "topic": "Định luật Boyle",
+            "question": "Dùng một bơm không khí có áp suất 0.9 atm và nhiệt độ không đổi để bơm vào bình có thể tích là 3 lít có áp suất là 0,45 atm. Mỗi lần bơm, ta đưa được 100 cm³ không khí vào trong quả bóng đó. Sau khi bơm 50 lần, áp suất bên trong quả bóng có giá trị là bao nhiêu atm?",
+            "image": ""
+          }
+        ]
+      }
+    }
+  },
+  "media": {
+    "video_url": "assets/videos/vatly12/bai_09.mp4",
+    "video_title": "Video Bài giảng Lý thuyết — Bài 9: Định luật Boyle",
+    "duration_min": 2,
+    "is_ai_video": true,
+    "video_visible": true
+  },
+  "pass_score": 7.5
+}

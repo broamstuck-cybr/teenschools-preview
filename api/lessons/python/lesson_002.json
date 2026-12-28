@@ -1,0 +1,876 @@
+{
+  "id": 2,
+  "slug": "bien-bieu-thuc-va-lenh-gan",
+  "number": "02",
+  "title": "Biến, biểu thức và câu lệnh gán",
+  "subtitle": "Khởi tạo biến bằng lệnh gán, quy tắc đặt tên định danh và 7 phép toán số học chuẩn",
+  "category": "CHƯƠNG 1: NỀN TẢNG PYTHON & VÀO - RA",
+  "sgk_ref": "SGK Tin học 10 KNTT – Bài 17",
+  "xp": 60,
+  "summary": "Hiểu bản chất biến và vùng nhớ, thành thạo cú pháp gán đơn/gán đồng thời, quy tắc đặt tên biến hợp lệ và thứ tự ưu tiên các phép toán +, -, *, /, //, %, **.",
+  "objectives": {
+    "knowledge": [
+      "Hiểu biến là tên gắn với một giá trị trong bộ nhớ và được tạo ra khi thực hiện câu lệnh gán.",
+      "Nắm vững quy tắc đặt tên biến hợp lệ và phân biệt được từ khóa trong Python.",
+      "Nắm rõ ý nghĩa và thứ tự ưu tiên của 7 phép toán số học: +, -, *, /, //, %, **."
+    ],
+    "skills": [
+      "Viết được câu lệnh gán đơn, gán kết hợp (+=, -=, *=) và gán đồng thời/hoán đổi biến.",
+      "Chuyển đổi chính xác biểu thức toán học sang biểu thức Python."
+    ],
+    "attitude": [
+      "Hình thành thói quen đặt tên biến rõ ràng, gợi nhớ và tuân thủ chuẩn PEP 8."
+    ]
+  },
+  "theory_sections": [
+    {
+      "heading": "1. Biến và câu lệnh gán trong Python",
+      "content": "<p class=\"leading-relaxed\"><strong>Biến</strong> là tên gọi của một vùng nhớ dùng để lưu trữ giá trị, và giá trị đó có thể thay đổi trong quá trình thực hiện chương trình. Khác với Pascal hay C++, <strong>Python không cần khai báo kiểu trước</strong> — biến được tạo ngay khi thực hiện <strong>câu lệnh gán</strong>:</p><div class=\"p-3 my-2 rounded-xl bg-slate-950 border border-sky-500/30 font-mono text-sm text-sky-300\">&lt;tên_biến&gt; = &lt;giá_trị hoặc biểu_thức&gt;</div><ul class=\"list-disc pl-5 space-y-1.5 text-slate-200\"><li><strong>Gán đồng thời:</strong> <code>a, b = 10, 20</code> — hoán đổi nhanh hai biến: <code>a, b = b, a</code>.</li><li><strong>Gán kết hợp:</strong> <code>x += 5</code> tương đương <code>x = x + 5</code> (tương tự cho <code>-=</code>, <code>*=</code>, <code>//=</code>, <code>%=</code>).</li></ul><figure class=\"my-4 p-3 rounded-2xl bg-slate-950/90 border border-slate-800/90 text-center\"><img src=\"assets/images/python/hinh_py_b02.svg\" alt=\"Hình 2.1: Mô hình ô nhớ của biến, quy tắc đặt tên và 7 phép toán số học\" class=\"mx-auto rounded-xl max-w-full shadow-lg\" loading=\"lazy\"><figcaption class=\"caption-text italic text-slate-400 mt-2\">Hình 2.1: Mô hình ô nhớ của biến, quy tắc đặt tên và 7 phép toán số học</figcaption></figure>"
+    },
+    {
+      "heading": "2. Quy tắc đặt tên biến và Từ khóa",
+      "content": "<ul class=\"list-disc pl-5 space-y-2 text-slate-200\"><li>Chỉ gồm <strong>chữ cái tiếng Anh</strong> (a–z, A–Z), <strong>chữ số</strong> (0–9) và dấu <strong>gạch dưới</strong> (<code>_</code>).</li><li><strong>Không được bắt đầu bằng chữ số</strong> và không chứa khoảng trắng hay kí tự đặc biệt (<code>-</code>, <code>@</code>, <code>$</code>...).</li><li><strong>Phân biệt chữ hoa và chữ thường:</strong> <code>diem</code> và <code>Diem</code> là hai biến khác nhau.</li><li><strong>Không được trùng từ khóa (keyword)</strong> của Python như: <code>if, else, for, while, def, return, class, True, False, and, or, not</code>.</li></ul>"
+    },
+    {
+      "heading": "3. Biểu thức số học và thứ tự ưu tiên",
+      "content": "<p class=\"leading-relaxed mb-2\">Trong Python 3, đặc biệt phân biệt 3 phép chia: <code>/</code> (chia thực, luôn ra <code>float</code>), <code>//</code> (chia lấy phần nguyên) và <code>%</code> (chia lấy phần dư). Thứ tự ưu tiên: <code>( )</code> → <code>**</code> → <code>*, /, //, %</code> → <code>+, -</code>.</p>",
+      "code_sample": "# Tính đổi tổng số phút sang giờ và phút\ntong_phut = 145\ngio = tong_phut // 60\nphut = tong_phut % 60\nprint(tong_phut, \"phut =\", gio, \"gio\", phut, \"phut\")\n\n# Hoán đổi hai biến chỉ bằng 1 dòng\na, b = 10, 25\na, b = b, a\nprint(\"Sau hoan doi: a =\", a, \", b =\", b)",
+      "sample_output": "145 phut = 2 gio 25 phut\nSau hoan doi: a = 25 , b = 10"
+    }
+  ],
+  "practice": {
+    "code_samples": [
+      {
+        "title": "Code mẫu 1: Tách chữ số của một số có 3 chữ số",
+        "description": "Ứng dụng phép chia lấy nguyên (//) và chia lấy dư (%) để tách hàng trăm, hàng chục, hàng đơn vị.",
+        "code": "n = 485\ntram = n // 100\nchuc = (n // 10) % 10\ndon_vi = n % 10\nprint(\"Tram:\", tram, \"| Chuc:\", chuc, \"| Don vi:\", don_vi)\nprint(\"Tong cac chu so:\", tram + chuc + don_vi)",
+        "sample_stdin": "",
+        "output": "Tram: 4 | Chuc: 8 | Don vi: 5\nTong cac chu so: 17"
+      },
+      {
+        "title": "Code mẫu 2: Tính lũy thừa và diện tích hình tròn",
+        "description": "Minh họa biến số thực, phép gán kết hợp và toán tử lũy thừa **.",
+        "code": "pi = 3.14\nr = 6\nchu_vi = 2 * pi * r\ndien_tich = pi * (r ** 2)\nprint(\"Chu vi:\", chu_vi)\nprint(\"Dien tich:\", dien_tich)",
+        "sample_stdin": "",
+        "output": "Chu vi: 37.68\nDien tich: 113.04"
+      }
+    ],
+    "exercises": [
+      {
+        "id": 1,
+        "level": "Mức 1 (Nhận biết)",
+        "title": "Bài 1: Khởi tạo biến và tính chu vi, diện tích hình chữ nhật",
+        "description": "Gán `dai = 15` và `rong = 8`. Tính và in ra 2 dòng theo đúng mẫu: `Chu vi: 46` và `Dien tich: 120`.",
+        "sample_input": "(Không có dữ liệu vào)",
+        "sample_output": "Chu vi: 46\nDien tich: 120",
+        "starter_code": "dai = 15\nrong = 8\n# Tính và in chu vi, diện tích bên dưới:\n",
+        "hint": "chu_vi = (dai + rong) * 2; dien_tich = dai * rong.",
+        "test_cases": [
+          {
+            "input": "",
+            "expected": "Chu vi: 46\nDien tich: 120"
+          },
+          {
+            "input": "",
+            "expected": "Chu vi: 46\nDien tich: 120"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "level": "Mức 2 (Thông hiểu)",
+        "title": "Bài 2: Hoán đổi giá trị hai biến",
+        "description": "Cho `x = 12` và `y = 35`. Dùng lệnh gán đồng thời của Python để hoán đổi giá trị `x` và `y`, rồi in ra `x = 35` ở dòng 1 và `y = 12` ở dòng 2.",
+        "sample_input": "(Không có dữ liệu vào)",
+        "sample_output": "x = 35\ny = 12",
+        "starter_code": "x = 12\ny = 35\n# Hoán đổi x và y rồi in kết quả:\n",
+        "hint": "Viết x, y = y, x rồi in hai dòng.",
+        "test_cases": [
+          {
+            "input": "",
+            "expected": "x = 35\ny = 12"
+          },
+          {
+            "input": "",
+            "expected": "x = 35\ny = 12"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "level": "Mức 3 (Vận dụng thấp)",
+        "title": "Bài 3: Chia kẹo đều cho học sinh",
+        "description": "Có `keo = 53` chiếc kẹo chia đều cho `hs = 8` bạn. Dùng `//` và `%` để tính và in 2 dòng: `Moi ban: 6` và `Con du: 5`.",
+        "sample_input": "(Không có dữ liệu vào)",
+        "sample_output": "Moi ban: 6\nCon du: 5",
+        "starter_code": "keo = 53\nhs = 8\n# Tính số kẹo mỗi bạn và số kẹo dư:\n",
+        "hint": "Mỗi bạn nhận keo // hs, còn dư keo % hs.",
+        "test_cases": [
+          {
+            "input": "",
+            "expected": "Moi ban: 6\nCon du: 5"
+          },
+          {
+            "input": "",
+            "expected": "Moi ban: 6\nCon du: 5"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "level": "Mức 4 (Vận dụng)",
+        "title": "Bài 4: Quy đổi giây sang Giờ : Phút : Giây",
+        "description": "Cho `tong_giay = 3725`. Hãy dùng `//` và `%` đổi sang giờ, phút, giây và in ra đúng 1 dòng: `1 gio 2 phut 5 giay`.",
+        "sample_input": "(Không có dữ liệu vào)",
+        "sample_output": "1 gio 2 phut 5 giay",
+        "starter_code": "tong_giay = 3725\n# Tính gio, phut, giay:\n",
+        "hint": "gio = tong_giay // 3600; con_lai = tong_giay % 3600; phut = con_lai // 60; giay = con_lai % 60.",
+        "test_cases": [
+          {
+            "input": "",
+            "expected": "1 gio 2 phut 5 giay"
+          },
+          {
+            "input": "",
+            "expected": "1 gio 2 phut 5 giay"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "level": "Mức 5 (Vận dụng cao)",
+        "title": "Bài 5: Đảo ngược số có 3 chữ số bằng toán học",
+        "description": "Cho `n = 379`. Không dùng chuỗi, hãy dùng phép `//` và `%` để tách các chữ số và tạo số đảo ngược `973`, sau đó in ra 2 dòng: `Tong chu so: 19` và `So dao nguoc: 973`.",
+        "sample_input": "(Không có dữ liệu vào)",
+        "sample_output": "Tong chu so: 19\nSo dao nguoc: 973",
+        "starter_code": "n = 379\n# Tách tram, chuc, don_vi và tính tổng + số đảo ngược:\n",
+        "hint": "Số đảo ngược = don_vi * 100 + chuc * 10 + tram.",
+        "test_cases": [
+          {
+            "input": "",
+            "expected": "Tong chu so: 19\nSo dao nguoc: 973"
+          },
+          {
+            "input": "",
+            "expected": "Tong chu so: 19\nSo dao nguoc: 973"
+          }
+        ]
+      }
+    ]
+  },
+  "exam": {
+    "mcq_questions": [
+      {
+        "id": 1,
+        "question": "Trong Python, biến (variable) được tạo ra vào thời điểm nào?",
+        "options": [
+          "Ngay khi ta thực hiện câu lệnh gán giá trị đầu tiên cho biến đó",
+          "Phải khai báo trước bằng từ khóa var ở đầu chương trình",
+          "Phải khai báo kiểu dữ liệu trước giống như Pascal/C++",
+          "Chỉ được tạo ra bên trong câu lệnh print()"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 2,
+        "question": "Cú pháp đúng của câu lệnh gán một giá trị cho một biến trong Python là gì?",
+        "options": [
+          "<tên_biến> = <biểu_thức>",
+          "<biểu_thức> = <tên_biến>",
+          "let <tên_biến> = <giá_trị>",
+          "<tên_biến> := <biểu_thức>"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 3,
+        "question": "Trong các tên biến sau đây, tên biến nào HỢP LỆ theo quy tắc đặt tên của Python?",
+        "options": [
+          "diem-toan",
+          "class",
+          "10_diem_toan",
+          "diem_toan_10"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 4,
+        "question": "Tên biến nào sau đây KHÔNG hợp lệ trong Python?",
+        "options": [
+          "_hoc_sinh",
+          "hocSinh2",
+          "2_hoc_sinh",
+          "HOC_SINH"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 5,
+        "question": "Vì sao tên biến `for = 5` bị báo lỗi cú pháp (SyntaxError)?",
+        "options": [
+          "Vì `for` là từ khóa (keyword) dành riêng của Python",
+          "Vì thiếu dấu chấm phẩy cuối dòng",
+          "Vì số 5 không thể gán cho biến",
+          "Vì tên biến phải có ít nhất 4 kí tự"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 6,
+        "question": "Kết quả in ra của đoạn mã sau là gì?\n```python\na = 5\na = a + 3\nprint(a)\n```",
+        "options": [
+          "a + 3",
+          "3",
+          "5",
+          "8"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 7,
+        "question": "Trong Python, câu lệnh gán đồng thời `x, y = 10, 20` có tác dụng gì?",
+        "options": [
+          "Tính tổng 10 + 20 gán cho x",
+          "Gán x = 10 và y = 20 trong cùng một dòng lệnh",
+          "Báo lỗi cú pháp vì không được gán hai biến cùng lúc",
+          "Gán cả x và y đều bằng 10"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 8,
+        "question": "Đoạn mã nào sau đây hoán đổi (đổi chỗ) giá trị của hai biến `a` và `b` ngắn gọn nhất trong Python?",
+        "options": [
+          "a == b",
+          "swap(a, b)",
+          "a = b; b = a",
+          "a, b = b, a"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 9,
+        "question": "Phép toán `//` trong Python thực hiện chức năng gì?",
+        "options": [
+          "Viết chú thích",
+          "Tính lũy thừa",
+          "Chia lấy phần nguyên",
+          "Chia lấy phần dư"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 10,
+        "question": "Phép toán `%` trong Python thực hiện chức năng gì?",
+        "options": [
+          "Tính tỉ số phần trăm",
+          "Chia lấy phần nguyên",
+          "Chia lấy phần dư",
+          "So sánh khác nhau"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 11,
+        "question": "Kết quả của biểu thức `17 // 5` và `17 % 5` lần lượt là bao nhiêu?",
+        "options": [
+          "3 và 4",
+          "2 và 3",
+          "3 và 2",
+          "3.4 và 2"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 12,
+        "question": "Phép toán `**` trong Python dùng để làm gì?",
+        "options": [
+          "Nối hai xâu kí tự",
+          "Chia lấy phần nguyên",
+          "Nhân hai lần",
+          "Tính lũy thừa (ví dụ 2 ** 3 = 8)"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 13,
+        "question": "Kết quả của phép chia thực `10 / 2` trong Python 3 là giá trị nào?",
+        "options": [
+          "5 (kiểu int)",
+          "5.0 (kiểu float)",
+          "0",
+          "2.0"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 14,
+        "question": "Thứ tự ưu tiên các phép toán số học từ cao đến thấp trong Python là gì?",
+        "options": [
+          "+, - → *, / → ** → ( )",
+          "*, / → ( ) → ** → +, -",
+          "( ) → ** → *, /, //, % → +, -",
+          "Thực hiện hoàn toàn từ phải sang trái"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 15,
+        "question": "Kết quả của biểu thức `2 + 3 * 2 ** 2` là bao nhiêu?",
+        "options": [
+          "20",
+          "100",
+          "14",
+          "38"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 16,
+        "question": "Câu lệnh `x += 4` tương đương với câu lệnh nào sau đây?",
+        "options": [
+          "x = 4",
+          "x = x + 4",
+          "x = x * 4",
+          "4 = x + 4"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 17,
+        "question": "Biến `tong` và biến `Tong` trong cùng một chương trình Python được hiểu như thế nào?",
+        "options": [
+          "Python tự động đổi `Tong` thành `tong`",
+          "Là hai biến hoàn toàn khác nhau vì Python phân biệt chữ hoa và chữ thường",
+          "Gây lỗi trùng tên biến",
+          "Là cùng một biến"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 18,
+        "question": "Sau khi chạy đoạn lệnh:\n```python\na = 4\nb = a\na = 9\nprint(b)\n```giá trị in ra là bao nhiêu?",
+        "options": [
+          "13",
+          "4",
+          "0",
+          "9"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 19,
+        "question": "Biểu thức toán học $\\frac{a + b}{2c}$ được viết đúng trong Python là gì?",
+        "options": [
+          "(a + b) / (2 * c)",
+          "(a + b) // 2 * c",
+          "a + b / 2 * c",
+          "(a + b) / 2c"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 20,
+        "question": "Số dư khi chia một số nguyên `n` cho `10` (biểu thức `n % 10`) giúp ta tìm được gì khi `n > 0`?",
+        "options": [
+          "Tổng các chữ số của n",
+          "Số lượng chữ số của n",
+          "Chữ số đầu tiên của n",
+          "Chữ số hàng đơn vị của n"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 21,
+        "question": "Cho `n = 256`. Biểu thức `n // 10` cho kết quả là bao nhiêu?",
+        "options": [
+          "6",
+          "25",
+          "2",
+          "25.6"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 22,
+        "question": "Câu lệnh gán nhiều biến cùng một giá trị nào sau đây HỢP LỆ trong Python?",
+        "options": [
+          "a = b = c == 0",
+          "a, b, c = 0",
+          "0 = a = b = c",
+          "a = b = c = 0"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 23,
+        "question": "Cho `s = 10`. Sau hai lệnh `s *= 2` và `s -= 5`, giá trị của `s` là bao nhiêu?",
+        "options": [
+          "15",
+          "25",
+          "10",
+          "5"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 24,
+        "question": "Trong các từ sau, từ nào KHÔNG PHẢI là từ khóa của Python (có thể dùng làm tên biến)?",
+        "options": [
+          "score",
+          "False",
+          "return",
+          "while"
+        ],
+        "level": "Nhận biết"
+      }
+    ],
+    "true_false_questions": [
+      {
+        "id": 1,
+        "question": "Xét các quy tắc đặt tên biến và câu lệnh gán trong Python:",
+        "context": "Xét các quy tắc đặt tên biến và câu lệnh gán trong Python:",
+        "items": [
+          {
+            "id": "a",
+            "text": "Tên biến có thể bắt đầu bằng dấu gạch dưới `_`, ví dụ `_ket_qua`.",
+            "statement": "Tên biến có thể bắt đầu bằng dấu gạch dưới `_`, ví dụ `_ket_qua`."
+          },
+          {
+            "id": "b",
+            "text": "Tên biến được phép chứa dấu khoảng trắng ở giữa, ví dụ `ho ten = \"An\"`.",
+            "statement": "Tên biến được phép chứa dấu khoảng trắng ở giữa, ví dụ `ho ten = \"An\"`."
+          },
+          {
+            "id": "c",
+            "text": "Trong Python, có thể gán lại cho cùng một biến giá trị thuộc kiểu dữ liệu khác (ví dụ từ số sang xâu).",
+            "statement": "Trong Python, có thể gán lại cho cùng một biến giá trị thuộc kiểu dữ liệu khác (ví dụ từ số sang xâu)."
+          },
+          {
+            "id": "d",
+            "text": "Lệnh `5 = x` và lệnh `x = 5` có ý nghĩa giống hệt nhau trong Python.",
+            "statement": "Lệnh `5 = x` và lệnh `x = 5` có ý nghĩa giống hệt nhau trong Python."
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "question": "Cho đoạn chương trình Python sau:\n```python\na, b = 17, 5\nthuong_nguyen = a // b\nso_du = a % b\na, b = b, a\n```",
+        "context": "Cho đoạn chương trình Python sau:\n```python\na, b = 17, 5\nthuong_nguyen = a // b\nso_du = a % b\na, b = b, a\n```",
+        "items": [
+          {
+            "id": "a",
+            "text": "Biến `thuong_nguyen` có giá trị bằng `3`.",
+            "statement": "Biến `thuong_nguyen` có giá trị bằng `3`."
+          },
+          {
+            "id": "b",
+            "text": "Biến `so_du` có giá trị bằng `3.4`.",
+            "statement": "Biến `so_du` có giá trị bằng `3.4`."
+          },
+          {
+            "id": "c",
+            "text": "Sau dòng lệnh cuối cùng, `a` nhận giá trị `5` và `b` nhận giá trị `17`.",
+            "statement": "Sau dòng lệnh cuối cùng, `a` nhận giá trị `5` và `b` nhận giá trị `17`."
+          },
+          {
+            "id": "d",
+            "text": "Biểu thức `b ** 2` sau khi hoán đổi có giá trị bằng `25`.",
+            "statement": "Biểu thức `b ** 2` sau khi hoán đổi có giá trị bằng `25`."
+          }
+        ]
+      }
+    ],
+    "short_answer_questions": [
+      {
+        "id": 1,
+        "question": "Cho `a = 23`, `b = 6`. Giá trị của biểu thức `(a // b) + (a % b)` là bao nhiêu?"
+      },
+      {
+        "id": 2,
+        "question": "Giá trị của biến `x` sau đoạn mã sau là bao nhiêu?\n```python\nx = 4\nx += 6\nx *= 3\n```"
+      },
+      {
+        "id": 3,
+        "question": "Kết quả của biểu thức `3 ** 2 + 15 // 4` là bao nhiêu?"
+      },
+      {
+        "id": 4,
+        "question": "Cho số nguyên `n = 479`. Biểu thức `(n // 10) % 10` (chữ số hàng chục của n) cho kết quả là số mấy?"
+      }
+    ]
+  },
+  "homework": {
+    "essay": [
+      {
+        "id": 1,
+        "title": "Bài 1: Tính điểm trung bình 3 môn",
+        "description": "Gán điểm Toán = 8.5, Văn = 7.5, Anh = 8.0. Tính điểm trung bình cộng và in ra kết quả.",
+        "question": "Gán điểm Toán = 8.5, Văn = 7.5, Anh = 8.0. Tính điểm trung bình cộng và in ra kết quả.",
+        "sample_input": "(Không có dữ liệu vào)",
+        "sample_output": "Diem TB: 8.0",
+        "hint": "diem_tb = (toan + van + anh) / 3"
+      },
+      {
+        "id": 2,
+        "title": "Bài 2: Tính lãi đơn tiết kiệm",
+        "description": "Gửi tiết kiệm gốc `P = 10000000` đồng với lãi suất `r = 0.06` (6%/năm) trong `t = 3` năm. Tính tổng tiền nhận được theo công thức $A = P + P \\cdot r \\cdot t$.",
+        "question": "Gửi tiết kiệm gốc `P = 10000000` đồng với lãi suất `r = 0.06` (6%/năm) trong `t = 3` năm. Tính tổng tiền nhận được theo công thức $A = P + P \\cdot r \\cdot t$.",
+        "sample_input": "(Không có dữ liệu vào)",
+        "sample_output": "Tong tien: 11800000 VND",
+        "hint": "tong = P + P * r * t; có thể ép int() để in số nguyên gọn."
+      },
+      {
+        "id": 3,
+        "title": "Bài 3: Tính số tuần và số ngày dư",
+        "description": "Cho `so_ngay = 100`. Hãy quy đổi sang số tuần và số ngày lẻ còn dư.",
+        "question": "Cho `so_ngay = 100`. Hãy quy đổi sang số tuần và số ngày lẻ còn dư.",
+        "sample_input": "(Không có dữ liệu vào)",
+        "sample_output": "14 tuan va 2 ngay",
+        "hint": "Dùng // 7 và % 7."
+      }
+    ],
+    "exam": {
+      "mcq_questions": [
+        {
+          "id": 1,
+          "question": "Giá trị của biến `x` sau đoạn lệnh `x = 12; x = x // 5` là bao nhiêu?",
+          "options": [
+            "2.4",
+            "7",
+            "3",
+            "2"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 2,
+          "question": "Tên biến nào sau đây vi phạm quy tắc đặt tên trong Python?",
+          "options": [
+            "_tb",
+            "diem_tb",
+            "diemTB",
+            "diem tb"
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 3,
+          "question": "Trong biểu thức `2 ** 3 ** 2`, Python tính theo thứ tự nào và ra kết quả bao nhiêu?",
+          "options": [
+            "2 * 3 * 2 = 12",
+            "Báo lỗi",
+            "Từ phải sang trái: 2 ** (3 ** 2) = 2 ** 9 = 512",
+            "Từ trái sang phải: (2 ** 3) ** 2 = 64"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 4,
+          "question": "Cho `a = 7`, `b = 2`. Kết quả của `a / b` khác `a // b` như thế nào?",
+          "options": [
+            "Cả hai đều cho 3.5",
+            "a / b cho 3.5 còn a // b cho 3",
+            "a / b cho 1 còn a // b cho 3",
+            "Cả hai đều cho 3"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 5,
+          "question": "Đoạn mã `x = 3; y = 4; z = x * x + y * y; print(z)` in ra số nào?",
+          "options": [
+            "25",
+            "7",
+            "49",
+            "14"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 6,
+          "question": "Câu lệnh nào gán giá trị `100` cho biến `so_luong`?",
+          "options": [
+            "so_luong = 100",
+            "100 = so_luong",
+            "so_luong == 100",
+            "so luong = 100"
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 7,
+          "question": "Cho `n = 365`. Giá trị của `n % 10` là bao nhiêu?",
+          "options": [
+            "36",
+            "3",
+            "6",
+            "5"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 8,
+          "question": "Cho `n = 365`. Giá trị của `n // 100` là bao nhiêu?",
+          "options": [
+            "3",
+            "65",
+            "36",
+            "5"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 9,
+          "question": "Câu lệnh `a -= 3` có ý nghĩa gì?",
+          "options": [
+            "Tăng a thêm 3 đơn vị",
+            "Giảm giá trị của biến a đi 3 đơn vị",
+            "Kiểm tra a khác 3",
+            "Gán a bằng -3"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 10,
+          "question": "Trong Python, để kiểm tra danh sách tất cả các từ khóa có thể dùng mô-đun nào?",
+          "options": [
+            "math",
+            "turtle",
+            "random",
+            "keyword (keyword.kwlist)"
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 11,
+          "question": "Cho `x = 5`, `y = 2`. Giá trị của `x ** y + x % y` là bao nhiêu?",
+          "options": [
+            "26",
+            "27",
+            "11",
+            "10"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 12,
+          "question": "Sau khi chạy `a = 1; b = 2; a, b = a + b, a * b`, giá trị của `a` và `b` là gì?",
+          "options": [
+            "a = 1, b = 2",
+            "a = 3, b = 6",
+            "a = 2, b = 3",
+            "a = 3, b = 2"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 13,
+          "question": "Phép toán nào có độ ưu tiên THẤP NHẤT trong các phép toán sau?",
+          "options": [
+            "Phép lũy thừa (**)",
+            "Phép trừ (-)",
+            "Phép chia lấy dư (%)",
+            "Phép nhân (*)"
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 14,
+          "question": "Để đổi 135 phút thành `2 giờ 15 phút`, cặp biểu thức Python nào ĐÚNG?",
+          "options": [
+            "gio = 135 / 60 và phut = 135 % 60",
+            "gio = 135 % 60 và phut = 135 // 60",
+            "gio = 135 // 60 và phut = 135 % 60",
+            "gio = 135 - 60 và phut = 135 / 60"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 15,
+          "question": "Trong các tên biến sau, quy ước đặt tên chuẩn PEP 8 (snake_case) khuyên dùng tên nào?",
+          "options": [
+            "x1",
+            "d_T_b",
+            "DiemTrungBinh123",
+            "diem_trung_binh"
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 16,
+          "question": "Cho `a = 10`, `b = 3`. Câu lệnh `a //= b` làm biến `a` nhận giá trị mới nào?",
+          "options": [
+            "1",
+            "3",
+            "3.33",
+            "30"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 17,
+          "question": "Biểu thức toán học $a^2 + 2ab + b^2$ viết trong Python là gì?",
+          "options": [
+            "(a + b)^2",
+            "a*2 + 2*a*b + b*2",
+            "a**2 + 2*a*b + b**2",
+            "a^2 + 2ab + b^2"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 18,
+          "question": "Nếu viết `x = 10`, sau đó viết `x = \"Mười\"`, Python sẽ xử lý thế nào?",
+          "options": [
+            "Báo lỗi TypeError vì x từng là số nguyên",
+            "Chương trình tự chuyển \"Mười\" thành 10",
+            "Hợp lệ, biến x chuyển sang lưu xâu kí tự \"Mười\"",
+            "Biến x vẫn giữ giá trị 10"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 19,
+          "question": "Cho `r = 5`, `pi = 3.14`. Biểu thức tính diện tích hình tròn là gì?",
+          "options": [
+            "pi * r ** 2",
+            "2 * pi * r",
+            "pi ** r",
+            "pi * r * 2"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 20,
+          "question": "Giá trị của biểu thức `20 % 4` là bao nhiêu?",
+          "options": [
+            "4",
+            "1",
+            "0",
+            "5"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 21,
+          "question": "Kết quả của `100 // 30` là bao nhiêu?",
+          "options": [
+            "30",
+            "3",
+            "10",
+            "3.33"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 22,
+          "question": "Biến nào sau đây vi phạm vì chứa kí tự đặc biệt không cho phép?",
+          "options": [
+            "`gia$sp`",
+            "`gia_sp`",
+            "`gia_sp_1`",
+            "`_gia`"
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 23,
+          "question": "Cho `x = 8`. Sau lệnh `x %= 3`, giá trị của `x` là bao nhiêu?",
+          "options": [
+            "1",
+            "8",
+            "2",
+            "3"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 24,
+          "question": "Vì sao nên đặt tên biến có ý nghĩa như `chieu_dai`, `don_gia` thay vì `a`, `b`, `c`?",
+          "options": [
+            "Vì tên biến 1 chữ cái không lưu được số thực",
+            "Giúp chương trình dễ hiểu, dễ kiểm tra công thức và giảm nhầm lẫn khi bảo trì",
+            "Vì tên biến dài chạy nhanh hơn tên biến ngắn",
+            "Vì Python không cho đặt tên biến 1 chữ cái"
+          ],
+          "level": "Hiểu"
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "question": "Xét các phép toán số học trên hai biến `a = 25`, `b = 4`:",
+          "context": "Xét các phép toán số học trên hai biến `a = 25`, `b = 4`:",
+          "items": [
+            {
+              "id": "a",
+              "text": "`a / b` cho kết quả là `6.25`.",
+              "statement": "`a / b` cho kết quả là `6.25`."
+            },
+            {
+              "id": "b",
+              "text": "`a // b` cho kết quả là `6`.",
+              "statement": "`a // b` cho kết quả là `6`."
+            },
+            {
+              "id": "c",
+              "text": "`a % b` cho kết quả là `2`.",
+              "statement": "`a % b` cho kết quả là `2`."
+            },
+            {
+              "id": "d",
+              "text": "`(a // b) * b + (a % b)` luôn bằng `a`.",
+              "statement": "`(a // b) * b + (a % b)` luôn bằng `a`."
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "question": "Xét đoạn lệnh:\n```python\nx = 2\ny = 3\nx, y = y + 1, x * 5\n```",
+          "context": "Xét đoạn lệnh:\n```python\nx = 2\ny = 3\nx, y = y + 1, x * 5\n```",
+          "items": [
+            {
+              "id": "a",
+              "text": "Sau lệnh thứ ba, `x` có giá trị bằng `4`.",
+              "statement": "Sau lệnh thứ ba, `x` có giá trị bằng `4`."
+            },
+            {
+              "id": "b",
+              "text": "Sau lệnh thứ ba, `y` có giá trị bằng `20`.",
+              "statement": "Sau lệnh thứ ba, `y` có giá trị bằng `20`."
+            },
+            {
+              "id": "c",
+              "text": "Tổng `x + y` sau đoạn lệnh bằng `14`.",
+              "statement": "Tổng `x + y` sau đoạn lệnh bằng `14`."
+            },
+            {
+              "id": "d",
+              "text": "Lệnh gán đồng thời trong Python cần thêm thư viện `math` mới chạy được.",
+              "statement": "Lệnh gán đồng thời trong Python cần thêm thư viện `math` mới chạy được."
+            }
+          ]
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "question": "Cho `s = 195` giây. Khi đổi ra phút và giây, số giây dư (`195 % 60`) là bao nhiêu?"
+        },
+        {
+          "id": 2,
+          "question": "Kết quả của biểu thức `(5 + 3) ** 2 // 10` là bao nhiêu?"
+        },
+        {
+          "id": 3,
+          "question": "Cho `a = 10; a += 5; a //= 4; a **= 3`. Giá trị cuối cùng của `a` là bao nhiêu?"
+        },
+        {
+          "id": 4,
+          "question": "Cho số `n = 834`. Tổng ba chữ số của `n` bằng bao nhiêu?"
+        }
+      ]
+    }
+  }
+}

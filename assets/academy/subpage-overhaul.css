@@ -1,0 +1,654 @@
+/* TeenSchools 2027 — Artist-Grade Subpage Overhaul Stylesheet
+ * Modular archetype overrides for:
+ *  - Lab 3D Precision Glass Instrument Bay (lab_vatly_3d.php)
+ *  - Python / Scratch Studio Active Pill Harmony
+ *  - Arcade Consoles (dau_truong_vat_ly, nu_hoang_toan_hoc)
+ *  - Mechanical Keyboard Deck (vua_ban_phim, hoc_gophim)
+ *  - Editorial Career Magazine (edufit_*, roadmap)
+ *  - Archival Library & Concierge (tai_lieu, luyentoan, dangkyltdh, login)
+ * Enforces Blocker 11 (zero colored edge stripes), Blocker 12 (no box soup), Blocker 13 (unified 3px 3D lips).
+ */
+
+/* Global Typography Law: Reserve Dancing Script strictly for the footer signature */
+html.ts-swiss-sub main :is(h1, h2) em,
+html.ts-swiss-sub main :is(h1, h2) span[style*="Dancing"],
+html.ts-swiss-sub main .font-script {
+  font-family: var(--os-font-serif) !important;
+  font-style: italic !important;
+  font-weight: 500 !important;
+  letter-spacing: -0.02em !important;
+}
+
+/* =========================================================
+   1. PRECISION GLASS INSTRUMENT BAY (lab_vatly_3d.php)
+   ========================================================= */
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] .lab-glass,
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] main section.xl\:col-span-8 > div:not(#stageContainer),
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] main aside > div {
+  background: color-mix(in srgb, var(--os-surface) 92%, transparent) !important;
+  border: 1px solid var(--os-border-strong) !important;
+  border-radius: 20px !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 4px 0 var(--os-lip-surface) !important;
+}
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] #stageContainer {
+  border: 1px solid var(--os-border-strong) !important;
+  border-radius: 22px !important;
+  box-shadow: 0 6px 0 var(--os-lip-surface), 0 24px 52px -22px rgba(0, 0, 0, 0.58) !important;
+}
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] #btnLabCatalogToggle,
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] #btnAskAi,
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] button[onclick*="nextStep"] {
+  background: linear-gradient(180deg, color-mix(in srgb, var(--os-accent-bg) 88%, white), var(--os-accent-bg)) !important;
+  color: var(--os-accent-ink) !important;
+  border: 0 !important;
+  border-radius: 12px !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.34), 0 3px 0 var(--os-lip-accent) !important;
+}
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] #stageContainer .ts-lab-cam-pill,
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"]:not([data-theme="dark"]) #stageContainer .ts-lab-cam-pill {
+  background: rgba(5, 11, 26, 0.84) !important;
+  border: 1px solid rgba(148, 197, 255, 0.28) !important;
+  box-shadow: 0 10px 26px -10px rgba(0, 0, 0, 0.65) !important;
+}
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] .ts-lab-cam-pill button,
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"]:not([data-theme="dark"]) #stageContainer .ts-lab-cam-pill button {
+  color: #f8fafc !important;
+  background: transparent !important;
+}
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] .ts-lab-cam-pill button:hover {
+  background: color-mix(in srgb, var(--os-accent) 24%, transparent) !important;
+  color: #ffffff !important;
+}
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] #stageBottomHud > div > div:not(#thayKiemAvatarFrame),
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] #stageBottomHud #liveReadoutCard,
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"]:not([data-theme="dark"]) #stageBottomHud #liveReadoutCard {
+  background: rgba(6, 12, 26, 0.80) !important;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.14) !important;
+}
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"]:not([data-theme="dark"]) main :is(h1, h2, h3, strong, .text-white) {
+  color: var(--os-ink) !important;
+}
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"]:not([data-theme="dark"]) main :is(.text-slate-200, .text-slate-300) {
+  color: var(--os-ink-2) !important;
+}
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"]:not([data-theme="dark"]) main .text-slate-400 {
+  color: var(--os-muted) !important;
+}
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"]:not([data-theme="dark"]) #stageContainer :is(span, strong, p, button, #bubbleSpeechText) {
+  color: #f8fafc !important;
+}
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"]:not([data-theme="dark"]) #stageContainer #bubbleStepTag {
+  color: #7dd3fc !important;
+}
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] input[type="range"].lab-slider {
+  accent-color: var(--os-accent) !important;
+}
+
+/* Eye-Level 2-Column Scrollytelling Cockpit */
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] .ts-lab-cockpit {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+  align-items: start;
+}
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] .ts-lab-stage {
+  height: 340px;
+}
+@media (min-width: 960px) {
+  html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] .ts-lab-cockpit {
+    grid-template-columns: minmax(0, 1.58fr) minmax(336px, 0.96fr);
+    align-items: stretch;
+  }
+  html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] .ts-lab-stage {
+    height: clamp(340px, calc(100vh - 340px), 472px);
+  }
+  html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] .ts-lab-story-dock {
+    height: 100%;
+    max-height: clamp(470px, calc(100vh - 178px), 638px);
+    min-height: 460px;
+  }
+}
+@media (max-width: 639px) {
+  html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] #thayKiemAvatarFrame {
+    width: 52px !important;
+    height: 58px !important;
+    border-radius: 10px !important;
+  }
+}
+
+/* Top 3-Tab Tactile Switcher */
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] .ts-dock-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+  padding: 8px;
+  border-bottom: 1px solid var(--os-border);
+  background: color-mix(in srgb, var(--os-rail) 88%, transparent);
+  flex-shrink: 0;
+}
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] .ts-dock-tab {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  height: 36px;
+  padding: 0 8px;
+  border-radius: 11px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--os-ink-2) !important;
+  font: 700 11.5px/1 var(--os-font-sans);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: transform 0.14s ease, background 0.16s ease, border-color 0.16s ease, color 0.16s ease, box-shadow 0.16s ease;
+}
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] .ts-dock-tab:hover:not(.is-active) {
+  background: color-mix(in srgb, var(--os-surface-2) 70%, transparent);
+  color: var(--os-ink) !important;
+}
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] .ts-dock-tab.is-active {
+  background: linear-gradient(180deg, color-mix(in srgb, var(--os-accent-bg) 88%, white), var(--os-accent-bg)) !important;
+  color: var(--os-accent-ink) !important;
+  border-color: transparent !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.34), 0 3px 0 var(--os-lip-accent) !important;
+}
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] .ts-dock-tab.is-active svg {
+  color: var(--os-accent-ink) !important;
+}
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] .ts-dock-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 18px;
+  padding: 0 5px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--os-surface-2) 85%, transparent);
+  color: var(--os-ink-2);
+  font: 700 10px/1 var(--os-font-mono);
+  font-variant-numeric: tabular-nums;
+}
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] .ts-dock-tab.is-active .ts-dock-pill {
+  background: rgba(4, 18, 37, 0.22);
+  color: var(--os-accent-ink) !important;
+}
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] .ts-dock-pill.is-pop {
+  animation: tsPillPop 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+@keyframes tsPillPop {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.28); }
+  100% { transform: scale(1); }
+}
+
+/* Story Toolbar + 4 Connected Progress Segments */
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] .ts-story-toolbar,
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] .ts-story-footer {
+  border-color: var(--os-border) !important;
+}
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] .ts-story-seg {
+  flex: 1;
+  height: 6px;
+  border-radius: 999px;
+  border: 0;
+  padding: 0;
+  background: var(--os-surface-2);
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.16s ease;
+}
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] .ts-story-seg.is-passed {
+  background: color-mix(in srgb, var(--os-accent) 48%, var(--os-surface-2));
+}
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] .ts-story-seg.is-active {
+  background: var(--os-accent);
+  transform: scaleY(1.28);
+}
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] .ts-story-auto-pill {
+  padding: 4px 8px;
+  border-radius: 8px;
+  border: 1px solid var(--os-border);
+  background: var(--os-surface-2);
+  color: var(--os-ink-2);
+  font-size: 10.5px;
+  font-weight: 600;
+}
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] .ts-story-hint {
+  color: var(--os-muted);
+}
+
+/* Scroll-to-Explore Chapter Spine */
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] .ts-story-rail {
+  scroll-snap-type: y proximity;
+  scroll-padding-top: 12px;
+}
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] .ts-story-spine {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-bottom: 18px;
+}
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] .ts-story-spine::before {
+  content: "";
+  position: absolute;
+  left: 13px;
+  top: 14px;
+  bottom: 28px;
+  width: 2px;
+  background: linear-gradient(180deg, color-mix(in srgb, var(--os-accent) 55%, var(--os-border)), var(--os-border));
+  border-radius: 2px;
+  pointer-events: none;
+}
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] .ts-story-chapter {
+  position: relative;
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr);
+  gap: 10px;
+  align-items: start;
+  scroll-snap-align: start;
+  cursor: pointer;
+  opacity: 0.72;
+  transition: opacity 0.22s ease, transform 0.22s ease;
+}
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] .ts-story-chapter:hover {
+  opacity: 0.94;
+}
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] .ts-story-chapter.is-active {
+  opacity: 1;
+}
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] .ts-story-node {
+  position: relative;
+  z-index: 2;
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--os-surface-2);
+  border: 1px solid var(--os-border-strong);
+  color: var(--os-ink-2);
+  font: 700 10.5px/1 var(--os-font-mono);
+  box-shadow: 0 2px 0 var(--os-lip-surface);
+  transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] .ts-story-chapter.is-passed .ts-story-node {
+  background: color-mix(in srgb, var(--os-accent) 22%, var(--os-surface-2));
+  border-color: color-mix(in srgb, var(--os-accent) 55%, var(--os-border-strong));
+  color: var(--os-accent);
+}
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] .ts-story-chapter.is-active .ts-story-node {
+  background: var(--os-accent-bg);
+  border-color: transparent;
+  color: var(--os-accent-ink);
+  transform: scale(1.06);
+  box-shadow: 0 3px 0 var(--os-lip-accent), 0 0 0 4px color-mix(in srgb, var(--os-accent) 18%, transparent);
+}
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] .ts-story-card {
+  border-radius: 16px;
+  padding: 12px 13px;
+  background: color-mix(in srgb, var(--os-rail) 86%, transparent);
+  border: 1px solid var(--os-border);
+  box-shadow: 0 3px 0 var(--os-lip-surface);
+  transition: border-color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+}
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] .ts-story-chapter.is-active .ts-story-card {
+  background: var(--os-surface-2);
+  border-color: color-mix(in srgb, var(--os-accent) 62%, var(--os-border-strong));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1), 0 3px 0 var(--os-lip-surface);
+}
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] .ts-story-kicker {
+  font: 700 10px/1 var(--os-font-mono);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--os-accent);
+}
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] .ts-mission-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 3px 7px;
+  border-radius: 999px;
+  border: 1px solid var(--os-border);
+  background: var(--os-surface);
+  color: var(--os-muted);
+  font: 600 9.5px/1 var(--os-font-sans);
+  white-space: nowrap;
+}
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] .ts-mission-pill.is-done {
+  background: color-mix(in srgb, #10b981 18%, var(--os-surface));
+  border-color: color-mix(in srgb, #10b981 48%, var(--os-border));
+  color: #34d399;
+}
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"]:not([data-theme="dark"]) .ts-mission-pill.is-done {
+  color: #047857;
+}
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] .ts-story-heading {
+  margin-top: 6px;
+  font: 800 13.5px/1.3 var(--os-font-sans);
+  color: var(--os-ink) !important;
+}
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] .ts-story-body {
+  margin-top: 4px;
+  font: 400 12px/1.5 var(--os-font-sans);
+  color: var(--os-ink-2) !important;
+}
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] .ts-story-mission {
+  margin-top: 8px;
+  padding: 7px 9px;
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--os-accent) 10%, var(--os-surface));
+  border: 1px solid color-mix(in srgb, var(--os-accent) 26%, var(--os-border));
+  color: var(--os-ink) !important;
+  font: 500 11.5px/1.4 var(--os-font-sans);
+}
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] .ts-story-formula {
+  margin-top: 8px;
+  padding: 6px 10px;
+  border-radius: 10px;
+  background: var(--os-surface);
+  border: 1px solid var(--os-border);
+  color: var(--os-ink) !important;
+  overflow-x: auto;
+  font-size: 13px;
+}
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] .ts-story-chip {
+  background: var(--os-surface);
+  border-color: var(--os-border-strong);
+  color: var(--os-ink-2);
+}
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] .ts-story-chip.is-active {
+  background: color-mix(in srgb, #f59e0b 20%, var(--os-surface));
+  border-color: #f59e0b;
+  color: #fbbf24;
+}
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"]:not([data-theme="dark"]) .ts-story-chip.is-active {
+  color: #92400e;
+}
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] .ts-story-ai-cta {
+  background: linear-gradient(180deg, color-mix(in srgb, var(--os-accent-bg) 88%, white), var(--os-accent-bg)) !important;
+  color: var(--os-accent-ink) !important;
+  border: 0 !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.34), 0 3px 0 var(--os-lip-accent) !important;
+}
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] .ts-ai-badge {
+  background: color-mix(in srgb, var(--os-accent) 18%, var(--os-surface-2));
+  border: 1px solid color-mix(in srgb, var(--os-accent) 44%, var(--os-border));
+  color: var(--os-accent);
+}
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] :is(.ts-ai-msg, .ts-story-body) mjx-container:not([display="true"]) {
+  display: inline-block !important;
+  margin: 0 2px !important;
+  vertical-align: -0.1em !important;
+}
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] .ts-ai-formula mjx-container {
+  display: block !important;
+  margin: 6px 0 !important;
+}
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] .ts-ctrl-card,
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"] .ts-ai-msg {
+  background: var(--os-surface-2) !important;
+  border-color: var(--os-border) !important;
+  color: var(--os-ink) !important;
+}
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"]:not([data-theme="dark"]) #aiChatLog,
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"]:not([data-theme="dark"]) #aiQuestionInput {
+  background: var(--os-rail) !important;
+  border-color: var(--os-border-strong) !important;
+  color: var(--os-ink) !important;
+}
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"]:not([data-theme="dark"]) #aiQuickPrompts button {
+  background: var(--os-surface-2) !important;
+  border-color: var(--os-border-strong) !important;
+  color: var(--os-accent) !important;
+}
+html.ts-swiss-sub[data-ts-page="lab_vatly_3d"]:not([data-theme="dark"]) .ts-story-footer button:first-child {
+  background: var(--os-surface-2) !important;
+  border-color: var(--os-border-strong) !important;
+  color: var(--os-ink) !important;
+}
+
+/* =========================================================
+   2. PYTHON & SCRATCH STUDIO ACTIVE PILL BLEED FIX
+   ========================================================= */
+html.ts-swiss-sub:is([data-ts-page="python"], [data-ts-page="scratch"]) button:is(.is-active, [aria-pressed="true"], .active),
+html.ts-swiss-sub:is([data-ts-page="python"], [data-ts-page="scratch"]) main :is(.preset-btn, .tpl-btn, .chip):is(.is-active, [aria-pressed="true"], .active) {
+  background: linear-gradient(180deg, color-mix(in srgb, var(--os-accent-bg) 88%, white), var(--os-accent-bg)) !important;
+  color: var(--os-accent-ink) !important;
+  border-color: transparent !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.34), 0 3px 0 var(--os-lip-accent) !important;
+}
+
+/* =========================================================
+   3. ARCADE CONSOLE OVERHAUL (dau_truong_vat_ly, nu_hoang_toan_hoc)
+   ========================================================= */
+html.ts-swiss-sub:is([data-ts-page="dau_truong_vat_ly"], [data-ts-page="nu_hoang_toan_hoc"]) main :is(button[class*="rounded-2xl"], button[class*="rounded-xl"], .dt-grade-card, .nh-mode-card) {
+  border-radius: 16px !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14), 0 4px 0 var(--os-lip-surface) !important;
+  transition: transform 0.12s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.12s ease, border-color 0.16s ease !important;
+}
+html.ts-swiss-sub:is([data-ts-page="dau_truong_vat_ly"], [data-ts-page="nu_hoang_toan_hoc"]) main :is(button[class*="rounded-2xl"], button[class*="rounded-xl"]):hover {
+  transform: translateY(-2px);
+  border-color: var(--os-accent) !important;
+}
+html.ts-swiss-sub:is([data-ts-page="dau_truong_vat_ly"], [data-ts-page="nu_hoang_toan_hoc"]) main :is(button[class*="rounded-2xl"], button[class*="rounded-xl"]):active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 var(--os-lip-surface) !important;
+}
+
+/* =========================================================
+   4. MECHANICAL KEYBOARD ARCADE DECK (vua_ban_phim, hoc_gophim)
+   ========================================================= */
+/* Compact 1-Row Anodized Telemetry Strip */
+html.ts-swiss-sub:is([data-ts-page="vua_ban_phim"], [data-ts-page="hoc_gophim"]) main :is(.grid-cols-2.sm\:grid-cols-4, .grid-cols-4, .gp-stats) {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  gap: 1px !important;
+  padding: 0 !important;
+  border-radius: 16px !important;
+  overflow: hidden !important;
+  border: 1px solid var(--os-border-strong) !important;
+  background: var(--os-border-strong) !important;
+  box-shadow: 0 4px 0 var(--os-lip-surface) !important;
+}
+html.ts-swiss-sub:is([data-ts-page="vua_ban_phim"], [data-ts-page="hoc_gophim"]) main :is(.grid-cols-2.sm\:grid-cols-4, .grid-cols-4, .gp-stats) > * {
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  padding: 12px 14px !important;
+  background: var(--os-surface) !important;
+  min-height: 0 !important;
+}
+@media (max-width: 640px) {
+  html.ts-swiss-sub:is([data-ts-page="vua_ban_phim"], [data-ts-page="hoc_gophim"]) main :is(.grid-cols-2.sm\:grid-cols-4, .grid-cols-4, .gp-stats) {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+/* Fix hoc_gophim.php stray electric-blue active lesson chip */
+html.ts-swiss-sub[data-ts-page="hoc_gophim"] main button:is(.is-active, [aria-pressed="true"], .gp-cat.active) {
+  background: linear-gradient(180deg, color-mix(in srgb, var(--os-accent-bg) 88%, white), var(--os-accent-bg)) !important;
+  color: var(--os-accent-ink) !important;
+  border-color: transparent !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.34), 0 3px 0 var(--os-lip-accent) !important;
+}
+
+/* Sculpted 3D pill buttons for vua_ban_phim top-right toggle strip */
+html.ts-swiss-sub[data-ts-page="vua_ban_phim"] main :is(#btnToggleSound, #btnToggleTelex, #btnScrollLeaderboard, a[href*="gophim"], button[onclick*="Sound"], button[onclick*="Leaderboard"], button[onclick*="Telex"], button[onclick*="Ime"]) {
+  height: 34px !important;
+  padding: 0 12px !important;
+  border-radius: 10px !important;
+  border: 1px solid var(--os-border-strong) !important;
+  background: var(--os-surface) !important;
+  color: var(--os-ink) !important;
+  box-shadow: 0 3px 0 var(--os-lip-surface) !important;
+  font-weight: 600 !important;
+}
+
+/* =========================================================
+   5. EDITORIAL CAREER MAGAZINE (EduFit 3 pages + Roadmap)
+   ========================================================= */
+html.ts-swiss-sub[data-ts-page^="edufit_"] main h1 {
+  text-transform: none !important;
+  font-family: var(--os-font-display) !important;
+  letter-spacing: -0.03em !important;
+  font-size: clamp(1.75rem, 3.2vw, 2.5rem) !important;
+  line-height: 1.15 !important;
+}
+html.ts-swiss-sub[data-ts-page^="edufit_"] main :is(button, a, div, span):is([class*="border-sky-"], [class*="border-blue-"], [class*="border-indigo-"], [class*="border-purple-"]) {
+  border-color: color-mix(in srgb, var(--os-accent) 42%, var(--os-border-strong)) !important;
+}
+html.ts-swiss-sub[data-ts-page^="edufit_"] main :is([class*="text-sky-"], [class*="text-blue-"], [class*="text-indigo-"], [class*="text-purple-"]) {
+  color: var(--os-accent) !important;
+}
+html.ts-swiss-sub[data-ts-page^="edufit_"] main :is([class*="bg-sky-500"], [class*="bg-blue-500"], [class*="bg-indigo-500"], [class*="bg-sky-600"], [class*="bg-blue-600"]):not(.submit-forecast-btn) {
+  background: color-mix(in srgb, var(--os-accent) 18%, var(--os-surface-2)) !important;
+  color: var(--os-ink) !important;
+}
+html.ts-swiss-sub[data-ts-page^="edufit_"] body button.submit-forecast-btn {
+  background: var(--os-accent-bg) !important;
+  background-color: var(--os-accent-bg) !important;
+  color: var(--os-accent-ink) !important;
+  border: 0 !important;
+  border-radius: 12px !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.34), 0 3px 0 var(--os-lip-accent) !important;
+  opacity: 1 !important;
+}
+html.ts-swiss-sub[data-ts-page^="edufit_"] body button.submit-forecast-btn * {
+  color: var(--os-accent-ink) !important;
+}
+/* Sculpted Floating Glass Bottom Dock on EduFit */
+html.ts-swiss-sub[data-ts-page^="edufit_"] :is(.sticky.bottom-0, .fixed.bottom-0) {
+  background: color-mix(in srgb, var(--os-surface) 90%, transparent) !important;
+  backdrop-filter: blur(20px) saturate(150%) !important;
+  -webkit-backdrop-filter: blur(20px) saturate(150%) !important;
+  border-top: 1px solid color-mix(in srgb, var(--os-accent) 28%, var(--os-border-strong)) !important;
+  box-shadow: 0 -14px 36px -18px rgba(0, 0, 0, 0.45) !important;
+}
+html.ts-swiss-sub[data-ts-page^="edufit_"] .fixed.bottom-0 button.submit-forecast-btn,
+html.ts-swiss-sub[data-ts-page^="edufit_"] :is(.sticky.bottom-0, .fixed.bottom-0) button.submit-forecast-btn {
+  background: linear-gradient(180deg, color-mix(in srgb, var(--os-accent-bg) 88%, white), var(--os-accent-bg)) !important;
+  color: var(--os-accent-ink) !important;
+  border: 0 !important;
+  border-radius: 12px !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.34), 0 3px 0 var(--os-lip-accent) !important;
+  opacity: 1 !important;
+}
+html.ts-swiss-sub[data-ts-page^="edufit_"] .fixed.bottom-0 button.submit-forecast-btn * {
+  color: var(--os-accent-ink) !important;
+}
+html.ts-swiss-sub #tsDuoPathRoot aside.duo-pocket {
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+}
+html.ts-swiss-sub[data-ts-page^="edufit_"] main [class*="rounded-full"][class*="bg-blue-"],
+html.ts-swiss-sub[data-ts-page^="edufit_"] main [class*="rounded-full"][class*="bg-sky-"],
+html.ts-swiss-sub[data-ts-page^="edufit_"] main [class*="rounded-full"][class*="bg-indigo-"] {
+  background: color-mix(in srgb, var(--os-accent) 18%, var(--os-surface-2)) !important;
+  color: var(--os-ink) !important;
+}
+
+/* Roadmap Clean Accent Spine + Compact Controls */
+html.ts-swiss-sub[data-ts-page="roadmap"] main .bg-sky-500,
+html.ts-swiss-sub[data-ts-page="roadmap"] main [class*="bg-gradient-to-b"][class*="from-sky-"] {
+  background: color-mix(in srgb, var(--os-accent) 45%, var(--os-border-strong)) !important;
+}
+html.ts-swiss-sub[data-ts-page="roadmap"] .ts-rm-3d-badge {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+  flex: none;
+  filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.28));
+}
+
+/* =========================================================
+   6. ARCHIVAL LIBRARY & CONCIERGE (tai_lieu, luyentoan, dangkyltdh, login)
+   ========================================================= */
+.ts-archive-ribbon {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px 18px;
+  padding: 10px 20px;
+  border-radius: 999px;
+  border: 1px solid var(--os-border-strong);
+  background: var(--os-surface);
+  color: var(--os-ink-2);
+  font: 600 13px/1.2 var(--os-font-mono);
+  font-variant-numeric: tabular-nums;
+  box-shadow: 0 3px 0 var(--os-lip-surface);
+  margin: 10px auto 0;
+}
+.ts-archive-ribbon b {
+  color: var(--os-accent);
+  font-weight: 700;
+}
+.ts-archive-ribbon .ts-sep {
+  opacity: 0.35;
+}
+.ts-hidden-redundancy {
+  display: none !important;
+}
+
+/* Editorial Dossier Cards on tai_lieu.php */
+html.ts-swiss-sub[data-ts-page="tai_lieu"] .ts-filebox-auto {
+  border: 1px solid var(--os-border-strong) !important;
+  border-radius: 18px !important;
+  background: var(--os-surface) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1), 0 4px 0 var(--os-lip-surface) !important;
+  transition: transform 0.16s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.16s ease !important;
+}
+html.ts-swiss-sub[data-ts-page="tai_lieu"] .ts-filebox-auto:hover {
+  transform: translateY(-2px);
+  border-color: var(--os-accent) !important;
+}
+
+/* Calm Concierge Registration & Login */
+html.ts-swiss-sub[data-ts-page="dangkyltdh"] main h1 {
+  text-transform: none !important;
+  font-family: var(--os-font-display) !important;
+  letter-spacing: -0.03em !important;
+  font-size: clamp(1.75rem, 3.3vw, 2.5rem) !important;
+  line-height: 1.16 !important;
+}
+html.ts-swiss-sub:is([data-ts-page="dangkyltdh"], [data-ts-page="login"]) main :is(button[type="submit"], button.is-active) {
+  border-radius: 12px !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.34), 0 3px 0 var(--os-lip-accent) !important;
+}
+html.ts-swiss-sub:is([data-ts-page="dangkyltdh"], [data-ts-page="login"]) main :is(input, select, textarea) {
+  border-radius: 12px !important;
+  border: 1px solid var(--os-border-strong) !important;
+}
+html.ts-swiss-sub:is([data-ts-page="dangkyltdh"], [data-ts-page="login"]) main :is(input, select, textarea):focus {
+  border-color: var(--os-accent) !important;
+  outline: none !important;
+}
+
+/* Chemistry chapter card alignment fix (keeps h3 left-aligned under badge row) */
+html.ts-swiss-sub[data-world="chem"] main [id^="chuong-"] > div:first-child {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+}
+html.ts-swiss-sub[data-world="chem"] main [id^="chuong-"] > div:first-child > div:first-child {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  width: 100% !important;
+}
+html.ts-swiss-sub[data-world="chem"] main [id^="chuong-"] h3 {
+  display: block !important;
+  width: 100% !important;
+  text-align: left !important;
+}
+
+/* Strip small decorative vertical bar beside Math room heading (ANG-S02) */
+html.ts-swiss-sub[data-ts-page="luyentoan"] main h2 span[class*="w-1"][class*="rounded"],
+html.ts-swiss-sub[data-ts-page="luyentoan"] main h2 span[class*="bg-blue"] {
+  display: none !important;
+}

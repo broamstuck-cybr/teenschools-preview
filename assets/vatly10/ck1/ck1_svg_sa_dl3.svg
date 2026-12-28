@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" width="480" height="280" font-family="Arial, Helvetica, sans-serif">
+<rect width="480" height="280" fill="#ffffff" rx="8"/>
+<defs>
+  <marker id="arrDark" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><polygon points="0 0, 8 3.5, 0 7" fill="#0f172a"/></marker>
+  <marker id="arrBlue" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><polygon points="0 0, 8 3.5, 0 7" fill="#0284c7"/></marker>
+  <marker id="arrRed" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><polygon points="0 0, 8 3.5, 0 7" fill="#dc2626"/></marker>
+  <marker id="arrGreen" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><polygon points="0 0, 8 3.5, 0 7" fill="#16a34a"/></marker>
+  <marker id="arrAmber" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><polygon points="0 0, 8 3.5, 0 7" fill="#d97706"/></marker>
+</defs>
+
+<line x1="30" y1="205" x2="450" y2="205" stroke="#334155" stroke-width="3"/>
+<rect x="85" y="145" width="90" height="48" rx="6" fill="#38bdf8" stroke="#0284c7" stroke-width="2"/>
+<text x="130" y="174" text-anchor="middle" font-size="14" font-weight="bold" fill="#0f172a">Xe A (2 kg)</text>
+<circle cx="105" cy="197" r="10" fill="#0f172a"/><circle cx="155" cy="197" r="10" fill="#0f172a"/>
+<rect x="305" y="145" width="90" height="48" rx="6" fill="#fbbf24" stroke="#d97706" stroke-width="2"/>
+<text x="350" y="174" text-anchor="middle" font-size="14" font-weight="bold" fill="#0f172a">Xe B (6 kg)</text>
+<circle cx="325" cy="197" r="10" fill="#0f172a"/><circle cx="375" cy="197" r="10" fill="#0f172a"/>
+<line x1="175" y1="168" x2="105" y2="120" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arrRed)"/>
+<text x="125" y="108" text-anchor="middle" font-size="13" font-weight="bold" fill="#dc2626">F_BA</text>
+<line x1="305" y1="168" x2="375" y2="120" stroke="#16a34a" stroke-width="2.5" marker-end="url(#arrGreen)"/>
+<text x="355" y="108" text-anchor="middle" font-size="13" font-weight="bold" fill="#16a34a">F_AB</text>
+<rect x="175" y="160" width="130" height="16" rx="4" fill="#cbd5e1" stroke="#475569" stroke-width="1.5"/>
+<text x="240" y="152" text-anchor="middle" font-size="11" font-weight="bold" fill="#475569">Cảm biến lực</text>
+
+</svg>

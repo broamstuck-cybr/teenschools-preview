@@ -1,0 +1,535 @@
+{
+  "id": 8,
+  "grade": "",
+  "source": "Tin học 5 - KNTT (Chủ đề F - Bài 12)",
+  "category": "Chương 3: Biến, Sự kiện & Dự án Game",
+  "title": "Cấu trúc rẽ nhánh (Nếu... thì... và Nếu... thì... Nếu không thì...)",
+  "subtitle": "Điều kiện logic, khối cảm biến va chạm và rẽ nhánh quyết định hành động",
+  "objectives": {
+    "knowledge": [
+      "Hiểu bản chất của điều kiện logic: Chỉ có thể nhận một trong hai giá trị Đúng (True) hoặc Sai (False).",
+      "Nắm vững cú pháp khối lệnh \"nếu <điều kiện> thì\" (rẽ nhánh dạng thiếu).",
+      "Nắm vững cú pháp khối lệnh \"nếu <điều kiện> thì ... nếu không thì\" (rẽ nhánh dạng đủ)."
+    ],
+    "skills": [
+      "Lắp ghép khối điều kiện hình lục giác (nhóm Cảm biến hoặc Phép toán) vào ô điều kiện của khối Nếu.",
+      "Lập trình xử lý sự kiện nhân vật chạm vào vật thể khác (touching color / touching sprite).",
+      "Ứng dụng cấu trúc rẽ nhánh để kiểm tra thắng / thua trong trò chơi."
+    ],
+    "attitude": [
+      "Rèn luyện tư duy phản biện, suy luận logic có căn cứ và điều kiện.",
+      "Cẩn thận phân tích các trường hợp có thể xảy ra trong một chương trình.",
+      "Hào hứng khi tạo ra trò chơi thông minh biết phản ứng linh hoạt trước từng tình huống."
+    ]
+  },
+  "theory_sections": [
+    {
+      "title": "1. Cấu trúc rẽ nhánh khuyết: Nếu... thì... (If then)",
+      "content": "Trong đời sống, ta thường nói: \"Nếu trời mưa thì em mang theo áo mưa\".\n- Khối lệnh \"nếu <...> thì\": Nếu điều kiện trong ô lục giác là ĐÚNG, máy tính sẽ chạy các lệnh bên trong chữ C. Nếu điều kiện SAI, máy tính sẽ bỏ qua và chạy tiếp các lệnh phía dưới.\n- Ô điều kiện có hình lục giác sắc nhọn, thường lấy từ nhóm Cảm biến (màu xanh ngọc) như \"đang chạm con trỏ chuột?\" hoặc \"đang chạm màu [ ]?\".",
+      "code_sample": "when green flag clicked\nif <touching [mouse-pointer v]?> then\nsay [Chạm rồi!] for (1) secs\nend"
+    },
+    {
+      "title": "2. Cấu trúc rẽ nhánh đầy đủ: Nếu... thì... Nếu không thì...",
+      "content": "Khối lệnh \"nếu <...> thì ... nếu không thì\" có 2 nhánh miệng chữ C riêng biệt:\n- Nhánh trên (thì): Thực hiện khi điều kiện ĐÚNG.\n- Nhánh dưới (nếu không thì): Thực hiện khi điều kiện SAI.\nVí dụ: Nếu điểm >= 5 thì nói \"Đạt môn\", nếu không thì nói \"Cần cố gắng thêm!\".",
+      "code_sample": "when green flag clicked\nforever\nmove (5) steps\nend"
+    }
+  ],
+  "practice": {
+    "code_samples": [
+      {
+        "title": "Mã nguồn minh họa 1: Phát hiện con trỏ chuột đến gần",
+        "description": "Chú mèo liên tục di chuyển và kiểm tra xem có đang chạm trỏ chuột không để reo lên.",
+        "code": "when green flag clicked\nforever\nmove (5) steps\nif <touching [mouse-pointer v]?> then\nsay [Bắt được rồi!] for (1) secs\nend\nend",
+        "output": "Chú mèo đi lại, khi người dùng rê chuột chạm vào chú mèo thì mèo reo lên \"Bắt được rồi!\"."
+      },
+      {
+        "title": "Mã nguồn minh họa 2: Phân loại điểm số Đạt / Chưa đạt",
+        "description": "Kiểm tra biến số điểm để đưa ra thông báo kết quả học tập phù hợp.",
+        "code": "when green flag clicked\nmove (20) steps\nsay [Hoàn thành bài tập!] for (2) secs",
+        "output": "Chương trình kiểm tra điều kiện và đưa ra phản hồi chính xác theo từng nhánh."
+      }
+    ],
+    "exercises": [
+      {
+        "level": "Mức 1 (Dễ)",
+        "title": "Kiểm tra va chạm chuột đơn giản",
+        "task": "Lập trình: Khi bấm cờ xanh, chú mèo kiểm tra nếu chạm con trỏ chuột thì phát âm thanh Meow.",
+        "hint": "Lắp khối lục giác \"đang chạm [con trỏ chuột v]?\" vào ô điều kiện của khối Nếu... thì."
+      },
+      {
+        "level": "Mức 2 (Trung bình)",
+        "title": "Mèo đuổi bắt bóng (Touch Sprite)",
+        "task": "Thêm nhân vật Quả bóng (Ball). Lập trình cho chú mèo đuổi theo, nếu chạm vào Quả bóng thì nói \"Đã bắt được bóng!\" trong 2 giây rồi dừng kịch bản.",
+        "hint": "Dùng vòng lặp liên tục chứa lệnh hướng về Ball, di chuyển và khối Nếu đang chạm Ball."
+      },
+      {
+        "level": "Mức 3 (Vận dụng)",
+        "title": "Vượt mê cung tránh tường đỏ",
+        "task": "Vẽ một vạch tường màu đỏ trên sân khấu. Lập trình cho nhân vật di chuyển bằng phím mũi tên, nếu nhân vật chạm vào màu đỏ thì bị giật lùi về điểm xuất phát (0, 0).",
+        "hint": "Sử dụng khối cảm biến \"đang chạm màu [màu đỏ]?\" kết hợp với \"đi tới điểm x: 0 y: 0\"."
+      }
+    ]
+  },
+  "exam": {
+    "title": "Kiểm tra kết thúc Cấu trúc rẽ nhánh (Nếu... thì... và Nếu... thì... Nếu không thì...)",
+    "duration_minutes": 15,
+    "pass_score": 7.5,
+    "checkpoint_points": 10,
+    "questions": [
+      {
+        "id": 18,
+        "question": "Khi điều kiện trong khối 'nếu ... thì' bị Sai (False), máy tính sẽ làm gì?",
+        "options": [
+          "Tự động xóa kịch bản đó đi",
+          "Bỏ qua toàn bộ các câu lệnh bên trong khối nếu và tiếp tục thực hiện câu lệnh tiếp theo phía dưới nó",
+          "Báo lỗi và thoát Scratch",
+          "Dừng ngay chương trình"
+        ]
+      },
+      {
+        "id": 5,
+        "question": "Trong kịch bản dưới đây, câu lệnh nói 'Bắt được rồi!' sẽ được thực hiện khi nào?",
+        "block_code": "if <touching [mouse-pointer v] ?> then\nsay [Bắt được rồi!] for (1) secs\nend",
+        "options": [
+          "Khi bấm phím Space",
+          "Luôn luôn nói bất kể chạm hay không",
+          "Chỉ khi nhân vật chạm vào con trỏ chuột",
+          "Không bao giờ nói"
+        ]
+      },
+      {
+        "id": 13,
+        "question": "Kịch bản dưới đây sẽ đưa ra thông báo gì trên màn hình?",
+        "block_code": "if <(5) > (3)> then\nsay [Đúng rồi!] for (1) secs\nend",
+        "options": [
+          "Chú mèo biến mất",
+          "Nói 'Đúng rồi!' trong 1 giây vì biểu thức 5 > 3 luôn luôn mang giá trị Đúng",
+          "Không hiện gì cả",
+          "Báo lỗi sai cú pháp"
+        ]
+      },
+      {
+        "id": 19,
+        "question": "Để kiểm tra chú mèo có chạm vào nhân vật Quả táo hay không, em chọn tùy chọn nào trong khối cảm biến 'đang chạm [...] ?'?",
+        "options": [
+          "Nhấp vào mũi tên thả xuống và chọn tên nhân vật Quả táo (Apple)",
+          "Chọn con trỏ chuột",
+          "Gõ chữ Quả táo vào ô",
+          "Chọn cạnh sân khấu"
+        ]
+      },
+      {
+        "id": 9,
+        "question": "Điều kiện để kịch bản dưới đây nói 'Chiến thắng!' là gì?",
+        "block_code": "if <(Điểm) > (10)> then\nsay [Chiến thắng!] for (2) secs\nend",
+        "options": [
+          "Giá trị của biến Điểm phải lớn hơn 10 (> 10)",
+          "Người chơi nhấn nút cờ xanh",
+          "Giá trị biến Điểm bằng 0",
+          "Giá trị biến Điểm nhỏ hơn 10"
+        ]
+      },
+      {
+        "id": 1,
+        "question": "Cấu trúc rẽ nhánh trong lập trình có tác dụng chính là gì?",
+        "options": [
+          "Vẽ hình tròn trên màn hình",
+          "Tự động tính toán phép nhân",
+          "Giúp máy tính đưa ra quyết định thực hiện các hành động khác nhau dựa trên điều kiện kiểm tra là đúng hay sai",
+          "Làm tăng âm lượng của máy tính"
+        ]
+      },
+      {
+        "id": 7,
+        "question": "Sự khác nhau cơ bản giữa cấu trúc 'nếu ... thì' và 'nếu ... thì ... nếu không thì' là gì?",
+        "options": [
+          "Hai cấu trúc này hoàn toàn giống hệt nhau",
+          "Cấu trúc đầy đủ chỉ dùng cho máy tính để bàn",
+          "Cấu trúc khuyết chạy nhanh hơn gấp 10 lần",
+          "Cấu trúc đầy đủ có nhánh 'nếu không thì' để thực hiện công việc dự phòng khi điều kiện bị Sai; cấu trúc khuyết thì bỏ qua không làm gì"
+        ]
+      },
+      {
+        "id": 6,
+        "question": "Quan sát 4 kịch bản. Kịch bản nào kiểm tra liên tục: nếu chạm con trỏ chuột thì phát âm thanh Meow?",
+        "scripts_grid": [
+          "when green flag clicked\nforever\nif <touching [mouse-pointer v] ?> then\nstart sound [Meow v]\nend\nend",
+          "when green flag clicked\nif <touching [mouse-pointer v] ?> then\nstart sound [Meow v]\nend",
+          "when green flag clicked\nstart sound [Meow v]",
+          "if <touching [mouse-pointer v] ?> then\nstart sound [Meow v]\nend"
+        ],
+        "options": [
+          "Kịch bản 1",
+          "Kịch bản 3",
+          "Kịch bản 4",
+          "Kịch bản 2"
+        ],
+        "block_html": "<div class=\"grid grid-cols-1 sm:grid-cols-2 gap-3 my-1 w-full\"><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 1</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nif &lt;touching [mouse-pointer v] ?&gt; then\nplay sound [Meow v] until done\nend</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 2</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nforever\nif &lt;touching [mouse-pointer v] ?&gt; then\nplay sound [Meow v] until done\nend\nend</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 3</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nforever\nmove (10) steps\nend</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 4</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when this sprite clicked\nhide</pre></div></div></div>"
+      },
+      {
+        "id": 4,
+        "question": "Khối điều kiện hình lục giác trong Scratch có thể trả về những giá trị nào?",
+        "options": [
+          "Một đoạn văn bản bất kỳ",
+          "Chỉ có 2 giá trị logic: Đúng (True) hoặc Sai (False)",
+          "Một bức ảnh phông nền",
+          "Bất kỳ số nguyên nào từ 1 đến 100"
+        ]
+      },
+      {
+        "id": 14,
+        "question": "Khối phép toán logic '<() và ()>' (AND) trả về kết quả Đúng khi nào?",
+        "options": [
+          "Khi cả hai điều kiện đều Sai",
+          "Khi chỉ cần một trong hai điều kiện là Đúng",
+          "Khi máy tính được cắm sạc pin",
+          "Khi cả hai điều kiện thành phần đều đồng thời Đúng"
+        ]
+      },
+      {
+        "id": 20,
+        "question": "Quan sát 4 kịch bản. Kịch bản nào làm nhân vật phát âm thanh Chomp khi chạm vào Quả táo?",
+        "scripts_grid": [
+          "when green flag clicked\nforever\nif <touching [Apple v] ?> then\nstart sound [Chomp v]\nend\nend",
+          "when green flag clicked\nstart sound [Chomp v]",
+          "when green flag clicked\nforever\nmove (10) steps\nend",
+          "if <touching [Apple v] ?> then\nstart sound [Chomp v]\nend"
+        ],
+        "options": [
+          "Kịch bản 4",
+          "Kịch bản 1",
+          "Kịch bản 3",
+          "Kịch bản 2"
+        ],
+        "block_html": "<div class=\"grid grid-cols-1 sm:grid-cols-2 gap-3 my-1 w-full\"><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 1</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nforever\nif &lt;touching [Apple v] ?&gt; then\nplay sound [Chomp v] until done\nend\nend</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 2</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nif &lt;touching [edge v] ?&gt; then\nif on edge, bounce\nend</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 3</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nforever\nsay [Xin chào!] for (1) secs\nend</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 4</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when [space v] key pressed\nplay sound [Meow v] until done</pre></div></div></div>"
+      },
+      {
+        "id": 15,
+        "question": "Khối phép toán logic '<() hoặc ()>' (OR) trả về kết quả Đúng khi nào?",
+        "options": [
+          "Khi cả hai điều kiện bắt buộc phải Đúng cùng lúc",
+          "Không bao giờ Đúng",
+          "Khi cả hai điều kiện đều Sai",
+          "Khi có ít nhất một trong hai điều kiện thành phần là Đúng"
+        ]
+      },
+      {
+        "id": 10,
+        "question": "Khối cảm biến '<đang chạm màu [...] ?>' thường được ứng dụng phổ biến trong thể loại trò chơi nào?",
+        "options": [
+          "Trò chơi gõ bàn phím 10 ngón",
+          "Trò chơi vẽ đồ thị hàm số",
+          "Trò chơi nghe nhạc đoán tên bài hát",
+          "Trò chơi vượt mê cung (chạm tường đen thì bật lại, chạm vạch đỏ thì về đích)"
+        ]
+      },
+      {
+        "id": 3,
+        "question": "Ô chứa điều kiện của khối lệnh 'nếu ... thì' có hình dạng đặc trưng nào?",
+        "options": [
+          "Hình tam giác",
+          "Hình lục giác nhọn ở 2 đầu (chỉ ghép vừa các khối điều kiện logic Boolean)",
+          "Hình chữ nhật dài",
+          "Hình tròn màu trắng"
+        ]
+      },
+      {
+        "id": 12,
+        "question": "Các khối so sánh logic như '() < ()', '() = ()', '() > ()' nằm trong nhóm lệnh nào?",
+        "options": [
+          "Nhóm Chuyển động - màu xanh dương",
+          "Nhóm Các biến số - màu cam đậm",
+          "Nhóm Điều khiển - màu cam",
+          "Nhóm Các phép toán (Operators) - màu xanh lá cây (#59C059)"
+        ]
+      },
+      {
+        "id": 8,
+        "question": "Tại sao khối lệnh kiểm tra va chạm 'nếu <đang chạm... ?> thì' thường phải đặt bên trong vòng lặp 'liên tục'?",
+        "options": [
+          "Để máy tính không bị quá tải",
+          "Để nhân vật chạy nhanh hơn",
+          "Để máy tính kiểm tra liên tục trong suốt trận đấu; nếu không có vòng lặp thì máy chỉ kiểm tra đúng 1 lần duy nhất lúc vừa bấm cờ xanh",
+          "Để đổi màu khối lệnh thành màu vàng"
+        ]
+      },
+      {
+        "id": 2,
+        "question": "Khối lệnh 'nếu <điều kiện> thì' nằm trong nhóm lệnh nào dưới đây?",
+        "options": [
+          "Nhóm Sự kiện (Events) - màu vàng",
+          "Nhóm Điều khiển (Control) - màu cam",
+          "Nhóm Cảm biến (Sensing) - màu xanh lơ",
+          "Nhóm Các phép toán (Operators) - màu xanh lá"
+        ]
+      },
+      {
+        "id": 17,
+        "question": "Khối phép toán logic '<không phải ()>' (NOT) có tác dụng gì?",
+        "options": [
+          "Cộng thêm 1 vào giá trị",
+          "Xóa biến số",
+          "Đảo ngược giá trị logic: biến Đúng thành Sai, biến Sai thành Đúng",
+          "Dừng chương trình"
+        ]
+      },
+      {
+        "id": 11,
+        "question": "Quan sát 4 kịch bản. Kịch bản nào giúp nhân vật đi trong mê cung: nếu chạm tường đen thì lùi lại 5 bước để không đi xuyên tường?",
+        "scripts_grid": [
+          "when green flag clicked\nforever\nmove (2) steps\nif <touching color [#000000] ?> then\nmove (-5) steps\nend\nend",
+          "when green flag clicked\nmove (2) steps",
+          "when green flag clicked\nforever\nmove (2) steps\nend",
+          "if <touching color [#000000] ?> then\nmove (-5) steps\nend"
+        ],
+        "options": [
+          "Kịch bản 4",
+          "Kịch bản 3",
+          "Kịch bản 1",
+          "Kịch bản 2"
+        ],
+        "block_html": "<div class=\"grid grid-cols-1 sm:grid-cols-2 gap-3 my-1 w-full\"><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 1</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nforever\nif &lt;touching color [#000000] ?&gt; then\nmove (20) steps\nend\nend</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 2</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nif &lt;touching color [#000000] ?&gt; then\nhide\nend</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 3</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nforever\nif &lt;touching color [#000000] ?&gt; then\nmove (-5) steps\nend\nend</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 4</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nforever\nnext costume\nend</pre></div></div></div>"
+      },
+      {
+        "id": 16,
+        "question": "Quan sát 4 kịch bản. Kịch bản nào phân loại: nếu Điểm >= 8 thì khen 'Giỏi', nếu không thì ghi 'Cố gắng'?",
+        "scripts_grid": [
+          "when green flag clicked\nif <(Điểm) > (7)> then\nsay [Giỏi] for (2) secs\nend",
+          "when green flag clicked\nsay [Giỏi] for (2) secs",
+          "when green flag clicked\nmove (10) steps",
+          "when green flag clicked\nhide"
+        ],
+        "options": [
+          "Kịch bản 1",
+          "Kịch bản 3",
+          "Kịch bản 4",
+          "Kịch bản 2"
+        ],
+        "block_html": "<div class=\"grid grid-cols-1 sm:grid-cols-2 gap-3 my-1 w-full\"><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 1</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nif &lt;(Điểm) &lt; (8)&gt; then\nsay [Giỏi] for (2) secs\nend</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 2</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nsay [Giỏi] for (2) secs\nsay [Cố gắng] for (2) secs</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 3</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nif &lt;(Điểm) = (0)&gt; then\nstop [all v]\nend</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 4</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nif &lt;&lt;(Điểm) &gt; (8)&gt; or &lt;(Điểm) = (8)&gt;&gt; then\nsay [Giỏi] for (2) secs\nelse\nsay [Cố gắng] for (2) secs\nend</pre></div></div></div>"
+      }
+    ]
+  },
+  "homework": {
+    "practice_homework": [
+      {
+        "level": "Cơ bản tại nhà",
+        "title": "Kiểm tra va chạm chướng ngại vật",
+        "task": "Thêm 2 nhân vật: Nhân vật chính và Vật cản. Lập trình nhân vật chính di chuyển, nếu đang chạm vào Vật cản thì lập tức lùi lại 30 bước và phát âm thanh cảnh báo \"Oops!\".",
+        "hint": "Sử dụng khối \"nếu <đang chạm [Vật cản]?> thì\" đặt bên trong vòng lặp liên tục."
+      },
+      {
+        "level": "Nâng cao tại nhà",
+        "title": "Trò chơi giải câu đố phân nhánh",
+        "task": "Lập trình chú mèo đưa ra câu hỏi \"Thủ đô của Việt Nam là gì?\". Nếu câu trả lời là \"Hà Nội\" thì nói \"Chúc mừng, câu trả lời hoàn toàn chính xác!\", ngược lại thì nói \"Chưa đúng rồi, hãy thử lại nhé!\".",
+        "hint": "Dùng khối \"hỏi [...] và đợi\", khối so sánh \"[câu trả lời] = [Hà Nội]\" trong khối \"nếu... thì... nếu không thì...\"."
+      }
+    ],
+    "quiz_homework": [
+      {
+        "id": 13,
+        "question": "Trong trò chơi mê cung, để nhân vật không đi xuyên qua tường màu đen, ta nên xử lý như thế nào?",
+        "options": [
+          "Nếu đang chạm màu đen thì lùi lại bằng số bước vừa tiến (ví dụ -5 bước)",
+          "Xóa nhân vật khi chạm tường",
+          "Phóng to nhân vật lên 200%",
+          "Đổi phông nền sang trắng"
+        ],
+        "block_code": "if <touching color [#000000] ?> then\nmove (-5) steps\nend"
+      },
+      {
+        "id": 16,
+        "question": "Trong khối \"<đang chạm [cạnh v] ?>\" (touching edge?), \"cạnh\" là vị trí nào?",
+        "options": [
+          "Nhân vật khác",
+          "4 đường biên (mép trên, dưới, trái, phải) của sân khấu",
+          "Con trỏ chuột",
+          "Trung tâm sân khấu"
+        ]
+      },
+      {
+        "id": 9,
+        "question": "Các khối phép so sánh \"() < ()\", \"() = ()\", \"() > ()\" nằm trong nhóm lệnh nào?",
+        "options": [
+          "Nhóm Cảm biến (xanh lơ)",
+          "Nhóm Các phép toán (Operators - màu xanh lá)",
+          "Nhóm Biến số (cam đậm)",
+          "Nhóm Điều khiển (cam)"
+        ]
+      },
+      {
+        "id": 17,
+        "question": "Kịch bản dưới đây sẽ nói thông báo nào nếu biến Điểm đang bằng 3?",
+        "options": [
+          "Nói \"Tuyệt vời!\"",
+          "Nói \"Chào bạn!\"",
+          "Không nói gì vì 3 không lớn hơn 5",
+          "Nói \"Thua cuộc!\""
+        ],
+        "block_code": "if <(Điểm) > (5)> then\nsay [Tuyệt vời!] for (1) secs\nend"
+      },
+      {
+        "id": 8,
+        "question": "Kịch bản dưới đây làm nhân vật nói gì khi chạy?",
+        "options": [
+          "Không nói gì cả",
+          "Chạy cả hai câu nói",
+          "Nói \"Lớn hơn!\" trong 1 giây vì 10 > 5 là Đúng",
+          "Nói \"Nhỏ hơn!\" trong 1 giây"
+        ],
+        "block_code": "when green flag clicked\nif <(10) > (5)> then\nsay [Lớn hơn!] for (1) secs\nelse\nsay [Nhỏ hơn!] for (1) secs\nend"
+      },
+      {
+        "id": 15,
+        "question": "Kịch bản dưới đây kiểm tra điều kiện gì?",
+        "options": [
+          "Kiểm tra xem người chơi nhấn phím Space hay chưa, nếu có thì cho nói \"Nhảy!\"",
+          "Tắt âm thanh khi bấm Space",
+          "Luôn nói \"Nhảy!\" dù không bấm phím gì",
+          "Đưa nhân vật về (0, 0)"
+        ],
+        "block_code": "when green flag clicked\nforever\nif <key [space v] pressed?> then\nsay [Nhảy!] for (0.5) secs\nend\nend"
+      },
+      {
+        "id": 6,
+        "question": "Vì sao khối \"nếu <đang chạm [...]?> thì\" trong trò chơi thường được đặt bên trong vòng lặp \"liên tục\"?",
+        "options": [
+          "Vì khối \"nếu\" không chạy được bên ngoài",
+          "Để nhân vật đi nhanh hơn",
+          "Để máy tính liên tục kiểm tra va chạm trong suốt thời gian chơi",
+          "Để tắt âm thanh nền"
+        ]
+      },
+      {
+        "id": 1,
+        "question": "Khối lệnh 'nếu <điều kiện> thì' thực hiện các lệnh bên trong khi nào?",
+        "options": [
+          "Không bao giờ thực hiện",
+          "Khi điều kiện được thỏa mãn (mang giá trị Đúng)",
+          "Luôn luôn thực hiện",
+          "Khi điều kiện Sai"
+        ]
+      },
+      {
+        "id": 14,
+        "question": "Trong khối cảm biến \"<đang chạm [con trỏ chuột v] ?>\", để kiểm tra va chạm với nhân vật Quả táo (Apple), em làm thế nào?",
+        "options": [
+          "Đổi màu khối sang đỏ",
+          "Không kiểm tra va chạm giữa hai nhân vật được",
+          "Gõ tay vào khung lục giác",
+          "Bấm vào mũi tên thả xuống của khối và chọn tên \"Apple\""
+        ]
+      },
+      {
+        "id": 11,
+        "question": "Phép toán logic \"<() hoặc ()>\" (OR) trả về Đúng khi nào?",
+        "options": [
+          "Khi có ít nhất một trong hai điều kiện là Đúng",
+          "Khi cả hai vế đều Sai",
+          "Không bao giờ trả về Đúng",
+          "Chỉ khi vế 1 Đúng và vế 2 Sai"
+        ]
+      },
+      {
+        "id": 5,
+        "question": "Khối điều kiện logic hình lục giác chỉ có thể trả về các giá trị nào?",
+        "options": [
+          "Số bất kỳ",
+          "Tên trang phục",
+          "Đúng (True) hoặc Sai (False)",
+          "Chuỗi văn bản"
+        ]
+      },
+      {
+        "id": 20,
+        "question": "Kịch bản dưới đây có ý nghĩa gì trong trò chơi?",
+        "options": [
+          "Chờ 10 giây rồi tự thoát Scratch",
+          "Phóng to quả bom",
+          "Nếu chạm Quả bom thì tăng 100 điểm",
+          "Nếu chạm Quả bom thì thông báo \"Thua!\" và dừng toàn bộ trò chơi"
+        ],
+        "block_code": "when green flag clicked\nforever\nif <touching [Bomb v] ?> then\nsay [Thua!] for (1) secs\nstop [all v]\nend\nend"
+      },
+      {
+        "id": 3,
+        "question": "Khối cảm biến '<đang chạm [màu đỏ]?>' thuộc nhóm lệnh nào?",
+        "options": [
+          "Điều khiển (Control)",
+          "Sự kiện (Events)",
+          "Các phép toán (Operators)",
+          "Cảm biến (Sensing - màu xanh ngọc)"
+        ]
+      },
+      {
+        "id": 12,
+        "question": "Phép toán \"<không phải ()>\" (NOT) cho kết quả thế nào nếu bên trong là một biểu thức đang có giá trị Sai?",
+        "options": [
+          "Trả về Sai",
+          "Trả về số 0",
+          "Trả về Đúng (đảo ngược giá trị logic)",
+          "Trả về rỗng"
+        ]
+      },
+      {
+        "id": 18,
+        "question": "Để kiểm tra đồng thời người chơi có Điểm > 10 VÀ Thời gian > 0, em ghép khối nào vào ô lục giác?",
+        "options": [
+          "< (Điểm > 10) và (Thời gian > 0) >",
+          "< không phải (Điểm > 10) >",
+          "(Điểm) + (Thời gian)",
+          "< (Điểm > 10) hoặc (Thời gian > 0) >"
+        ]
+      },
+      {
+        "id": 19,
+        "question": "Khối cảm biến \"<đang chạm màu [...] ?>\" nhận chọn màu bằng cách nào là chính xác nhất?",
+        "options": [
+          "Dùng biểu tượng Ống hút màu (Eyedropper) chấm trực tiếp lên màu trên sân khấu",
+          "Không đổi được màu mặc định",
+          "Tự đoán mã số màu",
+          "Nhập tên màu bằng chữ"
+        ]
+      },
+      {
+        "id": 10,
+        "question": "Phép toán logic \"<() và ()>\" (AND) chỉ trả về giá trị Đúng khi nào?",
+        "options": [
+          "Khi vế đầu Sai, vế sau Đúng",
+          "Khi cả hai vế đều Sai",
+          "Khi cả hai vế điều kiện đều đồng thời Đúng",
+          "Chỉ cần một trong hai vế Đúng"
+        ]
+      },
+      {
+        "id": 2,
+        "question": "Khối lệnh 'nếu <điều kiện> thì ... nếu không thì ...' có đặc điểm gì?",
+        "options": [
+          "Chỉ làm nhánh 2",
+          "Nếu điều kiện Đúng thì làm nhánh 1, nếu điều kiện Sai thì làm nhánh 2",
+          "Luôn thực hiện cả 2 nhánh",
+          "Không làm nhánh nào cả"
+        ]
+      },
+      {
+        "id": 7,
+        "question": "Điều gì xảy ra khi điều kiện trong khối \"nếu <điều kiện> thì\" (dạng khuyết) nhận giá trị Sai?",
+        "options": [
+          "Chương trình dừng toàn bộ ngay lập tức",
+          "Chương trình báo lỗi",
+          "Máy tính bỏ qua các lệnh bên trong khối \"nếu\" và chạy tiếp các lệnh bên dưới khối đó",
+          "Máy tính vẫn chạy các lệnh bên trong khối \"nếu\""
+        ]
+      },
+      {
+        "id": 4,
+        "question": "Ô trống nằm giữa từ \"nếu\" và \"thì\" trong khối điều khiển rẽ nhánh có hình dạng gì?",
+        "options": [
+          "Hình chữ nhật",
+          "Hình tròn elip",
+          "Hình lục giác nhọn hai đầu",
+          "Hình tam giác"
+        ]
+      }
+    ]
+  }
+}

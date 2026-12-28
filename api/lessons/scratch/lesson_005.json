@@ -1,0 +1,539 @@
+{
+  "id": 5,
+  "grade": "",
+  "source": "Tin học 4 - KNTT (Chủ đề F - Bài 13)",
+  "category": "Chương 2: Vòng lặp & Điều khiển",
+  "title": "Thay đổi trang phục - Tạo hoạt ảnh bước đi",
+  "subtitle": "Sử dụng tab Trang phục (Costumes), khối lệnh Trang phục kế tiếp và lệnh Đợi",
+  "objectives": {
+    "knowledge": [
+      "Hiểu nguyên lý hoạt hình: Hoán đổi nhanh các hình ảnh (trang phục) liên tiếp tạo cảm giác nhân vật cử động.",
+      "Biết vị trí và chức năng của tab Trang phục (Costumes) của nhân vật.",
+      "Nắm được vai trò thiết yếu của khối lệnh \"đợi () giây\" trong việc điều chỉnh tốc độ hoạt ảnh."
+    ],
+    "skills": [
+      "Xem và chỉnh sửa các trang phục có sẵn của nhân vật Scratch.",
+      "Ghép lệnh \"trang phục kế tiếp\" kết hợp với \"đợi 0.1 đến 0.2 giây\" để tạo dáng bước đi tự nhiên.",
+      "Sửa lỗi hoạt ảnh chạy quá nhanh hoặc chuyển động giật cục."
+    ],
+    "attitude": [
+      "Rèn luyện tính kiên nhẫn, tỉ mỉ khi căn chỉnh từng khung hình chuyển động.",
+      "Phát huy khả năng hội họa và óc quan sát thực tế chuyển động của sinh vật.",
+      "Say mê sáng tạo các đoạn phim hoạt hình ngắn do chính mình biên kịch."
+    ]
+  },
+  "theory_sections": [
+    {
+      "title": "1. Tab Trang phục (Costumes) và nguyên lý hoạt ảnh",
+      "content": "Mỗi nhân vật trong Scratch có thể sở hữu nhiều trang phục khác nhau biểu thị các tư thế cử động.\nVí dụ chú mèo Scratch có 2 trang phục:\n- costume1: Chú mèo dang chân bước sải.\n- costume2: Chú mèo co chân bước ngắn.\nKhi chuyển đổi luân phiên giữa 2 trang phục này, mắt người sẽ nhìn thấy chú mèo như đang thực sự bước đi trên màn hình.",
+      "code_sample": "when green flag clicked\nnext costume"
+    },
+    {
+      "title": "2. Tầm quan trọng của khối lệnh Đợi (Wait)",
+      "content": "Máy tính xử lý lệnh với tốc độ cực nhanh (hàng nghìn lệnh mỗi giây). Nếu không có lệnh đợi, trang phục sẽ đổi quá nhanh khiến mắt người không kịp nhận ra.\n- Khối lệnh \"đợi (0.2) giây\" trong nhóm Điều khiển giúp tạm dừng một khoảng thời gian ngắn trước khi đổi sang trang phục tiếp theo, làm cho chuyển động mượt mà và nhịp nhàng.",
+      "code_sample": "when green flag clicked\nmove (20) steps\nnext costume\nwait (0.2) secs"
+    }
+  ],
+  "practice": {
+    "code_samples": [
+      {
+        "title": "Mã nguồn minh họa 1: Bước đi một nhịp chân",
+        "description": "Chú mèo tiến 20 bước, đổi sang trang phục kế tiếp và dừng 0.2 giây.",
+        "code": "when green flag clicked\nmove (20) steps\nnext costume\nwait (0.2) secs",
+        "output": "Chú mèo tiến lên 20 bước và co chân đổi tư thế rất tự nhiên."
+      },
+      {
+        "title": "Mã nguồn minh họa 2: Chuyển đổi chính xác từng trang phục",
+        "description": "Chọn đích danh costume1 rồi đợi 0.5 giây sang costume2.",
+        "code": "when green flag clicked\nswitch costume to [costume1 v]\nwait (0.5) secs\nswitch costume to [costume2 v]",
+        "output": "Chú mèo đổi tư thế sải chân, sau nửa giây đổi sang tư thế co chân."
+      }
+    ],
+    "exercises": [
+      {
+        "level": "Mức 1 (Dễ)",
+        "title": "Thử nghiệm khối lệnh Trang phục kế tiếp",
+        "task": "Lập trình kịch bản: Khi bấm cờ xanh -> trang phục kế tiếp. Bấm cờ xanh nhiều lần liên tiếp để xem chân chú mèo cử động.",
+        "hint": "Khối \"trang phục kế tiếp\" nằm trong nhóm lệnh Hiển thị (màu tím)."
+      },
+      {
+        "level": "Mức 2 (Trung bình)",
+        "title": "Tạo hoạt cảnh bước 3 nhịp",
+        "task": "Ghép chuỗi lệnh: (di chuyển 15 bước -> trang phục kế tiếp -> đợi 0.2 giây) lặp lại 3 lần liên tiếp nhau.",
+        "hint": "Sao chép cụm 3 khối lệnh trên hoặc ghép nối tiếp nhau thẳng đứng."
+      },
+      {
+        "level": "Mức 3 (Vận dụng)",
+        "title": "Hoạt cảnh chú chim vỗ cánh bay",
+        "task": "Thêm nhân vật Chú chim (Parrot). Lập trình cho chú chim vừa lướt ngang qua bầu trời vừa liên tục đổi trang phục để đập cánh nhịp nhàng.",
+        "hint": "Chú chim có 2 trang phục cánh gập và cánh xòe, xen kẽ lệnh đợi 0.15 giây."
+      }
+    ]
+  },
+  "exam": {
+    "title": "Kiểm tra kết thúc Thay đổi trang phục - Tạo hoạt ảnh bước đi",
+    "duration_minutes": 15,
+    "pass_score": 7.5,
+    "checkpoint_points": 10,
+    "questions": [
+      {
+        "id": 18,
+        "question": "Tại sao khi tạo hoạt ảnh bước đi trong Scratch, giữa các lần đổi trang phục luôn cần khối 'đợi (...) giây'?",
+        "options": [
+          "Để nhân vật có thời gian thở",
+          "Để lưu tệp lên đám mây",
+          "Vì máy tính xử lý quá nhanh trong tích tắc, nếu không có khối đợi thì mắt người không kịp phân biệt cử động",
+          "Để máy tính nghỉ ngơi không bị nóng máy"
+        ]
+      },
+      {
+        "id": 10,
+        "question": "Khối lệnh nào dưới đây làm nhân vật tạm thời biến mất khỏi sân khấu nhưng kịch bản vẫn tiếp tục chạy ngầm?",
+        "options": [
+          "Khối lệnh 'xóa tất cả'",
+          "Khối lệnh 'ẩn' (hide)",
+          "Khối lệnh 'dừng lại tất cả'",
+          "Khối lệnh 'hiện' (show)"
+        ]
+      },
+      {
+        "id": 9,
+        "question": "Khối lệnh 'thay đổi kích thước một lượng (-20)' làm nhân vật như thế nào?",
+        "block_code": "when green flag clicked\nchange size by (-20)",
+        "options": [
+          "Đặt kích thước thành 0%",
+          "Làm nhân vật tàng hình",
+          "Phóng to thêm 20%",
+          "Thu nhỏ kích thước bớt 20% so với hiện tại"
+        ]
+      },
+      {
+        "id": 19,
+        "question": "Mỗi nhân vật trong dự án Scratch có thể có tối đa bao nhiêu bộ trang phục?",
+        "options": [
+          "Chỉ tối đa 2 bộ trang phục",
+          "Không giới hạn số lượng trang phục tùy theo sự sáng tạo của người lập trình",
+          "Tối đa 5 bộ trang phục",
+          "Tối đa 10 bộ trang phục"
+        ]
+      },
+      {
+        "id": 2,
+        "question": "Chú mèo Scratch Cat mặc định ban đầu có bao nhiêu bộ trang phục?",
+        "options": [
+          "1 trang phục duy nhất",
+          "2 trang phục (costume1 và costume2 tạo dáng chân co và chân duỗi bước đi)",
+          "100 trang phục",
+          "10 trang phục"
+        ]
+      },
+      {
+        "id": 4,
+        "question": "Khối lệnh nào dưới đây dùng để chuyển thẳng đến một trang phục cụ thể mang tên 'costume2'?",
+        "block_code": "when green flag clicked\nswitch costume to [costume2 v]",
+        "options": [
+          "đặt kích thước thành 100%",
+          "trang phục kế tiếp",
+          "đổi trang phục thành [costume2]",
+          "đổi phông nền thành [costume2]"
+        ]
+      },
+      {
+        "id": 8,
+        "question": "Khối lệnh 'thay đổi kích thước một lượng (20)' có tác dụng gì?",
+        "block_code": "when green flag clicked\nchange size by (20)",
+        "options": [
+          "Xoay nhân vật 20 độ",
+          "Đặt kích thước cố định bằng 20%",
+          "Thu nhỏ bớt 20%",
+          "Tăng kích thước nhân vật thêm 20% so với kích thước hiện tại"
+        ]
+      },
+      {
+        "id": 11,
+        "question": "Khối lệnh nào dưới đây làm nhân vật xuất hiện trở lại trên sân khấu sau khi bị ẩn?",
+        "options": [
+          "Khối lệnh 'bật lại nếu chạm cạnh'",
+          "Khối lệnh 'ẩn' (hide)",
+          "Khối lệnh 'hiện' (show)",
+          "Khối lệnh 'trang phục kế tiếp'"
+        ]
+      },
+      {
+        "id": 7,
+        "question": "Khối lệnh dưới đây đưa kích thước nhân vật về trạng thái nào?",
+        "block_code": "when green flag clicked\nset size to (100) %",
+        "options": [
+          "Thu nhỏ biến mất nhân vật",
+          "Phóng to gấp đôi nhân vật",
+          "Đưa kích thước về đúng 100% kích cỡ ban đầu gốc của nhân vật",
+          "Đặt nhân vật rộng 100 mét"
+        ]
+      },
+      {
+        "id": 5,
+        "question": "Quan sát 4 kịch bản dưới đây. Kịch bản nào làm nhân vật phóng to lên 200%, đợi 1 giây, thu nhỏ về 150%, đợi 1 giây rồi đổi về kích thước ban đầu (100%)?",
+        "scripts_grid": [
+          "when clicked\nset size to (200) %\nwait (1) secs\nset size to (150) %\nwait (1) secs\nchange size by (100)",
+          "when clicked\nchange size by (100)\nwait (1) secs\nset size to (150) %\nwait (1) secs\nset size to (200) %",
+          "when clicked\nset size to (100) %\nwait (1) secs\nset size to (150) %\nwait (1) secs\nset size to (200) %",
+          "when clicked\nset size to (200) %\nwait (1) secs\nset size to (150) %\nwait (1) secs\nset size to (100) %"
+        ],
+        "options": [
+          "Kịch bản 4",
+          "Kịch bản 3",
+          "Kịch bản 1",
+          "Kịch bản 2"
+        ],
+        "block_html": "<div class=\"grid grid-cols-1 sm:grid-cols-2 gap-3 my-1 w-full\"><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 1</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nset size to (100) %\nwait (1) secs\nset size to (200) %</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 2</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nchange size by (200)\nset size to (150) %</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 3</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nset size to (200) %\nset size to (150) %\nset size to (100) %</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 4</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nset size to (200) %\nwait (1) secs\nset size to (150) %\nwait (1) secs\nset size to (100) %</pre></div></div></div>"
+      },
+      {
+        "id": 15,
+        "question": "Quan sát 4 kịch bản. Kịch bản nào làm nhân vật phóng to lên 130% rồi thu nhỏ về 100% liên tục tạo hiệu ứng nhịp đập?",
+        "scripts_grid": [
+          "when green flag clicked\nset size to (130) %\nwait (0.3) secs\nset size to (100) %",
+          "when green flag clicked\nset size to (100) %",
+          "when green flag clicked\nchange size by (10)",
+          "set size to (130) %"
+        ],
+        "options": [
+          "Kịch bản 3",
+          "Kịch bản 1",
+          "Kịch bản 2",
+          "Kịch bản 4"
+        ],
+        "block_html": "<div class=\"grid grid-cols-1 sm:grid-cols-2 gap-3 my-1 w-full\"><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 1</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nset size to (130) %\nset size to (100) %</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 2</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nforever\nhide\nshow\nend</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 3</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nforever\nset size to (130) %\nwait (0.3) secs\nset size to (100) %\nwait (0.3) secs\nend</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 4</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nrepeat (2)\nnext costume\nend</pre></div></div></div>"
+      },
+      {
+        "id": 20,
+        "question": "Quan sát 4 kịch bản. Kịch bản nào làm nhân vật vừa đổi trang phục vừa phát tiếng kêu Meow?",
+        "scripts_grid": [
+          "when green flag clicked\nnext costume\nstart sound [Meow v]",
+          "when green flag clicked\nnext costume",
+          "when green flag clicked\nstart sound [Meow v]",
+          "next costume"
+        ],
+        "options": [
+          "Kịch bản 3",
+          "Kịch bản 2",
+          "Kịch bản 1",
+          "Kịch bản 4"
+        ],
+        "block_html": "<div class=\"grid grid-cols-1 sm:grid-cols-2 gap-3 my-1 w-full\"><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 1</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nnext costume\nstart sound [Meow v]</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 2</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nhide\nstop all sounds</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 3</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nswitch backdrop to [Blue Sky v]</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 4</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nset size to (100) %\nwait (1) secs</pre></div></div></div>"
+      },
+      {
+        "id": 3,
+        "question": "Khối lệnh dưới đây có tác dụng gì khi được kích hoạt?",
+        "block_code": "when green flag clicked\nnext costume",
+        "options": [
+          "Xóa bộ trang phục hiện tại",
+          "Chuyển sang trang phục kế tiếp theo thứ tự trong danh sách trang phục của nhân vật",
+          "Tự vẽ thêm trang phục mới",
+          "Đổi màu sắc của sân khấu"
+        ]
+      },
+      {
+        "id": 17,
+        "question": "Nhân vật đang có kích thước 100%, sau khi chạy khối lệnh 'thay đổi kích thước một lượng (50)', kích thước mới của nhân vật là bao nhiêu?",
+        "options": [
+          "50%",
+          "100%",
+          "200%",
+          "150% (100 + 50 = 150)"
+        ]
+      },
+      {
+        "id": 13,
+        "question": "Tab nào trên thanh công cụ dùng để vẽ thêm hoặc chỉnh sửa các bộ trang phục của nhân vật?",
+        "options": [
+          "Tab Bảng chọn Tập tin",
+          "Tab Trang phục (Costumes)",
+          "Tab Code (Mã lệnh)",
+          "Tab Âm thanh (Sounds)"
+        ]
+      },
+      {
+        "id": 12,
+        "question": "Kịch bản dưới đây làm chú mèo thực hiện hành động gì?",
+        "block_code": "when green flag clicked\nhide\nwait (1) secs\nshow",
+        "options": [
+          "Chú mèo đổi sang màu đỏ",
+          "Chú mèo kêu Meow trong 1 giây",
+          "Chú mèo biến mất tàng hình trong 1 giây, sau đó xuất hiện trở lại",
+          "Chú mèo biến mất vĩnh viễn không bao giờ hiện lại"
+        ]
+      },
+      {
+        "id": 16,
+        "question": "Khối lệnh nào dưới đây dùng để xóa bỏ toàn bộ các hiệu ứng màu sắc đồ họa đã áp dụng lên nhân vật?",
+        "options": [
+          "Khối 'dừng lại tất cả'",
+          "Khối 'xóa tất cả' (erase all)",
+          "Khối 'xóa các hiệu ứng đồ họa' (clear graphic effects)",
+          "Khối 'ẩn' (hide)"
+        ]
+      },
+      {
+        "id": 6,
+        "question": "Quan sát 4 kịch bản. Kịch bản nào kết hợp di chuyển và đổi trang phục để tạo hoạt ảnh bước đi nhịp nhàng?",
+        "scripts_grid": [
+          "when green flag clicked\nmove (20) steps\nnext costume\nwait (0.2) secs\nmove (20) steps\nnext costume",
+          "when green flag clicked\nmove (20) steps\nmove (20) steps",
+          "when green flag clicked\nnext costume\nnext costume",
+          "when green flag clicked\nhide\nshow"
+        ],
+        "options": [
+          "Kịch bản 4",
+          "Kịch bản 1",
+          "Kịch bản 3",
+          "Kịch bản 2"
+        ],
+        "block_html": "<div class=\"grid grid-cols-1 sm:grid-cols-2 gap-3 my-1 w-full\"><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 1</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nhide\nwait (1) secs</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 2</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nrepeat (10)\nmove (20) steps\nnext costume\nwait (0.2) secs\nend</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 3</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nset size to (50) %\nsay [Đứng yên] for (2) secs</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 4</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nmove (100) steps</pre></div></div></div>"
+      },
+      {
+        "id": 1,
+        "question": "Trang phục (Costume) của nhân vật trong Scratch là gì?",
+        "options": [
+          "Các hình vẽ khác nhau của cùng một nhân vật biểu diễn các tư thế chuyển động khác nhau",
+          "Màu sắc của sân khấu",
+          "Quần áo ngoài đời thật của học sinh",
+          "Phông nền của bài thuyết trình"
+        ]
+      },
+      {
+        "id": 14,
+        "question": "Khi nhân vật chạy khối lệnh 'đặt kích thước thành (50) %', kích thước của nhân vật sẽ như thế nào?",
+        "block_code": "when green flag clicked\nset size to (50) %",
+        "options": [
+          "Biến mất khỏi màn hình",
+          "Thu nhỏ lại còn một nửa so với kích thước gốc ban đầu",
+          "Phóng to gấp đôi",
+          "Không thay đổi gì"
+        ]
+      }
+    ]
+  },
+  "homework": {
+    "practice_homework": [
+      {
+        "level": "Cơ bản tại nhà",
+        "title": "Hoạt ảnh chú mèo chạy liên tục",
+        "task": "Sử dụng vòng lặp \"lặp lại 10 lần\": mỗi lần chú mèo di chuyển 15 bước, đổi sang trang phục kế tiếp (next costume) và đợi 0.15 giây để tạo hoạt ảnh bước đi nhịp nhàng.",
+        "hint": "Đặt khối \"trang phục tiếp theo\" và \"đợi 0.15 giây\" bên trong khối \"lặp lại 10 lần\"."
+      },
+      {
+        "level": "Nâng cao tại nhà",
+        "title": "Bật lại và không bị lộn ngược đầu",
+        "task": "Lập trình cho chú mèo chạy qua chạy lại giữa hai mép sân khấu. Khi chạm cạnh sân khấu thì tự động bật lại, và thiết lập kiểu xoay để chú mèo luôn đứng thẳng (không bị đảo ngược đầu khi quay lại).",
+        "hint": "Dùng khối \"bật lại nếu chạm rìa\" và khối \"đặt kiểu xoay [trái-phải]\" trong nhóm Chuyển động."
+      }
+    ],
+    "quiz_homework": [
+      {
+        "id": 8,
+        "question": "Nhân vật đang có kích thước 100%. Sau khi chạy khối lệnh \"thay đổi kích thước một lượng (-30)\", kích thước mới là bao nhiêu?",
+        "options": [
+          "130%",
+          "30%",
+          "70%",
+          "100%"
+        ]
+      },
+      {
+        "id": 1,
+        "question": "Mục đích của việc sử dụng nhiều 'Trang phục' (Costumes) cho một nhân vật là gì?",
+        "options": [
+          "Tạo hoạt ảnh chuyển động như bước đi, vẫy cánh hoặc đổi nét mặt",
+          "Để lưu trữ biến số",
+          "Để đổi tên nhân vật",
+          "Để tăng kích thước nhân vật"
+        ]
+      },
+      {
+        "id": 17,
+        "question": "Kịch bản dưới đây làm kích thước nhân vật sau khi chạy xong là bao nhiêu (biết ban đầu là 100%)?",
+        "options": [
+          "100%",
+          "120%",
+          "80%",
+          "140%"
+        ],
+        "block_code": "when green flag clicked\nset size to (100) %\nrepeat (2)\nchange size by (20)\nend"
+      },
+      {
+        "id": 4,
+        "question": "Kiểu xoay 'trái - phải' (left - right) có tác dụng gì đối với nhân vật chú mèo?",
+        "options": [
+          "Khóa cố định không cho xoay",
+          "Làm chú mèo quay tròn 360 độ",
+          "Giúp chú mèo chỉ quay mặt sang trái hoặc sang phải, không bị lộn ngược đầu",
+          "Tăng tốc độ chuyển động"
+        ]
+      },
+      {
+        "id": 18,
+        "question": "Kiểu xoay nào dưới đây khiến nhân vật quay tự do đủ mọi góc 360 độ (kể cả lộn đầu khi quay sang trái)?",
+        "options": [
+          "trái - phải (left-right)",
+          "xoay vòng tròn (all around)",
+          "không xoay (don't rotate)",
+          "ẩn và hiện"
+        ]
+      },
+      {
+        "id": 11,
+        "question": "Kịch bản dưới đây tạo ra hiệu ứng gì trên sân khấu?",
+        "options": [
+          "Chú mèo biến mất trong 1 giây rồi xuất hiện trở lại",
+          "Chú mèo đổi phông nền",
+          "Chú mèo xoay vòng tròn",
+          "Chú mèo bước 10 bước"
+        ],
+        "block_code": "when green flag clicked\nhide\nwait (1) secs\nshow"
+      },
+      {
+        "id": 9,
+        "question": "Khối lệnh \"ẩn\" (hide) nằm trong nhóm lệnh nào?",
+        "options": [
+          "Sự kiện (Events)",
+          "Âm thanh (Sound)",
+          "Hiển thị (Looks) - màu tím",
+          "Chuyển động (Motion)"
+        ]
+      },
+      {
+        "id": 5,
+        "question": "Nhân vật chú mèo mặc định Scratch Cat có sẵn mấy bộ trang phục?",
+        "options": [
+          "10 trang phục",
+          "Chỉ 1 trang phục",
+          "5 trang phục",
+          "2 trang phục (costume1 và costume2)"
+        ]
+      },
+      {
+        "id": 19,
+        "question": "Nếu muốn nhân vật hoàn toàn KHÔNG xoay nghiêng hay lật hình khi đổi hướng di chuyển, em chọn kiểu xoay nào?",
+        "options": [
+          "không xoay (don't rotate)",
+          "xoay vòng tròn (all around)",
+          "lên - xuống",
+          "trái - phải"
+        ]
+      },
+      {
+        "id": 10,
+        "question": "Điều gì xảy ra với kịch bản bên trong nhân vật sau khi chạy lệnh \"ẩn\" (hide)?",
+        "options": [
+          "Nhân vật tạm ẩn hình ảnh trên sân khấu nhưng kịch bản vẫn chạy ngầm bình thường",
+          "Máy tính tắt nguồn",
+          "Mọi lệnh của nhân vật cũng bị xóa sạch",
+          "Không thể hiện lại được bằng lệnh \"hiện\""
+        ]
+      },
+      {
+        "id": 16,
+        "question": "Để thay đổi kích thước nhân vật về đúng cỡ tiêu chuẩn ban đầu, em dùng khối nào?",
+        "options": [
+          "đặt kích thước thành (100) %",
+          "đặt kích thước thành (50) %",
+          "thay đổi kích thước một lượng (100)",
+          "ẩn"
+        ]
+      },
+      {
+        "id": 12,
+        "question": "Tab nào trong phần mềm Scratch cho phép em vẽ thêm hoặc chỉnh màu cho bộ trang phục nhân vật?",
+        "options": [
+          "Tab Âm thanh",
+          "Tab Trang phục (Costumes)",
+          "Nút Phóng to",
+          "Tab Code"
+        ]
+      },
+      {
+        "id": 14,
+        "question": "Khối lệnh \"xóa các hiệu ứng đồ họa\" (clear graphic effects) có chức năng gì?",
+        "options": [
+          "Tắt âm thanh",
+          "Xóa sạch nhân vật khỏi sân khấu",
+          "Xóa hết các khối lệnh",
+          "Loại bỏ hiệu ứng màu sắc/mờ/xoáy đã áp dụng, trả nhân vật về hình dạng gốc"
+        ]
+      },
+      {
+        "id": 20,
+        "question": "Kịch bản dưới đây phối hợp các lệnh nào để tạo hoạt ảnh bước đi tự nhiên?",
+        "options": [
+          "Ẩn nhân vật rồi dừng chương trình",
+          "Chỉ phát âm thanh Meow",
+          "Chỉ đứng yên thay đổi kích thước",
+          "Đổi trang phục, bước 15 bước và tạm đợi 0.2 giây trong vòng lặp"
+        ],
+        "block_code": "when green flag clicked\nrepeat (5)\nmove (15) steps\nnext costume\nwait (0.2) secs\nend"
+      },
+      {
+        "id": 6,
+        "question": "Kịch bản dưới đây dùng để làm gì?",
+        "options": [
+          "Chuyển trực tiếp sang trang phục tên là costume2",
+          "Xóa hết trang phục",
+          "Phóng to nhân vật lên 200%",
+          "Phát âm thanh Meow"
+        ],
+        "block_code": "when green flag clicked\nswitch costume to [costume2 v]"
+      },
+      {
+        "id": 15,
+        "question": "Khi nhân vật đang mặc trang phục cuối cùng trong danh sách, nếu gọi tiếp khối \"trang phục kế tiếp\" (next costume) thì chuyện gì xảy ra?",
+        "options": [
+          "Không đổi gì cả",
+          "Chương trình bị treo",
+          "Tự động quay vòng trở về trang phục đầu tiên trong danh sách",
+          "Nhân vật bị xóa"
+        ]
+      },
+      {
+        "id": 7,
+        "question": "Khối lệnh \"đặt kích thước thành (200) %\" làm nhân vật thay đổi như thế nào?",
+        "options": [
+          "Thu nhỏ còn một nửa",
+          "Biến mất khỏi màn hình",
+          "Phóng to gấp đôi (200%) so với kích thước gốc 100%",
+          "Giữ nguyên kích thước"
+        ],
+        "block_code": "set size to (200) %"
+      },
+      {
+        "id": 13,
+        "question": "Tại sao khi làm hoạt ảnh chú mèo bước đi bằng \"trang phục kế tiếp\", ta nên thêm \"đợi (0.2) giây\"?",
+        "options": [
+          "Để giảm kích thước nhân vật",
+          "Vì nếu không có lệnh đợi, máy tính đổi trang phục quá nhanh khiến mắt người không kịp thấy cử động",
+          "Vì nếu không đợi, Scratch sẽ báo lỗi",
+          "Để đổi phông nền"
+        ]
+      },
+      {
+        "id": 3,
+        "question": "Nếu muốn nhân vật khi chạm mép sân khấu thì quay đầu đi ngược lại mà không bị chui ra ngoài, em dùng khối lệnh nào?",
+        "options": [
+          "bật lại nếu chạm rìa (if on edge, bounce)",
+          "ẩn đi",
+          "dừng lại tất cả",
+          "di chuyển 10 bước"
+        ]
+      },
+      {
+        "id": 2,
+        "question": "Khối lệnh nào giúp nhân vật tự động chuyển qua trang phục kế tiếp trong danh sách?",
+        "options": [
+          "chuyển phông nền",
+          "đổi trang phục thành [costume1]",
+          "đặt kích thước",
+          "trang phục tiếp theo (next costume)"
+        ]
+      }
+    ]
+  }
+}

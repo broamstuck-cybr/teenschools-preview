@@ -1,0 +1,359 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 53,
+    "number": 4,
+    "number_label": "Đề số 04",
+    "lesson_type": "mock_exam",
+    "chapter_index": 0,
+    "category": "ÔN TẬP HỌC KỲ 1",
+    "title": "Đề ôn tập Cuối kỳ 1 - Vật lý 10 - Đề số 04",
+    "subtitle": "28 câu chuẩn Bộ GD&ĐT (40% Biết • 30% Hiểu • 30% Vận dụng) — 50 phút",
+    "theory_sections": [],
+    "method_types": [],
+    "sample_exercises": [],
+    "practice_exercises": [],
+    "homework": {
+      "essay_exercises": [],
+      "exam": null
+    },
+    "exam": {
+      "title": "Đề ôn tập Cuối kỳ 1 - Vật lý 10 - Đề số 04",
+      "time_limit_minutes": 50,
+      "mcq_points_per_question": 0.25,
+      "short_points_per_question": 0.25,
+      "mcq_questions": [
+        {
+          "level": "Nhận biết",
+          "question": "Lĩnh vực nghiên cứu nào sau đây là đối tượng nghiên cứu chủ yếu của Vật lí?",
+          "options": [
+            "Nghiên cứu sự hình thành và phát triển của các hình thái xã hội.",
+            "Nghiên cứu sự biến đổi của các chất khi phản ứng hóa học với nhau.",
+            "Nghiên cứu sự sinh trưởng và phát triển của vi sinh vật.",
+            "Nghiên cứu các dạng vận động của vật chất (chất, trường) và năng lượng."
+          ],
+          "id": 1
+        },
+        {
+          "id": 102,
+          "question": "Đo một chiều dài bằng thước có độ chia nhỏ nhất $1\\text{ mm}$. Cách ghi kết quả nào phù hợp với thước này?",
+          "options": [
+            "$15\\text{ cm}$.",
+            "$15{,}2\\text{ cm}$.",
+            "$0{,}15\\text{ m}$.",
+            "$15{,}2374\\text{ cm}$."
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 3,
+          "level": "Nhận biết",
+          "question": "Khi đo thời gian bằng đồng hồ bấm giây cầm tay, sai số ngẫu nhiên sinh ra chủ yếu do yếu tố nào?",
+          "options": [
+            "Nhiệt độ phòng thí nghiệm quá nóng.",
+            "Thời gian phản xạ của ngón tay người bấm nút khi mắt nhìn thấy sự kiện.",
+            "Đồng hồ chạy bằng pin bị yếu.",
+            "Dây đeo đồng hồ quá dài."
+          ]
+        },
+        {
+          "level": "Hiểu",
+          "question": "Dùng một thước đo có độ chia nhỏ nhất là $1\\text{ mm}$ như hình minh họa để đo chiều dài một thanh kim loại, đọc được giá trị trung bình $\\bar{l} = 11,8\\text{ mm}$. Nếu lấy sai số dụng cụ bằng một nửa độ chia nhỏ nhất thì cách ghi kết quả đo đúng là",
+          "image": "assets/vatly10/ck1/ck1_svg_thuoc_sai_so.svg?v=1798279507",
+          "options": [
+            "$l = 11,8 \\pm 0,2\\text{ mm}$.",
+            "$l = 12 \\pm 0,5\\text{ mm}$.",
+            "$l = 11,8 \\pm 0,5\\text{ mm}$.",
+            "$l = 11,8 \\pm 1\\text{ mm}$."
+          ],
+          "id": 4
+        },
+        {
+          "id": 105,
+          "question": "Muốn so sánh độ chính xác của phép đo chiều dài cái bàn với phép đo đường kính viên bi, ta nên so sánh",
+          "options": [
+            "số lần đo.",
+            "giá trị trung bình.",
+            "sai số tỉ đối.",
+            "sai số tuyệt đối."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 6,
+          "level": "Nhận biết",
+          "question": "Một máy bay bay theo đường thẳng từ sân bay Tân Sơn Nhất đến sân bay Đà Nẵng ($600\\text{ km}$). Sau đó bay tiếp ra sân bay Nội Bài ($620\\text{ km}$). Tổng quãng đường bay của máy bay là",
+          "options": [
+            "$1220\\text{ km}$.",
+            "$620\\text{ km}$.",
+            "$600\\text{ km}$.",
+            "$20\\text{ km}$."
+          ]
+        },
+        {
+          "id": 7,
+          "level": "Nhận biết",
+          "question": "Vận tốc trung bình của một vật chuyển động là đại lượng vectơ được xác định bởi:",
+          "options": [
+            "Độ dài quãng đường vật đi được trong một đơn vị thời gian.",
+            "Thương số giữa độ dịch chuyển và khoảng thời gian thực hiện độ dịch chuyển đó: $\\vec{v} = \\frac{\\Delta \\vec{d}}{\\Delta t}$.",
+            "Thương số giữa quãng đường đi được và thời gian: $v = s/t$.",
+            "Tích của độ dịch chuyển và thời gian chuyển động."
+          ]
+        },
+        {
+          "id": 8,
+          "level": "Nhận biết",
+          "question": "Chuyến tàu Thống Nhất chạy từ Hà Nội vào Đà Nẵng với quãng đường khoảng $791\\text{ km}$ hết $15{,}5$ giờ. Tốc độ trung bình của tàu là khoảng:",
+          "options": [
+            "$75\\text{ km/h}$.",
+            "$40\\text{ km/h}$.",
+            "$51\\text{ km/h}$.",
+            "$65\\text{ km/h}$."
+          ]
+        },
+        {
+          "id": 109,
+          "question": "Tốc độ trung bình được tính bằng",
+          "options": [
+            "độ dịch chuyển chia cho thời gian đi.",
+            "quãng đường đi được chia cho thời gian đi.",
+            "trung bình cộng các tốc độ trên từng đoạn.",
+            "thời gian đi chia cho quãng đường."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 110,
+          "question": "Hai xe xuất phát cùng lúc từ hai điểm cách nhau $70\\text{ km}$, chạy ngược chiều đến gặp nhau với tốc độ không đổi $25\\text{ km/h}$ và $10\\text{ km/h}$. Thời gian từ lúc xuất phát đến lúc gặp nhau bằng",
+          "options": [
+            "$2{,}82\\text{ h}$.",
+            "$4{,}67\\text{ h}$.",
+            "$2\\text{ h}$.",
+            "$7{,}03\\text{ h}$."
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 111,
+          "question": "Ném ngang một vật (bỏ qua sức cản). Trong lúc rơi, tốc độ của vật",
+          "options": [
+            "tăng do thành phần nằm ngang tăng.",
+            "không đổi.",
+            "tăng dần do thành phần thẳng đứng tăng.",
+            "giảm dần."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 12,
+          "level": "Vận dụng",
+          "question": "Một xe chuyển động thẳng nhanh dần đều với vận tốc đầu 7 m/s và gia tốc 4 m/s². Quãng đường xe đi được trong 5 s đầu tiên là:",
+          "options": [
+            "100 m",
+            "135 m",
+            "85 m",
+            "35 m"
+          ]
+        },
+        {
+          "level": "Vận dụng",
+          "question": "Một vật rơi tự do tại nơi có $g = 10\\text{ m/s}^2$. Trong $2\\text{ s}$ cuối cùng trước khi chạm đất, vật đi được quãng đường $60\\text{ m}$. Tổng thời gian rơi của vật là",
+          "options": [
+            "$5\\text{ s}$.",
+            "$6\\text{ s}$.",
+            "$3\\text{ s}$.",
+            "$4\\text{ s}$."
+          ],
+          "id": 13
+        },
+        {
+          "id": 114,
+          "question": "Một vật chuyển động thẳng theo một chiều không đổi thì",
+          "options": [
+            "độ lớn độ dịch chuyển bằng quãng đường.",
+            "quãng đường bằng 0.",
+            "độ dịch chuyển bằng 0.",
+            "độ lớn độ dịch chuyển lớn hơn quãng đường."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 115,
+          "question": "Khi treo vật nặng bằng một sợi dây, lực mà dây tác dụng lên vật gọi là",
+          "options": [
+            "lực ma sát.",
+            "phản lực của mặt đất.",
+            "lực đẩy Archimedes.",
+            "lực căng dây."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 116,
+          "question": "Một lực $20\\text{ N}$ tác dụng lên vật có trục quay cố định, cánh tay đòn của lực dài $35\\text{ cm}$. Moment của lực đối với trục quay bằng",
+          "options": [
+            "$7\\text{ N·m}$.",
+            "$70\\text{ N·m}$.",
+            "$57{,}14\\text{ N·m}$.",
+            "$700\\text{ N·m}$."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 117,
+          "question": "Một quyển sách nằm yên trên mặt bàn nghiêng. Lực giữ cho sách không trượt xuống là",
+          "options": [
+            "lực đẩy của không khí.",
+            "lực ma sát nghỉ hướng lên dọc theo mặt bàn.",
+            "trọng lực của sách.",
+            "lực ma sát trượt hướng xuống."
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 118,
+          "question": "Một vật khối lượng $5\\text{ kg}$ trượt trên sàn ngang (lực kéo có phương ngang), hệ số ma sát trượt $0{,}3$, lấy $g = 10\\text{ m/s}^2$. Lực ma sát trượt có độ lớn bằng",
+          "options": [
+            "$50\\text{ N}$.",
+            "$167\\text{ N}$.",
+            "$15\\text{ N}$.",
+            "$1{,}5\\text{ N}$."
+          ],
+          "level": "Hiểu"
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 101,
+          "level": "Hiểu",
+          "question": "Một học sinh đo chiều dài bàn học ba lần được $80{,}1\\text{ cm}$; $80{,}7\\text{ cm}$; $80{,}4\\text{ cm}$:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Giá trị trung bình của phép đo là $80{,}7\\text{ cm}$."
+            },
+            {
+              "id": "b",
+              "text": "Sai số tuyệt đối trung bình của ba lần đo xấp xỉ $0{,}2\\text{ cm}$."
+            },
+            {
+              "id": "c",
+              "text": "Đây là phép đo trực tiếp."
+            },
+            {
+              "id": "d",
+              "text": "Sai số tỉ đối của phép đo lớn hơn $5\\%$."
+            }
+          ]
+        },
+        {
+          "id": 102,
+          "level": "Hiểu",
+          "question": "Một ca nô có tốc độ $12\\text{ m/s}$ so với nước chạy trên sông có dòng chảy $5\\text{ m/s}$ so với bờ:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Khi chạy xuôi dòng, tốc độ của ca nô so với bờ là $7\\text{ m/s}$."
+            },
+            {
+              "id": "b",
+              "text": "Khi chạy ngược dòng, tốc độ của ca nô so với bờ là $7\\text{ m/s}$."
+            },
+            {
+              "id": "c",
+              "text": "Nếu mũi ca nô luôn hướng vuông góc với bờ thì tốc độ so với bờ là $13\\text{ m/s}$."
+            },
+            {
+              "id": "d",
+              "text": "Tắt máy, ca nô đứng yên so với bờ."
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "level": "Vận dụng",
+          "question": "Một xe chuyển động thẳng có đồ thị vận tốc theo thời gian ($v - t$) như hình vẽ. Xét tính đúng sai của các phát biểu sau:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Tại thời điểm $t = 0$, xe đang đứng yên."
+            },
+            {
+              "id": "b",
+              "text": "Trong $40\\text{ s}$ đầu tiên, xe chuyển động nhanh dần đều với gia tốc $2\\text{ cm/s}^2$."
+            },
+            {
+              "id": "c",
+              "text": "Từ $t = 40\\text{ s}$ đến $t = 80\\text{ s}$, xe đứng yên."
+            },
+            {
+              "id": "d",
+              "text": "Trong giai đoạn $DF$ (từ $80\\text{ s}$ đến $160\\text{ s}$), xe chuyển động chậm dần đều với gia tốc $-1,5\\text{ cm/s}^2$."
+            }
+          ],
+          "image": "assets/vatly10/ck1/ck1_vt_120cms_160s.jpg"
+        },
+        {
+          "id": 4,
+          "level": "Nhận biết",
+          "question": "Trong bài thực hành đo gia tốc rơi tự do tại phòng thí nghiệm Vật lí 10, xét tính đúng sai của các nhận định sau:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Thí nghiệm cần thả rơi một trụ thép nhỏ theo phương thẳng đứng qua cổng quang điện."
+            },
+            {
+              "id": "b",
+              "text": "Đồng hồ đo thời gian hiện số dùng để đo trực tiếp thời gian rơi $t$ của trụ thép trên quãng đường $s$."
+            },
+            {
+              "id": "c",
+              "text": "Công thức tính gia tốc rơi tự do từ phép đo quãng đường $s$ và thời gian $t$ là $g = \\frac{s}{t^2}$."
+            },
+            {
+              "id": "d",
+              "text": "Cần lặp lại phép đo thời gian nhiều lần ở cùng một độ cao $s$ để giảm sai số ngẫu nhiên."
+            }
+          ]
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "question": "Một canô đi từ bến A xuôi dòng nước đến bến B cách nhau 60 km hết 2 giờ. Sau đó đi ngược dòng từ B về A hết 3 giờ. Vận tốc dòng nước so với bờ là bao nhiêu km/h?",
+          "unit": "km/h",
+          "level": "Nhận biết"
+        },
+        {
+          "level": "Vận dụng",
+          "question": "Một ô tô chạy trên đường thẳng có đồ thị độ dịch chuyển – thời gian ($d - t$) như hình vẽ. Tổng quãng đường ô tô đi được sau $4\\text{ giờ}$ là bao nhiêu km?",
+          "image": "assets/vatly10/ck1/ck1_svg_dt_2.svg?v=1798279507",
+          "id": 2
+        },
+        {
+          "id": 103,
+          "question": "Một vật được thả rơi tự do từ trạng thái nghỉ, lấy $g = 10\\text{ m/s}^2$. Quãng đường vật rơi được sau $1{,}2\\text{ s}$ bằng bao nhiêu $\\text{m}$?",
+          "level": "Hiểu"
+        },
+        {
+          "id": 104,
+          "question": "Lực $F$ truyền cho vật khối lượng $m_1$ gia tốc $6\\text{ m/s}^2$, truyền cho vật khối lượng $m_2$ gia tốc $12\\text{ m/s}^2$. Nếu lực đó tác dụng lên vật có khối lượng $m_1 + m_2$ thì gia tốc bằng bao nhiêu $\\text{m/s}^2$?",
+          "level": "Vận dụng"
+        },
+        {
+          "level": "Hiểu",
+          "question": "Hai tàu kéo một sà lan chết máy bằng hai lực đồng quy $F_1 = 300\\text{ N}$ và $F_2 = 600\\text{ N}$ hợp với nhau góc $60^\\circ$. Độ lớn của hợp lực kéo bằng bao nhiêu niutơn (làm tròn đến hàng đơn vị)?",
+          "id": 5
+        },
+        {
+          "id": 106,
+          "question": "Hai lực cùng phương, ngược chiều tác dụng vào một vật có độ lớn $25\\text{ N}$ và $11\\text{ N}$. Hợp lực có độ lớn bằng bao nhiêu $\\text{N}$?",
+          "level": "Nhận biết"
+        }
+      ]
+    }
+  },
+  "media": null,
+  "pass_score": 7.5
+}

@@ -1,0 +1,359 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 64,
+    "number": 15,
+    "number_label": "Đề số 15",
+    "lesson_type": "mock_exam",
+    "chapter_index": 0,
+    "category": "ÔN TẬP HỌC KỲ 1",
+    "title": "Đề ôn tập Cuối kỳ 1 - Vật lý 10 - Đề số 15",
+    "subtitle": "28 câu chuẩn Bộ GD&ĐT (40% Biết • 30% Hiểu • 30% Vận dụng) — 50 phút",
+    "theory_sections": [],
+    "method_types": [],
+    "sample_exercises": [],
+    "practice_exercises": [],
+    "homework": {
+      "essay_exercises": [],
+      "exam": null
+    },
+    "exam": {
+      "title": "Đề ôn tập Cuối kỳ 1 - Vật lý 10 - Đề số 15",
+      "time_limit_minutes": 50,
+      "mcq_points_per_question": 0.25,
+      "short_points_per_question": 0.25,
+      "mcq_questions": [
+        {
+          "level": "Nhận biết",
+          "question": "Thành tựu nghiên cứu nào sau đây của Vật lí đóng vai trò quan trọng trong việc mở đầu cho cuộc cách mạng công nghiệp lần thứ nhất?",
+          "options": [
+            "Nghiên cứu về cảm ứng điện từ.",
+            "Nghiên cứu về thuyết tương đối.",
+            "Nghiên cứu về nhiệt động lực học.",
+            "Nghiên cứu về lực vạn vật hấp dẫn."
+          ],
+          "id": 1
+        },
+        {
+          "id": 2,
+          "question": "Khi dùng một đồng hồ bấm giây có độ chia nhỏ nhất $0{,}2\\text{ s}$ để đo $3$ lần thời gian rơi của một viên bi thu được các giá trị $1{,}2\\text{ s}$; $1{,}4\\text{ s}$; $1{,}3\\text{ s}$. Lấy sai số dụng cụ bằng một nửa độ chia nhỏ nhất, sai số tuyệt đối của phép đo là:",
+          "options": [
+            "$0{,}17\\text{ s}$.",
+            "$0{,}10\\text{ s}$.",
+            "$0{,}07\\text{ s}$.",
+            "$0{,}30\\text{ s}$."
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 3,
+          "level": "Nhận biết",
+          "question": "Kí hiệu hình tia sét zíc-zắc trong hình tam giác cảnh báo điều gì?",
+          "options": [
+            "Nguy cơ điện giật, điện áp cao nguy hiểm.",
+            "Nơi có sấm sét tự nhiên thường xuyên.",
+            "Chất nổ nguy hiểm.",
+            "Nguồn phát sóng siêu âm."
+          ]
+        },
+        {
+          "id": 4,
+          "level": "Nhận biết",
+          "question": "Khi đo 5 lần thời gian rơi của một vật được các giá trị $t_1, t_2, t_3, t_4, t_5$, giá trị trung bình $\\bar{t}$ được tính bằng công thức nào?",
+          "options": [
+            "$\\bar{t} = t_5 - t_1$.",
+            "$\\bar{t} = \\frac{t_1 + t_2 + t_3 + t_4 + t_5}{5}$.",
+            "$\\bar{t} = \\frac{t_1 + t_5}{2}$.",
+            "$\\bar{t} = t_1 \\times t_2 \\times t_3 \\times t_4 \\times t_5$."
+          ]
+        },
+        {
+          "id": 105,
+          "question": "Một phép đo khối lượng cho giá trị trung bình $150\\text{ g}$ với sai số tỉ đối $2\\%$. Sai số tuyệt đối của phép đo bằng",
+          "options": [
+            "$30\\text{ g}$.",
+            "$3\\text{ g}$.",
+            "$0{,}3\\text{ g}$.",
+            "$2\\text{ g}$."
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 106,
+          "question": "Một vật được thả rơi tự do từ trạng thái nghỉ, lấy $g = 10\\text{ m/s}^2$. Quãng đường vật rơi được sau $2{,}4\\text{ s}$ bằng",
+          "options": [
+            "$24\\text{ m}$.",
+            "$57{,}6\\text{ m}$.",
+            "$28{,}8\\text{ m}$.",
+            "$12\\text{ m}$."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 7,
+          "level": "Vận dụng",
+          "question": "Một vật nhỏ chuyển động thẳng qua lại quanh vị trí cân bằng $O$ giữa hai điểm biên $M$ và $N$ ($MN = 10\\text{ cm}$). Khi vật đi từ $M$ đến $N$ rồi quay lại $M$ thì quãng đường và độ dịch chuyển là",
+          "options": [
+            "$s = 20\\text{ cm}$; $d = 0\\text{ cm}$.",
+            "$s = 10\\text{ cm}$; $d = 10\\text{ cm}$.",
+            "$s = 20\\text{ cm}$; $d = 10\\text{ cm}$.",
+            "$s = 0\\text{ cm}$; $d = 20\\text{ cm}$."
+          ]
+        },
+        {
+          "id": 8,
+          "level": "Nhận biết",
+          "question": "Quan sát đồ thị độ dịch chuyển – thời gian ($d - t$) của một người đi xe đạp như hình bên. Trong khoảng thời gian từ $t = 2\\text{ s}$ đến $t = 4\\text{ s}$, chuyển động của người này là:",
+          "options": [
+            "chuyển động thẳng đều theo chiều dương.",
+            "đứng yên tại một vị trí.",
+            "chuyển động thẳng nhanh dần đều.",
+            "chuyển động thẳng đều theo chiều âm."
+          ],
+          "image": "assets/vatly10/ck1/ck1_svg_dt_1.svg?v=1798279507"
+        },
+        {
+          "id": 9,
+          "level": "Hiểu",
+          "question": "Một người đi từ nhà đến trạm xe buýt mất 10 phút với tốc độ 4 km/h, sau đó lên xe buýt đi tiếp 20 phút với tốc độ 30 km/h. Tổng quãng đường người đó đã đi là:",
+          "options": [
+            "$8{,}5\\text{ km}$.",
+            "$15\\text{ km}$.",
+            "$10{,}67\\text{ km}$.",
+            "$12\\text{ km}$."
+          ]
+        },
+        {
+          "id": 110,
+          "question": "Một vật chuyển động thẳng nhanh dần đều không vận tốc đầu. Quãng đường đi được tỉ lệ thuận với",
+          "options": [
+            "bình phương thời gian.",
+            "vận tốc.",
+            "căn bậc hai của thời gian.",
+            "thời gian."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "level": "Hiểu",
+          "question": "Một xe máy đang chạy trên đường thẳng thì hãm phanh chậm dần đều với đồ thị vận tốc – thời gian ($v - t$) như hình vẽ. Gia tốc của xe máy trong giai đoạn hãm phanh là",
+          "image": "assets/vatly10/ck1/ck1_svg_vt_3.svg?v=1798279507",
+          "options": [
+            "$-3\\text{ m/s}^2$.",
+            "$3\\text{ m/s}^2$.",
+            "$-2\\text{ m/s}^2$.",
+            "$-6\\text{ m/s}^2$."
+          ],
+          "id": 11
+        },
+        {
+          "id": 12,
+          "level": "Vận dụng",
+          "question": "Một xe chuyển động thẳng nhanh dần đều với vận tốc đầu 2 m/s và gia tốc 3 m/s². Quãng đường xe đi được trong 5 s đầu tiên là:",
+          "options": [
+            "85 m",
+            "47,5 m",
+            "10 m",
+            "75 m"
+          ]
+        },
+        {
+          "level": "Hiểu",
+          "question": "Trong thí nghiệm đo gia tốc rơi tự do bằng cổng quang điện, khi trụ thép bắt đầu tách khỏi nam châm điện ở vị trí $O$ (chạm công tắc kép) thì đồng hồ hiện số",
+          "options": [
+            "hiển thị ngay gia tốc $g$.",
+            "tắt nguồn điện toàn mạch.",
+            "bắt đầu đếm thời gian.",
+            "ngừng đếm thời gian."
+          ],
+          "id": 13
+        },
+        {
+          "id": 114,
+          "question": "Một vật có thể tích $0{,}6\\text{ dm}^3$ chìm hoàn toàn trong nước, khối lượng riêng của nước là $1000\\text{ kg/m}^3$, lấy $g = 10\\text{ m/s}^2$. Lực đẩy Archimedes tác dụng lên vật có độ lớn bằng",
+          "options": [
+            "$60\\text{ N}$.",
+            "$6\\text{ N}$.",
+            "$0{,}6\\text{ N}$.",
+            "$600\\text{ N}$."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 115,
+          "question": "Một ô tô khối lượng $1200\\text{ kg}$ đang chạy $10\\text{ m/s}$ thì hãm phanh và dừng sau khi đi thêm $20\\text{ m}$. Coi chuyển động chậm dần đều. Lực hãm có độ lớn bằng",
+          "options": [
+            "$6000\\text{ N}$.",
+            "$12\\,000\\text{ N}$.",
+            "$600\\text{ N}$.",
+            "$3000\\text{ N}$."
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 16,
+          "question": "Một người đi xe đạp đang chạy nhanh bỗng phanh gấp bánh trước thì:",
+          "options": [
+            "Người đứng yên trên yên xe an toàn.",
+            "Người và xe dễ bị lộn nhào về phía trước do quán tính.",
+            "Xe lùi lại phía sau.",
+            "Xe nghiêng sang phải."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 117,
+          "question": "Lực kéo $36\\text{ N}$ hợp với phương ngang góc $60^\\circ$. Thành phần của lực theo phương ngang có độ lớn bằng",
+          "options": [
+            "$18\\text{ N}$.",
+            "$31{,}2\\text{ N}$.",
+            "$72\\text{ N}$.",
+            "$36\\text{ N}$."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 118,
+          "question": "Một vật khối lượng $30\\text{ kg}$ trượt trên sàn ngang (lực kéo có phương ngang), hệ số ma sát trượt $0{,}2$, lấy $g = 10\\text{ m/s}^2$. Lực ma sát trượt có độ lớn bằng",
+          "options": [
+            "$1500\\text{ N}$.",
+            "$60\\text{ N}$.",
+            "$6\\text{ N}$.",
+            "$300\\text{ N}$."
+          ],
+          "level": "Hiểu"
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "question": "Khi tiến hành thí nghiệm với các thiết bị quang học và nhiệt học trong phòng thực hành Vật lí:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Phải đeo kính bảo hộ phù hợp khi làm việc với nguồn phát tia laser hoặc nguồn sáng cường độ mạnh."
+            },
+            {
+              "id": "b",
+              "text": "Khi đun nóng chất lỏng trong ống nghiệm, nên hướng miệng ống nghiệm về phía bản thân để dễ quan sát."
+            },
+            {
+              "id": "c",
+              "text": "Đọc kĩ hướng dẫn sử dụng và các kí hiệu cảnh báo trên thiết bị trước khi vận hành."
+            },
+            {
+              "id": "d",
+              "text": "Sử dụng găng tay cách nhiệt hoặc kẹp chuyên dụng khi cầm nắm dụng cụ thủy tinh đang nóng."
+            }
+          ]
+        },
+        {
+          "id": 102,
+          "level": "Vận dụng",
+          "question": "Một viên bi được ném ngang từ độ cao $20\\text{ m}$ với tốc độ $15\\text{ m/s}$. Bỏ qua sức cản không khí, lấy $g = 10\\text{ m/s}^2$:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Thời gian rơi của viên bi là $2\\text{ s}$."
+            },
+            {
+              "id": "b",
+              "text": "Tầm xa của viên bi không phụ thuộc tốc độ ném."
+            },
+            {
+              "id": "c",
+              "text": "Khi chạm đất, thành phần vận tốc theo phương ngang bằng 0."
+            },
+            {
+              "id": "d",
+              "text": "Tốc độ khi chạm đất là $35\\text{ m/s}$."
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "level": "Vận dụng",
+          "question": "Một vật nhỏ được ném theo phương nằm ngang với vận tốc ban đầu $v_0 = 15\\text{ m/s}$ từ độ cao $h = 20\\text{ m}$ so với mặt đất. Lấy $g = 10\\text{ m/s}^2$, bỏ qua sức cản của không khí.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Theo phương nằm ngang, vật chuyển động thẳng đều với vận tốc $v_x = 15\\text{ m/s}$."
+            },
+            {
+              "id": "b",
+              "text": "Thời gian chuyển động của vật trong không khí là $2\\text{ s}$."
+            },
+            {
+              "id": "c",
+              "text": "Tầm bay xa của vật trên mặt đất là $40\\text{ m}$."
+            },
+            {
+              "id": "d",
+              "text": "Tốc độ của vật ngay trước khi chạm đất bằng $25\\text{ m/s}$."
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "level": "Hiểu",
+          "question": "Một thùng hàng đang đứng yên trên mặt sàn nằm ngang thì được bạn học sinh đẩy với lực $\\vec{F}$ theo phương ngang có độ lớn $F = 12\\text{ N}$ nên thu được gia tốc $a = 0,2\\text{ m/s}^2$ (bỏ qua mọi ma sát). Xét các nhận định sau:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Vectơ gia tốc $\\vec{a}$ cùng hướng với lực đẩy $\\vec{F}$."
+            },
+            {
+              "id": "b",
+              "text": "Khối lượng của thùng hàng bằng $60\\text{ kg}$."
+            },
+            {
+              "id": "c",
+              "text": "Để thùng hàng đạt tốc độ $2\\text{ m/s}$, thời gian đẩy liên tục của học sinh phải là $20\\text{ s}$."
+            },
+            {
+              "id": "d",
+              "text": "Khi đạt tốc độ $2\\text{ m/s}$ mà bạn học sinh ngừng đẩy, thùng hàng sẽ tiếp tục chuyển động thẳng đều với tốc độ $2\\text{ m/s}$."
+            }
+          ],
+          "image": "assets/vatly10/ck1/ck1_day_thung_12n.jpg"
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "level": "Nhận biết",
+          "question": "Một người đi thẳng $30\\text{ m}$ về hướng Đông rồi quay ngược lại đi thẳng $40\\text{ m}$ về hướng Tây. Độ lớn độ dịch chuyển của người đó bằng bao nhiêu mét?",
+          "id": 1
+        },
+        {
+          "id": 102,
+          "question": "Một người đi thẳng $150\\text{ m}$ về phía Đông rồi quay lại đi $70\\text{ m}$ về phía Tây. Độ lớn độ dịch chuyển của người đó bằng bao nhiêu $\\text{m}$?",
+          "level": "Hiểu"
+        },
+        {
+          "level": "Hiểu",
+          "question": "Một ô tô đang chuyển động thẳng thì hãm phanh chậm dần đều có đồ thị vận tốc – thời gian ($v - t$) như hình vẽ. Quãng đường ô tô đi được từ lúc bắt đầu hãm phanh đến khi dừng hẳn là bao nhiêu mét?",
+          "image": "assets/vatly10/ck1/ck1_svg_sa_vt_6.svg?v=1798279507",
+          "id": 3
+        },
+        {
+          "level": "Vận dụng",
+          "question": "Trong thí nghiệm đo gia tốc rơi tự do, học sinh đo được thời gian vật rơi qua quãng đường $s = 1,25\\text{ m}$ là $t = 0,50\\text{ s}$. Gia tốc rơi tự do tính được là bao nhiêu $\\text{m/s}^2$?",
+          "id": 4
+        },
+        {
+          "id": 5,
+          "question": "Một quả bóng được ném theo phương ngang với vận tốc ban đầu có độ lớn $v_0 = 20\\text{ m/s}$ và rơi xuống đất sau $3\\text{ s}$. Lấy $g = 10\\text{ m/s}^2$, bỏ qua sức cản của không khí. Hỏi tầm bay xa (theo phương ngang) của quả bóng là bao nhiêu mét?",
+          "level": "Vận dụng"
+        },
+        {
+          "id": 106,
+          "question": "Một lực $45\\text{ N}$ tác dụng lên vật có trục quay cố định, cánh tay đòn của lực dài $20\\text{ cm}$. Moment của lực đối với trục quay bằng bao nhiêu $\\text{N·m}$?",
+          "level": "Hiểu"
+        }
+      ]
+    }
+  },
+  "media": null,
+  "pass_score": 7.5
+}

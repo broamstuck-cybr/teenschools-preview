@@ -1,0 +1,359 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 60,
+    "number": 11,
+    "number_label": "Đề số 11",
+    "lesson_type": "mock_exam",
+    "chapter_index": 0,
+    "category": "ÔN TẬP HỌC KỲ 1",
+    "title": "Đề ôn tập Cuối kỳ 1 - Vật lý 10 - Đề số 11",
+    "subtitle": "28 câu chuẩn Bộ GD&ĐT (40% Biết • 30% Hiểu • 30% Vận dụng) — 50 phút",
+    "theory_sections": [],
+    "method_types": [],
+    "sample_exercises": [],
+    "practice_exercises": [],
+    "homework": {
+      "essay_exercises": [],
+      "exam": null
+    },
+    "exam": {
+      "title": "Đề ôn tập Cuối kỳ 1 - Vật lý 10 - Đề số 11",
+      "time_limit_minutes": 50,
+      "mcq_points_per_question": 0.25,
+      "short_points_per_question": 0.25,
+      "mcq_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "question": "Sự thống nhất giữa hiện tượng điện và hiện tượng từ được thể hiện qua hệ phương trình của nhà vật lí nào?",
+          "options": [
+            "André-Marie Ampère.",
+            "Alessandro Volta.",
+            "James Clerk Maxwell.",
+            "Michael Faraday."
+          ]
+        },
+        {
+          "id": 102,
+          "question": "Đo quãng đường và thời gian của một xe được $s = 50 \\pm 1\\text{ cm}$ và $t = 2{,}5 \\pm 0{,}05\\text{ s}$. Sai số tỉ đối của tốc độ $v = \\dfrac{s}{t}$ bằng",
+          "options": [
+            "$2{,}1\\%$.",
+            "$4\\%$.",
+            "$2{,}2\\%$.",
+            "$2{,}5\\%$."
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "level": "Hiểu",
+          "question": "Khi đo chiều dài của một chiếc bàn học, một học sinh ghi kết quả là $l = 118 \\pm 3\\text{ cm}$. Sai số tỉ đối của phép đo này xấp xỉ bằng",
+          "options": [
+            "2,5%.",
+            "2,9%.",
+            "2,3%.",
+            "2,7%."
+          ],
+          "id": 3
+        },
+        {
+          "id": 104,
+          "question": "Đường kính một hình tròn được đo với sai số tỉ đối $1{,}2\\%$. Coi $\\pi$ là chính xác. Sai số tỉ đối của diện tích hình tròn bằng",
+          "options": [
+            "$3{,}6\\%$.",
+            "$1{,}2\\%$.",
+            "$2{,}4\\%$.",
+            "$0{,}6\\%$."
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 5,
+          "level": "Nhận biết",
+          "question": "Một người chạy bộ trên một sân bóng đá hình chữ nhật kích thước $100\\text{ m} \\times 60\\text{ m}$. Người đó xuất phát từ góc A, chạy dọc theo hai cạnh liên tiếp đến góc đối diện C. Quãng đường $s$ và độ lớn độ dịch chuyển $d$ lần lượt là",
+          "options": [
+            "$s = 160\\text{ m}$ và $d = 160\\text{ m}$.",
+            "$s = 320\\text{ m}$ và $d = 0\\text{ m}$.",
+            "$s = 160\\text{ m}$ và $d = \\sqrt{100^2 + 60^2} \\approx 116,6\\text{ m}$.",
+            "$s = 116,6\\text{ m}$ và $d = 160\\text{ m}$."
+          ]
+        },
+        {
+          "id": 6,
+          "level": "Nhận biết",
+          "question": "Một vận động viên leo núi đi lên dốc dài $500\\text{ m}$, sau đó quay xuống tụt lại $200\\text{ m}$. Quãng đường leo được của vận động viên là",
+          "options": [
+            "$300\\text{ m}$.",
+            "$500\\text{ m}$.",
+            "$200\\text{ m}$.",
+            "$700\\text{ m}$."
+          ]
+        },
+        {
+          "level": "Hiểu",
+          "question": "Hai người đi xe đạp từ A đến C. Người thứ nhất đi từ A đến B ($4\\text{ km}$ hướng Đông) rồi từ B đến C ($4\\text{ km}$ hướng Bắc); người thứ hai đi thẳng từ A đến C (hình vẽ). Kết luận nào sau đây SAI?",
+          "image": "assets/vatly10/ck1/ck1_tam_giac_4km.png",
+          "options": [
+            "Độ dịch chuyển và quãng đường đi được của người thứ nhất bằng nhau.",
+            "Độ dịch chuyển của người thứ nhất có độ lớn xấp xỉ $5,7\\text{ km}$, hướng $45^\\circ$ Đông – Bắc.",
+            "Người thứ nhất đi được quãng đường $8\\text{ km}$.",
+            "Độ dịch chuyển của người thứ nhất và người thứ hai bằng nhau."
+          ],
+          "id": 7
+        },
+        {
+          "id": 8,
+          "level": "Nhận biết",
+          "question": "Khi đo tốc độ bằng súng bắn tốc độ của cảnh sát giao thông, thiết bị dựa trên hiện tượng vật lí nào?",
+          "options": [
+            "Sự thay đổi khối lượng của ô tô khi chạy nhanh.",
+            "Hiệu ứng Đốp-ple (Doppler) của sóng điện từ hoặc sóng laser phản xạ.",
+            "Hiện tượng khúc xạ ánh sáng qua lăng kính.",
+            "Hiện tượng cộng hưởng âm thanh trong không khí."
+          ]
+        },
+        {
+          "id": 9,
+          "level": "Vận dụng",
+          "question": "Một người lái xe đi được $150\\text{ km}$ trong $2{,}5\\text{ h}$, sau đó dừng nghỉ $30\\text{ phút}$, rồi đi tiếp $60\\text{ km}$ trong $1\\text{ h}$. Tốc độ trung bình trên toàn bộ chuyến đi là:",
+          "options": [
+            "$55\\text{ km/h}$.",
+            "$48\\text{ km/h}$.",
+            "$52{,}5\\text{ km/h}$.",
+            "$60\\text{ km/h}$."
+          ]
+        },
+        {
+          "id": 110,
+          "question": "Một ô tô đang chạy với tốc độ $10\\text{ m/s}$ thì hãm phanh, chuyển động chậm dần đều với gia tốc có độ lớn $2\\text{ m/s}^2$. Quãng đường ô tô đi thêm đến khi dừng bằng",
+          "options": [
+            "$50\\text{ m}$.",
+            "$20\\text{ m}$.",
+            "$25\\text{ m}$.",
+            "$5\\text{ m}$."
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 111,
+          "question": "Diện tích phần nằm giữa đồ thị vận tốc – thời gian và trục thời gian (phần $v>0$) có giá trị bằng",
+          "options": [
+            "lực tác dụng.",
+            "vận tốc trung bình.",
+            "gia tốc.",
+            "độ dịch chuyển."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 112,
+          "question": "Một xe đi $45\\text{ km}$ đầu hết $1{,}5\\text{ h}$ và $55\\text{ km}$ tiếp theo hết $0{,}5\\text{ h}$. Tốc độ trung bình của xe trên cả quãng đường bằng",
+          "options": [
+            "$73\\text{ km/h}$.",
+            "$50\\text{ km/h}$.",
+            "$100\\text{ km/h}$.",
+            "$30\\text{ km/h}$."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 113,
+          "question": "Trường hợp nào độ lớn vận tốc trung bình bằng tốc độ trung bình?",
+          "options": [
+            "Vật đi rồi quay lại chỗ cũ.",
+            "Vật chuyển động trên đường cong bất kì.",
+            "Vật chuyển động tròn.",
+            "Vật chuyển động thẳng và không đổi chiều."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 114,
+          "question": "Đồ thị vận tốc – thời gian của chuyển động thẳng biến đổi đều là",
+          "options": [
+            "đường thẳng xiên góc.",
+            "đường parabol.",
+            "đường hypebol.",
+            "đường thẳng song song với trục thời gian."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 115,
+          "question": "Một thanh cứng nhẹ có trục quay ở O. Đầu A cách O $0{,}5\\text{ m}$ treo vật nặng $30\\text{ N}$. Để thanh cân bằng nằm ngang, đầu B ở bên kia trục, cách O $0{,}2\\text{ m}$, phải chịu lực hướng xuống, vuông góc với thanh, có độ lớn bằng",
+          "options": [
+            "$30\\text{ N}$.",
+            "$3\\text{ N}$.",
+            "$75\\text{ N}$.",
+            "$13\\text{ N}$."
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 16,
+          "question": "Quán tính của vật chỉ phụ thuộc vào đại lượng nào sau đây?",
+          "options": [
+            "Nhiệt độ môi trường.",
+            "Khối lượng của vật.",
+            "Vận tốc ban đầu của vật.",
+            "Kích thước và hình dạng của vật."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 117,
+          "question": "Vật nổi lơ lửng trong chất lỏng khi",
+          "options": [
+            "vật không có khối lượng.",
+            "lực đẩy Archimedes nhỏ hơn trọng lượng của vật.",
+            "lực đẩy Archimedes lớn hơn trọng lượng của vật.",
+            "lực đẩy Archimedes bằng trọng lượng của vật."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 118,
+          "question": "Một ngẫu lực gồm hai lực có cùng độ lớn $25\\text{ N}$, khoảng cách giữa hai giá là $12\\text{ cm}$. Moment của ngẫu lực bằng",
+          "options": [
+            "$6\\text{ N·m}$.",
+            "$3\\text{ N·m}$.",
+            "$1{,}5\\text{ N·m}$.",
+            "$300\\text{ N·m}$."
+          ],
+          "level": "Hiểu"
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 101,
+          "level": "Hiểu",
+          "question": "Một ca nô có tốc độ $4\\text{ m/s}$ so với nước chạy trên sông có dòng chảy $3\\text{ m/s}$ so với bờ:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Khi chạy xuôi dòng, tốc độ của ca nô so với bờ là $7\\text{ m/s}$."
+            },
+            {
+              "id": "b",
+              "text": "Khi chạy ngược dòng, tốc độ của ca nô so với bờ là $4\\text{ m/s}$."
+            },
+            {
+              "id": "c",
+              "text": "Nếu mũi ca nô luôn hướng vuông góc với bờ thì ca nô cập bờ đúng điểm đối diện."
+            },
+            {
+              "id": "d",
+              "text": "Tắt máy, ca nô đứng yên so với bờ."
+            }
+          ]
+        },
+        {
+          "id": 102,
+          "level": "Hiểu",
+          "question": "Một người đi bộ từ nhà thẳng về phía Đông $300\\text{ m}$ trong $200\\text{ s}$, sau đó quay lại đi về phía Tây $100\\text{ m}$ trong $50\\text{ s}$:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Quãng đường người đó đã đi là $400\\text{ m}$."
+            },
+            {
+              "id": "b",
+              "text": "Độ dịch chuyển có độ lớn $200\\text{ m}$, hướng về phía Đông."
+            },
+            {
+              "id": "c",
+              "text": "Tốc độ trung bình trên cả hành trình xấp xỉ $0{,}8\\text{ m/s}$."
+            },
+            {
+              "id": "d",
+              "text": "Độ lớn vận tốc trung bình xấp xỉ $0{,}8\\text{ m/s}$."
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "level": "Vận dụng",
+          "question": "Đồ thị vận tốc – thời gian ($v - t$) của một ô tô đang thử nghiệm trên đường thẳng được cho như hình bên:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Tại thời điểm ban đầu $t = 0$, ô tô đang đứng yên."
+            },
+            {
+              "id": "b",
+              "text": "Trong $4\\text{ s}$ đầu tiên, gia tốc của ô tô bằng $3\\text{ m/s}^2$."
+            },
+            {
+              "id": "c",
+              "text": "Từ $t = 4\\text{ s}$ đến $t = 8\\text{ s}$, ô tô chuyển động thẳng chậm dần đều với gia tốc $-3\\text{ m/s}^2$."
+            },
+            {
+              "id": "d",
+              "text": "Tổng quãng đường ô tô đi được trong suốt $8\\text{ s}$ bằng $96\\text{ m}$."
+            }
+          ],
+          "image": "assets/vatly10/ck1/ck1_svg_tf_vt_5.svg?v=1798279507"
+        },
+        {
+          "id": 4,
+          "level": "Hiểu",
+          "question": "Một vận động viên dùng búa tạ nặng $4\\text{ kg}$ đập vuông góc vào chiếc đe sắt nặng $100\\text{ kg}$ đang đặt cố định.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Tại thời điểm va chạm, độ lớn lực của búa tác dụng lên đe bằng độ lớn lực của đe tác dụng lên búa."
+            },
+            {
+              "id": "b",
+              "text": "Chiếc đe hầu như không bị bật ra xa vì khối lượng và quán tính của đe lớn hơn nhiều so với búa."
+            },
+            {
+              "id": "c",
+              "text": "Trong lúc tương tác, độ lớn gia tốc của búa nhỏ hơn độ lớn gia tốc của đe."
+            },
+            {
+              "id": "d",
+              "text": "Lực do đe tác dụng lên búa làm búa dừng lại hoặc nảy ngược trở ra."
+            }
+          ]
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 101,
+          "question": "Kết quả đo chiều dài một vật là $l = 80 \\pm 1{,}2\\text{ cm}$. Sai số tỉ đối của phép đo bằng bao nhiêu phần trăm?",
+          "level": "Hiểu"
+        },
+        {
+          "id": 102,
+          "question": "Trong một phép đo chiều dài, sai số ngẫu nhiên trung bình là $1{,}2\\text{ mm}$ và sai số dụng cụ là $0{,}5\\text{ mm}$. Sai số tuyệt đối của phép đo bằng bao nhiêu $\\text{mm}$?",
+          "level": "Hiểu"
+        },
+        {
+          "id": 3,
+          "question": "Đồ thị vận tốc theo thời gian của một vật chuyển động được biểu diễn như hình vẽ. Khi vật chuyển động từ thời điểm $t = 0$ đến thời điểm $t = 20\\text{ s}$, gia tốc của vật có giá trị bằng bao nhiêu $\\text{m/s}^2$?",
+          "level": "Vận dụng",
+          "image": "assets/vatly10/online/v10_52cc739_303f73d1f6.png"
+        },
+        {
+          "level": "Hiểu",
+          "question": "Trong thí nghiệm đo gia tốc rơi tự do như hình bên, trụ thép rơi tự do qua quãng đường $s = 1,25\\text{ m}$ hết thời gian $t = 0,51\\text{ s}$. Giá trị gia tốc rơi tự do tính được là bao nhiêu $\\text{m/s}^2$ (làm tròn đến 2 chữ số thập phân)?",
+          "image": "assets/vatly10/ck1/ck1_svg_sa_labg_2.svg?v=1798279507",
+          "id": 4
+        },
+        {
+          "id": 105,
+          "question": "Hai lực đồng quy vuông góc với nhau có độ lớn $15\\text{ N}$ và $20\\text{ N}$. Hợp lực của chúng có độ lớn bằng bao nhiêu $\\text{N}$?",
+          "level": "Hiểu"
+        },
+        {
+          "id": 106,
+          "question": "Một vật khối lượng $10\\text{ kg}$ tăng tốc đều từ $6\\text{ m/s}$ đến $9\\text{ m/s}$ trong $2\\text{ s}$. Hợp lực tác dụng lên vật có độ lớn bằng bao nhiêu $\\text{N}$?",
+          "level": "Vận dụng"
+        }
+      ]
+    }
+  },
+  "media": null,
+  "pass_score": 7.5
+}

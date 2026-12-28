@@ -1,0 +1,312 @@
+{
+  "id": 5,
+  "code": "DSA05",
+  "category": "Chương 2: Mảng, Tìm kiếm & Sắp xếp",
+  "title": "Hai con trỏ (Two Pointers) & Cửa sổ trượt (Sliding Window)",
+  "subtitle": "Loại bỏ vòng lặp lồng nhau O(N²) bằng hai chỉ số cùng tiến O(N)",
+  "difficulty": "Trung bình",
+  "visualizer": "two_pointers",
+  "big_o": {
+    "best": "O(N) — Mỗi con trỏ đi qua tối đa N lần",
+    "average": "O(N)",
+    "worst": "O(N) (O(N log N) nếu cần sort trước)",
+    "space": "O(1) .. O(N)"
+  },
+  "objectives": [
+    "Nắm vững 2 mẫu Hai con trỏ kinh điển: ngược chiều (từ 2 đầu vào giữa trên mảng đã sắp xếp) và cùng chiều (Cửa sổ trượt `[L, R]`).",
+    "Chứng minh vì sao vòng `while` lồng trong `for` của Cửa sổ trượt vẫn chỉ có tổng độ phức tạp **O(N)**."
+  ],
+  "theory_sections": [
+    {
+      "heading": "1. Vì sao vòng `while` lồng trong `for` vẫn là O(N)?",
+      "content": "Trong kỹ thuật Cửa sổ trượt, con trỏ `R` chạy từ `0` đến `N - 1`, còn con trỏ `L` **chỉ tăng chứ không bao giờ lùi lại**. Do đó suốt cả chương trình, `L` tăng tối đa `N` lần và `R` tăng tối đa `N` lần -> tổng số bước tối đa là `2N` = **O(N)**!"
+    },
+    {
+      "heading": "2. Điều kiện áp dụng Cửa sổ trượt",
+      "content": "- **Cửa sổ cố định độ dài K:** cộng phần tử mới `a[i]`, trừ phần tử rời cửa sổ `a[i - k]`.\n- **Cửa sổ co giãn (đoạn dài nhất/ngắn nhất có tổng ≤ S hoặc ≥ S):** thường yêu cầu các phần tử **không âm** (để khi mở rộng `R` tổng tăng và khi thu hẹp `L` tổng giảm đơn điệu)."
+    }
+  ],
+  "sample_code": "# Tìm độ dài đoạn con dài nhất có tổng <= S (mảng dương) trong O(N)\nn, s = map(int, input().split())\na = list(map(int, input().split()))\nl = 0\ncur = 0\nbest = 0\nfor r in range(n):\n    cur += a[r]\n    while cur > s:\n        cur -= a[l]\n        l += 1\n    best = max(best, r - l + 1)\nprint(best)",
+  "sample_stdin": "6 7\n2 1 5 1 3 2",
+  "exercises": [
+    {
+      "title": "Bài 5.1: Tổng lớn nhất của K phần tử liên tiếp (Fixed Window)",
+      "level": "Cơ bản",
+      "statement": "Cho dãy N số nguyên và số nguyên K (1 ≤ K ≤ N). Tìm tổng lớn nhất của một đoạn gồm đúng K phần tử liên tiếp.",
+      "input_desc": "Dòng 1: N và K. Dòng 2: N số nguyên.",
+      "output_desc": "Tổng lớn nhất tìm được.",
+      "constraints": "1 ≤ K ≤ N ≤ 10⁵ • O(N)",
+      "starter_code": "n, k = map(int, input().split())\na = list(map(int, input().split()))\n",
+      "hints": [
+        "Tính tổng cửa sổ đầu tiên `cur = sum(a[:k])`, đặt `best = cur`.",
+        "Duyệt `i` từ `k` đến `n - 1`: `cur += a[i] - a[i - k]`, cập nhật `best = max(best, cur)`."
+      ],
+      "test_cases": [
+        {
+          "input": "6 3\n2 1 5 1 3 2",
+          "expected": "9",
+          "label": "Test mẫu 1",
+          "hidden": false
+        },
+        {
+          "input": "4 2\n-5 -2 -1 -8",
+          "expected": "-3",
+          "label": "Test toàn số âm",
+          "hidden": false
+        },
+        {
+          "input": "5 5\n1 2 3 4 5",
+          "expected": "15",
+          "label": "Test K = N",
+          "hidden": true
+        },
+        {
+          "input": "5 1\n3 9 2 8 1",
+          "expected": "9",
+          "label": "Test K = 1",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "title": "Bài 5.2: Đoạn con ngắn nhất có tổng ≥ S",
+      "level": "Vận dụng",
+      "statement": "Cho dãy N số nguyên dương và số nguyên dương S. Tìm độ dài NGẮN NHẤT của một đoạn con liên tiếp có tổng ≥ S. Nếu không tồn tại đoạn nào, in 0.",
+      "input_desc": "Dòng 1: N và S. Dòng 2: N số nguyên dương.",
+      "output_desc": "Độ dài ngắn nhất (hoặc 0).",
+      "constraints": "1 ≤ N ≤ 10⁵ • O(N)",
+      "starter_code": "n, s = map(int, input().split())\na = list(map(int, input().split()))\n",
+      "hints": [
+        "Dùng 2 con trỏ `l = 0`, duyệt `r` từ `0..n-1` cộng `cur += a[r]`.",
+        "Khi `cur >= s`: cập nhật `ans = min(ans, r - l + 1)`, rồi trừ `a[l]` và tăng `l += 1` trong vòng `while cur >= s`."
+      ],
+      "test_cases": [
+        {
+          "input": "6 7\n2 3 1 2 4 3",
+          "expected": "2",
+          "label": "Test mẫu 1 ([4,3])",
+          "hidden": false
+        },
+        {
+          "input": "5 100\n1 2 3 4 5",
+          "expected": "0",
+          "label": "Test không tồn tại",
+          "hidden": false
+        },
+        {
+          "input": "4 4\n1 4 4 1",
+          "expected": "1",
+          "label": "Test độ dài 1",
+          "hidden": true
+        },
+        {
+          "input": "5 15\n1 2 3 4 5",
+          "expected": "5",
+          "label": "Test cả dãy",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "title": "Bài 5.3: Xâu con dài nhất không chứa ký tự lặp lại",
+      "level": "Tin học trẻ",
+      "statement": "Cho xâu S gồm các ký tự ASCII không dấu cách. Tìm độ dài xâu con liên tiếp dài nhất không có 2 ký tự nào giống nhau.",
+      "input_desc": "Một dòng chứa xâu S.",
+      "output_desc": "Độ dài lớn nhất.",
+      "constraints": "1 ≤ |S| ≤ 10⁵ • O(N)",
+      "starter_code": "s = input().strip()\n# Kết hợp Sliding Window + set hoặc dict lưu vị trí cuối cùng\n",
+      "hints": [
+        "Duy trì tập `seen = set()` chứa các ký tự đang nằm trong cửa sổ `[l..r]`.",
+        "Khi `s[r]` đã nằm trong `seen`, liên tục `seen.remove(s[l]); l += 1` cho đến khi hết trùng.",
+        "Thêm `s[r]` vào `seen` và cập nhật `ans = max(ans, r - l + 1)`."
+      ],
+      "test_cases": [
+        {
+          "input": "abcabcbb",
+          "expected": "3",
+          "label": "Test mẫu 1",
+          "hidden": false
+        },
+        {
+          "input": "bbbbb",
+          "expected": "1",
+          "label": "Test toàn trùng",
+          "hidden": false
+        },
+        {
+          "input": "pwwkew",
+          "expected": "3",
+          "label": "Test mẫu 2 (wke)",
+          "hidden": true
+        },
+        {
+          "input": "abcdefg",
+          "expected": "7",
+          "label": "Test khác nhau hết",
+          "hidden": true
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "mcq_points_per_question": 0.5,
+    "short_points_per_question": 1,
+    "mcq_questions": [
+      {
+        "id": 1,
+        "question": "Độ phức tạp của kỹ thuật Cửa sổ trượt (Sliding Window) trên mảng N phần tử là:",
+        "options": [
+          "O(N²)",
+          "O(N)",
+          "O(log N)",
+          "O(2^N)"
+        ],
+        "level": "Biết"
+      },
+      {
+        "id": 2,
+        "question": "Tại sao kỹ thuật Cửa sổ trượt co giãn (tìm đoạn tổng ≤ S) thường yêu cầu mảng có phần tử KHÔNG ÂM?",
+        "options": [
+          "Để dùng được Python",
+          "Để tổng cửa sổ tăng đơn điệu khi mở rộng R và giảm đơn điệu khi tăng L",
+          "Vì tổng số âm luôn bằng 0",
+          "Không có lý do"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 3,
+        "question": "Khi trượt cửa sổ cố định kích thước K sang phải 1 vị trí (từ `i-1` sang `i`), tổng mới cập nhật bằng:",
+        "options": [
+          "cur = sum(a[i-k+1:i+1])",
+          "cur = cur + a[i] - a[i - k]",
+          "cur = cur + a[i] + a[i - k]",
+          "cur = cur - a[i]"
+        ],
+        "level": "Biết"
+      },
+      {
+        "id": 4,
+        "question": "Hai con trỏ ngược chiều (`l = 0, r = n - 1`) tìm cặp tổng bằng S yêu cầu mảng ban đầu phải như thế nào?",
+        "options": [
+          "Chứa toàn số dương",
+          "Đã được sắp xếp tăng dần",
+          "Có độ dài chẵn",
+          "Không có số 0"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 5,
+        "question": "Nếu trộn (merge) hai mảng đã sắp xếp kích thước N và M bằng Hai con trỏ, độ phức tạp là:",
+        "options": [
+          "O(N + M)",
+          "O(N × M)",
+          "O((N+M) log(N+M))",
+          "O(N²)"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 6,
+        "question": "Trong bài \"Xâu con dài nhất không trùng ký tự\", với xâu `dvdf`, đáp án đúng là:",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "1"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 7,
+        "question": "Khi khởi tạo biến `best` cho bài \"Tổng lớn nhất K phần tử liên tiếp\" có thể chứa số âm, ta nên gán `best` ban đầu bằng gì?",
+        "options": [
+          "0",
+          "sum(a[:k])",
+          "1",
+          "-1"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 8,
+        "question": "Hai con trỏ kiểm tra xâu đối xứng (Palindrome) mất bộ nhớ phụ bao nhiêu?",
+        "options": [
+          "O(N)",
+          "O(1)",
+          "O(N²)",
+          "O(log N)"
+        ],
+        "level": "Biết"
+      }
+    ],
+    "true_false_questions": [
+      {
+        "id": 1,
+        "question": "Đánh giá về Hai con trỏ & Cửa sổ trượt:",
+        "items": [
+          {
+            "id": "a",
+            "text": "Trong Sliding Window, con trỏ trái `L` không bao giờ giảm.",
+            "statement": "Trong Sliding Window, con trỏ trái `L` không bao giờ giảm."
+          },
+          {
+            "id": "b",
+            "text": "Sliding Window luôn cần O(N²) bộ nhớ.",
+            "statement": "Sliding Window luôn cần O(N²) bộ nhớ."
+          },
+          {
+            "id": "c",
+            "text": "Bài toán kiểm tra xâu đối xứng có thể giải bằng Hai con trỏ ngược chiều trong O(N).",
+            "statement": "Bài toán kiểm tra xâu đối xứng có thể giải bằng Hai con trỏ ngược chiều trong O(N)."
+          },
+          {
+            "id": "d",
+            "text": "Mọi bài toán có vòng `while` bên trong vòng `for` đều có độ phức tạp O(N²).",
+            "statement": "Mọi bài toán có vòng `while` bên trong vòng `for` đều có độ phức tạp O(N²)."
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "question": "Cho dãy `[2, 1, 5, 1, 3, 2]` và `K = 3`:",
+        "items": [
+          {
+            "id": "a",
+            "text": "Có tất cả 4 cửa sổ liên tiếp độ dài 3.",
+            "statement": "Có tất cả 4 cửa sổ liên tiếp độ dài 3."
+          },
+          {
+            "id": "b",
+            "text": "Tổng cửa sổ đầu tiên `[2, 1, 5]` bằng 8.",
+            "statement": "Tổng cửa sổ đầu tiên `[2, 1, 5]` bằng 8."
+          },
+          {
+            "id": "c",
+            "text": "Tổng lớn nhất của 3 phần tử liên tiếp là 9.",
+            "statement": "Tổng lớn nhất của 3 phần tử liên tiếp là 9."
+          },
+          {
+            "id": "d",
+            "text": "Để tìm tổng lớn nhất này bắt buộc phải sắp xếp mảng.",
+            "statement": "Để tìm tổng lớn nhất này bắt buộc phải sắp xếp mảng."
+          }
+        ]
+      }
+    ],
+    "short_answer_questions": [
+      {
+        "id": 1,
+        "question": "Cho mảng dương `[1, 2, 3, 4, 5]` và `S = 6`. Độ dài đoạn con dài nhất có tổng ≤ 6 là bao nhiêu?",
+        "unit": ""
+      },
+      {
+        "id": 2,
+        "question": "Với mảng độ dài N = 100 và cửa sổ cố định K = 15, có bao nhiêu vị trí cửa sổ hợp lệ?",
+        "unit": "cửa sổ"
+      }
+    ]
+  },
+  "homework": "Giải bài toán: Cho 2 mảng tăng dần A và B, trộn thành 1 mảng tăng dần duy nhất chỉ bằng 2 con trỏ trong O(N + M) không dùng `sort()`."
+}

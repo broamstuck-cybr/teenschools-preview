@@ -1,0 +1,36 @@
+{
+  "success": true,
+  "exam": {
+    "id": 145,
+    "title": "ĐỀ 1- LUYỆN ĐỀ 8 ĐIỂM - TOÁN 10 - TRẮC NGHIỆM",
+    "class_name": "TOÁN 10 (FPT)",
+    "duration": 45,
+    "target_score": "6.5",
+    "start_time_text": "Mở tự do",
+    "end_time_text": "Không giới hạn"
+  },
+  "stats": {
+    "total_candidates": 1,
+    "achieved_count": 1,
+    "top_score": "6.5/7",
+    "avg_score": "9.3"
+  },
+  "current_user_rank": null,
+  "leaderboard": [
+    {
+      "rank": 1,
+      "student_id": 1637,
+      "student_name": "N. H. MY",
+      "student_code": "HOANGMY",
+      "student_avatar": "",
+      "score": "6.50",
+      "max": 7,
+      "score_text": "6.5/7",
+      "duration_seconds": 335,
+      "duration_text": "05 phút 35 giây",
+      "submitted_at_text": "17:00 - 27/10/2026",
+      "target_achieved": true,
+      "is_current_user": false
+    }
+  ]
+}

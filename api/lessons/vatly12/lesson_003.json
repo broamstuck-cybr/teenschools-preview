@@ -1,0 +1,886 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 3,
+    "number": 3,
+    "number_label": "Bài 3",
+    "lesson_type": "lesson",
+    "chapter_index": 1,
+    "slug": "bai-3-vatly12",
+    "category": "CHƯƠNG I: VẬT LÍ NHIỆT",
+    "title": "Nhiệt độ. Thang nhiệt độ – Nhiệt kế",
+    "subtitle": "Cân bằng nhiệt, chiều truyền nhiệt, thang nhiệt độ Celsius & Kelvin, cấu tạo nhiệt kế (SGK KNTT — Bài 3)",
+    "theory_sections": [
+      {
+        "heading": "1. Nhiệt độ và chiều truyền năng lượng nhiệt",
+        "content": "<div class=\"p-4 rounded-xl bg-slate-950/75 border border-slate-800 space-y-2.5\">\n<p><strong class=\"text-sky-300\">Nhiệt độ</strong> là đại lượng đặc trưng cho mức độ chuyển động nhiệt của các phân tử. Khi hai vật tiếp xúc nhau, năng lượng nhiệt tự truyền từ vật có <strong>nhiệt độ cao hơn</strong> sang vật có <strong>nhiệt độ thấp hơn</strong> cho tới khi hai vật đạt trạng thái <em>cân bằng nhiệt</em> (nhiệt độ bằng nhau).</p></div>"
+      },
+      {
+        "heading": "2. Thang nhiệt độ Celsius và Thang nhiệt độ Kelvin (Tuyệt đối)",
+        "content": "<div class=\"p-4 rounded-xl bg-slate-950/75 border border-slate-800 space-y-2.5\">\n<ul class=\"list-disc pl-5 space-y-1.5\">\n<li><strong>Thang Celsius ($^\\circ\\text{C}$):</strong> Lấy nhiệt độ nước đá đang tan ở $1\\text{ atm}$ là $0^\\circ\\text{C}$ và nhiệt độ nước đang sôi ở $1\\text{ atm}$ là $100^\\circ\\text{C}$.</li>\n<li><strong>Thang Kelvin ($\\text{K}$):</strong> Thang nhiệt độ tuyệt đối dùng trong hệ SI; mốc $0\\text{ K}$ gọi là <em>độ không tuyệt đối</em> ($-273{,}15^\\circ\\text{C}$), tại đó động năng chuyển động nhiệt phân tử tối thiểu bằng $0$; điểm ba của nước ở $273{,}16\\text{ K}$ ($0{,}01^\\circ\\text{C}$).</li>\n</ul><div class=\"p-3 rounded-lg bg-sky-950/35 border border-sky-700/40 text-center my-2\">$$T(\\text{K}) = t(^\\circ\\text{C}) + 273 \\quad (\\text{chính xác: }+273{,}15) \\;;\\quad \\Delta T(\\text{K}) = \\Delta t(^\\circ\\text{C})$$</div></div>"
+      },
+      {
+        "heading": "3. Nhiệt kế và quy đổi thang đo tuyến tính bất kỳ",
+        "content": "<div class=\"p-4 rounded-xl bg-slate-950/75 border border-slate-800 space-y-2.5\">\n<p>Mọi nhiệt kế hoạt động dựa trên một đại lượng vật lý $X$ thay đổi đều đặn theo nhiệt độ (chiều dài cột thủy ngân/rượu, điện trở, áp suất khí đẳng tích, bước sóng bức xạ hồng ngoại). Nếu $X$ phụ thuộc tuyến tính vào $t$:</p><div class=\"p-3 rounded-lg bg-sky-950/35 border border-sky-700/40 text-center my-2\">$$t = \\frac{X_t - X_0}{X_{100} - X_0} \\cdot 100^\\circ\\text{C}$$</div></div>"
+      }
+    ],
+    "method_types": [
+      {
+        "id": 1,
+        "type_number": 1,
+        "type_title": "Dạng 1: Chuyển đổi giữa thang Celsius, Kelvin và Fahrenheit",
+        "method_html": "<ul class='list-disc pl-5 space-y-1'><li>$T(\\text{K}) = t(^\\circ\\text{C}) + 273$ (hoặc $+273{,}15$ tùy đề bài).</li><li>$t(^\\circ\\text{F}) = 1{,}8\\,t(^\\circ\\text{C}) + 32$. Lưu ý sự chênh lệch $\\Delta T(\\text{K}) = \\Delta t(^\\circ\\text{C})$ và $\\Delta t(^\\circ\\text{F}) = 1{,}8\\,\\Delta t(^\\circ\\text{C})$.</li></ul>",
+        "example": {
+          "title": "Ví dụ 1",
+          "badge": "Nhận biết",
+          "question": "Nhiệt độ cơ thể người bình thường là $37^\\circ\\text{C}$. Hãy đổi sang thang Kelvin và thang Fahrenheit; nếu người bị sốt tăng thêm $2^\\circ\\text{C}$ thì tương ứng tăng thêm bao nhiêu Kelvin?",
+          "solution": "<p>• Trong thang Kelvin: $T = 37 + 273 = 310\\text{ K}$.<br>• Trong thang Fahrenheit: $t_F = 1{,}8 \\cdot 37 + 32 = 98{,}6^\\circ\\text{F}$.<br>• Độ tăng nhiệt độ $\\Delta T(\\text{K}) = \\Delta t(^\\circ\\text{C}) = 2\\text{ K}$.</p>"
+        }
+      },
+      {
+        "id": 2,
+        "type_number": 2,
+        "type_title": "Dạng 2: Xác định nhiệt độ từ nhiệt kế có vạch chia đều hoặc nhiệt kế hỏng",
+        "method_html": "<ul class='list-disc pl-5 space-y-1'><li>Lập tỉ lệ tuyến tính giữa số chỉ $(X_t - X_0)$ và nhiệt độ thật $(t - t_0)$ giữa hai điểm chuẩn $0^\\circ\\text{C}$ và $100^\\circ\\text{C}$.</li></ul>",
+        "example": {
+          "title": "Ví dụ 2",
+          "badge": "Vận dụng",
+          "question": "Một nhiệt kế thủy ngân chia vạch đều nhưng vạch bị lệch: trong nước đá đang tan chỉ $2^\\circ\\text{C}$, trong hơi nước sôi ($100^\\circ\\text{C}$) chỉ $98^\\circ\\text{C}$. Khi đo một chất lỏng nhiệt kế chỉ $50^\\circ\\text{C}$, nhiệt độ thực tế là bao nhiêu $^\\circ\\text{C}$?",
+          "solution": "<p>Do nhiệt kế chia đều tuyến tính:<br>$\\frac{t_{\\text{thật}} - 0}{100 - 0} = \\frac{50 - 2}{98 - 2} = \\frac{48}{96} = 0{,}5 \\Rightarrow t_{\\text{thật}} = 50^\\circ\\text{C}$.</p>"
+        }
+      }
+    ],
+    "sample_exercises": [
+      {
+        "title": "Ví dụ 1",
+        "badge": "Nhận biết",
+        "question": "Nhiệt độ cơ thể người bình thường là $37^\\circ\\text{C}$. Hãy đổi sang thang Kelvin và thang Fahrenheit; nếu người bị sốt tăng thêm $2^\\circ\\text{C}$ thì tương ứng tăng thêm bao nhiêu Kelvin?",
+        "solution": "<p>• Trong thang Kelvin: $T = 37 + 273 = 310\\text{ K}$.<br>• Trong thang Fahrenheit: $t_F = 1{,}8 \\cdot 37 + 32 = 98{,}6^\\circ\\text{F}$.<br>• Độ tăng nhiệt độ $\\Delta T(\\text{K}) = \\Delta t(^\\circ\\text{C}) = 2\\text{ K}$.</p>"
+      },
+      {
+        "title": "Ví dụ 2",
+        "badge": "Vận dụng",
+        "question": "Một nhiệt kế thủy ngân chia vạch đều nhưng vạch bị lệch: trong nước đá đang tan chỉ $2^\\circ\\text{C}$, trong hơi nước sôi ($100^\\circ\\text{C}$) chỉ $98^\\circ\\text{C}$. Khi đo một chất lỏng nhiệt kế chỉ $50^\\circ\\text{C}$, nhiệt độ thực tế là bao nhiêu $^\\circ\\text{C}$?",
+        "solution": "<p>Do nhiệt kế chia đều tuyến tính:<br>$\\frac{t_{\\text{thật}} - 0}{100 - 0} = \\frac{50 - 2}{98 - 2} = \\frac{48}{96} = 0{,}5 \\Rightarrow t_{\\text{thật}} = 50^\\circ\\text{C}$.</p>"
+      }
+    ],
+    "practice_exercises": [
+      {
+        "id": 1,
+        "type_number": 1,
+        "level": "Nhận biết",
+        "title": "Bài 1: Nhiệt độ không khí và điểm nóng chảy",
+        "description": "Nhiệt độ phòng đo được là $27^\\circ\\text{C}$, nhiệt độ nóng chảy của vàng là $1337\\text{ K}$. Tính nhiệt độ phòng theo $\\text{K}$ và điểm nóng chảy của vàng theo $^\\circ\\text{C}$.",
+        "hint": "Áp dụng T = t + 273."
+      },
+      {
+        "id": 2,
+        "type_number": 2,
+        "level": "Hiểu",
+        "title": "Bài 2: Nhiệt kế đo chiều dài cột chất lỏng",
+        "description": "Một nhiệt kế rượu có cột rượu dài $4\\text{ cm}$ ở $0^\\circ\\text{C}$ và dài $24\\text{ cm}$ ở $100^\\circ\\text{C}$. Khi nhúng vào cốc nước ấm cột rượu dài $13\\text{ cm}$. Tính nhiệt độ cốc nước.",
+        "hint": "t = 100 * (l - l_0)/(l_100 - l_0)."
+      }
+    ],
+    "exam": {
+      "title": "Bài kiểm tra kết thúc Bài 3: Nhiệt độ. Thang nhiệt độ – Nhiệt kế (28 câu — 50 phút)",
+      "time_limit_minutes": 50,
+      "mcq_points_per_question": 0.25,
+      "tf_points_per_question": 1,
+      "short_points_per_question": 0.25,
+      "mcq_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Nhiệt độ. Thang nhiệt độ – Nhiệt kế",
+          "question": "Nhiệt độ của một vật theo thang Celsius là $20^\\circ$C. Theo thang nhiệt độ Kelvin (lấy $T(\\text{K}) = t(^\\circ\\text{C}) + 273$), nhiệt độ của vật bằng:",
+          "options": [
+            "313 K.",
+            "253 K.",
+            "40 K.",
+            "293 K."
+          ],
+          "image": ""
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "topic": "Nhiệt độ & Thang nhiệt độ",
+          "question": "Hình bên là sơ đồ nguyên lí hoạt động của hệ thống làm mát bằng nước. Nước được dẫn đến thiết bị cần làm mát (thân máy), hấp thụ nhiệt từ thiết bị đó và tăng nhiệt độ. Nước nóng được đưa đến két nước rồi đưa qua dàn làm lạnh để giảm nhiệt độ rồi được đưa trở lại thiết bị cần làm mát để tiếp tục quá trình hấp thụ nhiệt. Phát biểu nào dưới đây sai?",
+          "options": [
+            "Nhiệt độ của nước trước và sau khi đi qua thân máy khác nhau.",
+            "Nhiệt độ của nước khi vừa ra khỏi thân máy cao hơn nhiệt độ của thân máy khi đó.",
+            "Thân máy truyền nhiệt lượng cho nước khi nước chảy qua nó.",
+            "Nước từ két nước qua dàn lạnh đã truyền nhiệt lượng cho dàn lạnh."
+          ],
+          "image": "assets/vatly12/v12c0_33edc4_5420c169df.png"
+        },
+        {
+          "id": 3,
+          "level": "Nhận biết",
+          "topic": "Nhiệt độ & Thang nhiệt độ",
+          "question": "Công thức nào sau đây là công thức tổng quát của nguyên lý một nhiệt động lực học?",
+          "options": [
+            "$\\Delta U=A+Q.$",
+            "$\\Delta U=Q.$",
+            "$\\Delta U=A.$",
+            "$A+Q=0.$"
+          ],
+          "image": ""
+        },
+        {
+          "id": 4,
+          "level": "Nhận biết",
+          "topic": "Nhiệt độ & Thang nhiệt độ",
+          "question": "Người thợ rèn đặt miếng sắt nguội trên đe rồi đập nhiều lần liên tiếp vào miếng sắt. Theo định luật I nhiệt động lực học phát biểu nào sau đây đúng với quá trình trên?",
+          "options": [
+            "Miếng sắt nhận công, thu nhiệt của môi trường và giảm nội năng.",
+            "Miếng sắt nhận công, thu nhiệt của môi trường và tăng nội năng.",
+            "Miếng sắt nhận công, toả nhiệt ra môi trường và giảm nội năng.",
+            "Miếng sắt nhận công, toả nhiệt ra môi trường và tăng nội năng."
+          ],
+          "image": ""
+        },
+        {
+          "id": 5,
+          "level": "Nhận biết",
+          "topic": "Nhiệt độ & Thang nhiệt độ",
+          "question": "Đơn vị đo nhiệt độ trong hệ đo lường SI là.",
+          "options": [
+            "Kelvin (K).",
+            "Fahrenheit ( $^{0}$ F).",
+            "Jun(J).",
+            "Celsius ( $^{∘}$C)."
+          ],
+          "image": ""
+        },
+        {
+          "id": 6,
+          "level": "Nhận biết",
+          "topic": "Nhiệt độ & Thang nhiệt độ",
+          "question": "Nhiệt kế chất lỏng được chế tạo dựa trên nguyên tắc nào?",
+          "options": [
+            "Sự nở vì nhiệt của chất lỏng",
+            "Sự nở của chất lỏng không phụ thuộc vào nhiệt độ",
+            "Sự co lại của chất lỏng khi nhiệt độ tăng",
+            "Sự nở ra của chất lỏng khi nhiệt độ giảm"
+          ],
+          "image": ""
+        },
+        {
+          "id": 7,
+          "level": "Nhận biết",
+          "topic": "Nhiệt độ & Thang nhiệt độ",
+          "question": "Trong hoạt động của máy lạnh, phát biểu nào sau đây đúng khi nói về sự tải nhiệt từ nơi có nhiệt độ thấp đến nơi có nhiệt độ cao?",
+          "options": [
+            "Ở dàn lạnh gas lỏng nhả nhiệt để giảm nhiệt độ.",
+            "Các ống đồng tải nhiệt từ căn phòng ra ngoài môi trường.",
+            "Ở dàn nóng khí gas nhận nhiệt để tăng nhiệt độ.",
+            "Khí gas tải nhiệt từ nguồn lạnh đến nguồn nóng nhờ vào máy nén."
+          ],
+          "image": ""
+        },
+        {
+          "id": 8,
+          "level": "Hiểu",
+          "topic": "Nhiệt độ & Thang nhiệt độ",
+          "question": "Một nhiệt kế có phạm vi đo từ 263 K đến 1273 K , dùng để đo nhiệt độ của các lò nung. Xác định phạm vi đo của nhiệt kế này trong thang nhiệt độ Celsius?",
+          "options": [
+            "$-10^{\\circ}C$ đến $10000^{\\circ}C$",
+            "$10^{\\circ}C$ đến $1000^{\\circ}C$",
+            "$-10^{\\circ}C$ đến $1000^{\\circ}C$",
+            "$-100^{\\circ}C$ đến $1000^{\\circ}C$"
+          ],
+          "image": ""
+        },
+        {
+          "id": 9,
+          "level": "Hiểu",
+          "topic": "Nhiệt độ & Thang nhiệt độ",
+          "question": "Bản tin dự báo thời tiết của đài VTV8 như sau: \"Quảng Nam: Nhiệt độ từ $19^{\\circ}C$ đến $28^{\\circ}C$ \". Nhiệt độ trên tương ứng với nhiệt độ nào trong thang nhiệt Kelvin?",
+          "options": [
+            "Nhiệt độ từ 19 K đến 28 K .",
+            "Nhiệt độ từ 273 K đến 292 K .",
+            "Nhiệt độ từ 273 K đến 301 K .",
+            "Nhiệt độ từ 292 K đến 301 K ."
+          ],
+          "image": ""
+        },
+        {
+          "id": 10,
+          "level": "Hiểu",
+          "topic": "Nhiệt độ & Thang nhiệt độ",
+          "question": "Bản tin dự báo thời tiết nhiệt độ của thành phố Huế như sau: Nhiệt độ từ $20^{\\circ}C$ đến $29^{\\circ}C$ . Nhiệt độ trên tương ứng với nhiệt độ nào trong thang nhiệt Kelvin?",
+          "options": [
+            "Nhiệt độ từ -253 K đến -244 K .",
+            "Nhiệt độ từ 20 K đến 29 K .",
+            "Nhiệt độ từ 293 K đến 302 K .",
+            "Nhiệt độ từ 273 K đến 292 K ."
+          ],
+          "image": ""
+        },
+        {
+          "id": 11,
+          "level": "Hiểu",
+          "topic": "Nhiệt độ & Thang nhiệt độ",
+          "question": "Một vật được làm lạnh từ $28^{\\circ}C$ xuống $3^{\\circ}C$ . Nhiệt độ của vật theo thang Kelvin giảm đi bao nhiêu Kelvin?",
+          "options": [
+            "298 K .",
+            "276 K .",
+            "31 K .",
+            "25 K ."
+          ],
+          "image": ""
+        },
+        {
+          "id": 12,
+          "level": "Hiểu",
+          "topic": "Nhiệt độ & Thang nhiệt độ",
+          "question": "Nếu làm tăng nhiệt độ của một hệ mà không làm thay đổi thể tích của nó thì nội năng của hệ sẽ",
+          "options": [
+            "tăng lên.",
+            "không thay đổi.",
+            "giảm xuống.",
+            "tăng lên sau đó giảm xuống."
+          ],
+          "image": ""
+        },
+        {
+          "id": 13,
+          "level": "Hiểu",
+          "topic": "Nhiệt độ & Thang nhiệt độ",
+          "question": "Một hệ thống đun nước có công suất $3200\\text{ W}$ và hiệu suất $25\\%$. Nếu sử dụng hệ thống đó để làm nóng $19\\text{ kg}$ nước (nhiệt dung riêng $c = 4200\\text{ J/(kg}\\cdot\\text{K)}$) trong $1\\text{ giờ}$ thì nhiệt độ của nước tăng thêm khoảng bao nhiêu độ?",
+          "options": [
+            "$39,5^{\\circ}C$",
+            "$144^{\\circ}C$",
+            "$9^{0}C$",
+            "$36^{\\circ}C$"
+          ],
+          "image": ""
+        },
+        {
+          "id": 14,
+          "level": "Vận dụng",
+          "topic": "Nhiệt độ & Thang nhiệt độ",
+          "question": "Theo định luật I của nhiệt động lực học, độ biến thiên nội năng của vật bằng tổng các đại lượng nào sau đây?",
+          "options": [
+            "Công, động năng và thế năng.",
+            "Động năng và nhiệt lượng mà vật nhận được.",
+            "Công và nhiệt lượng mà vật nhận được.",
+            "Động năng và thế năng."
+          ],
+          "image": ""
+        },
+        {
+          "id": 15,
+          "level": "Vận dụng",
+          "topic": "Nhiệt độ. Thang nhiệt độ – Nhiệt kế",
+          "question": "Nhiệt độ của một vật tăng từ $27\\ ^\\circ\\text{C}$ lên $77\\ ^\\circ\\text{C}$. Độ tăng nhiệt độ của vật tính theo thang Kelvin là",
+          "options": [
+            "$350\\text{ K}$.",
+            "$50\\text{ K}$.",
+            "$104\\text{ K}$.",
+            "$323\\text{ K}$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 16,
+          "level": "Vận dụng",
+          "topic": "Nhiệt độ. Thang nhiệt độ – Nhiệt kế",
+          "question": "Một thang nhiệt độ X chia đều có điểm nước đá đang tan là $-10\\ ^\\circ\\text{X}$ và điểm nước sôi là $110\\ ^\\circ\\text{X}$ (ở áp suất tiêu chuẩn). Nhiệt độ $40\\ ^\\circ\\text{C}$ ứng với",
+          "options": [
+            "$38\\ ^\\circ\\text{X}$.",
+            "$40\\ ^\\circ\\text{X}$.",
+            "$48\\ ^\\circ\\text{X}$.",
+            "$30\\ ^\\circ\\text{X}$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 17,
+          "level": "Vận dụng",
+          "topic": "Nhiệt độ. Thang nhiệt độ – Nhiệt kế",
+          "question": "Một nhiệt kế thuỷ ngân có chiều dài cột thuỷ ngân là $2\\text{ cm}$ ở $0\\ ^\\circ\\text{C}$ và $22\\text{ cm}$ ở $100\\ ^\\circ\\text{C}$. Khi cột thuỷ ngân dài $12\\text{ cm}$ thì nhiệt độ là",
+          "options": [
+            "$45\\ ^\\circ\\text{C}$.",
+            "$55\\ ^\\circ\\text{C}$.",
+            "$50\\ ^\\circ\\text{C}$.",
+            "$60\\ ^\\circ\\text{C}$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 18,
+          "level": "Hiểu",
+          "topic": "Nhiệt độ. Thang nhiệt độ – Nhiệt kế",
+          "question": "Cho vật A ở $60\\ ^\\circ\\text{C}$ tiếp xúc với vật B ở $40\\ ^\\circ\\text{C}$, bỏ qua trao đổi nhiệt với môi trường. Năng lượng nhiệt truyền",
+          "options": [
+            "từ A sang B cho đến khi hai vật có cùng nội năng.",
+            "từ A sang B cho đến khi A có nhiệt độ thấp hơn B.",
+            "từ B sang A cho đến khi hai vật có cùng nhiệt độ.",
+            "từ A sang B cho đến khi hai vật có cùng nhiệt độ."
+          ],
+          "image": ""
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Nhiệt độ & Thang nhiệt độ",
+          "question": "\"Chỗ thắt\" ở nhiệt kế y tế có công dụng:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Ngăn không cho thủy ngân lên ống nhiều quá."
+            },
+            {
+              "id": "b",
+              "text": "“Thắt” lại kết quả đo để bác sĩ có thể đọc được kết quả nhiệt độ cơ thể người bệnh nhân sau đó."
+            },
+            {
+              "id": "c",
+              "text": "Giữ cho mực thủy ngân đứng yên sau khi vừa lấy ra khỏi bệnh nhân."
+            },
+            {
+              "id": "d",
+              "text": "Tạo eo cho nhiệt kế có vẻ đẹp."
+            }
+          ],
+          "image": ""
+        },
+        {
+          "id": 2,
+          "level": "Hiểu",
+          "topic": "Nhiệt độ. Thang nhiệt độ – Nhiệt kế",
+          "question": "Xét hai thang đo nhiệt độ Celsius ($t$) và Kelvin ($T$) với công thức $T(\\text{K}) = t(^\\circ\\text{C}) + 273$:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Nhiệt độ của nước đá đang tan ở $1$ atm là $0^\\circ$C, tương ứng $273$ K."
+            },
+            {
+              "id": "b",
+              "text": "Mỗi độ chia trên thang Kelvin có độ lớn bằng một độ chia trên thang Celsius."
+            },
+            {
+              "id": "c",
+              "text": "Khi hai vật có nhiệt độ khác nhau tiếp xúc nhau, năng lượng nhiệt tự truyền từ vật lạnh sang vật nóng."
+            },
+            {
+              "id": "d",
+              "text": "Độ biến thiên nhiệt độ $\\Delta T = 20$ K đúng bằng $\\Delta t = 20^\\circ$C."
+            }
+          ],
+          "image": ""
+        },
+        {
+          "id": 3,
+          "level": "Hiểu",
+          "topic": "Nhiệt độ & Thang nhiệt độ",
+          "question": "Xét hoạt động của nhiệt kế thủy ngân và sự truyền năng lượng nhiệt giữa hai vật tiếp xúc:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Nguyên lí hoạt động của nhiệt kế chất lỏng dựa trên sự dãn nở vì nhiệt của chất lỏng."
+            },
+            {
+              "id": "b",
+              "text": "Khi hai vật có nhiệt độ khác nhau tiếp xúc nhau, năng lượng nhiệt tự truyền từ vật có nhiệt độ cao sang vật có nhiệt độ thấp."
+            },
+            {
+              "id": "c",
+              "text": "Trạng thái cân bằng nhiệt xảy ra khi hai vật có cùng khối lượng."
+            },
+            {
+              "id": "d",
+              "text": "Nhiệt độ $37^\\circ\\text{C}$ của cơ thể người tương ứng với $310\\text{ K}$."
+            }
+          ],
+          "image": ""
+        },
+        {
+          "id": 4,
+          "level": "Vận dụng",
+          "topic": "Nhiệt độ & Thang nhiệt độ",
+          "question": "Dưới đáy biển sâu 200m có một bọt khí có thể tích 1 cm$^{3}$ nổi lên trên mặt nước. Nhiệt độ không khí trên mặt nước là 30$^{0}$C, nhiệt độ dưới đáy biển là 4$^{0}$C. Lấy g = 10 m/s$^{2}$. Khối lượng riêng của nước biển là 1200 kg/m$^{3}$; áp suất khí quyển ngay trên mặt biển là 101300 N/m$^{2}$.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Khi nổi lên, thể tích bọt khí tăng nên số mol khí giảm."
+            },
+            {
+              "id": "b",
+              "text": "Áp suất ở độ sâu 200m dưới đáy biển là 2501300 Pa."
+            },
+            {
+              "id": "c",
+              "text": "Nhiệt độ giữa đáy biển và mặt biển chênh lệch 299 K."
+            },
+            {
+              "id": "d",
+              "text": "Thể tích bọt khí khi lên tới mặt biển là 27 cm$^{3}$."
+            }
+          ],
+          "image": ""
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Nhiệt độ & Thang nhiệt độ",
+          "question": "Nhiệt kế ở hình bên đang chỉ số đo bằng bao nhiêu K theo thang nhiệt độ Kelvin?",
+          "image": "assets/vatly12/v12c1_cca1d4_495b57a2b2.png"
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "topic": "Nhiệt độ & Thang nhiệt độ",
+          "question": "Tính khối lượng khí oxi đựng trong một bình thể tích 10 lít dưới áp suất 150 atm ở nhiệt độ $0 ^{0}C$ theo đơn vị kg và làm tròn đến chữ số thạp phân phần trăm. Biết ở điều kiện tiêu chuẩn khối lượng riêng của oxi là $1,43 kg/m^{3}$ .",
+          "image": ""
+        },
+        {
+          "id": 3,
+          "level": "Hiểu",
+          "topic": "Nhiệt độ & Thang nhiệt độ",
+          "question": "Một phòng thí nghiệm tăng nhiệt độ điều hòa từ $20^\\circ\\text{C}$ lên $28^\\circ\\text{C}$. Độ tăng nhiệt độ của không khí trong phòng theo thang Kelvin bằng bao nhiêu $\\text{K}$?",
+          "image": ""
+        },
+        {
+          "id": 4,
+          "level": "Hiểu",
+          "topic": "Nhiệt độ & Thang nhiệt độ",
+          "question": "Nhiệt độ trung bình của nước ở một hồ thủy điện là $25^\\circ\\text{C}$. Theo thang nhiệt độ Kelvin, nhiệt độ này bằng bao nhiêu $\\text{K}$ (làm tròn đến hàng đơn vị)?",
+          "image": ""
+        },
+        {
+          "id": 5,
+          "level": "Vận dụng",
+          "topic": "Nhiệt độ & Thang nhiệt độ",
+          "question": "Người ta thả hai miếng đồng, chì có cùng khối lượng vào một cốc nước nóng $70^{\\circ}C$ Sau một thời gian, nhiệt độ cuối cùng của ba miếng kim loại trên như thế nào? Chọn ý đúng. 1. Bằng nhau 2. Bằng $70^{\\circ}C$ . 3. Miếng đồng nóng hơn miếng chì 4. Miếng chì nóng hơn miếng đồng",
+          "image": "assets/vatly12/v12c1_cca1d4_a0364d0e29.png"
+        },
+        {
+          "id": 6,
+          "level": "Vận dụng",
+          "topic": "Nhiệt độ & Thang nhiệt độ",
+          "question": "Một nhiệt kế thủy ngân có vạch chia đều từ $0^\\circ\\text{C}$ ứng với chiều dài cột thủy ngân $l_0 = 2\\text{ cm}$ đến $100^\\circ\\text{C}$ ứng với $l_{100} = 22\\text{ cm}$. Khi nhúng nhiệt kế vào một chất lỏng thấy cột thủy ngân dài $11\\text{ cm}$. Nhiệt độ chất lỏng đó bằng bao nhiêu $^\\circ\\text{C}$?",
+          "image": ""
+        }
+      ]
+    },
+    "homework": {
+      "essay": [
+        {
+          "title": "Bài tập về nhà 1",
+          "description": "Tìm nhiệt độ (theo thang $^\\circ\\text{C}$ và $^\\circ\\text{F}$) mà tại đó số đọc trên nhiệt kế Celsius và nhiệt kế Fahrenheit trùng nhau.",
+          "hint": "Đặt t_C = t_F = x và giải x = 1,8 x + 32."
+        },
+        {
+          "title": "Bài tập về nhà 2",
+          "description": "Tại sao không thể dùng nhiệt kế thủy ngân thông thường để đo nhiệt độ $-50^\\circ\\text{C}$ và tại sao nhiệt kế y tế lại có một chỗ thắt ở gần bầu thủy ngân?",
+          "hint": "Điểm đông đặc của thủy ngân là khoảng -39°C."
+        }
+      ],
+      "exam": {
+        "title": "BTVN Trắc nghiệm mở rộng — Bài 3: Nhiệt độ. Thang nhiệt độ – Nhiệt kế (28 câu — 50 phút)",
+        "time_limit_minutes": 50,
+        "mcq_points_per_question": 0.25,
+        "tf_points_per_question": 1,
+        "short_points_per_question": 0.25,
+        "mcq_questions": [
+          {
+            "id": 1,
+            "level": "Nhận biết",
+            "topic": "Nhiệt độ & Thang nhiệt độ",
+            "question": "Nếu thể tích của một khối khí xác định giảm $\\frac{2}{10}$ so với thể tích ban đầu và nhiệt độ giảm 30$^{0}$C thì áp suất tăng $\\frac{1}{10}$ so với áp suất ban đầu. Nhiệt độ ban đầu của khối khí là",
+            "options": [
+              "23$^{0}$C.",
+              "250$^{0}$C.",
+              "-23$^{0}$C.",
+              "-250$^{0}$C."
+            ],
+            "image": ""
+          },
+          {
+            "id": 2,
+            "level": "Nhận biết",
+            "topic": "Nhiệt độ & Thang nhiệt độ",
+            "question": "Trong một lần lặn thử nghiệm năm 1939, tàu ngầm Squalus bị chìm tại điểm có độ sâu 73 m so với mặt nước biển. Tại địa điểm đó, nhiệt độ của nước biển ở bề mặt là $27^{\\circ}C$ và ở vị trí tàu bị chìm là $7^{\\circ}C$ . Khối lượng riêng của nước biển là $1030 kg/m^{3}$ . Áp suất khí quyển $10^{5} Pa$ . Lấy $g=9,8 m/s^{2}$ . Một chiếc chuông lặn đã được sử dụng để giải cứu 33 thủy thủ đoàn bị mắc kẹt khỏi tàu Squalus. Chuông lặn có dạng hình trụ tròn cao $2,3 m$ , mở ở đáy và đóng ở đỉnh được thả chìm theo phương thẳng đứng từ không khí xuống đáy biển. Khi chạm đáy biển, chiều cao của nước biển đi vào chuông là",
+            "options": [
+              "$2,037 m$ .",
+              "$2,123 m$ .",
+              "$1,235 m$ .",
+              "$1,064 m$ ."
+            ],
+            "image": "assets/vatly12/v12c0_b42845_f85f619b81.png"
+          },
+          {
+            "id": 3,
+            "level": "Nhận biết",
+            "topic": "Nhiệt độ & Thang nhiệt độ",
+            "question": "Trong quá trình hít vào, cơ hoành và cơ liên sườn của một người co lại, mở rộng khoang ngực và hạ thấp áp suất không khí bên trong xuống dưới môi trường xung quanh để không khí đi vào qua miệng và mũi đến phổi. Giả sử phổi của một người chứa 6000 ml không khí ở áp suất 1 atm . Nếu người đó mở rộng khoang ngực thêm 500 ml bằng cách giữ mũi và miệng đóng lại để không hít không khí vào phổi thì áp suất không khí trong phổi theo atm sẽ là bao nhiêu? Giả sử nhiệt độ không khí không đổi",
+            "options": [
+              "1,08 atm",
+              "$0,92 atm$",
+              "$0,85 atm$",
+              "$1,2 atm$"
+            ],
+            "image": "assets/vatly12/v12c0_12ebed_3d13dd9f55.png"
+          },
+          {
+            "id": 4,
+            "level": "Nhận biết",
+            "topic": "Nhiệt độ & Thang nhiệt độ",
+            "question": "Nhiệt kế thường dùng hoạt động dựa trên hiện tượng nào?",
+            "options": [
+              "Sự dãn nở vì nhiệt của chất khí.",
+              "Sự dãn nở vì nhiệt của chất rắn.",
+              "Sự dãn nở vì nhiệt của chất lỏng.",
+              "Sự dãn nở vì nhiệt của các chất."
+            ],
+            "image": ""
+          },
+          {
+            "id": 5,
+            "level": "Nhận biết",
+            "topic": "Nhiệt độ & Thang nhiệt độ",
+            "question": "Công thức nào sau đây là công thức tổng quát của nguyên lí 1 nhiệt động lực học?",
+            "options": [
+              "$\\Delta U=A+Q$ .",
+              "$\\Delta U=Q$ .",
+              "$\\Delta U=-A$ .",
+              "$A+Q=0$ ."
+            ],
+            "image": ""
+          },
+          {
+            "id": 6,
+            "level": "Nhận biết",
+            "topic": "Nhiệt độ & Thang nhiệt độ",
+            "question": "Sương muối là hiện tượng thời tiết cực đoan, gây ảnh hưởng đến quá trình sinh trưởng và phát triển của cây trồng. Khi nhiệt độ của hơi nước trong không khí giảm đột ngột xuống dưới $0^{\\circ}C$ , hơi nước chuyển từ thể khí sang thể rắn mà không qua thể lỏng. Quá trình chuyển thể này gọi là",
+            "options": [
+              "sự thăng hoa.",
+              "sự nóng chảy.",
+              "sự ngưng kết.",
+              "sự ngưng tụ."
+            ],
+            "image": "assets/vatly12/v12c0_96d688_5cdd43841f.jpg"
+          },
+          {
+            "id": 7,
+            "level": "Nhận biết",
+            "topic": "Nhiệt độ. Thang nhiệt độ – Nhiệt kế",
+            "question": "Nhiệt độ của một vật theo thang Celsius là $27^\\circ$C. Theo thang nhiệt độ Kelvin (lấy $T(\\text{K}) = t(^\\circ\\text{C}) + 273$), nhiệt độ của vật bằng:",
+            "options": [
+              "300 K.",
+              "320 K.",
+              "246 K.",
+              "54 K."
+            ],
+            "image": ""
+          },
+          {
+            "id": 8,
+            "level": "Hiểu",
+            "topic": "Nhiệt độ & Thang nhiệt độ",
+            "question": "Nếu tăng nhiệt độ của một hệ mà không làm thay đổi thể tích của nó thì nội năng của nó",
+            "options": [
+              "tăng.",
+              "giảm.",
+              "ban đầu tăng, sau đó giảm.",
+              "luôn không đổi."
+            ],
+            "image": ""
+          },
+          {
+            "id": 9,
+            "level": "Hiểu",
+            "topic": "Nhiệt độ & Thang nhiệt độ",
+            "question": "Nhiệt độ của nước giảm bao nhiêu kelvin khi đi qua máy sưởi?",
+            "options": [
+              "5 K.",
+              "278 K.",
+              "268 K.",
+              "4 K."
+            ],
+            "image": ""
+          },
+          {
+            "id": 10,
+            "level": "Nhận biết",
+            "topic": "Nhiệt độ. Thang nhiệt độ – Nhiệt kế",
+            "question": "Nhiệt độ của một vật theo thang Celsius là $34^\\circ$C. Theo thang nhiệt độ Kelvin (lấy $T(\\text{K}) = t(^\\circ\\text{C}) + 273$), nhiệt độ của vật bằng:",
+            "options": [
+              "68 K.",
+              "307 K.",
+              "327 K.",
+              "239 K."
+            ],
+            "image": ""
+          },
+          {
+            "id": 11,
+            "level": "Hiểu",
+            "topic": "Nhiệt độ & Thang nhiệt độ",
+            "question": "Trong hoạt động của máy lạnh, để tải nhiệt từ nơi có nhiệt độ thấp (phòng lạnh) đến nơi có nhiệt độ cao (môi trường). Năng lượng để làm công việc này là",
+            "options": [
+              "năng lượng nhiệt của khí gas.",
+              "năng lượng nhiệt của hệ thống ống dẫn gas.",
+              "nội năng của các phân tử gas.",
+              "điện năng nguồn điện cung cấp cho máy nén."
+            ],
+            "image": ""
+          },
+          {
+            "id": 12,
+            "level": "Hiểu",
+            "topic": "Nhiệt độ & Thang nhiệt độ",
+            "question": "Nhiệt độ của nước đã tăng bao nhiêu Kelvin khi đi qua buồng đốt?",
+            "options": [
+              "293 K .",
+              "261 K .",
+              "20 K .",
+              "10 K ."
+            ],
+            "image": ""
+          },
+          {
+            "id": 13,
+            "level": "Hiểu",
+            "topic": "Nhiệt độ & Thang nhiệt độ",
+            "question": "Để được một nhiệt kế chính xác, học sinh đó cần in các vạch đó dãn ra hay co lại bao nhiêu \\%?",
+            "options": [
+              "co bớt $10\\%$ .",
+              "dãn thêm $11\\%$ .",
+              "dãn thêm $10\\%$ .",
+              "co bớt $11\\%$ ."
+            ],
+            "image": ""
+          },
+          {
+            "id": 14,
+            "level": "Vận dụng",
+            "topic": "Nhiệt độ & Thang nhiệt độ",
+            "question": "Biểu thức nào sau đây mô tả định luật 1 của nhiệt động lực học?",
+            "options": [
+              "$\\Delta U=A-Q$ .",
+              "$\\Delta U=A+Q$ .",
+              "$U=A+Q$ .",
+              "$U=A-Q$ ."
+            ],
+            "image": ""
+          },
+          {
+            "id": 15,
+            "level": "Vận dụng",
+            "topic": "Nhiệt độ & Thang nhiệt độ",
+            "question": "Hình dưới đây biểu diễn sự thay đổi nhiệt độ theo thời gian của chất A .\nNhận xét nào sau đây không đúng?",
+            "options": [
+              "Niệt độ nóng chảy của chất A là $40^{\\circ}C$ .",
+              "Ở phút thứ 3 , chất A bắt đầu ngưng tụ.",
+              "Nhiệt độ sôi của chất A là $120^{\\circ}C$ .",
+              "Ở phút thứ 10 , chất A đang nóng chảy."
+            ],
+            "image": "assets/vatly12/v12c0_f6b197_6cce2e19ff.png"
+          },
+          {
+            "id": 16,
+            "level": "Vận dụng",
+            "topic": "Nhiệt độ & Thang nhiệt độ",
+            "question": "Tại một bệnh viện, khí oxygen được đựng trong các bình chứa có áp suất $65 atm$ và nhiệt độ $15^{o}C$ . $1 dm^{3}$ khí oxygen trong bình sẽ chiếm thể tích bao nhiêu nếu được đưa ra ngoài môi trường phòng có nhiệt độ $24^{o}C$ và áp suất $1 atm$ ?",
+            "options": [
+              "$15 dm^{3}$ .",
+              "$24 dm^{3}$ .",
+              "$67 dm^{3}$ .",
+              "$85 dm^{3}$ ."
+            ],
+            "image": ""
+          },
+          {
+            "id": 17,
+            "level": "Vận dụng",
+            "topic": "Nhiệt độ & Thang nhiệt độ",
+            "question": "Khi một khối khí trong xilanh kín bị nén từ thể tích 25dm$^{3}$ xuống còn $15dm^{3}$ thì áp suất của nó tăng thêm 20 kPa. Biết nhiệt độ của khối khí không đổi. Áp suất ban đầu của khối khí trong xilanh là",
+            "options": [
+              "30 kPa.",
+              "40 kPa.",
+              "50 kPa.",
+              "12 kPa."
+            ],
+            "image": ""
+          },
+          {
+            "id": 18,
+            "level": "Vận dụng",
+            "topic": "Nhiệt độ & Thang nhiệt độ",
+            "question": "Dụng cụ nào sau đây dùng để đo nhiệt độ?",
+            "options": [
+              "Cân đồng hồ.",
+              "Nhiệt kế.",
+              "Vôn kế.",
+              "Tốc kế."
+            ],
+            "image": ""
+          }
+        ],
+        "true_false_questions": [
+          {
+            "id": 101,
+            "level": "Hiểu",
+            "topic": "Nhiệt độ. Thang nhiệt độ – Nhiệt kế",
+            "question": "Một phòng có nhiệt độ $30\\,^\\circ\\text{C}$, sau đó được làm lạnh đến $20\\,^\\circ\\text{C}$. Lấy $T(\\text{K}) = t(^\\circ\\text{C})+273$.",
+            "items": [
+              {
+                "id": "a",
+                "text": "Nhiệt độ ban đầu của phòng là $303\\text{ K}$."
+              },
+              {
+                "id": "b",
+                "text": "Nhiệt độ phòng đã giảm $283\\text{ K}$."
+              },
+              {
+                "id": "c",
+                "text": "Nhiệt độ lúc sau theo thang Fahrenheit là $36\\,^\\circ\\text{F}$."
+              },
+              {
+                "id": "d",
+                "text": "Trong quá trình làm lạnh, nhiệt được lấy ra khỏi không khí trong phòng."
+              }
+            ],
+            "image": ""
+          },
+          {
+            "id": 2,
+            "level": "Nhận biết",
+            "topic": "Nhiệt độ & Thang nhiệt độ",
+            "question": "Một nhóm học sinh thực hiện thí nghiệm tìm hiểu về mối liên hệ giữa áp suất $(p)$ và thể tích $(V)$ của một lượng khí xác định ở nhiệt độ không đổi. Họ sử dụng bộ thí nghiệm mô tả như hình, độ chia nhỏ nhất của áp kế và xi lanh lần lượt là 1 Psi và $2m\\ell$ . Họ tiến hành thí nghiệm như sau: giữ một lượng khí xác định trong xilanh, dùng tay quay dịch chuyển chậm pittông để làm thay đổi thể tích khí; kết quả giá trị áp suất, thể tích của khí thu được theo bảng bên.",
+            "items": [
+              {
+                "id": "a",
+                "text": "Dụng cụ dùng trong thí nghiệm gồm xilanh, áp kế và oát kế."
+              },
+              {
+                "id": "b",
+                "text": "Ban đầu, giữ một lượng khí xác định trong xi lanh, kim áp kế chỉ 0 ; áp suất khí trong xi lanh lúc đó bằng áp suất khí quyển."
+              },
+              {
+                "id": "c",
+                "text": "Với kết quả thu được, giá trị k lấy đến hai chữ số có nghĩa, p đo bằng $Psi,V$ đo bằng $m\\ell$ , công thức liên hệ giữa áp suất và thể tích là $p=\\frac{1900}{V}$ ."
+              },
+              {
+                "id": "d",
+                "text": "Từ bảng số liệu, nhóm học sinh có thể vẽ đồ thị p theo $\\frac{1}{V}$ , nếu đồ thị thu được là đường cong hypebol thì kết luận được áp suất ti lệ nghịch với thể tích khí."
+              }
+            ],
+            "image": "assets/vatly12/v12c0_8871da_2104fdffc1.png"
+          },
+          {
+            "id": 103,
+            "level": "Hiểu",
+            "topic": "Nhiệt độ. Thang nhiệt độ – Nhiệt kế",
+            "question": "Nhiệt độ của một phòng học là 27 °C. Lấy T (K) = t (°C) + 273.",
+            "items": [
+              {
+                "id": "a",
+                "text": "Nhiệt độ 0 K tương ứng với 273 °C."
+              },
+              {
+                "id": "b",
+                "text": "Nhiệt độ của phòng theo thang Kelvin là 300 K."
+              },
+              {
+                "id": "c",
+                "text": "Nếu nhiệt độ phòng tăng thêm 10 °C thì cũng là tăng thêm 10 K."
+              },
+              {
+                "id": "d",
+                "text": "Có thể làm lạnh một vật xuống dưới 0 K nếu dùng máy lạnh đủ mạnh."
+              }
+            ],
+            "image": ""
+          },
+          {
+            "id": 104,
+            "level": "Hiểu",
+            "topic": "Nhiệt độ. Thang nhiệt độ – Nhiệt kế",
+            "question": "Thang Fahrenheit liên hệ với thang Celsius theo công thức t (°F) = 1,8.t (°C) + 32.",
+            "items": [
+              {
+                "id": "a",
+                "text": "Khi nhiệt độ tăng 5 °C thì số chỉ theo thang Fahrenheit tăng 9 độ."
+              },
+              {
+                "id": "b",
+                "text": "Nhiệt độ 50 °F tương ứng với 28 °C."
+              },
+              {
+                "id": "c",
+                "text": "Thân nhiệt 37 °C tương ứng với 98,6 °F."
+              },
+              {
+                "id": "d",
+                "text": "Nhiệt độ 20 °C tương ứng với 68 °F."
+              }
+            ],
+            "image": ""
+          }
+        ],
+        "short_answer_questions": [
+          {
+            "id": 1,
+            "level": "Nhận biết",
+            "topic": "Nhiệt độ & Thang nhiệt độ",
+            "question": "Một bình trụ có thể tích $5.10^{3} cm^{3}$ chứa khí $O_{2}$ ở áp suất $8,0.10^{5} Pa$ . Bình có lỗ rò rỉ nên khí trong bình dần thoát ra ngoài cho đến khi khí trong bình có áp suất bằng áp suất khí quyển. Biết áp suất khí quyển là $1,0\\cdot 10^{5} Pa$ . Giả sử nhiệt độ khí được giữ không đổi ở $27^{\\circ}C$ . Tính số gam khí đã thoát ra. (Kết quả làm tròn đến phần nguyên).",
+            "image": ""
+          },
+          {
+            "id": 2,
+            "level": "Nhận biết",
+            "topic": "Nhiệt độ & Thang nhiệt độ",
+            "question": "Trong quá trình biến đổi trạng thái từ trạng thái (1) sang trạng thái (3). Nhiệt độ ở trạng thái (3) là bao nhiêu $^{0}$C?",
+            "image": ""
+          },
+          {
+            "id": 3,
+            "level": "Hiểu",
+            "topic": "Nhiệt độ & Thang nhiệt độ",
+            "question": "Khi nhiệt độ tăng thêm  $1^{\\circ}C$  thì độ dài của một dây đồng dài 1m tăng thêm 0,017mm. Nếu độ tăng độ dài do nở vì nhiệt tỉ lệ với độ dài ban đầu và độ tăng nhiệt độ của vật thì một dây điện bằng đồng dài 50m ở nhiệt độ  $20^{\\circ}C$ , sẽ có độ dài tăng thêm bao nhiêu (milimét) ở nhiệt độ  $40^{\\circ}C$ ? (làm tròn tới số thập phân thứ ba, nếu có)",
+            "image": "assets/vatly12/v12c1_cca1d4_a0364d0e29.png"
+          },
+          {
+            "id": 4,
+            "level": "Hiểu",
+            "topic": "Nhiệt độ. Thang nhiệt độ – Nhiệt kế",
+            "question": "Nhiệt độ cơ thể người là $37^\\circ$C. Theo thang nhiệt độ Kelvin ($T = t + 273$), nhiệt độ này bằng bao nhiêu K?",
+            "image": ""
+          },
+          {
+            "id": 105,
+            "level": "Hiểu",
+            "topic": "Nhiệt độ. Thang nhiệt độ – Nhiệt kế",
+            "question": "Nhiệt độ của một lò sấy là 77 °C. Lấy T (K) = t (°C) + 273. Nhiệt độ này theo thang Kelvin bằng bao nhiêu K?",
+            "image": ""
+          },
+          {
+            "id": 106,
+            "level": "Hiểu",
+            "topic": "Nhiệt độ. Thang nhiệt độ – Nhiệt kế",
+            "question": "Một nhiệt kế Fahrenheit chỉ 104 °F khi đo thân nhiệt người đang sốt. Nhiệt độ này bằng bao nhiêu °C?",
+            "image": ""
+          }
+        ]
+      }
+    }
+  },
+  "media": {
+    "video_url": "assets/videos/vatly12/bai_03.mp4",
+    "video_title": "Video Bài giảng Lý thuyết — Bài 3: Nhiệt độ. Thang nhiệt độ – Nhiệt kế",
+    "duration_min": 2,
+    "is_ai_video": true,
+    "video_visible": true
+  },
+  "pass_score": 7.5
+}

@@ -1,0 +1,260 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 76,
+    "number": 76,
+    "number_label": "Nguyễn Khuyến 1",
+    "lesson_type": "mock_exam",
+    "semester": 1,
+    "chapter_index": 0,
+    "category": "ÔN TẬP HỌC KỲ 1",
+    "title": "Đề minh họa 1 Nguyễn Khuyến 2026",
+    "subtitle": "Đề minh họa Cuối kỳ 1 — THCS & THPT Nguyễn Khuyến (12 TN × 0,5đ + 2 Đ/S × 1,0đ + 4 TLN × 0,5đ • 45 phút)",
+    "theory_sections": [],
+    "method_types": [],
+    "sample_exercises": [],
+    "practice_exercises": [],
+    "exam": {
+      "title": "Đề minh họa 1 Nguyễn Khuyến 2026",
+      "time_limit_minutes": 45,
+      "mcq_points_per_question": 0.5,
+      "tf_points_per_question": 1,
+      "short_points_per_question": 0.5,
+      "mcq_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Làm quen với Vật lí",
+          "question": "Thành tựu nghiên cứu nào sau đây của vật lí được coi là có vai trò quan trọng trong việc mở đầu cho cuộc cách mạng công nghiệp lần thứ nhất?",
+          "options": [
+            "Nghiên cứu về lực hấp dẫn.",
+            "Nghiên cứu về cảm ứng điện từ.",
+            "Nghiên cứu về nhiệt động lực học.",
+            "Nghiên cứu về thuyết tương đối."
+          ]
+        },
+        {
+          "id": 2,
+          "level": "Hiểu",
+          "topic": "Sai số phép đo",
+          "question": "Khi đo chiều dài của chiếc bàn học, một học sinh viết được kết quả là $\\ell = 118 \\pm 3\\text{ (cm)}$. Sai số tỉ đối của phép đo đó bằng",
+          "options": [
+            "$2{,}7\\%$.",
+            "$2{,}5\\%$.",
+            "$2{,}9\\%$.",
+            "$2{,}3\\%$."
+          ]
+        },
+        {
+          "id": 3,
+          "level": "Hiểu",
+          "topic": "Đồ thị d - t",
+          "question": "Hình dưới mô tả đồ thị độ dịch chuyển – thời gian của một chiếc xe ô tô chạy trên một đường thẳng. Vận tốc trung bình của xe là",
+          "options": [
+            "$22{,}5\\text{ km/h}$.",
+            "$45\\text{ km/h}$.",
+            "$90\\text{ km/h}$.",
+            "$30\\text{ km/h}$."
+          ],
+          "image": "assets/vatly10/cac_truong/nk1_p1_c3_dt.png"
+        },
+        {
+          "id": 4,
+          "level": "Nhận biết",
+          "topic": "Sự rơi tự do",
+          "question": "Chuyển động của vật nào dưới đây có thể coi như chuyển động rơi tự do?",
+          "options": [
+            "Một vận động viên nhảy dù đang rơi khi dù đã mở.",
+            "Một chiếc thang máy đang chuyển động đi xuống.",
+            "Một chiếc lá đang rơi.",
+            "Một viên gạch rơi từ độ cao $3\\text{ m}$ xuống đất."
+          ]
+        },
+        {
+          "id": 5,
+          "level": "Hiểu",
+          "topic": "Sự rơi tự do",
+          "question": "Một vật được thả rơi tự do từ độ cao $1280\\text{ m}$ so với mặt đất. Lấy $g = 10\\text{ m/s}^2$. Thời gian để vật rơi chạm đất là",
+          "options": [
+            "$15\\text{ s}$.",
+            "$51\\text{ s}$.",
+            "$16\\text{ s}$.",
+            "$10\\text{ s}$."
+          ]
+        },
+        {
+          "id": 6,
+          "level": "Hiểu",
+          "topic": "Chuyển động ném",
+          "question": "Một vật được ném từ độ cao $H$ với vận tốc ban đầu $v_0$ theo phương nằm ngang. Nếu bỏ qua sức cản không khí thì tầm xa $L$",
+          "options": [
+            "tăng $4$ lần khi $v_0$ tăng $2$ lần.",
+            "tăng $2$ lần khi $H$ tăng $2$ lần.",
+            "giảm $2$ lần khi $v_0$ giảm $4$ lần.",
+            "giảm $2$ lần khi $H$ giảm $4$ lần."
+          ]
+        },
+        {
+          "id": 7,
+          "level": "Hiểu",
+          "topic": "Chuyển động biến đổi đều",
+          "question": "Một xe máy đang chuyển động với tốc độ $5\\text{ m/s}$ thì tăng tốc chuyển động nhanh dần đều sau $3\\text{ s}$ đạt tốc độ $8\\text{ m/s}$. Chọn gốc thời gian là lúc xe máy bắt đầu tăng tốc, chiều dương là chiều chuyển động của xe máy. Gia tốc của xe máy là",
+          "options": [
+            "$-1\\text{ m/s}^2$.",
+            "$1\\text{ m/s}^2$.",
+            "$6{,}5\\text{ m/s}^2$.",
+            "$1{,}5\\text{ m/s}^2$."
+          ]
+        },
+        {
+          "id": 8,
+          "level": "Nhận biết",
+          "topic": "Định luật 2 Newton",
+          "question": "Trong các cách viết công thức của định luật II Niu-tơn sau đây, cách viết nào đúng?",
+          "options": [
+            "$-\\vec{F} = m\\vec{a}$.",
+            "$\\vec{F} = m\\vec{a}$.",
+            "$\\vec{F} = -m\\vec{a}$.",
+            "$\\vec{F} = ma$."
+          ]
+        },
+        {
+          "id": 9,
+          "level": "Hiểu",
+          "topic": "Định luật 2 Newton",
+          "question": "Một lực không đổi tác dụng vào một vật có khối lượng $5\\text{ kg}$ làm vận tốc của nó tăng dần từ $2\\text{ m/s}$ đến $8\\text{ m/s}$ trong $3\\text{ s}$. Độ lớn của lực tác dụng vào vật là",
+          "options": [
+            "$2\\text{ N}$.",
+            "$5\\text{ N}$.",
+            "$10\\text{ N}$.",
+            "$50\\text{ N}$."
+          ]
+        },
+        {
+          "id": 10,
+          "level": "Nhận biết",
+          "topic": "Định luật 3 Newton",
+          "question": "Theo định luật III Newton thì lực và phản lực là cặp lực",
+          "options": [
+            "xuất hiện hoặc mất đi đồng thời.",
+            "cân bằng.",
+            "có cùng điểm đặt.",
+            "cùng độ lớn và cùng chiều."
+          ]
+        },
+        {
+          "id": 11,
+          "level": "Hiểu",
+          "topic": "Tổng hợp và phân tích lực",
+          "question": "Cho hai lực đồng quy $\\vec{F}_1$ và $\\vec{F}_2$ có cùng độ lớn $F_1 = F_2 = 30\\text{ N}$. Góc tạo bởi hai lực $\\vec{F}_1$ và $\\vec{F}_2$ là $120^\\circ$. Độ lớn của hợp lực bằng",
+          "options": [
+            "$60\\text{ N}$.",
+            "$30\\text{ N}$.",
+            "$30\\sqrt{2}\\text{ N}$.",
+            "$15\\sqrt{3}\\text{ N}$."
+          ]
+        },
+        {
+          "id": 12,
+          "level": "Nhận biết",
+          "topic": "Tổng hợp và phân tích lực",
+          "question": "Điều nào sau đây <strong>sai</strong> khi nói về đặc điểm của hai lực cân bằng?",
+          "options": [
+            "Cùng chiều.",
+            "Cùng giá.",
+            "Ngược chiều.",
+            "Cùng độ lớn."
+          ]
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "level": "Vận dụng",
+          "topic": "Đồ thị v - t",
+          "question": "Một quả bóng bàn được bắn ra theo phương ngang với vận tốc đầu bằng không đến va chạm vào tường và bật lại trong khoảng thời gian rất ngắn. Hình dưới là đồ thị $(v - t)$ mô tả chuyển động của quả bóng trong $20\\text{ s}$ đầu tiên.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Trong $5\\text{ s}$ đầu tiên quả bóng chuyển động nhanh dần đều với gia tốc $3\\text{ m/s}^2$."
+            },
+            {
+              "id": "b",
+              "text": "Trong $15\\text{ s}$ tiếp theo quả bóng chuyển động chậm dần đều với gia tốc $0{,}67\\text{ m/s}^2$."
+            },
+            {
+              "id": "c",
+              "text": "Quãng đường mà quả bóng bay được sau $20\\text{ s}$ là $115{,}2\\text{ m}$."
+            },
+            {
+              "id": "d",
+              "text": "Độ dịch chuyển của quả bóng sau $20\\text{ s}$ là $37{,}5\\text{ m}$."
+            }
+          ],
+          "image": "assets/vatly10/cac_truong/nk1_p2_c1_vt.png"
+        },
+        {
+          "id": 2,
+          "level": "Vận dụng",
+          "topic": "Chuyển động biến đổi đều & Lực cản",
+          "question": "Một xe bán tải khối lượng $2{,}5\\text{ tấn}$ đang di chuyển trên cao tốc với tốc độ $90\\text{ km/h}$. Các xe cần giữ khoảng cách an toàn so với xe phía trước $70\\text{ m}$. Khi xe đi trước có sự cố và dừng lại đột ngột. Để có thể dừng lại an toàn thì:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Quãng đường tối đa xe phía sau đi được từ lúc hãm phanh đến lúc dừng là $80\\text{ m}$."
+            },
+            {
+              "id": "b",
+              "text": "Gia tốc của xe là $-4{,}46\\text{ m/s}^2$."
+            },
+            {
+              "id": "c",
+              "text": "Thời gian từ lúc hãm phanh đến lúc dừng lại là $5{,}6\\text{ s}$."
+            },
+            {
+              "id": "d",
+              "text": "Lực cản tối thiểu là $11500\\text{ N}$."
+            }
+          ]
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Độ dịch chuyển và quãng đường",
+          "question": "Bạn An đi bộ từ nhà đến trường $2\\text{ km}$ rồi quay về lại nhà. Độ lớn độ dịch chuyển của bạn An trong quá trình trên bằng bao nhiêu $\\text{km}$?"
+        },
+        {
+          "id": 2,
+          "level": "Hiểu",
+          "topic": "Chuyển động ném",
+          "question": "Một vật được ném ngang với vận tốc $v_0 = 30\\text{ m/s}$, ở độ cao $h = 80\\text{ m}$. Lấy $g = 10\\text{ m/s}^2$. Tầm bay xa của vật là bao nhiêu mét?"
+        },
+        {
+          "id": 3,
+          "level": "Hiểu",
+          "topic": "Định luật 1 Newton & Cân bằng",
+          "question": "Ba quyển sách nằm yên trên một mặt bàn nằm ngang như hình vẽ. Trọng lượng của sách trên cùng, giữa và dưới cùng lần lượt là $5{,}00\\text{ N}$; $10{,}0\\text{ N}$ và $15{,}0\\text{ N}$. Hợp lực tác dụng lên sách ở giữa là bao nhiêu $\\text{N}$?",
+          "image": "assets/vatly10/cac_truong/nk1_p3_c3_books.png"
+        },
+        {
+          "id": 4,
+          "level": "Vận dụng",
+          "topic": "Định luật 2 Newton",
+          "question": "Một ô tô có khối lượng $2\\text{ tấn}$ đang chuyển động với $v_0 = 72\\text{ km/h}$ thì hãm phanh, chuyển động chậm dần đều. Biết lực hãm $3000\\text{ N}$. Quãng đường xe đi được cho đến khi dừng lại là bao nhiêu mét? (kết quả làm tròn đến hàng đơn vị)"
+        }
+      ]
+    },
+    "homework": {
+      "essay": [],
+      "exam": {
+        "mcq_questions": [],
+        "true_false_questions": [],
+        "short_answer_questions": []
+      }
+    }
+  },
+  "media": null,
+  "pass_score": 7.5
+}

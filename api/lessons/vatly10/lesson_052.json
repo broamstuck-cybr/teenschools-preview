@@ -1,0 +1,359 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 52,
+    "number": 3,
+    "number_label": "Đề số 03",
+    "lesson_type": "mock_exam",
+    "chapter_index": 0,
+    "category": "ÔN TẬP HỌC KỲ 1",
+    "title": "Đề ôn tập Cuối kỳ 1 - Vật lý 10 - Đề số 03",
+    "subtitle": "28 câu chuẩn Bộ GD&ĐT (40% Biết • 30% Hiểu • 30% Vận dụng) — 50 phút",
+    "theory_sections": [],
+    "method_types": [],
+    "sample_exercises": [],
+    "practice_exercises": [],
+    "homework": {
+      "essay_exercises": [],
+      "exam": null
+    },
+    "exam": {
+      "title": "Đề ôn tập Cuối kỳ 1 - Vật lý 10 - Đề số 03",
+      "time_limit_minutes": 50,
+      "mcq_points_per_question": 0.25,
+      "short_points_per_question": 0.25,
+      "mcq_questions": [
+        {
+          "id": 1,
+          "level": "Hiểu",
+          "question": "Tia X trong y tế chụp X-quang xương gãy được phát hiện bởi nhà vật lí nào?",
+          "options": [
+            "Antoine Becquerel.",
+            "Ernest Rutherford.",
+            "Wilhelm Röntgen.",
+            "Marie Curie."
+          ]
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "question": "Khi làm thí nghiệm với bình chứa thủy tinh chịu nhiệt (như cốc Becher, bình tam giác Erlenmeyer), cần lưu ý điều gì?",
+          "options": [
+            "Đặt cốc thủy tinh lạnh đột ngột vào bếp điện đang đỏ rực mà không có lưới tản nhiệt.",
+            "Gõ mạnh đũa thủy tinh vào thành cốc.",
+            "Đun cạn khô đáy cốc ở nhiệt độ cực cao.",
+            "Kiểm tra cốc không bị rạn nứt trước khi đun, dùng lưới ami-ăng tản nhiệt đều khi đun trên ngọn lửa."
+          ]
+        },
+        {
+          "id": 103,
+          "question": "Quả địa cầu dùng trong lớp học là ví dụ của loại mô hình nào?",
+          "options": [
+            "Mô hình toán học.",
+            "Mô hình vật chất.",
+            "Mô hình lí thuyết.",
+            "Mô hình đồ thị."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 4,
+          "level": "Hiểu",
+          "question": "Để đo đường kính trong của một ống nghiệm thủy tinh nhỏ, dụng cụ đo nào sau đây thích hợp và chính xác nhất?",
+          "options": [
+            "Thước dây thợ may.",
+            "Thước kẹp cơ khí (thước cặp).",
+            "Thước cuộn xây dựng dài $5\\text{ m}$.",
+            "Thước mét bằng gỗ chia đến centimét."
+          ]
+        },
+        {
+          "id": 5,
+          "level": "Nhận biết",
+          "question": "Một con kiến bò trên mặt bàn từ điểm A đến điểm B cách nhau $3\\text{ m}$ về hướng Đông, rồi rẽ vuông góc đi $4\\text{ m}$ về hướng Bắc đến điểm C. Quãng đường và độ lớn độ dịch chuyển của con kiến là gì?",
+          "options": [
+            "$s = 7\\text{ m}$ và $d = 7\\text{ m}$.",
+            "$s = 5\\text{ m}$ và $d = 5\\text{ m}$.",
+            "$s = 7\\text{ m}$ và $d = 5\\text{ m}$.",
+            "$s = 5\\text{ m}$ và $d = 7\\text{ m}$."
+          ]
+        },
+        {
+          "id": 6,
+          "level": "Nhận biết",
+          "question": "Một xe buýt đi quãng đường 6 km trong thành phố mất 15 phút. Tốc độ trung bình của xe buýt là:",
+          "options": [
+            "15 km/h.",
+            "30 km/h.",
+            "40 km/h.",
+            "24 km/h."
+          ]
+        },
+        {
+          "level": "Vận dụng",
+          "question": "Một lực có độ lớn không đổi tác dụng vào vật khối lượng $5\\text{ kg}$ làm tốc độ của nó tăng từ $2\\text{ m/s}$ lên $8\\text{ m/s}$ trong $3\\text{ s}$ theo hướng chuyển động. Độ lớn của lực tác dụng bằng",
+          "options": [
+            "10 N.",
+            "50 N.",
+            "2 N.",
+            "5 N."
+          ],
+          "id": 7
+        },
+        {
+          "id": 108,
+          "question": "Một viên đá rơi tự do từ độ cao $7{,}2\\text{ m}$, lấy $g = 10\\text{ m/s}^2$. Tốc độ của viên đá ngay trước khi chạm đất bằng",
+          "options": [
+            "$12\\text{ m/s}$.",
+            "$72\\text{ m/s}$.",
+            "$144\\text{ m/s}$.",
+            "$8{,}49\\text{ m/s}$."
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "level": "Hiểu",
+          "question": "Dựa vào đồ thị độ dịch chuyển – thời gian của một chất điểm chuyển động thẳng như hình vẽ. Xác định tốc độ chuyển động của chất điểm trong $4,0\\text{ s}$ đầu tiên.",
+          "image": "assets/vatly10/ck1/ck1_dt_340m_4s.jpg",
+          "options": [
+            "340 m/s.",
+            "42,5 m/s.",
+            "85 m/s.",
+            "170 m/s."
+          ],
+          "id": 9
+        },
+        {
+          "id": 110,
+          "question": "Một vật được thả rơi tự do từ trạng thái nghỉ, lấy $g = 10\\text{ m/s}^2$. Quãng đường vật rơi được sau $1{,}6\\text{ s}$ bằng",
+          "options": [
+            "$12{,}8\\text{ m}$.",
+            "$16\\text{ m}$.",
+            "$25{,}6\\text{ m}$.",
+            "$8\\text{ m}$."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "level": "Vận dụng",
+          "question": "Một xe máy đang chuyển động với tốc độ $5\\text{ m/s}$ thì tăng tốc chuyển động thẳng nhanh dần đều, sau $3\\text{ s}$ đạt tốc độ $8\\text{ m/s}$. Chọn chiều dương là chiều chuyển động, gia tốc của xe máy là",
+          "options": [
+            "$1\\text{ m/s}^2$.",
+            "$6,5\\text{ m/s}^2$.",
+            "$1,5\\text{ m/s}^2$.",
+            "$-1\\text{ m/s}^2$."
+          ],
+          "id": 11
+        },
+        {
+          "id": 112,
+          "question": "Vật làm mốc, hệ toạ độ gắn với vật mốc và đồng hồ cùng mốc thời gian tạo thành",
+          "options": [
+            "quỹ đạo.",
+            "chất điểm.",
+            "hệ quy chiếu.",
+            "hệ đơn vị."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "level": "Vận dụng",
+          "question": "Trong thí nghiệm đo gia tốc rơi tự do, học sinh đo được quãng đường rơi $s = 1,05\\text{ m}$ ($105\\text{ cm}$) và thời gian rơi trung bình $\\bar{t} = 0,46\\text{ s}$. Giá trị trung bình của $g$ xấp xỉ bằng",
+          "options": [
+            "$4,57\\text{ m/s}^2$.",
+            "$14,88\\text{ m/s}^2$.",
+            "$9,92\\text{ m/s}^2$.",
+            "$4,96\\text{ m/s}^2$."
+          ],
+          "id": 13
+        },
+        {
+          "id": 114,
+          "question": "Một ô tô khối lượng $800\\text{ kg}$ đang chạy $12\\text{ m/s}$ thì hãm phanh và dừng sau khi đi thêm $24\\text{ m}$. Coi chuyển động chậm dần đều. Lực hãm có độ lớn bằng",
+          "options": [
+            "$2400\\text{ N}$.",
+            "$400\\text{ N}$.",
+            "$4800\\text{ N}$.",
+            "$8000\\text{ N}$."
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 15,
+          "question": "Một vật đang chuyển động thẳng đều với vận tốc $v = 10\\text{ m/s}$ trên mặt bàn nhẵn. Nếu đột nhiên mọi lực tác dụng lên vật biến mất thì vật sẽ:",
+          "options": [
+            "Tiếp tục chuyển động thẳng đều với vận tốc $10\\text{ m/s}$.",
+            "Chuyển động theo đường tròn.",
+            "Dừng lại tức khắc.",
+            "Chuyển động chậm dần đều."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 116,
+          "question": "Thay thế nhiều lực tác dụng đồng thời vào một vật bằng một lực có tác dụng giống hệt gọi là",
+          "options": [
+            "cân bằng lực.",
+            "phân tích lực.",
+            "tổng hợp lực.",
+            "đo lực."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 117,
+          "question": "Muốn vặn một đai ốc quá chặt dễ dàng hơn, ta nên",
+          "options": [
+            "dùng cờ-lê có cán dài hơn.",
+            "dùng cờ-lê có cán ngắn hơn.",
+            "tác dụng lực dọc theo cán cờ-lê.",
+            "đặt tay gần đai ốc hơn."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 118,
+          "question": "Định luật I Newton còn có tên gọi là",
+          "options": [
+            "định luật quán tính.",
+            "định luật vạn vật hấp dẫn.",
+            "định luật Hooke.",
+            "định luật bảo toàn năng lượng."
+          ],
+          "level": "Nhận biết"
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "question": "Xét các khẳng định về sai số trong phép đo các đại lượng vật lí (Bài 3 Vật lí 10):",
+          "items": [
+            {
+              "id": "a",
+              "text": "Sai số ngẫu nhiên xuất hiện do những yếu tố tác động không kiểm soát được như điều kiện thời tiết, thao tác người đo."
+            },
+            {
+              "id": "b",
+              "text": "Để giảm sai số ngẫu nhiên, ta thường tiến hành đo lặp lại nhiều lần rồi lấy giá trị trung bình."
+            },
+            {
+              "id": "c",
+              "text": "Sai số tỉ đối cho biết độ chính xác của phép đo và được tính bằng $\\delta A = \\frac{\\Delta A}{\\bar{A}}\\cdot 100\\%$."
+            },
+            {
+              "id": "d",
+              "text": "Khi cộng hoặc trừ các đại lượng đo trực tiếp, sai số tỉ đối của tổng bằng tổng các sai số tỉ đối thành phần."
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "level": "Hiểu",
+          "question": "An đi xe đạp từ nhà (N) qua trạm xăng (X) tới siêu thị (S), rồi quay về nhà cất đồ, sau đó đi thẳng đến trường (T) như hình minh họa. Chọn gốc tọa độ tại nhà N, chiều dương hướng từ N sang T:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Quãng đường An đi được từ trạm xăng X tới siêu thị S là $400\\text{ m}$."
+            },
+            {
+              "id": "b",
+              "text": "Độ dịch chuyển của An khi đi từ trạm xăng X tới siêu thị S là $400\\text{ m}$."
+            },
+            {
+              "id": "c",
+              "text": "Độ dịch chuyển của An khi đi từ nhà tới siêu thị rồi quay về nhà cất đồ là $1600\\text{ m}$."
+            },
+            {
+              "id": "d",
+              "text": "Quãng đường đi được và độ lớn độ dịch chuyển của An trong toàn bộ hành trình từ đầu đến khi tới trường là bằng nhau."
+            }
+          ],
+          "image": "assets/vatly10/ck1/ck1_map_nha_truong.png"
+        },
+        {
+          "id": 103,
+          "level": "Vận dụng",
+          "question": "Để xác định gia tốc $a = \\dfrac{2s}{t^2}$ của một xe, người ta đo $s$ với sai số tỉ đối $0{,}5\\%$ và $t$ với sai số tỉ đối $1\\%$:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Phép đo gia tốc này là phép đo gián tiếp."
+            },
+            {
+              "id": "b",
+              "text": "Sai số tỉ đối của $t^2$ là $2\\%$."
+            },
+            {
+              "id": "c",
+              "text": "Sai số tỉ đối của gia tốc là $1{,}5\\%$."
+            },
+            {
+              "id": "d",
+              "text": "Phép đo thời gian góp phần vào sai số của gia tốc nhiều hơn phép đo quãng đường."
+            }
+          ]
+        },
+        {
+          "id": 104,
+          "level": "Hiểu",
+          "question": "Xét quán tính và các định luật Newton trong giao thông:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Khi xe tăng tốc đột ngột, người ngồi trên xe bị ngả về phía sau."
+            },
+            {
+              "id": "b",
+              "text": "Xe chở hàng nặng khó dừng lại hơn xe không tải khi cùng lực hãm."
+            },
+            {
+              "id": "c",
+              "text": "Tựa đầu trên ghế ô tô giúp bảo vệ cổ khi xe bị đâm từ phía sau."
+            },
+            {
+              "id": "d",
+              "text": "Xe chạy thẳng đều thì phải có hợp lực khác 0 theo hướng chuyển động."
+            }
+          ]
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 101,
+          "question": "Hai đoạn dây có chiều dài $l_1 = 60 \\pm 0{,}5\\text{ cm}$ và $l_2 = 25 \\pm 0{,}2\\text{ cm}$ được nối thẳng với nhau. Sai số tuyệt đối của tổng chiều dài bằng bao nhiêu $\\text{cm}$?",
+          "level": "Hiểu"
+        },
+        {
+          "id": 102,
+          "question": "Một xe đi $24\\text{ km}$ đầu hết $0{,}5\\text{ h}$ và $16\\text{ km}$ tiếp theo hết $0{,}5\\text{ h}$. Tốc độ trung bình của xe trên cả quãng đường bằng bao nhiêu $\\text{km/h}$?",
+          "level": "Hiểu"
+        },
+        {
+          "id": 103,
+          "question": "Từ độ cao $45\\text{ m}$, một vật được ném ngang với tốc độ $15\\text{ m/s}$. Bỏ qua sức cản không khí, lấy $g = 10\\text{ m/s}^2$. Tầm xa của vật bằng bao nhiêu $\\text{m}$?",
+          "level": "Vận dụng"
+        },
+        {
+          "level": "Vận dụng",
+          "question": "Một đoàn tàu chạy thẳng giữa hai ga có đồ thị vận tốc – thời gian ($v - t$) như hình vẽ. Tổng quãng đường tàu đi được trong $12\\text{ s}$ là bao nhiêu mét?",
+          "image": "assets/vatly10/ck1/ck1_svg_vt_2.svg?v=1798279507",
+          "id": 4
+        },
+        {
+          "level": "Nhận biết",
+          "question": "Từ đỉnh vách đá cao $h = 80\\text{ m}$, một người ném ngang viên đá với tốc độ đầu $v_0 = 25\\text{ m/s}$ như hình vẽ (lấy $g = 10\\text{ m/s}^2$, bỏ qua sức cản không khí). Tầm bay xa $L$ bằng bao nhiêu mét?",
+          "image": "assets/vatly10/ck1/ck1_svg_sa_nem_80m.svg?v=1798279507",
+          "id": 5
+        },
+        {
+          "id": 106,
+          "question": "Một vật có thể tích $2{,}5\\text{ dm}^3$ chìm hoàn toàn trong nước, khối lượng riêng của nước là $1000\\text{ kg/m}^3$, lấy $g = 10\\text{ m/s}^2$. Lực đẩy Archimedes tác dụng lên vật có độ lớn bằng bao nhiêu $\\text{N}$?",
+          "level": "Hiểu"
+        }
+      ]
+    }
+  },
+  "media": null,
+  "pass_score": 7.5
+}

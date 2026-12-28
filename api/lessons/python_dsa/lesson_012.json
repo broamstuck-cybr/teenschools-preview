@@ -1,0 +1,154 @@
+{
+  "id": 12,
+  "code": "DSA12",
+  "category": "Chương 3: CTDL Tuyến tính & Ưu tiên",
+  "title": "Hàng đợi ưu tiên (Heap / `heapq`)",
+  "subtitle": "Lấy phần tử nhỏ nhất/lớn nhất trong O(log N) — bài toán Nối dây, Top-K",
+  "difficulty": "Trung bình",
+  "visualizer": "min_heap",
+  "big_o": {
+    "best": "Xem min: O(1)",
+    "average": "Push / Pop: O(log N)",
+    "worst": "Heapify: O(N)",
+    "space": "O(N)"
+  },
+  "objectives": [
+    "Hiểu rõ bản chất cấu trúc dữ liệu / thuật toán: Hàng đợi ưu tiên (Heap / `heapq`).",
+    "Cài đặt chuẩn bằng Python 3, phân tích độ phức tạp và vận dụng giải bài tập thực chiến."
+  ],
+  "theory_sections": [
+    {
+      "heading": "1. Kiến thức trọng tâm & Cài đặt Python",
+      "content": "Module `heapq` của Python cài đặt **Min-Heap** (phần tử nhỏ nhất luôn ở vị trí `[0]`). Muốn làm **Max-Heap**, ta đẩy giá trị âm `-x` vào heap!\n\n**Bài toán kinh điển:** Nối N sợi dây với chi phí tối thiểu -> mỗi bước luôn lấy 2 sợi **ngắn nhất** nối lại bằng `heappop` rồi đẩy sợi mới vào bằng `heappush` -> O(N log N)."
+    }
+  ],
+  "sample_code": "import heapq\nn = int(input())\nh = list(map(int, input().split()))\nheapq.heapify(h)\ncost = 0\nwhile len(h) > 1:\n    a = heapq.heappop(h)\n    b = heapq.heappop(h)\n    cost += a + b\n    heapq.heappush(h, a + b)\nprint(cost)",
+  "sample_stdin": "4\n4 3 2 6",
+  "exercises": [
+    {
+      "title": "Bài 12.1: Chi phí nối dây nhỏ nhất (Connect Ropes)",
+      "level": "Trung bình",
+      "statement": "Cho N sợi dây có độ dài a[1..N]. Chi phí nối 2 sợi độ dài x và y là x + y. Tìm tổng chi phí nhỏ nhất để nối tất cả thành 1 sợi duy nhất.",
+      "input_desc": "Dòng 1: N. Dòng 2: N số nguyên dương.",
+      "output_desc": "Tổng chi phí tối thiểu.",
+      "constraints": "Chuẩn Python 3 • Giới hạn 2.5s",
+      "starter_code": "import heapq\nn = int(input())\nh = list(map(int, input().split()))\n",
+      "hints": [
+        "Chuyển list `h` thành Min-Heap bằng `heapq.heapify(h)` trong O(N).",
+        "Lặp khi `len(h) > 1`: lấy 2 phần tử nhỏ nhất `a, b`, cộng `a + b` vào tổng chi phí và đẩy `a + b` lại vào heap."
+      ],
+      "test_cases": [
+        {
+          "input": "4\n4 3 2 6",
+          "expected": "29",
+          "label": "Test mẫu 1",
+          "hidden": false
+        },
+        {
+          "input": "3\n1 2 3",
+          "expected": "9",
+          "label": "Test mẫu 2",
+          "hidden": false
+        },
+        {
+          "input": "1\n10",
+          "expected": "0",
+          "label": "Test ẩn 1",
+          "hidden": true
+        },
+        {
+          "input": "5\n5 2 3 4 1",
+          "expected": "33",
+          "label": "Test ẩn 2",
+          "hidden": true
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "mcq_points_per_question": 0.5,
+    "short_points_per_question": 1,
+    "mcq_questions": [
+      {
+        "id": 1,
+        "question": "Trọng tâm kiến thức của bài \"Hàng đợi ưu tiên (Heap / `heapq`)\" gắn với độ phức tạp trung bình nào?",
+        "options": [
+          "Push / Pop: O(log N)",
+          "O(N!)",
+          "O(2^(N²))",
+          "O(N⁴)"
+        ],
+        "level": "Biết"
+      },
+      {
+        "id": 2,
+        "question": "Cấu trúc / kỹ thuật chính được nhấn mạnh trong bài \"Hàng đợi ưu tiên (Heap / `heapq`)\" là gì?",
+        "options": [
+          "O(log N)",
+          "Bubble Sort",
+          "In ấn thuần túy",
+          "Không liên quan thuật toán"
+        ],
+        "level": "Biết"
+      },
+      {
+        "id": 3,
+        "question": "Khi chạy mã Python trên bộ test lớn, yếu tố nào quyết định tránh lỗi TLE?",
+        "options": [
+          "Chọn đúng cấu trúc dữ liệu và thuật toán tối ưu độ phức tạp",
+          "Đặt tên biến ngắn",
+          "Xóa comment",
+          "Viết trên 1 dòng"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 4,
+        "question": "Phát biểu nào đúng nhất về bộ nhớ sử dụng của bài \"Hàng đợi ưu tiên (Heap / `heapq`)\"?",
+        "options": [
+          "O(N)",
+          "Luôn là O(2^N)",
+          "Không dùng RAM",
+          "Luôn lớn hơn 10GB"
+        ],
+        "level": "Hiểu"
+      }
+    ],
+    "true_false_questions": [
+      {
+        "id": 1,
+        "question": "Đánh giá đúng/sai về bài \"Hàng đợi ưu tiên (Heap / `heapq`)\":",
+        "items": [
+          {
+            "id": "a",
+            "text": "Có thể cài đặt hiệu quả trực tiếp bằng thư viện chuẩn Python 3.",
+            "statement": "Có thể cài đặt hiệu quả trực tiếp bằng thư viện chuẩn Python 3."
+          },
+          {
+            "id": "b",
+            "text": "Cần phân tích độ phức tạp trước khi code để đảm bảo vượt qua bộ test giới hạn thời gian.",
+            "statement": "Cần phân tích độ phức tạp trước khi code để đảm bảo vượt qua bộ test giới hạn thời gian."
+          },
+          {
+            "id": "c",
+            "text": "Chỉ cần chạy đúng với 1 test mẫu nhỏ là chắc chắn đúng với mọi test biên và test lớn.",
+            "statement": "Chỉ cần chạy đúng với 1 test mẫu nhỏ là chắc chắn đúng với mọi test biên và test lớn."
+          },
+          {
+            "id": "d",
+            "text": "Trực quan hóa từng bước chạy giúp phát hiện lỗi logic nhanh hơn.",
+            "statement": "Trực quan hóa từng bước chạy giúp phát hiện lỗi logic nhanh hơn."
+          }
+        ]
+      }
+    ],
+    "short_answer_questions": [
+      {
+        "id": 1,
+        "question": "Từ khóa tiếng Anh cốt lõi đại diện cho bài học này là gì? (Gợi ý: O(log N))",
+        "unit": ""
+      }
+    ]
+  },
+  "homework": "Vận dụng kiến thức bài \"Hàng đợi ưu tiên (Heap / `heapq`)\" để giải thêm 2 bài luyện tập mở rộng trên lớp hoặc đề thi Tin học trẻ tương ứng."
+}

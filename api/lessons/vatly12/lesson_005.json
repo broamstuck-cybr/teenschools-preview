@@ -1,0 +1,885 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 5,
+    "number": 5,
+    "number_label": "Bài 5",
+    "lesson_type": "lesson",
+    "chapter_index": 1,
+    "slug": "bai-5-vatly12",
+    "category": "CHƯƠNG I: VẬT LÍ NHIỆT",
+    "title": "Nhiệt nóng chảy riêng",
+    "subtitle": "Khái niệm, công thức nhiệt nóng chảy riêng, thí nghiệm xác định λ của nước đá và bài toán chuyển thể rắn–lỏng (SGK KNTT — Bài 5)",
+    "theory_sections": [
+      {
+        "heading": "1. Khái niệm và công thức Nhiệt nóng chảy riêng ($\\lambda$)",
+        "content": "<div class=\"p-4 rounded-xl bg-slate-950/75 border border-slate-800 space-y-2.5\">\n<p><strong class=\"text-sky-300\">Nhiệt nóng chảy riêng $\\lambda$</strong> của một chất là nhiệt lượng cần truyền cho $1\\text{ kg}$ chất đó chuyển hoàn toàn từ thể rắn sang thể lỏng tại nhiệt độ nóng chảy xác định. Đơn vị: $\\text{J/kg}$.</p><div class=\"p-3 rounded-lg bg-sky-950/35 border border-sky-700/40 text-center my-2\">$$Q_{\\text{nc}} = \\lambda \\cdot m$$</div>\n<p class=\"text-xs sm:text-sm text-slate-300\">Ví dụ: Nước đá ở $0^\\circ\\text{C}$ có $\\lambda \\approx 3{,}34 \\times 10^5\\text{ J/kg}$; chì có $\\lambda \\approx 0{,}25\\times 10^5\\text{ J/kg}$.</p></div>"
+      },
+      {
+        "heading": "2. Thí nghiệm đo nhiệt nóng chảy riêng của nước đá",
+        "content": "<div class=\"p-4 rounded-xl bg-slate-950/75 border border-slate-800 space-y-2.5\">\n<p>Cho $m$ ($\\text{kg}$) nước đá đang tan ở $0^\\circ\\text{C}$ vào nhiệt lượng kế có dây nung công suất $P$, đọc thời gian $\\tau_M$ để toàn bộ đá tan hết trên đồ thị $t(\\tau)$ (giai đoạn nằm ngang $t = 0^\\circ\\text{C}$):</p><div class=\"p-3 rounded-lg bg-sky-950/35 border border-sky-700/40 text-center my-2\">$$\\lambda = \\frac{P \\cdot \\tau_M}{m}$$</div><div class=\"p-3 rounded-lg bg-amber-950/35 border border-amber-700/40 text-xs sm:text-sm text-amber-200\">⚠️ Chú ý thí nghiệm thực tế: Cần trừ đi phần nước đá tự tan do nhiệt môi trường (đo với hai mẫu hoặc xác định đoạn nằm ngang chính xác khi cấp công suất $P$).</div></div>"
+      },
+      {
+        "heading": "3. Bài toán nâng nhiệt và làm nóng chảy hoàn toàn / một phần",
+        "content": "<div class=\"p-4 rounded-xl bg-slate-950/75 border border-slate-800 space-y-2.5\">\n<p>Để làm nóng chảy hoàn toàn $m$ ($\\text{kg}$) vật rắn từ nhiệt độ $t_1 < t_{\\text{nc}}$: $Q = m c_{\\text{rắn}} (t_{\\text{nc}} - t_1) + \\lambda m$. Trong bài toán thả đá vào nước, cần kiểm tra xem đá tan hết hay chỉ tan một phần ở $0^\\circ\\text{C}$.</p></div>"
+      }
+    ],
+    "method_types": [
+      {
+        "id": 1,
+        "type_number": 1,
+        "type_title": "Dạng 1: Tính nhiệt lượng làm nóng chảy vật qua nhiều giai đoạn",
+        "method_html": "<ul class='list-disc pl-5 space-y-1'><li>Bước 1: Nâng nhiệt độ từ $t_1$ đến nhiệt độ nóng chảy $t_{\\text{nc}}$ bằng $c_{\\text{rắn}}$.</li><li>Bước 2: Nóng chảy hoàn toàn ở $t_{\\text{nc}}$ bằng $Q_{\\text{nc}} = \\lambda m$.</li><li>Bước 3 (nếu có): Tiếp tục tăng nhiệt độ ở thể lỏng dùng $c_{\\text{lỏng}}$.</li></ul>",
+        "example": {
+          "title": "Ví dụ 1",
+          "badge": "Hiểu",
+          "question": "Tính nhiệt lượng cần thiết để làm tan hoàn toàn $200\\text{ g}$ nước đá từ $-10^\\circ\\text{C}$ thành nước ở $25^\\circ\\text{C}$. Biết $c_{\\text{đá}} = 2100\\text{ J/(kg}\\cdot\\text{K)}$, $c_{\\text{nước}} = 4200\\text{ J/(kg}\\cdot\\text{K)}$, $\\lambda = 3{,}34\\times 10^5\\text{ J/kg}$.",
+          "solution": "<p>Đổi $m = 0{,}2\\text{ kg}$.<br>$Q_1 = 0{,}2 \\cdot 2100 \\cdot (0 - (-10)) = 4200\\text{ J}$.<br>$Q_2 = 0{,}2 \\cdot 3{,}34\\times 10^5 = 66\\,800\\text{ J}$.<br>$Q_3 = 0{,}2 \\cdot 4200 \\cdot (25 - 0) = 21\\,000\\text{ J}$.<br>Tổng nhiệt lượng: $Q = 4200 + 66800 + 21000 = 92\\,000\\text{ J} = 92\\text{ kJ}$.</p>"
+        }
+      },
+      {
+        "id": 2,
+        "type_number": 2,
+        "type_title": "Dạng 2: Cân bằng nhiệt có xét điều kiện tan hết hay tan một phần",
+        "method_html": "<ul class='list-disc pl-5 space-y-1'><li>Tính $Q_{\\text{tỏa max}}$ khi nước ấm hạ về $0^\\circ\\text{C}$ và $Q_{\\text{thu đủ}}$ để đá tan hết ở $0^\\circ\\text{C}$.</li><li>Nếu $Q_{\\text{tỏa max}} < Q_{\\text{thu đủ}}$: cân bằng xảy ra ở $0^\\circ\\text{C}$ và đá chỉ tan một phần $\\Delta m = \\frac{Q_{\\text{tỏa max}}}{\\lambda}$. Ngược lại, đá tan hết và nước cuối cùng có $t > 0^\\circ\\text{C}$.</li></ul>",
+        "example": {
+          "title": "Ví dụ 2",
+          "badge": "Vận dụng",
+          "question": "Thả $300\\text{ g}$ nước đá ở $0^\\circ\\text{C}$ vào $500\\text{ g}$ nước ở $40^\\circ\\text{C}$. Cho $c = 4200\\text{ J/(kg}\\cdot\\text{K)}$ và $\\lambda = 3{,}36\\times 10^5\\text{ J/kg}$. Xác định nhiệt độ cuối cùng và khối lượng đá còn lại (nếu có).",
+          "solution": "<p>$Q_{\\text{tỏa max}} = 0{,}5 \\cdot 4200 \\cdot 40 = 84\\,000\\text{ J}$.<br>$Q_{\\text{tan hết}} = 0{,}3 \\cdot 3{,}36\\times 10^5 = 100\\,800\\text{ J}$.<br>Do $Q_{\\text{tỏa max}} < Q_{\\text{tan hết}}$, đá không tan hết $\\Rightarrow t_{\\text{cb}} = 0^\\circ\\text{C}$.<br>Lượng đá đã tan: $\\Delta m = \\frac{84000}{3{,}36\\times 10^5} = 0{,}25\\text{ kg} = 250\\text{ g}$. Đá còn lại $50\\text{ g}$.</p>"
+        }
+      }
+    ],
+    "sample_exercises": [
+      {
+        "title": "Ví dụ 1",
+        "badge": "Hiểu",
+        "question": "Tính nhiệt lượng cần thiết để làm tan hoàn toàn $200\\text{ g}$ nước đá từ $-10^\\circ\\text{C}$ thành nước ở $25^\\circ\\text{C}$. Biết $c_{\\text{đá}} = 2100\\text{ J/(kg}\\cdot\\text{K)}$, $c_{\\text{nước}} = 4200\\text{ J/(kg}\\cdot\\text{K)}$, $\\lambda = 3{,}34\\times 10^5\\text{ J/kg}$.",
+        "solution": "<p>Đổi $m = 0{,}2\\text{ kg}$.<br>$Q_1 = 0{,}2 \\cdot 2100 \\cdot (0 - (-10)) = 4200\\text{ J}$.<br>$Q_2 = 0{,}2 \\cdot 3{,}34\\times 10^5 = 66\\,800\\text{ J}$.<br>$Q_3 = 0{,}2 \\cdot 4200 \\cdot (25 - 0) = 21\\,000\\text{ J}$.<br>Tổng nhiệt lượng: $Q = 4200 + 66800 + 21000 = 92\\,000\\text{ J} = 92\\text{ kJ}$.</p>"
+      },
+      {
+        "title": "Ví dụ 2",
+        "badge": "Vận dụng",
+        "question": "Thả $300\\text{ g}$ nước đá ở $0^\\circ\\text{C}$ vào $500\\text{ g}$ nước ở $40^\\circ\\text{C}$. Cho $c = 4200\\text{ J/(kg}\\cdot\\text{K)}$ và $\\lambda = 3{,}36\\times 10^5\\text{ J/kg}$. Xác định nhiệt độ cuối cùng và khối lượng đá còn lại (nếu có).",
+        "solution": "<p>$Q_{\\text{tỏa max}} = 0{,}5 \\cdot 4200 \\cdot 40 = 84\\,000\\text{ J}$.<br>$Q_{\\text{tan hết}} = 0{,}3 \\cdot 3{,}36\\times 10^5 = 100\\,800\\text{ J}$.<br>Do $Q_{\\text{tỏa max}} < Q_{\\text{tan hết}}$, đá không tan hết $\\Rightarrow t_{\\text{cb}} = 0^\\circ\\text{C}$.<br>Lượng đá đã tan: $\\Delta m = \\frac{84000}{3{,}36\\times 10^5} = 0{,}25\\text{ kg} = 250\\text{ g}$. Đá còn lại $50\\text{ g}$.</p>"
+      }
+    ],
+    "practice_exercises": [
+      {
+        "id": 1,
+        "type_number": 1,
+        "level": "Hiểu",
+        "title": "Bài 1: Xác định nhiệt nóng chảy riêng từ đồ thị thí nghiệm",
+        "description": "Dùng dây nung công suất $P = 25\\text{ W}$ làm nóng chảy hoàn toàn $50\\text{ g}$ nước đá đang tan ở $0^\\circ\\text{C}$. Quan sát đồ thị thấy nhiệt độ giữ nguyên ở $0^\\circ\\text{C}$ trong khoảng thời gian $\\Delta t = 670\\text{ s}$. Tính $\\lambda$.",
+        "hint": "λ = P.Δt / m."
+      },
+      {
+        "id": 2,
+        "type_number": 2,
+        "level": "Vận dụng",
+        "title": "Bài 2: Thả nước đá vào nước nóng khi đá tan hoàn toàn",
+        "description": "Thả một cục nước đá khối lượng $100\\text{ g}$ ở $0^\\circ\\text{C}$ vào $500\\text{ g}$ nước ở $60^\\circ\\text{C}$. Tính nhiệt độ khi cân bằng nhiệt. Lấy $c = 4200\\text{ J/(kg}\\cdot\\text{K)}$, $\\lambda = 3{,}36\\times 10^5\\text{ J/kg}$.",
+        "hint": "Kiểm tra Q_tỏa max = 126 kJ > Q_tan hết = 33,6 kJ nên đá tan hết."
+      }
+    ],
+    "exam": {
+      "title": "Bài kiểm tra kết thúc Bài 5: Nhiệt nóng chảy riêng (28 câu — 50 phút)",
+      "time_limit_minutes": 50,
+      "mcq_points_per_question": 0.25,
+      "tf_points_per_question": 1,
+      "short_points_per_question": 0.25,
+      "mcq_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Nhiệt nóng chảy riêng",
+          "question": "Đơn vị nào sau đây là đơn vị của nhiệt nóng chảy riêng của vật rắn?",
+          "options": [
+            "Jun trên độ (J/độ)",
+            "Jun trên kilôgam độ (J/kg.độ)",
+            "Jun (J)",
+            "Jun trên kilôgam (J/kg)"
+          ],
+          "image": ""
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "topic": "Nhiệt nóng chảy riêng",
+          "question": "Trong hệ SI, đơn vị của nhiệt nóng chảy riêng là",
+          "options": [
+            "J/kg.",
+            "$J/K$ .",
+            "$kg/J$ .",
+            "J/(kg.K)."
+          ],
+          "image": ""
+        },
+        {
+          "id": 3,
+          "level": "Nhận biết",
+          "topic": "Cấu trúc của chất & Sự chuyển thể",
+          "question": "Hiện tượng hiệu ứng nhà kính làm Trái Đất nóng lên. Băng ở hai cực tan ra. Băng tan là quá trình nào sau đây?",
+          "options": [
+            "Quá trình nóng chảy.",
+            "Quá trình đông đặc.",
+            "Sự bay hơi.",
+            "Sự sôi."
+          ],
+          "image": "assets/vatly12/v12c0_05842a_46fe61527c.png"
+        },
+        {
+          "id": 4,
+          "level": "Nhận biết",
+          "topic": "Cấu trúc của chất & Sự chuyển thể",
+          "question": "Phát biểu nào sau đây đúng?",
+          "options": [
+            "Nhiệt kế y tế có phạm vi đo từ $35^{0}C$ đến $42^{0}C$ hay từ $308 K$ đến $315 K$ .",
+            "Nhiệt kế y tế có phạm vi đo từ $35^{0}C$ đến $42^{0}C$ hay từ $70^{0}F$ đến $84^{0}F$ .",
+            "Nhiệt độ bề mặt Mặt Trời khoảng $6000 K$ hay $6273^{o}C$ .",
+            "Khi nói nhiệt độ ngoài trời đo được là $77$ thì phải hiểu đó là $77^\\circ\\text{C}$ theo thang Celsius."
+          ],
+          "image": ""
+        },
+        {
+          "id": 5,
+          "level": "Nhận biết",
+          "topic": "Nhiệt nóng chảy riêng",
+          "question": "Nhiệt lượng cần cung cấp để làm nóng chảy hoàn toàn một khối chất rắn khối lượng $m$ ở nhiệt độ nóng chảy xác định với nhiệt nóng chảy riêng $\\lambda$ là:",
+          "options": [
+            "$Q = \\lambda m \\Delta T$.",
+            "$Q = \\lambda m$.",
+            "$Q = \\frac{\\lambda}{m}$.",
+            "$Q = m c \\Delta T$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 6,
+          "level": "Hiểu",
+          "topic": "Nhiệt nóng chảy riêng",
+          "question": "Cần cung cấp nhiệt lượng $Q = 102\\text{ kJ}$ để làm nóng chảy hoàn toàn $0{,}5\\text{ kg}$ một kim loại ở nhiệt độ nóng chảy của nó. Nhiệt nóng chảy riêng của kim loại này là:",
+          "options": [
+            "$5{,}1\\cdot 10^4\\text{ J/kg}$.",
+            "$2{,}04\\cdot 10^5\\text{ J/kg}$.",
+            "$1{,}02\\cdot 10^5\\text{ J/kg}$.",
+            "$4{,}08\\cdot 10^5\\text{ J/kg}$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 7,
+          "level": "Nhận biết",
+          "topic": "Cấu trúc của chất & Sự chuyển thể",
+          "question": "Phát biểu nào sau đây là đúng khi nói về mô hình động học phân tử ?",
+          "options": [
+            "Lực tương tác giữa các phân tử trong chất lỏng mạnh hơn so với các phân tử trong chất rắn.",
+            "Khoảng cách giữa các phân tử trong chất lỏng lớn hơn khoảng cách giữa các phân tử trong chất rắn",
+            "Các phân tử trong chất rắn chuyển động hỗn độn hơn so với các phân tử trong chất lỏng.",
+            "Các phân tử trong chất rắn có kích thước lớn hơn so với các phân tử trong chất lỏng"
+          ],
+          "image": ""
+        },
+        {
+          "id": 8,
+          "level": "Hiểu",
+          "topic": "Nhiệt nóng chảy riêng",
+          "question": "Nhiệt nóng chảy riêng của nước đá là $334\\cdot 10^{3} J/kg$ . Năng lượng được hấp thụ bởi 10,0g nước đá để chuyển hoàn toàn từ thể rắn sang thể lỏng là",
+          "options": [
+            "$3,34\\cdot 10^{3} J$",
+            "$334\\cdot 10^{4} J$",
+            "$334\\cdot 10^{3}\\text{ J}$.",
+            "$334\\cdot 10^{2} J$"
+          ],
+          "image": ""
+        },
+        {
+          "id": 9,
+          "level": "Hiểu",
+          "topic": "Nhiệt nóng chảy riêng",
+          "question": "Biết nhiệt nóng chảy riêng của nước đá là $3,34\\cdot 10^{5} J/kg$ . Nhiệt lượng cần cung cấp để làm nóng chảy 100 g nước đá ở $0^{\\circ}C$ bằng",
+          "options": [
+            "$0,34\\cdot 10^{3} J$",
+            "$33,4\\cdot 10^{7} J$",
+            "$33,4\\cdot 10^{3} J$",
+            "$3,34\\cdot 10^{7} J$"
+          ],
+          "image": ""
+        },
+        {
+          "id": 10,
+          "level": "Hiểu",
+          "topic": "Nhiệt nóng chảy riêng",
+          "question": "Trong quá trình nóng chảy của nước đá đến khi nóng chảy hoàn toàn thì nhiệt độ của nước đá",
+          "options": [
+            "tăng lên sau đó giảm xuống.",
+            "không thay đổi.",
+            "luôn giảm.",
+            "luôn tăng."
+          ],
+          "image": ""
+        },
+        {
+          "id": 11,
+          "level": "Hiểu",
+          "topic": "Nhiệt nóng chảy riêng",
+          "question": "Biết nhiệt nóng chảy riêng của nước đá bằng $334.10^{3} J/kg$ . Nhiệt lượng cần cung cấp để làm nóng chảy hoàn toàn 100 g nước đá ở $0^{\\circ}C$ là",
+          "options": [
+            "$334.10^{6}$ J.",
+            "$334.10^{3} J$ .",
+            "$33,4.10^{3} J$ .",
+            "$33,4\\cdot 10^{6} J$"
+          ],
+          "image": ""
+        },
+        {
+          "id": 12,
+          "level": "Hiểu",
+          "topic": "Nhiệt nóng chảy riêng",
+          "question": "Để làm nóng chảy một chất có khối lượng $m$ ở nhiệt độ nóng chảy, cần cung cấp một nhiệt lượng Q. Nhiệt nóng chảy riêng của chất đó được xác định bởi",
+          "options": [
+            "$\\lambda =Q+m$ .",
+            "$\\lambda =Q-m$ .",
+            "$\\lambda =Q m$ .",
+            "$\\lambda =\\frac{Q}{m}$ ."
+          ],
+          "image": ""
+        },
+        {
+          "id": 13,
+          "level": "Hiểu",
+          "topic": "Nhiệt nóng chảy riêng",
+          "question": "Biết nhiệt nóng chảy riêng của nước đá là $3,3\\cdot 10^{5} J/kg$ . Một viên nước đá khối lượng 50 g ở nhiệt độ $0^{\\circ}C$ tan chảy hoàn toàn sẽ thu từ môi trường nhiệt lượng là",
+          "options": [
+            "$1,65\\cdot 10^{7} J$ .",
+            "$66.10^{4} J$ .",
+            "$66.10^{5} J$ .",
+            "$1,65.10^{4} J$ ."
+          ],
+          "image": ""
+        },
+        {
+          "id": 14,
+          "level": "Vận dụng",
+          "topic": "Nhiệt nóng chảy riêng",
+          "question": "Một phương pháp điều trị được đề xuất cho người bị đột quỵ là ngâm mình trong bồn nước đá tại $0^{\\circ}C$ để hạ nhiệt độ cơ thể, ngăn ngừa tổn thương não. Trong một loạt thử nghiệm, bệnh nhân được làm mát cho đến khi nhiệt độ bên trong của họ đạt tới nhiệt độ $32^{\\circ}C$ . Nhiệt dung riêng của cơ thể người là 3480 $J/kg$ .K và nhiệt nóng chảy riêng của nước đá là $334.10^{3} J/kg$ , xem như nhiệt độ bình thường của cơ thể người là $37^{\\circ}C$ . Để điều trị cho một bệnh nhân nặng $70,0 kg$ , lượng đá tối thiểu ở $0^{\\circ}C$ bạn cần cho vào bồn tắm là bao nhiêu để nhiệt độ của nó duy trì ở $0^{\\circ}\\text{C}$ ?",
+          "options": [
+            "$3,65 kg$ .",
+            "$7,35 kg$ .",
+            "$5,25 kg$ .",
+            "$4,25 kg$ ."
+          ],
+          "image": "assets/vatly12/v12c0_3c01df_9b14726a08.png"
+        },
+        {
+          "id": 15,
+          "level": "Vận dụng",
+          "topic": "Nhiệt nóng chảy riêng",
+          "question": "Phương án nào sau đây nói về sự nóng chảy của mỗi chất rắn kết tinh là không đúng?",
+          "options": [
+            "Nóng chảy ở một nhiệt độ xác định.",
+            "Trong khi đang nóng chảy, nhiệt độ tiếp tục tăng.",
+            "Trong khi đang nóng chảy, nhiệt độ không thay đổi.",
+            "Nước đá nóng chảy ở $0^{\\circ}C$ ."
+          ],
+          "image": ""
+        },
+        {
+          "id": 16,
+          "level": "Vận dụng",
+          "topic": "Nhiệt nóng chảy riêng",
+          "question": "Nhiệt lượng Q cần cung cấp để làm cho m (kilôgam) chất rắn nóng chảy hoàn toàn ở nhiệt độ xác định. Nhiệt nóng chảy riêng của chất đó được tính bằng",
+          "options": [
+            "$\\lambda = \\dfrac{Q}{m}$.",
+            "$\\lambda = Q\\cdot m$.",
+            "$\\lambda = \\dfrac{m}{Q}$.",
+            "$\\lambda = Q - m$."
+          ]
+        },
+        {
+          "id": 17,
+          "level": "Vận dụng",
+          "topic": "Nhiệt nóng chảy riêng",
+          "question": "Ẩn nhiệt nóng chảy là nhiệt lượng cần cung cấp để một mẫu chất rắn kết tinh chuyển hoàn toàn sang thể lỏng ở nhiệt độ nóng chảy của nó. Giả sử người ta đun nóng chảy hoàn toàn một mẫu chất rắn kết tinh rồi để mẫu chất lỏng đó nguội đi. Ở đoạn nào của đồ thị trong hình bên, ẩn nhiệt nóng chảy được giải phóng?",
+          "options": [
+            "Đoạn $MN.$",
+            "Đoạn $NP.$",
+            "Đoạn $PQ.$",
+            "Đoạn $QR.$"
+          ],
+          "image": "assets/vatly12/v12c0_ede274_9fb004b7d0.png"
+        },
+        {
+          "id": 18,
+          "level": "Vận dụng",
+          "topic": "Nhiệt nóng chảy riêng",
+          "question": "Một khối nước đá ở $0^{\\circ}C$ có khối lượng $m_0$ nhận nhiệt lượng 396 kJ thì thấy $20\\%$ khối lượng nước đá đã bị nóng chảy. Biết nhiệt nóng chảy riêng của nước đá là $3,3\\cdot 10^{5} J/kg$ . Giá trị của $m_{0}$ bằng",
+          "options": [
+            "6 g .",
+            "$1,2 g$ .",
+            "6 kg .",
+            "$1,2 kg$ ."
+          ],
+          "image": ""
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "level": "Hiểu",
+          "topic": "Nhiệt nóng chảy riêng",
+          "question": "Xét một khối băng khối lượng $0{,}5$ kg ở $0^\\circ$C nhận nhiệt để nóng chảy hoàn toàn (biết nhiệt nóng chảy riêng của nước đá là $\\lambda = 3{,}34\\cdot 10^5$ J/kg):",
+          "items": [
+            {
+              "id": "a",
+              "text": "Trong quá trình băng đang tan thành nước lỏng ở $0^\\circ$C, nhiệt độ của khối băng giữ nguyên không đổi."
+            },
+            {
+              "id": "b",
+              "text": "Nhiệt lượng cần thiết để làm nóng chảy hoàn toàn $0{,}5$ kg băng ở $0^\\circ$C là $167$ kJ."
+            },
+            {
+              "id": "c",
+              "text": "Đơn vị của nhiệt nóng chảy riêng $\\lambda$ trong hệ SI là J/K."
+            },
+            {
+              "id": "d",
+              "text": "Nội năng của nước lỏng ở $0^\\circ$C lớn hơn nội năng của nước đá cùng khối lượng ở $0^\\circ$C."
+            }
+          ],
+          "image": ""
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "topic": "Cấu trúc của chất & Sự chuyển thể",
+          "question": "So sánh chất rắn vô định hình và chất rắn kết tinh:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Khác nhau ở chỗ chất rắn kết tinh có cấu tạo từ những kết cấu rắn có dạng hình học xác định, còn chất rắn vô định hình thì không."
+            },
+            {
+              "id": "b",
+              "text": "Giống nhau ở điểm là cả hai lọai chất rắn đều có nhiệt độ nóng chảy xác định."
+            },
+            {
+              "id": "c",
+              "text": "Chất rắn kết tinh đa tinh thể có tính đẳng hướng như chất rắn vô định hình."
+            },
+            {
+              "id": "d",
+              "text": "Giống nhau ở điểm cả hai đều có nhiệt độ nóng chảy xác định."
+            }
+          ],
+          "image": ""
+        },
+        {
+          "id": 3,
+          "level": "Hiểu",
+          "topic": "Nhiệt nóng chảy riêng",
+          "question": "Một học sinh lấy chiếc cốc bằng nhôm có chứa một viên nước đá có nhiệt độ $-18^{\\circ}C$ từ tủ lạnh và đặt lên bàn ở trong phòng, nhiệt độ trong phòng là $30^{\\circ}C$ .",
+          "items": [
+            {
+              "id": "a",
+              "text": "Sau một thời gian đặt cốc trên bàn bề mặt bên ngoài của chiếc cốc vẫn khô ráo."
+            },
+            {
+              "id": "b",
+              "text": "Viên nước đá hấp thụ nhiệt lượng từ môi trường xung quanh để nóng chảy."
+            },
+            {
+              "id": "c",
+              "text": "Trong quá trình nóng chảy, nhiệt độ của viên nước đá luôn tăng."
+            },
+            {
+              "id": "d",
+              "text": "Cho viên nước đá có khối lượng 200 g , cốc nhôm có khối lượng 50 g , nhiệt dung riêng của nước đá $2,10\\frac{kJ}{kg\\cdot K}$ , của nhôm $0,88\\frac{kJ}{kg\\cdot K}$ , nhiệt nóng chảy riêng của nước đá $334 kJ/kg$ . Nhiệt lượng môi trường cung cấp cho nước đá và cốc nhôm từ lúc lấy từ tủ lạnh ra đến khi nước đá vừa nóng chảy hoàn toàn là $74,4 kJ$ ."
+            }
+          ],
+          "image": ""
+        },
+        {
+          "id": 4,
+          "level": "Vận dụng",
+          "topic": "Nhiệt nóng chảy riêng",
+          "question": "Một nhóm học sinh thực hiện thí nghiệm khảo sát sự nóng chảy của nước đá bằng các dụng cụ thí nghiệm sau đây:\n- Bộ nguồn điện có công suất không đổi và có tích hợp đo thời gian.\n- Nhiệt lượng kế bằng nhựa có vỏ xốp kèm dây điện trở ở bên trong bình.\n- Nhiệt kế.\nTrong quá trình tiến hành thí nghiệm, nhóm học sinh thu thập số liệu. Học sinh vẽ được đồ thị phụ thuộc của nhiệt độ theo thời gian. Khi vẽ đồ thị theo một ti lệ xích quy định thì xác định được các góc $\\alpha \\approx 60^{\\circ},\\beta \\approx 40,8^{\\circ}$ . Biết nhiệt dung riêng của nước là $c_{n}=4200 J/kgK$ .",
+          "items": [
+            {
+              "id": "a",
+              "text": "Nước đá (ở trạng thái rắn) là chất rắn vô định hình."
+            },
+            {
+              "id": "b",
+              "text": "Trong quá trình nước đá nóng chảy thì nội năng tăng lên."
+            },
+            {
+              "id": "c",
+              "text": "Nhiệt dung riêng của nước đá (ở trạng thái rắn) đo được xấp xi bằng $2039 J/kg$ .K."
+            },
+            {
+              "id": "d",
+              "text": "Nhiệt nóng chảy riêng của nước đá xấp xỉ bằng $3,35\\cdot 10^{5} J/kg$ ."
+            }
+          ],
+          "image": "assets/vatly12/v12c0_9456d2_fb71198fbb.png"
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Nhiệt nóng chảy riêng",
+          "question": "Người ta thả một cục nước đá khối lượng 100g ở 0$^{o}$C vào một cốc nhôm đựng 0,4kg nước ở 20$^{o}$C đặt trong nhiệt lượng kế. Khối lượng của cốc nhôm là 0,20kg. Tính nhiệt độ ($^{o}$C) của nước trong cốc nhôm khi cục nước vừa tan hết (làm trong đến 1 chữ số thập phân). Nhiệt nóng chảy riêng của nước đá là 3,4.10$^{5}$J/kg. Nhiệt dung riêng của nhôm là 880J/kg.K và của nước là 4180 J/kg.K, của nước đá là 1800J/kg.K. Bỏ qua sự mất mát nhiệt độ do nhiệt truyền ra bên ngoài nhiệt lượng kế.",
+          "image": "assets/vatly12/v12c1_66adb8_44f04d7607.jpg"
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "topic": "Nhiệt nóng chảy riêng",
+          "question": "Biết nhiệt dung riêng của đồng là $380$ J/(kg.K) và nhiệt nóng chảy riêng của đồng ở $1084 ℃$ là $1,80.10^{5}$ J/kg. Nhiệt lượng cần cung cấp cho $2,3$ kg đồng ở $50 ℃$ để nó nóng chảy hoàn toàn ở $1084 ℃$ là $X.10^{5}$ J. Giá trị của $X$ bằng bao nhiêu? (Kết quả làm tròn đến 3 chữ số có nghĩa).",
+          "image": ""
+        },
+        {
+          "id": 3,
+          "level": "Hiểu",
+          "topic": "Nhiệt nóng chảy riêng",
+          "question": "Thả cục nước đá khối lượng 30g ở 0$^{o}$ C vào cốc nước chứa 0,2 l nước ở 20$^{o}$C. Bỏ qua nhiệt dụng của cốc. Hỏi nhiệt độ cuối của cốc nước là bao nhiêu ($^{o}$C)",
+          "image": ""
+        },
+        {
+          "id": 4,
+          "level": "Hiểu",
+          "topic": "Nhiệt nóng chảy riêng",
+          "question": "Tính nhiệt lượng( theo đơn vị kJ) cần cung cấp để làm nóng chảy hoàn toàn 500g nước đá . Biết nhiệt nóng chảy riêng của nước đá là 3,34.10$^{5}$ J/ kg.",
+          "image": ""
+        },
+        {
+          "id": 5,
+          "level": "Vận dụng",
+          "topic": "Nhiệt nóng chảy riêng",
+          "question": "Người ta thả một cục nước đá khối lượng 80g ở 0$^{o}$C vào một cốc nhôm đựng 0,4kg nước ở 20$^{o}$C đặt trong nhiệt lượng kế. Khối lượng của cốc nhôm là 0,20kg. Tính nhiệt độ của nước trong cốc nhôm (theo $^{o}$C, làm tròn đến 1 chữ số thập phân) khi cục nước vừa tan hết. Nhiệt nóng chảy riêng của nước đá là 3,4.10$^{5}$J/kg. Nhiệt dung riêng của nhôm là 880J/kg.K và của nước là 4180 J/kg.K. Bỏ qua sự mất mát nhiệt độ do nhiệt truyền ra bên ngoài nhiệt lượng kế.",
+          "image": "assets/vatly12/v12c1_66adb8_d777ac0f96.jpg"
+        },
+        {
+          "id": 6,
+          "level": "Vận dụng",
+          "topic": "Nhiệt nóng chảy riêng",
+          "question": "Thả $150\\text{ g}$ nước đá ở $0^\\circ\\text{C}$ vào $300\\text{ g}$ nước ở $50^\\circ\\text{C}$. Cho $c = 4200\\text{ J/(kg}\\cdot\\text{K)}$ và nhiệt nóng chảy riêng $\\lambda = 3{,}36\\times 10^5\\text{ J/kg}$. Nhiệt độ khi cân bằng nhiệt của hỗn hợp bằng bao nhiêu $^\\circ\\text{C}$ (làm tròn 1 chữ số thập phân)?",
+          "image": ""
+        }
+      ]
+    },
+    "homework": {
+      "essay": [
+        {
+          "title": "Bài tập về nhà 1",
+          "description": "Một lò nung công suất có ích $2\\text{ kW}$ dùng để nung chảy hoàn toàn $4\\text{ kg}$ đồng từ $27^\\circ\\text{C}$. Cho biết đồng nóng chảy ở $1084^\\circ\\text{C}$, $c_{\\text{Cu}} = 380\\text{ J/(kg}\\cdot\\text{K)}$ và $\\lambda_{\\text{Cu}} = 1{,}8\\times 10^5\\text{ J/kg}$. Tính thời gian nung.",
+          "hint": "Tính Q_nâng nhiệt + Q_nóng chảy rồi chia cho 2000 W."
+        },
+        {
+          "title": "Bài tập về nhà 2",
+          "description": "Trong công nghệ đúc đồng, tại sao nước đá lại có nhiệt nóng chảy riêng lớn hơn nhiều kim loại như chì, đồng?",
+          "hint": "Liên hệ tới liên kết hiđrô đặc biệt trong tinh thể băng và khối lượng phân tử H2O nhỏ (nhiều phân tử trên 1 kg)."
+        }
+      ],
+      "exam": {
+        "title": "BTVN Trắc nghiệm mở rộng — Bài 5: Nhiệt nóng chảy riêng (28 câu — 50 phút)",
+        "time_limit_minutes": 50,
+        "mcq_points_per_question": 0.25,
+        "tf_points_per_question": 1,
+        "short_points_per_question": 0.25,
+        "mcq_questions": [
+          {
+            "id": 1,
+            "level": "Nhận biết",
+            "topic": "Nhiệt nóng chảy riêng",
+            "question": "Trong thí nghiệm, người ta thả cục nước đá có khối lượng 45 g ( nhiệt độ $0^{\\circ}C$ ) vào một bình chứa 100 g nước ở nhiệt độ $50^{\\circ}C$ . Nhiệt độ cuối cùng của hỗn hợp là $10^{\\circ}C$ . Bỏ qua sự trao đổi nhiệt của bình chứa và môi trường xung quanh. Biết nhiệt dung riêng của nước là $4,18 kJ/kg.K$ . Nhiệt nóng chảy riêng của cục nước đá bằng",
+            "options": [
+              "$330 kJ/kg$ .",
+              "$334 J/kg$ .",
+              "$3340 kJ/kg$ .",
+              "$334 kJ/kg$ ."
+            ],
+            "image": ""
+          },
+          {
+            "id": 2,
+            "level": "Nhận biết",
+            "topic": "Nhiệt nóng chảy riêng",
+            "question": "Tình huống nào sau đây không liên quan đến hiện tượng nóng chảy?",
+            "options": [
+              "Đốt một ngọn nến.",
+              "Đun nấu mỡ vào mùa đông.",
+              "Pha nước chanh đá.",
+              "Cho nước vào tủ lạnh để làm nước đá."
+            ],
+            "image": ""
+          },
+          {
+            "id": 3,
+            "level": "Nhận biết",
+            "topic": "Nhiệt nóng chảy riêng",
+            "question": "Cho biết nước đá có nhiệt nóng chảy riêng là $\\lambda =3,4.10^{5}$ J/kg và nhiệt dung riêng $c=2,09.10^{3} J/kg.$ Nhiệt lượng cần cung cấp để làm nóng chảy cục nước đá khối lượng $50 g$ và đang có nhiệt độ $-20^{0}C$ có giá trị bằng",
+            "options": [
+              "$36 kJ$ .",
+              "$190 kJ$ .",
+              "$19 kJ$ .",
+              "$1,9 kJ$ ."
+            ],
+            "image": "assets/vatly12/v12c0_7c0c78_0945103725.png"
+          },
+          {
+            "id": 4,
+            "level": "Nhận biết",
+            "topic": "Nhiệt nóng chảy riêng",
+            "question": "Các thao tác cơ bản để đo nhiệt nóng chảy riêng của cục nước đá là:\na. Khuấy liên tục nước đá, cứ sau 2 phút lại đọc số đo trên oát kế và nhiệt độ trên nhiệt kế rồi ghi lại kết quả.\nb. Cho viên nước đá khối lượng $m(kg)$ và một it nước lạnh vào bình nhiệt lượng kế, sao cho toàn bộ điện trở chìm trong hỗn hợp nước đá.\nc. Bật nguồn điện.\nd. Cẳm đầu đo của nhiệt kế vào bình nhiệt lượng ké.\ne. Nối oát kế với nhiệt lượng kế và nguồn điện.\nThứ tự đúng các thao tác là",
+            "options": [
+              "b, d, a, c, e.",
+              "b, d, e, c, a.",
+              "b, a, c, d, e",
+              "b, d, a, e, c."
+            ],
+            "image": "assets/vatly12/v12c0_48d073_c609c8fc85.png"
+          },
+          {
+            "id": 5,
+            "level": "Nhận biết",
+            "topic": "Nhiệt nóng chảy riêng",
+            "question": "Cho nhiệt độ nóng chảy của một số chất như bảng. Khi thả một thỏi thép và một thỏi kẽm có khối lượng như nhau vào thỏi đồng cùng khối lượng đang nóng chảy. Thỏi nào nóng chảy theo đồng?\n<div class=\"overflow-x-auto my-2\"><table class=\"w-full text-xs sm:text-sm border-collapse border border-slate-500/40\"><tr><th class=\"px-2.5 py-1.5 border border-slate-500/40 font-bold bg-sky-500/10 text-center\">Chất</th><th class=\"px-2.5 py-1.5 border border-slate-500/40 font-bold bg-sky-500/10 text-center\">Thép</th><th class=\"px-2.5 py-1.5 border border-slate-500/40 font-bold bg-sky-500/10 text-center\">Đồng</th><th class=\"px-2.5 py-1.5 border border-slate-500/40 font-bold bg-sky-500/10 text-center\">Chì</th><th class=\"px-2.5 py-1.5 border border-slate-500/40 font-bold bg-sky-500/10 text-center\">Kẽm</th></tr><tr><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">Nhiệt độ nóng chảy $\\left(^{\\circ}C\\right)$</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">1300</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">1083</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">327</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">420</td></tr></table></div>",
+            "options": [
+              "Thỏi thép",
+              "Cả hai thỏi đều nóng chảy theo đồng.",
+              "Thỏi kẽm.",
+              "Cả hai thỏi đều không bị nóng chảy theo đồng."
+            ],
+            "image": ""
+          },
+          {
+            "id": 6,
+            "level": "Nhận biết",
+            "topic": "Nhiệt nóng chảy riêng",
+            "question": "Nhiệt lượng được truyền vào hỗn hợp nước đá để làm tan chảy một phần nước đá. Trong quá trình này, hỗn hợp nước đá",
+            "options": [
+              "thực hiện công.",
+              "có nhiệt độ tăng lên.",
+              "có nội năng tăng lên.",
+              "thực hiện công, có nhiệt độ tăng và nội năng cũng tăng."
+            ],
+            "image": ""
+          },
+          {
+            "id": 7,
+            "level": "Nhận biết",
+            "topic": "Nhiệt nóng chảy riêng",
+            "question": "Nhiệt nóng chảy riêng của nước đá là $334\\cdot 10^{3} J/kg$ . Năng lượng được hấp thụ bởi 10,0g nước đá đẻe chuyển hoàn toàn từ thể rắn sang thể lỏng là",
+            "options": [
+              "$3,34\\cdot 10^{3} J$",
+              "$334\\cdot 10^{4} J$",
+              "$334\\cdot 10^{1} J$",
+              "33,4. 10$^{2}$J"
+            ],
+            "image": ""
+          },
+          {
+            "id": 8,
+            "level": "Hiểu",
+            "topic": "Nhiệt nóng chảy riêng",
+            "question": "Tính nhiệt lượng Q cần cung cấp để làm nóng chảy 500 g nước đá ở 0$^{∘}$C. Biết nhiệt nóng chảy riêng của nước đá bằng 3, 34.10$^{5}$ J/kg.",
+            "options": [
+              "Q = 7.10$^{7}$ J.",
+              "Q = 167 J.",
+              "Q = 167 kJ.",
+              "Q = 167.10$^{6}$ J."
+            ],
+            "image": ""
+          },
+          {
+            "id": 9,
+            "level": "Hiểu",
+            "topic": "Nhiệt nóng chảy riêng",
+            "question": "Nhiệt nóng chảy riêng của nước đá $\\lambda =3,5\\cdot 10^{5}Jkg^{-1}$ . Nhiệt lượng cần cung cấp cho 5 kg nước đá ở $0^{\\circ}C$ chuyển thành nước ở cùng nhiệt độ là",
+            "options": [
+              "$15.10^{5} J$ .",
+              "$17.10^{5} J$ .",
+              "$16.10^{5} J$ .",
+              "$17,5.10^{5} J$ ."
+            ],
+            "image": ""
+          },
+          {
+            "id": 10,
+            "level": "Hiểu",
+            "topic": "Nhiệt nóng chảy riêng",
+            "question": "Chọn câu trả lời đúng. Nhiệt nóng chảy riêng của vàng là $62,8.10^{3} J/Kg$",
+            "options": [
+              "Khối vàng sẽ toả ra nhiệt lượng $62,8.10^{3} J$ khi nóng chảy hoàn toàn.",
+              "Khối vàng cần thu nhiệt lượng $62,8.10^{3}J$ để hoá lỏng.",
+              "Mỗi kg vàng toả ra nhiệt lượng $62,8.10^{3}J$ khi hoá lỏng hoàn toàn.",
+              "Khối vàng cần tỏa nhiệt lượng $62,8.10^{3}J$ để hoá lỏng."
+            ],
+            "image": ""
+          },
+          {
+            "id": 11,
+            "level": "Hiểu",
+            "topic": "Nhiệt nóng chảy riêng",
+            "question": "Nhiệt nóng chảy riêng của đồng là $1,8.10^{5} J/kg$ có ý nghĩa gì?",
+            "options": [
+              "Mỗi kilôgam đồng toả ra nhiệt lượng $1,8.10^{5} J$ khi hoá lỏng hoàn toàn.",
+              "Khối đồng cần thu nhiệt lượng $1,8.10^{5} J$ để hoá lỏng.",
+              "Khối đồng sẽ toả ra nhiệt lượng $1,8.10^{5} J$ khi nóng chảy hoàn toàn.",
+              "Mỗi kilôgam đồng cần thu nhiệt lượng $1,8.10^{5} J$ để hoá lỏng hoàn toàn ở nhiệt độ nóng chảy."
+            ],
+            "image": ""
+          },
+          {
+            "id": 12,
+            "level": "Hiểu",
+            "topic": "Nhiệt nóng chảy riêng",
+            "question": "Nhiệt lượng để làm nước đá từ $-18^{\\circ}C$ lên $0^{\\circ}C$ là",
+            "options": [
+              "1503 J",
+              "1350 J",
+              "92950 J",
+              "9450 J"
+            ],
+            "image": ""
+          },
+          {
+            "id": 13,
+            "level": "Hiểu",
+            "topic": "Nhiệt nóng chảy riêng",
+            "question": "Biết nhiệt nóng chảy riêng của nước đá là λ = 3,4. 10$^{5}$ J/kg. Nhiệt lượng Q cần cung cấp để làm nóng chảy 200 g nước đá ở 0$^{∘}$C bằng",
+            "options": [
+              "0,34. 10$^{3}$ J.",
+              "340.10$^{5}$ J.",
+              "68.10$^{7}$ J.",
+              "68.10$^{3}$ J."
+            ],
+            "image": ""
+          },
+          {
+            "id": 14,
+            "level": "Vận dụng",
+            "topic": "Nhiệt nóng chảy riêng",
+            "question": "Tính nhiệt lượng cần cung cấp cho 4 kg nước đá ở 0$^{∘}$C để chuyển nó thành nước ở $20 ^{0}C$ Biết nhiệt nóng chảy của nước đá là $\\lambda =34\\cdot 10^{4}J/kg$ và nhiệt dung riêng của nước là $4180 J/kg\\cdot K$ . Chọn đáp án đúng. MaID",
+            "options": [
+              "194400 J",
+              "164400 J",
+              "1694400 J",
+              "1894400 J"
+            ],
+            "image": ""
+          },
+          {
+            "id": 15,
+            "level": "Vận dụng",
+            "topic": "Nhiệt nóng chảy riêng",
+            "question": "Một viên nước đá khối lượng 50 gam rơi ra khỏi li nước và nằm trên mặt bàn trong không khí ở nhiệt độ 20$^{o}$C. Biết nhiệt nóng chảy của nước đá là $3,4.10^{5}J/kg$ . Biết công suất hấp thụ nhiệt từ môi trường (mặt bàn và không khí) của nước đá ở điều kiện bài toán là 28,3 J/s. Thời gian để viên đá tan hoàn toàn xấp xỉ là",
+            "options": [
+              "601 giây.",
+              "512 giây.",
+              "900 giây.",
+              "8 phút."
+            ],
+            "image": ""
+          },
+          {
+            "id": 16,
+            "level": "Vận dụng",
+            "topic": "Nhiệt nóng chảy riêng",
+            "question": "Hai cốc $A$ và cốc $B$ trong hình bên đang ở trạng thái cân bằng nhiệt, đều chứa nước và nước đá. So với nhiệt độ của nước trong cốc B thì nhiệt độ của nước trong cốc A",
+            "options": [
+              "thấp hơn.",
+              "cao hơn.",
+              "đang tăng nhanh hơn.",
+              "là bằng nhau."
+            ],
+            "image": "assets/vatly12/v12c0_267365_70f123d543.jpg"
+          },
+          {
+            "id": 17,
+            "level": "Vận dụng",
+            "topic": "Nhiệt nóng chảy riêng",
+            "question": "Nhiệt lượng cần cung cấp cho $m=5 kg$ nước đá $-10^{\\circ}C$ chuyển hoàn toàn thành nước ở $0^{\\circ}C$ xấp xi bao nhiêu MJ. Cho biết nhiệt dung riêng của nước đá là $2090 J/kg$ .K và nhiệt nóng chảy riêng của nước đá $3,4.10^{5} J/kg$ . Bỏ qua sự mất mát năng lượng ra môi trường xung quanh.",
+            "options": [
+              "2,5 MJ",
+              "$1,8MJ$",
+              "$0,5MJ$",
+              "$2,1MI$"
+            ],
+            "image": ""
+          },
+          {
+            "id": 18,
+            "level": "Vận dụng",
+            "topic": "Nhiệt nóng chảy riêng",
+            "question": "Một lò nấu luyện nhôm sử dụng điện, trung bình nấu chảy được 400 kg nhôm trong mỗi lần luyện. Biết nhiệt nóng chảy riêng của nhôm là $4.10^{5} J/kg$ . Lò nấu sử dụng điện để luyện nhôm với hiệu suất $90\\%$ . Tính lượng điện năng (theo đơn vị $kW.h$ ) cần cung cấp cho quá trình làm nóng chảy lượng nhôm trong mỗi lần luyện.",
+            "options": [
+              "$49,4 kW.h$ .",
+              "$12,3 kW.h$ .",
+              "$1,23 kW.h$ .",
+              "$4,94 kW.h$ ."
+            ],
+            "image": ""
+          }
+        ],
+        "true_false_questions": [
+          {
+            "id": 1,
+            "level": "Nhận biết",
+            "topic": "Nhiệt nóng chảy riêng",
+            "question": "Đồ thị hình bên mô tả quá trình chuyển thể của một viên nước đá có khối lượng 100 g . Cho nhiệt nóng chảy riêng của nước đá $3,4\\cdot 10^{5} J/kg$ , nhiệt dung riêng của nước là $4200 J/kgK$ .",
+            "items": [
+              {
+                "id": "a",
+                "text": "Trên đoạn AB cho biết nước đá đang tỏa nhiệt."
+              },
+              {
+                "id": "b",
+                "text": "Từ thời điểm $t=0 s$ đến thời điểm $t=300 s$ nướ c đá hấp thụ nhiệt và nóng chảy hoàn toàn ở thời điểm $t=300 s$ ."
+              },
+              {
+                "id": "c",
+                "text": "Nhiệt lượng cần cung cấp trên đoạn BC là $3,4 kJ$ ."
+              },
+              {
+                "id": "d",
+                "text": "Dùng một ấm nước có hiệu suất $80\\%$ để đun lượng nước trên đến khi bắt đầu sôi thì công suất của ấm là 250 W ."
+              }
+            ],
+            "image": "assets/vatly12/v12c0_5a51a4_d590856de3.png"
+          },
+          {
+            "id": 2,
+            "level": "Nhận biết",
+            "topic": "Nhiệt nóng chảy riêng",
+            "question": "Một nhiệt lượng kế $m=100 g$ nước ở nhiệt độ $100^{\\circ}C$ , thả vào nhiệt lượng kế một cục nước đá thứ nhất có khối lượng $m_{1}=100 g$ ở nhiệt độ $t_{1}=-10^{\\circ}C$ . Sau khi cân bằng nhiệt, tiếp tục thả vào nhiệt lượng kế một cục nước đá thứ hai giống hệt cục nước đá thứ nhất. Cho biết nhiệt dung riêng của nước là $4200 J/kg$ .K, nhiệt dung riêng của nước đá là $2100 J/kg.K$ , nhiệt nóng chảy riêng của nước đá là $3,34\\cdot 10^{5} J/kg$ . Coi rằng không có sự trao đổi nhiệt của nhiệt lượng kế với môi trường xung quanh.",
+            "items": [
+              {
+                "id": "a",
+                "text": "Khi thả viên đá vào bình nhiệt lượng kế thì viên đá tỏa nhiệt, nhiệt lượng kế thu nhiệt."
+              },
+              {
+                "id": "b",
+                "text": "Nhiệt độ của hệ khi cân bằng nhiệt lần thứ nhất là $0^{\\circ}C$ ."
+              },
+              {
+                "id": "c",
+                "text": "Lượng nước có trong nhiệt lượng kế khi cân bằng lần thứ nhất là 200 g."
+              },
+              {
+                "id": "d",
+                "text": "Lượng nước có trong nhiệt lượng kế khi cân bằng lần thứ 2 là $212,3 g$ ."
+              }
+            ],
+            "image": ""
+          },
+          {
+            "id": 3,
+            "level": "Hiểu",
+            "topic": "Nhiệt nóng chảy riêng",
+            "question": "Đổ 500 g nước ở $20^{\\circ}C$ vào nhiệt lượng kế chứa 200 g nước đá ở nhiệt độ $-5^{\\circ}C$ . Biết nhiệt dung riêng của nước đá là $2100 J/(kg.K)$ nhiệt dung riêng của nước là $4200 J/(kg.K)$ nhiệt nóng chảy riêng của nước đá là $300 kJ/kg$ .",
+            "items": [
+              {
+                "id": "a",
+                "text": "Trong thang nhiệt độ Kelvin thì nhiệt độ ban đầu của nước là 373 K."
+              },
+              {
+                "id": "b",
+                "text": "Quá trình nước đá tan dần trong cốc gọi là quá trình nóng chảy."
+              },
+              {
+                "id": "c",
+                "text": "Nhiệt lượng mà 500 g nước đã truyền để giảm từ $20^{\\circ}C$ đến $0^{\\circ}C$ là 42000 J."
+              },
+              {
+                "id": "d",
+                "text": "Nếu chỉ xét sự trao đổi nhiệt giữa nước và nước đá thì lượng nước đá còn lại trong nhiệt lượng kế khi cân bằng nhiệt là 133 g."
+              }
+            ],
+            "image": ""
+          },
+          {
+            "id": 4,
+            "level": "Vận dụng",
+            "topic": "Nhiệt nóng chảy riêng",
+            "question": "Một khối nước đá tinh khiết có khối lượng $m=1000 g$ ở $-5^{\\circ}C$ . Biết nhiệt dung riêng của nước đá là $c=2100 J/kg.K$ ; nhiệt nóng chảy riêng của nước đá $\\lambda =3,34\\cdot 10^{5} J/kg$ .",
+            "items": [
+              {
+                "id": "a",
+                "text": "Khi nước đá tan chảy nó tỏa nhiệt lượng ra môi trường."
+              },
+              {
+                "id": "b",
+                "text": "Ở điều kiện tiêu chuẩn, nước đá tinh khiết nóng chảy ở $0^{\\circ}C$ ."
+              },
+              {
+                "id": "c",
+                "text": "Nhiệt lượng cần thiết để làm cho khối nước đá tăng từ $-5^{\\circ}C$ lên đến $0^{\\circ}C$ bằng $10,5 kJ$ ."
+              },
+              {
+                "id": "d",
+                "text": "Để khối nước đá ở $-5^{\\circ}C$ nóng chảy hoàn toàn thành thể lỏng thì cần một nhiệt lượng tối thiểu là 334 kJ ."
+              }
+            ],
+            "image": ""
+          }
+        ],
+        "short_answer_questions": [
+          {
+            "id": 1,
+            "level": "Nhận biết",
+            "topic": "Nhiệt nóng chảy riêng",
+            "question": "Tính nhiệt lượng cần cung cấp (tính ra đơn vị MegaJun MJ lấy đến số thập phân thứ 2) cho 5kg nước đá ở -10$^{o}$C chuyển thành nước ở 0$^{o}$C. Cho biết nhiệt dung riêng của nước đá là 2090J/kg.K và nhiệt nóng chảy riêng của nước đá 3,4.10$^{5}$J/kg.",
+            "image": ""
+          },
+          {
+            "id": 102,
+            "level": "Nhận biết",
+            "topic": "Nhiệt độ & Thang nhiệt độ",
+            "question": "Nhiệt độ của một vật là $17\\,^\\circ\\text{C}$. Lấy $T(\\text{K}) = t(^\\circ\\text{C})+273$. Nhiệt độ của vật theo thang Kelvin bằng bao nhiêu $\\text{K}$?",
+            "image": ""
+          },
+          {
+            "id": 3,
+            "level": "Hiểu",
+            "topic": "Nhiệt nóng chảy riêng",
+            "question": "Tính nhiệt lượng (theo đơn vị kJ) cần cung cấp để làm nóng chảy hoàn toàn 1500g nước đá. Biết nhiệt nóng chảy riêng của nước đá là 3,34.10$^{5}$ J/ kg.",
+            "image": ""
+          },
+          {
+            "id": 4,
+            "level": "Hiểu",
+            "topic": "Nhiệt nóng chảy riêng",
+            "question": "Biết đồng có nhiệt độ nóng chảy $1084^\\circ\\text{C}$ và nhiệt nóng chảy riêng $\\lambda = 1{,}8\\cdot 10^5\\text{ J/kg}$. Tính nhiệt lượng ( theo đơn vị MJ lấy đến số thập phân thứ 2) cần cung cấp để làm nóng chảy hoàn toàn 2kg đồng ở 20$^{0}$C. Biết nhiệt dung riêng của đồng là 380 J/kg.K",
+            "image": "assets/vatly12/v12c1_66adb8_2b40197641.jpg"
+          },
+          {
+            "id": 5,
+            "level": "Vận dụng",
+            "topic": "Nhiệt nóng chảy riêng",
+            "question": "Một thỏi nhôm có khối lượng l,0kg ở 8°C. Cần cung cấp nhiệt lượng Q bằng bao nhiêu kJ để làm nóng chảy hoàn toàn thỏi nhôm này. Nhôm nóng chảy ở 658°C, nhiệt nóng chảy riêng của nhôm là 3,9.10$^{5}$J/Kg và nhiệt dung riêng của nhôm là 880J/kg.K",
+            "image": "assets/vatly12/v12c1_66adb8_d777ac0f96.jpg"
+          },
+          {
+            "id": 6,
+            "level": "Vận dụng",
+            "topic": "Nhiệt nóng chảy riêng",
+            "question": "Một thỏi nhôm có khối lượng 500 g ở 20°C. Tính nhiệt lượng Q (tính ra đơn vị kJ) cần cung cấp để làm nóng chảy hoàn toàn thỏi nhôm này. Nhôm nóng chảy ở 658°C, nhiệt nóng chảy riêng của nhôm là 3,9.10$^{5}$J/Kg và nhiệt dung riêng của nhôm là 880J/kg.K",
+            "image": "assets/vatly12/v12c1_66adb8_44f04d7607.jpg"
+          }
+        ]
+      }
+    }
+  },
+  "media": {
+    "video_url": "assets/videos/vatly12/bai_05.mp4",
+    "video_title": "Video Bài giảng Lý thuyết — Bài 5: Nhiệt nóng chảy riêng",
+    "duration_min": 2,
+    "is_ai_video": true,
+    "video_visible": true
+  },
+  "pass_score": 7.5
+}

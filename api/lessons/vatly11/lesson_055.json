@@ -1,0 +1,255 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 55,
+    "number": 55,
+    "number_label": "Đề Nguyễn Khuyến 1",
+    "lesson_type": "mock_exam",
+    "semester": 1,
+    "chapter_index": 0,
+    "category": "ÔN TẬP HỌC KỲ 1",
+    "title": "Đề minh họa 1 Nguyễn Khuyến 2027",
+    "subtitle": "Trích từ Đề ôn tập số 1 đề cương CKI Vật lí 11 THCS & THPT Nguyễn Khuyến • 12 TN (6,0đ) + 2 Đ/S (2,0đ) + 4 TLN (2,0đ) • 45 phút",
+    "theory_sections": [],
+    "method_types": [],
+    "sample_exercises": [],
+    "practice_exercises": [],
+    "exam": {
+      "title": "Đề minh họa 1 Nguyễn Khuyến 2027",
+      "time_limit_minutes": 45,
+      "mcq_points_per_question": 0.5,
+      "tf_points_per_question": 1,
+      "short_points_per_question": 0.5,
+      "mcq_questions": [
+        {
+          "id": 1,
+          "level": "Hiểu",
+          "topic": "Chu kì con lắc đơn",
+          "question": "Một con lắc đơn dao động trong trường trọng lực của Trái Đất với khoảng thời gian giữa hai lần liên tiếp quả nặng ở vị trí cao nhất là $0{,}5\\text{ s}$. Chu kì dao động của con lắc là",
+          "options": [
+            "$2\\text{ s}$.",
+            "$1\\text{ s}$.",
+            "$4\\text{ s}$.",
+            "$0{,}5\\text{ s}$."
+          ]
+        },
+        {
+          "id": 2,
+          "level": "Hiểu",
+          "topic": "Đặc điểm sóng cơ",
+          "question": "Một sóng cơ học truyền trong môi trường vật chất đàn hồi, đồng nhất và đẳng hướng, từ điểm $A$ đến điểm $B$, nhận xét nào dưới đây là <strong>đúng</strong>?",
+          "options": [
+            "Chu kì dao động tại $A$ khác chu kì dao động tại $B$.",
+            "Dao động tại $A$ trễ pha hơn dao động tại $B$.",
+            "Biên độ dao động tại $A$ lớn hơn biên độ dao động tại $B$.",
+            "Tốc độ truyền sóng tại $A$ lớn hơn tốc độ truyền sóng tại $B$."
+          ]
+        },
+        {
+          "id": 3,
+          "level": "Nhận biết",
+          "topic": "Dao động tắt dần",
+          "question": "Một con lắc lò xo dao động tắt dần, nguyên nhân tắt dần của dao động này là do",
+          "options": [
+            "kích thích ban đầu.",
+            "vật nhỏ của con lắc.",
+            "ma sát.",
+            "lò xo."
+          ]
+        },
+        {
+          "id": 4,
+          "level": "Nhận biết",
+          "topic": "Thang sóng điện từ",
+          "question": "Tia Rơn-ghen có",
+          "options": [
+            "cùng bản chất với sóng âm.",
+            "bước sóng lớn hơn bước sóng của tia hồng ngoại.",
+            "cùng bản chất với sóng vô tuyến.",
+            "điện tích âm."
+          ]
+        },
+        {
+          "id": 5,
+          "level": "Nhận biết",
+          "topic": "Sóng âm",
+          "question": "Khi nói về sóng âm, phát biểu nào dưới đây là <strong>sai</strong>?",
+          "options": [
+            "Sóng cơ có tần số nhỏ hơn $16\\text{ Hz}$ gọi là sóng hạ âm.",
+            "Sóng cơ có tần số lớn hơn $20000\\text{ Hz}$ gọi là sóng siêu âm.",
+            "Sóng hạ âm không truyền được trong chân không.",
+            "Sóng siêu âm truyền được trong chân không."
+          ]
+        },
+        {
+          "id": 6,
+          "level": "Hiểu",
+          "topic": "Phương trình sóng",
+          "question": "Một sóng ngang truyền theo chiều dương trục $Ox$, có phương trình sóng là $u = 6\\cos(4\\pi t - 0{,}02\\pi x)$, trong đó $u$ và $x$ tính bằng $\\text{cm}$, $t$ tính bằng $\\text{s}$. Sóng này có bước sóng là",
+          "options": [
+            "$150\\text{ cm}$.",
+            "$50\\text{ cm}$.",
+            "$100\\text{ cm}$.",
+            "$200\\text{ cm}$."
+          ]
+        },
+        {
+          "id": 7,
+          "level": "Hiểu",
+          "topic": "Giao thoa sóng nước",
+          "question": "Trong một thí nghiệm về giao thoa sóng nước, hai nguồn sóng kết hợp dao động cùng pha tại hai điểm $A$ và $B$ cách nhau $16\\text{ cm}$. Sóng truyền trên mặt nước với bước sóng $3\\text{ cm}$. Trên đoạn $AB$, số điểm mà tại đó phần tử nước dao động với biên độ cực đại là",
+          "options": [
+            "$10$.",
+            "$12$.",
+            "$11$.",
+            "$9$."
+          ]
+        },
+        {
+          "id": 8,
+          "level": "Nhận biết",
+          "topic": "Đồ thị sóng ngang",
+          "question": "Hình vẽ bên là hình dạng của một đoạn dây có sóng ngang hình sin chạy qua. Trong đó các phần tử dao động theo phương $Ou$, với vị trí cân bằng có li độ $u = 0$. Bước sóng của sóng này bằng",
+          "options": [
+            "$12\\text{ cm}$.",
+            "$12\\text{ mm}$.",
+            "$2\\text{ mm}$.",
+            "$2\\text{ cm}$."
+          ],
+          "image": "assets/vatly11/nguyenkhuyen/nk1_p1_c8_song_ux.svg?v=1798279507"
+        },
+        {
+          "id": 9,
+          "level": "Nhận biết",
+          "topic": "So sánh sóng điện từ và sóng cơ",
+          "question": "Sóng điện từ và sóng cơ học <strong>không</strong> có chung tính chất là",
+          "options": [
+            "mang năng lượng.",
+            "truyền được trong chân không.",
+            "sóng ngang.",
+            "phản xạ, khúc xạ, nhiễu xạ."
+          ]
+        },
+        {
+          "id": 10,
+          "level": "Nhận biết",
+          "topic": "Sóng âm",
+          "question": "Phát biểu nào sau đây là <strong>sai</strong> khi nói về sóng âm?",
+          "options": [
+            "Sóng âm truyền trong nước với tốc độ lớn hơn trong không khí.",
+            "Khi sóng âm truyền từ không khí vào nước thì bước sóng tăng.",
+            "Tốc độ truyền âm phụ thuộc vào tính chất của môi trường.",
+            "Tốc độ truyền âm trong không khí xấp xỉ bằng tốc độ truyền âm trong chân không."
+          ]
+        },
+        {
+          "id": 11,
+          "level": "Nhận biết",
+          "topic": "Thang sóng điện từ",
+          "question": "Có bốn bức xạ: ánh sáng nhìn thấy, tia hồng ngoại, tia X và tia $\\gamma$. Các bức xạ này được sắp xếp theo thứ tự bước sóng tăng dần là",
+          "options": [
+            "tia X, ánh sáng nhìn thấy, tia $\\gamma$, tia hồng ngoại.",
+            "tia $\\gamma$, tia X, tia hồng ngoại, ánh sáng nhìn thấy.",
+            "tia $\\gamma$, tia X, ánh sáng nhìn thấy, tia hồng ngoại.",
+            "tia $\\gamma$, ánh sáng nhìn thấy, tia X, tia hồng ngoại."
+          ]
+        },
+        {
+          "id": 12,
+          "level": "Nhận biết",
+          "topic": "Các đại lượng đặc trưng của sóng",
+          "question": "Mối liên hệ giữa bước sóng $\\lambda$, vận tốc truyền sóng $v$, chu kì $T$ và tần số $f$ của một sóng là",
+          "options": [
+            "$\\lambda = \\dfrac{v}{T} = vf$.",
+            "$v = \\dfrac{1}{f} = \\dfrac{T}{\\lambda}$.",
+            "$\\lambda = \\dfrac{T}{v} = \\dfrac{f}{v}$.",
+            "$f = \\dfrac{1}{T} = \\dfrac{v}{\\lambda}$."
+          ]
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "level": "Vận dụng",
+          "topic": "Sóng dừng một đầu cố định, một đầu tự do",
+          "question": "Một dây cao su căng ngang, một đầu gắn với nguồn dao động (xem như cố định) với tần số $90\\text{ Hz}$, một đầu tự do. Trên dây hình thành một sóng dừng như hình vẽ bên dưới. Chiều dài dây khi chưa dao động là $180\\text{ cm}$. Xét tính đúng, sai của các phát biểu sau:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Trên dây đang có $4$ bụng sóng."
+            },
+            {
+              "id": "b",
+              "text": "Hai nút sóng liên tiếp trên dây cách nhau $20\\text{ cm}$."
+            },
+            {
+              "id": "c",
+              "text": "Bước sóng của sóng đang truyền trên dây là $40\\text{ cm}$."
+            },
+            {
+              "id": "d",
+              "text": "Cố định đầu dây tự do, phải tăng tần số nguồn thêm ít nhất $10\\text{ Hz}$ để lại có sóng dừng trên dây."
+            }
+          ],
+          "image": "assets/vatly11/nguyenkhuyen/nk1_p2_c1_songdung.svg?v=1798279507"
+        },
+        {
+          "id": 2,
+          "level": "Hiểu",
+          "topic": "Tia X và thang sóng điện từ",
+          "question": "Bức xạ do Wilhelm Conrad Röntgen phát hiện ra được gọi là tia X, vì khi đó người ta chưa rõ bản chất của nó. Phải sau $17$ năm, tức là năm $1912$, Max von Laue ($1879 - 1960$, giải Nobel năm $1914$) dựa vào thí nghiệm nhiễu xạ tia X mới chứng minh được nó là sóng điện từ có bước sóng rất ngắn. Nếu lấy vận tốc ánh sáng trong chân không là $c = 3\\cdot 10^8\\text{ m/s}$, xét tính đúng, sai của các phát biểu sau:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Bước sóng của tia X nằm trong khoảng từ $10^{-11}\\text{ m}$ đến $10^{-8}\\text{ m}$."
+            },
+            {
+              "id": "b",
+              "text": "Tần số của tia X nằm trong khoảng từ $3\\cdot 10^{10}\\text{ MHz}$ đến $3\\cdot 10^{13}\\text{ MHz}$."
+            },
+            {
+              "id": "c",
+              "text": "Bức xạ có tần số $3\\cdot 10^{11}\\text{ Hz}$ là một tia X."
+            },
+            {
+              "id": "d",
+              "text": "Tia X là bức xạ không thể nhìn thấy, nhưng có thể ứng dụng trong y học dùng để chụp X-quang và trong kiểm tra an ninh hàng không dùng để soi hành lí."
+            }
+          ]
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "level": "Hiểu",
+          "topic": "Động năng con lắc lò xo",
+          "question": "Một con lắc lò xo gồm lò xo có độ cứng $k = 100\\text{ N/m}$, vật nặng có khối lượng $m = 500\\text{ gam}$, dao động điều hòa với biên độ $A = 8\\text{ cm}$. Mốc thế năng ở vị trí cân bằng. Xác định động năng của con lắc khi vật có li độ $x = -4\\text{ cm}$ theo đơn vị $\\text{mJ}$ (làm tròn kết quả đến hàng phần trăm)."
+        },
+        {
+          "id": 2,
+          "level": "Hiểu",
+          "topic": "Bước sóng vô tuyến",
+          "question": "Sóng vô tuyến của một kênh FM có tần số $102{,}7\\text{ MHz}$, sóng này có bước sóng bằng bao nhiêu mét (kết quả lấy đến chữ số thập phân thứ hai)? Biết tốc độ truyền sóng vô tuyến là $300\\cdot 10^6\\text{ m/s}$."
+        },
+        {
+          "id": 3,
+          "level": "Hiểu",
+          "topic": "Giao thoa ánh sáng Young",
+          "question": "Trong thí nghiệm Young về giao thoa ánh sáng, khoảng cách giữa hai khe là $a = 0{,}3\\text{ mm}$; khoảng cách từ mặt phẳng chứa hai khe đến màn là $D = 1{,}5\\text{ m}$. Hai khe được chiếu bởi ánh sáng đơn sắc có bước sóng $\\lambda = 0{,}6\\,\\mu\\text{m}$. Khoảng cách giữa $7$ vân sáng liên tiếp là bao nhiêu $\\text{mm}$? (làm tròn kết quả đến hàng đơn vị)."
+        },
+        {
+          "id": 4,
+          "level": "Vận dụng",
+          "topic": "Giao thoa sóng nước",
+          "question": "Biết $A$ và $B$ là $2$ nguồn sóng nước giống nhau cách nhau $11\\text{ cm}$. Tại điểm $M$ cách các nguồn $A, B$ các đoạn tương ứng là $d_1 = 18\\text{ cm}$ và $d_2 = 24\\text{ cm}$ có biên độ dao động cực đại. Giữa $M$ và đường trung trực của $AB$ có $2$ đường cực đại. Hỏi đường cực đại gần nguồn $A$ nhất sẽ cách $A$ bao nhiêu $\\text{cm}$? (kết quả làm tròn đến chữ số hàng phần mười)."
+        }
+      ]
+    },
+    "homework": {
+      "essay": [],
+      "exam": null
+    }
+  },
+  "media": null,
+  "pass_score": 7.5
+}

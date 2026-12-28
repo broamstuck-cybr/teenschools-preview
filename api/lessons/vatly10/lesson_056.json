@@ -1,0 +1,358 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 56,
+    "number": 7,
+    "number_label": "Đề số 07",
+    "lesson_type": "mock_exam",
+    "chapter_index": 0,
+    "category": "ÔN TẬP HỌC KỲ 1",
+    "title": "Đề ôn tập Cuối kỳ 1 - Vật lý 10 - Đề số 07",
+    "subtitle": "28 câu chuẩn Bộ GD&ĐT (40% Biết • 30% Hiểu • 30% Vận dụng) — 50 phút",
+    "theory_sections": [],
+    "method_types": [],
+    "sample_exercises": [],
+    "practice_exercises": [],
+    "homework": {
+      "essay_exercises": [],
+      "exam": null
+    },
+    "exam": {
+      "title": "Đề ôn tập Cuối kỳ 1 - Vật lý 10 - Đề số 07",
+      "time_limit_minutes": 50,
+      "mcq_points_per_question": 0.25,
+      "short_points_per_question": 0.25,
+      "mcq_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "question": "Nhà bác học nào được coi là 'cha đẻ' của phương pháp thực nghiệm trong Vật lí học?",
+          "options": [
+            "Ptolemy.",
+            "Democritus.",
+            "Galileo Galilei.",
+            "Aristotle."
+          ]
+        },
+        {
+          "id": 102,
+          "question": "Một nhóm muốn kiểm tra dự đoán \"chu kì của con lắc phụ thuộc chiều dài dây\". Cách bố trí thí nghiệm đúng là",
+          "options": [
+            "thay đổi cùng lúc chiều dài dây và quả nặng.",
+            "chỉ đo một lần với một chiều dài dây.",
+            "giữ nguyên chiều dài dây, thay đổi quả nặng.",
+            "thay đổi chiều dài dây, giữ nguyên quả nặng và góc lệch."
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 3,
+          "level": "Hiểu",
+          "question": "Kí hiệu chữ 'AC' và 'DC' trên bảng nguồn điện có ý nghĩa là gì?",
+          "options": [
+            "AC là dòng điện xoay chiều, DC là dòng điện một chiều.",
+            "AC là dòng điện một chiều, DC là dòng điện xoay chiều.",
+            "Cả hai đều là dòng điện xoay chiều cao thế.",
+            "Cả hai đều là dòng điện ắc quy."
+          ]
+        },
+        {
+          "id": 4,
+          "level": "Nhận biết",
+          "question": "Nếu diện tích hình tròn tính qua bán kính $R$ theo công thức $S = \\pi R^2$, với $\\delta R = 1,5\\%$. Sai số tỉ đối của diện tích $\\delta S$ bằng bao nhiêu?",
+          "options": [
+            "$0,75\\%$.",
+            "$3,0\\%$.",
+            "$1,5\\%$.",
+            "$2,25\\%$."
+          ]
+        },
+        {
+          "id": 5,
+          "level": "Vận dụng",
+          "question": "Khi tính thể tích hình lập phương $V = a^3$, nếu sai số tỉ đối của cạnh là $\\delta a = 1\\%$, sai số tỉ đối của thể tích $\\delta V$ bằng bao nhiêu?",
+          "options": [
+            "$6\\%$.",
+            "$0,33\\%$.",
+            "$3\\%$.",
+            "$1\\%$."
+          ]
+        },
+        {
+          "level": "Vận dụng",
+          "question": "Bạn Minh chuyển động trên sân vận động từ điểm $A$ đến $B$ rồi đến $C$ theo các cạnh của tam giác $ABC$. Kết luận nào sau đây đúng?",
+          "options": [
+            "Quãng đường gấp đôi độ lớn độ dịch chuyển khi tam giác $ABC$ là tam giác vuông.",
+            "Quãng đường bằng độ lớn độ dịch chuyển khi tam giác $ABC$ là tam giác đều.",
+            "Quãng đường bằng độ lớn độ dịch chuyển khi tam giác $ABC$ là tam giác vuông.",
+            "Quãng đường gấp đôi độ lớn độ dịch chuyển khi tam giác $ABC$ là tam giác đều."
+          ],
+          "id": 6
+        },
+        {
+          "id": 7,
+          "level": "Nhận biết",
+          "question": "Một người ngồi trên xe lửa nhìn thấy mưa rơi theo phương nghiêng một góc $45^\\circ$ so với phương thẳng đứng khi tàu chạy với vận tốc $36\\text{ km/h}$. Giả sử hạt mưa rơi thẳng đứng so với mặt đất. Vận tốc rơi của hạt mưa so với mặt đất là:",
+          "options": [
+            "$10\\text{ m/s}$.",
+            "$36\\text{ m/s}$.",
+            "$14{,}1\\text{ m/s}$.",
+            "$7{,}2\\text{ m/s}$."
+          ]
+        },
+        {
+          "id": 8,
+          "level": "Nhận biết",
+          "question": "Một ô tô chạy trên đoạn đường thẳng, nửa đoạn đường đầu chạy với tốc độ $60\\text{ km/h}$, nửa đoạn đường sau chạy với tốc độ $40\\text{ km/h}$. Tốc độ trung bình trên cả đoạn đường là:",
+          "options": [
+            "$52\\text{ km/h}$.",
+            "$48\\text{ km/h}$.",
+            "$50\\text{ km/h}$.",
+            "$45\\text{ km/h}$."
+          ]
+        },
+        {
+          "id": 9,
+          "level": "Vận dụng",
+          "question": "Thiết bị định vị toàn cầu GPS xác định vị trí của vật dựa trên nguyên tắc nào sau đây?",
+          "options": [
+            "Dùng la bàn từ trường Trái Đất.",
+            "Đo gia tốc trọng trường cục bộ tại bề mặt đất.",
+            "Đo thời gian truyền tín hiệu vô tuyến từ ít nhất 4 vệ tinh đến máy thu GPS.",
+            "Đo độ ẩm và nhiệt độ không khí tại vị trí đặt máy thu."
+          ]
+        },
+        {
+          "id": 110,
+          "question": "Công thức nào sau đây là công thức tính gia tốc trung bình?",
+          "options": [
+            "$a = \\dfrac{\\Delta v}{\\Delta t}$.",
+            "$a = \\dfrac{\\Delta t}{\\Delta v}$.",
+            "$a = \\Delta v\\cdot\\Delta t$.",
+            "$a = \\dfrac{\\Delta d}{\\Delta t}$."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "level": "Hiểu",
+          "question": "Trong thí nghiệm đo tốc độ của xe chuyển động thẳng trên máng bằng hai cổng quang điện đặt cách nhau $s = 0,60\\text{ m}$ như hình vẽ, đồng hồ hiện số ghi được khoảng thời gian $\\Delta t = 0,15\\text{ s}$. Tốc độ trung bình của xe giữa hai cổng là",
+          "image": "assets/vatly10/ck1/ck1_svg_lab_cong_quang.svg?v=1798279507",
+          "options": [
+            "$4,0\\text{ m/s}$.",
+            "$0,9\\text{ m/s}$.",
+            "$6,0\\text{ m/s}$.",
+            "$2,0\\text{ m/s}$."
+          ],
+          "id": 11
+        },
+        {
+          "id": 12,
+          "level": "Hiểu",
+          "question": "Một xe buýt chuyển động thẳng đều theo phương trình $d = 40t$ ($d$ tính bằng km, $t$ tính bằng giờ). Thời gian để xe buýt đi được quãng đường $100\\text{ km}$ là:",
+          "options": [
+            "$1{,}5\\text{ h}$.",
+            "$2{,}5\\text{ h}$.",
+            "$2\\text{ h}$.",
+            "$3\\text{ h}$."
+          ]
+        },
+        {
+          "level": "Hiểu",
+          "question": "Từ phương trình vận tốc của một vật chuyển động thẳng: $v = -5 + 5t\\text{ (m/s)}$. Tại thời điểm $t = 10\\text{ s}$, vận tốc của vật là",
+          "options": [
+            "10 m/s.",
+            "-5 m/s.",
+            "45 m/s.",
+            "50 m/s."
+          ],
+          "id": 13
+        },
+        {
+          "level": "Nhận biết",
+          "question": "Trong các phép đo dưới đây, nhóm nào chỉ gồm các phép đo gián tiếp?",
+          "options": [
+            "Dùng cân đo khối lượng và dùng thước đo quãng đường.",
+            "Đọc thời gian trên đồng hồ hiện số và đo chiều dài bằng thước kẹp.",
+            "Dùng thước đo chiều cao và dùng đồng hồ đo thời gian rơi.",
+            "Đo gia tốc rơi tự do bằng quãng đường và thời gian; đo vận tốc chạm đất qua $v = gt$."
+          ],
+          "id": 14
+        },
+        {
+          "id": 115,
+          "question": "Từ độ cao $5\\text{ m}$, một vật được ném ngang với tốc độ $12\\text{ m/s}$. Bỏ qua sức cản không khí, lấy $g = 10\\text{ m/s}^2$. Tầm xa của vật bằng",
+          "options": [
+            "$60\\text{ m}$.",
+            "$24\\text{ m}$.",
+            "$12\\text{ m}$.",
+            "$8{,}49\\text{ m}$."
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 116,
+          "question": "Lực kéo $150\\text{ N}$ hợp với phương ngang góc $60^\\circ$. Thành phần của lực theo phương ngang có độ lớn bằng",
+          "options": [
+            "$130\\text{ N}$.",
+            "$150\\text{ N}$.",
+            "$75\\text{ N}$.",
+            "$300\\text{ N}$."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 117,
+          "question": "Theo định luật II Newton, vectơ gia tốc của vật luôn",
+          "options": [
+            "ngược hướng với hợp lực.",
+            "cùng hướng với hợp lực tác dụng lên vật.",
+            "vuông góc với hợp lực.",
+            "cùng hướng với vận tốc."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 18,
+          "level": "Nhận biết",
+          "question": "Hai hòn bi A và B va chạm trực diện với nhau. Bi A tác dụng lên bi B một lực có độ lớn 170 N. Theo Định luật 3 Newton, bi B tác dụng ngược lại lên bi A một phản lực có độ lớn:",
+          "options": [
+            "0 N",
+            "340 N",
+            "85 N",
+            "170 N"
+          ]
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "question": "Một vật chuyển động thẳng có đồ thị độ dịch chuyển – thời gian ($d - t$) như hình vẽ (A là nhà Tân, C là tiệm tạp hóa ở trung điểm AB, B là bưu điện, biết $AB = 500\\text{ m}$):",
+          "items": [
+            {
+              "id": "a",
+              "text": "Nếu chọn gốc tọa độ tại nhà Tân (A) và chiều dương từ A đến B thì tọa độ của B là $500\\text{ m}$."
+            },
+            {
+              "id": "b",
+              "text": "Khi Tân đi từ A đến B rồi quay lại tiệm tạp hóa C, tổng quãng đường đi được là $750\\text{ m}$."
+            },
+            {
+              "id": "c",
+              "text": "Độ lớn độ dịch chuyển của Tân khi đi từ A đến B rồi quay lại C là $750\\text{ m}$."
+            },
+            {
+              "id": "d",
+              "text": "Từ B quay về C, độ dịch chuyển của Tân mang giá trị dương."
+            }
+          ],
+          "image": "assets/vatly10/ck1/ck1_tan_buu_dien_500m.jpg"
+        },
+        {
+          "id": 2,
+          "level": "Hiểu",
+          "question": "Một chất điểm chuyển động thẳng có đồ thị vận tốc – thời gian ($v - t$) luôn là đường thẳng xiên góc đi lên qua gốc tọa độ với hệ số góc $\\tan\\alpha = 4\\text{ (m/s}^2\\text{)}$.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Chất điểm chuyển động thẳng nhanh dần đều không vận tốc đầu."
+            },
+            {
+              "id": "b",
+              "text": "Gia tốc của chất điểm có độ lớn bằng $4\\text{ m/s}^2$."
+            },
+            {
+              "id": "c",
+              "text": "Tại thời điểm $t = 5\\text{ s}$, tốc độ của chất điểm bằng $20\\text{ m/s}$."
+            },
+            {
+              "id": "d",
+              "text": "Quãng đường chất điểm đi được trong $5\\text{ s}$ đầu tiên là $100\\text{ m}$."
+            }
+          ]
+        },
+        {
+          "id": 103,
+          "level": "Vận dụng",
+          "question": "Một vật được thả rơi tự do từ độ cao $125\\text{ m}$, lấy $g = 10\\text{ m/s}^2$:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Thời gian rơi của vật tỉ lệ thuận với độ cao thả vật."
+            },
+            {
+              "id": "b",
+              "text": "Tốc độ của vật ngay trước khi chạm đất là $50\\text{ m/s}$."
+            },
+            {
+              "id": "c",
+              "text": "Trong giây cuối cùng vật rơi được $5\\text{ m}$ như giây đầu tiên."
+            },
+            {
+              "id": "d",
+              "text": "Sau nửa thời gian rơi, vật rơi được $62{,}5\\text{ m}$."
+            }
+          ]
+        },
+        {
+          "id": 104,
+          "level": "Hiểu",
+          "question": "Xét quán tính và các định luật Newton trong giao thông:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Xe chở hàng nặng dễ dừng lại hơn xe không tải khi cùng lực hãm."
+            },
+            {
+              "id": "b",
+              "text": "Tựa đầu trên ghế ô tô giúp bảo vệ cổ khi xe bị đâm từ phía sau."
+            },
+            {
+              "id": "c",
+              "text": "Khi xe tải va chạm xe con, xe tải tác dụng lực lớn hơn lực xe con tác dụng lại."
+            },
+            {
+              "id": "d",
+              "text": "Xe chạy thẳng đều thì phải có hợp lực khác 0 theo hướng chuyển động."
+            }
+          ]
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 101,
+          "question": "Hai đoạn dây có chiều dài $l_1 = 100 \\pm 0{,}6\\text{ cm}$ và $l_2 = 50 \\pm 0{,}3\\text{ cm}$ được nối thẳng với nhau. Sai số tuyệt đối của tổng chiều dài bằng bao nhiêu $\\text{cm}$?",
+          "level": "Hiểu"
+        },
+        {
+          "id": 102,
+          "question": "Đường kính một hình tròn được đo với sai số tỉ đối $3\\%$. Coi $\\pi$ là chính xác. Sai số tỉ đối của diện tích hình tròn bằng bao nhiêu phần trăm?",
+          "level": "Vận dụng"
+        },
+        {
+          "level": "Hiểu",
+          "question": "Một học sinh đi từ Nhà (A) theo hướng Đông $800\\text{ m}$ đến Ngã tư (B), rồi rẽ trái đi theo hướng Bắc $600\\text{ m}$ đến Trường (C) như hình minh họa. Độ lớn độ dịch chuyển từ nhà tới trường bằng bao nhiêu mét?",
+          "image": "assets/vatly10/ck1/ck1_svg_duong_di_nha_truong.svg?v=1798279507",
+          "id": 3
+        },
+        {
+          "id": 104,
+          "question": "Trong thí nghiệm đo gia tốc rơi tự do, vật rơi không vận tốc đầu quãng đường $0{,}784\\text{ m}$ trong $0{,}4\\text{ s}$. Gia tốc rơi tự do thu được từ số liệu này bằng bao nhiêu $\\text{m/s}^2$?",
+          "level": "Vận dụng"
+        },
+        {
+          "id": 105,
+          "question": "Một vật khối lượng $12\\text{ kg}$ trượt trên sàn ngang (lực kéo có phương ngang), hệ số ma sát trượt $0{,}25$, lấy $g = 10\\text{ m/s}^2$. Lực ma sát trượt có độ lớn bằng bao nhiêu $\\text{N}$?",
+          "level": "Hiểu"
+        },
+        {
+          "level": "Hiểu",
+          "question": "Một ô tô khối lượng $5\\text{ tấn}$ đang chuyển động với tốc độ $36\\text{ km/h}$ thì tăng tốc đều lên $72\\text{ km/h}$ trong $10\\text{ s}$ (bỏ qua mọi lực cản). Độ lớn lực kéo tác dụng lên ô tô bằng bao nhiêu niutơn?",
+          "id": 6
+        }
+      ]
+    }
+  },
+  "media": null,
+  "pass_score": 7.5
+}

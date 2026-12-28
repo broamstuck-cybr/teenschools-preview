@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <defs>
+    <radialGradient id="beamGlow" cx="50%" cy="68%" r="58%">
+      <stop offset="0%" stop-color="#fff4b8" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#fbbf24" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="walnutFrontO" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#84502b"/>
+      <stop offset="60%" stop-color="#583015"/>
+      <stop offset="100%" stop-color="#331a09"/>
+    </linearGradient>
+    <linearGradient id="walnutSideO" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5c3518"/>
+      <stop offset="100%" stop-color="#281406"/>
+    </linearGradient>
+    <linearGradient id="goldBandO" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffefaa"/>
+      <stop offset="35%" stop-color="#f5b93d"/>
+      <stop offset="76%" stop-color="#c47e11"/>
+      <stop offset="100%" stop-color="#7c4904"/>
+    </linearGradient>
+    <radialGradient id="coinFace" cx="35%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#fff6c7"/>
+      <stop offset="45%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </radialGradient>
+    <radialGradient id="emeraldCry" cx="38%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#d1fae5"/>
+      <stop offset="42%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#065f46"/>
+    </radialGradient>
+    <filter id="dropO" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="10" flood-color="#140c04" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+  <g filter="url(#dropO)">
+    <ellipse cx="128" cy="214" rx="74" ry="15" fill="#180d04" opacity="0.28"/>
+    <!-- Light Beam Radiating Upward -->
+    <path d="M58 128 L128 164 L198 124 L218 44 L36 44 Z" fill="url(#beamGlow)"/>
+    <!-- Open Lid Tilted Back -->
+    <path d="M46 112 L58 64 C66 44 88 30 112 36 L176 58 C184 62 182 82 168 98 L126 138 L46 112 Z" fill="#4f2b12"/>
+    <path d="M54 114 L64 68 C72 52 88 42 108 48 L166 68 L124 134 Z" fill="#6d3d1c"/>
+    <path d="M58 68 C68 50 88 36 112 41 L172 62 C158 64 138 72 118 86 L54 108 Z" fill="url(#goldBandO)" opacity="0.22"/>
+    <path d="M46 112 L58 64 C66 44 88 30 112 36 L176 58" stroke="url(#goldBandO)" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Interior Gold Bed -->
+    <path d="M54 128 L128 96 L202 128 L128 164 Z" fill="#2c1708"/>
+    <path d="M68 130 L128 106 L188 130 L128 156 Z" fill="#f59e0b" opacity="0.55"/>
+    <!-- Gold Coins & Emerald Crystal Floating Out -->
+    <g transform="translate(128,84)">
+      <path d="M0 -30 L18 -6 L0 20 L-18 -6 Z" fill="url(#emeraldCry)" stroke="#ecfdf5" stroke-width="1.2"/>
+      <path d="M0 -30 L6 -8 L0 20 L-18 -6 Z" fill="#ffffff" opacity="0.26"/>
+    </g>
+    <g transform="translate(92,102) rotate(-18)">
+      <ellipse cx="0" cy="4" rx="16" ry="12" fill="#92400e"/>
+      <ellipse cx="0" cy="0" rx="16" ry="12" fill="url(#coinFace)" stroke="#fff7d1" stroke-width="1.2"/>
+      <ellipse cx="0" cy="0" rx="10" ry="7" stroke="#b45309" stroke-width="1.2" opacity="0.55"/>
+    </g>
+    <g transform="translate(166,96) rotate(22)">
+      <ellipse cx="0" cy="4" rx="17" ry="13" fill="#92400e"/>
+      <ellipse cx="0" cy="0" rx="17" ry="13" fill="url(#coinFace)" stroke="#fff7d1" stroke-width="1.2"/>
+      <ellipse cx="0" cy="0" rx="10.5" ry="7.5" stroke="#b45309" stroke-width="1.2" opacity="0.55"/>
+    </g>
+    <g transform="translate(132,126)">
+      <ellipse cx="0" cy="4" rx="15" ry="10" fill="#92400e"/>
+      <ellipse cx="0" cy="0" rx="15" ry="10" fill="url(#coinFace)" stroke="#fff7d1" stroke-width="1.2"/>
+    </g>
+    <!-- Sparkles -->
+    <path d="M180 56 L183 64 L191 67 L183 70 L180 78 L177 70 L169 67 L177 64 Z" fill="#fff7c2"/>
+    <path d="M78 62 L80 68 L86 70 L80 72 L78 78 L76 72 L70 70 L76 68 Z" fill="#fde68a"/>
+    <!-- Base Front Left & Right -->
+    <path d="M48 128 L128 168 L128 210 C128 214 124 216 120 214 L54 181 C50 179 48 175 48 170 Z" fill="url(#walnutFrontO)"/>
+    <path d="M208 128 L128 168 L128 210 C128 214 132 216 136 214 L202 181 C206 179 208 175 208 170 Z" fill="url(#walnutSideO)"/>
+    <!-- Gold Base Straps -->
+    <path d="M68 138 L82 145 L82 195 L68 188 Z" fill="url(#goldBandO)"/>
+    <path d="M174 145 L188 138 L188 188 L174 195 Z" fill="url(#goldBandO)"/>
+    <!-- Center Rim -->
+    <path d="M44 125 L128 167 L212 125 L212 138 L128 180 L44 138 Z" fill="url(#goldBandO)"/>
+    <path d="M44 125 L128 167 L212 125" stroke="#fff7d1" stroke-width="1.6" opacity="0.8"/>
+    <path d="M119 162 L128 167 L137 162 L137 212 L128 216 L119 212 Z" fill="url(#goldBandO)"/>
+    <circle cx="75" cy="182" r="3" fill="#fff3c4"/>
+    <circle cx="181" cy="182" r="3" fill="#f5c962"/>
+  </g>
+</svg>

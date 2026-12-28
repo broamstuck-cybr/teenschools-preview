@@ -1,0 +1,154 @@
+{
+  "id": 11,
+  "code": "DSA11",
+  "category": "Chương 3: CTDL Tuyến tính & Ưu tiên",
+  "title": "Danh sách liên kết (Linked List)",
+  "subtitle": "Tư duy Node, con trỏ tham chiếu `next`, chèn/xóa O(1) và đảo ngược danh sách",
+  "difficulty": "Trung bình",
+  "visualizer": "linked_list",
+  "big_o": {
+    "best": "Chèn/xóa tại node: O(1)",
+    "average": "Tìm kiếm: O(N)",
+    "worst": "O(N)",
+    "space": "O(N)"
+  },
+  "objectives": [
+    "Hiểu rõ bản chất cấu trúc dữ liệu / thuật toán: Danh sách liên kết (Linked List).",
+    "Cài đặt chuẩn bằng Python 3, phân tích độ phức tạp và vận dụng giải bài tập thực chiến."
+  ],
+  "theory_sections": [
+    {
+      "heading": "1. Kiến thức trọng tâm & Cài đặt Python",
+      "content": "Danh sách liên kết gồm các nút `Node(val, next)` nối nhau qua tham chiếu. Giúp hiểu sâu cấu trúc bộ nhớ phi liên tục, kỹ thuật **đảo ngược danh sách tại chỗ** (`prev, curr = None, head`) và kỹ thuật **Rùa & Thỏ (Fast & Slow Pointers)** tìm phần tử giữa / phát hiện chu trình."
+    }
+  ],
+  "sample_code": "class Node:\n    def __init__(self, val, nxt=None):\n        self.val = val; self.next = nxt\na = list(map(int, input().split()))\nhead = None\nfor x in reversed(a):\n    head = Node(x, head)\n# Đảo ngược Linked List\nprev, cur = None, head\nwhile cur:\n    nxt = cur.next\n    cur.next = prev\n    prev = cur\n    cur = nxt\nout = []\nwhile prev:\n    out.append(prev.val); prev = prev.next\nprint(*out)",
+  "sample_stdin": "1 2 3 4 5",
+  "exercises": [
+    {
+      "title": "Bài 11.1: Xây dựng & Đảo ngược Danh sách liên kết",
+      "level": "Trung bình",
+      "statement": "Cho dãy N số nguyên. Xây dựng danh sách liên kết đơn và đảo ngược nó bằng con trỏ `prev / curr`, sau đó in kết quả.",
+      "input_desc": "Dòng 1: N. Dòng 2: N số nguyên.",
+      "output_desc": "Dãy sau khi đảo ngược.",
+      "constraints": "Chuẩn Python 3 • Giới hạn 2.5s",
+      "starter_code": "n = int(input())\na = list(map(int, input().split()))\n",
+      "hints": [
+        "Dùng lớp `Node(val, next)` tạo danh sách.",
+        "Dùng 3 con trỏ `prev = None`, `curr = head`, `nxt = curr.next` để đảo liên kết từng bước."
+      ],
+      "test_cases": [
+        {
+          "input": "5\n1 2 3 4 5",
+          "expected": "5 4 3 2 1",
+          "label": "Test mẫu 1",
+          "hidden": false
+        },
+        {
+          "input": "1\n99",
+          "expected": "99",
+          "label": "Test mẫu 2",
+          "hidden": false
+        },
+        {
+          "input": "3\n10 20 30",
+          "expected": "30 20 10",
+          "label": "Test ẩn 1",
+          "hidden": true
+        },
+        {
+          "input": "4\n-1 0 2 -3",
+          "expected": "-3 2 0 -1",
+          "label": "Test ẩn 2",
+          "hidden": true
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "mcq_points_per_question": 0.5,
+    "short_points_per_question": 1,
+    "mcq_questions": [
+      {
+        "id": 1,
+        "question": "Trọng tâm kiến thức của bài \"Danh sách liên kết (Linked List)\" gắn với độ phức tạp trung bình nào?",
+        "options": [
+          "Tìm kiếm: O(N)",
+          "O(N!)",
+          "O(2^(N²))",
+          "O(N⁴)"
+        ],
+        "level": "Biết"
+      },
+      {
+        "id": 2,
+        "question": "Cấu trúc / kỹ thuật chính được nhấn mạnh trong bài \"Danh sách liên kết (Linked List)\" là gì?",
+        "options": [
+          "Node",
+          "Bubble Sort",
+          "In ấn thuần túy",
+          "Không liên quan thuật toán"
+        ],
+        "level": "Biết"
+      },
+      {
+        "id": 3,
+        "question": "Khi chạy mã Python trên bộ test lớn, yếu tố nào quyết định tránh lỗi TLE?",
+        "options": [
+          "Chọn đúng cấu trúc dữ liệu và thuật toán tối ưu độ phức tạp",
+          "Đặt tên biến ngắn",
+          "Xóa comment",
+          "Viết trên 1 dòng"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 4,
+        "question": "Phát biểu nào đúng nhất về bộ nhớ sử dụng của bài \"Danh sách liên kết (Linked List)\"?",
+        "options": [
+          "O(N)",
+          "Luôn là O(2^N)",
+          "Không dùng RAM",
+          "Luôn lớn hơn 10GB"
+        ],
+        "level": "Hiểu"
+      }
+    ],
+    "true_false_questions": [
+      {
+        "id": 1,
+        "question": "Đánh giá đúng/sai về bài \"Danh sách liên kết (Linked List)\":",
+        "items": [
+          {
+            "id": "a",
+            "text": "Có thể cài đặt hiệu quả trực tiếp bằng thư viện chuẩn Python 3.",
+            "statement": "Có thể cài đặt hiệu quả trực tiếp bằng thư viện chuẩn Python 3."
+          },
+          {
+            "id": "b",
+            "text": "Cần phân tích độ phức tạp trước khi code để đảm bảo vượt qua bộ test giới hạn thời gian.",
+            "statement": "Cần phân tích độ phức tạp trước khi code để đảm bảo vượt qua bộ test giới hạn thời gian."
+          },
+          {
+            "id": "c",
+            "text": "Chỉ cần chạy đúng với 1 test mẫu nhỏ là chắc chắn đúng với mọi test biên và test lớn.",
+            "statement": "Chỉ cần chạy đúng với 1 test mẫu nhỏ là chắc chắn đúng với mọi test biên và test lớn."
+          },
+          {
+            "id": "d",
+            "text": "Trực quan hóa từng bước chạy giúp phát hiện lỗi logic nhanh hơn.",
+            "statement": "Trực quan hóa từng bước chạy giúp phát hiện lỗi logic nhanh hơn."
+          }
+        ]
+      }
+    ],
+    "short_answer_questions": [
+      {
+        "id": 1,
+        "question": "Từ khóa tiếng Anh cốt lõi đại diện cho bài học này là gì? (Gợi ý: Node)",
+        "unit": ""
+      }
+    ]
+  },
+  "homework": "Vận dụng kiến thức bài \"Danh sách liên kết (Linked List)\" để giải thêm 2 bài luyện tập mở rộng trên lớp hoặc đề thi Tin học trẻ tương ứng."
+}

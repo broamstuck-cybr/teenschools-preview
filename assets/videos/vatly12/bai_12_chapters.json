@@ -1,0 +1,52 @@
+{
+  "lesson_id": 12,
+  "title": "Phương trình trạng thái khí lí tưởng",
+  "voice": "VieNeu-TTS (Giọng Thầy Kiếm — Clone)",
+  "total_duration": 91.75,
+  "poster": "assets/videos/vatly12/bai_12_poster.png",
+  "vtt": "assets/videos/vatly12/bai_12.vtt",
+  "chapters": [
+    {
+      "index": 1,
+      "start": 0.0,
+      "duration": 5.5,
+      "label": "Intro TeenSchools",
+      "narration": "Chào mừng các em đến với TeenSchools, hệ thống luyện thi theo mục tiêu tám, chín, mười điểm."
+    },
+    {
+      "index": 2,
+      "start": 5.5,
+      "duration": 15.18,
+      "label": "Giới thiệu bài học",
+      "narration": "Trong bài giảng Vật Lý 12 hôm nay, thầy trò chúng ta cùng tìm hiểu Bài 12: Phương trình trạng thái khí lí tưởng. Nội dung chính gồm 2 phần: 1. Phương trình trạng thái của một lượng khí xác định; 2. Phương trình Clapeyron (Khí lí tưởng bất kỳ)."
+    },
+    {
+      "index": 3,
+      "start": 20.68,
+      "duration": 20.87,
+      "label": "1. Phương trình trạng thái của một lượng khí xác định",
+      "narration": "Phần 1: Phương trình trạng thái của một lượng khí xác định. Khi cả ba thông số p, V, T đều thay đổi nhưng lượng khí (số mol n, khối lượng m ) không đổi:. p 1 V 1 chia cho T 1 bằng p 2 V 2 chia cho T 2. Ba định luật Boyle ( T bằng không đổi ), Charles ( p bằng không đổi ), đẳng tích ( V bằng không đổi ) đều là trường hợp riêng của phương trình trạng thái."
+    },
+    {
+      "index": 4,
+      "start": 41.55,
+      "duration": 27.77,
+      "label": "2. Phương trình Clapeyron (Khí lí tưởng bất kỳ)",
+      "narration": "Phần 2: Phương trình Clapeyron (Khí lí tưởng bất kỳ). Liên hệ giữa p, V, T với số mol n bằng m/M :. p V bằng n R T bằng m chia cho M R T, với R bằng 8 phẩy 31 J/(mol nhân K). Chú ý đơn vị khi thay R bằng 8 phẩy 31 : bắt buộc p ( Pa ), V ( m lập phương ), T ( K ). Đổi 1 lít bằng 10 mũ trừ 3 m lập phương; 1 atm bằng 1 phẩy 013 nhân 10 mũ 5 Pa."
+    },
+    {
+      "index": 5,
+      "start": 69.32,
+      "duration": 14.15,
+      "label": "Tổng kết & Chặng tiếp theo",
+      "narration": "Như vậy chúng ta vừa hoàn thành phần lý thuyết trọng tâm của Bài 12: Phương trình trạng thái khí lí tưởng. Các em hãy bấm đánh dấu hoàn thành chặng Lý thuyết và chuyển sang Chặng 2: Phân dạng và Ví dụ mẫu để luyện giải bài tập cùng TeenSchools nhé!"
+    },
+    {
+      "index": 6,
+      "start": 83.47,
+      "duration": 8.28,
+      "label": "TeenSchools • Luyện thi mục tiêu 8, 9, 10 điểm",
+      "narration": "TeenSchools, hệ thống luyện thi theo mục tiêu tám, chín, mười điểm. Chúc các em học tập thật hiệu quả và chinh phục điểm cao nhất!"
+    }
+  ]
+}

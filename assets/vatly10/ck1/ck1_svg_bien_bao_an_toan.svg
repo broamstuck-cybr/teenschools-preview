@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" width="480" height="280" font-family="Arial, Helvetica, sans-serif">
+<rect width="480" height="280" fill="#ffffff" rx="8"/>
+<defs>
+  <marker id="arrDark" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><polygon points="0 0, 8 3.5, 0 7" fill="#0f172a"/></marker>
+  <marker id="arrBlue" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><polygon points="0 0, 8 3.5, 0 7" fill="#0284c7"/></marker>
+  <marker id="arrRed" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><polygon points="0 0, 8 3.5, 0 7" fill="#dc2626"/></marker>
+  <marker id="arrGreen" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><polygon points="0 0, 8 3.5, 0 7" fill="#16a34a"/></marker>
+  <marker id="arrAmber" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><polygon points="0 0, 8 3.5, 0 7" fill="#d97706"/></marker>
+</defs>
+
+<g transform="translate(115,130)">
+  <polygon points="0,-55 52,40 -52,40" fill="#fef08a" stroke="#dc2626" stroke-width="5"/>
+  <path d="M 4,-30 L -10,4 L 2,4 L -8,30 L 14,-2 L 2,-2 Z" fill="#0f172a"/>
+  <text x="0" y="72" text-anchor="middle" font-size="13" font-weight="bold" fill="#0f172a">Biển báo (1)</text>
+</g>
+<g transform="translate(355,130)">
+  <circle cx="0" cy="-5" r="46" fill="#fef08a" stroke="#0f172a" stroke-width="4"/>
+  <circle cx="0" cy="-5" r="6" fill="#0f172a"/>
+  <path d="M 0,-5 L -16,-32 A 30 30 0 0 1 16,-32 Z" fill="#0f172a"/>
+  <path d="M 0,-5 L 30,-2 A 30 30 0 0 1 15,24 Z" fill="#0f172a"/>
+  <path d="M 0,-5 L -30,-2 A 30 30 0 0 0 -15,24 Z" fill="#0f172a"/>
+  <text x="0" y="72" text-anchor="middle" font-size="13" font-weight="bold" fill="#0f172a">Biển báo (2)</text>
+</g>
+
+</svg>

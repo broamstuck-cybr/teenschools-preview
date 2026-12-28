@@ -1,0 +1,313 @@
+/* Keep the simulation canvas and its projected labels in the same grid cell. */
+#tsHeroSection {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template: auto minmax(360px, 1fr) auto / minmax(0, 1fr);
+  flex: none;
+  height: calc(100dvh - 104px);
+  padding: 0 !important;
+  min-height: 560px;
+  width: min(1440px, calc(100% - 32px)) !important;
+  margin: 8px auto 14px !important;
+  border: 1px solid var(--os-border-strong);
+  border-radius: 24px;
+  overflow: hidden;
+  background: var(--os-surface);
+}
+#tsHeroSection.is-3d-fullscreen {
+  position: fixed !important;
+  inset: 0;
+  z-index: 100000;
+  width: 100% !important;
+  max-width: none !important;
+  height: 100dvh;
+  min-height: 0;
+  margin: 0 !important;
+  border-radius: 0;
+  overflow-y: auto;
+}
+#tsSolar3DMount, #tsSolar3DLabels, #tsSolarCssFallback, #tsSolarTopicCard {
+  grid-area: 2 / 1;
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+}
+#tsSolar3DMount {
+  background: radial-gradient(ellipse at 50% 50%, #10244a, #040b1c 72%) !important;
+  touch-action: none;
+}
+#tsSolar3DLabels { pointer-events: none; }
+#tsHeroSection:not(.is-closeup-mode) .ts-solar3d-moon-label { display: none; }
+#tsSolar3DLabels .ts-solar3d-label {
+  position: absolute;
+  inset: 0 auto auto 0;
+  font-size: 11px;
+  padding: 4px 8px;
+  background: #0a1930 !important;
+  color: #f3f7ff !important;
+  border: 1px solid color-mix(in srgb, var(--eco-accent, #ade1ff) 70%, transparent) !important;
+  border-radius: 10px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+#tsSolar3DLabels .ts-solar3d-label span { color: inherit !important; }
+#tsSolar3DLabels .ts-solar3d-label:hover { z-index: 2; }
+#tsSolarTopicCard {
+  inset: auto;
+  align-self: end;
+  margin: 16px;
+  max-height: calc(100% - 32px);
+  overflow: auto;
+  background: var(--os-surface) !important;
+  border: 1px solid var(--os-border-strong) !important;
+}
+#tsHeroSection .solar-toolbar, #mpHeroSection:not(.hidden),
+#tsHeroSection :is(.solar-actions, .solar-modes), #mpHeroSection .mp-links,
+#mpLab :is(.mp-tools, #mobileGradePills, .mp-launch) {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+#tsHeroSection .solar-toolbar {
+  justify-content: space-between;
+  padding: 12px 16px 14px;
+}
+#tsHeroSection .solar-toolbar h1, #mpHeroSection h1 {
+  font: 700 24px/1.22 var(--os-font-display) !important;
+  letter-spacing: -.035em;
+  color: var(--os-ink) !important;
+}
+#tsHeroSection .solar-toolbar p, #mpHeroSection p {
+  margin: 4px 0 0;
+  color: var(--os-muted) !important;
+  font-size: 12px;
+}
+#tsHeroSection .solar-tray {
+  display: grid;
+  padding: 10px 12px 14px;
+  gap: 10px;
+  text-align: center;
+}
+#tsSolarHudBar {
+  color: var(--os-muted);
+  font: 600 12px/1.45 var(--os-font-mono);
+}
+#tsSolar3DFullDock {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+#tsSolar3DFullDock button { flex: 1 1 auto; }
+#tsSolar3DResetBtn span { display: none; }
+#tsHeroSection .solar-actions > button > svg { width: 18px; height: 18px; }
+#tsHeroSection .solar-modes button { padding-inline: 12px; }
+#tsHeroSection .solar-actions > button { padding: 0 !important; width: 44px; }
+
+/* Snapshot color rules and keycap shadows use the academy-controls layer. */
+@layer academy-controls {
+  :is(#mpLab, #tsHeroSection) :is(button, a):not(.ts-solar3d-label, .hidden) {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-height: 40px;
+    min-width: 44px;
+    padding: 6px 12px;
+    font: 700 12px/1.3 var(--os-font-sans) !important;
+    border-radius: 12px !important;
+    border: 1px solid var(--os-border-strong) !important;
+    color: var(--os-ink) !important;
+    background: var(--os-surface) !important;
+    cursor: pointer;
+  }
+  :is(#mpLab, #tsHeroSection) :is(button, a) :is(svg, span) { color: inherit !important; }
+  :is(#mpLab, #tsHeroSection) :is(button, a):hover { border-color: var(--os-accent) !important; }
+  :is(#mpLab, #tsHeroSection) :is(button, a):is(.is-active, .mp-pill-active, .mp-btn-primary, #tsTopicCardCta) {
+    --key-lip: var(--os-lip-accent);
+    background: var(--os-accent-bg) !important;
+    border-color: var(--os-accent-bg) !important;
+    color: var(--os-accent-ink) !important;
+  }
+  #tsSolar3DLabels button {
+    --key-lip: #020716;
+    transition: opacity 160ms ease-out !important;
+  }
+  /* Projected WebGL controls already carry a camera transform on every frame. */
+  #tsSolar3DLabels button:active:not(:disabled) {
+    transform: revert-layer !important;
+    translate: 0 2px;
+  }
+  @media (max-width: 1023px) {
+    :is(#mpLab, #tsHeroSection) :is(button, a):not(.ts-solar3d-label) { min-height: 44px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    #tsSolar3DLabels button { transition: none !important; }
+  }
+}
+
+/* The library and the open experiment share the same frame and control sizes. */
+#mpLab {
+  --mp-bg: var(--os-bg);
+  --mp-surface: var(--os-surface);
+  --mp-surface-2: var(--os-surface-2);
+  --mp-border: var(--os-border);
+  --mp-border-strong: var(--os-border-strong);
+  --mp-text: var(--os-ink);
+  --mp-body: var(--os-ink);
+  --mp-muted: var(--os-muted);
+  --mp-accent: var(--os-accent);
+  --mp-shadow: var(--os-shadow-xs);
+  width: min(1240px, calc(100% - 32px)) !important;
+  padding: 12px 0 32px !important;
+  margin: 0 auto !important;
+}
+#mpLab #mpBrowse { padding-inline: 12px; }
+#mpHeroSection { justify-content: space-between; padding: 12px 0 20px; }
+#mpHeroSection h1 { font-size: clamp(28px, 3vw, 40px) !important; }
+#mpHeroSection p { font-size: 14px; }
+#mpLab .mp-tools {
+  padding: 10px 12px 13px;
+  border: 1px solid var(--os-border);
+  border-radius: 22px;
+  background: var(--os-surface);
+  margin-bottom: 24px;
+}
+#mpLab #mpHeroSection.hidden + .mp-tools { display: none; }
+#mpLab #mpCatalogStatus { margin-left: auto; color: var(--os-muted); font: 600 12px var(--os-font-mono); }
+#mpLab #mpSidebar::backdrop { background: rgb(3 8 20 / 58%); backdrop-filter: blur(3px); }
+#mpLab #mpSidebar[open] {
+  display: flex !important;
+  height: calc(100dvh - 24px);
+  margin: 0;
+  padding: 0;
+  max-height: none;
+  max-width: none;
+  inset: 12px auto 12px 12px;
+  width: min(364px, calc(100% - 24px));
+  border-radius: 24px;
+  background: var(--os-surface) !important;
+}
+body:has(#mpSidebar[open]) { overflow: hidden; }
+#mpTreeContainer .is-active > span:last-child { background: transparent !important; border: none; }
+#mpTreeContainer { overscroll-behavior: contain; }
+#mpTreeContainer button {
+  justify-content: space-between !important;
+  margin-bottom: 6px;
+  max-width: 100%;
+}
+#mpTreeContainer button > span:first-child { text-align: left; white-space: normal !important; }
+#mpSearchInput { min-height: 44px; }
+#mpCardsContainer .mp-diagram { margin-left: 6px; color: var(--os-accent); }
+#mpCardsContainer .mp-sim-tile {
+  border: 1px solid var(--os-border);
+  border-radius: 20px;
+  background: var(--os-surface);
+  box-shadow: var(--os-shadow-xs);
+  padding: 16px 16px 19px;
+  gap: 16px;
+  transition: transform 180ms var(--os-ease);
+}
+#mpCardsContainer .mp-sim-tile:hover { transform: translateY(-2px); border-color: var(--os-border-strong); }
+#mpCardsContainer .mp-sim-tile h3 { font-size: 16px; letter-spacing: -.02em; }
+#mpCardsContainer .mp-sim-tile p { display: block; font-size: 13px; }
+#mpCardsContainer .mp-launch > button { flex: 1; }
+#mpCardsContainer .mp-launch > a { flex: .6; }
+#mpLab #simFormulasBox .ts-sym-row { display: flex; flex-wrap: wrap; gap: 8px 5px; margin: 4px 0 10px; }
+#mpLab:has(.is-expanded) { z-index: 100000; }
+#simStageShell { border-radius: 22px; background: var(--os-surface); }
+#simStageShell :is(#btnPrevSim,#btnNextSim,#btnPlayPause,#btnResetSim,#btnFullscreenSim) {
+  width: 44px;
+  min-width: 44px;
+  padding: 0;
+}
+#simStageShell #simActiveTitle { white-space: normal; display: block; }
+#simStageShell > .grid > div { min-width: 0; grid-column: auto; }
+#simStageShell > .grid > .mp-scroll { max-height: none; }
+#simStageShell #simCanvas.hidden { display: none; }
+#simStageShell #simTelemetryBar > div { box-shadow: none; }
+#simStageShell #simTelemetryBar .truncate { white-space: normal; overflow-wrap: anywhere; }
+#simStageShell #simTelemetryBar [style] { color: var(--os-accent) !important; }
+#simStageShell :is(#simControlsList, #simFormulasBox) { font-variant-numeric: tabular-nums; }
+#simStageShell input[type=range] { height: 24px; }
+#simStageShell:is(:fullscreen,.is-expanded) { z-index: 100000 !important; border-radius: 0; padding: 0; }
+#simStageShell:is(:fullscreen,.is-expanded) > .grid { min-height: auto; }
+@media (min-width: 960px) {
+  #simStageShell { --lab-height: clamp(460px, calc(100dvh - 198px), 800px); }
+  #simStageShell:is(:fullscreen,.is-expanded) { --lab-height: calc(100dvh - 76px); }
+  #simStageShell > .grid { grid-template-columns: minmax(0, 1fr) minmax(300px, 29%); }
+  #simStageShell > .grid > .mp-scroll { max-height: var(--lab-height); }
+  #simStageShell > .grid > div:first-child {
+    height: var(--lab-height);
+    border-right: 1px solid var(--os-border);
+    border-bottom: 0;
+  }
+  #simViewport { flex: 1; height: auto; min-height: 320px; }
+}
+@media (min-width: 1024px) {
+  #mpCardsContainer .grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
+}
+@media (max-width: 1179px) {
+  #tsSolar3DFullDock { display: grid; grid-template-columns: repeat(5, minmax(0,1fr)); }
+  #tsSolar3DFullDock button { padding: 4px; }
+}
+@media (max-width: 960px) {
+  #tsHeroSection { min-height: 620px; }
+  #tsHeroSection .solar-toolbar p { display: none; }
+  #tsHeroSection .solar-toolbar h1 { font-size: 19px !important; }
+  #simStageShell :is(input[type=range], select, label:has(input)) { min-height: 44px; }
+}
+@media (max-width: 767px) {
+  #tsHeroSection {
+    width: calc(100% - 24px) !important;
+    min-height: 712px;
+    border-radius: 20px;
+  }
+  #tsHeroSection .solar-toolbar { flex-direction: column; padding: 12px 8px 14px; }
+  #tsHeroSection .solar-actions { width: 100%; justify-content: center; gap: 6px; }
+  #tsHeroSection .solar-modes { gap: 6px; flex: 1; }
+  #tsHeroSection .solar-modes button { padding: 4px; flex: 1; white-space: nowrap; }
+  #tsHeroSection .solar-modes svg, #tsSolar3DFullDock svg { display: none !important; }
+  #tsHeroSection .solar-tray { padding-inline: 8px; }
+  #tsSolarHudBar { font-size: 11px; }
+  #tsSolar3DFullDock { grid-template-columns: repeat(6, minmax(0,1fr)); gap: 6px; }
+  #tsSolar3DFullDock button { grid-column: span 2; }
+  #tsSolar3DFullDock button:first-child { grid-column: span 6; }
+  #tsHeroSection:has(#tsSolarTopicCard:not(.hidden)) {
+    grid-template-rows: auto 360px auto auto;
+    height: auto;
+  }
+  #tsSolarTopicCard {
+    grid-row: 3;
+    margin: 0;
+    max-width: none;
+    width: 100%;
+    max-height: none;
+    border: none !important;
+    padding: 12px;
+  }
+  #tsTopicCardDesc { font-size: 13px !important; }
+  #tsSolarTopicCard:not(.hidden) + .solar-tray #tsSolarHudBar { display: none; }
+  #tsHeroSection.is-3d-fullscreen:has(#tsSolarTopicCard:not(.hidden)) { height: 100dvh; }
+
+  #tsSolar3DLabels { display: none; }
+  #mpLab { width: calc(100% - 24px) !important; }
+  #mpHeroSection:not(.hidden) { display: block; }
+  #mpHeroSection .mp-links { margin-top: 16px; }
+  #mpHeroSection .mp-links a { flex: 1; padding-inline: 4px; }
+  #mpLab .mp-tools { padding: 0; border: none; background: none; gap: 6px; }
+  #mpLab #mpCatalogStatus { display: none; }
+  #mpLab #mobileGradePills { flex: 1; gap: 6px; }
+  #mpLab #mobileGradePills button { flex: 1; padding-inline: 4px; }
+  #mpLab #mpBrowse { padding-inline: 8px; }
+  #simViewport { height: 300px; }
+  #simStageShell > div:first-child { padding-inline: 10px; }
+  #simStageShell > div:first-child > div:last-child { justify-content: space-between; }
+  #simStageShell #btnOpenLab3D { flex: 1; }
+}
+@media (max-width: 370px) {
+  #tsHeroSection .solar-actions:has(#tsSolar3DResetBtn:not(.hidden)) .solar-modes { flex-basis: 100%; }
+  #tsHeroSection .solar-actions { flex-wrap: wrap; }
+  #mpLab #mpBrowse { font-size: 0; gap: 0; }
+}

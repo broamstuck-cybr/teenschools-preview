@@ -1,0 +1,383 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 44,
+    "number": 13,
+    "number_label": "Đề số 13",
+    "lesson_type": "mock_exam",
+    "chapter_index": 0,
+    "category": "ÔN TẬP HỌC KỲ 1",
+    "title": "Đề ôn tập Cuối kỳ 1 - Vật lý 11 - Đề số 13",
+    "subtitle": "28 câu chuẩn Bộ GD&ĐT (40% Biết • 30% Hiểu • 30% Vận dụng) — 50 phút",
+    "theory_sections": [],
+    "method_types": [],
+    "sample_exercises": [],
+    "practice_exercises": [],
+    "homework": {
+      "essay_exercises": [],
+      "exam": null
+    },
+    "exam": {
+      "title": "Đề ôn tập Cuối kỳ 1 - Vật lý 11 - Đề số 13",
+      "time_limit_minutes": 50,
+      "mcq_points_per_question": 0.25,
+      "short_points_per_question": 0.25,
+      "mcq_questions": [
+        {
+          "id": 101,
+          "level": "Nhận biết",
+          "topic": "Mô tả DĐĐH",
+          "question": "Trong $5\\text{ s}$, một vật dao động điều hòa thực hiện được $10$ dao động toàn phần. Tần số dao động của vật bằng",
+          "options": [
+            "$0{,}5\\text{ Hz}$.",
+            "$4\\text{ Hz}$.",
+            "$2\\text{ Hz}$.",
+            "$1\\text{ Hz}$."
+          ]
+        },
+        {
+          "level": "Vận dụng",
+          "question": "Một con lắc dao động điều hòa có tốc độ cực đại $v_{\\max} = 40\\text{ cm/s}$ và gia tốc cực đại $a_{\\max} = 4\\text{ m/s}^2$. Tại vị trí vật có li độ $x = 2\\text{ cm}$, tốc độ của vật bằng",
+          "options": [
+            "$10\\sqrt{3}\\text{ cm/s}$.",
+            "$20\\text{ cm/s}$.",
+            "$20\\sqrt{3}\\text{ cm/s}$.",
+            "$20\\sqrt{2}\\text{ cm/s}$."
+          ],
+          "id": 2
+        },
+        {
+          "level": "Vận dụng",
+          "question": "Một con lắc lò xo nằm ngang dao động điều hòa trên đoạn thẳng từ $-3\\text{ cm}$ đến $+3\\text{ cm}$ (hình bên) với tần số $f = 2\\text{ Hz}$. Vào thời điểm vật đi qua vị trí cân bằng $O$, tốc độ của vật bằng",
+          "image": "assets/vatly11/ck1/c1_image95.png",
+          "options": [
+            "$3\\pi\\text{ cm/s}$.",
+            "$24\\pi\\text{ cm/s}$.",
+            "$6\\pi\\text{ cm/s}$.",
+            "$12\\pi\\text{ cm/s}$."
+          ],
+          "id": 3
+        },
+        {
+          "level": "Vận dụng",
+          "question": "Một chiếc phao nổi trên mặt hồ dao động điều hòa theo phương thẳng đứng với biên độ $A = 4\\text{ cm}$ và chu kì $T = 0{,}8\\text{ s}$. Quãng đường ngắn nhất mà chiếc phao đi được trong khoảng thời gian $\\Delta t = 0{,}2\\text{ s}$ là",
+          "options": [
+            "$2{,}34\\text{ cm}$.",
+            "$5{,}66\\text{ cm}$.",
+            "$1{,}17\\text{ cm}$.",
+            "$4{,}00\\text{ cm}$."
+          ],
+          "id": 4
+        },
+        {
+          "id": 105,
+          "level": "Hiểu",
+          "topic": "Động năng & Thế năng",
+          "question": "Một vật khối lượng $200\\text{ g}$ dao động điều hòa với tốc độ cực đại $0{,}5\\text{ m/s}$. Cơ năng của vật bằng",
+          "options": [
+            "$50\\text{ mJ}$.",
+            "$12{,}5\\text{ mJ}$.",
+            "$37{,}5\\text{ mJ}$.",
+            "$25\\text{ mJ}$."
+          ]
+        },
+        {
+          "id": 106,
+          "level": "Nhận biết",
+          "topic": "Tắt dần & Cộng hưởng",
+          "question": "Một hệ có tần số dao động riêng $2{,}5\\text{ Hz}$ chịu tác dụng của ngoại lực tuần hoàn. Để xảy ra cộng hưởng, chu kì của ngoại lực phải bằng",
+          "options": [
+            "$0{,}4\\text{ s}$.",
+            "$2{,}5\\text{ s}$.",
+            "$0{,}8\\text{ s}$.",
+            "$0{,}2\\text{ s}$."
+          ]
+        },
+        {
+          "id": 107,
+          "level": "Hiểu",
+          "topic": "Tắt dần, Cưỡng bức & Cộng hưởng",
+          "question": "Một con lắc treo trên trần toa tàu có chu kì dao động riêng $1\\text{ s}$. Mỗi thanh ray dài $15\\text{ m}$, chỗ nối hai thanh ray có khe hở. Con lắc dao động mạnh nhất khi tàu chạy với tốc độ bằng",
+          "options": [
+            "$30\\text{ m/s}$.",
+            "$15\\text{ m/s}$.",
+            "$7{,}5\\text{ m/s}$.",
+            "$22{,}5\\text{ m/s}$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 108,
+          "level": "Nhận biết",
+          "topic": "Đề cương Nguyễn Khuyến",
+          "question": "Một vật dao động điều hòa với tần số $1{,}5\\text{ Hz}$. Động năng của vật biến thiên tuần hoàn với tần số bằng",
+          "options": [
+            "$1{,}5\\text{ Hz}$.",
+            "$0{,}75\\text{ Hz}$.",
+            "$3\\text{ Hz}$.",
+            "$6\\text{ Hz}$."
+          ]
+        },
+        {
+          "id": 109,
+          "level": "Nhận biết",
+          "topic": "Sóng ngang & Sóng dọc",
+          "question": "Trong $4\\text{ s}$, sóng âm truyền năng lượng $12\\text{ J}$ qua một diện tích $3\\text{ m}^2$ vuông góc với phương truyền sóng. Cường độ âm tại đó bằng",
+          "options": [
+            "$3\\text{ W/m}^2$.",
+            "$4\\text{ W/m}^2$.",
+            "$9\\text{ W/m}^2$.",
+            "$1\\text{ W/m}^2$."
+          ]
+        },
+        {
+          "id": 10,
+          "level": "Hiểu",
+          "topic": "Sóng ngang & Sóng dọc",
+          "question": "P và Q là hai điểm trên mặt nước cách nhau một khoảng 20 cm. Tại một điểm O trên đường thẳng PQ và nằm ngoài đoạn PQ, người ta đặt nguồn dao động điều hòa theo phương vuông góc với mặt nước với phương trình $u=a\\cos\\omega t$ cm, tạo ra sóng trên mặt nước với bước sóng 15 cm. Khoảng cách gần nhất giữa hai phần tử môi trường tại P và Q khi có sóng truyền qua là",
+          "options": [
+            "$35\\text{ cm}$.",
+            "$15\\text{ cm}$.",
+            "$20\\text{ cm}$.",
+            "$5\\text{ cm}$."
+          ]
+        },
+        {
+          "id": 111,
+          "level": "Hiểu",
+          "topic": "Thực hành sóng âm",
+          "question": "Khi đo tần số âm bằng dao động kí với thang thời gian $1\\text{ ms/ô}$, một chu kì của tín hiệu chiếm $4$ ô ngang. Tần số của âm bằng",
+          "options": [
+            "$250\\text{ Hz}$.",
+            "$125\\text{ Hz}$.",
+            "$500\\text{ Hz}$.",
+            "$375\\text{ Hz}$."
+          ]
+        },
+        {
+          "id": 12,
+          "level": "Nhận biết",
+          "topic": "Sóng điện từ",
+          "question": "Ánh sáng không có đặc điểm nào sau đây?",
+          "options": [
+            "Luôn truyền với vận tốc $3\\cdot 10^{8}$m/s.",
+            "Có thể truyền trong môi trường vật chất.",
+            "Có thể truyền trong chân không.",
+            "Có mang năng lượng."
+          ]
+        },
+        {
+          "level": "Hiểu",
+          "question": "Trong thực tế truyền thanh FM ở Việt Nam, đài VOV phát sóng ở tần số $100\\text{ MHz}$. Lấy tốc độ truyền sóng điện từ $c = 3\\cdot 10^8\\text{ m/s}$, bước sóng của sóng phát thanh này là",
+          "options": [
+            "$0{,}3\\text{ m}$.",
+            "$3\\text{ m}$.",
+            "$30\\text{ m}$.",
+            "$300\\text{ m}$."
+          ],
+          "id": 13
+        },
+        {
+          "id": 114,
+          "level": "Vận dụng",
+          "topic": "Giao thoa sóng",
+          "question": "Hai nguồn kết hợp cùng pha trên mặt nước. Điểm M cách hai nguồn lần lượt $12\\text{ cm}$ và $22\\text{ cm}$ nằm trên vân cực đại bậc $2$. Bước sóng bằng",
+          "options": [
+            "$3{,}33\\text{ cm}$.",
+            "$5\\text{ cm}$.",
+            "$10\\text{ cm}$.",
+            "$2{,}5\\text{ cm}$."
+          ]
+        },
+        {
+          "id": 115,
+          "level": "Nhận biết",
+          "topic": "Sóng dừng",
+          "question": "Trên dây có sóng dừng với bước sóng $36\\text{ cm}$. Khoảng cách giữa hai nút sóng liên tiếp bằng",
+          "options": [
+            "$36\\text{ cm}$.",
+            "$9\\text{ cm}$.",
+            "$18\\text{ cm}$.",
+            "$72\\text{ cm}$."
+          ]
+        },
+        {
+          "id": 116,
+          "level": "Nhận biết",
+          "topic": "Đo tốc độ truyền âm",
+          "question": "Trong thí nghiệm đo tốc độ truyền âm bằng ống cộng hưởng, đại lượng được đo trực tiếp là",
+          "options": [
+            "bước sóng của âm.",
+            "tốc độ truyền âm.",
+            "biên độ âm.",
+            "chiều dài cột khí."
+          ]
+        },
+        {
+          "id": 117,
+          "level": "Vận dụng",
+          "topic": "Đo tốc độ truyền âm",
+          "question": "Một người đứng trước vách núi hét to và nghe tiếng vọng sau $1{,}5\\text{ s}$. Lấy tốc độ truyền âm trong không khí là $330\\text{ m/s}$. Khoảng cách từ người đến vách núi bằng",
+          "options": [
+            "$247{,}5\\text{ m}$.",
+            "$495\\text{ m}$.",
+            "$124\\text{ m}$.",
+            "$220\\text{ m}$."
+          ]
+        },
+        {
+          "id": 18,
+          "level": "Hiểu",
+          "topic": "Mô tả DĐĐH",
+          "question": "Trong thí nghiệm Young về giao thoa ánh sáng, giữ nguyên bước sóng và khoảng cách từ hai khe đến màn, giảm khoảng cách giữa hai khe đi một nửa thì khoảng vân",
+          "options": [
+            "tăng gấp bốn.",
+            "giảm một nửa.",
+            "không đổi.",
+            "tăng gấp đôi."
+          ]
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 101,
+          "level": "Nhận biết",
+          "topic": "Mô tả DĐĐH",
+          "question": "Một chất điểm dao động điều hòa trên đoạn thẳng dài $16\\text{ cm}$, thực hiện $50$ dao động toàn phần trong $20\\text{ s}$.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Biên độ dao động là $8\\text{ cm}$."
+            },
+            {
+              "id": "b",
+              "text": "Tần số dao động là $0{,}4\\text{ Hz}$."
+            },
+            {
+              "id": "c",
+              "text": "Tần số góc của dao động là $2{,}5\\pi\\text{ rad/s}$."
+            },
+            {
+              "id": "d",
+              "text": "Thời gian ngắn nhất để vật đi từ biên này đến biên kia là $0{,}4\\text{ s}$."
+            }
+          ],
+          "image": ""
+        },
+        {
+          "level": "Vận dụng",
+          "question": "Một vật nhỏ khối lượng $m = 100\\text{ g}$ dao động điều hòa có đồ thị động năng $W_\\text{đ}$ phụ thuộc vào li độ $x$ như hình vẽ. Xét các kết luận sau:",
+          "image": "assets/vatly11/ck1/c1_image85.png",
+          "items": [
+            {
+              "id": "a",
+              "text": "Cơ năng dao động của vật bằng $0{,}2\\text{ J}$."
+            },
+            {
+              "id": "b",
+              "text": "Tốc độ cực đại của vật đạt $4\\text{ m/s}$."
+            },
+            {
+              "id": "c",
+              "text": "Tần số góc của dao động là $100\\text{ rad/s}$."
+            },
+            {
+              "id": "d",
+              "text": "Tại vị trí có li độ $x = 1\\text{ cm}$, động năng của vật bằng $150\\text{ mJ}$."
+            }
+          ],
+          "id": 2
+        },
+        {
+          "id": 103,
+          "level": "Hiểu",
+          "topic": "Mô tả sóng",
+          "question": "Một sóng cơ có tần số $10\\text{ Hz}$ truyền dọc theo một sợi dây dài với tốc độ $2\\text{ m/s}$.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Trong 1 s, mỗi phần tử dây thực hiện $20$ dao động."
+            },
+            {
+              "id": "b",
+              "text": "Hai điểm trên dây cách nhau $10\\text{ cm}$ dao động cùng pha."
+            },
+            {
+              "id": "c",
+              "text": "Trong $2\\text{ s}$, sóng truyền được $4\\text{ m}$."
+            },
+            {
+              "id": "d",
+              "text": "Nếu tăng tần số nguồn lên gấp đôi mà tốc độ truyền không đổi thì bước sóng tăng gấp đôi."
+            }
+          ]
+        },
+        {
+          "id": 104,
+          "level": "Hiểu",
+          "topic": "Giao thoa sóng",
+          "question": "Trong thí nghiệm Young về giao thoa ánh sáng, khoảng cách hai khe là $1\\text{ mm}$, khoảng cách từ hai khe đến màn là $2\\text{ m}$, bước sóng ánh sáng là $0{,}5\\ \\mu\\text{m}$.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Khoảng vân là $1\\text{ mm}$."
+            },
+            {
+              "id": "b",
+              "text": "Khoảng cách giữa 5 vân sáng liên tiếp là $5\\text{ mm}$."
+            },
+            {
+              "id": "c",
+              "text": "Nếu tăng khoảng cách giữa hai khe thì khoảng vân tăng."
+            },
+            {
+              "id": "d",
+              "text": "Tại vân sáng trung tâm, hiệu đường đi của hai sóng ánh sáng bằng nửa bước sóng."
+            }
+          ]
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "level": "Hiểu",
+          "topic": "Vận tốc & Gia tốc",
+          "question": "Một vật dao động điều hòa với tốc độ cực đại là 50 cm/s, gia tốc cực đại là 100 $\\text{cm/s}^2$. Tính biên độ dao động của vật là theo đơn vị m."
+        },
+        {
+          "id": 102,
+          "level": "Vận dụng",
+          "topic": "Dao động điều hòa",
+          "question": "Một vật dao động điều hòa với biên độ $7\\text{ cm}$. Quãng đường lớn nhất vật có thể đi được trong khoảng thời gian một phần sáu chu kì bằng bao nhiêu $\\text{cm}$?"
+        },
+        {
+          "id": 103,
+          "level": "Nhận biết",
+          "topic": "Năng lượng DĐĐH",
+          "question": "Một con lắc lò xo có độ cứng $100\\text{ N/m}$ dao động điều hòa với biên độ $4\\text{ cm}$. Cơ năng của con lắc bằng bao nhiêu $\\text{mJ}$?",
+          "image": ""
+        },
+        {
+          "level": "Vận dụng",
+          "question": "Tín hiệu siêu âm y học truyền trong mô mềm với tốc độ $1500\\text{ m/s}$ hiển thị trên dao động kí như hình bên (trục thời gian tính theo ms). Bước sóng của sóng âm này trong mô mềm bằng bao nhiêu mét?",
+          "image": "assets/vatly11/ck1/c2_image36.png",
+          "id": 4
+        },
+        {
+          "id": 105,
+          "level": "Hiểu",
+          "topic": "Bài tập tổng hợp sóng",
+          "question": "Trong thí nghiệm Young với khoảng vân $1\\text{ mm}$, vân tối thứ $3$ kể từ vân sáng trung tâm cách vân sáng trung tâm bằng bao nhiêu $\\text{mm}$?"
+        },
+        {
+          "id": 6,
+          "level": "Nhận biết",
+          "topic": "Bài tập sóng",
+          "question": "Trong thí nghiệm Y-âng về giao thoa ánh sáng đơn sắc, hai khe cách nhau $a = 1{,}2\\text{ mm}$, màn quan sát cách mặt phẳng hai khe $D = 2{,}4\\text{ m}$, khoảng vân đo được là $i = 1{,}5\\text{ mm}$. Bước sóng của ánh sáng đơn sắc là bao nhiêu $\\mu\\text{m}$?"
+        }
+      ]
+    }
+  },
+  "media": null,
+  "pass_score": 7.5
+}

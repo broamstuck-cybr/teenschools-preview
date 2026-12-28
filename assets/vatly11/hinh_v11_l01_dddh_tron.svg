@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="330" viewBox="0 0 740 330">
+  <defs>
+    <marker id="arrSky" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="13" refX="12" refY="6.5" orient="auto">
+      <path d="M0,1 L0,12 L14,6.5 z" fill="#38bdf8" />
+    </marker>
+    <marker id="arrGold" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="14" refX="13" refY="7" orient="auto">
+      <path d="M0,1 L0,13 L15,7 z" fill="#fbbf24" />
+    </marker>
+    <marker id="arrRose" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="13" refX="12" refY="6.5" orient="auto">
+      <path d="M0,1 L0,12 L14,6.5 z" fill="#fb7185" />
+    </marker>
+    <marker id="arrEmerald" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="13" refX="12" refY="6.5" orient="auto">
+      <path d="M0,1 L0,12 L14,6.5 z" fill="#34d399" />
+    </marker>
+    <marker id="arrSlate" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="11" refX="10" refY="5.5" orient="auto">
+      <path d="M0,1 L0,10 L12,5.5 z" fill="#cbd5e1" />
+    </marker>
+    <marker id="arrPurple" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="13" refX="12" refY="6.5" orient="auto">
+      <path d="M0,1 L0,12 L14,6.5 z" fill="#c084fc" />
+    </marker>
+    <radialGradient id="gPos" cx="35%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#f87171"/><stop offset="100%" stop-color="#b91c1c"/>
+    </radialGradient>
+    <radialGradient id="gNeg" cx="35%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#60a5fa"/><stop offset="100%" stop-color="#1d4ed8"/>
+    </radialGradient>
+    
+  </defs>
+  <rect x="0" y="0" width="740" height="330" rx="14" fill="#020617" />
+  <text x="370.0" y="28" fill="#7dd3fc" font-size="15" font-family="system-ui, -apple-system, sans-serif" font-weight="900" letter-spacing="1.0" text-anchor="middle">LIÊN HỆ GIỮA DAO ĐỘNG ĐIỀU HÒA VÀ CHUYỂN ĐỘNG TRÒN ĐỀU</text>
+  <rect x="20" y="46" width="310" height="266" rx="12" fill="#0f172a" stroke="#1e293b" stroke-width="1.6"/>
+  <text x="175" y="68" fill="#fde68a" font-size="13" font-family="system-ui, sans-serif" font-weight="800" text-anchor="middle">Đường tròn bán kính R = A</text>
+  <circle cx="175" cy="180" r="92" fill="none" stroke="#38bdf8" stroke-width="2.5"/>
+  <!-- Axes -->
+  <line x1="57" y1="180" x2="297" y2="180" stroke="#cbd5e1" stroke-width="2" marker-end="url(#arrSlate)"/>
+  <line x1="175" y1="294" x2="175" y2="66" stroke="#475569" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <text x="301" y="185" fill="#f8fafc" font-size="15" font-family="Georgia, serif" font-style="italic" font-weight="bold">x</text>
+  <text x="69" y="200" fill="#fb7185" font-size="13" font-family="ui-monospace, monospace" font-weight="800" text-anchor="middle">-A</text>
+  <text x="275" y="200" fill="#34d399" font-size="13" font-family="ui-monospace, monospace" font-weight="800" text-anchor="middle">+A</text>
+  <text x="165" y="198" fill="#94a3b8" font-size="13" font-weight="800">O</text>
+  <!-- Radius OM &amp; projection -->
+  <line x1="175" y1="180" x2="231.6" y2="107.5" stroke="#fbbf24" stroke-width="3"/>
+  <line x1="231.6" y1="107.5" x2="231.6" y2="180" stroke="#34d399" stroke-width="2.2" stroke-dasharray="5 4"/>
+  <line x1="175" y1="180" x2="231.6" y2="180" stroke="#34d399" stroke-width="4.5"/>
+  <circle cx="231.6" cy="107.5" r="7" fill="#fbbf24" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="231.6" cy="180" r="6" fill="#34d399" stroke="#ffffff" stroke-width="2"/>
+  <text x="245.6" y="101.5" fill="#fef08a" font-size="14" font-family="system-ui, sans-serif" font-weight="900">M</text>
+  <text x="233.6" y="200" fill="#6ee7b7" font-size="14" font-family="Georgia, serif" font-style="italic" font-weight="bold" text-anchor="middle">P(x)</text>
+  <!-- Angle arc -->
+  <path d="M 209,180 A 34,34 0 0,0 195.9,153.2" fill="none" stroke="#c084fc" stroke-width="2.2"/>
+  <text x="221" y="166" fill="#e9d5ff" font-size="12.5" font-family="Georgia, serif" font-style="italic" font-weight="bold">ωt + φ</text>
+  <!-- Omega rotation arrow -->
+  <path d="M 243,104 A 102,102 0 0,0 193,80" fill="none" stroke="#38bdf8" stroke-width="2.2" marker-end="url(#arrSky)"/>
+  <text x="229" y="85" fill="#7dd3fc" font-size="14" font-family="Georgia, serif" font-style="italic" font-weight="bold">ω</text>
+  <text x="175" y="298" fill="#bae6fd" font-size="13.5" font-family="ui-monospace, monospace" font-weight="800" text-anchor="middle">x = A·cos(ωt + φ)</text>
+  <rect x="346" y="46" width="374" height="266" rx="12" fill="#0f172a" stroke="#1e293b" stroke-width="1.6"/>
+  <text x="533" y="68" fill="#6ee7b7" font-size="13" font-family="system-ui, sans-serif" font-weight="800" text-anchor="middle">Đồ thị li độ theo thời gian x(t)</text>
+  <line x1="392" y1="272" x2="392" y2="82" stroke="#cbd5e1" stroke-width="2" marker-end="url(#arrSlate)"/>
+  <line x1="380" y1="180" x2="706" y2="180" stroke="#cbd5e1" stroke-width="2" marker-end="url(#arrSlate)"/>
+  <line x1="392" y1="106" x2="692" y2="106" stroke="#334155" stroke-width="1.3" stroke-dasharray="5 5"/>
+  <line x1="392" y1="254" x2="692" y2="254" stroke="#334155" stroke-width="1.3" stroke-dasharray="5 5"/>
+  <text x="382" y="88" fill="#f8fafc" font-size="14" font-family="Georgia, serif" font-style="italic" font-weight="bold" text-anchor="end">x</text>
+  <text x="702" y="198" fill="#f8fafc" font-size="14" font-family="Georgia, serif" font-style="italic" font-weight="bold">t</text>
+  <text x="384" y="111" fill="#34d399" font-size="12.5" font-weight="800" text-anchor="end">+A</text>
+  <text x="384" y="259" fill="#fb7185" font-size="12.5" font-weight="800" text-anchor="end">-A</text>
+  <path d="M392.0,106.0 L394.5,106.2 L397.0,106.9 L399.5,108.0 L402.0,109.6 L404.5,111.6 L407.0,114.1 L409.5,116.9 L412.0,120.1 L414.5,123.7 L417.0,127.7 L419.5,131.9 L422.0,136.5 L424.5,141.3 L427.0,146.4 L429.5,151.7 L432.0,157.1 L434.5,162.7 L437.0,168.4 L439.5,174.2 L442.0,180.0 L444.5,185.8 L447.0,191.6 L449.5,197.3 L452.0,202.9 L454.5,208.3 L457.0,213.6 L459.5,218.7 L462.0,223.5 L464.5,228.1 L467.0,232.3 L469.5,236.3 L472.0,239.9 L474.5,243.1 L477.0,245.9 L479.5,248.4 L482.0,250.4 L484.5,252.0 L487.0,253.1 L489.5,253.8 L492.0,254.0 L494.5,253.8 L497.0,253.1 L499.5,252.0 L502.0,250.4 L504.5,248.4 L507.0,245.9 L509.5,243.1 L512.0,239.9 L514.5,236.3 L517.0,232.3 L519.5,228.1 L522.0,223.5 L524.5,218.7 L527.0,213.6 L529.5,208.3 L532.0,202.9 L534.5,197.3 L537.0,191.6 L539.5,185.8 L542.0,180.0 L544.5,174.2 L547.0,168.4 L549.5,162.7 L552.0,157.1 L554.5,151.7 L557.0,146.4 L559.5,141.3 L562.0,136.5 L564.5,131.9 L567.0,127.7 L569.5,123.7 L572.0,120.1 L574.5,116.9 L577.0,114.1 L579.5,111.6 L582.0,109.6 L584.5,108.0 L587.0,106.9 L589.5,106.2 L592.0,106.0 L594.5,106.2 L597.0,106.9 L599.5,108.0 L602.0,109.6 L604.5,111.6 L607.0,114.1 L609.5,116.9 L612.0,120.1 L614.5,123.7 L617.0,127.7 L619.5,131.9 L622.0,136.5 L624.5,141.3 L627.0,146.4 L629.5,151.7 L632.0,157.1 L634.5,162.7 L637.0,168.4 L639.5,174.2 L642.0,180.0 L644.5,185.8 L647.0,191.6 L649.5,197.3 L652.0,202.9 L654.5,208.3 L657.0,213.6 L659.5,218.7 L662.0,223.5 L664.5,228.1 L667.0,232.3 L669.5,236.3 L672.0,239.9 L674.5,243.1 L677.0,245.9 L679.5,248.4 L682.0,250.4 L684.5,252.0 L687.0,253.1 L689.5,253.8 L692.0,254.0" fill="none" stroke="#38bdf8" stroke-width="3.6"/>
+  <!-- Period T bracket -->
+  <line x1="392" y1="94" x2="592.0" y2="94" stroke="#fbbf24" stroke-width="2.2"/>
+  <line x1="392" y1="88" x2="392" y2="100" stroke="#fbbf24" stroke-width="2"/>
+  <line x1="592.0" y1="88" x2="592.0" y2="100" stroke="#fbbf24" stroke-width="2"/>
+  <text x="492.0" y="89" fill="#fef08a" font-size="13.5" font-family="Georgia, serif" font-style="italic" font-weight="bold" text-anchor="middle">T = 2π / ω</text>
+  <text x="533" y="298" fill="#cbd5e1" font-size="13" font-family="system-ui, sans-serif" font-weight="700" text-anchor="middle">Đồ thị x(t) là đường hình sin tuần hoàn chu kì T</text>
+</svg>

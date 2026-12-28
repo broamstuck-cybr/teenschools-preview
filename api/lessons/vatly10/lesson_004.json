@@ -1,0 +1,846 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 4,
+    "slug": "bai-4",
+    "number": 4,
+    "number_label": "Bài 4",
+    "lesson_type": "lesson",
+    "chapter_index": 2,
+    "title": "Độ dịch chuyển và quãng đường đi được",
+    "subtitle": "Hệ quy chiếu, vectơ độ dịch chuyển và tổng hợp độ dịch chuyển",
+    "category": "CHƯƠNG II: ĐỘNG HỌC",
+    "xp": 50,
+    "video_url": "",
+    "summary": "Phân biệt rạch ròi giữa quãng đường đi được và độ dịch chuyển, xác định tọa độ trong hệ quy chiếu và phương pháp tổng hợp vectơ độ dịch chuyển trong không gian.",
+    "objectives": [
+      "knowledge",
+      "skills",
+      "attitude"
+    ],
+    "theory_sections": [
+      {
+        "heading": "I. VỊ TRÍ, CHẤT ĐIỂM VÀ HỆ QUY CHIẾU",
+        "content": "<div class=\"space-y-4\">\r\n <p class=\"leading-relaxed\">\r\n Một vật chuyển động được coi là một <strong>chất điểm</strong> nếu kích thước của nó rất nhỏ so với độ dài quãng đường đi được hoặc khoảng cách đang xét.\r\n </p>\r\n <div class=\"grid grid-cols-1 md:grid-cols-2 gap-4\">\r\n <div class=\"p-4 rounded-xl bg-slate-900 border border-slate-700/80 space-y-2\">\r\n <h4 class=\"font-bold text-sky-400 text-sm flex items-center gap-2\">\r\n <span>📍</span> 1. Hệ quy chiếu\r\n </h4>\r\n <p class=\"text-sm sm:text-base text-slate-200 leading-relaxed\">\r\n Để xác định vị trí và chuyển động của một vật, ta cần chọn một <strong>hệ quy chiếu</strong> bao gồm:\r\n </p>\r\n <ul class=\"text-sm text-slate-200 space-y-1 list-disc list-inside\">\r\n <li>Một <em>vật mốc</em> và một <em>hệ tọa độ</em> gắn với vật mốc.</li>\r\n <li>Một <em>gốc thời gian</em> (thời điểm $t = 0$) và một <em>đồng hồ</em> để đo thời gian.</li>\r\n </ul>\r\n </div>\r\n\r\n <div class=\"p-4 rounded-xl bg-slate-900 border border-slate-700/80 space-y-2\">\r\n <h4 class=\"font-bold text-amber-400 text-sm flex items-center gap-2\">\r\n <span>📈</span> 2. Tọa độ của chất điểm\r\n </h4>\r\n <p class=\"text-sm sm:text-base text-slate-200 leading-relaxed\">\r\n Vị trí của một chất điểm trên đường thẳng được xác định bằng tọa độ $x$ trên trục $Ox$. Khoảng thời gian vật chuyển động từ thời điểm $t_1$ đến $t_2$ là $\\Delta t = t_2 - t_1$.\r\n </p>\r\n </div>\r\n </div>\r\n </div>"
+      },
+      {
+        "heading": "II. PHÂN BIỆT ĐỘ DỊCH CHUYỂN VÀ QUÃNG ĐƯỜNG ĐI ĐƯỢC",
+        "content": "<div class=\"space-y-4\">\r\n <div class=\"grid grid-cols-1 md:grid-cols-2 gap-4\">\r\n <div class=\"p-4 rounded-xl bg-slate-900 border border-amber-500/40 space-y-2\">\r\n <h4 class=\"font-bold text-amber-400 text-sm flex items-center gap-2\">\r\n <span>📏</span> 1. Quãng đường đi được ($s$)\r\n </h4>\r\n <ul class=\"text-sm sm:text-base text-slate-200 space-y-1.5 list-disc list-inside leading-relaxed\">\r\n <li>Là độ dài toàn bộ quỹ đạo mà vật đã vạch ra trong suốt quá trình chuyển động.</li>\r\n <li>Là đại lượng <strong>vô hướng</strong> và luôn <strong>không âm ($s \\ge 0$)</strong>.</li>\r\n <li>Không cho biết hướng chuyển động của vật.</li>\r\n </ul>\r\n </div>\r\n\r\n <div class=\"p-4 rounded-xl bg-slate-900 border border-sky-500/40 space-y-2\">\r\n <h4 class=\"font-bold text-sky-400 text-sm flex items-center gap-2\">\r\n <span>🧭</span> 2. Độ dịch chuyển ($\\vec{d}$)\r\n </h4>\r\n <ul class=\"text-sm sm:text-base text-slate-200 space-y-1.5 list-disc list-inside leading-relaxed\">\r\n <li>Là đại lượng <strong>vectơ</strong> nối vị trí đầu và vị trí cuối của vật: $\\vec{d} = \\vec{r}_2 - \\vec{r}_1$.</li>\r\n <li>Độ dịch chuyển trên trục thẳng: $d = x_2 - x_1 = \\Delta x$.</li>\r\n <li>Có thể nhận giá trị <strong>dương ($d > 0$), âm ($d < 0$)</strong> hoặc <strong>bằng không ($d = 0$)</strong>.</li>\r\n </ul>\r\n </div>\r\n </div>\r\n\r\n <div class=\"p-3.5 rounded-xl bg-slate-950 border border-emerald-500/40 text-xs sm:text-sm text-slate-200\">\r\n <strong class=\"text-emerald-400 font-mono\">Mối quan hệ giữa $s$ và $d$:</strong>\r\n <ul class=\"mt-1 space-y-1 list-disc list-inside text-sm text-slate-200\">\r\n <li>Khi vật <em>chuyển động thẳng và không đổi chiều</em> thì độ lớn độ dịch chuyển bằng quãng đường: $|d| = s$.</li>\r\n <li>Khi vật đổi chiều chuyển động hoặc đi theo đường cong thì $s > |d|$.</li>\r\n <li>Khi vật quay trở lại vị trí xuất phát ban đầu thì $s > 0$ nhưng độ dịch chuyển $d = 0$.</li>\r\n </ul>\r\n </div>\r\n </div>"
+      },
+      {
+        "heading": "III. TỔNG HỢP VECTƠ ĐỘ DỊCH CHUYỂN",
+        "content": "<div class=\"p-4 rounded-xl bg-slate-950/80 border border-slate-700/80 space-y-3\">\r\n <p class=\"text-xs sm:text-sm text-slate-200 leading-relaxed\">\r\n Nếu một vật thực hiện liên tiếp hai độ dịch chuyển $\\vec{d}_1$ và $\\vec{d}_2$ thì độ dịch chuyển tổng hợp là:\r\n </p>\r\n <div class=\"p-2.5 rounded bg-slate-900 text-center font-mono text-sm text-emerald-400 font-bold\">\r\n $$\\vec{d} = \\vec{d}_1 + \\vec{d}_2$$</div> <div class=\"grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-sm text-slate-200\"> <div class=\"p-2 rounded bg-slate-900 border border-slate-800\"> <strong>Cùng hướng:</strong><br>$d = d_1 + d_2$</div> <div class=\"p-2 rounded bg-slate-900 border border-slate-800\"> <strong>Ngược hướng:</strong><br>$d = |d_1 - d_2|$</div> <div class=\"p-2 rounded bg-slate-900 border border-slate-800\"> <strong>Vuông góc:</strong><br>$d = \\sqrt{d_1^2 + d_2^2}$\r\n </div>\r\n </div>\r\n </div>"
+      }
+    ],
+    "method_types": [
+      {
+        "id": 1,
+        "type_number": 1,
+        "type_title": "Dạng 1: Chuyển động của người bơi trong bể bơi (SGK tr.24)",
+        "method_html": "<ul class='list-disc pl-5 space-y-1'><li>Đọc kỹ đề bài, tóm tắt các đại lượng đã cho và quy đổi đồng nhất về hệ đơn vị chuẩn SI ($\\text{m, kg, s, N, J, W}$).</li><li>Xác định đúng mô hình/định luật Vật lí 10 (KNTT) liên quan, chọn hệ quy chiếu hoặc mốc tính phù hợp, thay số cẩn thận và kiểm tra tính hợp lí của kết quả.</li></ul>",
+        "example": {
+          "title": "Ví dụ 1",
+          "badge": "Cơ bản",
+          "question": "<div class=\"space-y-3\">\r\n <p>Một người bơi trong bể bơi có chiều dài $L = 50\\text{ m}$. Người đó bơi từ đầu bể này sang đầu bể kia hết $25\\text{ s}$, sau đó quay trở lại ngay và bơi về điểm xuất phát hết thêm $30\\text{ s}$.</p>\r\n <p><strong>a)</strong> Xác định quãng đường $s$ và độ lớn độ dịch chuyển $d$ của người bơi trong lượt bơi đi đầu tiên.</p>\r\n <p><strong>b)</strong> Xác định quãng đường $s$ và độ lớn độ dịch chuyển $d$ của người bơi trong cả quá trình bơi đi và bơi về.</p>\r\n </div>",
+          "solution": "<div class=\"space-y-3 text-slate-200\">\r\n <p><strong>a) Trong lượt bơi đi đầu tiên (từ điểm đầu bể đến điểm cuối bể):</strong></p>\r\n <p>Vì người đó bơi thẳng một chiều từ $A$ đến $B$ nên:\r\n <br>• Quãng đường đi được: $s_1 = 50\\text{ m}$.\r\n <br>• Độ lớn độ dịch chuyển: $d_1 = 50\\text{ m}$.</p>\r\n <p>Trong trường hợp chuyển động thẳng không đổi chiều thì $d_1 = s_1 = 50\\text{ m}$.</p>\r\n\r\n <p><strong>b) Trong cả quá trình bơi đi và bơi về (từ $A$ đến $B$ rồi quay lại $A$):</strong></p>\r\n <p>• Quãng đường tổng cộng là tổng độ dài mà người đó đã bơi qua:\r\n $$s = s_1 + s_2 = 50 + 50 = 100\\text{ m}$$</p> <p>• Vì vị trí cuối cùng trùng đúng với vị trí xuất phát ban đầu ($A \\equiv A$) nên vectơ độ dịch chuyển nối điểm đầu và điểm cuối có độ lớn bằng không:$$d = 0\\text{ m}$$</p> <p class=\"text-xs text-amber-300\"><em>Nhận xét:</em> Khi vật quay trở về điểm xuất phát, quãng đường$s = 100\\text{ m} > 0$nhưng độ dịch chuyển$d = 0$.</p>\r\n </div>"
+        }
+      },
+      {
+        "id": 2,
+        "type_number": 2,
+        "type_title": "Dạng 2: Bài toán tổng hợp độ dịch chuyển vuông góc (SGK tr.25)",
+        "method_html": "<ul class='list-disc pl-5 space-y-1'><li>Đọc kỹ đề bài, tóm tắt các đại lượng đã cho và quy đổi đồng nhất về hệ đơn vị chuẩn SI ($\\text{m, kg, s, N, J, W}$).</li><li>Xác định đúng mô hình/định luật Vật lí 10 (KNTT) liên quan, chọn hệ quy chiếu hoặc mốc tính phù hợp, thay số cẩn thận và kiểm tra tính hợp lí của kết quả.</li></ul>",
+        "example": {
+          "title": "Ví dụ 2",
+          "badge": "Vận dụng",
+          "question": "<div class=\"space-y-3\">\r\n <p>Một người lái ô tô đi từ điểm $A$ về hướng Đông một quãng đường $d_1 = 4\\text{ km}$, sau đó rẽ sang hướng Bắc và đi tiếp một quãng đường $d_2 = 3\\text{ km}$ thì đến điểm $C$.</p>\r\n <p><strong>a)</strong> Tính tổng quãng đường $s$ mà ô tô đã đi được.</p>\r\n <p><strong>b)</strong> Tính độ lớn của độ dịch chuyển tổng hợp $\\vec{d}$ của ô tô và xác định hướng của nó so với hướng Đông.</p>\r\n </div>",
+          "solution": "<div class=\"space-y-3 text-slate-200\">\r\n <p><strong>a) Tổng quãng đường ô tô đã đi:</strong></p>\r\n <p>$$s = d_1 + d_2 = 4 + 3 = 7\\text{ km}$$</p> <p><strong>b) Độ lớn độ dịch chuyển tổng hợp:</strong></p> <p>Vì hướng Đông vuông góc với hướng Bắc ($\\vec{d}_1 \\perp \\vec{d}_2$), tam giác$ABC$là tam giác vuông tại$B$. Áp dụng định lí Pythagore:$$d = \\sqrt{d_1^2 + d_2^2} = \\sqrt{4^2 + 3^2} = \\sqrt{16 + 9} = \\sqrt{25} = 5\\text{ km}$$</p> <p>Hướng của độ dịch chuyển: Gọi góc hợp bởi$\\vec{d}$và hướng Đông ($\\vec{d}_1$) là$\\theta$:$$\\tan\\theta = \\frac{d_2}{d_1} = \\frac{3}{4} = 0{,}75 \\implies \\theta \\approx 36{,}87^\\circ$$</p> <p>Vậy độ dịch chuyển tổng hợp có độ lớn$5\\text{ km}$, theo hướng$36{,}87^\\circ$ Bắc - Đông.</p>\r\n </div>"
+        }
+      },
+      {
+        "id": 3,
+        "type_number": 3,
+        "type_title": "Dạng 3: Bài toán vận dụng tổng hợp",
+        "method_html": "<ul class='list-disc pl-5 space-y-1'><li>Phân tích các dữ kiện bài toán và vẽ sơ đồ/biểu diễn vectơ minh họa (nếu cần).</li><li>Áp dụng kết hợp các hệ thức trọng tâm của bài học để giải từng bước rõ ràng.</li></ul>",
+        "example": {
+          "title": "Ví dụ 3 (Tuyển chọn từ ngân hàng dạy thêm)",
+          "badge": "Vận dụng",
+          "question": "(Câu hỏi ? trang 57 Vật Lí 10) Dựa vào Hình 13.2, hãy nêu cách xác định độ lớn và chiều của hợp lực trong hai trường hợp.\na) Vật chịu tác dụng của hai lực cùng phương, cùng chiều (Hình 13.2a).\nb) Vật chịu tác dụng của hai lực cùng phương, ngược chiều (Hình 13.2b).",
+          "solution": "<div class='space-y-1.5'><p>a) Vật chịu tác dụng của hai lực cùng phương, cùng chiều thì hợp lực có:</p><p>- Độ lớn bằng tổng hai lực thành phần F = F1 + F2</p><p>- Cùng chiều với hai lực thành phần.</p><p>b) Vật chịu tác dụng của hai lực cùng phương, ngược chiều thì hợp lực có:</p><p>- Độ lớn bằng trị tuyệt đối hiệu hai lực thành phần F = |F1 - F2|</p><p>- Cùng chiều với lực thành phần lớn hơn.</p></div>",
+          "image": "assets/vatly10/online/v10_dd5398b_477e987034.png"
+        }
+      }
+    ],
+    "sample_exercises": [
+      {
+        "id": 1,
+        "title": "Ví dụ 1: Chuyển động của người bơi trong bể bơi (SGK tr.24)",
+        "badge": "Bài mẫu SGK",
+        "question": "\r\n                <div class=\"space-y-3\">\r\n                    <p>Một người bơi trong bể bơi có chiều dài $L = 50\\text{ m}$. Người đó bơi từ đầu bể này sang đầu bể kia hết $25\\text{ s}$, sau đó quay trở lại ngay và bơi về điểm xuất phát hết thêm $30\\text{ s}$.</p>\r\n                    <p><strong>a)</strong> Xác định quãng đường $s$ và độ lớn độ dịch chuyển $d$ của người bơi trong lượt bơi đi đầu tiên.</p>\r\n                    <p><strong>b)</strong> Xác định quãng đường $s$ và độ lớn độ dịch chuyển $d$ của người bơi trong cả quá trình bơi đi và bơi về.</p>\r\n                </div>",
+        "image": "assets/img/vatly10_bai4/do_dich_chuyen_quang_duong.svg",
+        "image_caption": "Hình minh họa SGK: Phân biệt quãng đường s và vectơ độ dịch chuyển d",
+        "solution": "\r\n                <div class=\"space-y-3 text-slate-200\">\r\n                    <p><strong>a) Trong lượt bơi đi đầu tiên (từ điểm đầu bể đến điểm cuối bể):</strong></p>\r\n                    <p>Vì người đó bơi thẳng một chiều từ $A$ đến $B$ nên:\r\n                    <br>• Quãng đường đi được: $s_1 = 50\\text{ m}$.\r\n                    <br>• Độ lớn độ dịch chuyển: $d_1 = 50\\text{ m}$.</p>\r\n                    <p>Trong trường hợp chuyển động thẳng không đổi chiều thì $d_1 = s_1 = 50\\text{ m}$.</p>\r\n\r\n                    <p><strong>b) Trong cả quá trình bơi đi và bơi về (từ $A$ đến $B$ rồi quay lại $A$):</strong></p>\r\n                    <p>• Quãng đường tổng cộng là tổng độ dài mà người đó đã bơi qua:\r\n                    $$s = s_1 + s_2 = 50 + 50 = 100\\text{ m}$$</p>\r\n                    <p>• Vì vị trí cuối cùng trùng đúng với vị trí xuất phát ban đầu ($A \\equiv A$) nên vectơ độ dịch chuyển nối điểm đầu và điểm cuối có độ lớn bằng không:\r\n                    $$d = 0\\text{ m}$$</p>\r\n                    <p class=\"text-xs text-amber-300\"><em>Nhận xét:</em> Khi vật quay trở về điểm xuất phát, quãng đường $s = 100\\text{ m} > 0$ nhưng độ dịch chuyển $d = 0$.</p>\r\n                </div>"
+      },
+      {
+        "id": 2,
+        "title": "Ví dụ 2: Bài toán tổng hợp độ dịch chuyển vuông góc (SGK tr.25)",
+        "badge": "Vận dụng SGK",
+        "question": "\r\n                <div class=\"space-y-3\">\r\n                    <p>Một người lái ô tô đi từ điểm $A$ về hướng Đông một quãng đường $d_1 = 4\\text{ km}$, sau đó rẽ sang hướng Bắc và đi tiếp một quãng đường $d_2 = 3\\text{ km}$ thì đến điểm $C$.</p>\r\n                    <p><strong>a)</strong> Tính tổng quãng đường $s$ mà ô tô đã đi được.</p>\r\n                    <p><strong>b)</strong> Tính độ lớn của độ dịch chuyển tổng hợp $\\vec{d}$ của ô tô và xác định hướng của nó so với hướng Đông.</p>\r\n                </div>",
+        "image": "assets/img/vatly10_bai4/do_dich_chuyen_quang_duong.svg",
+        "image_caption": "Tổng hợp độ dịch chuyển vuông góc bằng định lí Pythagore",
+        "solution": "\r\n                <div class=\"space-y-3 text-slate-200\">\r\n                    <p><strong>a) Tổng quãng đường ô tô đã đi:</strong></p>\r\n                    <p>$$s = d_1 + d_2 = 4 + 3 = 7\\text{ km}$$</p>\r\n\r\n                    <p><strong>b) Độ lớn độ dịch chuyển tổng hợp:</strong></p>\r\n                    <p>Vì hướng Đông vuông góc với hướng Bắc ($\\vec{d}_1 \\perp \\vec{d}_2$), tam giác $ABC$ là tam giác vuông tại $B$. Áp dụng định lí Pythagore:\r\n                    $$d = \\sqrt{d_1^2 + d_2^2} = \\sqrt{4^2 + 3^2} = \\sqrt{16 + 9} = \\sqrt{25} = 5\\text{ km}$$</p>\r\n                    <p>Hướng của độ dịch chuyển: Gọi góc hợp bởi $\\vec{d}$ và hướng Đông ($\\vec{d}_1$) là $\\theta$:\r\n                    $$\\tan\\theta = \\frac{d_2}{d_1} = \\frac{3}{4} = 0{,}75 \\implies \\theta \\approx 36{,}87^\\circ$$</p>\r\n                    <p>Vậy độ dịch chuyển tổng hợp có độ lớn $5\\text{ km}$, theo hướng $36{,}87^\\circ$ Bắc - Đông.</p>\r\n                </div>"
+      }
+    ],
+    "practice_exercises": [
+      {
+        "id": 1,
+        "type_number": 1,
+        "title": "Bài 1: Phân biệt quãng đường và độ dịch chuyển",
+        "level": "Thông hiểu",
+        "description": "",
+        "hint": "Giống nhau: Đều có đơn vị là mét (m). Khác nhau: Quãng đường là đại lượng vô hướng không âm; Độ dịch chuyển là đại lượng vectơ có hướng."
+      },
+      {
+        "id": 2,
+        "type_number": 2,
+        "title": "Bài 2: Tính độ dịch chuyển khi đi thẳng rồi quay đầu",
+        "level": "Thông hiểu",
+        "description": "",
+        "hint": "Khi đến trường: đi thẳng 1 chiều nên d = s = 2 km. Khi về lại nhà: s = 2 + 2 = 4 km, còn d = 0 vì điểm đầu trùng điểm cuối."
+      },
+      {
+        "id": 3,
+        "type_number": 3,
+        "title": "Bài 3: Chuyển động trên đường tròn một vòng rưỡi",
+        "level": "Thông hiểu",
+        "description": "",
+        "hint": "Chu vi đường tròn C = 2πR. Chạy 1,5 vòng thì s = 1,5 * 2πR. Vị trí cuối cách vị trí đầu đúng bằng đường kính: d = 2R."
+      },
+      {
+        "id": 4,
+        "type_number": 3,
+        "title": "Bài 4: Tổng hợp độ dịch chuyển 3 chặng liên tiếp",
+        "level": "Thông hiểu",
+        "description": "",
+        "hint": "Chặng 1 (Đông) và Chặng 3 (Tây) cùng phương ngược chiều nên triệt tiêu lẫn nhau trên trục ngang!"
+      },
+      {
+        "id": 5,
+        "type_number": 3,
+        "title": "Bài 5: Ứng dụng định vị GPS và độ dịch chuyển trong hàng hải",
+        "level": "Thông hiểu",
+        "description": "",
+        "hint": "Vectơ d = d₁ + d₂ hợp nhau góc 60°. Áp dụng định lí hàm số côsin: d = √(d₁² + d₂² + 2*d₁*d₂*cos(60°))."
+      }
+    ],
+    "exam": {
+      "duration_minutes": 50,
+      "mcq_questions": [
+        {
+          "id": 1,
+          "question": "Một chất điểm chuyển động xuất phát từ điểm A dịch chuyển đến điểm B,C và dừng lại tại D như hình\nbên. Độ dịch chuyển của chất điểm trong chuyển động nói trên là",
+          "options": [
+            "$\\vec{AB}$",
+            "$\\vec{BC}$",
+            "$\\vec{CD}$",
+            "$\\vec{AD}$"
+          ],
+          "level": "Nhận biết",
+          "image": "assets/vatly10/online/v10_7d11c4d_6e3b81fbc4.png"
+        },
+        {
+          "id": 2,
+          "question": "Bạn Nam đi xe đạp từ nhà qua trạm xăng, tới siêu thị mua đồ rồi quay về nhà cất đồ, sau đó đi xe đến trường. Chọn hệ tọa độ có gốc tại vị trí nhà bạn Nam, trục Ox trùng với đường đi từ nhà bạn Nam tới trường. Xác định độ dịch chuyển và quãng đường đi được của bạn Nam khi đi từ nhà đến trạm xăng.",
+          "options": [
+            "Độ dịch chuyển là 400 m, quãng đường đi được là 400 m.",
+            "Độ dịch chuyển là 800 m, quãng đường đi được là 400 m.",
+            "Độ dịch chuyển là 800 m, quãng đường đi được là 800 m.",
+            "Độ dịch chuyển là 200 m, quãng đường đi được là 400 m."
+          ],
+          "level": "Nhận biết",
+          "image": "assets/vatly10/online/v10_6952b24_bdf138fcc7.png"
+        },
+        {
+          "id": 3,
+          "level": "Nhận biết",
+          "question": "Đại lượng nào sau đây là đại lượng vectơ?",
+          "options": [
+            "Độ dịch chuyển.",
+            "Quãng đường đi được.",
+            "Thời gian chuyển động.",
+            "Khối lượng của vật."
+          ]
+        },
+        {
+          "id": 4,
+          "question": "Độ dịch chuyển và quãng đường đi được của vật có độ lớn bằng nhau khi vật",
+          "options": [
+            "chuyển động tròn.",
+            "chuyển động thẳng và không đổi chiều.",
+            "chuyển động thẳng và chỉ đổi chiều 1 lần.",
+            "chuyển động thẳng và chỉ đổi chiều 2 lần."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 5,
+          "question": "Phát biểu nào sau đây là đúng khi nói về độ dịch chuyển?",
+          "options": [
+            "Vectơ độ dịch chuyển thay đổi phương liên tục khi vật chuyển động.",
+            "Vectơ độ dịch chuyển có độ lớn luôn bằng quãng đường đi được của vật.",
+            "Trong chuyển động thẳng, độ dịch chuyển bằng độ biến thiên tọa độ.",
+            "Độ dịch chuyển có giá trị luôn dương."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 6,
+          "question": "Tốc độ là đại lượng đặc trưng cho",
+          "options": [
+            "tính chất nhanh hay chậm của chuyển động.",
+            "sự thay đổi hướng của chuyển động.",
+            "khả năng duy trì chuyển động của vật.",
+            "sự thay đổi vị trí của vật trong không gian."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 7,
+          "level": "Nhận biết",
+          "question": "Khi một vật chuyển động thẳng không đổi chiều thì mối quan hệ giữa độ lớn độ dịch chuyển $d$ và quãng đường đi được $s$ là:",
+          "options": [
+            "$d = 0$.",
+            "$d = s$.",
+            "$d > s$.",
+            "$d < s$."
+          ]
+        },
+        {
+          "id": 8,
+          "level": "Hiểu",
+          "question": "Một người đi bộ thẳng về hướng Đông 6 m rồi rẽ vuông góc đi về hướng Bắc 8 m. Độ lớn độ dịch chuyển tổng hợp của người đó xấp xỉ:",
+          "options": [
+            "10 m",
+            "14 m",
+            "2 m",
+            "20 m"
+          ]
+        },
+        {
+          "id": 9,
+          "question": "Hình vẽ bên dưới mô tả độ dịch chuyển của 4 vật.\nChọn câu đúng.",
+          "options": [
+            "Vật 1 đi 200 m theo hướng Nam.",
+            "Vật 2 đi 200 m theo hướng 45$^{0}$ Đông – Bắc.",
+            "Vật 3 đi 30 m theo hướng Đông.",
+            "Vật 4 đi 100 m theo hướng Đông."
+          ],
+          "level": "Hiểu",
+          "image": "assets/vatly10/online/v10_e640911_3e1b8ae514.png"
+        },
+        {
+          "id": 10,
+          "level": "Hiểu",
+          "question": "Một người đi bộ thẳng về hướng Đông 9 m rồi rẽ vuông góc đi về hướng Bắc 20 m. Độ lớn độ dịch chuyển tổng hợp của người đó xấp xỉ:",
+          "options": [
+            "29 m",
+            "11 m",
+            "43,8 m",
+            "21,9 m"
+          ]
+        },
+        {
+          "id": 11,
+          "question": "Một xe ô tô xuất phát từ tỉnh A đi đến tỉnh B, rồi lại trở về vị trí xuất phát ở tỉnh A. Xe này đã dịch chuyển, so với vị trí xuất phát một đoạn bằng bao nhiêu?",
+          "options": [
+            "0.",
+            "AB.",
+            "2AB.",
+            "AB$^{2}$."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 12,
+          "question": "Một người lái ô tô đi thẳng 6 km theo hướng tây, sau đó rẽ trái đi thẳng theo hướng nam 4 km rồi quay sang hướng đông 3 km. Xác định quãng đường đi được và độ lớn độ dịch chuyển tổng hợp của ô tô.",
+          "options": [
+            "s = 13 km, d = 5 km.",
+            "s = 13 km, d = 13 km.",
+            "s = 13 km, d = 3 km.",
+            "s = 13 km, d = 9 km."
+          ],
+          "level": "Vận dụng",
+          "image": "assets/vatly10/online/v10_7b4ebe4_e140d8be1c.png"
+        },
+        {
+          "id": 13,
+          "question": "‘Lúc 15 giờ 30 phút hôm qua, xe chúng tôi đang chạy trên quốc lộ 5, cách Hải Dương 10 km”. Việc xác định vị trí của ô tô như trên còn thiếu yếu tố gì?",
+          "options": [
+            "Vật làm mốc.",
+            "Mốc thời gian.",
+            "Thước đo và đồng hồ.",
+            "Chiều dương trên đường đi."
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 14,
+          "question": "Một chiếc xe lửa đang chuyển động, quan sát chiếc va li đặt trên giá để hàng hóa, nếu nói rằng:\n1. Va li đứng yên so với thành toa.\n2. Va li chuyển động so với đầu máy.\n3. Va li chuyển động so với đường ray.\nthì nhận xét nào ở trên là đúng?",
+          "options": [
+            "1 và 2.",
+            "2 và 3.",
+            "1 và 3.",
+            "1, 2 và 3."
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 15,
+          "level": "Nhận biết",
+          "question": "Một xe ô tô xuất phát từ tỉnh A đi đến tỉnh B, rồi lại trở về vị trí xuất phát ở tỉnh A. Độ dịch chuyển của xe trong cả chuyến đi bằng bao nhiêu?",
+          "options": [
+            "0.",
+            "Đoạn đường AB.",
+            "2AB.",
+            "AB/2."
+          ]
+        },
+        {
+          "id": 16,
+          "level": "Nhận biết",
+          "question": "Trường hợp nào dưới đây vật thể KHÔNG thể coi là một chất điểm?",
+          "options": [
+            "Trái Đất trong chuyển động tự quay quanh trục của nó.",
+            "Viên đạn đang bay trong không khí từ nòng súng đến bia cách 500 m.",
+            "Trái Đất trong chuyển động quay quanh Mặt Trời.",
+            "Viên bi rơi từ tầng 5 của tòa nhà xuống đất."
+          ]
+        },
+        {
+          "id": 17,
+          "level": "Vận dụng",
+          "question": "Một người bơi dọc theo bể bơi dài $50\\text{ m}$: bơi hết chiều dài bể rồi quay lại bơi thêm $25\\text{ m}$ thì dừng. Quãng đường đi được và độ lớn độ dịch chuyển của người đó lần lượt là",
+          "options": [
+            "$75\\text{ m}$ và $25\\text{ m}$.",
+            "$25\\text{ m}$ và $75\\text{ m}$.",
+            "$75\\text{ m}$ và $75\\text{ m}$.",
+            "$50\\text{ m}$ và $25\\text{ m}$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 18,
+          "level": "Vận dụng",
+          "question": "Một người chạy đúng nửa vòng của đường tròn bán kính $20\\text{ m}$. Độ lớn độ dịch chuyển của người đó là",
+          "options": [
+            "$0\\text{ m}$.",
+            "$20\\text{ m}$.",
+            "$40\\text{ m}$.",
+            "$62{,}8\\text{ m}$."
+          ],
+          "image": ""
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "question": "Một vận động viên chạy từ một siêu thị (A) đến cổng Sân Vận Động (D) theo hai quỹ đạo khác nhau.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Người này đi từ siêu thị đến Điện Biên Phủ rồi đi hết đường Lê Lợi thì đi được quãng đường s = AC"
+            },
+            {
+              "id": "b",
+              "text": "Độ dịch chuyển của người đi bộ khi đi từ siêu thị theo đường Điện Biên Phủ - Lê Lợi - Văn Cao đến sân vận động bằng với độ dịch chuyển của người đi bộ khi đi đến sân vận động theo đường Lê Duẩn."
+            },
+            {
+              "id": "c",
+              "text": "Độ dịch chuyển của vận động viên đi từ siêu thị đến Lê Duẩn rồi đi hết đường Văn Cao là $AC$ ."
+            },
+            {
+              "id": "d",
+              "text": "Độ dịch chuyển của vận động viên đi từ siêu thị đến sân vận động rồi về lại siêu thị bằng 0."
+            }
+          ],
+          "image": "assets/vatly10/online/v10_90850ce_b94ccc6e61.png"
+        },
+        {
+          "id": 2,
+          "level": "Hiểu",
+          "question": "Một người đi xe máy xuất phát từ điểm $A$, chạy thẳng về hướng Bắc $4\\text{ km}$ đến điểm $B$, sau đó rẽ phải đi thẳng về hướng Đông $3\\text{ km}$ đến điểm $C$:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Quãng đường xe máy đã đi được là $7\\text{ km}$."
+            },
+            {
+              "id": "b",
+              "text": "Độ lớn độ dịch chuyển của xe máy bằng $7\\text{ km}$."
+            },
+            {
+              "id": "c",
+              "text": "Độ lớn độ dịch chuyển từ $A$ đến $C$ là $5\\text{ km}$."
+            },
+            {
+              "id": "d",
+              "text": "Quãng đường là đại lượng vô hướng còn độ dịch chuyển là đại lượng vectơ."
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "level": "Hiểu",
+          "question": "Xét quãng đường AB dài 1000 m với A là vị trí nhà của em và B là vị trí của bưu điện như hình vẽ.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Quãng đường đi từ nhà đến bưu điện rồi trở lại tiệm tạp hóa là 1500 m."
+            },
+            {
+              "id": "b",
+              "text": "Độ dịch chuyển khi đi từ nhà đến bưu điện rồi quay trở về nhà là 2000 m."
+            },
+            {
+              "id": "c",
+              "text": "Quãng đường đi từ tiệm tạp hóa đến bưu điện là 500 m."
+            },
+            {
+              "id": "d",
+              "text": "Độ dịch chuyển khi đi từ tiệm tạp hóa đến bưu điện rồi quay về nhà là 500 m."
+            }
+          ],
+          "image": "assets/vatly10/online/v10_90850ce_f144b16d31.png"
+        },
+        {
+          "id": 4,
+          "level": "Thông hiểu",
+          "question": "Một người đi bộ xuất phát từ A đi thẳng về hướng Đông $400\\text{ m}$ tới B, sau đó rẽ vuông góc đi về hướng Bắc $300\\text{ m}$ tới C:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Quãng đường người đó đã đi được là $700\\text{ m}$."
+            },
+            {
+              "id": "b",
+              "text": "Độ lớn độ dịch chuyển từ A đến C là $500\\text{ m}$."
+            },
+            {
+              "id": "c",
+              "text": "Độ dịch chuyển là đại lượng vô hướng luôn bằng quãng đường đi được."
+            },
+            {
+              "id": "d",
+              "text": "Nếu người đó đi tiếp từ C quay thẳng về A thì độ dịch chuyển tổng cộng bằng $0$."
+            }
+          ]
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "question": "Một người đi thẳng 30 m về hướng Đông rồi đi ngược lại 40 m về hướng Tây. Độ lớn độ dịch chuyển là bao nhiêu m?",
+          "level": "Hiểu"
+        },
+        {
+          "id": 2,
+          "question": "Một đoàn tàu hoả chuyển động thẳng đều với vận tốc 15 m/s. Đổi giá trị vận tốc này sang đơn vị km/h.",
+          "level": "Nhận biết"
+        },
+        {
+          "id": 3,
+          "question": "Chuyển động của một xe máy được mô tả bởi đồ thị bên dưới. Tốc độ của xe trong 10s cuối là bao nhiêu?",
+          "level": "Hiểu",
+          "image": "assets/vatly10/online/v10_62789e9_1efc073b53.png"
+        },
+        {
+          "id": 4,
+          "question": "Một người đi thang máy từ tầng G lên tới tầng cao nhất của toà nhà cách tầng G 80 m, rồi đi xuống tầng hầm cách tầng G 5 m. Tính quãng đường đi được của người đó trong cả chuyến đi lần lượt là",
+          "level": "Hiểu"
+        },
+        {
+          "id": 5,
+          "question": "Một người đi thẳng 40 m về hướng Đông rồi đi ngược lại 50 m về hướng Tây. Độ lớn độ dịch chuyển là bao nhiêu m?",
+          "level": "Hiểu"
+        },
+        {
+          "id": 6,
+          "question": "Một người đi xe máy $8\\text{ km}$ về phía Đông, sau đó rẽ trái đi $6\\text{ km}$ về phía Bắc. Độ lớn độ dịch chuyển tổng hợp của người này bằng bao nhiêu kilômét? (Nhập số nguyên)",
+          "unit": "km",
+          "level": "Vận dụng"
+        }
+      ]
+    },
+    "homework": {
+      "essay": [
+        {
+          "title": "Câu 1: Phân tích vai trò của Vật lí đối với các ngành kỹ thuật",
+          "description": "Giải thích vì sao kiến thức Cơ học và Vật lí vật liệu lại là nền tảng sống còn trong ngành xây dựng cầu đường và công trình cao tầng.",
+          "hint": ""
+        },
+        {
+          "title": "Câu 2: Thiết kế tiến trình thực nghiệm đo thể tích",
+          "description": "Nêu phương án thực nghiệm đo thể tích của một hòn đá cuội có hình dạng bất đối xứng bằng bình chia độ và nước.",
+          "hint": ""
+        },
+        {
+          "title": "Câu 3: Đánh giá mô hình hạt trong thuyết động học phân tử",
+          "description": "Tại sao các phân tử khí lại được coi là các chất điểm chuyển động hỗn loạn không ngừng?",
+          "hint": ""
+        },
+        {
+          "title": "Câu 4: So sánh phương pháp thực nghiệm và phương pháp mô hình",
+          "description": "Chỉ ra mối quan hệ hỗ trợ lẫn nhau giữa phương pháp thực nghiệm và phương pháp mô hình trong một nghiên cứu vật lí cụ thể.",
+          "hint": ""
+        },
+        {
+          "title": "Câu 5: Tác động hai mặt của ứng dụng năng lượng hạt nhân",
+          "description": "Trình bày lợi ích của nhà máy điện hạt nhân và nguy cơ thảm họa hạt nhân nếu không đảm bảo an toàn vật lí.",
+          "hint": ""
+        }
+      ],
+      "exam": {
+        "duration_minutes": 50,
+        "mcq_questions": [
+          {
+            "id": 1,
+            "question": "Lực là nguyên nhân làm cho",
+            "options": [
+              "vật chuyển động.",
+              "chuyển động của vật được duy trì.",
+              "vận tốc của vật thay đổi.",
+              "vật dịch chuyển."
+            ],
+            "level": "Nhận biết"
+          },
+          {
+            "id": 2,
+            "question": "Biểu hiện nào sau đây không phải là biểu hiện để phát triển năng lực Vật lí?",
+            "options": [
+              "Có được những kiến thức, kĩ năng cơ bản về vật lí.",
+              "Vận dụng được kiến thức, kĩ năng để khám phá, giải quyết các vấn đề có liên quan trong học tập cũng như trong đời sống.",
+              "Nhận biết được năng lực, sở trường của bản thân, định hướng nghề nghiệp.",
+              "Nhận biết được hạn chế của bản thân để tìm cách khắc phục."
+            ],
+            "level": "Nhận biết"
+          },
+          {
+            "id": 3,
+            "question": "Bạn Minh chuyển động trên sân vận động xuất phát từ đi điểm A qua B rồi đến C. kết luận nào sau đây là đúng.",
+            "options": [
+              "Quãng đường gấp đôi độ dịch chuyển khi tam giác ABC là tam giác đều.",
+              "Quãng đường gấp đôi độ dịch chuyển khi tam giác ABC là tam giác vuông.",
+              "Quãng đường bằng độ dịch chuyển khi tam giác ABC là tam giác đều.",
+              "Quãng đường bằng độ dịch chuyển khi tam giác ABC là tam giác vuông."
+            ],
+            "level": "Nhận biết"
+          },
+          {
+            "id": 4,
+            "question": "Trường hợp nào dưới đây không thể coi vật là chất điểm?",
+            "options": [
+              "Viên đạn đang chuyển động trong không khí.",
+              "Trái Đất trong chuyển động quay quanh Mặt Trời.",
+              "Viên bi trong sự rơi từ tầng thứ năm của một tòa nhà xuống đất.",
+              "Trái Đất trong chuyển động tự quay quanh trục của nó."
+            ],
+            "level": "Nhận biết"
+          },
+          {
+            "id": 5,
+            "question": "Hệ quy chiếu bao gồm các yếu tố",
+            "options": [
+              "vật làm gốc, hệ trục tọa độ và đồng hồ đo thời gian.",
+              "vật làm gốc, đồng hồ đo thời gian.",
+              "hệ trục tọa độ và đồng hồ đo thời gian.",
+              "vật làm gốc, hệ trục tọa độ ."
+            ],
+            "level": "Nhận biết"
+          },
+          {
+            "id": 6,
+            "question": "Vật nào sau đây được coi là chất điểm?",
+            "options": [
+              "Một xe máy đi từ TP Hồ Chí Minh ra Hà Nội.",
+              "Một xe ô tô khách loại 45 chỗ ngồi chuyển động từ giữa sân trường ra cổng trường.",
+              "Một bạn học sinh đi từ nhà ra cổng.",
+              "Một bạn học sinh đi từ cuối lớp lên bục giảng."
+            ],
+            "level": "Nhận biết"
+          },
+          {
+            "id": 7,
+            "question": "Phát biểu nào sau đây là đúng khi nói về vận tốc?",
+            "options": [
+              "Bạn Nam đi từ nhà đến trường với vận tốc 10 km/h.",
+              "Xe ô tô đi từ A đến B theo hướng Bắc với tốc độ 40 km/h.",
+              "Mỗi giờ, con ốc sên đi được 100 cm.",
+              "Con báo đuổi theo con ninh dương một đoạn là 3 km theo hướng Nam."
+            ],
+            "level": "Nhận biết"
+          },
+          {
+            "id": 8,
+            "level": "Hiểu",
+            "question": "Một người đi bộ thẳng về hướng Đông 12 m rồi rẽ vuông góc đi về hướng Bắc 32 m. Độ lớn độ dịch chuyển tổng hợp của người đó xấp xỉ:",
+            "options": [
+              "20 m",
+              "68,4 m",
+              "34,2 m",
+              "44 m"
+            ]
+          },
+          {
+            "id": 9,
+            "level": "Hiểu",
+            "question": "Một người đi bộ thẳng về hướng Đông 15 m rồi rẽ vuông góc đi về hướng Bắc 16 m. Độ lớn độ dịch chuyển tổng hợp của người đó xấp xỉ:",
+            "options": [
+              "43,8 m",
+              "21,9 m",
+              "31 m",
+              "1 m"
+            ]
+          },
+          {
+            "id": 10,
+            "question": "Một vật bắt đầu chuyển động từ điểm O đến điểm A, sau đó chuyển động về điểm B (hình vẽ). Quãng đường và độ dịch chuyển của vật tương ứng bằng",
+            "options": [
+              "2 m; - 2 m.",
+              "2 m; 2 m.",
+              "8m; - 8m.",
+              "8m; - 2 m."
+            ],
+            "level": "Hiểu",
+            "image": "assets/vatly10/online/v10_7b22bab_af5853a6b3.png"
+          },
+          {
+            "id": 11,
+            "question": "Khi nào quãng đường và độ dịch chuyển của một vật chuyển động có cùng độ lớn?",
+            "options": [
+              "Khi vật chuyển động vừa đúng một đường tròn.",
+              "Khi vật chuyển động trên một đường thẳng.",
+              "Khi vật chuyển động trên một đường thẳng và đổi chiều chuyển động.",
+              "Khi vật chuyển động trên một đường thẳng và không đổi chiều."
+            ],
+            "level": "Hiểu"
+          },
+          {
+            "id": 12,
+            "level": "Hiểu",
+            "question": "Một người đi bộ thẳng về hướng Đông 18 m rồi rẽ vuông góc đi về hướng Bắc 28 m. Độ lớn độ dịch chuyển tổng hợp của người đó xấp xỉ:",
+            "options": [
+              "33,3 m",
+              "46 m",
+              "10 m",
+              "66,6 m"
+            ]
+          },
+          {
+            "id": 13,
+            "level": "Hiểu",
+            "question": "Một người đi bộ thẳng về hướng Đông 21 m rồi rẽ vuông góc đi về hướng Bắc 12 m. Độ lớn độ dịch chuyển tổng hợp của người đó xấp xỉ:",
+            "options": [
+              "33 m",
+              "9 m",
+              "48,4 m",
+              "24,2 m"
+            ]
+          },
+          {
+            "id": 14,
+            "question": "Có 3 điểm nằm dọc theo trục Ox (có chiều từ A đến B) theo thứ tự là A là nhà, B là siêu thị và C là trạm xăng. Cho AB = 300 m, BC = 200 m. Một người xuất phát từ nhà qua siêu thị đến trạm xăng rồi quay lại siêu thị và dừng lại ở đây. Hỏi quãng đường và độ lớn độ dịch chuyển của người này trong cả quá trình chuyển động?",
+            "options": [
+              "s = 500 m và d = 200 m.",
+              "s = 700 m và d = 300 m.",
+              "s = 300 m và d = 200 m.",
+              "s = 200 m và d = 300 m."
+            ],
+            "level": "Vận dụng"
+          },
+          {
+            "id": 15,
+            "question": "Một ô tô chuyển động trên đường thẳng. Tại thời điểm t$_{1}$, ô tô ở cách vị trí xuất phát 5 km. Tại thời điểm t$_{2}$, ô tô cách vị trí xuất phát 12 km. Từ t$_{1}$ đến t$_{2}$, độ dịch chuyển của ô tô đã thay đổi một đoạn bằng bao nhiêu?",
+            "options": [
+              "17 km.",
+              "-7 km.",
+              "7 km.",
+              "-17 km."
+            ],
+            "level": "Vận dụng"
+          },
+          {
+            "id": 16,
+            "question": "Có 3 điểm nằm dọc theo trục Ox (có chiều từ A đến B) theo thứ tự là A, B và C. Cho AB = 200 m, BC = 300 m. Một người xuất phát từ A qua B đến C. Quãng đường và độ lớn độ dịch chuyển của người này trong cả chuyến đi là",
+            "options": [
+              "s = 500 m và d = 500 m.",
+              "s = 200 m và d = 200 m.",
+              "s = 500 m và d = 200 m.",
+              "s = 200 m và d = 300 m."
+            ],
+            "level": "Vận dụng"
+          },
+          {
+            "id": 17,
+            "level": "Hiểu",
+            "question": "Một người đi bộ thẳng về hướng Đông 24 m rồi rẽ vuông góc đi về hướng Bắc 24 m. Độ lớn độ dịch chuyển tổng hợp của người đó xấp xỉ:",
+            "options": [
+              "0 m",
+              "67,8 m",
+              "33,9 m",
+              "48 m"
+            ]
+          },
+          {
+            "id": 18,
+            "question": "Một dòng sông rộng 100 m và dòng nước chảy với vận tốc 3 m/s so với bờ theo hướng Tây - Đông. Một chiếc thuyền đi sang ngang sông với vận tốc 4 m/s so với dòng nước. Tính độ lớn vận tốc của thuyền so với dòng sông.",
+            "options": [
+              "5 m/s.",
+              "7 m/s.",
+              "1 m/s.",
+              "2 m/s."
+            ],
+            "level": "Vận dụng"
+          }
+        ],
+        "true_false_questions": [
+          {
+            "id": 1,
+            "question": "Trong bài thí nghiệm Thực hành đo tốc độ của vật chuyển động bằng đồng hồ đo thời gian hiện số và hai cổng quang điện (Cổng A và Cổng B):",
+            "items": [
+              {
+                "id": "a",
+                "text": "Để đo tốc độ trung bình trên đoạn đường $AB$, ta chọn chế độ MODE $A \\leftrightarrow B$ trên đồng hồ hiện số."
+              },
+              {
+                "id": "b",
+                "text": "Để đo tốc độ tức thời khi tấm chắn sáng đi qua cổng A, ta chọn chế độ MODE $A$ và chia bề rộng tấm chắn cho thời gian chắn sáng."
+              },
+              {
+                "id": "c",
+                "text": "Khi tăng độ dốc của máng nghiêng, thời gian đi từ A đến B tăng lên."
+              },
+              {
+                "id": "d",
+                "text": "Cần lặp lại phép đo nhiều lần (3–5 lần) để giảm sai số ngẫu nhiên."
+              }
+            ],
+            "level": "Nhận biết"
+          },
+          {
+            "id": 2,
+            "question": "Xét một con đường thẳng từ Trường học (A) đến Công viên (B) dài 1200 m. Thư viện (C) nằm trên con đường đó và cách Trường học 400 m. Chọn Trường học làm gốc tọa độ, chiều dương là chiều từ Trường học đến Công viên. Hãy xác định tính đúng/sai của các phát biểu sau:",
+            "items": [
+              {
+                "id": "a",
+                "text": "Độ dịch chuyển nếu đi từ Thư viện đến Công viên là 800 m."
+              },
+              {
+                "id": "b",
+                "text": "Quãng đường đi từ Trường học đến Công viên rồi quay lại Thư viện là 1600 m."
+              },
+              {
+                "id": "c",
+                "text": "Nếu một học sinh đi từ Trường học đến Thư viện rồi quay về Trường học, độ dịch chuyển bằng 0."
+              },
+              {
+                "id": "d",
+                "text": "Quãng đường và độ dịch chuyển khi đi thẳng từ Trường học đến Thư viện là bằng nhau."
+              }
+            ],
+            "level": "Nhận biết",
+            "image": "assets/vatly10/online/v10_ff55d27_5df57fbe63.png"
+          },
+          {
+            "id": 3,
+            "question": "Trong hình 4.6 người đi xe máy (1), người đi bộ (2), người đi ô tô (3) đều khởi hành từ siêu thị A để đi đến bưu điện B.",
+            "items": [
+              {
+                "id": "a",
+                "text": "Quãng đường đi từ siêu thị đến bưu điện của xe máy lớn hơn của ô tô."
+              },
+              {
+                "id": "b",
+                "text": "Độ dịch chuyển của người đi bộ nhỏ hơn độ dịch chuyển của người đi xe máy."
+              },
+              {
+                "id": "c",
+                "text": "Quãng đường đi từ siêu thị đến bưu điện của ba người là như nhau."
+              },
+              {
+                "id": "d",
+                "text": "Độ dịch chuyển của ba người là bằng nhau khi đi từ siêu thị đến bưu điện."
+              }
+            ],
+            "level": "Hiểu",
+            "image": "assets/vatly10/online/v10_90850ce_39067f33fd.png"
+          },
+          {
+            "id": 4,
+            "level": "Thông hiểu",
+            "question": "Một người đi bộ xuất phát từ A đi thẳng về hướng Đông $400\\text{ m}$ tới B, sau đó rẽ vuông góc đi về hướng Bắc $300\\text{ m}$ tới C:",
+            "items": [
+              {
+                "id": "a",
+                "text": "Quãng đường người đó đã đi được là $700\\text{ m}$."
+              },
+              {
+                "id": "b",
+                "text": "Độ lớn độ dịch chuyển từ A đến C là $500\\text{ m}$."
+              },
+              {
+                "id": "c",
+                "text": "Độ dịch chuyển là đại lượng vô hướng luôn bằng quãng đường đi được."
+              },
+              {
+                "id": "d",
+                "text": "Nếu người đó đi tiếp từ C quay thẳng về A thì độ dịch chuyển tổng cộng bằng $0$."
+              }
+            ]
+          }
+        ],
+        "short_answer_questions": [
+          {
+            "id": 1,
+            "question": "Một người đi thẳng 40 m về hướng Đông rồi đi ngược lại 50 m về hướng Tây. Độ lớn độ dịch chuyển là bao nhiêu m?",
+            "level": "Hiểu"
+          },
+          {
+            "id": 2,
+            "question": "Một người lái ô tô đi thẳng 6 km theo hướng tây, sau đó rẽ trái đi thẳng theo hướng nam 4 km rồi quay sang hướng đông 3 km. Xác định độ lớn độ dịch chuyển tổng hợp của ô tô.",
+            "level": "Nhận biết"
+          },
+          {
+            "id": 3,
+            "question": "Một người đi xe máy đi thẳng 6 km theo hướng Đông, sau đó rẽ trái đi thẳng theo hướng Bắc 3 km rồi quay sang hướng Tây đi 3 km. Xác định độ lớn độ dịch chuyển của xe máy.",
+            "level": "Hiểu"
+          },
+          {
+            "id": 4,
+            "question": "Có 3 điểm nằm dọc theo trục Ox (có chiều từ A đến B) theo thứ tự là A, B và C. Cho AB = 200 m, BC = 300 m. Một người xuất phát từ A qua B đến C. Hỏi độ lớn độ dịch chuyển của người này trong cả chuyến đi là bao nhiêu?",
+            "level": "Hiểu"
+          },
+          {
+            "id": 5,
+            "question": "Chuyển động của một xe máy được mô tả bởi đồ thị bên dưới. Tốc độ của xe trong 10s cuối là bao nhiêu?",
+            "level": "Vận dụng",
+            "image": "assets/vatly10/online/v10_ccbe120_1efc073b53.png"
+          },
+          {
+            "id": 6,
+            "question": "Một người đi thẳng 30 m về hướng Đông rồi đi ngược lại 40 m về hướng Tây. Độ lớn độ dịch chuyển là bao nhiêu m?",
+            "level": "Hiểu"
+          }
+        ]
+      }
+    }
+  },
+  "media": {
+    "video_url": "assets/videos/vatly10/bai_04.mp4",
+    "video_title": "Video Bài giảng Lý thuyết — Bài 4: Độ dịch chuyển và quãng đường đi được",
+    "duration_min": 3,
+    "is_ai_video": true,
+    "video_visible": true
+  },
+  "pass_score": 7.5
+}

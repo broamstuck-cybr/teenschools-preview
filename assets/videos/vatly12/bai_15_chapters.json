@@ -1,0 +1,52 @@
+{
+  "lesson_id": 15,
+  "title": "Bài tập tổng hợp về Khí lí tưởng",
+  "voice": "VieNeu-TTS (Giọng Thầy Kiếm — Clone)",
+  "total_duration": 91.71,
+  "poster": "assets/videos/vatly12/bai_15_poster.png",
+  "vtt": "assets/videos/vatly12/bai_15.vtt",
+  "chapters": [
+    {
+      "index": 1,
+      "start": 0.0,
+      "duration": 5.42,
+      "label": "Intro TeenSchools",
+      "narration": "Chào mừng các em đến với TeenSchools, hệ thống luyện thi theo mục tiêu tám, chín, mười điểm."
+    },
+    {
+      "index": 2,
+      "start": 5.42,
+      "duration": 14.98,
+      "label": "Giới thiệu bài học",
+      "narration": "Trong bài giảng Vật Lý 12 hôm nay, thầy trò chúng ta cùng tìm hiểu Bài 15: Bài tập tổng hợp về Khí lí tưởng. Nội dung chính gồm 2 phần: 1. Liên kết Nhiệt động lực học và Khí lí tưởng; 2. Bài toán pit-tông có lò xo / ma sát / chuyển động thẳng đứng."
+    },
+    {
+      "index": 3,
+      "start": 20.4,
+      "duration": 32.4,
+      "label": "1. Liên kết Nhiệt động lực học và Khí lí tưởng",
+      "narration": "Phần 1: Liên kết Nhiệt động lực học và Khí lí tưởng. Với n mol khí lí tưởng đơn nguyên tử: nội năng chỉ phụ thuộc nhiệt độ tuyệt đối:. U bằng 3 chia cho 2 n R T bằng 3 chia cho 2 p V, đen-ta U bằng 3 chia cho 2 n R đen-ta T. Đẳng tích ( đen-ta V bằng 0 ): A bằng 0 dẫn tới Q bằng đen-ta U. Đẳng áp ( p bằng không đổi ): khí giãn nở sinh công A' bằng p đen-ta V bằng n R đen-ta T ( A bằng âm p đen-ta V ). Đẳng nhiệt ( đen-ta T bằng 0 ): đen-ta U bằng 0 dẫn tới Q bằng âm A."
+    },
+    {
+      "index": 4,
+      "start": 52.8,
+      "duration": 17.17,
+      "label": "2. Bài toán pit-tông có lò xo / ma sát / chuyển động thẳng đứng",
+      "narration": "Phần 2: Bài toán pit-tông có lò xo / ma sát / chuyển động thẳng đứng. Luôn vẽ giản đồ lực tác dụng lên pit-tông khối lượng m, tiết diện S : áp lực khí quyển p không S, trọng lực mg, lực đàn hồi lò xo k đen-ta l, cân bằng với áp lực khí bên trong p khí S."
+    },
+    {
+      "index": 5,
+      "start": 69.97,
+      "duration": 13.96,
+      "label": "Tổng kết & Chặng tiếp theo",
+      "narration": "Như vậy chúng ta vừa hoàn thành phần lý thuyết trọng tâm của Bài 15: Bài tập tổng hợp về Khí lí tưởng. Các em hãy bấm đánh dấu hoàn thành chặng Lý thuyết và chuyển sang Chặng 2: Phân dạng và Ví dụ mẫu để luyện giải bài tập cùng TeenSchools nhé!"
+    },
+    {
+      "index": 6,
+      "start": 83.93,
+      "duration": 7.78,
+      "label": "TeenSchools • Luyện thi mục tiêu 8, 9, 10 điểm",
+      "narration": "TeenSchools, hệ thống luyện thi theo mục tiêu tám, chín, mười điểm. Chúc các em học tập thật hiệu quả và chinh phục điểm cao nhất!"
+    }
+  ]
+}

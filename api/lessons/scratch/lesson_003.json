@@ -1,0 +1,529 @@
+{
+  "id": 3,
+  "grade": "",
+  "source": "Tin học 3 - KNTT (Chủ đề F - Bài 16)",
+  "category": "Chương 1: Khởi đầu với Scratch 3.0",
+  "title": "Thêm âm thanh và hình nền cho sân khấu",
+  "subtitle": "Lựa chọn hình nền phong cảnh, phát âm thanh Meow và các hiệu ứng vui nhộn",
+  "objectives": {
+    "knowledge": [
+      "Biết cách chọn phông nền có sẵn trong thư viện hoặc tải ảnh từ máy tính lên sân khấu.",
+      "Hiểu chức năng của nhóm lệnh Âm thanh (Sound - màu hồng/tím sen).",
+      "Phân biệt khối lệnh \"phát âm thanh [...] đến hết\" và khối lệnh \"bắt đầu âm thanh [...]\"."
+    ],
+    "skills": [
+      "Thao tác thành thạo việc thay đổi phông nền sân khấu theo chủ đề bài học.",
+      "Ghép khối lệnh âm thanh vào kịch bản để tạo sinh động cho hoạt cảnh.",
+      "Điều chỉnh âm lượng và kết hợp nhạc nền cùng chuyển động của nhân vật."
+    ],
+    "attitude": [
+      "Phát huy khả năng cảm thụ nghệ thuật, âm nhạc và thị giác trong sáng tạo số.",
+      "Tôn trọng bản quyền âm thanh và hình ảnh khi sử dụng tài nguyên học tập.",
+      "Hứng thú tạo ra các câu chuyện hoạt hình đa phương tiện hấp dẫn."
+    ]
+  },
+  "theory_sections": [
+    {
+      "title": "1. Chọn phông nền cho sân khấu (Backdrop)",
+      "content": "Sân khấu trong Scratch có thể đổi nhiều phông nền khác nhau để tạo bối cảnh (phòng học, sân cỏ, vũ trụ, bãi biển...).\n- Để thêm phông nền: Bấm vào biểu tượng \"Chọn một phông nền\" ở góc dưới cùng bên phải màn hình.\n- Nhóm lệnh Hiển thị có khối lệnh \"đổi phông nền thành [...]\" giúp tự động đổi cảnh khi chạy kịch bản.",
+      "code_sample": "when green flag clicked\nswitch backdrop to [Blue Sky v]"
+    },
+    {
+      "title": "2. Nhóm lệnh Âm thanh (Sound) trong Scratch",
+      "content": "Nhóm lệnh Âm thanh có màu tím sen, cho phép phát tiếng kêu của con vật, nhạc nền hoặc tiếng động tương tác.\n- Khối lệnh \"phát âm thanh [...] đến hết\": Nhân vật phát trọn vẹn bản nhạc rồi mới chạy tiếp lệnh bên dưới.\n- Khối lệnh \"bắt đầu âm thanh [...]\": Âm thanh vang lên ngay lập tức và máy tính tiếp tục chạy ngay các lệnh tiếp theo mà không cần chờ.",
+      "code_sample": "when green flag clicked\nplay sound [Meow v] until done"
+    }
+  ],
+  "practice": {
+    "code_samples": [
+      {
+        "title": "Mã nguồn minh họa 1: Hoạt cảnh công viên vui nhộn",
+        "description": "Đổi phông nền sang bầu trời xanh Blue Sky, phát tiếng mèo kêu rồi chú mèo bước đi.",
+        "code": "when green flag clicked\nswitch backdrop to [Blue Sky v]\nplay sound [Meow v] until done\nmove (40) steps",
+        "output": "Sân khấu chuyển sang nền Blue Sky, phát âm thanh Meow rồi chú mèo bước lên 40 bước."
+      },
+      {
+        "title": "Mã nguồn minh họa 2: Mèo kêu và gửi lời chào",
+        "description": "Mèo phát tiếng kêu trước để gây chú ý rồi mới mở lời chào.",
+        "code": "when green flag clicked\nplay sound [Meow v] until done\nsay [Meo meo, chào bạn!] for (2) secs",
+        "output": "Tiếng mèo Meow vang lên, sau đó xuất hiện bong bóng nói \"Meo meo, chào bạn!\" trong 2 giây."
+      }
+    ],
+    "exercises": [
+      {
+        "level": "Mức 1 (Dễ)",
+        "title": "Phát tiếng mèo kêu khi bấm cờ xanh",
+        "task": "Lập trình ghép khối lệnh Khi bấm cờ xanh với khối lệnh phát âm thanh Meow đến hết.",
+        "hint": "Tìm khối lệnh phát âm thanh màu tím sen trong tab Âm thanh."
+      },
+      {
+        "level": "Mức 2 (Trung bình)",
+        "title": "Đổi nền sân khấu và phát âm thanh",
+        "task": "Thêm phông nền Forest hoặc Blue Sky vào dự án. Lập trình để khi bấm cờ xanh, sân khấu tự đổi sang nền mới và chú mèo phát âm thanh.",
+        "hint": "Dùng khối \"đổi phông nền thành [...]\" trong nhóm Hiển thị ghép trước khối Âm thanh."
+      },
+      {
+        "level": "Mức 3 (Vận dụng)",
+        "title": "Hoạt cảnh hoàn chỉnh: Đổi nền, bước đi, kêu và chào",
+        "task": "Ghép kịch bản 4 bước: 1. Đổi phông nền; 2. Di chuyển 50 bước; 3. Kêu Meow; 4. Nói \"Sân khấu hôm nay đẹp quá!\" trong 2 giây.",
+        "hint": "Sắp xếp thứ tự các khối lệnh lần lượt từ trên xuống dưới một cách hợp lý."
+      }
+    ]
+  },
+  "exam": {
+    "title": "Kiểm tra kết thúc Thêm âm thanh và hình nền cho sân khấu",
+    "duration_minutes": 15,
+    "pass_score": 7.5,
+    "checkpoint_points": 10,
+    "questions": [
+      {
+        "id": 18,
+        "question": "Muốn xóa bớt một âm thanh không cần thiết trong danh mục, em làm thế nào?",
+        "options": [
+          "Nhấn phím Enter",
+          "Bấm cờ xanh 5 lần",
+          "Tắt màn hình máy tính",
+          "Vào tab Âm thanh và bấm vào biểu tượng Thùng rác ở góc trên của âm thanh đó"
+        ]
+      },
+      {
+        "id": 6,
+        "question": "Quan sát 4 kịch bản. Kịch bản nào đổi phông nền thành Blue Sky, sau đó phát tiếng Meow đến hết rồi mới bước đi 30 bước?",
+        "scripts_grid": [
+          "when green flag clicked\nswitch backdrop to [Blue Sky v]\nplay sound [Meow v] until done\nmove (30) steps",
+          "when green flag clicked\nmove (30) steps\nswitch backdrop to [Blue Sky v]\nplay sound [Meow v] until done",
+          "when green flag clicked\nplay sound [Meow v] until done\nmove (30) steps",
+          "switch backdrop to [Blue Sky v]\nmove (30) steps"
+        ],
+        "options": [
+          "Kịch bản 1",
+          "Kịch bản 2",
+          "Kịch bản 3",
+          "Kịch bản 4"
+        ],
+        "block_html": "<div class=\"grid grid-cols-1 sm:grid-cols-2 gap-3 my-1 w-full\"><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 1</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nswitch backdrop to [Blue Sky v]\nplay sound [Meow v] until done\nmove (30) steps</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 2</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nmove (30) steps\nplay sound [Meow v] until done</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 3</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nswitch backdrop to [Blue Sky v]\nstart sound [Meow v]\nmove (30) steps</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 4</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nplay sound [Meow v] until done\nswitch backdrop to [Blue Sky v]</pre></div></div></div>"
+      },
+      {
+        "id": 9,
+        "question": "Nút bấm dùng để chọn thêm phông nền mới từ thư viện nằm ở vị trí nào?",
+        "options": [
+          "Góc dưới cùng bên phải màn hình (biểu tượng bức tranh phong cảnh)",
+          "Góc trên cùng bên trái cạnh lá cờ",
+          "Ở chính giữa sân khấu",
+          "Trên bàn phím máy tính"
+        ]
+      },
+      {
+        "id": 3,
+        "question": "Sự khác biệt giữa khối 'phát âm thanh [...] đến hết' và khối 'bắt đầu âm thanh [...]' là gì?",
+        "options": [
+          "Khối 'bắt đầu' chỉ dùng được trên điện thoại",
+          "Khối 'đến hết' sẽ tạm dừng kịch bản chờ phát xong âm thanh mới chạy lệnh tiếp; khối 'bắt đầu' sẽ phát âm thanh và lập tức chạy ngay lệnh tiếp theo",
+          "Hai khối lệnh này hoàn toàn giống hệt nhau",
+          "Khối 'đến hết' phát ra tiếng còi xe, khối 'bắt đầu' phát ra tiếng chim hót"
+        ]
+      },
+      {
+        "id": 1,
+        "question": "Thư viện Âm thanh và Phông nền trong Scratch có tác dụng chính là gì?",
+        "options": [
+          "Bảo vệ máy tính khỏi virus",
+          "Làm chương trình chạy nhanh hơn gấp 10 lần",
+          "Làm cho dự án lập trình trở nên sinh động, trực quan và cuốn hút người chơi hơn",
+          "Tự động viết mã lệnh thay cho học sinh"
+        ]
+      },
+      {
+        "id": 4,
+        "question": "Khi bấm cờ xanh, kịch bản dưới đây giúp chú mèo vừa kêu vừa di chuyển cùng lúc như thế nào?",
+        "block_code": "when green flag clicked\nstart sound [Meow v]\nmove (50) steps",
+        "options": [
+          "Không có âm thanh nào phát ra",
+          "Chú mèo đứng yên chờ hết tiếng kêu rồi mới đi",
+          "Tiếng Meow vang lên đồng thời chú mèo bước ngay 50 bước về phía trước",
+          "Chú mèo đi xong rồi mới kêu"
+        ]
+      },
+      {
+        "id": 10,
+        "question": "Khối lệnh nào dưới đây dùng để dừng ngay lập tức mọi âm thanh đang vang lên?",
+        "options": [
+          "Khối 'trang phục kế tiếp'",
+          "Khối 'bật lại nếu chạm cạnh'",
+          "Khối 'di chuyển 10 bước'",
+          "Khối 'dừng tất cả âm thanh' (stop all sounds)"
+        ]
+      },
+      {
+        "id": 2,
+        "question": "Kịch bản dưới đây thực hiện hành động gì khi bấm vào cờ xanh?",
+        "block_code": "when green flag clicked\nplay sound [Meow v] until done",
+        "options": [
+          "Xóa âm thanh Meow khỏi dự án",
+          "Phát âm thanh tiếng kêu Meow của chú mèo trọn vẹn đến khi kết thúc",
+          "Thu âm giọng nói của học sinh",
+          "Tắt toàn bộ loa của máy tính"
+        ]
+      },
+      {
+        "id": 20,
+        "question": "Quan sát 4 kịch bản. Kịch bản nào mở màn câu chuyện: đổi phông nền sang Blue Sky, chú mèo chào 'Welcome!' và phát âm thanh Meow?",
+        "scripts_grid": [
+          "when green flag clicked\nswitch backdrop to [Blue Sky v]\nsay [Welcome!] for (2) secs\nplay sound [Meow v] until done",
+          "when green flag clicked\nmove (10) steps",
+          "when green flag clicked\nhide",
+          "switch backdrop to [Blue Sky v]"
+        ],
+        "options": [
+          "Kịch bản 4",
+          "Kịch bản 1",
+          "Kịch bản 2",
+          "Kịch bản 3"
+        ],
+        "block_html": "<div class=\"grid grid-cols-1 sm:grid-cols-2 gap-3 my-1 w-full\"><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 1</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nsay [Welcome!] for (2) secs\nstop all sounds</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 2</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nnext backdrop\nmove (30) steps</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 3</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nswitch backdrop to [Blue Sky v]\nhide</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 4</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nswitch backdrop to [Blue Sky v]\nsay [Welcome!] for (2) secs\nplay sound [Meow v] until done</pre></div></div></div>"
+      },
+      {
+        "id": 5,
+        "question": "Khối lệnh dưới đây làm thay đổi đối tượng nào trên màn hình làm việc?",
+        "block_code": "when green flag clicked\nswitch backdrop to [Blue Sky v]",
+        "options": [
+          "Xóa bỏ sân khấu",
+          "Thay đổi trang phục của chú mèo",
+          "Tạo thêm một nhân vật mới",
+          "Thay đổi phông nền của sân khấu thành phông cảnh bầu trời xanh Blue Sky"
+        ]
+      },
+      {
+        "id": 14,
+        "question": "Em có thể tải một tệp bài hát hoặc âm thanh từ máy tính cá nhân lên Scratch được không?",
+        "options": [
+          "Chỉ tải được tệp hình ảnh",
+          "Phải trả tiền mới tải được",
+          "Không được, chỉ được dùng âm thanh có sẵn",
+          "Có thể tải lên dễ dàng thông qua nút 'Tải âm thanh lên' (Upload Sound)"
+        ]
+      },
+      {
+        "id": 8,
+        "question": "Thứ tự diễn ra của kịch bản dưới đây là gì?",
+        "block_code": "when green flag clicked\nswitch backdrop to [Blue Sky v]\nplay sound [Meow v] until done\nsay [Chào buổi sáng!] for (2) secs",
+        "options": [
+          "Chú mèo nói trước rồi mới đổi phông nền",
+          "Tất cả hành động diễn ra trong 0 giây",
+          "Phông nền đổi sang Blue Sky -> Tiếng Meow phát ra đến hết -> Xuất hiện bóng thoại 'Chào buổi sáng!' trong 2 giây",
+          "Tiếng Meow phát ra cuối cùng"
+        ]
+      },
+      {
+        "id": 15,
+        "question": "Phông nền mặc định ban đầu của một dự án Scratch mới có tên là gì?",
+        "options": [
+          "backdrop1 (phông nền trắng trơn)",
+          "Space",
+          "Underwater",
+          "Blue Sky"
+        ]
+      },
+      {
+        "id": 16,
+        "question": "Một dự án Scratch có thể chứa bao nhiêu phông nền sân khấu khác nhau?",
+        "options": [
+          "Tối đa 2 phông nền",
+          "Chỉ duy nhất 1 phông nền",
+          "Tối đa 3 phông nền",
+          "Nhiều phông nền khác nhau để thay đổi theo từng hoạt cảnh của câu chuyện"
+        ]
+      },
+      {
+        "id": 17,
+        "question": "Khối lệnh nào dưới đây dùng để chuyển sang phông nền tiếp theo trong danh sách?",
+        "options": [
+          "Khối 'đi tới điểm x: 0 y: 0'",
+          "Khối 'bật lại nếu chạm cạnh'",
+          "Khối 'phông nền tiếp theo' (next backdrop)",
+          "Khối 'trang phục kế tiếp'"
+        ]
+      },
+      {
+        "id": 12,
+        "question": "Quan sát 4 kịch bản. Kịch bản nào phát âm thanh 2 lần liên tiếp, mỗi lần cách nhau đúng 1 giây?",
+        "scripts_grid": [
+          "when green flag clicked\nplay sound [Meow v] until done\nwait (1) secs\nplay sound [Meow v] until done",
+          "when green flag clicked\nplay sound [Meow v] until done\nplay sound [Meow v] until done",
+          "when green flag clicked\nstart sound [Meow v]\nstart sound [Meow v]",
+          "play sound [Meow v] until done\nwait (1) secs"
+        ],
+        "options": [
+          "Kịch bản 2",
+          "Kịch bản 3",
+          "Kịch bản 4",
+          "Kịch bản 1"
+        ],
+        "block_html": "<div class=\"grid grid-cols-1 sm:grid-cols-2 gap-3 my-1 w-full\"><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 1</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nplay sound [Meow v] until done</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 2</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nplay sound [Meow v] until done\nwait (1) secs\nplay sound [Meow v] until done</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 3</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nstart sound [Meow v]\nstart sound [Meow v]</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 4</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nwait (1) secs\nplay sound [Meow v] until done</pre></div></div></div>"
+      },
+      {
+        "id": 13,
+        "question": "Trong kịch bản dưới đây, tiếng Meow sẽ phát ra trọn vẹn mấy lần?",
+        "block_code": "when green flag clicked\nplay sound [Meow v] until done\nplay sound [Meow v] until done",
+        "options": [
+          "Phát ra liên tục không ngừng",
+          "Chỉ 1 lần duy nhất",
+          "Không phát lần nào",
+          "Đúng 2 lần trọn vẹn"
+        ]
+      },
+      {
+        "id": 7,
+        "question": "Để mở thư viện âm thanh có sẵn của Scratch 3.0, em chọn tab nào ở góc trên bên trái?",
+        "options": [
+          "Tab Hướng dẫn (Tutorials)",
+          "Tab Âm thanh (Sounds)",
+          "Tab Trang phục (Costumes)",
+          "Tab Code (Mã lệnh)"
+        ]
+      },
+      {
+        "id": 19,
+        "question": "Âm thanh mặc định ban đầu đi kèm với nhân vật chú mèo là âm thanh nào?",
+        "options": [
+          "Drum",
+          "Meow",
+          "Bark",
+          "Pop"
+        ]
+      },
+      {
+        "id": 11,
+        "question": "Nhóm lệnh Âm thanh (Sound) trong Scratch có màu sắc đặc trưng nào?",
+        "options": [
+          "Màu xanh da trời",
+          "Màu hồng tím (#CF63CF)",
+          "Màu vàng tươi",
+          "Màu xanh lá cây"
+        ]
+      }
+    ]
+  },
+  "homework": {
+    "practice_homework": [
+      {
+        "level": "Cơ bản tại nhà",
+        "title": "Buổi hòa nhạc của chú mèo",
+        "task": "Chọn một hình nền sân khấu hòa nhạc (Concert) hoặc biểu diễn ngoài trời. Lập trình chú mèo tiến lên 30 bước và phát một đoạn âm thanh nốt nhạc vui tươi.",
+        "hint": "Vào tab Âm thanh (Sounds) để chọn âm thanh mới từ thư viện, sử dụng khối \"phát âm thanh [...] cho đến hết\"."
+      },
+      {
+        "level": "Nâng cao tại nhà",
+        "title": "Chuyển cảnh theo câu chuyện",
+        "task": "Thêm 3 phông nền khác nhau cho sân khấu. Lập trình khi người dùng nhấn phím Cách (Space) trên bàn phím thì sân khấu chuyển sang phông nền tiếp theo và chú mèo thông báo \"Đổi cảnh thành công!\".",
+        "hint": "Sử dụng khối sự kiện \"khi bấm phím [phím cách]\" và khối \"chuyển sang phông nền tiếp theo\" trong nhóm Hiển thị."
+      }
+    ],
+    "quiz_homework": [
+      {
+        "id": 3,
+        "question": "Khối lệnh 'dừng tất cả âm thanh' dùng trong trường hợp nào?",
+        "options": [
+          "Muốn giảm âm lượng về 0",
+          "Muốn phát lại từ đầu",
+          "Muốn xóa tệp âm thanh",
+          "Muốn lập tức ngắt toàn bộ âm thanh và nhạc nền đang phát"
+        ]
+      },
+      {
+        "id": 11,
+        "question": "Khác biệt khi dùng khối \"bắt đầu âm thanh [Meow]\" trước khối \"di chuyển (50) bước\" là gì?",
+        "options": [
+          "Chú mèo không bước đi nữa",
+          "Âm lượng bị giảm về 0",
+          "Chú mèo đợi kêu xong hoàn toàn mới bước đi",
+          "Tiếng Meow vang lên đồng thời chú mèo bước ngay 50 bước"
+        ],
+        "block_code": "when green flag clicked\nstart sound [Meow v]\nmove (50) steps"
+      },
+      {
+        "id": 12,
+        "question": "Khối lệnh \"thay đổi âm lượng một lượng (-20)\" có tác dụng gì?",
+        "options": [
+          "Tăng âm lượng thêm 20%",
+          "Đổi sang bài nhạc khác",
+          "Giảm âm lượng bớt 20% so với hiện tại",
+          "Tắt hẳn âm thanh ngay lập tức"
+        ]
+      },
+      {
+        "id": 19,
+        "question": "Muốn xóa một âm thanh thừa trong tab Âm thanh để tệp dự án nhẹ hơn, em bấm vào đâu?",
+        "options": [
+          "Biểu tượng Thùng rác ở góc trên bên phải thẻ âm thanh đó",
+          "Tab Trang phục",
+          "Nút Cờ xanh",
+          "Quả địa cầu"
+        ]
+      },
+      {
+        "id": 8,
+        "question": "Khối lệnh nào giúp chuyển sang phông nền tiếp theo trong danh sách phông nền của sân khấu?",
+        "options": [
+          "clear graphic effects",
+          "next costume (trang phục kế tiếp)",
+          "next backdrop (phông nền tiếp theo)",
+          "play sound [Meow]"
+        ]
+      },
+      {
+        "id": 6,
+        "question": "Kịch bản dưới đây thực hiện hành động nào trước tiên khi bấm Cờ xanh?",
+        "options": [
+          "Di chuyển 40 bước",
+          "Ẩn nhân vật chú mèo",
+          "Đổi phông nền sang Blue Sky rồi mới phát tiếng Meow đến hết",
+          "Tắt hết âm thanh"
+        ],
+        "block_code": "when green flag clicked\nswitch backdrop to [Blue Sky v]\nplay sound [Meow v] until done"
+      },
+      {
+        "id": 9,
+        "question": "Để thêm một bản nhạc hoặc tiếng vỗ tay từ thư viện có sẵn của Scratch, em vào tab nào?",
+        "options": [
+          "Tab Code",
+          "Tab Âm thanh (Sounds) -> Chọn biểu tượng Loa có dấu +",
+          "Tab Trang phục (Costumes)",
+          "Thanh menu Tập tin"
+        ]
+      },
+      {
+        "id": 17,
+        "question": "Âm thanh mặc định đi kèm sẵn khi tạo nhân vật chú mèo Scratch Cat là âm thanh nào?",
+        "options": [
+          "Pop",
+          "Meow",
+          "Drum",
+          "Clap"
+        ]
+      },
+      {
+        "id": 16,
+        "question": "Các định dạng tệp âm thanh phổ biến nào có thể tải từ máy tính lên Scratch?",
+        "options": [
+          ".txt và .zip",
+          ".sb3 và .pdf",
+          ".mp3 và .wav",
+          ".docx và .xlsx"
+        ]
+      },
+      {
+        "id": 15,
+        "question": "Em có thể tự thu âm giọng nói của chính mình trực tiếp vào dự án Scratch không?",
+        "options": [
+          "Có, bằng nút Thu âm (Record) trong tab Âm thanh",
+          "Chỉ thu âm được trên điện thoại",
+          "Phải cài thêm phần mềm khác mới dùng được",
+          "Không, chỉ dùng được âm có sẵn"
+        ]
+      },
+      {
+        "id": 18,
+        "question": "Nếu em dùng 2 khối \"đổi phông nền thành [A]\" rồi \"đổi phông nền thành [B]\" mà không có khối đợi ở giữa, người xem sẽ thấy gì?",
+        "options": [
+          "Thấy rõ phông A hiện 2 giây rồi tới B",
+          "Màn hình đen xì",
+          "Cả hai phông lồng lên nhau",
+          "Chỉ kịp nhìn thấy phông B vì phông A bị chuyển quá nhanh"
+        ]
+      },
+      {
+        "id": 1,
+        "question": "Khối lệnh 'phát âm thanh [Meow] cho đến hết' khác gì so với 'bắt đầu âm thanh [Meow]'?",
+        "options": [
+          "Lặp lại âm thanh mãi mãi",
+          "Không có điểm khác biệt",
+          "Phát âm thanh nhỏ hơn",
+          "Chờ âm thanh phát xong hoàn toàn mới thực hiện lệnh tiếp theo"
+        ]
+      },
+      {
+        "id": 10,
+        "question": "Kịch bản dưới đây phát tiếng Meow tổng cộng mấy lần?",
+        "options": [
+          "2 lần trọn vẹn liên tiếp",
+          "Không phát lần nào",
+          "1 lần",
+          "Phát vô tận không dừng"
+        ],
+        "block_code": "when green flag clicked\nplay sound [Meow v] until done\nplay sound [Meow v] until done"
+      },
+      {
+        "id": 13,
+        "question": "Nút chọn phông nền mới từ thư viện nằm ở đâu trên màn hình Scratch 3.0?",
+        "options": [
+          "Cạnh nút Cờ xanh",
+          "Góc trên cùng bên trái",
+          "Góc dưới cùng bên phải (biểu tượng khung ảnh phong cảnh có dấu +)",
+          "Giữa vùng lập trình"
+        ]
+      },
+      {
+        "id": 2,
+        "question": "Muốn giảm âm lượng của nhân vật xuống 50%, em sử dụng khối lệnh nào?",
+        "options": [
+          "thay đổi âm lượng một lượng -50",
+          "đặt âm lượng thành 50 %",
+          "tắt tiếng",
+          "dừng tất cả âm thanh"
+        ]
+      },
+      {
+        "id": 5,
+        "question": "Sân khấu (Stage) trong một dự án Scratch có thể chứa tối đa bao nhiêu phông nền?",
+        "options": [
+          "Nhiều phông nền khác nhau để chuyển cảnh linh hoạt",
+          "Tối đa 2 phông nền",
+          "Chỉ 1 phông nền trắng",
+          "Không thể thêm phông nền mới"
+        ]
+      },
+      {
+        "id": 20,
+        "question": "Kịch bản dưới đây giúp 2 câu chuyện có nhịp ngắt nghỉ giữa hai phông nền như thế nào?",
+        "options": [
+          "Chỉ hiện Night City ngay lập tức",
+          "Phát nhạc Meow 3 lần",
+          "Đổi sang Blue Sky, đợi 3 giây rồi chuyển sang Night City",
+          "Nhân vật lùi lại 3 bước"
+        ],
+        "block_code": "when green flag clicked\nswitch backdrop to [Blue Sky v]\nwait (3) secs\nswitch backdrop to [Night City v]"
+      },
+      {
+        "id": 4,
+        "question": "Để thay đổi hình nền của sân khấu sang một phông nền cụ thể, em dùng khối lệnh nào?",
+        "options": [
+          "đổi kích thước",
+          "đổi phông nền thành [tên_phông_nền]",
+          "đổi trang phục thành",
+          "chuyển sang nhân vật khác"
+        ]
+      },
+      {
+        "id": 14,
+        "question": "Trong một dự án Scratch mới tinh vừa tạo, phông nền trắng mặc định có tên là gì?",
+        "options": [
+          "Sprite1",
+          "costume1",
+          "Stage0",
+          "backdrop1"
+        ]
+      },
+      {
+        "id": 7,
+        "question": "Nhóm lệnh Âm thanh (Sound) trong Scratch 3.0 có màu sắc đặc trưng là gì?",
+        "options": [
+          "Màu xanh dương",
+          "Màu hồng tím (#CF63CF)",
+          "Màu tím sẫm",
+          "Màu xanh lá"
+        ]
+      }
+    ]
+  }
+}

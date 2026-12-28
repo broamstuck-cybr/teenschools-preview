@@ -1,0 +1,360 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 57,
+    "number": 8,
+    "number_label": "Đề số 08",
+    "lesson_type": "mock_exam",
+    "chapter_index": 0,
+    "category": "ÔN TẬP HỌC KỲ 1",
+    "title": "Đề ôn tập Cuối kỳ 1 - Vật lý 10 - Đề số 08",
+    "subtitle": "28 câu chuẩn Bộ GD&ĐT (40% Biết • 30% Hiểu • 30% Vận dụng) — 50 phút",
+    "theory_sections": [],
+    "method_types": [],
+    "sample_exercises": [],
+    "practice_exercises": [],
+    "homework": {
+      "essay_exercises": [],
+      "exam": null
+    },
+    "exam": {
+      "title": "Đề ôn tập Cuối kỳ 1 - Vật lý 10 - Đề số 08",
+      "time_limit_minutes": 50,
+      "mcq_points_per_question": 0.25,
+      "short_points_per_question": 0.25,
+      "mcq_questions": [
+        {
+          "id": 101,
+          "question": "Để đo bề dày một tờ giấy bằng thước chia đến mm, cách tốt nhất là",
+          "options": [
+            "đo bề dày cả tập nhiều tờ rồi chia cho số tờ.",
+            "ước lượng bằng mắt.",
+            "gấp đôi tờ giấy rồi đo một lần.",
+            "đo một tờ thật nhiều lần."
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "question": "Số $10,050\\text{ s}$ có bao nhiêu chữ số có nghĩa?",
+          "options": [
+            "5 chữ số có nghĩa.",
+            "3 chữ số có nghĩa.",
+            "4 chữ số có nghĩa.",
+            "2 chữ số có nghĩa."
+          ]
+        },
+        {
+          "id": 3,
+          "level": "Nhận biết",
+          "question": "Một vôn kế có thang đo từ 0 đến $50\\text{ V}$, trên mặt thang đo có 100 vạch chia đều nhau. Độ chia nhỏ nhất của vôn kế này là bao nhiêu?",
+          "options": [
+            "$0,1\\text{ V}$.",
+            "$0,5\\text{ V}$.",
+            "$1\\text{ V}$.",
+            "$0,2\\text{ V}$."
+          ]
+        },
+        {
+          "id": 4,
+          "level": "Nhận biết",
+          "question": "Một người đi từ nhà A đến siêu thị B cách nhà $400\\text{ m}$, rồi đi tiếp đến tiệm thuốc C cách siêu thị $300\\text{ m}$ theo cùng một đường thẳng. Quãng đường $s$ và độ lớn độ dịch chuyển $d$ của người đó là gì?",
+          "options": [
+            "$s = 100\\text{ m}$ và $d = 700\\text{ m}$.",
+            "$s = 400\\text{ m}$ và $d = 300\\text{ m}$.",
+            "$s = 700\\text{ m}$ và $d = 700\\text{ m}$.",
+            "$s = 700\\text{ m}$ và $d = 100\\text{ m}$."
+          ]
+        },
+        {
+          "level": "Hiểu",
+          "question": "Một người lái ô tô đi thẳng $6\\text{ km}$ theo hướng Tây, sau đó rẽ trái đi thẳng theo hướng Nam $4\\text{ km}$ rồi quay sang hướng Đông $3\\text{ km}$. Quãng đường đi được và độ lớn độ dịch chuyển của ô tô là",
+          "options": [
+            "$s = 13\\text{ km},\\ d = 9\\text{ km}$.",
+            "$s = 9\\text{ km},\\ d = 3\\text{ km}$.",
+            "$s = 10\\text{ km},\\ d = 13\\text{ km}$.",
+            "$s = 13\\text{ km},\\ d = 5\\text{ km}$."
+          ],
+          "id": 5
+        },
+        {
+          "id": 6,
+          "level": "Vận dụng",
+          "question": "Một ô tô đi trên quãng đường thẳng: giờ thứ nhất đi được $60\\text{ km}$, giờ thứ hai đi tiếp $40\\text{ km}$ theo hướng cũ. Độ lớn độ dịch chuyển tổng cộng của ô tô sau 2 giờ là",
+          "options": [
+            "$100\\text{ km}$.",
+            "$20\\text{ km}$.",
+            "$60\\text{ km}$.",
+            "$40\\text{ km}$."
+          ]
+        },
+        {
+          "id": 7,
+          "level": "Hiểu",
+          "question": "Khi xe chắn sáng đi qua cổng quang, đèn LED tín hiệu trên cổng quang sẽ:",
+          "options": [
+            "Không có biểu hiện gì.",
+            "Sáng lên hoặc tắt đi báo hiệu trạng thái bị che khuất chùm tia hồng ngoại.",
+            "Nhấp nháy phát ra tiếng chuông báo động.",
+            "Đổi từ màu xanh sang màu tím."
+          ]
+        },
+        {
+          "id": 8,
+          "level": "Hiểu",
+          "question": "Một chất điểm chuyển động thẳng: trong 2 s đầu đi được $10\\text{ m}$ theo chiều dương, nghỉ $3\\text{ s}$ tiếp theo, rồi quay ngược về vị trí ban đầu $10\\text{ m}$ trong $2\\text{ s}$ cuối. Tốc độ trung bình trên toàn bộ $7\\text{ giây}$ là:",
+          "options": [
+            "$5\\text{ m/s}$.",
+            "$1{,}43\\text{ m/s}$.",
+            "$2{,}86\\text{ m/s}$.",
+            "$0\\text{ m/s}$."
+          ]
+        },
+        {
+          "id": 109,
+          "question": "Trong không khí, hai tờ giấy giống nhau, một tờ vo tròn, một tờ để phẳng, thả cùng độ cao. Tờ vo tròn rơi nhanh hơn vì",
+          "options": [
+            "có trọng lượng lớn hơn.",
+            "chịu lực cản không khí nhỏ hơn.",
+            "có khối lượng lớn hơn.",
+            "có gia tốc trọng trường lớn hơn."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 10,
+          "level": "Nhận biết",
+          "question": "Khi nói về sự rơi tự do của các vật tại cùng một nơi trên Trái Đất (bỏ qua sức cản không khí), phát biểu nào sau đây đúng?",
+          "options": [
+            "Vật nặng luôn rơi nhanh hơn vật nhẹ.",
+            "Mọi vật đều rơi thẳng đứng với cùng một gia tốc rơi tự do $g$.",
+            "Chuyển động rơi tự do là chuyển động thẳng đều.",
+            "Vận tốc của vật rơi tự do tỉ lệ nghịch với thời gian rơi."
+          ]
+        },
+        {
+          "id": 11,
+          "level": "Vận dụng",
+          "question": "Đồ thị vận tốc theo thời gian của chuyển động thẳng như hình vẽ. Chuyển động thẳng nhanh dần đều là đoạn",
+          "options": [
+            "PQ",
+            "MN",
+            "NO",
+            "OP"
+          ],
+          "image": "assets/vatly10/svg/l9_vt_mcq24.svg?v=1798279507"
+        },
+        {
+          "id": 112,
+          "question": "Trong thí nghiệm tổng hợp hai lực đồng quy, dụng cụ nào dùng để đo độ lớn các lực?",
+          "options": [
+            "Đồng hồ bấm giây.",
+            "Cổng quang điện.",
+            "Lực kế.",
+            "Nhiệt kế."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 113,
+          "question": "Kéo một thùng khối lượng $8\\text{ kg}$ trên sàn ngang bằng lực ngang $36\\text{ N}$. Hệ số ma sát trượt là $0{,}3$, lấy $g = 10\\text{ m/s}^2$. Gia tốc của thùng có độ lớn bằng",
+          "options": [
+            "$4{,}5\\text{ m/s}^2$.",
+            "$1{,}5\\text{ m/s}^2$.",
+            "$3{,}1\\text{ m/s}^2$.",
+            "$7{,}5\\text{ m/s}^2$."
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 114,
+          "question": "Tác dụng của ngẫu lực lên một vật là làm cho vật",
+          "options": [
+            "quay chứ không tịnh tiến.",
+            "đứng yên.",
+            "vừa quay vừa tịnh tiến.",
+            "tịnh tiến chứ không quay."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 115,
+          "question": "Một vật khối lượng $3\\text{ kg}$ tăng tốc đều từ $0\\text{ m/s}$ đến $10\\text{ m/s}$ trong $5\\text{ s}$. Hợp lực tác dụng lên vật có độ lớn bằng",
+          "options": [
+            "$30\\text{ N}$.",
+            "$6\\text{ N}$.",
+            "$7\\text{ N}$.",
+            "$6{,}5\\text{ N}$."
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 116,
+          "question": "Hợp lực của hai lực đồng quy có độ lớn lớn nhất khi hai lực",
+          "options": [
+            "ngược chiều.",
+            "vuông góc.",
+            "hợp nhau góc $120^\\circ$.",
+            "cùng chiều."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "level": "Nhận biết",
+          "question": "Người ta dùng búa đóng một cây đinh vào khối gỗ. Chọn phát biểu đúng về lực tương tác giữa búa và đinh theo Định luật III Newton.",
+          "options": [
+            "Lực của búa tác dụng vào đinh nhỏ hơn lực của đinh tác dụng vào búa.",
+            "Nếu đinh lún sâu vào gỗ thì lực do đinh tác dụng lên búa bằng 0.",
+            "Lực của búa tác dụng vào đinh lớn hơn lực của đinh tác dụng vào búa.",
+            "Độ lớn lực của búa tác dụng vào đinh bằng độ lớn lực của đinh tác dụng vào búa."
+          ],
+          "id": 17
+        },
+        {
+          "level": "Hiểu",
+          "question": "Hai xe lăn A và B ($m_1 = 2\\text{ kg}$, $m_2 = 4\\text{ kg}$) đặt trên đệm khí nằm ngang tương tác trực diện qua hai cảm biến lực như hình vẽ. Nếu xe A tác dụng lên xe B một lực có độ lớn $12\\text{ N}$ thì lực do xe B tác dụng ngược lại xe A có độ lớn bằng",
+          "image": "assets/vatly10/ck1/ck1_svg_hai_xe_dl3.svg?v=1798279507",
+          "options": [
+            "$12\\text{ N}$.",
+            "$18\\text{ N}$.",
+            "$6\\text{ N}$.",
+            "$24\\text{ N}$."
+          ],
+          "id": 18
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 101,
+          "level": "Hiểu",
+          "question": "Xét các đại lượng và đơn vị trong hệ SI:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Kenvin là đơn vị cơ bản của nhiệt độ."
+            },
+            {
+              "id": "b",
+              "text": "$1\\text{ nm} = 10^{-6}\\text{ m}$."
+            },
+            {
+              "id": "c",
+              "text": "Đơn vị của lực có thể viết là $\\text{kg·m/s}$."
+            },
+            {
+              "id": "d",
+              "text": "Hai vế của một công thức vật lí đúng phải có cùng đơn vị."
+            }
+          ]
+        },
+        {
+          "id": 102,
+          "level": "Hiểu",
+          "question": "Một học sinh đo chiều dài bàn học ba lần được $150{,}4\\text{ cm}$; $150\\text{ cm}$; $150{,}2\\text{ cm}$:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Giá trị trung bình của phép đo là $150{,}2\\text{ cm}$."
+            },
+            {
+              "id": "b",
+              "text": "Sai số tuyệt đối trung bình của ba lần đo xấp xỉ $0{,}13\\text{ cm}$."
+            },
+            {
+              "id": "c",
+              "text": "Đây là phép đo gián tiếp."
+            },
+            {
+              "id": "d",
+              "text": "Sai số tỉ đối của phép đo nhỏ hơn $1\\%$."
+            }
+          ]
+        },
+        {
+          "id": 103,
+          "level": "Nhận biết",
+          "question": "Khi sử dụng thiết bị điện trong phòng thực hành:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Có thể cắm mọi thiết bị vào nguồn $220\\text{ V}$ mà không cần xem nhãn."
+            },
+            {
+              "id": "b",
+              "text": "Có thể thay đổi dây nối khi mạch đang có điện áp cao."
+            },
+            {
+              "id": "c",
+              "text": "Dây điện bị hở lõi cần được báo giáo viên và không sử dụng."
+            },
+            {
+              "id": "d",
+              "text": "Kí hiệu DC trên nguồn cho biết dòng điện xoay chiều."
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "level": "Vận dụng",
+          "question": "Một quả bóng được ném theo phương nằm ngang từ độ cao $h = 45\\text{ m}$ với vận tốc đầu $v_0 = 20\\text{ m/s}$ như hình vẽ (lấy $g = 10\\text{ m/s}^2$, bỏ qua sức cản không khí):",
+          "items": [
+            {
+              "id": "a",
+              "text": "Thời gian chuyển động của quả bóng từ lúc ném đến khi chạm đất là $3\\text{ s}$."
+            },
+            {
+              "id": "b",
+              "text": "Tầm bay xa của quả bóng trên mặt đất bằng $60\\text{ m}$."
+            },
+            {
+              "id": "c",
+              "text": "Nếu tăng độ cao điểm ném lên $90\\text{ m}$ thì thời gian rơi tăng lên gấp đôi."
+            },
+            {
+              "id": "d",
+              "text": "Gia tốc của quả bóng tại mọi điểm trên quỹ đạo luôn hướng thẳng đứng xuống dưới và có độ lớn $10\\text{ m/s}^2$."
+            }
+          ],
+          "image": "assets/vatly10/ck1/ck1_svg_tf_nem_45m.svg?v=1798279507"
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 101,
+          "question": "Một phép đo khối lượng cho giá trị trung bình $200\\text{ g}$ với sai số tỉ đối $1{,}5\\%$. Sai số tuyệt đối của phép đo bằng bao nhiêu $\\text{g}$?",
+          "level": "Vận dụng"
+        },
+        {
+          "id": 2,
+          "question": "Một người đi xe máy từ điểm A đến điểm B cách nhau 40 km. Trong nửa quãng đường đầu đi với vận tốc 40 km/h, nửa quãng đường sau đi với vận tốc 60 km/h. Tốc độ trung bình trên toàn tuyến đường bằng bao nhiêu km/h?",
+          "unit": "km/h",
+          "level": "Nhận biết"
+        },
+        {
+          "level": "Hiểu",
+          "question": "Hai ô tô chạy cùng chiều trên một đoạn đường thẳng với tốc độ lần lượt là $100\\text{ km/h}$ và $80\\text{ km/h}$. Độ lớn vận tốc của xe thứ nhất đối với xe thứ hai là bao nhiêu $\\text{km/h}$?",
+          "id": 3
+        },
+        {
+          "level": "Vận dụng",
+          "question": "Một người lái ô tô đi trên đường thẳng ngang có đồ thị vận tốc theo thời gian như hình vẽ. Độ dịch chuyển của ô tô từ thời điểm $t = 1,0\\text{ s}$ đến $t = 8,0\\text{ s}$ là bao nhiêu mét?",
+          "image": "assets/vatly10/ck1/ck1_vt_16_8s.jpg",
+          "id": 4
+        },
+        {
+          "id": 105,
+          "question": "Một xe đi $30\\text{ km}$ đầu hết $0{,}5\\text{ h}$ và $90\\text{ km}$ tiếp theo hết $1{,}5\\text{ h}$. Tốc độ trung bình của xe trên cả quãng đường bằng bao nhiêu $\\text{km/h}$?",
+          "level": "Hiểu"
+        },
+        {
+          "id": 106,
+          "question": "Một xe máy tăng tốc đều từ $5\\text{ m/s}$ lên $11\\text{ m/s}$ trong $4\\text{ s}$. Gia tốc của xe bằng bao nhiêu $\\text{m/s}^2$?",
+          "level": "Hiểu"
+        }
+      ]
+    }
+  },
+  "media": null,
+  "pass_score": 7.5
+}

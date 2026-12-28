@@ -1,0 +1,52 @@
+{
+  "lesson_id": 8,
+  "title": "Mô hình động học phân tử chất khí",
+  "voice": "VieNeu-TTS (Giọng Thầy Kiếm — Clone)",
+  "total_duration": 88.11,
+  "poster": "assets/videos/vatly12/bai_08_poster.png",
+  "vtt": "assets/videos/vatly12/bai_08.vtt",
+  "chapters": [
+    {
+      "index": 1,
+      "start": 0.0,
+      "duration": 6.14,
+      "label": "Intro TeenSchools",
+      "narration": "Chào mừng các em đến với TeenSchools, hệ thống luyện thi theo mục tiêu tám, chín, mười điểm."
+    },
+    {
+      "index": 2,
+      "start": 6.14,
+      "duration": 15.79,
+      "label": "Giới thiệu bài học",
+      "narration": "Trong bài giảng Vật Lý 12 hôm nay, thầy trò chúng ta cùng tìm hiểu Bài 8: Mô hình động học phân tử chất khí. Nội dung chính gồm 2 phần: 1. Đặc điểm chuyển động phân tử khí và khí lí tưởng; 2. Số Avogadro, khối lượng mol và thông số trạng thái."
+    },
+    {
+      "index": 3,
+      "start": 21.93,
+      "duration": 23.52,
+      "label": "1. Đặc điểm chuyển động phân tử khí và khí lí tưởng",
+      "narration": "Phần 1: Đặc điểm chuyển động phân tử khí và khí lí tưởng. Chất khí gồm vô số phân tử rất nhỏ so với khoảng cách giữa chúng, chuyển động nhiệt hỗn loạn không ngừng và va chạm đàn hồi vào thành bình gây ra áp suất chất khí. Mô hình khí lí tưởng: Coi các phân tử là chất điểm (kích thước không đáng kể) và bỏ qua lực tương tác giữa chúng khi chưa va chạm; va chạm giữa các phân tử và với thành bình là hoàn toàn đàn hồi."
+    },
+    {
+      "index": 4,
+      "start": 45.45,
+      "duration": 19.78,
+      "label": "2. Số Avogadro, khối lượng mol và thông số trạng thái",
+      "narration": "Phần 2: Số Avogadro, khối lượng mol và thông số trạng thái. Một lượng khí xác định được mô tả bởi bộ ba thông số trạng thái: Áp suất p ( Pa ), Thể tích V ( m lập phương ), Nhiệt độ tuyệt đối T ( K ). n bằng m chia cho M bằng N chia cho N A, (N A bằng 6 phẩy 022 nhân 10 mũ 23 mol mũ trừ 1 )."
+    },
+    {
+      "index": 5,
+      "start": 65.23,
+      "duration": 14.46,
+      "label": "Tổng kết & Chặng tiếp theo",
+      "narration": "Như vậy chúng ta vừa hoàn thành phần lý thuyết trọng tâm của Bài 8: Mô hình động học phân tử chất khí. Các em hãy bấm đánh dấu hoàn thành chặng Lý thuyết và chuyển sang Chặng 2: Phân dạng và Ví dụ mẫu để luyện giải bài tập cùng TeenSchools nhé!"
+    },
+    {
+      "index": 6,
+      "start": 79.69,
+      "duration": 8.42,
+      "label": "TeenSchools • Luyện thi mục tiêu 8, 9, 10 điểm",
+      "narration": "TeenSchools, hệ thống luyện thi theo mục tiêu tám, chín, mười điểm. Chúc các em học tập thật hiệu quả và chinh phục điểm cao nhất!"
+    }
+  ]
+}

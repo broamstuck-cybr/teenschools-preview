@@ -1,0 +1,825 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 5,
+    "slug": "bai-5",
+    "number": 5,
+    "number_label": "Bài 5",
+    "lesson_type": "lesson",
+    "chapter_index": 2,
+    "title": "Tốc độ và vận tốc",
+    "subtitle": "Tốc độ trung bình, vận tốc vectơ và công thức cộng vận tốc",
+    "category": "CHƯƠNG II: ĐỘNG HỌC",
+    "xp": 50,
+    "video_url": "",
+    "summary": "Nắm vững bản chất tốc độ vô hướng so với vận tốc vectơ, phân biệt tốc độ tức thời và vận tốc tức thời, ứng dụng công thức cộng vận tốc giải quyết bài toán xuồng thuyền, máy bay.",
+    "objectives": [
+      "knowledge",
+      "skills",
+      "attitude"
+    ],
+    "theory_sections": [
+      {
+        "heading": "I. TỐC ĐỘ TRUNG BÌNH & TỐC ĐỘ TỨC THỜI",
+        "content": "<div class=\"space-y-4\">\r\n <div class=\"grid grid-cols-1 md:grid-cols-2 gap-4\">\r\n <div class=\"p-4 rounded-xl bg-slate-900 border border-slate-700/80 space-y-2\">\r\n <h4 class=\"font-bold text-amber-400 text-sm flex items-center gap-2\">\r\n <span>⏱️</span> 1. Tốc độ trung bình ($v_{tb}$)\r\n </h4>\r\n <p class=\"text-sm sm:text-base text-slate-200 leading-relaxed\">\r\n Đặc trưng cho mức độ chuyển động nhanh hay chậm của vật trên suốt quãng đường đi được:\r\n </p>\r\n <div class=\"p-2.5 rounded bg-slate-950 text-center font-mono text-sm text-amber-300 font-bold\">\r\n $$v_{tb} = \\frac{s}{t} = \\frac{s_1 + s_2 + \\dots}{t_1 + t_2 + \\dots}$$</div> <p class=\"text-xs text-slate-400\">Tốc độ là đại lượng <strong>vô hướng</strong> và luôn <strong>không âm ($v_{tb} \\ge 0$)</strong>.</p>\r\n </div>\r\n\r\n <div class=\"p-4 rounded-xl bg-slate-900 border border-slate-700/80 space-y-2\">\r\n <h4 class=\"font-bold text-sky-400 text-sm flex items-center gap-2\">\r\n <span>🏎️</span> 2. Tốc độ tức thời\r\n </h4>\r\n <p class=\"text-sm sm:text-base text-slate-200 leading-relaxed\">\r\n Là tốc độ của vật tại một <em>thời điểm</em> hoặc tại một <em>vị trí</em> nhất định trên quỹ đạo. Giá trị hiển thị trên tốc kế của xe máy, ô tô chính là tốc độ tức thời.\r\n </p>\r\n </div>\r\n </div>\r\n </div>"
+      },
+      {
+        "heading": "II. VẬN TỐC TRUNG BÌNH & VẬN TỐC TỨC THỜI (ĐẠI LƯỢNG VECTƠ)",
+        "content": "<div class=\"space-y-4\">\r\n <div class=\"grid grid-cols-1 md:grid-cols-2 gap-4\">\r\n <div class=\"p-4 rounded-xl bg-slate-900 border border-sky-500/40 space-y-2\">\r\n <h4 class=\"font-bold text-sky-400 text-sm flex items-center gap-2\">\r\n <span>🧭</span> 1. Vận tốc trung bình ($\\vec{v}_{tb}$)\r\n </h4>\r\n <p class=\"text-sm sm:text-base text-slate-200 leading-relaxed\">\r\n Được xác định bằng thương số giữa vectơ độ dịch chuyển và khoảng thời gian thực hiện độ dịch chuyển đó:\r\n </p>\r\n <div class=\"p-2.5 rounded bg-slate-950 text-center font-mono text-sm text-sky-300 font-bold\">\r\n $$\\vec{v}_{tb} = \\frac{\\vec{d}}{\\Delta t} \\implies v_{tb} = \\frac{\\Delta x}{\\Delta t}$$</div> <p class=\"text-xs text-slate-400\">Vận tốc là đại lượng <strong>vectơ</strong>, có hướng trùng với hướng của độ dịch chuyển$\\vec{d}$. Có thể âm, dương hoặc bằng 0.</p> </div> <div class=\"p-4 rounded-xl bg-slate-900 border border-emerald-500/40 space-y-2\"> <h4 class=\"font-bold text-emerald-400 text-sm flex items-center gap-2\"> <span>🎯</span> 2. Vectơ Vận tốc tức thời ($\\vec{v}$)\r\n </h4>\r\n <ul class=\"text-sm sm:text-base text-slate-200 space-y-1.5 list-disc list-inside leading-relaxed\">\r\n <li><strong>Gốc:</strong> Đặt tại vật đang chuyển động.</li>\r\n <li><strong>Phương &amp; Chiều:</strong> Trùng với tiếp tuyến của quỹ đạo và hướng theo chiều chuyển động.</li>\r\n <li><strong>Độ dài:</strong> Tỉ lệ với độ lớn của tốc độ tức thời theo một tỉ xích thích hợp.</li>\r\n </ul>\r\n </div>\r\n </div>\r\n </div>"
+      },
+      {
+        "heading": "III. CÔNG THỨC CỘNG VẬN TỐC",
+        "content": "<div class=\"p-4 rounded-xl bg-slate-950/80 border border-emerald-500/40 space-y-3\">\r\n <p class=\"text-xs sm:text-sm text-slate-200 leading-relaxed\">\r\n Khi một vật (1) chuyển động trong hệ quy chiếu chuyển động (2), và hệ (2) chuyển động đối với hệ quy chiếu đứng yên (3):\r\n </p>\r\n <div class=\"p-3 rounded bg-slate-900 text-center font-mono text-sm text-emerald-400 font-bold\">\r\n $$\\vec{v}_{13} = \\vec{v}_{12} + \\vec{v}_{23}$$</div> <div class=\"grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-sm text-slate-200\"> <div class=\"p-2 rounded bg-slate-900 border border-slate-800\"> <strong>Xuôi dòng (Cùng chiều):</strong><br>$$v_{13} = v_{12} + v_{23}$$</div> <div class=\"p-2 rounded bg-slate-900 border border-slate-800\"> <strong>Ngược dòng (Ngược chiều):</strong><br>$$v_{13} = |v_{12} - v_{23}|$$</div> <div class=\"p-2 rounded bg-slate-900 border border-slate-800\"> <strong>Vuông góc dòng chảy:</strong><br>$$v_{13} = \\sqrt{v_{12}^2 + v_{23}^2}$$\r\n </div>\r\n </div>\r\n </div>"
+      }
+    ],
+    "method_types": [
+      {
+        "id": 1,
+        "type_number": 1,
+        "type_title": "Dạng 1: Tính tốc độ trung bình và vận tốc trung bình (SGK tr.27)",
+        "method_html": "<ul class='list-disc pl-5 space-y-1'><li>Đọc kỹ đề bài, tóm tắt các đại lượng đã cho và quy đổi đồng nhất về hệ đơn vị chuẩn SI ($\\text{m, kg, s, N, J, W}$).</li><li>Xác định đúng mô hình/định luật Vật lí 10 (KNTT) liên quan, chọn hệ quy chiếu hoặc mốc tính phù hợp, thay số cẩn thận và kiểm tra tính hợp lí của kết quả.</li></ul>",
+        "example": {
+          "title": "Ví dụ 1",
+          "badge": "Cơ bản",
+          "question": "<div class=\"space-y-3\">\r\n <p>Một vận động viên bơi trên một đường bơi thẳng dài $100\\text{ m}$. Lượt đi bơi hết $60\\text{ s}$, sau đó quay đầu bơi về điểm xuất phát hết $80\\text{ s}$.</p>\r\n <p><strong>a)</strong> Tính tốc độ trung bình và độ lớn vận tốc trung bình trong lượt bơi đi đầu tiên.</p>\r\n <p><strong>b)</strong> Tính tốc độ trung bình và độ lớn vận tốc trung bình trong cả quá trình bơi đi và về.</p>\r\n </div>",
+          "solution": "<div class=\"space-y-3 text-slate-200\">\r\n <p><strong>a) Trong lượt bơi đi:</strong></p>\r\n <p>• Quãng đường $s_1 = 100\\text{ m}$, thời gian $t_1 = 60\\text{ s}$. Tốc độ trung bình:\r\n $$v_{tb1} = \\frac{s_1}{t_1} = \\frac{100}{60} \\approx 1{,}67\\text{ m/s}$$</p> <p>• Vì chuyển động thẳng không đổi chiều nên độ dịch chuyển$d_1 = 100\\text{ m}$. Vận tốc trung bình:$$v_{tb1} = \\frac{d_1}{t_1} = \\frac{100}{60} \\approx 1{,}67\\text{ m/s}$$</p> <p><strong>b) Trong cả quá trình bơi đi và về:</strong></p> <p>• Tổng quãng đường đi được:$s = 100 + 100 = 200\\text{ m}$. <br>• Tổng thời gian chuyển động:$t = 60 + 80 = 140\\text{ s}$. <br>• Tốc độ trung bình trong cả quá trình:$$v_{tb} = \\frac{s}{t} = \\frac{200}{140} \\approx 1{,}43\\text{ m/s}$$</p> <p>• Độ dịch chuyển trong cả quá trình: Vì điểm cuối trùng với điểm đầu nên$d = 0\\text{ m}$. Do đó độ lớn vận tốc trung bình là:$$v_{tb} = \\frac{d}{t} = \\frac{0}{140} = 0\\text{ m/s}$$</p> <p class=\"text-xs text-amber-300\"><em>Kết luận:</em> Tốc độ trung bình bằng$1{,}43\\text{ m/s}$, trong khi vận tốc trung bình bằng$0\\text{ m/s}$.</p>\r\n </div>"
+        }
+      },
+      {
+        "id": 2,
+        "type_number": 2,
+        "type_title": "Dạng 2: Bài toán thuyền chuyển động trên dòng sông (SGK tr.29)",
+        "method_html": "<ul class='list-disc pl-5 space-y-1'><li>Đọc kỹ đề bài, tóm tắt các đại lượng đã cho và quy đổi đồng nhất về hệ đơn vị chuẩn SI ($\\text{m, kg, s, N, J, W}$).</li><li>Xác định đúng mô hình/định luật Vật lí 10 (KNTT) liên quan, chọn hệ quy chiếu hoặc mốc tính phù hợp, thay số cẩn thận và kiểm tra tính hợp lí của kết quả.</li></ul>",
+        "example": {
+          "title": "Ví dụ 2",
+          "badge": "Vận dụng",
+          "question": "<div class=\"space-y-3\">\r\n <p>Một chiếc ca nô chạy trên dòng sông. Vận tốc của ca nô đối với dòng nước là $v_{12} = 30\\text{ km/h}$, vận tốc của dòng nước đối với bờ là $v_{23} = 6\\text{ km/h}$.</p>\r\n <p><strong>a)</strong> Tính vận tốc của ca nô đối với bờ khi ca nô chạy xuôi dòng và khi ca nô chạy ngược dòng.</p>\r\n <p><strong>b)</strong> Tính thời gian để ca nô đi hết một quãng đường sông dài $72\\text{ km}$ rồi quay về lại vị trí xuất phát.</p>\r\n </div>",
+          "solution": "<div class=\"space-y-3 text-slate-200\">\r\n <p><strong>a) Vận tốc của ca nô đối với bờ:</strong></p>\r\n <p>• Khi ca nô chạy xuôi dòng (cùng hướng với dòng nước):\r\n $$v_{\\text{xuôi}} = v_{12} + v_{23} = 30 + 6 = 36\\text{ km/h}$$</p> <p>• Khi ca nô chạy ngược dòng (ngược hướng với dòng nước):$$v_{\\text{ngược}} = v_{12} - v_{23} = 30 - 6 = 24\\text{ km/h}$$</p> <p><strong>b) Thời gian đi và về:</strong></p> <p>• Thời gian ca nô chạy xuôi dòng:$$t_{\\text{xuôi}} = \\frac{S}{v_{\\text{xuôi}}} = \\frac{72}{36} = 2\\text{ h}$$</p> <p>• Thời gian ca nô chạy ngược dòng:$$t_{\\text{ngược}} = \\frac{S}{v_{\\text{ngược}}} = \\frac{72}{24} = 3\\text{ h}$$</p> <p>• Tổng thời gian cả đi và về là:$$t = t_{\\text{xuôi}} + t_{\\text{ngược}} = 2 + 3 = 5\\text{ h}$$</p>\r\n </div>"
+        }
+      }
+    ],
+    "sample_exercises": [
+      {
+        "id": 1,
+        "title": "Ví dụ 1: Tính tốc độ trung bình và vận tốc trung bình (SGK tr.27)",
+        "badge": "Bài mẫu SGK",
+        "question": "\r\n                <div class=\"space-y-3\">\r\n                    <p>Một vận động viên bơi trên một đường bơi thẳng dài $100\\text{ m}$. Lượt đi bơi hết $60\\text{ s}$, sau đó quay đầu bơi về điểm xuất phát hết $80\\text{ s}$.</p>\r\n                    <p><strong>a)</strong> Tính tốc độ trung bình và độ lớn vận tốc trung bình trong lượt bơi đi đầu tiên.</p>\r\n                    <p><strong>b)</strong> Tính tốc độ trung bình và độ lớn vận tốc trung bình trong cả quá trình bơi đi và về.</p>\r\n                </div>",
+        "image": "assets/img/vatly10_bai5/toc_do_va_van_toc.svg",
+        "image_caption": "Hình minh họa SGK: So sánh tốc độ trung bình và vận tốc trung bình",
+        "solution": "\r\n                <div class=\"space-y-3 text-slate-200\">\r\n                    <p><strong>a) Trong lượt bơi đi:</strong></p>\r\n                    <p>• Quãng đường $s_1 = 100\\text{ m}$, thời gian $t_1 = 60\\text{ s}$. Tốc độ trung bình:\r\n                    $$v_{tb1} = \\frac{s_1}{t_1} = \\frac{100}{60} \\approx 1{,}67\\text{ m/s}$$</p>\r\n                    <p>• Vì chuyển động thẳng không đổi chiều nên độ dịch chuyển $d_1 = 100\\text{ m}$. Vận tốc trung bình:\r\n                    $$v_{tb1} = \\frac{d_1}{t_1} = \\frac{100}{60} \\approx 1{,}67\\text{ m/s}$$</p>\r\n\r\n                    <p><strong>b) Trong cả quá trình bơi đi và về:</strong></p>\r\n                    <p>• Tổng quãng đường đi được: $s = 100 + 100 = 200\\text{ m}$.\r\n                    <br>• Tổng thời gian chuyển động: $t = 60 + 80 = 140\\text{ s}$.\r\n                    <br>• Tốc độ trung bình trong cả quá trình:\r\n                    $$v_{tb} = \\frac{s}{t} = \\frac{200}{140} \\approx 1{,}43\\text{ m/s}$$</p>\r\n                    <p>• Độ dịch chuyển trong cả quá trình: Vì điểm cuối trùng với điểm đầu nên $d = 0\\text{ m}$. Do đó độ lớn vận tốc trung bình là:\r\n                    $$v_{tb} = \\frac{d}{t} = \\frac{0}{140} = 0\\text{ m/s}$$</p>\r\n                    <p class=\"text-xs text-amber-300\"><em>Kết luận:</em> Tốc độ trung bình bằng $1{,}43\\text{ m/s}$, trong khi vận tốc trung bình bằng $0\\text{ m/s}$.</p>\r\n                </div>"
+      },
+      {
+        "id": 2,
+        "title": "Ví dụ 2: Bài toán thuyền chuyển động trên dòng sông (SGK tr.29)",
+        "badge": "Vận dụng SGK",
+        "question": "\r\n                <div class=\"space-y-3\">\r\n                    <p>Một chiếc ca nô chạy trên dòng sông. Vận tốc của ca nô đối với dòng nước là $v_{12} = 30\\text{ km/h}$, vận tốc của dòng nước đối với bờ là $v_{23} = 6\\text{ km/h}$.</p>\r\n                    <p><strong>a)</strong> Tính vận tốc của ca nô đối với bờ khi ca nô chạy xuôi dòng và khi ca nô chạy ngược dòng.</p>\r\n                    <p><strong>b)</strong> Tính thời gian để ca nô đi hết một quãng đường sông dài $72\\text{ km}$ rồi quay về lại vị trí xuất phát.</p>\r\n                </div>",
+        "image": "assets/img/vatly10_bai5/toc_do_va_van_toc.svg",
+        "image_caption": "Quy tắc cộng vận tốc ca nô chạy trên dòng sông",
+        "solution": "\r\n                <div class=\"space-y-3 text-slate-200\">\r\n                    <p><strong>a) Vận tốc của ca nô đối với bờ:</strong></p>\r\n                    <p>• Khi ca nô chạy xuôi dòng (cùng hướng với dòng nước):\r\n                    $$v_{\\text{xuôi}} = v_{12} + v_{23} = 30 + 6 = 36\\text{ km/h}$$</p>\r\n                    <p>• Khi ca nô chạy ngược dòng (ngược hướng với dòng nước):\r\n                    $$v_{\\text{ngược}} = v_{12} - v_{23} = 30 - 6 = 24\\text{ km/h}$$</p>\r\n\r\n                    <p><strong>b) Thời gian đi và về:</strong></p>\r\n                    <p>• Thời gian ca nô chạy xuôi dòng:\r\n                    $$t_{\\text{xuôi}} = \\frac{S}{v_{\\text{xuôi}}} = \\frac{72}{36} = 2\\text{ h}$$</p>\r\n                    <p>• Thời gian ca nô chạy ngược dòng:\r\n                    $$t_{\\text{ngược}} = \\frac{S}{v_{\\text{ngược}}} = \\frac{72}{24} = 3\\text{ h}$$</p>\r\n                    <p>• Tổng thời gian cả đi và về là:\r\n                    $$t = t_{\\text{xuôi}} + t_{\\text{ngược}} = 2 + 3 = 5\\text{ h}$$</p>\r\n                </div>"
+      }
+    ],
+    "practice_exercises": [
+      {
+        "id": 1,
+        "type_number": 1,
+        "title": "Bài 1: Phân biệt tốc độ tức thời và vận tốc tức thời",
+        "level": "Thông hiểu",
+        "description": "",
+        "hint": "Tốc độ tức thời là đại lượng vô hướng; Vận tốc tức thời là đại lượng vectơ đặc trưng cho cả độ nhanh và hướng chuyển động."
+      },
+      {
+        "id": 2,
+        "type_number": 2,
+        "title": "Bài 2: Tính tốc độ trung bình trên hai chặng đường bằng nhau",
+        "level": "Thông hiểu",
+        "description": "",
+        "hint": "Lưu ý không được tính trung bình cộng (60+40)/2! Áp dụng công thức v_tb = S / (t₁ + t₂) với t₁ = (S/2)/v₁ và t₂ = (S/2)/v₂."
+      },
+      {
+        "id": 3,
+        "type_number": 2,
+        "title": "Bài 3: Thuyền qua sông có dòng nước chảy vuông góc",
+        "level": "Thông hiểu",
+        "description": "",
+        "hint": "Thời gian qua sông chỉ phụ thuộc vào vận tốc vuông góc: t = d / v₁₂. Sau đó đoạn trôi dạt x = v₂₃ * t."
+      },
+      {
+        "id": 4,
+        "type_number": 2,
+        "title": "Bài 4: Máy bay bay trong luồng gió ngược và gió xuôi",
+        "level": "Thông hiểu",
+        "description": "",
+        "hint": "Lượt đi xuôi gió: v₁ = v₀ + u = 600 km/h. Lượt về ngược gió: v₂ = v₀ - u = 400 km/h."
+      },
+      {
+        "id": 5,
+        "type_number": 2,
+        "title": "Bài 5: Hướng mũi thuyền để cập bến đúng vị trí đối diện",
+        "level": "Thông hiểu",
+        "description": "",
+        "hint": "Để thuyền đi đúng phương thẳng AB thì vận tốc tổng hợp v₁₃ phải vuông góc bờ sông. Khi đó sin(α) = u / v."
+      }
+    ],
+    "exam": {
+      "duration_minutes": 50,
+      "mcq_questions": [
+        {
+          "id": 1,
+          "question": "Bố trí thí nghiệm đo tốc độ trung bình của viên bi thép như hình. Các dụng cụ được đánh\nsố như trong hình. Dụng cụ nào trong bộ thí nghiệm xác định thời gian chuyển động của vật ?",
+          "options": [
+            "Dụng cụ số (1) và số (3).",
+            "Dụng cụ số (1) và số (4).",
+            "Chỉ dụng cụ số (1).",
+            "Dụng cụ số (1) và số (2)."
+          ],
+          "level": "Nhận biết",
+          "image": "assets/vatly10/online/v10_1a46d78_b216a65c65.jpg"
+        },
+        {
+          "id": 2,
+          "question": "Một ô tô chạy thử nghiệm trên một đoạn đường thẳng. Cứ 5s thì có một giọt dầu từ động cơ của ô tô rơi thẳng xuống mặt đường. Hình 1.1. cho thấy mô hình các giọt dầu để lại trên mặt đường. Ô tô chuyển động trên đường này với tốc độ trung bình là:",
+          "options": [
+            "12,5 m/s.",
+            "15 m/s.",
+            "30 m/s.",
+            "25 m/s."
+          ],
+          "level": "Nhận biết",
+          "image": "assets/vatly10/online/v10_6952b24_a3a859d7c5.png"
+        },
+        {
+          "id": 3,
+          "question": "Chọn đáp án đúng. Số chỉ của tốc kế trên đầu xe máy là 50 km / h cho biết",
+          "options": [
+            "tốc độ tức thời của xe máy.",
+            "tốc độ trung bình của xe máy.",
+            "vận tốc tức thời của xe máy.",
+            "vận tốc trung bình của xe máy."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 4,
+          "question": "Trên xe máy hoặc ô tô, đồng hồ tốc độ có tác dụng chỉ",
+          "options": [
+            "tốc độ trung bình của người lái xe.",
+            "tốc độ tức thời của xe đang chạy.",
+            "vận tốc trung bình của xe đang chạy.",
+            "vận tốc thức thời của xe đang chạy."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 5,
+          "question": "Vận động viên chạy cự li 600 m mất 74,75 s. Vận động viên đó có tốc độ trung bình là",
+          "options": [
+            "8,03 m/s.",
+            "9,03 m/s.",
+            "10,03 m/s.",
+            "11,03 m/s."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 6,
+          "question": "Một bạn học sinh đạp xe từ nhà đến trường hết thời gian 30 phút. Biết quãng đường từ nhà đến trường dài 3 km thì tốc độ trung bình của bạn là",
+          "options": [
+            "90 km/h.",
+            "0,1 km/h.",
+            "10 km/h.",
+            "6 km/h."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 7,
+          "question": "Số hiển thị trên tốc kế của các phương tiện giao thông khi đang di chuyển cho biết đại lượng nào sau đây?",
+          "options": [
+            "Vận tốc trung bình.",
+            "Tốc độ trung bình.",
+            "Vận tốc tức thời.",
+            "Tốc độ tức thời."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 8,
+          "question": "Chuyển động của một xe máy được mô tả bởi đồ thị:\nXác định tốc độ và vận tốc của xe trong 20 s đầu tiên.",
+          "options": [
+            "1 m/s và 1 m/s.",
+            "1 m/s và 2 m/s.",
+            "2 m/s và 1 m/s.",
+            "-1 m/s và 2 m/s."
+          ],
+          "level": "Hiểu",
+          "image": "assets/vatly10/online/v10_c6a31a6_1efc073b53.png"
+        },
+        {
+          "id": 9,
+          "question": "Tốc độ trung bình bằng độ lớn vận tốc trung bình khi nào?",
+          "options": [
+            "luôn luôn bằng nhau.",
+            "khi vật chuyển động thẳng và không đổi chiều.",
+            "khi vật chuyển động thẳng.",
+            "khi vật không đổi chiều chuyển động."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 10,
+          "question": "Tính chất nào sau đây là của vận tốc, không phải của tốc độ của một chuyển động?",
+          "options": [
+            "Đặc trưng cho sự nhanh chậm của chuyển động.",
+            "Có đơn vị là km/h.",
+            "Không thể có độ lớn bằng 0.",
+            "Có phương xác định."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 11,
+          "question": "Người ta thường dùng quãng đường đi được trong cùng một đơn vị thời gian để xác định độ nhanh, chậm của chuyển động. Đại lượng này gọi là",
+          "options": [
+            "tốc độ trung bình.",
+            "tốc độ tức thời.",
+            "vận tốc trung bình.",
+            "vận tốc tức thời."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 12,
+          "question": "Hãy chỉ ra câu không đúng:",
+          "options": [
+            "Quỹ đạo của chuyển động thẳng đều là đường thẳng.",
+            "Tốc độ trung bình của chuyển động thẳng đều trên mọi đoạn đường là như nhau.",
+            "Trong chuyển động thẳng đều, quãng đường đi được của vật tỉ lệ thuận với khoảng thời gian chuyển động.",
+            "Chuyển động đi lại của một pit-tông trong xi lanh là chuyển động thẳng đều."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 13,
+          "question": "Gọi $s$ là quãng đường đi được của vật trong khoảng thời gian $t$. Tốc độ trung bình được xác định bởi công thức nào sau đây?",
+          "options": [
+            "v = t/s .",
+            "v= s/t .",
+            "v = s.t .",
+            "v = s + t ."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 14,
+          "question": "Một chiếc thuyền đi từ A đến B cách nhau 6 km rồi quay về A. Vận tốc thuyền trong nước yên lặng là 5 km/h, vận tốc dòng nước là 1 km/h. Thời gian chuyển động là",
+          "options": [
+            "2h30’.",
+            "2h.",
+            "1h30’.",
+            "5 h."
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 15,
+          "question": "Một ca nô xuôi dòng từ A đến B rồi ngược dòng quay về A. Cho biết vận tốc của ca nô so với nước là 15 km/h, vận tốc của nước so với bờ là 3 km/h. Biết AB = 18 km. Thời gian chuyển động của ca nô là",
+          "options": [
+            "2 giờ.",
+            "2,5 giờ.",
+            "3 giờ.",
+            "4 giờ."
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 16,
+          "question": "Hai bên sông AB cách nhau 70 km, một ca nô khi xuôi dòng AB sớm hơn 48 phút so với ca nô khi ngược dòng AB. Vận tốc của ca nô trong nước yên lặng là 30 km/h. Vận tốc của dòng nước",
+          "options": [
+            "5 km/h.",
+            "10 km/h.",
+            "12 km/h.",
+            "100 km/h."
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 17,
+          "question": "Một vận động viên đã chạy 10000 m trong thời gian là 36 phút 23 giây 44. Tốc độ trung bình của vận động viên đó là",
+          "options": [
+            "4,58 m/s.",
+            "5 m/s.",
+            "4 m/s.",
+            "6 m/s."
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 18,
+          "question": "Một người đi xe máy từ nhà đến siêu thị mua đồ với quãng đường 3 km mất 15 phút, sau đó đi đến trường học lấy tài liệu với quãng đường 2 km mất 12 phút. Biết trường học nằm giữa nhà và siêu thị và cùng nằm trên một đường thẳng. Vận tốc trung bình của người đi xe máy là",
+          "options": [
+            "58,82 m/s",
+            "$0{,}62\\text{ m/s}$.",
+            "0,29 km/h",
+            "3,09 m/s"
+          ],
+          "level": "Vận dụng"
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "question": "Trong bài thí nghiệm Thực hành đo tốc độ của vật chuyển động bằng đồng hồ đo thời gian hiện số và hai cổng quang điện (Cổng A và Cổng B):",
+          "items": [
+            {
+              "id": "a",
+              "text": "Để đo tốc độ trung bình trên đoạn đường $AB$, ta chọn chế độ MODE $A \\leftrightarrow B$ trên đồng hồ hiện số."
+            },
+            {
+              "id": "b",
+              "text": "Để đo tốc độ tức thời khi tấm chắn sáng đi qua cổng A, ta chọn chế độ MODE $A$ và chia bề rộng tấm chắn cho thời gian chắn sáng."
+            },
+            {
+              "id": "c",
+              "text": "Khi tăng độ dốc của máng nghiêng, thời gian đi từ A đến B tăng lên."
+            },
+            {
+              "id": "d",
+              "text": "Cần lặp lại phép đo nhiều lần (3–5 lần) để giảm sai số ngẫu nhiên."
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "question": "Một vận động viên chạy từ một siêu thị (A) đến cổng Sân Vận Động (D) theo hai quỹ đạo khác nhau.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Người này đi từ siêu thị đến Điện Biên Phủ rồi đi hết đường Lê Lợi thì đi được quãng đường s = AC"
+            },
+            {
+              "id": "b",
+              "text": "Độ dịch chuyển của người đi bộ khi đi từ siêu thị theo đường Điện Biên Phủ - Lê Lợi - Văn Cao đến sân vận động bằng với độ dịch chuyển của người đi bộ khi đi đến sân vận động theo đường Lê Duẩn."
+            },
+            {
+              "id": "c",
+              "text": "Độ dịch chuyển của vận động viên đi từ siêu thị đến Lê Duẩn rồi đi hết đường Văn Cao là $AC$ ."
+            },
+            {
+              "id": "d",
+              "text": "Độ dịch chuyển của vận động viên đi từ siêu thị đến sân vận động rồi về lại siêu thị bằng 0."
+            }
+          ],
+          "image": "assets/vatly10/online/v10_90850ce_b94ccc6e61.png"
+        },
+        {
+          "id": 3,
+          "level": "Hiểu",
+          "question": "Một chiếc ca nô chạy trên sông thẳng có vận tốc so với nước không đổi là $v_{12} = 18\\text{ km/h}$, nước sông chảy với vận tốc $v_{23} = 2\\text{ km/h}$ so với bờ:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Khi ca nô chạy xuôi dòng, tốc độ của ca nô đối với bờ là $20\\text{ km/h}$."
+            },
+            {
+              "id": "b",
+              "text": "Khi ca nô chạy ngược dòng, tốc độ của ca nô đối với bờ là $16\\text{ km/h}$."
+            },
+            {
+              "id": "c",
+              "text": "Để đi xuôi dòng quãng đường $40\\text{ km}$, ca nô mất $2\\text{ giờ}$."
+            },
+            {
+              "id": "d",
+              "text": "Thời gian chạy xuôi dòng $40\\text{ km}$ và chạy ngược dòng $40\\text{ km}$ là bằng nhau."
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "level": "Thông hiểu",
+          "question": "Một ca nô chạy xuôi dòng từ bến A đến bến B cách nhau $36\\text{ km}$ hết $1{,}5\\text{ giờ}$, biết tốc độ nước chảy so với bờ là $4\\text{ km/h}$:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Tốc độ của ca nô so với bờ khi đi xuôi dòng là $24\\text{ km/h}$."
+            },
+            {
+              "id": "b",
+              "text": "Tốc độ của ca nô đối với nước là $20\\text{ km/h}$."
+            },
+            {
+              "id": "c",
+              "text": "Khi quay ngược dòng từ B về A, tốc độ của ca nô so với bờ bằng $28\\text{ km/h}$."
+            },
+            {
+              "id": "d",
+              "text": "Trong hệ SI, đơn vị của tốc độ và vận tốc đều là $\\text{m/s}$."
+            }
+          ]
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "question": "Một đoàn tàu hoả chuyển động thẳng đều với vận tốc 15 m/s. Đổi giá trị vận tốc này sang đơn vị km/h.",
+          "level": "Nhận biết"
+        },
+        {
+          "id": 2,
+          "question": "Một xe đi hết quãng đường 60 km trong 3 giờ. Tốc độ trung bình là bao nhiêu km/h?",
+          "level": "Hiểu"
+        },
+        {
+          "id": 3,
+          "question": "Một chiếc thuyền chạy xuôi dòng nước đi được 20 km trong 1 giờ; nước chảy với vận tốc 2 km/h. Tính vận tốc của thuyền đối với nước theo đơn vị km/h.",
+          "level": "Hiểu"
+        },
+        {
+          "id": 4,
+          "question": "Một học sinh đi xe điện từ nhà đến trường hết 15 phút. Biết đường từ nhà đến trường dài 5 km thì tốc độ trung bình của xe là bao nhiêu km/h ?",
+          "level": "Vận dụng"
+        },
+        {
+          "id": 5,
+          "question": "Một người bắt đầu cho xe máy chạy trên một đoạn đường thẳng. Trong 10 s đầu xe chạy được quãng đường 50 m, trong 10 s tiếp theo xe chạy được 150 m. Tốc độ trung bình của xe máy trong 20 s đầu tiên là bao nhiêu?",
+          "level": "Vận dụng"
+        },
+        {
+          "id": 6,
+          "question": "Một xe ô tô chạy từ A đến B với tốc độ trung bình 45 km/h trong thời gian 2 giờ. Quãng đường AB dài bao nhiêu kilômét?",
+          "unit": "km",
+          "level": "Hiểu"
+        }
+      ]
+    },
+    "homework": {
+      "essay": [
+        {
+          "title": "Câu 1: Phân tích vai trò của Vật lí đối với các ngành kỹ thuật",
+          "description": "Giải thích vì sao kiến thức Cơ học và Vật lí vật liệu lại là nền tảng sống còn trong ngành xây dựng cầu đường và công trình cao tầng.",
+          "hint": ""
+        },
+        {
+          "title": "Câu 2: Thiết kế tiến trình thực nghiệm đo thể tích",
+          "description": "Nêu phương án thực nghiệm đo thể tích của một hòn đá cuội có hình dạng bất đối xứng bằng bình chia độ và nước.",
+          "hint": ""
+        },
+        {
+          "title": "Câu 3: Đánh giá mô hình hạt trong thuyết động học phân tử",
+          "description": "Tại sao các phân tử khí lại được coi là các chất điểm chuyển động hỗn loạn không ngừng?",
+          "hint": ""
+        },
+        {
+          "title": "Câu 4: So sánh phương pháp thực nghiệm và phương pháp mô hình",
+          "description": "Chỉ ra mối quan hệ hỗ trợ lẫn nhau giữa phương pháp thực nghiệm và phương pháp mô hình trong một nghiên cứu vật lí cụ thể.",
+          "hint": ""
+        },
+        {
+          "title": "Câu 5: Tác động hai mặt của ứng dụng năng lượng hạt nhân",
+          "description": "Trình bày lợi ích của nhà máy điện hạt nhân và nguy cơ thảm họa hạt nhân nếu không đảm bảo an toàn vật lí.",
+          "hint": ""
+        }
+      ],
+      "exam": {
+        "duration_minutes": 50,
+        "mcq_questions": [
+          {
+            "id": 1,
+            "level": "Nhận biết",
+            "question": "Biểu thức xác định tốc độ trung bình của một vật đi được quãng đường $s$ trong thời gian $t$ là:",
+            "options": [
+              "$v_{tb} = s \\cdot t$.",
+              "$v_{tb} = \\frac{t}{s}$.",
+              "$v_{tb} = \\frac{d}{t^2}$.",
+              "$v_{tb} = \\frac{s}{t}$."
+            ]
+          },
+          {
+            "id": 2,
+            "question": "Để xác định tốc độ trung bình của một người đi xe đạp chuyển động trên đoạn đường từ A đến B, ta cần dùng dụng cụ đo là",
+            "options": [
+              "chỉ cần đồng hồ.",
+              "chỉ cần thước.",
+              "đồng hồ và thước mét.",
+              "tốc kế."
+            ],
+            "level": "Nhận biết"
+          },
+          {
+            "id": 3,
+            "question": "Vận động viên chạy trong cự li 600 m mất 74,75 s. Vận động viên đó có tốc độ trung bình là",
+            "options": [
+              "8,03 m/s.",
+              "9,03 m/s.",
+              "10,03 m/s.",
+              "11,03 m/s."
+            ],
+            "level": "Nhận biết"
+          },
+          {
+            "id": 4,
+            "question": "Một người đi xe máy với tốc độ trung bình là 30 km/h và đi được 3 km. Người đó đi trong\nthời gian",
+            "options": [
+              "5 phút",
+              "6 phút",
+              "7 phút",
+              "8 phút"
+            ],
+            "level": "Nhận biết"
+          },
+          {
+            "id": 5,
+            "question": "Trường hợp nào sau đây vận tốc và tốc độ có độ lớn như nhau?",
+            "options": [
+              "Vật chuyển động thẳng theo một chiều không đổi.",
+              "Vật chuyển động thẳng.",
+              "Vật chuyển động theo một chiều.",
+              "Luôn luôn bằng nhau về độ lớn."
+            ],
+            "level": "Nhận biết"
+          },
+          {
+            "id": 6,
+            "question": "Một xe chuyển động thẳng trong 6h đi được 180 km, tốc độ trung bình của xe là",
+            "options": [
+              "900 m/s.",
+              "30 km/h.",
+              "900 km/h.",
+              "30 m/s."
+            ],
+            "level": "Nhận biết"
+          },
+          {
+            "id": 7,
+            "question": "Câu nào sau đây là đúng?",
+            "options": [
+              "Độ lớn của vận tốc trung bình bằng tốc độ trung bình.",
+              "Độ lớn của vận tốc tức thời bằng tốc độ tức thời.",
+              "Vận tốc tức thời cho biết chiều chuyển động, do đó bao giờ cũng có giá trị dương.",
+              "Khi chất điểm chuyển động thẳng chỉ theo một chiều thì bao giờ vận tốc trung bình bằng tốc độ trung bình."
+            ],
+            "level": "Nhận biết"
+          },
+          {
+            "id": 8,
+            "question": "Một chiếc thuyền chuyển động xuôi dòng nước với vận tốc so với dòng nước là $10\\text{ km/h}$, dòng nước chảy với vận tốc $2\\text{ km/h}$ so với bờ. Vận tốc của thuyền so với bờ là:",
+            "options": [
+              "$12\\text{ km/h}$.",
+              "$8\\text{ km/h}$.",
+              "$10\\text{ km/h}$.",
+              "$20\\text{ km/h}$."
+            ],
+            "level": "Hiểu"
+          },
+          {
+            "id": 9,
+            "question": "Một chiếc thuyền chuyển động ngược dòng nước với vận tốc so với dòng nước là $10\\text{ km/h}$, dòng nước chảy với vận tốc $2\\text{ km/h}$ so với bờ. Vận tốc của thuyền so với bờ là:",
+            "options": [
+              "$8\\text{ km/h}$.",
+              "$12\\text{ km/h}$.",
+              "$6\\text{ km/h}$.",
+              "$10\\text{ km/h}$."
+            ],
+            "level": "Hiểu"
+          },
+          {
+            "id": 10,
+            "question": "Một máy bay bay theo hướng Bắc với tốc độ $600\\text{ km/h}$, gió thổi theo hướng Đông với tốc độ $80\\text{ km/h}$. Tốc độ tổng hợp của máy bay so với mặt đất xấp xỉ bằng:",
+            "options": [
+              "$605{,}3\\text{ km/h}$.",
+              "$680\\text{ km/h}$.",
+              "$520\\text{ km/h}$.",
+              "$700\\text{ km/h}$."
+            ],
+            "level": "Hiểu"
+          },
+          {
+            "id": 11,
+            "question": "Đại lượng nào sau đây đặc trưng cho sự nhanh, chậm của chuyển động tại một thời điểm xác định?",
+            "options": [
+              "Tốc độ tức thời.",
+              "Tốc độ trung bình.",
+              "Gia tốc tức thời.",
+              "Độ dịch chuyển."
+            ],
+            "level": "Hiểu"
+          },
+          {
+            "id": 12,
+            "question": "Một người chạy bộ quanh một sân vận động hình tròn bán kính $50\\text{ m}$ mất $62{,}8\\text{ s}$. Tốc độ trung bình của người đó là (lấy $\\pi \\approx 3{,}14$):",
+            "options": [
+              "$5\\text{ m/s}$.",
+              "$0\\text{ m/s}$.",
+              "$2{,}5\\text{ m/s}$.",
+              "$10\\text{ m/s}$."
+            ],
+            "level": "Hiểu"
+          },
+          {
+            "id": 13,
+            "question": "Một canô đi từ bến A đến bến B cách nhau $30\\text{ km}$ mất $1$ giờ, rồi đi từ B về A mất $1{,}5$ giờ. Vận tốc dòng nước so với bờ là:",
+            "options": [
+              "$5\\text{ km/h}$.",
+              "$10\\text{ km/h}$.",
+              "$25\\text{ km/h}$.",
+              "$2\\text{ km/h}$."
+            ],
+            "level": "Hiểu"
+          },
+          {
+            "id": 14,
+            "question": "Chọn câu SAI.\nMột người đi bộ trên một con đường thẳng. Cứ đi được 10 m thì người đó lại nhìn đồng hồ và đo khoảng thời gian đã đi. Kết quả đo được ghi trong bảng sau:\n<div class=\"overflow-x-auto my-2\"><table class=\"w-full text-xs sm:text-sm border-collapse border border-slate-500/40\"><tr><th class=\"px-2.5 py-1.5 border border-slate-500/40 font-bold bg-sky-500/10 text-center\">Lần đo</th><th class=\"px-2.5 py-1.5 border border-slate-500/40 font-bold bg-sky-500/10 text-center\">1</th><th class=\"px-2.5 py-1.5 border border-slate-500/40 font-bold bg-sky-500/10 text-center\">2</th><th class=\"px-2.5 py-1.5 border border-slate-500/40 font-bold bg-sky-500/10 text-center\">3</th><th class=\"px-2.5 py-1.5 border border-slate-500/40 font-bold bg-sky-500/10 text-center\">4</th><th class=\"px-2.5 py-1.5 border border-slate-500/40 font-bold bg-sky-500/10 text-center\">5</th><th class=\"px-2.5 py-1.5 border border-slate-500/40 font-bold bg-sky-500/10 text-center\">6</th><th class=\"px-2.5 py-1.5 border border-slate-500/40 font-bold bg-sky-500/10 text-center\">7</th><th class=\"px-2.5 py-1.5 border border-slate-500/40 font-bold bg-sky-500/10 text-center\">8</th><th class=\"px-2.5 py-1.5 border border-slate-500/40 font-bold bg-sky-500/10 text-center\">9</th></tr><tr><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">Δd (m)</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">10</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">10</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">10</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">10</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">10</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">10</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">10</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">10</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">10</td></tr><tr><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">Δt (s)</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">8</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">8</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">10</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">10</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">12</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">12</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">12</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">14</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">14</td></tr></table></div>",
+            "options": [
+              "Vận tốc trung bình trên đoạn đường 10 m lần thứ 1 là 1,25 m/s.",
+              "Vận tốc trung bình trên đoạn đường 10 m lần thứ 3 là 1,00 m/s.",
+              "Vận tốc trung bình trên đoạn đường 10 m lần thứ 5 là 0,83 m/s.",
+              "Vận tốc trung bình trên cả quãng đường là 0,91 m/s."
+            ],
+            "level": "Vận dụng"
+          },
+          {
+            "id": 15,
+            "question": "Một người bơi dọc theo chiều dài $100 m$ của bể bơi hết 60s rồi quay về lại chỗ xuất phát trong 70s. Trong suốt quãng đường đi và về tốc độ trung bình, vận tốc trung bình của người đó lần lượt là",
+            "options": [
+              "$7,692 m/s;2,2 m/s$ .",
+              "$1,538 m/s;0 m/s$ .",
+              "$1,538 m/s;1,876 m/s$ .",
+              "$3,077 m/s;2 m/s$ ."
+            ],
+            "level": "Vận dụng"
+          },
+          {
+            "id": 16,
+            "question": "Một máy bay trong 2,5 giờ bay được 1,6.103 km. Tìm tốc độ trung bình của máy bay.",
+            "options": [
+              "640 m/h.",
+              "640 m/s.",
+              "640 km/h.",
+              "640 km/s."
+            ],
+            "level": "Vận dụng"
+          },
+          {
+            "id": 17,
+            "question": "Một chiếc thuyền đi xuôi dòng 1,6 km rồi quay đầu đi ngược dòng 1,2 km. Toàn bộ chuyến đi mất 45 phút. Tìm vận tốc trung bình của thuyền.",
+            "options": [
+              "2,1 km/h.",
+              "1,6 km/h.",
+              "3,7 km/h.",
+              "0,5 km/h."
+            ],
+            "level": "Vận dụng"
+          },
+          {
+            "id": 18,
+            "question": "Một vật được thả rơi không vận tốc đầu từ độ cao 5m. Lấy g = 10m/s$^{2}$. Tốc độ của nó khi chạm đất bằng",
+            "options": [
+              "50 m/s.",
+              "10 m/s.",
+              "40 m/s.",
+              "30 m/s."
+            ],
+            "level": "Vận dụng"
+          }
+        ],
+        "true_false_questions": [
+          {
+            "id": 1,
+            "question": "Một chiếc xe lửa đang chuyển động, quan sát chiếc va li đặt trên giá để hàng hóa, nếu nói rằng:",
+            "items": [
+              {
+                "id": "a",
+                "text": "Va li đứng yên so với thành toa."
+              },
+              {
+                "id": "b",
+                "text": "Va li chuyển động so với đầu máy."
+              },
+              {
+                "id": "c",
+                "text": "Va li chuyển động so với đường ray."
+              },
+              {
+                "id": "d",
+                "text": "Va li đang được xem đứng yên so với đường ray thì nhận xét nào ở trên là đúng?"
+              }
+            ],
+            "level": "Nhận biết"
+          },
+          {
+            "id": 2,
+            "level": "Thông hiểu",
+            "question": "Một ca nô chạy xuôi dòng từ bến A đến bến B cách nhau $36\\text{ km}$ hết $1{,}5\\text{ giờ}$, biết tốc độ nước chảy so với bờ là $4\\text{ km/h}$:",
+            "items": [
+              {
+                "id": "a",
+                "text": "Tốc độ của ca nô so với bờ khi đi xuôi dòng là $24\\text{ km/h}$."
+              },
+              {
+                "id": "b",
+                "text": "Tốc độ của ca nô đối với nước là $20\\text{ km/h}$."
+              },
+              {
+                "id": "c",
+                "text": "Khi quay ngược dòng từ B về A, tốc độ của ca nô so với bờ bằng $28\\text{ km/h}$."
+              },
+              {
+                "id": "d",
+                "text": "Trong hệ SI, đơn vị của tốc độ và vận tốc đều là $\\text{m/s}$."
+              }
+            ]
+          },
+          {
+            "id": 3,
+            "question": "Trong hình 4.6 người đi xe máy (1), người đi bộ (2), người đi ô tô (3) đều khởi hành từ siêu thị A để đi đến bưu điện B.",
+            "items": [
+              {
+                "id": "a",
+                "text": "Quãng đường đi từ siêu thị đến bưu điện của xe máy lớn hơn của ô tô."
+              },
+              {
+                "id": "b",
+                "text": "Độ dịch chuyển của người đi bộ nhỏ hơn độ dịch chuyển của người đi xe máy."
+              },
+              {
+                "id": "c",
+                "text": "Quãng đường đi từ siêu thị đến bưu điện của ba người là như nhau."
+              },
+              {
+                "id": "d",
+                "text": "Độ dịch chuyển của ba người là bằng nhau khi đi từ siêu thị đến bưu điện."
+              }
+            ],
+            "level": "Hiểu",
+            "image": "assets/vatly10/online/v10_90850ce_39067f33fd.png"
+          },
+          {
+            "id": 104,
+            "level": "Thông hiểu",
+            "question": "Một vận động viên chạy đúng một vòng đường đua khép kín dài 400 m trong 80 s rồi về lại vạch xuất phát.",
+            "items": [
+              {
+                "id": "a",
+                "text": "Độ dịch chuyển của vận động viên sau một vòng chạy bằng 0."
+              },
+              {
+                "id": "b",
+                "text": "Vận tốc trung bình của vận động viên trong cả vòng chạy có độ lớn 5 m/s."
+              },
+              {
+                "id": "c",
+                "text": "Tốc độ trung bình và độ lớn vận tốc trung bình luôn bằng nhau trong mọi chuyển động."
+              },
+              {
+                "id": "d",
+                "text": "Tốc độ trung bình của vận động viên là 5 m/s."
+              }
+            ]
+          }
+        ],
+        "short_answer_questions": [
+          {
+            "id": 1,
+            "question": "Một xe đi hết quãng đường 60 km trong 3 giờ. Tốc độ trung bình là bao nhiêu km/h?",
+            "level": "Hiểu"
+          },
+          {
+            "id": 2,
+            "question": "Một ôtô A chạy đều trên một đường thẳng với vận tốc 45 km/h. Một ô tô B đuổi theo ô tô A với vận tốc 60 km/h. Lấy chiều dương là chiều chuyển động của hai ô tô, vận tốc của ô tô A đối với ô tô B là bao nhiêu ?",
+            "level": "Nhận biết"
+          },
+          {
+            "id": 3,
+            "question": "Hai xe ô tô chạy cùng chiều trên một đoạn đường thẳng với vận tốc 100 km/h và 80 km/h. Tính vận tốc của xe thứ nhất so với xe thứ 2. Chọn chiều dương là chiều chuyển động của hai xe.",
+            "level": "Hiểu"
+          },
+          {
+            "id": 4,
+            "question": "Hai xe ô tô chạy ngược chiều trên một đoạn đường thẳng với vận tốc của xe thứ nhất là 100 km/h và xe thứ hai là 80 km/h. Tính vận tốc của xe thứ nhất so với xe thứ 2. Chọn chiều dương là chiều chuyển động của xe thứ nhất.",
+            "level": "Hiểu"
+          },
+          {
+            "id": 5,
+            "question": "Một người đạp xe quãng đường 2 km từ nhà đến siêu thị trong 10 phút, rồi từ siêu thị đến hiệu sách cách đó 3 km trong 18 phút. Tốc độ trung bình của người đó trên cả quãng đường ?",
+            "level": "Vận dụng"
+          },
+          {
+            "id": 6,
+            "question": "Một tàu ngầm sử dụng hệ thống phát sóng âm để đo độ sâu của biển. Hệ thống phát ra các sóng âm và đo thời gian quay trở lại của sóng âm sau khi chúng bị phản xạ tại đáy biển. Tại một vị trí trên mặt biển, thời gian mà hệ thống ghi nhận được là 0,15 s kể từ khi sóng âm được truyền đi. Biết tốc độ truyền sóng âm trong nước khoảng 1500 m/s. Độ sâu mực nước biển là bao nhiêu ? (Làm tròn kết quả đến chữ số hàng đơn vị).",
+            "level": "Vận dụng"
+          }
+        ]
+      }
+    }
+  },
+  "media": {
+    "video_url": "assets/videos/vatly10/bai_05.mp4",
+    "video_title": "Video Bài giảng Lý thuyết — Bài 5: Tốc độ và vận tốc",
+    "duration_min": 2,
+    "is_ai_video": true,
+    "video_visible": true
+  },
+  "pass_score": 7.5
+}

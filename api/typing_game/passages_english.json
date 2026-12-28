@@ -1,0 +1,24 @@
+{
+  "status": "success",
+  "category": "english",
+  "passages": [
+    {
+      "id": "en_2",
+      "title": "Education is Power",
+      "category": "english",
+      "text": "Education is the most powerful weapon which you can use to change the world. It inspires curiosity, builds character, and empowers students to shape a brighter future for all."
+    },
+    {
+      "id": "en_3",
+      "title": "The Future of Artificial Intelligence",
+      "category": "english",
+      "text": "Artificial intelligence is not about replacing human creativity, but amplifying it. When machines handle computational speed, human empathy and critical thinking create extraordinary breakthroughs."
+    },
+    {
+      "id": "en_1",
+      "title": "Steve Jobs on Innovation",
+      "category": "english",
+      "text": "Innovation distinguishes between a leader and a follower. Your time is limited, so do not waste it living someone else's life. Stay hungry, stay foolish, and never stop dreaming."
+    }
+  ]
+}

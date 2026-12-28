@@ -1,0 +1,876 @@
+{
+  "id": 1,
+  "slug": "lam-quen-ngon-ngu-python",
+  "number": "01",
+  "title": "Làm quen với ngôn ngữ lập trình Python",
+  "subtitle": "Ngôn ngữ bậc cao, trình thông dịch, hai chế độ làm việc và lệnh print() đầu tiên",
+  "category": "CHƯƠNG 1: NỀN TẢNG PYTHON & VÀO - RA",
+  "sgk_ref": "SGK Tin học 10 KNTT – Bài 16 (tr. 86)",
+  "xp": 50,
+  "summary": "Hiểu vai trò của ngôn ngữ lập trình bậc cao, cách trình thông dịch Python vận hành, phân biệt chế độ tương tác & kịch bản, và viết chương trình đầu tiên với print().",
+  "objectives": {
+    "knowledge": [
+      "Nêu được đặc điểm của ngôn ngữ lập trình bậc cao và vai trò của chương trình dịch.",
+      "Phân biệt được hai chế độ làm việc của Python: gõ lệnh trực tiếp (Interactive) và soạn thảo kịch bản (Script .py).",
+      "Hiểu cú pháp cơ bản của câu lệnh print() và chú thích # trong Python."
+    ],
+    "skills": [
+      "Viết và chạy được chương trình Python đầu tiên in văn bản và biểu thức số học.",
+      "Biết sử dụng chú thích # và kí tự xuống dòng \\n để trình bày kết quả rõ ràng."
+    ],
+    "attitude": [
+      "Hào hứng khám phá thế giới lập trình hiện đại, rèn luyện tính cẩn thận và chính xác."
+    ]
+  },
+  "theory_sections": [
+    {
+      "heading": "1. Ngôn ngữ lập trình bậc cao và Python",
+      "content": "<p class=\"leading-relaxed\">Máy tính chỉ hiểu trực tiếp <strong>ngôn ngữ máy</strong> (các dãy bit 0 và 1). Để con người dễ dàng mô tả thuật toán, <strong>ngôn ngữ lập trình bậc cao</strong> ra đời với câu lệnh gần ngôn ngữ tự nhiên, dễ đọc, dễ viết và ít phụ thuộc vào phần cứng.</p><div class=\"grid grid-cols-1 md:grid-cols-3 gap-3 my-3\"><div class=\"p-3 rounded-xl bg-slate-900 border border-slate-800\"><span class=\"text-sky-400 font-bold block mb-1\">Cú pháp tinh gọn</span><p class=\"text-xs text-slate-300\">Do Guido van Rossum phát hành năm 1991; ngắn gọn, trong sáng, giúp tập trung vào tư duy giải quyết vấn đề.</p></div><div class=\"p-3 rounded-xl bg-slate-900 border border-slate-800\"><span class=\"text-sky-300 font-bold block mb-1\">Đa nền tảng & Miễn phí</span><p class=\"text-xs text-slate-300\">Mã nguồn mở, chạy mượt trên Windows, macOS, Linux và trực tiếp ngay trên trình duyệt web.</p></div><div class=\"p-3 rounded-xl bg-slate-900 border border-slate-800\"><span class=\"text-sky-300 font-bold block mb-1\">Ứng dụng rộng khắp</span><p class=\"text-xs text-slate-300\">Ngôn ngữ số 1 cho Trí tuệ nhân tạo (AI), Khoa học dữ liệu, Tự động hóa, Lập trình Web và giáo dục STEM.</p></div></div><figure class=\"my-4 p-3 rounded-2xl bg-slate-950/90 border border-slate-800/90 text-center\"><img src=\"assets/images/python/hinh_py_b01.svg\" alt=\"Hình 1.1: Cơ chế trình thông dịch và hai chế độ làm việc trong Python\" class=\"mx-auto rounded-xl max-w-full shadow-lg\" loading=\"lazy\"><figcaption class=\"caption-text italic text-slate-400 mt-2\">Hình 1.1: Cơ chế trình thông dịch và hai chế độ làm việc trong Python</figcaption></figure>"
+    },
+    {
+      "heading": "2. Trình thông dịch và Hai chế độ làm việc của Python",
+      "content": "<ul class=\"list-disc pl-5 space-y-2 text-slate-200\"><li><strong>Trình thông dịch (Interpreter):</strong> Python dịch và thực thi <em>lần lượt từng câu lệnh</em> từ trên xuống dưới. Gặp lỗi ở dòng nào sẽ dừng lại và thông báo ngay dòng đó.</li><li><strong>Chế độ gõ lệnh trực tiếp (Interactive Mode):</strong> Gõ lệnh ngay sau dấu nhắc <code>&gt;&gt;&gt;</code> rồi nhấn Enter để xem kết quả tức thì — thích hợp thử nghiệm nhanh.</li><li><strong>Chế độ soạn thảo kịch bản (Script Mode):</strong> Viết nhiều câu lệnh liên tiếp, lưu thành tệp có đuôi <code>.py</code> rồi chạy trọn bộ chương trình.</li></ul>"
+    },
+    {
+      "heading": "3. Câu lệnh xuất dữ liệu print() và chú thích #",
+      "content": "<p class=\"leading-relaxed mb-2\">Hàm <code>print()</code> dùng để in chuỗi văn bản hoặc giá trị biểu thức ra màn hình. Python <strong>phân biệt chữ hoa và chữ thường</strong> (<code>print</code> viết thường). Nội dung sau dấu <code>#</code> là <strong>chú thích</strong> (trình thông dịch sẽ bỏ qua).</p><div class=\"p-3 rounded-xl bg-slate-900/90 border border-slate-700 text-xs text-slate-200\"><strong>Lưu ý dễ nhầm:</strong> <code>print(\"2 + 3\")</code> in nguyên chuỗi <code>2 + 3</code>, còn <code>print(2 + 3)</code> tính toán và in ra số <code>5</code>.</div>",
+      "code_sample": "# Chương trình Python đầu tiên của em\nprint(\"Xin chào thế giới Python!\")\nprint(\"Học lập trình cơ bản tại\", \"TeenSchools\")\nprint(\"15 + 25 =\", 15 + 25)\nprint(\"-\" * 30)",
+      "sample_output": "Xin chào thế giới Python!\nHọc lập trình cơ bản tại TeenSchools\n15 + 25 = 40\n------------------------------"
+    }
+  ],
+  "practice": {
+    "code_samples": [
+      {
+        "title": "Code mẫu 1: Xuất thông tin giới thiệu và dùng dấu phẩy",
+        "description": "Minh họa hàm print() in nhiều dòng, dòng trống và ngăn cách đối số tự động bằng khoảng trắng.",
+        "code": "print(\"=== THẺ HỌC VIÊN PYTHON ===\")\nprint(\"Họ và tên:\", \"Nguyễn Minh Anh\")\nprint(\"Mục tiêu:\", \"Thành thạo Python cơ bản\")\nprint()\nprint(\"Chúc các bạn học tập thật hiệu quả!\")",
+        "sample_stdin": "",
+        "output": "=== THẺ HỌC VIÊN PYTHON ===\nHọ và tên: Nguyễn Minh Anh\nMục tiêu: Thành thạo Python cơ bản\n\nChúc các bạn học tập thật hiệu quả!"
+      },
+      {
+        "title": "Code mẫu 2: In biểu thức toán học và nhân kí tự trang trí",
+        "description": "Kết hợp phép tính số học với toán tử nhân chuỗi (*) để vẽ khung đẹp mắt.",
+        "code": "print(\"*\" * 32)\nprint(\"Chu vi hình vuông cạnh 7:\", 7 * 4)\nprint(\"Diện tích hình vuông cạnh 7:\", 7 * 7)\nprint(\"*\" * 32)",
+        "sample_stdin": "",
+        "output": "********************************\nChu vi hình vuông cạnh 7: 28\nDiện tích hình vuông cạnh 7: 49\n********************************"
+      }
+    ],
+    "exercises": [
+      {
+        "id": 1,
+        "level": "Mức 1 (Nhận biết)",
+        "title": "Bài 1: Lời chào lập trình viên",
+        "description": "Viết chương trình Python in ra đúng 2 dòng: dòng 1 là `Xin chào Python!`, dòng 2 là `Em bắt đầu học lập trình.`",
+        "sample_input": "(Không có dữ liệu vào)",
+        "sample_output": "Xin chào Python!\nEm bắt đầu học lập trình.",
+        "starter_code": "# Viết 2 câu lệnh print() bên dưới:\n",
+        "hint": "Dùng hai lệnh print() liên tiếp, chú ý gõ chính xác dấu câu và chữ hoa/thường.",
+        "test_cases": [
+          {
+            "input": "",
+            "expected": "Xin chào Python!\nEm bắt đầu học lập trình."
+          },
+          {
+            "input": "",
+            "expected": "Xin chào Python!\nEm bắt đầu học lập trình."
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "level": "Mức 2 (Thông hiểu)",
+        "title": "Bài 2: Tính toán biểu thức cơ bản",
+        "description": "Viết chương trình in ra kết quả 3 phép tính của hai số 24 và 6 theo đúng mẫu: `Tong = 30`, `Hieu = 18`, `Tich = 144`.",
+        "sample_input": "(Không có dữ liệu vào)",
+        "sample_output": "Tong = 30\nHieu = 18\nTich = 144",
+        "starter_code": "# Dùng print() kết hợp biểu thức số học 24 và 6:\n",
+        "hint": "Ví dụ: print(\"Tong =\", 24 + 6)",
+        "test_cases": [
+          {
+            "input": "",
+            "expected": "Tong = 30\nHieu = 18\nTich = 144"
+          },
+          {
+            "input": "",
+            "expected": "Tong = 30\nHieu = 18\nTich = 144"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "level": "Mức 3 (Vận dụng thấp)",
+        "title": "Bài 3: Vẽ khung chào mừng bằng toán tử *",
+        "description": "Dùng toán tử nhân chuỗi `*` để in khung 3 dòng: dòng 1 gồm 20 dấu `=`, dòng 2 là `=   PYTHON CO BAN  =`, dòng 3 gồm 20 dấu `=`.",
+        "sample_input": "(Không có dữ liệu vào)",
+        "sample_output": "====================\n=   PYTHON CO BAN  =\n====================",
+        "starter_code": "# Gợi ý: dùng \"=\" * 20 cho dòng đầu và dòng cuối\n",
+        "hint": "Dòng 1 và 3 dùng print(\"=\" * 20), dòng 2 in đúng chuỗi yêu cầu.",
+        "test_cases": [
+          {
+            "input": "",
+            "expected": "====================\n=   PYTHON CO BAN  =\n===================="
+          },
+          {
+            "input": "",
+            "expected": "====================\n=   PYTHON CO BAN  =\n===================="
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "level": "Mức 4 (Vận dụng)",
+        "title": "Bài 4: Hóa đơn mua sách giáo khoa",
+        "description": "Một học sinh mua 3 quyển vở (giá 12000đ/quyển) và 2 chiếc bút (giá 5500đ/chiếc). Viết chương trình in ra 3 dòng: tiền vở (`Vo: 36000`), tiền bút (`But: 11000`) và tổng tiền (`Tong: 47000`).",
+        "sample_input": "(Không có dữ liệu vào)",
+        "sample_output": "Vo: 36000\nBut: 11000\nTong: 47000",
+        "starter_code": "# Tính trực tiếp trong lệnh print():\n",
+        "hint": "Tiền vở là 3 * 12000, tiền bút là 2 * 5500, tổng là tổng hai biểu thức trên.",
+        "test_cases": [
+          {
+            "input": "",
+            "expected": "Vo: 36000\nBut: 11000\nTong: 47000"
+          },
+          {
+            "input": "",
+            "expected": "Vo: 36000\nBut: 11000\nTong: 47000"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "level": "Mức 5 (Vận dụng cao)",
+        "title": "Bài 5: In tháp sao cân xứng 4 tầng",
+        "description": "Sử dụng toán tử nhân chuỗi và phép nối chuỗi để in hình tháp sao cân xứng 4 tầng (tầng 1 có 3 dấu cách + 1 dấu `*`, tầng 2 có 2 dấu cách + 3 dấu `*`, tầng 3 có 1 dấu cách + 5 dấu `*`, tầng 4 có 7 dấu `*`).",
+        "sample_input": "(Không có dữ liệu vào)",
+        "sample_output": "   *\n  ***\n *****\n*******",
+        "starter_code": "# In 4 dòng tháp sao đối xứng:\n",
+        "hint": "Mỗi dòng có dạng print(\" \" * so_cach + \"*\" * so_sao) với số sao là 1, 3, 5, 7.",
+        "test_cases": [
+          {
+            "input": "",
+            "expected": "   *\n  ***\n *****\n*******"
+          },
+          {
+            "input": "",
+            "expected": "   *\n  ***\n *****\n*******"
+          }
+        ]
+      }
+    ]
+  },
+  "exam": {
+    "mcq_questions": [
+      {
+        "id": 1,
+        "question": "Ngôn ngữ lập trình bậc cao có đặc điểm nổi bật nào sau đây?",
+        "options": [
+          "Không cần bất kỳ chương trình dịch nào khi thực thi",
+          "Chỉ chạy được duy nhất trên hệ điều hành Windows",
+          "Các câu lệnh gần với ngôn ngữ tự nhiên, dễ đọc, dễ viết và ít phụ thuộc vào phần cứng máy tính",
+          "Chỉ bao gồm các dãy bit 0 và 1 để CPU thực thi trực tiếp không cần dịch"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 2,
+        "question": "Ai là tác giả sáng lập ngôn ngữ lập trình Python (phát hành lần đầu năm 1991)?",
+        "options": [
+          "Dennis Ritchie",
+          "Bjarne Stroustrup",
+          "Guido van Rossum",
+          "James Gosling"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 3,
+        "question": "Vì sao chương trình viết bằng Python cần có trình thông dịch (Interpreter)?",
+        "options": [
+          "Vì máy tính chỉ hiểu trực tiếp ngôn ngữ máy (mã nhị phân 0 và 1)",
+          "Vì màn hình không hiển thị được chữ tiếng Việt",
+          "Vì Python không hỗ trợ lưu tệp văn bản",
+          "Vì trình thông dịch dùng để thiết kế giao diện đồ họa"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 4,
+        "question": "Trình thông dịch (Interpreter) hoạt động theo cơ chế nào?",
+        "options": [
+          "Dịch toàn bộ mã nguồn sang tệp .exe trước rồi mới chạy",
+          "Chỉ dịch các dòng chú thích bắt đầu bằng dấu #",
+          "Bỏ qua mọi lỗi cú pháp và chạy tiếp các dòng sau",
+          "Dịch và thực thi lần lượt từng câu lệnh từ trên xuống dưới; gặp lỗi ở dòng nào sẽ dừng ở dòng đó"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 5,
+        "question": "Dấu nhắc lệnh đặc trưng của chế độ gõ lệnh trực tiếp (Interactive Mode / Shell) trong Python là gì?",
+        "options": [
+          "`###`",
+          "`>>>=`",
+          "`$>`",
+          "`>>>`"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 6,
+        "question": "Phần mở rộng (đuôi tệp) chuẩn của tệp mã nguồn Python là gì?",
+        "options": [
+          ".pyt",
+          ".py",
+          ".exe",
+          ".pt"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 7,
+        "question": "Chế độ soạn thảo kịch bản (Script Mode) trong Python thích hợp nhất khi nào?",
+        "options": [
+          "Khi cần chuyển đổi ảnh sang văn bản",
+          "Khi máy tính không có bộ nhớ ổ cứng",
+          "Khi chỉ muốn tính nhanh một phép cộng duy nhất mà không cần lưu",
+          "Khi viết chương trình gồm nhiều câu lệnh cần lưu lại thành tệp để chạy nhiều lần"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 8,
+        "question": "Trong Python, để đưa dữ liệu ra màn hình ta sử dụng câu lệnh nào?",
+        "options": [
+          "print()",
+          "write()",
+          "echo()",
+          "output()"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 9,
+        "question": "Kí tự nào dùng để viết chú thích (comment) trên một dòng trong Python?",
+        "options": [
+          "#",
+          "/*",
+          "--",
+          "//"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 10,
+        "question": "Chú thích trong mã nguồn Python có tác dụng gì?",
+        "options": [
+          "Tự động sửa lỗi chính tả trong xâu kí tự",
+          "Giải thích ý nghĩa đoạn mã cho người đọc; Python bỏ qua khi chạy chương trình",
+          "Bắt buộc phải có ở đầu mọi câu lệnh print()",
+          "Làm chương trình chạy nhanh gấp đôi"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 11,
+        "question": "Kết quả in ra màn hình của câu lệnh `print(\"Xin chào\", \"Python\")` là gì?",
+        "options": [
+          "\"Xin chào\" \"Python\"",
+          "Xin chào Python",
+          "Xin chào,Python",
+          "Xin chàoPython"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 12,
+        "question": "Kết quả của câu lệnh `print(10 + 5 * 2)` trong Python là bao nhiêu?",
+        "options": [
+          "30",
+          "20",
+          "1052",
+          "Báo lỗi cú pháp"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 13,
+        "question": "Câu lệnh nào sau đây VIẾT ĐÚNG cú pháp trong Python 3?",
+        "options": [
+          "print(\"Chào buổi sáng!\")",
+          "Print(\"Chào buổi sáng!\")",
+          "print(Chào buổi sáng!)",
+          "print \"Chào buổi sáng!\""
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 14,
+        "question": "Trong Python, câu lệnh `print(\"5 + 3 =\", 5 + 3)` in ra màn hình nội dung nào?",
+        "options": [
+          "5 + 3 = 8",
+          "8 = 8",
+          "5 + 3 = 5 + 3",
+          "5 + 3 =8"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 15,
+        "question": "Phát biểu nào ĐÚNG về tính phân biệt chữ hoa và chữ thường trong Python?",
+        "options": [
+          "Python phân biệt chữ hoa và chữ thường: print khác với Print và PRINT",
+          "Python không phân biệt chữ hoa hay chữ thường",
+          "Chỉ phân biệt chữ hoa/thường trong chú thích #",
+          "Tất cả câu lệnh Python đều phải viết IN HOA"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 16,
+        "question": "Khi chạy đoạn mã gồm 3 lệnh `print()` trên 3 dòng liên tiếp, kết quả mặc định hiển thị như thế nào?",
+        "options": [
+          "Hiển thị trên 3 dòng riêng biệt",
+          "Báo lỗi thiếu dấu chấm phẩy",
+          "Chỉ hiển thị dòng cuối cùng",
+          "Hiển thị dính liền nhau trên cùng 1 dòng"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 17,
+        "question": "Để in ra dòng chữ chứa dấu nháy đơn `It's Python` mà không lỗi cú pháp, cách viết nào ĐÚNG?",
+        "options": [
+          "print('It's Python')",
+          "print[\"It's Python\"]",
+          "print(\"It's Python\")",
+          "print(It's Python)"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 18,
+        "question": "Kết quả khi thực thi câu lệnh `print(\"A\" * 4)` trong Python là gì?",
+        "options": [
+          "A4",
+          "A * 4",
+          "AAAA",
+          "Báo lỗi TypeError"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 19,
+        "question": "Trong môi trường IDLE của Python, tổ hợp phím nào thường dùng để chạy tệp kịch bản (.py)?",
+        "options": [
+          "Ctrl + P",
+          "Alt + F4",
+          "F1",
+          "F5"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 20,
+        "question": "Lệnh `print()` không có đối số nào bên trong ngoặc có tác dụng gì?",
+        "options": [
+          "In ra số 0",
+          "Báo lỗi thiếu tham số",
+          "In ra một dòng trống (xuống dòng)",
+          "Xóa toàn bộ màn hình"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 21,
+        "question": "Nhận định nào sau đây là ĐÚNG về ưu điểm của Python?",
+        "options": [
+          "Phải trả phí bản quyền hằng năm mới được cài đặt",
+          "Chỉ chạy được khi có kết nối Internet tốc độ cao",
+          "Chỉ dùng được cho học sinh tiểu học, không dùng trong doanh nghiệp",
+          "Mã nguồn mở, miễn phí, chạy đa nền tảng và có thư viện phong phú cho AI, dữ liệu, web"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 22,
+        "question": "Đoạn mã:\n```python\n# print(100)\nprint(200)\n```\nin ra màn hình kết quả nào?",
+        "options": [
+          "Không in gì cả",
+          "200",
+          "100 rồi 200",
+          "100"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 23,
+        "question": "Trong ngôn ngữ lập trình bậc cao, chương trình nào dịch TOÀN BỘ tệp mã nguồn sang mã máy trước rồi mới thực thi?",
+        "options": [
+          "Trình duyệt web",
+          "Trình biên dịch (Compiler)",
+          "Trình thông dịch (Interpreter)",
+          "Trình soạn thảo văn bản"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 24,
+        "question": "Lệnh nào in ra kết quả đúng là `2026`?",
+        "options": [
+          "print(\"2000 + 26\")",
+          "Print(2000 + 26)",
+          "print(2000, 26)",
+          "print(2000 + 26)"
+        ],
+        "level": "Hiểu"
+      }
+    ],
+    "true_false_questions": [
+      {
+        "id": 1,
+        "question": "Khi tìm hiểu về ngôn ngữ lập trình bậc cao và môi trường làm việc của Python:",
+        "context": "Khi tìm hiểu về ngôn ngữ lập trình bậc cao và môi trường làm việc của Python:",
+        "items": [
+          {
+            "id": "a",
+            "text": "Python là ngôn ngữ lập trình bậc cao có cú pháp trong sáng, gần gũi với ngôn ngữ tự nhiên.",
+            "statement": "Python là ngôn ngữ lập trình bậc cao có cú pháp trong sáng, gần gũi với ngôn ngữ tự nhiên."
+          },
+          {
+            "id": "b",
+            "text": "Máy tính có thể hiểu và thực thi trực tiếp mã nguồn Python mà không cần bất kỳ chương trình dịch nào.",
+            "statement": "Máy tính có thể hiểu và thực thi trực tiếp mã nguồn Python mà không cần bất kỳ chương trình dịch nào."
+          },
+          {
+            "id": "c",
+            "text": "Ở chế độ gõ lệnh trực tiếp (Interactive), kết quả câu lệnh hiển thị ngay sau khi nhấn Enter.",
+            "statement": "Ở chế độ gõ lệnh trực tiếp (Interactive), kết quả câu lệnh hiển thị ngay sau khi nhấn Enter."
+          },
+          {
+            "id": "d",
+            "text": "Trong Python, lệnh Print(\"Hello\") và print(\"Hello\") hoàn toàn tương đương nhau.",
+            "statement": "Trong Python, lệnh Print(\"Hello\") và print(\"Hello\") hoàn toàn tương đương nhau."
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "question": "Cho đoạn chương trình Python lưu trong tệp `gioi_thieu.py`:\n```python\n# Chương trình giới thiệu\nprint(\"Xin chào\", \"Python\")\nprint(\"-\" * 10)\nprint(20 + 6 * 5)\n```",
+        "context": "Cho đoạn chương trình Python lưu trong tệp `gioi_thieu.py`:\n```python\n# Chương trình giới thiệu\nprint(\"Xin chào\", \"Python\")\nprint(\"-\" * 10)\nprint(20 + 6 * 5)\n```",
+        "items": [
+          {
+            "id": "a",
+            "text": "Dòng đầu tiên bắt đầu bằng dấu # là chú thích nên không hiển thị ra màn hình.",
+            "statement": "Dòng đầu tiên bắt đầu bằng dấu # là chú thích nên không hiển thị ra màn hình."
+          },
+          {
+            "id": "b",
+            "text": "Dòng lệnh thứ hai in ra màn hình chuỗi `Xin chàoPython` (không có dấu cách ở giữa).",
+            "statement": "Dòng lệnh thứ hai in ra màn hình chuỗi `Xin chàoPython` (không có dấu cách ở giữa)."
+          },
+          {
+            "id": "c",
+            "text": "Dòng lệnh thứ ba in ra đúng 10 dấu gạch ngang liên tiếp `----------`.",
+            "statement": "Dòng lệnh thứ ba in ra đúng 10 dấu gạch ngang liên tiếp `----------`."
+          },
+          {
+            "id": "d",
+            "text": "Dòng lệnh cuối cùng in ra màn hình số `130`.",
+            "statement": "Dòng lệnh cuối cùng in ra màn hình số `130`."
+          }
+        ]
+      }
+    ],
+    "short_answer_questions": [
+      {
+        "id": 1,
+        "question": "Kết quả số nguyên in ra màn hình của câu lệnh `print(18 + 4 * 5)` là bao nhiêu?"
+      },
+      {
+        "id": 2,
+        "question": "Đoạn mã sau in ra màn hình TỔNG CỘNG bao nhiêu dòng kết quả?\n```python\nprint(\"A\")\n# print(\"B\")\nprint()\nprint(\"C\")\n```"
+      },
+      {
+        "id": 3,
+        "question": "Câu lệnh `print(\"*\" * 12)` in ra màn hình bao nhiêu kí tự dấu sao (*)?"
+      },
+      {
+        "id": 4,
+        "question": "Kết quả số nguyên của câu lệnh `print((15 + 5) * 3 - 10)` là bao nhiêu?"
+      }
+    ]
+  },
+  "homework": {
+    "essay": [
+      {
+        "id": 1,
+        "title": "Bài 1: In thời khóa biểu buổi sáng",
+        "description": "Viết chương trình in ra khung thời khóa biểu gồm 4 tiết học buổi sáng (Tiết 1: Toán, Tiết 2: Tin học, Tiết 3: Vật lí, Tiết 4: Tiếng Anh) có đường viền `---` trên và dưới.",
+        "question": "Viết chương trình in ra khung thời khóa biểu gồm 4 tiết học buổi sáng (Tiết 1: Toán, Tiết 2: Tin học, Tiết 3: Vật lí, Tiết 4: Tiếng Anh) có đường viền `---` trên và dưới.",
+        "sample_input": "(Không có dữ liệu vào)",
+        "sample_output": "------------------------\nTiet 1: Toan\nTiet 2: Tin hoc\nTiet 3: Vat li\nTiet 4: Tieng Anh\n------------------------",
+        "hint": "Dùng print('-' * 24) làm viền trên và dưới."
+      },
+      {
+        "id": 2,
+        "title": "Bài 2: Tính chu vi và diện tích sân bóng mini",
+        "description": "Một sân bóng mini hình chữ nhật có chiều dài 42m và chiều rộng 22m. Viết chương trình tính và in ra chu vi và diện tích sân bóng.",
+        "question": "Một sân bóng mini hình chữ nhật có chiều dài 42m và chiều rộng 22m. Viết chương trình tính và in ra chu vi và diện tích sân bóng.",
+        "sample_input": "(Không có dữ liệu vào)",
+        "sample_output": "Chu vi: 128 m\nDien tich: 924 m2",
+        "hint": "Chu vi = (42 + 22) * 2; Diện tích = 42 * 22."
+      },
+      {
+        "id": 3,
+        "title": "Bài 3: Đổi giờ sang phút và giây",
+        "description": "Viết chương trình tính xem 2 giờ 35 phút bằng bao nhiêu phút và bằng bao nhiêu giây, sau đó in rõ hai kết quả ra màn hình.",
+        "question": "Viết chương trình tính xem 2 giờ 35 phút bằng bao nhiêu phút và bằng bao nhiêu giây, sau đó in rõ hai kết quả ra màn hình.",
+        "sample_input": "(Không có dữ liệu vào)",
+        "sample_output": "Tong so phut: 155\nTong so giay: 9300",
+        "hint": "Tổng phút = 2 * 60 + 35; Tổng giây = tổng phút * 60."
+      }
+    ],
+    "exam": {
+      "mcq_questions": [
+        {
+          "id": 1,
+          "question": "Ngôn ngữ máy biểu diễn câu lệnh bằng hệ thống kí hiệu nào?",
+          "options": [
+            "Các câu lệnh tiếng Anh hoàn chỉnh",
+            "Các bảng tính Excel",
+            "Các biểu tượng kéo thả màu sắc",
+            "Các dãy bit gồm hai chữ số 0 và 1"
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 2,
+          "question": "Sự khác nhau cơ bản giữa chế độ tương tác (>>>) và chế độ kịch bản (.py) là gì?",
+          "options": [
+            "Chế độ tương tác chạy từng lệnh tức thì; chế độ kịch bản soạn và lưu nhiều lệnh vào tệp .py",
+            "Hai chế độ hoàn toàn giống nhau, không có gì khác",
+            "Chế độ kịch bản không dùng được câu lệnh print()",
+            "Chế độ tương tác chỉ chạy được phép nhân; chế độ kịch bản chỉ chạy được chữ"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 3,
+          "question": "Trong Python, muốn viết chuỗi chứa nhiều từ thì phải đặt chuỗi trong cặp dấu nào?",
+          "options": [
+            "Cặp dấu ngoặc vuông [...]",
+            "Cặp dấu nháy đơn '...' hoặc nháy kép \"...\"",
+            "Cặp dấu nhỏ hơn/lớn hơn <...>",
+            "Cặp dấu ngoặc nhọn {...}"
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 4,
+          "question": "Câu lệnh `print(3, 6, 9)` xuất ra màn hình nội dung nào?",
+          "options": [
+            "18",
+            "3 6 9",
+            "369",
+            "3,6,9"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 5,
+          "question": "Điều gì xảy ra nếu viết thiếu dấu ngoặc đóng trong `print(\"Hello\"`?",
+          "options": [
+            "Màn hình in ra chữ Hello không có lỗi",
+            "Python tự động thêm dấu ngoặc đóng và chạy bình thường",
+            "Máy tính bị tắt nguồn ngay lập tức",
+            "Trình thông dịch báo lỗi cú pháp (SyntaxError) và không chạy chương trình"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 6,
+          "question": "Câu lệnh `print(\"20\" + \"26\")` in ra màn hình kết quả nào?",
+          "options": [
+            "20 + 26",
+            "20 26",
+            "2026",
+            "46"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 7,
+          "question": "Câu lệnh `print(20 + 26)` khác với `print(\"20 + 26\")` ở điểm nào?",
+          "options": [
+            "Lệnh thứ nhất báo lỗi vì thiếu dấu nháy",
+            "Lệnh thứ hai in ra 2026",
+            "Lệnh thứ nhất tính tổng và in 46; lệnh thứ hai in nguyên văn dòng chữ 20 + 26",
+            "Cả hai lệnh đều in ra số 46"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 8,
+          "question": "Kí tự nào sau đây BẮT ĐẦU một chú thích hợp lệ trong Python?",
+          "options": [
+            "# Đây là chú thích",
+            "<!-- Đây là chú thích -->",
+            "// Đây là chú thích",
+            "% Đây là chú thích"
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 9,
+          "question": "Đoạn mã sau in ra bao nhiêu chữ `Hi`?\n```python\nprint(\"Hi\" * 3)\nprint(\"Hi\")\n```",
+          "options": [
+            "2",
+            "4",
+            "1",
+            "3"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 10,
+          "question": "Nhờ đâu Python trở thành ngôn ngữ rất phổ biến trong Trí tuệ nhân tạo (AI) và Khoa học dữ liệu?",
+          "options": [
+            "Vì Python là ngôn ngữ duy nhất có câu lệnh print()",
+            "Vì Python ra đời năm 2024",
+            "Cú pháp đơn giản kết hợp hệ sinh thái thư viện cực mạnh (NumPy, Pandas, PyTorch, TensorFlow...)",
+            "Vì Python không cần chạy trên máy tính"
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 11,
+          "question": "Kết quả của câu lệnh `print(100 - 40 - 15)` là gì?",
+          "options": [
+            "75",
+            "100",
+            "45",
+            "55"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 12,
+          "question": "Để xuống dòng ngay bên trong MỘT câu lệnh `print()`, ta dùng kí tự điều khiển nào?",
+          "options": [
+            "\\n",
+            "\\t",
+            "#n",
+            "/n"
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 13,
+          "question": "Câu lệnh `print(\"Dòng 1\\nDòng 2\")` xuất ra mấy dòng văn bản?",
+          "options": [
+            "3 dòng",
+            "Báo lỗi cú pháp",
+            "1 dòng",
+            "2 dòng"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 14,
+          "question": "Trong các câu lệnh sau, câu lệnh nào gây lỗi cú pháp (SyntaxError)?",
+          "options": [
+            "print(\"Chào bạn')",
+            "print(\"123\")",
+            "print('Chào bạn')",
+            "print(\"Chào bạn\")"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 15,
+          "question": "Trong Python, phần mở rộng `.py` là viết tắt của từ nào?",
+          "options": [
+            "Python",
+            "Program Year",
+            "Pygame",
+            "Page"
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 16,
+          "question": "Khi chạy chương trình bằng trình thông dịch, nếu dòng 3 đúng cú pháp nhưng dòng 4 có lỗi chia cho 0 thì điều gì xảy ra?",
+          "options": [
+            "Chương trình tự sửa 0 thành 1",
+            "Cả hai dòng đều bị bỏ qua",
+            "Dòng 3 vẫn chạy và in kết quả, sau đó chương trình dừng lại báo lỗi ở dòng 4",
+            "Dòng 3 không bao giờ được chạy"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 17,
+          "question": "Kết quả của lệnh `print(\"Python\", 3, \".12\")` là gì?",
+          "options": [
+            "Lỗi vì trộn chuỗi và số",
+            "Python,3,.12",
+            "Python3.12",
+            "Python 3 .12"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 18,
+          "question": "Câu lệnh nào in ra hình tam giác gồm 3 dòng: `*`, `**`, `***`?",
+          "options": [
+            "print(\"* ** ***\")",
+            "print(\"*\" + \"**\" + \"***\")",
+            "print(\"*\", \"**\", \"***\")",
+            "print(\"*\\n**\\n***\")"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 19,
+          "question": "Lệnh `print(7 * (2 + 3))` in ra kết quả nào?",
+          "options": [
+            "17",
+            "35",
+            "23",
+            "723"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 20,
+          "question": "Đâu KHÔNG phải là môi trường soạn thảo và chạy Python phổ biến?",
+          "options": [
+            "Microsoft Paint",
+            "PyCharm / Google Colab",
+            "IDLE",
+            "Visual Studio Code"
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 21,
+          "question": "Lệnh `print(\"Teen\" + \"Schools\")` in ra màn hình chuỗi nào?",
+          "options": [
+            "Teen Schools",
+            "TeenSchools",
+            "Lỗi cộng chuỗi",
+            "Teen+Schools"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 22,
+          "question": "Trong dấu nhắc `>>>`, khi gõ `5 * 9` rồi nhấn Enter (không gõ print), Python Shell sẽ làm gì?",
+          "options": [
+            "Không hiển thị gì",
+            "Tính và hiển thị ngay kết quả 45",
+            "Báo lỗi vì thiếu lệnh print()",
+            "Đóng cửa sổ IDLE"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 23,
+          "question": "Câu lệnh `print(\"=\" * 5, \"MENU\", \"=\" * 5)` in ra chuỗi nào?",
+          "options": [
+            "=====MENU=====",
+            "=5 MENU =5",
+            "==== MENU ====",
+            "===== MENU ====="
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 24,
+          "question": "Mục đích chính của việc chia chương trình thành nhiều câu lệnh viết rõ ràng kèm chú thích là gì?",
+          "options": [
+            "Giảm dung lượng tệp xuống 0 byte",
+            "Bắt buộc để Python chịu chạy chương trình",
+            "Giúp bản thân và người khác dễ đọc, dễ hiểu và dễ sửa lỗi sau này",
+            "Thay thế hoàn toàn câu lệnh print()"
+          ],
+          "level": "Nhận biết"
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "question": "Xét các nhận định về câu lệnh `print()` trong Python 3:",
+          "context": "Xét các nhận định về câu lệnh `print()` trong Python 3:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Có thể truyền nhiều giá trị cách nhau bởi dấu phẩy vào trong một lệnh `print()`.",
+              "statement": "Có thể truyền nhiều giá trị cách nhau bởi dấu phẩy vào trong một lệnh `print()`."
+            },
+            {
+              "id": "b",
+              "text": "Chuỗi văn bản đặt trong cặp nháy đơn `'...'` và cặp nháy kép `\"...\"` đều hợp lệ.",
+              "statement": "Chuỗi văn bản đặt trong cặp nháy đơn `'...'` và cặp nháy kép `\"...\"` đều hợp lệ."
+            },
+            {
+              "id": "c",
+              "text": "Lệnh `print(\"10 + 20\")` sẽ in ra kết quả là số `30`.",
+              "statement": "Lệnh `print(\"10 + 20\")` sẽ in ra kết quả là số `30`."
+            },
+            {
+              "id": "d",
+              "text": "Muốn in hai dòng khác nhau thì bắt buộc phải viết trên hai tệp `.py` riêng biệt.",
+              "statement": "Muốn in hai dòng khác nhau thì bắt buộc phải viết trên hai tệp `.py` riêng biệt."
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "question": "Xét đoạn mã sau:\n```python\nprint(\"A\" + \"B\")\nprint(\"A\", \"B\")\nprint(\"A\" * 3)\n# print(\"END\")\n```",
+          "context": "Xét đoạn mã sau:\n```python\nprint(\"A\" + \"B\")\nprint(\"A\", \"B\")\nprint(\"A\" * 3)\n# print(\"END\")\n```",
+          "items": [
+            {
+              "id": "a",
+              "text": "Dòng 1 in ra `AB` không có khoảng trắng ở giữa.",
+              "statement": "Dòng 1 in ra `AB` không có khoảng trắng ở giữa."
+            },
+            {
+              "id": "b",
+              "text": "Dòng 2 in ra `A B` có đúng 1 khoảng trắng ở giữa.",
+              "statement": "Dòng 2 in ra `A B` có đúng 1 khoảng trắng ở giữa."
+            },
+            {
+              "id": "c",
+              "text": "Dòng 3 in ra `AAA`.",
+              "statement": "Dòng 3 in ra `AAA`."
+            },
+            {
+              "id": "d",
+              "text": "Dòng 4 in ra chữ `END` ở cuối màn hình.",
+              "statement": "Dòng 4 in ra chữ `END` ở cuối màn hình."
+            }
+          ]
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "question": "Câu lệnh `print(6 * 7 + 8)` in ra số nguyên nào?"
+        },
+        {
+          "id": 2,
+          "question": "Câu lệnh `print((100 - 20) // 4)` in ra số nguyên nào?"
+        },
+        {
+          "id": 3,
+          "question": "Đoạn mã `print(\"1\\n2\\n3\\n4\")` hiển thị bao nhiêu dòng trên màn hình?"
+        },
+        {
+          "id": 4,
+          "question": "Câu lệnh `print(\"#\" * 7 + \"#\" * 5)` in ra bao nhiêu dấu `#`?"
+        }
+      ]
+    }
+  }
+}

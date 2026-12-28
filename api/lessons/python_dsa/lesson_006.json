@@ -1,0 +1,274 @@
+{
+  "id": 6,
+  "code": "DSA06",
+  "category": "Chương 2: Mảng, Tìm kiếm & Sắp xếp",
+  "title": "Tìm kiếm nhị phân (Binary Search) & Thư viện `bisect`",
+  "subtitle": "Tìm kiếm trong 1 triệu phần tử chỉ sau tối đa 20 bước so sánh — O(log N)",
+  "difficulty": "Cơ bản",
+  "visualizer": "binary_search",
+  "big_o": {
+    "best": "O(1)",
+    "average": "O(log N)",
+    "worst": "O(log N)",
+    "space": "O(1)"
+  },
+  "objectives": [
+    "Hiểu và cài đặt chuẩn Tìm kiếm nhị phân tránh lỗi lặp vô hạn (`mid = (l + r) // 2`).",
+    "Tìm vị trí xuất hiện ĐẦU TIÊN (`lower_bound` / `bisect_left`) và CUỐI CÙNG (`upper_bound` / `bisect_right`).",
+    "Ứng dụng đếm số phần tử nằm trong khoảng `[X, Y]` trong O(log N)."
+  ],
+  "theory_sections": [
+    {
+      "heading": "1. Cơ chế chia đôi không gian tìm kiếm",
+      "content": "Trên mảng **đã sắp xếp tăng dần**, mỗi lần so sánh `a[mid]` với `x`, ta loại bỏ ngay **một nửa mảng**:\n- `1.000.000` phần tử chỉ cần tối đa `⌈log₂(10⁶)⌉ = 20` bước!\n- Ba biến thể cực quan trọng: Tìm đúng `x`, tìm phần tử đầu tiên `≥ x` (`bisect_left`), và tìm phần tử đầu tiên `> x` (`bisect_right`)."
+    },
+    {
+      "heading": "2. Sức mạnh của module `bisect` trong Python",
+      "content": "- `from bisect import bisect_left, bisect_right`\n- Số lượng phần tử trong mảng đã sắp xếp `a` nằm trong đoạn `[L, R]` là:\n  **`bisect_right(a, R) - bisect_left(a, L)`** — chạy chỉ mất **O(log N)**!"
+    }
+  ],
+  "sample_code": "# Tìm kiếm nhị phân & đếm số phần tử trong đoạn [L, R]\nfrom bisect import bisect_left, bisect_right\nn, q = map(int, input().split())\na = sorted(map(int, input().split()))\nfor _ in range(q):\n    l, r = map(int, input().split())\n    print(bisect_right(a, r) - bisect_left(a, l))",
+  "sample_stdin": "6 2\n10 2 5 5 8 1\n2 6\n5 10",
+  "exercises": [
+    {
+      "title": "Bài 6.1: Tìm vị trí đầu tiên và cuối cùng của X",
+      "level": "Cơ bản",
+      "statement": "Cho mảng tăng dần gồm N số nguyên và số nguyên X. Tìm vị trí (đánh số từ 1) xuất hiện ĐẦU TIÊN và CUỐI CÙNG của X trong mảng. Nếu không có, in `-1 -1`.",
+      "input_desc": "Dòng 1: N và X. Dòng 2: N số nguyên tăng dần.",
+      "output_desc": "Hai số `first last` (hoặc `-1 -1`).",
+      "constraints": "1 ≤ N ≤ 10⁵ • O(log N)",
+      "starter_code": "from bisect import bisect_left, bisect_right\nn, x = map(int, input().split())\na = list(map(int, input().split()))\n",
+      "hints": [
+        "`first = bisect_left(a, x)` trả về vị trí đầu tiên ≥ x.",
+        "Kiểm tra `if first < n and a[first] == x:` thì tồn tại; vị trí cuối là `bisect_right(a, x) - 1`.",
+        "Nhớ cộng thêm 1 vì đề đánh số vị trí từ 1."
+      ],
+      "test_cases": [
+        {
+          "input": "7 5\n1 2 5 5 5 8 9",
+          "expected": "3 5",
+          "label": "Test mẫu 1",
+          "hidden": false
+        },
+        {
+          "input": "5 4\n1 2 3 5 6",
+          "expected": "-1 -1",
+          "label": "Test không tồn tại",
+          "hidden": false
+        },
+        {
+          "input": "4 1\n1 1 1 1",
+          "expected": "1 4",
+          "label": "Test toàn X",
+          "hidden": true
+        },
+        {
+          "input": "5 9\n1 3 5 7 9",
+          "expected": "5 5",
+          "label": "Test ở cuối mảng",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "title": "Bài 6.2: Đếm số phần tử thuộc đoạn [L, R] (Q truy vấn)",
+      "level": "Vận dụng",
+      "statement": "Cho dãy N số nguyên chưa sắp xếp và Q truy vấn `(L, R)`. Với mỗi truy vấn, đếm số phần tử `a[i]` thỏa mãn `L ≤ a[i] ≤ R`.",
+      "input_desc": "Dòng 1: N và Q. Dòng 2: N số nguyên. Q dòng sau: L, R.",
+      "output_desc": "Q dòng kết quả.",
+      "constraints": "1 ≤ N, Q ≤ 10⁵ • O((N + Q) log N)",
+      "starter_code": "import sys\nfrom bisect import bisect_left, bisect_right\ndata = list(map(int, sys.stdin.read().split()))\nn, q = data[0], data[1]\na = sorted(data[2:2+n])\n",
+      "hints": [
+        "Sắp xếp mảng `a` tăng dần trước 1 lần (O(N log N)).",
+        "Mỗi truy vấn chỉ cần `bisect_right(a, R) - bisect_left(a, L)` trong O(log N)."
+      ],
+      "test_cases": [
+        {
+          "input": "6 2\n10 2 5 5 8 1\n2 6\n5 10",
+          "expected": "3\n4",
+          "label": "Test mẫu 1",
+          "hidden": false
+        },
+        {
+          "input": "4 2\n1 3 5 7\n10 20\n2 4",
+          "expected": "0\n1",
+          "label": "Test ngoài khoảng",
+          "hidden": false
+        },
+        {
+          "input": "5 1\n-5 -2 0 3 5\n-3 3",
+          "expected": "3",
+          "label": "Test số âm",
+          "hidden": true
+        },
+        {
+          "input": "3 1\n5 5 5\n5 5",
+          "expected": "3",
+          "label": "Test trùng giá trị",
+          "hidden": true
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "mcq_points_per_question": 0.5,
+    "short_points_per_question": 1,
+    "mcq_questions": [
+      {
+        "id": 1,
+        "question": "Điều kiện BẮT BUỘC để áp dụng Tìm kiếm nhị phân trên mảng là:",
+        "options": [
+          "Mảng có độ dài chẵn",
+          "Mảng đã được sắp xếp (tăng hoặc giảm)",
+          "Mảng toàn số dương",
+          "Mảng không có số trùng"
+        ],
+        "level": "Biết"
+      },
+      {
+        "id": 2,
+        "question": "Với mảng `a = [1, 3, 3, 3, 7]`, `bisect_left(a, 3)` trả về chỉ số nào?",
+        "options": [
+          "0",
+          "1",
+          "3",
+          "4"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 3,
+        "question": "Với mảng `a = [1, 3, 3, 3, 7]`, `bisect_right(a, 3)` trả về chỉ số nào?",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 4,
+        "question": "Số lượng phần tử bằng `x` trong mảng tăng dần `a` là:",
+        "options": [
+          "bisect_right(a, x) - bisect_left(a, x)",
+          "bisect_left(a, x) + bisect_right(a, x)",
+          "bisect_right(a, x) - 1",
+          "len(a) - bisect_left(a, x)"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 5,
+        "question": "Tìm kiếm nhị phân trên mảng 1.000.000 phần tử cần tối đa khoảng bao nhiêu lần so sánh?",
+        "options": [
+          "10",
+          "20",
+          "1000",
+          "500000"
+        ],
+        "level": "Biết"
+      },
+      {
+        "id": 6,
+        "question": "Độ phức tạp không gian của Tìm kiếm nhị phân cài đặt bằng vòng lặp `while` là:",
+        "options": [
+          "O(N)",
+          "O(log N)",
+          "O(1)",
+          "O(N²)"
+        ],
+        "level": "Biết"
+      },
+      {
+        "id": 7,
+        "question": "Công thức `bisect_right(a, R) - bisect_left(a, L)` tính cái gì trên mảng tăng dần `a`?",
+        "options": [
+          "Tổng các phần tử trong [L, R]",
+          "Số lượng phần tử có giá trị nằm trong [L, R]",
+          "Giá trị lớn nhất trong [L, R]",
+          "Vị trí của R"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 8,
+        "question": "Nếu `l = 0, r = n - 1` và vòng lặp là `while l <= r:`, khi `a[mid] < x` ta cập nhật:",
+        "options": [
+          "l = mid",
+          "l = mid + 1",
+          "r = mid - 1",
+          "r = mid"
+        ],
+        "level": "Hiểu"
+      }
+    ],
+    "true_false_questions": [
+      {
+        "id": 1,
+        "question": "Xét Tìm kiếm tuyến tính và Tìm kiếm nhị phân:",
+        "items": [
+          {
+            "id": "a",
+            "text": "Tìm kiếm tuyến tính không yêu cầu mảng đã sắp xếp.",
+            "statement": "Tìm kiếm tuyến tính không yêu cầu mảng đã sắp xếp."
+          },
+          {
+            "id": "b",
+            "text": "Tìm kiếm nhị phân có độ phức tạp O(log N).",
+            "statement": "Tìm kiếm nhị phân có độ phức tạp O(log N)."
+          },
+          {
+            "id": "c",
+            "text": "Nếu chỉ tìm đúng 1 lần trên mảng chưa sắp xếp, ta nên sắp xếp O(N log N) rồi tìm nhị phân sẽ nhanh hơn tìm tuyến tính O(N).",
+            "statement": "Nếu chỉ tìm đúng 1 lần trên mảng chưa sắp xếp, ta nên sắp xếp O(N log N) rồi tìm nhị phân sẽ nhanh hơn tìm tuyến tính O(N)."
+          },
+          {
+            "id": "d",
+            "text": "Thư viện `bisect` của Python cài đặt bằng C nên chạy rất nhanh.",
+            "statement": "Thư viện `bisect` của Python cài đặt bằng C nên chạy rất nhanh."
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "question": "Cho `a = [2, 4, 4, 6, 8, 10]`:",
+        "items": [
+          {
+            "id": "a",
+            "text": "`bisect_left(a, 5)` trả về 3.",
+            "statement": "`bisect_left(a, 5)` trả về 3."
+          },
+          {
+            "id": "b",
+            "text": "`bisect_right(a, 4)` trả về 3.",
+            "statement": "`bisect_right(a, 4)` trả về 3."
+          },
+          {
+            "id": "c",
+            "text": "`bisect_left(a, 100)` trả về 6 (bằng `len(a)`).",
+            "statement": "`bisect_left(a, 100)` trả về 6 (bằng `len(a)`)."
+          },
+          {
+            "id": "d",
+            "text": "`bisect_right(a, 1)` trả về -1.",
+            "statement": "`bisect_right(a, 1)` trả về -1."
+          }
+        ]
+      }
+    ],
+    "short_answer_questions": [
+      {
+        "id": 1,
+        "question": "Cho `a = [1, 2, 4, 4, 4, 7, 9]`. Giá trị `bisect_right(a, 4) - bisect_left(a, 4)` bằng mấy?",
+        "unit": ""
+      },
+      {
+        "id": 2,
+        "question": "Để tìm nhị phân trên 1 tỷ (10⁹) phần tử cần tối đa bao nhiêu bước lặp?",
+        "unit": "bước"
+      }
+    ]
+  },
+  "homework": "Tự viết lại 2 hàm `my_lower_bound(a, x)` và `my_upper_bound(a, x)` không dùng thư viện `bisect` và đối chiếu kết quả."
+}

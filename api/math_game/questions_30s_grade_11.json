@@ -1,0 +1,544 @@
+{
+  "status": "success",
+  "game": "NỮ HOÀNG TOÁN HỌC",
+  "mode": 15,
+  "grade": "11",
+  "questions": [
+    {
+      "id": 201,
+      "grade": 11,
+      "level": 1,
+      "topic": "Hàm số lượng giác",
+      "question": "Chu kỳ tuần hoàn T của hàm số y = sin(x) là:",
+      "options": {
+        "A": "π",
+        "B": "2π",
+        "C": "π / 2",
+        "D": "4π"
+      },
+      "answer": "B",
+      "explanation": "Hàm số sin(x) và cos(x) có chu kỳ tuần hoàn cơ sở là T = 2π, trong khi tan(x) và cot(x) có chu kỳ là π.",
+      "queen_hint": "Một vòng tròn lượng giác trọn vẹn tương ứng với một góc quét 360 độ (2π radian)."
+    },
+    {
+      "id": 206,
+      "grade": 11,
+      "level": 1,
+      "topic": "Giới hạn hàm số",
+      "question": "Giới hạn lim(x → 0) của [sin(x) / x] bằng:",
+      "options": {
+        "A": "+∞",
+        "B": "1",
+        "C": "π",
+        "D": "0"
+      },
+      "answer": "B",
+      "explanation": "Đây là giới hạn lượng giác cơ bản quan trọng nhất của giải tích toán học: lim(x → 0) [sin(x) / x] = 1.",
+      "queen_hint": "Nền tảng của đạo hàm lượng giác, khi góc x cực nhỏ thì sin(x) xấp xỉ bằng chính x."
+    },
+    {
+      "id": 204,
+      "grade": 11,
+      "level": 1,
+      "topic": "Cấp số nhân",
+      "question": "Cho cấp số nhân (uₙ) có u₁ = 2 và công bội q = 3. Số hạng thứ ba u₃ bằng:",
+      "options": {
+        "A": "18",
+        "B": "12",
+        "C": "8",
+        "D": "54"
+      },
+      "answer": "A",
+      "explanation": "Số hạng tổng quát của cấp số nhân: uₙ = u₁ · qⁿ⁻¹. Với n = 3: u₃ = 2 · 3³⁻¹ = 2 · 9 = 18.",
+      "queen_hint": "Dãy số nhân liên tiếp với 3: 2 → 6 → 18."
+    },
+    {
+      "id": 210,
+      "grade": 11,
+      "level": 1,
+      "topic": "Hình học không gian",
+      "question": "Hai đường thẳng phân biệt cùng vuông góc với một mặt phẳng thì chúng có quan hệ gì với nhau?",
+      "options": {
+        "A": "Vuông góc với nhau",
+        "B": "Cắt nhau",
+        "C": "Trùng nhau",
+        "D": "Song song với nhau"
+      },
+      "answer": "D",
+      "explanation": "Theo định lý quan hệ vuông góc - song song trong không gian: Hai đường thẳng phân biệt cùng vuông góc với một mặt phẳng thì song song với nhau.",
+      "queen_hint": "Hãy tưởng tượng hai cây cột cờ dựng thẳng đứng vuông góc với mặt đất phẳng."
+    },
+    {
+      "id": 202,
+      "grade": 11,
+      "level": 1,
+      "topic": "Phương trình lượng giác",
+      "question": "Nghiệm của phương trình lượng giác cơ bản sin(x) = 0 là:",
+      "options": {
+        "A": "x = π/2 + kπ (k ∈ ℤ)",
+        "B": "x = k2π (k ∈ ℤ)",
+        "C": "x = π/2 + k2π (k ∈ ℤ)",
+        "D": "x = kπ (k ∈ ℤ)"
+      },
+      "answer": "D",
+      "explanation": "Trên đường tròn lượng giác, trục sin là trục tung. Điểm có tung độ bằng 0 là hai điểm mút trên trục hoành: 0 và π, biểu diễn chung là x = kπ (k ∈ ℤ).",
+      "queen_hint": "Các giao điểm của đường tròn lượng giác với trục hoành nằm cách nhau một khoảng π."
+    },
+    {
+      "id": 217,
+      "grade": 11,
+      "level": 2,
+      "topic": "Đạo hàm hàm hợp",
+      "question": "Đạo hàm của hàm số y = (2x + 1)⁵ là:",
+      "options": {
+        "A": "2(2x + 1)⁴",
+        "B": "10(2x + 1)⁴",
+        "C": "10x⁴",
+        "D": "5(2x + 1)⁴"
+      },
+      "answer": "B",
+      "explanation": "Theo quy tắc đạo hàm hàm hợp [uⁿ]' = n · uⁿ⁻¹ · u'. Ở đây u = 2x + 1 ⇒ u' = 2. Do đó y' = 5(2x + 1)⁴ · 2 = 10(2x + 1)⁴.",
+      "queen_hint": "Đừng quên nhân với đạo hàm của biểu thức bên trong ngoặc đơn (u' = 2)."
+    },
+    {
+      "id": 219,
+      "grade": 11,
+      "level": 2,
+      "topic": "Hình học không gian",
+      "question": "Cho hình chóp S.ABCD có đáy ABCD là hình vuông và SA ⊥ (ABCD). Góc giữa đường thẳng SC và mặt phẳng đáy (ABCD) là góc nào?",
+      "options": {
+        "A": "Góc SAC",
+        "B": "Góc SCA",
+        "C": "Góc SCD",
+        "D": "Góc SCB"
+      },
+      "answer": "B",
+      "explanation": "Vì SA ⊥ (ABCD) nên hình chiếu vuông góc của S lên (ABCD) chính là A. Do đó hình chiếu của đoạn thẳng SC lên đáy là AC. Góc giữa SC và đáy chính là góc SCA.",
+      "queen_hint": "Góc giữa đường xiên và mặt đáy là góc tạo bởi đường xiên và hình chiếu của nó trên đáy."
+    },
+    {
+      "id": 213,
+      "grade": 11,
+      "level": 2,
+      "topic": "Ý nghĩa hình học của đạo hàm",
+      "question": "Hệ số góc k của tiếp tuyến với đồ thị hàm số y = x² - 3x + 2 tại điểm có hoành độ x₀ = 2 là:",
+      "options": {
+        "A": "k = -1",
+        "B": "k = 1",
+        "C": "k = 4",
+        "D": "k = 0"
+      },
+      "answer": "B",
+      "explanation": "Đạo hàm y' = 2x - 3. Hệ số góc k = y'(2) = 2(2) - 3 = 4 - 3 = 1.",
+      "queen_hint": "Hệ số góc của tiếp tuyến chính là giá trị của đạo hàm tại điểm tiếp xúc."
+    },
+    {
+      "id": 215,
+      "grade": 11,
+      "level": 2,
+      "topic": "Giới hạn hàm số",
+      "question": "Giá trị của giới hạn lim(x → 2) [(x² - 4) / (x - 2)] bằng:",
+      "options": {
+        "A": "0",
+        "B": "2",
+        "C": "Vô định",
+        "D": "4"
+      },
+      "answer": "D",
+      "explanation": "Dạng vô định 0/0. Phân tích nhân tử tử số: x² - 4 = (x - 2)(x + 2). Rút gọn với mẫu: lim(x → 2) (x + 2) = 2 + 2 = 4.",
+      "queen_hint": "Dùng hằng đẳng thức hiệu hai bình phương để triệt tiêu nhân tử (x - 2) ở mẫu."
+    },
+    {
+      "id": 214,
+      "grade": 11,
+      "level": 2,
+      "topic": "Tiếp tuyến đồ thị hàm số",
+      "question": "Phương trình tiếp tuyến của đồ thị hàm số y = x³ tại điểm M(1; 1) là:",
+      "options": {
+        "A": "y = 3x - 2",
+        "B": "y = x",
+        "C": "y = 3x + 2",
+        "D": "y = 3x - 1"
+      },
+      "answer": "A",
+      "explanation": "Đạo hàm y' = 3x². Tại x₀ = 1, hệ số góc k = y'(1) = 3·1² = 3. Phương trình tiếp tuyến: y - 1 = 3(x - 1) ⇔ y = 3x - 3 + 1 = 3x - 2.",
+      "queen_hint": "Phương trình tiếp tuyến chuẩn: y = f'(x₀)(x - x₀) + y₀."
+    },
+    {
+      "id": 232,
+      "grade": 11,
+      "level": 3,
+      "topic": "Hạ bậc lượng giác",
+      "question": "Công thức hạ bậc của sin²(x) là:",
+      "options": {
+        "A": "(1 - cos(2x)) / 2",
+        "B": "(1 - sin(2x)) / 2",
+        "C": "(1 + cos(2x)) / 2",
+        "D": "1 - cos(2x)"
+      },
+      "answer": "A",
+      "explanation": "Từ công thức cos(2x) = 1 - 2sin²(x) suy ra sin²(x) = (1 - cos(2x)) / 2.",
+      "queen_hint": "Hạ bậc thì góc nhân đôi, và sin mang dấu trừ ở giữa."
+    },
+    {
+      "id": 228,
+      "grade": 11,
+      "level": 3,
+      "topic": "Dãy số truy hồi",
+      "question": "Cho dãy số (uₙ) xác định bởi u₁ = 1 và uₙ₊₁ = 2uₙ + 1 với mọi n ≥ 1. Công thức số hạng tổng quát uₙ là:",
+      "options": {
+        "A": "uₙ = 2ⁿ⁻¹ + 1",
+        "B": "uₙ = 2ⁿ - 1",
+        "C": "uₙ = 2ⁿ⁺¹ - 1",
+        "D": "uₙ = 2ⁿ"
+      },
+      "answer": "B",
+      "explanation": "Cộng 1 vào hai vế: uₙ₊₁ + 1 = 2(uₙ + 1). Đặt vₙ = uₙ + 1 là CSN có v₁ = 2 và công bội q = 2 ⇒ vₙ = 2ⁿ ⇒ uₙ = 2ⁿ - 1. Thử lại: u₁ = 1, u₂ = 3, u₃ = 7 đúng.",
+      "queen_hint": "Thử vài số hạng đầu: 1, 3, 7, 15... Dễ thấy đều kém lũy thừa của 2 đúng 1 đơn vị."
+    },
+    {
+      "id": 227,
+      "grade": 11,
+      "level": 3,
+      "topic": "Giới hạn vô định nâng cao",
+      "question": "Giá trị của giới hạn lim(x → 0) [(√(1 + 2x) - 1) / x] bằng:",
+      "options": {
+        "A": "1",
+        "B": "0.5",
+        "C": "2",
+        "D": "0"
+      },
+      "answer": "A",
+      "explanation": "Nhân liên hợp tử và mẫu với (√(1 + 2x) + 1): Tử số = (1 + 2x) - 1 = 2x. Rút gọn x: lim(x → 0) [2 / (√(1 + 2x) + 1)] = 2 / (1 + 1) = 1.",
+      "queen_hint": "Kỹ thuật nhân lượng liên hợp để khử căn thức và làm xuất hiện nhân tử triệt tiêu."
+    },
+    {
+      "id": 223,
+      "grade": 11,
+      "level": 3,
+      "topic": "Xác suất có điều kiện",
+      "question": "Cho hai biến cố A và B có P(B) = 0.5 và P(A ∩ B) = 0.2. Xác suất có điều kiện P(A|B) bằng:",
+      "options": {
+        "A": "0.4",
+        "B": "0.7",
+        "C": "0.1",
+        "D": "0.25"
+      },
+      "answer": "A",
+      "explanation": "Định lý xác suất có điều kiện: P(A|B) = P(A ∩ B) / P(B) = 0.2 / 0.5 = 0.4.",
+      "queen_hint": "Xác suất của A biết rằng B đã xảy ra bằng xác suất đồng thời chia cho xác suất của B."
+    },
+    {
+      "id": 231,
+      "grade": 11,
+      "level": 3,
+      "topic": "Xác suất & Biến cố độc lập",
+      "question": "Hai xạ thủ cùng bắn độc lập vào một bia. Xác suất bắn trúng của xạ thủ thứ nhất là 0.7 và xạ thủ thứ hai là 0.8. Xác suất để có ít nhất một xạ thủ bắn trúng bia là:",
+      "options": {
+        "A": "0.90",
+        "B": "0.56",
+        "C": "0.85",
+        "D": "0.94"
+      },
+      "answer": "D",
+      "explanation": "Xác suất bắn trượt của xạ thủ 1 là 1 - 0.7 = 0.3. Của xạ thủ 2 là 1 - 0.8 = 0.2. Vì hai người độc lập nên xác suất cả hai cùng trượt là 0.3 × 0.2 = 0.06. Xác suất có ít nhất 1 người trúng: 1 - 0.06 = 0.94.",
+      "queen_hint": "Dùng biến cố đối 'cả hai người đều bắn trượt' rồi lấy 1 trừ đi."
+    }
+  ],
+  "backup_pool": {
+    "easy": [
+      {
+        "id": 209,
+        "grade": 11,
+        "level": 1,
+        "topic": "Đạo hàm lượng giác",
+        "question": "Đạo hàm của hàm số f(x) = tan(x) trên tập xác định là:",
+        "options": {
+          "A": "cot(x)",
+          "B": "1 / sin²(x)",
+          "C": "-1 / cos²(x)",
+          "D": "1 / cos²(x)"
+        },
+        "answer": "D",
+        "explanation": "(tan x)' = 1 / cos² x = 1 + tan² x.",
+        "queen_hint": "Đạo hàm của tan x bằng nghịch đảo của bình phương cos x."
+      },
+      {
+        "id": 203,
+        "grade": 11,
+        "level": 1,
+        "topic": "Dãy số & Cấp số cộng",
+        "question": "Cho cấp số cộng (uₙ) có số hạng đầu u₁ = 3 và công sai d = 2. Số hạng thứ tư u₄ bằng:",
+        "options": {
+          "A": "7",
+          "B": "9",
+          "C": "11",
+          "D": "8"
+        },
+        "answer": "B",
+        "explanation": "Số hạng tổng quát của cấp số cộng: uₙ = u₁ + (n - 1)d. Với n = 4: u₄ = 3 + (4 - 1)·2 = 3 + 6 = 9.",
+        "queen_hint": "Từ số đầu tiên 3, ta cộng thêm 3 lần công sai 2: 3 + 2 + 2 + 2 = 9."
+      },
+      {
+        "id": 211,
+        "grade": 11,
+        "level": 1,
+        "topic": "Hình học không gian",
+        "question": "Nếu một đường thẳng vuông góc với hai đường thẳng cắt nhau cùng nằm trong một mặt phẳng thì đường thẳng đó:",
+        "options": {
+          "A": "Song song với mặt phẳng đó",
+          "B": "Vuông góc với mặt phẳng đó",
+          "C": "Nằm trong mặt phẳng đó",
+          "D": "Tạo với mặt phẳng góc 45°"
+        },
+        "answer": "B",
+        "explanation": "Định lý cơ bản chứng minh đường thẳng vuông góc mặt phẳng: Nếu đường thẳng d vuông góc với hai đường thẳng cắt nhau a và b nằm trong mặt phẳng (P) thì d ⊥ (P).",
+        "queen_hint": "Hai đường thẳng cắt nhau tạo nên một mặt phẳng xác định duy nhất."
+      },
+      {
+        "id": 205,
+        "grade": 11,
+        "level": 1,
+        "topic": "Giới hạn dãy số",
+        "question": "Giá trị của giới hạn lim (1 / n²) khi n tiến tới dương vô cùng bằng:",
+        "options": {
+          "A": "1",
+          "B": "+∞",
+          "C": "Không tồn tại",
+          "D": "0"
+        },
+        "answer": "D",
+        "explanation": "Khi mẫu số n² tăng dần tới vô cùng, phân số 1/n² tiến dần về 0 theo định lý giới hạn cơ bản.",
+        "queen_hint": "Một chia cho một đại lượng khổng lồ vô hạn sẽ triệt tiêu về số 0."
+      },
+      {
+        "id": 207,
+        "grade": 11,
+        "level": 1,
+        "topic": "Quy tắc tính đạo hàm",
+        "question": "Đạo hàm của hàm số f(x) = x⁴ là:",
+        "options": {
+          "A": "4x³",
+          "B": "3x⁴",
+          "C": "4x",
+          "D": "x³ / 4"
+        },
+        "answer": "A",
+        "explanation": "Theo quy tắc lũy thừa (xⁿ)' = n · xⁿ⁻¹, ta có đạo hàm của x⁴ là 4 · x³.",
+        "queen_hint": "Số mũ 4 hạ xuống trước làm hệ số và số mũ giảm đi 1 đơn vị."
+      },
+      {
+        "id": 208,
+        "grade": 11,
+        "level": 1,
+        "topic": "Đạo hàm lượng giác",
+        "question": "Đạo hàm của hàm số f(x) = cos(x) là:",
+        "options": {
+          "A": "sin(x)",
+          "B": "-sin(x)",
+          "C": "-cos(x)",
+          "D": "tan(x)"
+        },
+        "answer": "B",
+        "explanation": "Đạo hàm của hàm cosin luôn có dấu trừ đi kèm: (cos x)' = -sin x.",
+        "queen_hint": "Nhớ câu quy tắc: 'Đạo hàm của cos thì sinh dấu trừ (-sin)'."
+      }
+    ],
+    "medium": [
+      {
+        "id": 212,
+        "grade": 11,
+        "level": 2,
+        "topic": "Cấp số cộng",
+        "question": "Tổng 10 số hạng đầu tiên của cấp số cộng có u₁ = 1 và công sai d = 3 bằng:",
+        "options": {
+          "A": "280",
+          "B": "150",
+          "C": "145",
+          "D": "120"
+        },
+        "answer": "C",
+        "explanation": "Áp dụng công thức Sₙ = n/2 · [2u₁ + (n - 1)d]. Với n = 10: S₁₀ = (10/2) · [2·1 + 9·3] = 5 · [2 + 27] = 5 · 29 = 145.",
+        "queen_hint": "Công thức của thần đồng Carl Friedrich Gauss: lấy số đầu cộng số cuối nhân số phần tử chia 2."
+      },
+      {
+        "id": 221,
+        "grade": 11,
+        "level": 2,
+        "topic": "Công thức nhân đôi lượng giác",
+        "question": "Biểu thức cos(2x) bằng biểu thức nào sau đây?",
+        "options": {
+          "A": "cos²(x) - sin²(x)",
+          "B": "2sin(x)cos(x)",
+          "C": "cos²(x) + sin²(x)",
+          "D": "2cos(x)"
+        },
+        "answer": "A",
+        "explanation": "Công thức nhân đôi: cos(2x) = cos²(x) - sin²(x) = 2cos²(x) - 1 = 1 - 2sin²(x).",
+        "queen_hint": "Hãy phân biệt: cos²x + sin²x luôn bằng 1, còn cos²x - sin²x chính là cos 2x."
+      },
+      {
+        "id": 216,
+        "grade": 11,
+        "level": 2,
+        "topic": "Cấp số nhân lùi vô hạn",
+        "question": "Tổng của cấp số nhân lùi vô hạn: S = 1 + 1/2 + 1/4 + 1/8 + ... có giá trị là:",
+        "options": {
+          "A": "1.5",
+          "B": "Không hội tụ",
+          "C": "3",
+          "D": "2"
+        },
+        "answer": "D",
+        "explanation": "Cấp số nhân có u₁ = 1 và công bội q = 1/2 (|q| < 1). Tổng lùi vô hạn S = u₁ / (1 - q) = 1 / (1 - 1/2) = 1 / (1/2) = 2.",
+        "queen_hint": "Nghịch lý Zeno về Asin và chú rùa: tổng vô số phân nửa quãng đường đúng bằng 2 lần bước đầu tiên."
+      },
+      {
+        "id": 218,
+        "grade": 11,
+        "level": 2,
+        "topic": "Đạo hàm căn thức",
+        "question": "Đạo hàm của hàm số y = √(x² + 1) là:",
+        "options": {
+          "A": "1 / (2√(x² + 1))",
+          "B": "x / (x² + 1)",
+          "C": "2x / √(x² + 1)",
+          "D": "x / √(x² + 1)"
+        },
+        "answer": "D",
+        "explanation": "Quy tắc đạo hàm căn thức [√u]' = u' / (2√u). Ở đây u = x² + 1 ⇒ u' = 2x. Ta được y' = 2x / (2√(x² + 1)) = x / √(x² + 1).",
+        "queen_hint": "Rút gọn thừa số 2 ở cả tử số và mẫu số."
+      },
+      {
+        "id": 222,
+        "grade": 11,
+        "level": 2,
+        "topic": "Hàm số liên tục",
+        "question": "Hàm số f(x) liên tục tại điểm x₀ khi và chỉ khi thỏa mãn điều kiện nào sau đây?",
+        "options": {
+          "A": "lim(x → x₀) f(x) = f(x₀)",
+          "B": "f'(x₀) = 0",
+          "C": "lim(x → x₀) f(x) = 0",
+          "D": "f(x₀) > 0"
+        },
+        "answer": "A",
+        "explanation": "Định nghĩa hàm số liên tục: f(x) xác định tại x₀, tồn tại giới hạn khi x → x₀ và giới hạn này bằng đúng giá trị hàm số f(x₀).",
+        "queen_hint": "Đồ thị không bị 'đứt gãy' tại điểm đó nghĩa là giới hạn hai phía trùng với điểm cắm chốt f(x₀)."
+      },
+      {
+        "id": 220,
+        "grade": 11,
+        "level": 2,
+        "topic": "Công thức cộng lượng giác",
+        "question": "Công thức lượng giác nào sau đây là đúng đối với sin(a + b)?",
+        "options": {
+          "A": "sin(a)cos(b) + cos(a)sin(b)",
+          "B": "sin(a)cos(b) - cos(a)sin(b)",
+          "C": "sin(a)sin(b) + cos(a)cos(b)",
+          "D": "cos(a)cos(b) - sin(a)sin(b)"
+        },
+        "answer": "A",
+        "explanation": "Công thức cộng sin: sin(a + b) = sin a cos b + cos a sin b (Sin thì sin cos cos sin).",
+        "queen_hint": "Khẩu quyết lượng giác quen thuộc: 'Sin thì sin cos cos sin, dấu cùng'."
+      }
+    ],
+    "hard": [
+      {
+        "id": 225,
+        "grade": 11,
+        "level": 3,
+        "topic": "Hình học không gian",
+        "question": "Cho tứ diện đều ABCD cạnh a. Khoảng cách giữa hai đường thẳng chéo nhau AB và CD bằng:",
+        "options": {
+          "A": "a√3 / 2",
+          "B": "a√2 / 2",
+          "C": "a√6 / 3",
+          "D": "a / 2"
+        },
+        "answer": "B",
+        "explanation": "Gọi M, N lần lượt là trung điểm của AB và CD. Đoạn MN là đoạn vuông góc chung của AB và CD. Tam giác MCD cân tại M có MC = MD = a√3/2. Do đó MN = √(MC² - NC²) = √((3a²/4) - (a²/4)) = √(2a²/4) = a√2/2.",
+        "queen_hint": "Đoạn vuông góc chung nối trung điểm của hai cạnh đối diện trong tứ diện đều."
+      },
+      {
+        "id": 233,
+        "grade": 11,
+        "level": 3,
+        "topic": "Ứng dụng vật lý của đạo hàm",
+        "question": "Một chất điểm chuyển động có phương trình s(t) = t³ - 3t² + 5 (s tính bằng mét, t tính bằng giây). Gia tốc tức thời của chất điểm tại thời điểm t = 3s bằng:",
+        "options": {
+          "A": "9 m/s²",
+          "B": "12 m/s²",
+          "C": "6 m/s²",
+          "D": "18 m/s²"
+        },
+        "answer": "B",
+        "explanation": "Vận tốc v(t) = s'(t) = 3t² - 6t. Gia tốc a(t) = v'(t) = s''(t) = 6t - 6. Tại t = 3: a(3) = 6·3 - 6 = 18 - 6 = 12 m/s².",
+        "queen_hint": "Gia tốc là đạo hàm cấp hai của quãng đường theo thời gian: a = s''(t)."
+      },
+      {
+        "id": 230,
+        "grade": 11,
+        "level": 3,
+        "topic": "Hình học không gian",
+        "question": "Cho hình lập phương ABCD.A'B'C'D' cạnh a. Góc giữa hai đường thẳng AC và A'D bằng:",
+        "options": {
+          "A": "60°",
+          "B": "30°",
+          "C": "90°",
+          "D": "45°"
+        },
+        "answer": "A",
+        "explanation": "Vì A'D // B'C nên góc giữa AC và A'D bằng góc giữa AC và B'C. Tam giác ACB' có ba cạnh AC, CB', B'A đều là các đường chéo của các mặt vuông cạnh a nên AC = CB' = B'A = a√2. Tam giác ACB' đều, do đó góc bằng 60°.",
+        "queen_hint": "Đưa về tam giác tạo bởi ba đường chéo của ba mặt hình lập phương, đó là một tam giác đều!"
+      },
+      {
+        "id": 224,
+        "grade": 11,
+        "level": 3,
+        "topic": "Đạo hàm phân thức bậc nhất",
+        "question": "Đạo hàm của hàm số y = (2x - 1) / (x + 3) là:",
+        "options": {
+          "A": "7 / (x + 3)²",
+          "B": "-7 / (x + 3)²",
+          "C": "5 / (x + 3)²",
+          "D": "1 / (x + 3)²"
+        },
+        "answer": "A",
+        "explanation": "Áp dụng công thức tính nhanh đạo hàm phân thức bậc nhất: ((ax + b)/(cx + d))' = (ad - bc) / (cx + d)². Ở đây ad - bc = 2·3 - (-1)·1 = 6 + 1 = 7. Vậy y' = 7 / (x + 3)².",
+        "queen_hint": "Quy tắc đường chéo huyền trừ sắc: 2 × 3 trừ đi (-1 × 1) = 6 + 1 = 7."
+      },
+      {
+        "id": 226,
+        "grade": 11,
+        "level": 3,
+        "topic": "Phương trình lượng giác nâng cao",
+        "question": "Số nghiệm của phương trình sin(x) + cos(x) = √2 trên đoạn [0; 2π] là:",
+        "options": {
+          "A": "0",
+          "B": "1",
+          "C": "2",
+          "D": "4"
+        },
+        "answer": "B",
+        "explanation": "Biến đổi: √2 sin(x + π/4) = √2 ⇔ sin(x + π/4) = 1 ⇔ x + π/4 = π/2 + k2π ⇔ x = π/4 + k2π. Trong đoạn [0; 2π] chỉ có k = 0 cho nghiệm x = π/4 duy nhất.",
+        "queen_hint": "Biểu thức sin x + cos x đạt giá trị cực đại bằng √2 khi và chỉ khi x = π/4."
+      },
+      {
+        "id": 229,
+        "grade": 11,
+        "level": 3,
+        "topic": "Đạo hàm cấp cao",
+        "question": "Đạo hàm cấp hai y'' của hàm số y = sin(2x) là:",
+        "options": {
+          "A": "-4 sin(2x)",
+          "B": "-2 sin(2x)",
+          "C": "-4 cos(2x)",
+          "D": "4 cos(2x)"
+        },
+        "answer": "A",
+        "explanation": "Đạo hàm cấp một: y' = 2 cos(2x). Đạo hàm cấp hai: y'' = 2 · (-2 sin(2x)) = -4 sin(2x).",
+        "queen_hint": "Mỗi lần lấy đạo hàm, hệ số 2 bên trong hàm góc lại được nhân thêm ra ngoài."
+      }
+    ]
+  }
+}

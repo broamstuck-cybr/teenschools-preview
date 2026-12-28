@@ -1,0 +1,891 @@
+{
+  "id": 11,
+  "slug": "ham-trong-python-def-return",
+  "number": "11",
+  "title": "Hàm trong Python (def và return)",
+  "subtitle": "Tư duy chương trình con, hàm có sẵn vs hàm tự định nghĩa, cú pháp def và câu lệnh return",
+  "category": "CHƯƠNG 4: HÀM & PHẠM VI BIẾN",
+  "sgk_ref": "SGK Tin học 10 KNTT – Bài 26",
+  "xp": 85,
+  "summary": "Bước vào tư duy lập trình cấu trúc với hàm (Function): hiểu lợi ích chia nhỏ bài toán, cú pháp định nghĩa `def`, cơ chế trả giá trị `return` (1 hoặc nhiều giá trị) và tái sử dụng hàm.",
+  "objectives": {
+    "knowledge": [
+      "Hiểu khái niệm hàm (chương trình con), phân biệt hàm thiết kế sẵn (built-in) và hàm tự định nghĩa.",
+      "Nắm vững cú pháp `def <tên_hàm>(<tham_số>):`, cơ chế trả về giá trị bằng `return` và giá trị mặc định `None`."
+    ],
+    "skills": [
+      "Thiết kế và gọi được hàm kiểm tra điều kiện (trả về `bool`), hàm tính toán (trả về số/nhiều giá trị) và kết hợp hàm trong chương trình chính."
+    ],
+    "attitude": [
+      "Hình thành thói quen phân rã bài toán thành các hàm nhỏ gọn, độc lập và dễ kiểm thử."
+    ]
+  },
+  "theory_sections": [
+    {
+      "heading": "1. Khái niệm Hàm và cú pháp định nghĩa def",
+      "content": "<p class=\"leading-relaxed\"><strong>Hàm (Function)</strong> là một khối lệnh được đặt tên nhằm thực hiện một nhiệm vụ trọn vẹn và có thể gọi lại nhiều lần. Python có sẵn nhiều hàm chuẩn (<code>print, input, len, sum, min, max, abs</code>...) và cho phép lập trình viên <strong>tự định nghĩa hàm</strong> bằng từ khóa <code>def</code>:</p><div class=\"p-3 my-2 rounded-xl bg-slate-950 border border-sky-500/30 font-mono text-sm text-sky-300\">def &lt;tên_hàm&gt;(&lt;danh_sách_tham_số&gt;):<br>&nbsp;&nbsp;&nbsp;&nbsp;&lt;các_câu_lệnh_thân_hàm&gt;<br>&nbsp;&nbsp;&nbsp;&nbsp;return &lt;giá_trị_trả_về&gt;</div><figure class=\"my-4 p-3 rounded-2xl bg-slate-950/90 border border-slate-800/90 text-center\"><img src=\"assets/images/python/hinh_py_b11.svg\" alt=\"Hình 11.1: Mô hình hộp đen của Hàm trong Python (def và return)\" class=\"mx-auto rounded-xl max-w-full shadow-lg\" loading=\"lazy\"><figcaption class=\"caption-text italic text-slate-400 mt-2\">Hình 11.1: Mô hình hộp đen của Hàm trong Python (def và return)</figcaption></figure>"
+    },
+    {
+      "heading": "2. Phân biệt hàm có return và hàm không return",
+      "content": "<ul class=\"list-disc pl-5 space-y-1.5 text-slate-200\"><li><strong>Hàm có <code>return</code>:</strong> Trả kết quả về ngay tại vị trí gọi (và kết thúc hàm lập tức). Có thể trả về <strong>nhiều giá trị</strong> cùng lúc: <code>return cv, dt</code>.</li><li><strong>Hàm không có <code>return</code>:</strong> Thực hiện tác vụ (như in màn hình) và mặc định trả về <code>None</code>.</li><li><strong>Tránh nhầm lẫn:</strong> <code>print()</code> chỉ hiển thị ra màn hình, không trả giá trị cho biến nhận.</li></ul>",
+      "code_sample": "# Định nghĩa hàm kiểm tra số nguyên tố và đếm SNT trong đoạn [1..N]\ndef la_nguyen_to(n):\n    if n < 2:\n        return False\n    for i in range(2, int(n ** 0.5) + 1):\n        if n % i == 0:\n            return False\n    return True\n\nN = int(input())\nds = [x for x in range(1, N + 1) if la_nguyen_to(x)]\nprint(\"Cac SNT:\", ds)\nprint(\"So luong:\", len(ds))",
+      "sample_stdin": "20\n",
+      "sample_output": "Cac SNT: [2, 3, 5, 7, 11, 13, 17, 19]\nSo luong: 8"
+    }
+  ],
+  "practice": {
+    "code_samples": [
+      {
+        "title": "Code mẫu 1: Hàm trả về đồng thời chu vi và diện tích hình chữ nhật",
+        "description": "Minh họa trả về 2 giá trị qua một câu lệnh return và giải nén khi gọi.",
+        "code": "def tinh_hcn(dai, rong):\n    cv = (dai + rong) * 2\n    dt = dai * rong\n    return cv, dt\n\na = float(input())\nb = float(input())\nchu_vi, dien_tich = tinh_hcn(a, b)\nprint(f\"Chu vi: {chu_vi:.1f} | Dien tich: {dien_tich:.1f}\")",
+        "sample_stdin": "6.5\n4.0\n",
+        "output": "Chu vi: 21.0 | Dien tich: 26.0"
+      },
+      {
+        "title": "Code mẫu 2: Hàm tính tổng các chữ số dùng lại cho nhiều số",
+        "description": "Định nghĩa 1 lần, gọi lại nhiều lần cho từng số trong danh sách.",
+        "code": "def tong_chu_so(n):\n    s = 0\n    while n > 0:\n        s += n % 10\n        n //= 10\n    return s\n\nfor x in [123, 456, 2026]:\n    print(f\"tong_chu_so({x}) = {tong_chu_so(x)}\")",
+        "sample_stdin": "",
+        "output": "tong_chu_so(123) = 6\ntong_chu_so(456) = 15\ntong_chu_so(2026) = 10"
+      }
+    ],
+    "exercises": [
+      {
+        "id": 1,
+        "level": "Mức 1 (Nhận biết)",
+        "title": "Bài 1: Hàm kiểm tra số chẵn",
+        "description": "Viết hàm `la_chan(n)` trả về `True` nếu `n` chẵn, `False` nếu `n` lẻ. Nhập số nguyên `n`, gọi hàm và in `CHAN` nếu hàm trả `True`, ngược lại in `LE`.",
+        "sample_input": "18",
+        "sample_output": "CHAN",
+        "starter_code": "def la_chan(n):\n    # Viết lệnh return:\n    pass\n\nn = int(input())\nprint(\"CHAN\" if la_chan(n) else \"LE\")",
+        "hint": "Bên trong hàm chỉ cần `return n % 2 == 0`.",
+        "test_cases": [
+          {
+            "input": "18\n",
+            "expected": "CHAN"
+          },
+          {
+            "input": "11\n",
+            "expected": "LE"
+          },
+          {
+            "input": "0\n",
+            "expected": "CHAN"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "level": "Mức 2 (Thông hiểu)",
+        "title": "Bài 2: Hàm tính giai thừa và tổng hai giai thừa",
+        "description": "Viết hàm `giai_thua(n)` trả về $n!$. Nhập 2 số nguyên không âm `a, b` trên 2 dòng, dùng hàm tính và in ra `a! + b!`.",
+        "sample_input": "4\n5",
+        "sample_output": "144",
+        "starter_code": "def giai_thua(n):\n    # Tính và trả về n!\n    pass\n\na = int(input())\nb = int(input())\nprint(giai_thua(a) + giai_thua(b))",
+        "hint": "Trong giai_thua(n), khởi tạo p = 1; lặp i từ 1 đến n nhân dồn p *= i; return p.",
+        "test_cases": [
+          {
+            "input": "4\n5\n",
+            "expected": "144"
+          },
+          {
+            "input": "0\n3\n",
+            "expected": "7"
+          },
+          {
+            "input": "5\n5\n",
+            "expected": "240"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "level": "Mức 3 (Vận dụng thấp)",
+        "title": "Bài 3: Hàm tìm số lớn nhất trong danh sách",
+        "description": "Viết hàm `tim_max(ds)` (không dùng hàm `max()` có sẵn) trả về số lớn nhất của danh sách số nguyên `ds`. Nhập 1 dòng số nguyên, gọi hàm và in kết quả.",
+        "sample_input": "7 19 3 25 12",
+        "sample_output": "25",
+        "starter_code": "def tim_max(ds):\n    # Duyệt ds tìm số lớn nhất và return:\n    pass\n\na = list(map(int, input().split()))\nprint(tim_max(a))",
+        "hint": "Khởi tạo m = ds[0]; duyệt x in ds: nếu x > m thì m = x; return m.",
+        "test_cases": [
+          {
+            "input": "7 19 3 25 12\n",
+            "expected": "25"
+          },
+          {
+            "input": "-8 -2 -15\n",
+            "expected": "-2"
+          },
+          {
+            "input": "42\n",
+            "expected": "42"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "level": "Mức 4 (Vận dụng)",
+        "title": "Bài 4: Hàm kiểm tra số nguyên tố và đếm SNT trong danh sách",
+        "description": "Viết hàm `la_snt(n)` trả về `True/False`. Nhập 1 dòng gồm các số nguyên. Đếm và in ra có bao nhiêu số nguyên tố trong danh sách đó.",
+        "sample_input": "1 2 3 4 5 9 11 15 17",
+        "sample_output": "5",
+        "starter_code": "def la_snt(n):\n    # Kiểm tra n có phải số nguyên tố không:\n    pass\n\na = list(map(int, input().split()))\n# Đếm số phần tử thỏa la_snt(x):\n",
+        "hint": "Với n < 2 trả False; kiểm tra ước từ 2 đến int(n**0.5).",
+        "test_cases": [
+          {
+            "input": "1 2 3 4 5 9 11 15 17\n",
+            "expected": "5"
+          },
+          {
+            "input": "0 1 4 6 8 9\n",
+            "expected": "0"
+          },
+          {
+            "input": "2 7 13 19\n",
+            "expected": "4"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "level": "Mức 5 (Vận dụng cao)",
+        "title": "Bài 5: Hàm trả về ƯCLN và rút gọn phân số",
+        "description": "Viết hàm `ucln(a, b)` trả về ƯCLN của hai số nguyên dương. Nhập tử số `tu` và mẫu số `mau` (đều nguyên dương) trên 2 dòng. Dùng hàm để rút gọn phân số và in ra dạng `tu_moi/mau_moi`.",
+        "sample_input": "18\n24",
+        "sample_output": "3/4",
+        "starter_code": "def ucln(a, b):\n    # Thuật toán Euclid:\n    pass\n\ntu = int(input())\nmau = int(input())\n# Chia cả tử và mẫu cho g = ucln(tu, mau):\n",
+        "hint": "g = ucln(tu, mau); print(f\"{tu // g}/{mau // g}\")",
+        "test_cases": [
+          {
+            "input": "18\n24\n",
+            "expected": "3/4"
+          },
+          {
+            "input": "7\n13\n",
+            "expected": "7/13"
+          },
+          {
+            "input": "100\n25\n",
+            "expected": "4/1"
+          }
+        ]
+      }
+    ]
+  },
+  "exam": {
+    "mcq_questions": [
+      {
+        "id": 1,
+        "question": "Từ khóa nào được sử dụng để định nghĩa một hàm tự thiết kế trong Python?",
+        "options": [
+          "def",
+          "func",
+          "function",
+          "define"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 2,
+        "question": "Cú pháp định nghĩa hàm nào sau đây VIẾT ĐÚNG trong Python?",
+        "options": [
+          "define tinh_tong(a, b): return a + b",
+          "function tinh_tong(a, b) { return a + b }",
+          "def tinh_tong(a, b):\n    return a + b",
+          "def tinh_tong(a, b)\n    return a + b"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 3,
+        "question": "Lợi ích lớn nhất của việc chia chương trình lớn thành các hàm (chương trình con) là gì?",
+        "options": [
+          "Loại bỏ hoàn toàn nhu cầu dùng biến",
+          "Bắt buộc để Python chạy được câu lệnh print()",
+          "Giúp không cần kiểm thử chương trình",
+          "Dễ đọc, dễ bảo trì, chia nhỏ bài toán phức tạp và tái sử dụng mã lệnh nhiều lần"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 4,
+        "question": "Trong các hàm sau đây, hàm nào là hàm THIẾT KẾ SẴN (built-in) của Python?",
+        "options": [
+          "phan_tich()",
+          "len(), print(), input(), max(), abs()",
+          "tinh_dien_tich()",
+          "la_so_nguyen_to()"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 5,
+        "question": "Câu lệnh `return` bên trong thân hàm có tác dụng gì?",
+        "options": [
+          "In giá trị ra màn hình và tiếp tục chạy các dòng lệnh dưới return",
+          "Lặp lại thân hàm từ đầu",
+          "Xóa toàn bộ biến toàn cục",
+          "Trả giá trị kết quả về nơi gọi hàm và kết thúc việc thực hiện hàm ngay lập tức"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 6,
+        "question": "Nếu một hàm tự định nghĩa KHÔNG có câu lệnh `return` (hoặc chỉ viết `return` trống), giá trị hàm trả về mặc định là gì?",
+        "options": [
+          "None",
+          "0",
+          "False",
+          "\"\""
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 7,
+        "question": "Đoạn mã sau in ra gì?\n```python\ndef binh_phuong(x):\n    return x * x\nprint(binh_phuong(6))\n```",
+        "options": [
+          "None",
+          "12",
+          "6",
+          "36"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 8,
+        "question": "Điều gì xảy ra nếu chỉ định nghĩa `def chao(): print(\"Hi\")` mà KHÔNG gọi hàm `chao()` trong chương trình?",
+        "options": [
+          "Tự động in ra `Hi` ngay khi định nghĩa",
+          "Báo lỗi SyntaxError",
+          "Chương trình chạy bình thường nhưng không in ra chữ `Hi`",
+          "Lặp vô hạn"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 9,
+        "question": "Đoạn mã sau in ra màn hình gì?\n```python\ndef f(x):\n    return x + 1\n    return x + 10\nprint(f(5))\n```",
+        "options": [
+          "Báo lỗi",
+          "15",
+          "6",
+          "6 và 15"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 10,
+        "question": "Điểm khác nhau cơ bản giữa `print(kq)` và `return kq` bên trong hàm là gì?",
+        "options": [
+          "print() chỉ dùng ngoài hàm",
+          "return tự động in ra màn hình còn print thì không",
+          "print() chỉ hiển thị ra màn hình (hàm vẫn trả None); return trả giá trị về để gán biến hoặc dùng tiếp trong biểu thức",
+          "Hai lệnh hoàn toàn giống nhau"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 11,
+        "question": "Đoạn mã sau in ra giá trị nào?\n```python\ndef demo(a, b):\n    print(a + b)\nkq = demo(3, 4)\nprint(kq)\n```",
+        "options": [
+          "Dòng 1 in 7, dòng 2 in 7",
+          "Chỉ in 7",
+          "Báo lỗi",
+          "Dòng 1 in 7, dòng 2 in None"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 12,
+        "question": "Tên hàm trong Python phải tuân theo quy tắc đặt tên nào?",
+        "options": [
+          "Được phép chứa dấu cách ở giữa tên hàm",
+          "Bắt buộc có số ở cuối tên hàm",
+          "Giống quy tắc đặt tên biến: chữ cái, chữ số, `_`, không bắt đầu bằng số, không trùng từ khóa",
+          "Bắt buộc bắt đầu bằng chữ hoa"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 13,
+        "question": "Cho hàm `def la_chan(n): return n % 2 == 0`. Kết quả của `la_chan(14)` và `la_chan(9)` lần lượt là gì?",
+        "options": [
+          "14 và 9",
+          "0 và 1",
+          "True và False",
+          "False và True"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 14,
+        "question": "Một hàm trong Python có thể gọi một hàm khác đã định nghĩa trước đó không?",
+        "options": [
+          "Có, hoàn toàn được phép (giúp xây dựng bài toán lớn từ các hàm nhỏ)",
+          "Báo lỗi SyntaxError",
+          "Không bao giờ được phép",
+          "Chỉ gọi được hàm print()"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 15,
+        "question": "Đoạn mã sau in ra gì?\n```python\ndef g(x):\n    return 2 * x + 1\nprint(g(g(2)))\n```",
+        "options": [
+          "7",
+          "11",
+          "9",
+          "5"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 16,
+        "question": "Để dùng các hàm toán học như `sqrt()` (căn bậc hai) từ thư viện chuẩn `math`, câu lệnh nào ĐÚNG?",
+        "options": [
+          "include math",
+          "import math rồi gọi math.sqrt(16)",
+          "Gọi trực tiếp sqrt(16) không cần import",
+          "def math.sqrt(16):"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 17,
+        "question": "Giá trị trả về của hàm có sẵn `abs(-15)` là bao nhiêu?",
+        "options": [
+          "15.0",
+          "15",
+          "0",
+          "-15"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 18,
+        "question": "Hàm tự định nghĩa trong Python có thể trả về ĐỒNG THỜI nhiều giá trị không (ví dụ `return chu_vi, dien_tich`)?",
+        "options": [
+          "Có, Python đóng gói chúng thành một bộ (tuple) và có thể gán đồng thời `cv, dt = hcn(5, 3)`",
+          "Báo lỗi SyntaxError",
+          "Không, bắt buộc chỉ trả về 1 số duy nhất",
+          "Phải dùng 2 lệnh return liên tiếp"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 19,
+        "question": "Khi định nghĩa hàm không có tham số nào, cách viết tiêu đề hàm nào ĐÚNG?",
+        "options": [
+          "def ():",
+          "def in_khung[]:",
+          "def in_khung:",
+          "def in_khung():"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 20,
+        "question": "Đoạn mã sau in ra bao nhiêu?\n```python\ndef max2(a, b):\n    if a > b:\n        return a\n    return b\nprint(max2(7, max2(12, 5)))\n```",
+        "options": [
+          "12",
+          "7",
+          "5",
+          "24"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 21,
+        "question": "Trong cấu trúc chương trình Python, thông thường định nghĩa hàm `def ...` nên đặt ở đâu so với lời gọi hàm?",
+        "options": [
+          "Đặt ở bất kì vị trí nào kể cả sau lời gọi",
+          "Đặt ở cuối tệp sau khi đã gọi hàm",
+          "Đặt trong chú thích #",
+          "Đặt trước (phía trên) vị trí gọi hàm đó trong tệp chương trình"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 22,
+        "question": "Cho hàm `def tong_den(n): return n * (n + 1) // 2`. Giá trị `tong_den(10)` bằng bao nhiêu?",
+        "options": [
+          "50",
+          "55",
+          "45",
+          "100"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 23,
+        "question": "Hàm nào sau đây kiểm tra ĐÚNG số nguyên `n` có phải SỐ NGUYÊN TỐ hay không?",
+        "options": [
+          "def la_snt(n): return n > 1",
+          "def la_snt(n):\n    if n < 2: return False\n    for i in range(2, int(n**0.5) + 1):\n        if n % i == 0: return False\n    return True",
+          "def la_snt(n): return n % 2 != 0",
+          "def la_snt(n):\n    for i in range(1, n): return n % i != 0"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 24,
+        "question": "Nếu gọi một hàm chưa từng được định nghĩa trước đó (ví dụ `tinh_abc(5)`), Python báo lỗi gì?",
+        "options": [
+          "NameError",
+          "ZeroDivisionError",
+          "IndexError",
+          "SyntaxError"
+        ],
+        "level": "Nhận biết"
+      }
+    ],
+    "true_false_questions": [
+      {
+        "id": 1,
+        "question": "Xét các phát biểu về hàm (Function) trong Python:",
+        "context": "Xét các phát biểu về hàm (Function) trong Python:",
+        "items": [
+          {
+            "id": "a",
+            "text": "Từ khóa `def` dùng để khai báo định nghĩa một hàm mới.",
+            "statement": "Từ khóa `def` dùng để khai báo định nghĩa một hàm mới."
+          },
+          {
+            "id": "b",
+            "text": "Mọi hàm trong Python đều bắt buộc phải có câu lệnh `return` ở cuối thân hàm.",
+            "statement": "Mọi hàm trong Python đều bắt buộc phải có câu lệnh `return` ở cuối thân hàm."
+          },
+          {
+            "id": "c",
+            "text": "Khi thực thi gặp câu lệnh `return`, hàm dừng lại ngay và trả giá trị về nơi gọi.",
+            "statement": "Khi thực thi gặp câu lệnh `return`, hàm dừng lại ngay và trả giá trị về nơi gọi."
+          },
+          {
+            "id": "d",
+            "text": "Hàm có thể trả về đồng thời nhiều giá trị, ví dụ `return tong, hieu`.",
+            "statement": "Hàm có thể trả về đồng thời nhiều giá trị, ví dụ `return tong, hieu`."
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "question": "Cho định nghĩa hàm kiểm tra số nguyên tố:\n```python\ndef la_snt(n):\n    if n < 2:\n        return False\n    for i in range(2, int(n ** 0.5) + 1):\n        if n % i == 0:\n            return False\n    return True\n```",
+        "context": "Cho định nghĩa hàm kiểm tra số nguyên tố:\n```python\ndef la_snt(n):\n    if n < 2:\n        return False\n    for i in range(2, int(n ** 0.5) + 1):\n        if n % i == 0:\n            return False\n    return True\n```",
+        "items": [
+          {
+            "id": "a",
+            "text": "Lời gọi `la_snt(1)` trả về `False`.",
+            "statement": "Lời gọi `la_snt(1)` trả về `False`."
+          },
+          {
+            "id": "b",
+            "text": "Lời gọi `la_snt(2)` trả về `True`.",
+            "statement": "Lời gọi `la_snt(2)` trả về `True`."
+          },
+          {
+            "id": "c",
+            "text": "Lời gọi `la_snt(9)` trả về `True`.",
+            "statement": "Lời gọi `la_snt(9)` trả về `True`."
+          },
+          {
+            "id": "d",
+            "text": "Hàm này sử dụng kết quả trả về kiểu `bool` để dễ dàng dùng trong câu lệnh `if la_snt(x):`.",
+            "statement": "Hàm này sử dụng kết quả trả về kiểu `bool` để dễ dàng dùng trong câu lệnh `if la_snt(x):`."
+          }
+        ]
+      }
+    ],
+    "short_answer_questions": [
+      {
+        "id": 1,
+        "question": "Cho hàm `def f(x): return x * 3 - 2`. Giá trị của `f(4) + f(6)` là bao nhiêu?"
+      },
+      {
+        "id": 2,
+        "question": "Cho hàm `def h(a, b): return a * a + b`. Giá trị của `h(3, h(2, 1))` là bao nhiêu?"
+      },
+      {
+        "id": 3,
+        "question": "Cho hàm `def gt(n):` tính $n!$. Giá trị `gt(4) + gt(3)` bằng bao nhiêu?"
+      },
+      {
+        "id": 4,
+        "question": "Cho hàm `def dem_uoc(n):` trả về số ước dương của `n`. Giá trị của `dem_uoc(18)` là bao nhiêu?"
+      }
+    ]
+  },
+  "homework": {
+    "essay": [
+      {
+        "id": 1,
+        "title": "Bài 1: Hàm chuyển đổi độ C sang độ F",
+        "description": "Viết hàm `c_sang_f(c)` trả về `c * 1.8 + 32`. Nhập nhiệt độ C, gọi hàm và in kết quả làm tròn 1 chữ số thập phân.",
+        "question": "Viết hàm `c_sang_f(c)` trả về `c * 1.8 + 32`. Nhập nhiệt độ C, gọi hàm và in kết quả làm tròn 1 chữ số thập phân.",
+        "sample_input": "30\n",
+        "sample_output": "86.0",
+        "hint": "return c * 1.8 + 32"
+      },
+      {
+        "id": 2,
+        "title": "Bài 2: Hàm kiểm tra số chính phương",
+        "description": "Viết hàm `la_chinh_phuong(n)` kiểm tra `n >= 0` có bằng bình phương của một số nguyên không. Nhập danh sách số nguyên và in các số chính phương.",
+        "question": "Viết hàm `la_chinh_phuong(n)` kiểm tra `n >= 0` có bằng bình phương của một số nguyên không. Nhập danh sách số nguyên và in các số chính phương.",
+        "sample_input": "1 4 7 9 12 16 25\n",
+        "sample_output": "1 4 9 16 25",
+        "hint": "k = int(n ** 0.5); return n >= 0 and k * k == n."
+      },
+      {
+        "id": 3,
+        "title": "Bài 3: Hàm đếm số nguyên âm trong xâu",
+        "description": "Viết hàm `dem_nguyen_am(s)` trả về số lượng kí tự `a, e, i, o, u` (không phân biệt hoa/thường). Nhập 1 xâu và in kết quả.",
+        "question": "Viết hàm `dem_nguyen_am(s)` trả về số lượng kí tự `a, e, i, o, u` (không phân biệt hoa/thường). Nhập 1 xâu và in kết quả.",
+        "sample_input": "TeenSchools Python\n",
+        "sample_output": "5",
+        "hint": "return sum(1 for c in s.lower() if c in \"aeiou\")"
+      }
+    ],
+    "exam": {
+      "mcq_questions": [
+        {
+          "id": 1,
+          "question": "Trong các hàm sau, hàm nào KHÔNG phải hàm có sẵn (built-in) của Python?",
+          "options": [
+            "print()",
+            "int()",
+            "giai_thua()",
+            "len()"
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 2,
+          "question": "Giá trị của `def f(): pass; print(f())` là gì?",
+          "options": [
+            "\"\"",
+            "None",
+            "Lỗi",
+            "0"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 3,
+          "question": "Hàm `def tong3(a, b, c): return a + b + c` khi gọi `tong3(4, 5, 6)` trả về gì?",
+          "options": [
+            "15",
+            "3",
+            "None",
+            "456"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 4,
+          "question": "Cho `def f(x): return x % 10`. Giá trị `f(2026)` bằng mấy?",
+          "options": [
+            "6",
+            "10",
+            "2",
+            "202"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 5,
+          "question": "Để tính căn bậc hai của 25 bằng thư viện `math`, ta viết gì?",
+          "options": [
+            "import sqrt",
+            "sqrt(25)",
+            "import math; math.sqrt(25)",
+            "math.can(25)"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 6,
+          "question": "Giá trị trả về của `math.sqrt(16)` có kiểu dữ liệu nào?",
+          "options": [
+            "str",
+            "int (4)",
+            "bool",
+            "float (4.0)"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 7,
+          "question": "Cho `def doi_f(c): return c * 1.8 + 32`. Kết quả của `doi_f(0)` là bao nhiêu?",
+          "options": [
+            "32.0",
+            "0.0",
+            "1.8",
+            "33.8"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 8,
+          "question": "Đoạn mã nào định nghĩa đúng hàm trả về cả chu vi và diện tích hình chữ nhật?",
+          "options": [
+            "hcn(d, r) = (d+r)*2, d*r",
+            "def hcn(d, r): print(d*r)",
+            "def hcn(d, r):\n    return (d + r) * 2, d * r",
+            "def hcn(d, r):\n    return (d + r) * 2\n    return d * r"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 9,
+          "question": "Cho `def la_le(n): return n % 2 != 0`. Giá trị `la_le(7)` là gì?",
+          "options": [
+            "1",
+            "7",
+            "False",
+            "True"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 10,
+          "question": "Đoạn mã:\n```python\ndef tang(x):\n    x = x + 5\n    return x\na = 10\nb = tang(a)\n```cho `a` và `b` bằng bao nhiêu?",
+          "options": [
+            "a = 15, b = 15",
+            "a = 10, b = 10",
+            "a = 15, b = 10",
+            "a = 10, b = 15"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 11,
+          "question": "Một hàm có thể được gọi bao nhiêu lần trong cùng một chương trình?",
+          "options": [
+            "Chỉ được gọi đúng 1 lần",
+            "Không giới hạn số lần",
+            "Tối đa 3 lần",
+            "Tối đa 10 lần"
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 12,
+          "question": "Chuỗi mô tả (docstring) đặt ngay dòng đầu tiên của thân hàm `\"\"\"...\"\"\"` có tác dụng gì?",
+          "options": [
+            "Tăng tốc độ chạy hàm",
+            "Giải thích chức năng, tham số và giá trị trả về của hàm",
+            "Bắt buộc để hàm chạy",
+            "Tự động in ra màn hình mỗi khi gọi hàm"
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 13,
+          "question": "Cho `def k(n): return n // 2 if n % 2 == 0 else 3 * n + 1`. Giá trị `k(6) + k(5)` là bao nhiêu?",
+          "options": [
+            "19",
+            "20",
+            "18",
+            "11"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 14,
+          "question": "Biểu thức `pow(2, 5)` (hàm có sẵn của Python) cho kết quả bao nhiêu?",
+          "options": [
+            "32",
+            "10",
+            "25",
+            "7"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 15,
+          "question": "Cho `def s(a): return sum(a) / len(a)`. Hàm này dùng để tính gì cho danh sách số `a`?",
+          "options": [
+            "Số lớn nhất",
+            "Độ dài danh sách",
+            "Trung bình cộng các phần tử của danh sách a",
+            "Tổng danh sách a"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 16,
+          "question": "Lỗi nào xảy ra nếu dòng tiêu đề `def tinh(x)` thiếu dấu hai chấm `:`?",
+          "options": [
+            "TypeError",
+            "ValueError",
+            "SyntaxError",
+            "NameError"
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 17,
+          "question": "Đoạn mã:\n```python\ndef lap(s, n):\n    return s * n\nprint(lap(\"Hi\", 3))\n```in ra gì?",
+          "options": [
+            "HiHi",
+            "HiHiHi",
+            "Lỗi",
+            "Hi 3"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 18,
+          "question": "Hàm đệ quy đơn giản `def f(n): return 1 if n <= 1 else n * f(n - 1)` tính đại lượng nào?",
+          "options": [
+            "Tổng 1..n",
+            "Số Fibonacci",
+            "2 mũ n",
+            "Giai thừa n!"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 19,
+          "question": "Cho `def min3(a, b, c): return min(a, b, c)`. Lời gọi `min3(8, -2, 5)` trả về gì?",
+          "options": [
+            "5",
+            "-2",
+            "0",
+            "8"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 20,
+          "question": "Từ khóa `return` đặt ở đâu trong chương trình Python?",
+          "options": [
+            "Đặt ngay trong vòng lặp ngoài hàm",
+            "Đặt ở bất kỳ dòng nào ngoài hàm",
+            "Đặt ở dòng import",
+            "Chỉ được đặt bên trong thân một hàm (def)"
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 21,
+          "question": "Cho `def dem_chan(ds): return sum(1 for x in ds if x % 2 == 0)`. Với `ds = [1, 2, 4, 5, 6]`, hàm trả về mấy?",
+          "options": [
+            "3",
+            "5",
+            "2",
+            "12"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 22,
+          "question": "Khi nào nên viết một hàm KHÔNG trả về giá trị (chỉ `print`)?",
+          "options": [
+            "Khi cần lấy kết quả đem đi tính toán tiếp",
+            "Khi mục đích duy nhất của hàm là hiển thị giao diện/menu/báo cáo ra màn hình",
+            "Mọi hàm đều không nên dùng return",
+            "Khi cần lưu kết quả vào danh sách"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 23,
+          "question": "Cho `from math import gcd`. Lời gọi `gcd(36, 48)` trả về số nào?",
+          "options": [
+            "6",
+            "24",
+            "12",
+            "144"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 24,
+          "question": "Nếu gọi `len` KHÔNG có cặp ngoặc đơn (chỉ viết `print(len)`), điều gì xảy ra?",
+          "options": [
+            "Báo lỗi SyntaxError",
+            "Tự động đo độ dài 1",
+            "Trả về 0",
+            "In ra đối tượng hàm `<built-in function len>` chứ không thực thi hàm"
+          ],
+          "level": "Hiểu"
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "question": "So sánh hàm có `return` và hàm chỉ dùng `print()`:",
+          "context": "So sánh hàm có `return` và hàm chỉ dùng `print()`:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Hàm có `return` trả giá trị về cho biểu thức gọi hàm.",
+              "statement": "Hàm có `return` trả giá trị về cho biểu thức gọi hàm."
+            },
+            {
+              "id": "b",
+              "text": "Hàm chỉ có `print()` mà không có `return` sẽ trả về `None`.",
+              "statement": "Hàm chỉ có `print()` mà không có `return` sẽ trả về `None`."
+            },
+            {
+              "id": "c",
+              "text": "Không thể gọi hàm có `return` bên trong một biểu thức toán học như `2 * f(3) + 1`.",
+              "statement": "Không thể gọi hàm có `return` bên trong một biểu thức toán học như `2 * f(3) + 1`."
+            },
+            {
+              "id": "d",
+              "text": "Định nghĩa hàm giúp tránh sao chép lặp lại cùng một đoạn mã ở nhiều nơi.",
+              "statement": "Định nghĩa hàm giúp tránh sao chép lặp lại cùng một đoạn mã ở nhiều nơi."
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "question": "Xét đoạn mã:\n```python\ndef tinh(a, b):\n    return a + b, a * b\nt, p = tinh(4, 5)\n```",
+          "context": "Xét đoạn mã:\n```python\ndef tinh(a, b):\n    return a + b, a * b\nt, p = tinh(4, 5)\n```",
+          "items": [
+            {
+              "id": "a",
+              "text": "Hàm `tinh` trả về đồng thời hai giá trị là tổng và tích.",
+              "statement": "Hàm `tinh` trả về đồng thời hai giá trị là tổng và tích."
+            },
+            {
+              "id": "b",
+              "text": "Biến `t` nhận giá trị `9` và biến `p` nhận giá trị `20`.",
+              "statement": "Biến `t` nhận giá trị `9` và biến `p` nhận giá trị `20`."
+            },
+            {
+              "id": "c",
+              "text": "Nếu viết `kq = tinh(4, 5)` thì `kq` sẽ báo lỗi.",
+              "statement": "Nếu viết `kq = tinh(4, 5)` thì `kq` sẽ báo lỗi."
+            },
+            {
+              "id": "d",
+              "text": "Lời gọi `tinh(4, 5)` có thể thực hiện nhiều lần với các cặp số khác nhau.",
+              "statement": "Lời gọi `tinh(4, 5)` có thể thực hiện nhiều lần với các cặp số khác nhau."
+            }
+          ]
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "question": "Cho `def f(x): return x * x + 1`. Giá trị của `f(3) + f(4)` là bao nhiêu?"
+        },
+        {
+          "id": 2,
+          "question": "Cho `def g(a, b): return (a + b) * 2`. Giá trị của `g(3, g(1, 2))` là bao nhiêu?"
+        },
+        {
+          "id": 3,
+          "question": "Trong đoạn từ 1 đến 15 có bao nhiêu số nguyên tố?"
+        },
+        {
+          "id": 4,
+          "question": "Cho `def tong_cs(n):` trả về tổng các chữ số của `n`. Giá trị `tong_cs(345) + tong_cs(123)` bằng bao nhiêu?"
+        }
+      ]
+    }
+  }
+}

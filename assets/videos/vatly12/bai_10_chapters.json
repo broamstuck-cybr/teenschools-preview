@@ -1,0 +1,52 @@
+{
+  "lesson_id": 10,
+  "title": "Định luật Charles",
+  "voice": "VieNeu-TTS (Giọng Thầy Kiếm — Clone)",
+  "total_duration": 82.65,
+  "poster": "assets/videos/vatly12/bai_10_poster.png",
+  "vtt": "assets/videos/vatly12/bai_10.vtt",
+  "chapters": [
+    {
+      "index": 1,
+      "start": 0.0,
+      "duration": 5.96,
+      "label": "Intro TeenSchools",
+      "narration": "Chào mừng các em đến với TeenSchools, hệ thống luyện thi theo mục tiêu tám, chín, mười điểm."
+    },
+    {
+      "index": 2,
+      "start": 5.96,
+      "duration": 12.37,
+      "label": "Giới thiệu bài học",
+      "narration": "Trong bài giảng Vật Lý 12 hôm nay, thầy trò chúng ta cùng tìm hiểu Bài 10: Định luật Charles. Nội dung chính gồm 2 phần: 1. Quá trình đẳng áp và Định luật Charles; 2. Đường đẳng áp trong hệ tọa độ."
+    },
+    {
+      "index": 3,
+      "start": 18.33,
+      "duration": 24.45,
+      "label": "1. Quá trình đẳng áp và Định luật Charles",
+      "narration": "Phần 1: Quá trình đẳng áp và Định luật Charles. Quá trình đẳng áp là quá trình biến đổi trạng thái của một lượng khí xác định khi áp suất không đổi ( p bằng không đổi ). Định luật Charles: Trong quá trình đẳng áp của một lượng khí nhất định, thể tích tỉ lệ thuận với nhiệt độ tuyệt đối:. V 1 chia cho T 1 bằng V 2 chia cho T 2, hay, V chia cho T bằng hằng số, (T bằng t độ C cộng 273)."
+    },
+    {
+      "index": 4,
+      "start": 42.78,
+      "duration": 18.71,
+      "label": "2. Đường đẳng áp trong hệ tọa độ",
+      "narration": "Phần 2: Đường đẳng áp trong hệ tọa độ. Trong hệ (V trừ T) với T tính theo Kelvin: đường đẳng áp là đường thẳng kéo dài đi qua gốc tọa độ O. Nếu đường đẳng áp nằm dốc hơn (góc nghiêng lớn hơn đối với trục OT ) thì áp suất p của quá trình đó nhỏ hơn (vì V/T tỉ lệ thuận với 1/p )."
+    },
+    {
+      "index": 5,
+      "start": 61.49,
+      "duration": 13.13,
+      "label": "Tổng kết & Chặng tiếp theo",
+      "narration": "Như vậy chúng ta vừa hoàn thành phần lý thuyết trọng tâm của Bài 10: Định luật Charles. Các em hãy bấm đánh dấu hoàn thành chặng Lý thuyết và chuyển sang Chặng 2: Phân dạng và Ví dụ mẫu để luyện giải bài tập cùng TeenSchools nhé!"
+    },
+    {
+      "index": 6,
+      "start": 74.62,
+      "duration": 8.03,
+      "label": "TeenSchools • Luyện thi mục tiêu 8, 9, 10 điểm",
+      "narration": "TeenSchools, hệ thống luyện thi theo mục tiêu tám, chín, mười điểm. Chúc các em học tập thật hiệu quả và chinh phục điểm cao nhất!"
+    }
+  ]
+}

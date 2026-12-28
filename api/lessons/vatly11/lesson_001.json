@@ -1,0 +1,848 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 1,
+    "number": "01",
+    "slug": "bai-01-dao-dong-dieu-hoa",
+    "title": "Dao động điều hòa",
+    "subtitle": "Dao động cơ, dao động tuần hoàn, phương trình li độ và đồ thị dao động điều hòa (SGK KNTT - Bài 1)",
+    "category": "CHƯƠNG I: DAO ĐỘNG",
+    "theory_sections": [
+      {
+        "heading": "1. Dao động cơ và Dao động tuần hoàn",
+        "content": "<div class=\"p-4 rounded-xl bg-slate-950/75 border border-slate-800 space-y-2.5\">\n                    <p><strong class=\"text-sky-300\">Dao động cơ</strong> là chuyển động qua lại của một vật quanh một vị trí đặc biệt gọi là <em>vị trí cân bằng</em> (VTCB).</p>\n                    <p><strong class=\"text-emerald-400\">Dao động tuần hoàn</strong> là dao động mà trạng thái chuyển động của vật (vị trí và hướng chuyển động) được lặp lại như cũ sau những khoảng thời gian bằng nhau gọi là <em>chu kì</em> $T$.</p>\n                    <ul class=\"list-disc pl-5 space-y-1 text-slate-300\">\n                        <li><em>Ví dụ dao động cơ:</em> cành cây đung đưa trong gió, chiếc xích đu, mặt nước gợn sóng.</li>\n                        <li><em>Ví dụ dao động tuần hoàn:</em> con lắc đồng hồ, pít-tông trong xi-lanh động cơ chạy ổn định.</li>\n                    </ul>\n                </div>"
+      },
+      {
+        "heading": "2. Dao động điều hòa và Phương trình li độ",
+        "content": "<div class=\"p-4 rounded-xl bg-slate-950/75 border border-slate-800 space-y-2.5\">\n                    <p><strong class=\"text-amber-300\">Dao động điều hòa</strong> là dao động trong đó li độ của vật là một hàm côsin (hoặc sin) của thời gian.</p>\n                </div><div class=\"p-3.5 rounded-xl bg-slate-900/90 border border-sky-500/35 text-center my-2\"><span class=\"text-[11px] font-mono font-bold text-sky-400 uppercase tracking-wider block mb-1\">Phương trình dao động điều hòa</span><div class=\"text-amber-300 font-bold\">$$x = A\\cos(\\omega t + \\varphi)$$</div><ul class=\"text-left text-sm text-slate-200 mt-2.5 space-y-1 list-none\"><li>• <span class=\"text-sky-300 font-semibold\">$x$</span>: li độ (cm hoặc m); <span class=\"text-emerald-300 font-semibold\">$A &gt; 0$</span>: biên độ dao động.</li><li>• <span class=\"text-amber-300 font-semibold\">$\\omega &gt; 0$</span>: tần số góc (rad/s).</li><li>• <span class=\"text-purple-300 font-semibold\">$(\\omega t + \\varphi)$</span>: pha dao động tại thời điểm $t$ (rad); <span class=\"text-rose-300 font-semibold\">$\\varphi$</span>: pha ban đầu (rad).</li></ul></div><div class=\"p-4 rounded-xl bg-slate-950/75 border border-slate-800 space-y-2.5\">\n                    <ul class=\"list-disc pl-5 space-y-1 text-slate-300\">\n                        <li><strong>Li độ $x$:</strong> độ dịch chuyển từ VTCB đến vị trí của vật tại thời điểm $t$ ($-A \\le x \\le A$).</li>\n                        <li><strong>Biên độ $A$:</strong> độ lớn cực đại của li độ (luôn dương). Chiều dài quỹ đạo chuyển động là $L = 2A$.</li>\n                        <li><strong>Pha ban đầu $\\varphi$:</strong> cho biết trạng thái (vị trí và chiều chuyển động) của vật tại thời điểm ban đầu $t = 0$ (thường chọn $-\\pi < \\varphi \\le \\pi$).</li>\n                    </ul>\n                </div>\n<div class=\"mt-3 text-center\"><img src=\"assets/vatly11/hinh_v11_l01_dddh_tron.svg?v=1796747923\" alt=\"Liên hệ giữa dao động điều hòa và chuyển động tròn đều\" class=\"mx-auto w-full max-w-3xl rounded-xl object-contain bg-[#020617] p-1.5 border border-sky-500/40 shadow-lg cursor-zoom-in\"></div>"
+      },
+      {
+        "heading": "3. Đồ thị dao động điều hòa và Liên hệ với chuyển động tròn đều",
+        "content": "<div class=\"p-4 rounded-xl bg-slate-950/75 border border-slate-800 space-y-2.5\">\n                    <p>• Đồ thị biểu diễn sự phụ thuộc của li độ $x$ theo thời gian $t$ là một <strong>đường hình sin</strong> (đường côsin).</p>\n                    <p>• Dao động điều hòa có thể được coi là hình chiếu của một chất điểm chuyển động tròn đều bán kính $R = A$, tốc độ góc $\\omega$ lên một đường kính nằm trong mặt phẳng quỹ đạo.</p>\n                    <div class=\"my-3 text-center\"><img src=\"assets/vatly11/SODOTUDUY_DDDH.png\" alt=\"Sơ đồ tư duy Dao động điều hòa\" class=\"mx-auto rounded-xl max-h-64 object-contain bg-white p-1.5 border border-slate-700 shadow\"></div>\n                </div>"
+      }
+    ],
+    "method_types": [
+      {
+        "id": 1,
+        "type_number": 1,
+        "type_title": "1. Dạng 1: Đọc các đại lượng đặc trưng từ phương trình dao động điều hòa",
+        "method_html": "\n                    <ul class=\"list-disc pl-5 space-y-1.5\">\n                        <li>Đối chiếu phương trình đã cho với dạng chuẩn: $x = A\\cos(\\omega t + \\varphi)$ (với $A > 0, \\omega > 0$).</li>\n                        <li>Nếu phương trình chứa hàm $\\sin$ hoặc dấu trừ trước $A$, biến đổi lượng giác: $\\sin\\alpha = \\cos\\left(\\alpha - \\frac{\\pi}{2}\\right)$; $-\\cos\\alpha = \\cos(\\alpha \\pm \\pi)$.</li>\n                        <li>Xác định li độ tại thời điểm $t$ bằng cách thay trực tiếp $t$ vào phương trình $x(t)$ (chú ý chuyển máy tính sang chế độ <strong>Radian</strong>).</li>\n                        <li>Tại $t = 0$: nếu $\\varphi < 0$ vật đi theo chiều dương; nếu $\\varphi > 0$ vật đi theo chiều âm.</li>\n                    </ul>\n                ",
+        "example": {
+          "title": "Ví dụ minh họa (SGK KNTT Vật lí 11)",
+          "badge": "Ví dụ SGK KNTT",
+          "question": "Một vật dao động điều hòa có phương trình $x = 5\\cos\\left(2\\pi t - \\frac{\\pi}{3}\\right)\\text{ (cm)}$ (với $t$ tính bằng giây). Hãy xác định:<br>a) Biên độ $A$, tần số góc $\\omega$, pha ban đầu $\\varphi$ và chiều dài quỹ đạo $L$.<br>b) Pha dao động và li độ của vật tại thời điểm $t = 0,25\\text{ s}$.",
+          "solution": "\n                        <p><strong>a) Xác định các đại lượng đặc trưng:</strong></p>\n                        <p class=\"pl-3\">So sánh với phương trình chuẩn $x = A\\cos(\\omega t + \\varphi)$ ta có:</p>\n                        <p class=\"pl-3\">• Biên độ: $A = 5\\text{ cm}$; chiều dài quỹ đạo: $L = 2A = 10\\text{ cm}$.</p>\n                        <p class=\"pl-3\">• Tần số góc: $\\omega = 2\\pi\\text{ rad/s}$; pha ban đầu: $\\varphi = -\\frac{\\pi}{3}\\text{ rad}$.</p>\n                        <p class=\"pt-1\"><strong>b) Tại thời điểm $t = 0,25\\text{ s}$:</strong></p>\n                        <p class=\"pl-3\">• Pha dao động: $\\Phi = 2\\pi(0,25) - \\frac{\\pi}{3} = \\frac{\\pi}{2} - \\frac{\\pi}{3} = \\frac{\\pi}{6}\\text{ rad}$.</p>\n                        <p class=\"pl-3\">• Li độ của vật: $x = 5\\cos\\left(\\frac{\\pi}{6}\\right) = 2,5\\sqrt{3} \\approx 4,33\\text{ cm}$.</p>\n                    "
+        }
+      },
+      {
+        "id": 2,
+        "type_number": 2,
+        "type_title": "2. Dạng 2: Đọc đồ thị li độ - thời gian (x - t) và viết phương trình dao động",
+        "method_html": "\n                    <ul class=\"list-disc pl-5 space-y-1.5\">\n                        <li><strong>Bước 1 (Tìm $A$):</strong> Giá trị cực đại của trục $Ox$ trên đồ thị chính là biên độ $A$.</li>\n                        <li><strong>Bước 2 (Tìm $T$ và $\\omega$):</strong> Tìm khoảng thời gian giữa hai đỉnh liên tiếp ($T$) hoặc từ VTCB đến biên kế tiếp ($T/4$), rồi tính $\\omega = \\frac{2\\pi}{T}$.</li>\n                        <li><strong>Bước 3 (Tìm $\\varphi$):</strong> Quan sát vị trí $x_0$ và hướng đi lên (chiều dương) hay đi xuống (chiều âm) tại $t = 0$: $\\cos\\varphi = \\frac{x_0}{A}$, lấy $\\varphi < 0$ nếu đồ thị đi lên và $\\varphi > 0$ nếu đồ thị đi xuống.</li>\n                    </ul>\n                ",
+        "example": {
+          "title": "Ví dụ minh họa (SGK KNTT Vật lí 11)",
+          "badge": "Ví dụ SGK KNTT",
+          "question": "Một con lắc dao động điều hòa có đồ thị li độ - thời gian cho biết vật có li độ cực đại bằng $4\\text{ cm}$, khoảng thời gian ngắn nhất để vật đi từ biên dương về vị trí cân bằng là $0,5\\text{ s}$. Tại thời điểm ban đầu $t = 0$, vật đang đi qua vị trí cân bằng theo chiều dương. Viết phương trình dao động của vật.",
+          "solution": "\n                        <p>• <strong>Biên độ dao động:</strong> $A = 4\\text{ cm}$.</p>\n                        <p>• <strong>Chu kì và tần số góc:</strong> Thời gian ngắn nhất đi từ biên dương về VTCB là $\\frac{T}{4} = 0,5\\text{ s} \\Rightarrow T = 2\\text{ s}$.<br>\n                        Suy ra $\\omega = \\frac{2\\pi}{T} = \\frac{2\\pi}{2} = \\pi\\text{ rad/s}$.</p>\n                        <p>• <strong>Pha ban đầu:</strong> Tại $t = 0$, vật ở VTCB ($x_0 = 0$) và đi theo chiều dương ($v_0 > 0$) nên $\\cos\\varphi = 0$ và $\\sin\\varphi < 0 \\Rightarrow \\varphi = -\\frac{\\pi}{2}\\text{ rad}$.</p>\n                        <p>• <strong>Kết luận:</strong> Phương trình dao động là $$x = 4\\cos\\left(\\pi t - \\frac{\\pi}{2}\\right)\\text{ (cm)}.$$</p>\n                    "
+        }
+      }
+    ],
+    "sample_exercises": [
+      {
+        "title": "1. Dạng 1: Đọc các đại lượng đặc trưng từ phương trình dao động điều hòa — Ví dụ minh họa (SGK KNTT Vật lí 11)",
+        "badge": "Ví dụ SGK KNTT",
+        "question": "Một vật dao động điều hòa có phương trình $x = 5\\cos\\left(2\\pi t - \\frac{\\pi}{3}\\right)\\text{ (cm)}$ (với $t$ tính bằng giây). Hãy xác định:<br>a) Biên độ $A$, tần số góc $\\omega$, pha ban đầu $\\varphi$ và chiều dài quỹ đạo $L$.<br>b) Pha dao động và li độ của vật tại thời điểm $t = 0,25\\text{ s}$.",
+        "solution": "\n                        <p><strong>a) Xác định các đại lượng đặc trưng:</strong></p>\n                        <p class=\"pl-3\">So sánh với phương trình chuẩn $x = A\\cos(\\omega t + \\varphi)$ ta có:</p>\n                        <p class=\"pl-3\">• Biên độ: $A = 5\\text{ cm}$; chiều dài quỹ đạo: $L = 2A = 10\\text{ cm}$.</p>\n                        <p class=\"pl-3\">• Tần số góc: $\\omega = 2\\pi\\text{ rad/s}$; pha ban đầu: $\\varphi = -\\frac{\\pi}{3}\\text{ rad}$.</p>\n                        <p class=\"pt-1\"><strong>b) Tại thời điểm $t = 0,25\\text{ s}$:</strong></p>\n                        <p class=\"pl-3\">• Pha dao động: $\\Phi = 2\\pi(0,25) - \\frac{\\pi}{3} = \\frac{\\pi}{2} - \\frac{\\pi}{3} = \\frac{\\pi}{6}\\text{ rad}$.</p>\n                        <p class=\"pl-3\">• Li độ của vật: $x = 5\\cos\\left(\\frac{\\pi}{6}\\right) = 2,5\\sqrt{3} \\approx 4,33\\text{ cm}$.</p>\n                    "
+      },
+      {
+        "title": "2. Dạng 2: Đọc đồ thị li độ - thời gian (x - t) và viết phương trình dao động — Ví dụ minh họa (SGK KNTT Vật lí 11)",
+        "badge": "Ví dụ SGK KNTT",
+        "question": "Một con lắc dao động điều hòa có đồ thị li độ - thời gian cho biết vật có li độ cực đại bằng $4\\text{ cm}$, khoảng thời gian ngắn nhất để vật đi từ biên dương về vị trí cân bằng là $0,5\\text{ s}$. Tại thời điểm ban đầu $t = 0$, vật đang đi qua vị trí cân bằng theo chiều dương. Viết phương trình dao động của vật.",
+        "solution": "\n                        <p>• <strong>Biên độ dao động:</strong> $A = 4\\text{ cm}$.</p>\n                        <p>• <strong>Chu kì và tần số góc:</strong> Thời gian ngắn nhất đi từ biên dương về VTCB là $\\frac{T}{4} = 0,5\\text{ s} \\Rightarrow T = 2\\text{ s}$.<br>\n                        Suy ra $\\omega = \\frac{2\\pi}{T} = \\frac{2\\pi}{2} = \\pi\\text{ rad/s}$.</p>\n                        <p>• <strong>Pha ban đầu:</strong> Tại $t = 0$, vật ở VTCB ($x_0 = 0$) và đi theo chiều dương ($v_0 > 0$) nên $\\cos\\varphi = 0$ và $\\sin\\varphi < 0 \\Rightarrow \\varphi = -\\frac{\\pi}{2}\\text{ rad}$.</p>\n                        <p>• <strong>Kết luận:</strong> Phương trình dao động là $$x = 4\\cos\\left(\\pi t - \\frac{\\pi}{2}\\right)\\text{ (cm)}.$$</p>\n                    "
+      }
+    ],
+    "practice_exercises": [
+      {
+        "id": 1,
+        "type_number": 1,
+        "level": "Dạng 1",
+        "title": "Bài tự luận Dạng 1: Xác định đại lượng và li độ từ phương trình dao động",
+        "description": "Một chất điểm dao động điều hòa có phương trình $x = 6\\sin\\left(4\\pi t + \\frac{\\pi}{6}\\right)\\text{ (cm)}$ ($t$ tính bằng giây).<br>a) Đưa phương trình về dạng chuẩn côsin và xác định $A, \\omega, \\varphi, L$.<br>b) Tính li độ của vật tại $t = 0\\text{ s}$ và $t = 0,5\\text{ s}$. Vẽ trục tọa độ $Ox$ biểu diễn vị trí ban đầu và chiều chuyển động của vật.",
+        "hint": "Sử dụng công thức lượng giác $\\sin\\alpha = \\cos\\left(\\alpha - \\frac{\\pi}{2}\\right)$ để chuyển sang dạng chuẩn $x = A\\cos(\\omega t + \\varphi)$."
+      },
+      {
+        "id": 2,
+        "type_number": 2,
+        "level": "Dạng 2",
+        "title": "Bài tự luận Dạng 2: Lập phương trình và phác thảo đồ thị dao động điều hòa",
+        "description": "Một vật nhỏ dao động điều hòa trên đoạn thẳng dài $16\\text{ cm}$. Thời gian ngắn nhất vật đi từ biên âm sang biên dương là $0,25\\text{ s}$. Tại thời điểm $t = 0$, vật đi qua vị trí có li độ $x = 4\\text{ cm}$ theo chiều âm.<br>a) Viết phương trình li độ $x(t)$ của vật.<br>b) Phác thảo dạng đồ thị li độ - thời gian $(x - t)$ trong 1 chu kì đầu tiên trên bảng vẽ.",
+        "hint": "Chiều dài quỹ đạo $L = 2A$; đi từ biên âm sang biên dương mất $T/2$; tại $t=0$ vật đi theo chiều âm nên $\\varphi > 0$."
+      }
+    ],
+    "exam": {
+      "title": "Bài kiểm tra kết thúc Bài 1: Dao động điều hòa (28 câu — 50 phút)",
+      "time_limit_minutes": 50,
+      "mcq_points_per_question": 0.25,
+      "tf_points_per_question": 1,
+      "short_points_per_question": 0.25,
+      "mcq_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Dao động điều hòa",
+          "question": "Trong phương trình dao động điều hoà $x = Acos\\left(\\omega t + \\varphi_{o}\\right)$ . Chọn đáp án phát biểu sai.",
+          "options": [
+            "Biên độ A phụ thuộc vào cách kích thích dao động.",
+            "Biên độ A không phụ thuộc vào gốc thời gian.",
+            "Pha ban đầu $\\varphi$ không phụ thuộc vào gốc thời gian.",
+            "Tần số góc $\\omega$ phụ thuộc vào các đặc tính của hệ."
+          ]
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "topic": "Dao động điều hòa",
+          "question": "Nhận định nào sau đây là đúng?",
+          "options": [
+            "Biên độ là đại lượng đại số.",
+            "Biên độ là đại lượng luôn dương.",
+            "Biên độ là đại lượng luôn âm.",
+            "Biên độ là đại lượng biến đổi theo thời gian."
+          ]
+        },
+        {
+          "id": 3,
+          "level": "Nhận biết",
+          "topic": "Dao động điều hòa",
+          "question": "Pha của dao động được cho phép xác định",
+          "options": [
+            "biên độ dao động.",
+            "trạng thái dao động.",
+            "tần số dao động.",
+            "chu kỳ dao động."
+          ]
+        },
+        {
+          "id": 4,
+          "level": "Nhận biết",
+          "topic": "Dao động điều hòa",
+          "question": "Đối với dao động tuần hoàn, số lần dao động được lặp lại trong một đơn vị thời gian gọi là",
+          "options": [
+            "tần số dao động.",
+            "chu kỳ dao động.",
+            "pha ban đầu.",
+            "tần số góc."
+          ]
+        },
+        {
+          "id": 5,
+          "level": "Nhận biết",
+          "topic": "Dao động điều hòa",
+          "question": "Một vật dao động điều hòa với phương trình $x = 6\\cos(5\\pi t + 0)$ (cm, s). Pha dao động tại thời điểm $t = 0$ (pha ban đầu) là:",
+          "options": [
+            "$5\\pi$ rad.",
+            "$6$ cm.",
+            "$5$ rad.",
+            "$0$ rad."
+          ]
+        },
+        {
+          "id": 6,
+          "level": "Nhận biết",
+          "topic": "Dao động điều hòa",
+          "question": "Số dao động mà vật thực hiện trong một giây gọi là",
+          "options": [
+            "tần số.",
+            "pha ban đầu.",
+            "tần số góc.",
+            "li độ."
+          ]
+        },
+        {
+          "id": 7,
+          "level": "Nhận biết",
+          "topic": "Dao động điều hòa",
+          "question": "Trong phương trình dao động điều hòa $x = Acos(\\omega t + \\varphi)$ , đại lượng $(\\omega t + \\varphi)$ gọi là",
+          "options": [
+            "tần số góc của dao động.",
+            "pha của dao động.",
+            "biên độ của dao động.",
+            "chu kì của dao động."
+          ]
+        },
+        {
+          "id": 8,
+          "level": "Hiểu",
+          "topic": "Dao động điều hòa",
+          "question": "Phương trình dao động của một vật dao động điều hoà có dạng $x = Acos\\left(\\omega t + \\dfrac{3\\pi}{4}\\right).$ Gốc thời gian đã được chọn lúc nào ?",
+          "options": [
+            "Lúc chất điểm đi qua vị trí có li độ x = A/2 theo chiều dương.",
+            "$\\dfrac{A\\sqrt{2}}{2}$.",
+            "$-\\dfrac{A\\sqrt{2}}{2}$.",
+            "Lúc chất điểm đi qua vị trí có li độ x = A/2 theo chiều âm."
+          ]
+        },
+        {
+          "id": 9,
+          "level": "Hiểu",
+          "topic": "Dao động điều hòa",
+          "question": "Một dao động điều hoà có phương trình $x = 6cos(4\\pi t) cm$ thì tần số góc của dao động là",
+          "options": [
+            "4π Hz.",
+            "4π rad.",
+            "4π rad/s.",
+            "4π s."
+          ]
+        },
+        {
+          "id": 10,
+          "level": "Hiểu",
+          "topic": "Dao động điều hòa",
+          "question": "Một dao động điều hòa theo phương trình $x = 10cos\\left(4\\pi t\\right) cm$ , li độ của vật tại thời điểm t = 5 s là",
+          "options": [
+            "4,56 cm.",
+            "10 cm.",
+            "4cm.",
+            "10 m."
+          ]
+        },
+        {
+          "id": 11,
+          "level": "Hiểu",
+          "topic": "Dao động điều hòa",
+          "question": "Một dao động điều hòa đơn giản thực hiện được 5 dao động điều hòa trong thời gian 4,8 s. Chu kỳ (T) của dao động này là",
+          "options": [
+            "4,8 s.",
+            "0,96 s.",
+            "9,8 s.",
+            "9,6 s."
+          ]
+        },
+        {
+          "id": 12,
+          "level": "Hiểu",
+          "topic": "Dao động điều hòa",
+          "question": "Một vật dao động điều hòa theo phương trình $x = 10cos\\left(2\\pi t + \\pi\\right) (cm)$ . Tần số góc dao động của vật là",
+          "options": [
+            "$\\omega$ = 2π rad/s.",
+            "$\\omega$ = π rad/s.",
+            "$\\omega$ = 2πt rad/s.",
+            "$\\omega$ = 2πt + π rad/s."
+          ]
+        },
+        {
+          "id": 13,
+          "level": "Hiểu",
+          "topic": "Dao động điều hòa",
+          "question": "Một vật dao động điều hòa theo phương trình x = 6cos(4πt) cm. Biên độ dao động của vật là",
+          "options": [
+            "A = 4 cm.",
+            "A = 6 cm.",
+            "A= –6 cm.",
+            "A = 12 m."
+          ]
+        },
+        {
+          "id": 14,
+          "level": "Vận dụng",
+          "topic": "Dao động điều hòa",
+          "question": "Hai vật dao động đều hòa có li độ được biểu diễn trên đồ thi li độ - thời gian như hình bên. Nhận định nào sau đây là đúng?<div class='my-2.5 text-center'><img src='assets/vatly11/std/b01_a455689b31.png' alt='Hình minh họa' class='mx-auto rounded-lg max-h-56 object-contain bg-white p-1.5 border border-slate-700 shadow-sm'></div>",
+          "options": [
+            "(1) dao động cùng pha với (2).",
+            "(1) dao động sớm pha so với (2) là $\\dfrac{\\pi}{2}.$",
+            "(1) dao động trễ pha so với (2) là $\\dfrac{\\pi}{2}.$",
+            "(1) dao động ngược pha so với (2)."
+          ]
+        },
+        {
+          "id": 15,
+          "level": "Vận dụng",
+          "topic": "Dao động điều hòa",
+          "question": "Đồ thị như hình biểu diễn sự phụ thuộc của li độ x vào thời gian của một vật dao động điều hoà. Đoạn PR trên trục thời gian t biểu thị<div class='my-2.5 text-center'><img src='assets/vatly11/std/b01_b3e5dff79c.png' alt='Hình minh họa' class='mx-auto rounded-lg max-h-56 object-contain bg-white p-1.5 border border-slate-700 shadow-sm'></div>",
+          "options": [
+            "một phần hai chu kỳ.",
+            "hai lần tần số.",
+            "một phần hai tần số.",
+            "hai lần chu kỳ."
+          ]
+        },
+        {
+          "id": 16,
+          "level": "Vận dụng",
+          "topic": "Dao động điều hòa",
+          "question": "Hình vẽ là đồ thị biểu diễn độ dời của dao động x theo thời gian t của 1 vật dao động điều hòa. Phương trình dao động của vật là<div class='my-2.5 text-center'><img src='assets/vatly11/std/b01_54682a0179.png' alt='Hình minh họa' class='mx-auto rounded-lg max-h-56 object-contain bg-white p-1.5 border border-slate-700 shadow-sm'></div>",
+          "options": [
+            "$x=4\\cos\\left(10\\pi t+\\dfrac{2\\pi}{3}\\right)\\left(cm\\right).$",
+            "$x=4\\cos\\left(20\\pi t+\\dfrac{2\\pi}{3}\\right)\\left(cm\\right).$",
+            "$x=4\\cos\\left(10\\pi t+\\dfrac{5\\pi}{6}\\right)\\left(cm\\right).$",
+            "$x=4\\cos\\left(20\\pi t-\\dfrac{\\pi}{3}\\right)\\left(cm\\right).$"
+          ]
+        },
+        {
+          "id": 17,
+          "level": "Vận dụng",
+          "topic": "Dao động điều hòa",
+          "question": "Một chất điểm dao động điều hoà trên trục Ox. Đồ thị li độ - thời gian (x -t) của vật được cho như hình bên. Tại thời điểm 17,25 s quãng đường vật đi được bằng<div class='my-2.5 text-center'><img src='assets/vatly11/std/b01_6be3f77dcf.png' alt='Hình minh họa' class='mx-auto rounded-lg max-h-56 object-contain bg-white p-1.5 border border-slate-700 shadow-sm'></div>",
+          "options": [
+            "685,0 cm.",
+            "678,1 cm",
+            "688,7 cm.",
+            "$690{,}0\\text{ cm}$."
+          ]
+        },
+        {
+          "id": 18,
+          "level": "Vận dụng",
+          "topic": "Dao động điều hòa",
+          "question": "Một vật dao động điều hòa trên trục Ox. Hình bên là đồ thị biểu diễn sự phụ thuộc của li độ x vào thời gian t. Tần số góc của dao động bằng<div class='my-2.5 text-center'><img src='assets/vatly11/std/b01_bd8f66323e.png' alt='Hình minh họa' class='mx-auto rounded-lg max-h-56 object-contain bg-white p-1.5 border border-slate-700 shadow-sm'></div>",
+          "options": [
+            "5π rad/s.",
+            "5 rad/s.",
+            "10 rad/s.",
+            "10π rad/s."
+          ]
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Dao động điều hòa",
+          "question": "Phương trình dao động của một vật dao động điều hoà có dạng $x=A\\cos(\\omega t-\\dfrac{\\pi}{3})$ cm.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Pha ban đầu vật là π/3."
+            },
+            {
+              "id": "b",
+              "text": "Ở thời điểm ban đầu vật có li độ x = $\\dfrac{A\\sqrt{2}}{2}$"
+            },
+            {
+              "id": "c",
+              "text": "Gốc thời gian là lúc vật đi theo chiều dương"
+            },
+            {
+              "id": "d",
+              "text": "Quãng đường vật đi được sau n dao động là n.4A"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "topic": "Dao động điều hòa",
+          "question": "Phương trình dao động của một vật dao động điều hoà có dạng $x=Acos(\\omega t-\\frac{\\pi}{3})$ cm.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Pha ban đầu vật là π/3."
+            },
+            {
+              "id": "b",
+              "text": "Ở thời điểm ban đầu vật có li độ x = $\\frac{A\\sqrt{2}}{2}$"
+            },
+            {
+              "id": "c",
+              "text": "Gốc thời gian là lúc vật đi theo chiều dương"
+            },
+            {
+              "id": "d",
+              "text": "Quãng đường vật đi được sau n dao động là n.4A"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "level": "Vận dụng",
+          "topic": "Dao động điều hòa",
+          "question": "Cho đồ thị li độ - thời gian của một vật dao động điều hòa như hình. Nhận định nào đúng, nhận định nào sai?<div class='my-2.5 text-center'><img src='assets/vatly11/std/b01_1d8625cfd4.png' alt='Hình minh họa' class='mx-auto rounded-lg max-h-56 object-contain bg-white p-1.5 border border-slate-700 shadow-sm'></div>",
+          "items": [
+            {
+              "id": "a",
+              "text": "Biên độ dao động của vật là 5 cm"
+            },
+            {
+              "id": "b",
+              "text": "Pha dao động ban đầu là $\\dfrac{\\pi}{2}rad$"
+            },
+            {
+              "id": "c",
+              "text": "Trạng thái chuyển động của vật khi đi qua VTCB là thứ 2 kể từ lúc bắt đầu dao động là $\\dfrac{5\\pi}{2}rad$"
+            },
+            {
+              "id": "d",
+              "text": "Thời điểm vật đi được quãng đường 37,5 cm là 19,5 s."
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "level": "Hiểu",
+          "topic": "Dao động điều hòa",
+          "question": "Vật dao động điều hòa có đồ thị li độ phụ thuộc thời gian như hình . Nhận định nào đúng, nhận định nào sai?<div class='my-2.5 text-center'><img src='assets/vatly11/std/b01_32c3dc48ad.png' alt='Hình minh họa' class='mx-auto rounded-lg max-h-56 object-contain bg-white p-1.5 border border-slate-700 shadow-sm'></div>",
+          "items": [
+            {
+              "id": "a",
+              "text": "Độ dịch chuyển của vật ở thời điểm 0,1 s là x = -2 cm"
+            },
+            {
+              "id": "b",
+              "text": "Quãng đường vật đi được sau 0,6s là 10cm."
+            },
+            {
+              "id": "c",
+              "text": "Tại thời điểm t = 0,5s vật đi qua li độ x = -2 cm."
+            },
+            {
+              "id": "d",
+              "text": "Tại thời điểm ban đầu, vật ở biên độ dương."
+            }
+          ]
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "level": "Hiểu",
+          "topic": "Dao động điều hòa",
+          "question": "Một chất điểm dao động điều hòa với biên độ 5 cm và thời gian thực hiện được 1 dao động là 1/3s. Tính tốc độ trung bình trong một dao động (tính bằng m/s)? (Kết quả lấy theo đơn vị chuẩn của hệ SI và lấy đến 1 chữ số sau dấu phẩy thập phân)"
+        },
+        {
+          "id": 2,
+          "level": "Hiểu",
+          "topic": "Dao động điều hòa",
+          "question": "Một vật nhỏ dao động điều hòa trên đoạn thẳng quỹ đạo dài 30 cm. Quãng đường ngắn nhất vật đi được trong 0,5 s là 15 cm. Tốc độ trung bình của vật trong một chu kì là bao nhiêu milimet/giây?"
+        },
+        {
+          "id": 3,
+          "level": "Vận dụng",
+          "topic": "Dao động điều hòa",
+          "question": "Một vật dao động điều hòa theo phương trình x = 10cos $(3\\pi t-\\frac{\\pi }{3})$ (cm). Kể từ t = 0, thời điểm vật qua vị trí x = 8 cm ℓần thứ 16 bằng bao nhiêu giây?"
+        },
+        {
+          "id": 4,
+          "level": "Vận dụng",
+          "topic": "Dao động điều hòa",
+          "question": "Một vật dao động điều hòa theo phương trình $x = 6cos\\left(2\\pi t + \\dfrac{3\\pi}{4}\\right) (cm)$ . Kể từ $t = \\dfrac{13}{8} s$ , thời điểm vật đi qua vị trí cách vị trí cân bằng 3 $\\sqrt{2}$ cm, đồng thời đang rời xa vị trí cân bằng lần thứ 2 là bao nhiêu giây?"
+        },
+        {
+          "id": 5,
+          "level": "Nhận biết",
+          "topic": "Dao động điều hòa",
+          "question": "Một vật dao động điều hòa theo phương trình $x = 4cos\\left(5\\pi t - \\dfrac{\\pi}{3}\\right) (cm).$  Kể từ $t = \\dfrac{41}{12} s$ , thời điểm vật qua vị trí x = 3 cm lần thứ hai bằng bao nhiêu giây?(Lấy đến chữ số có nghĩa thứ 3)"
+        },
+        {
+          "id": 6,
+          "level": "Nhận biết",
+          "topic": "Dao động điều hòa",
+          "question": "Đồ thị li độ - thời gian của một con lắc đơn dao động điều hòa được mô tả như hình . Quãng đường vật đi được sau khoảng thời gian 27 s kể từ lúc bắt đầu dao động là bao nhiêu cm?<div class='my-2.5 text-center'><img src='assets/vatly11/std/b01_a0303605dd.png' alt='Hình minh họa' class='mx-auto rounded-lg max-h-56 object-contain bg-white p-1.5 border border-slate-700 shadow-sm'></div>"
+        }
+      ]
+    },
+    "homework": {
+      "essay": [
+        {
+          "id": 1,
+          "title": "Bài 1: Xác định thông số từ phương trình chuẩn và không chuẩn",
+          "description": "Cho một vật dao động điều hòa với phương trình $x = -8\\cos\\left(5\\pi t - \\frac{\\pi}{4}\\right)\\text{ (cm)}$. Hãy biến đổi về dạng chuẩn, chỉ rõ biên độ, tần số góc, pha ban đầu và xác định li độ tại $t = 0,1\\text{ s}$.",
+          "hint": "Dùng $-\\cos\\alpha = \\cos(\\alpha + \\pi)$ hoặc $\\cos(\\alpha - \\pi)$ sao cho $-\\pi < \\varphi \\le \\pi$."
+        },
+        {
+          "id": 2,
+          "title": "Bài 2: Lập phương trình dao động từ trạng thái ban đầu",
+          "description": "Một vật dao động điều hòa với biên độ $10\\text{ cm}$, thực hiện được $20$ dao động toàn phần trong $10\\text{ s}$. Chọn gốc thời gian $t = 0$ lúc vật ở biên âm. Viết phương trình li độ $x(t)$ và tính thời điểm đầu tiên vật qua VTCB.",
+          "hint": "$T = \\Delta t / N$; tại biên âm $\\cos\\varphi = -1 \\Rightarrow \\varphi = \\pi$."
+        },
+        {
+          "id": 3,
+          "title": "Bài 3: Liên hệ giữa chuyển động tròn đều và dao động điều hòa",
+          "description": "Một chất điểm chuyển động tròn đều trên đường tròn bán kính $R = 6\\text{ cm}$ với tốc độ góc $\\omega = 2\\pi\\text{ rad/s}$. Tại $t = 0$, bán kính nối tâm tới chất điểm hợp với trục $Ox$ góc $+60^\\circ$. Viết phương trình hình chiếu của chất điểm lên trục $Ox$ và vẽ hình minh họa vị trí ban đầu.",
+          "hint": "Hình chiếu của chuyển động tròn đều có $A = R$, $\\omega$ giữ nguyên và $\\varphi = +\\pi/3\\text{ rad}$."
+        }
+      ],
+      "exam": {
+        "title": "BTVN Trắc nghiệm Bài 1: Dao động điều hòa (28 câu — 50 phút)",
+        "time_limit_minutes": 50,
+        "mcq_points_per_question": 0.25,
+        "tf_points_per_question": 1,
+        "short_points_per_question": 0.25,
+        "mcq_questions": [
+          {
+            "id": 1,
+            "level": "Nhận biết",
+            "topic": "Dao động điều hòa",
+            "question": "Đối với dao động tuần hoàn, khoảng thời gian ngắn nhất sau đó trạng thái dao động lặp lại như cũ gọi là",
+            "options": [
+              "pha ban đầu.",
+              "chu kì dao động.",
+              "tần số dao động.",
+              "tần số góc."
+            ]
+          },
+          {
+            "id": 2,
+            "level": "Nhận biết",
+            "topic": "Dao động điều hòa",
+            "question": "Đối với dao động điều hòa, số lần dao động được lặp lại trong một đơn vị thời gian gọi là",
+            "options": [
+              "tần số góc.",
+              "pha dao động.",
+              "tần số dao động.",
+              "chu kì dao động."
+            ]
+          },
+          {
+            "id": 3,
+            "level": "Nhận biết",
+            "topic": "Dao động điều hòa",
+            "question": "Trong phương trình DĐĐH $x = Acos\\left(\\omega t + \\varphi _{o}\\right)$ . Chọn đáp án phát biểu sai.",
+            "options": [
+              "Biên độ A phụ thuộc vào cách kích thích dao động.",
+              "Biên độ A không phụ thuộc vào gốc thời gian.",
+              "Pha ban đầu $\\varphi$ không phụ thuộc vào gốc thời gian.",
+              "Tần số góc$_{}\\omega$ phụ thuộc vào các đặc tính của hệ."
+            ]
+          },
+          {
+            "id": 4,
+            "level": "Nhận biết",
+            "topic": "Mô tả DĐĐH",
+            "question": "Chu kì trong dao động điều hòa có đơn vị là",
+            "options": [
+              "Hz.",
+              "kg.",
+              "m.",
+              "s."
+            ]
+          },
+          {
+            "id": 5,
+            "level": "Nhận biết",
+            "topic": "Mô tả DĐĐH",
+            "question": "Vật dao động điều hòa theo phương trình: x = -Acos(ωt + φ) cm. Pha ban đầu của vật là",
+            "options": [
+              "φ +π",
+              "φ",
+              "-φ",
+              "φ + π/2"
+            ]
+          },
+          {
+            "id": 6,
+            "level": "Nhận biết",
+            "topic": "Mô tả DĐĐH",
+            "question": "Trong phương trình dao động điều hoà x = Acos(ωt + φ), radian trên giây là thứ nguyên của đại lượng",
+            "options": [
+              "A.",
+              "ω.",
+              "ωt + φ.",
+              "T."
+            ]
+          },
+          {
+            "id": 7,
+            "level": "Nhận biết",
+            "topic": "Mô tả DĐĐH",
+            "question": "Khoảng thời gian để vật thực hiện được một dao động gọi là",
+            "options": [
+              "biên độ dao động.",
+              "chu kì dao động.",
+              "pha dao động.",
+              "tần số dao động."
+            ]
+          },
+          {
+            "id": 8,
+            "level": "Hiểu",
+            "topic": "Dao động điều hòa",
+            "question": "Một chất điểm dao động điều hòa theo phương trình: $x = 8cos(\\dfrac{2\\pi}{3}t + \\pi)$ mm, biên độ dao động của chất điểm là",
+            "options": [
+              "8 cm.",
+              "$\\dfrac{2\\pi}{3}$ m.",
+              "0,8 cm.",
+              "$\\dfrac{2\\pi}{3}$ cm."
+            ]
+          },
+          {
+            "id": 9,
+            "level": "Hiểu",
+            "topic": "Dao động điều hòa",
+            "question": "Một chất điểm dao động điều hoà có phương trình li độ theo thời gian là: $x = 5\\sqrt{3}cos\\left(20\\pi t + \\dfrac{\\pi}{4}\\right)(cm)$ Tần số của dao động là",
+            "options": [
+              "10 Hz.",
+              "20 Hz.",
+              "$10\\pi$ Hz.",
+              "5 Hz."
+            ]
+          },
+          {
+            "id": 10,
+            "level": "Hiểu",
+            "topic": "Dao động điều hòa",
+            "question": "Một chất điểm dao động điều hoà có tần số góc $\\omega$ = 10π (rad/s). Tần số của dao động là",
+            "options": [
+              "5Hz.",
+              "10Hz.",
+              "20Hz.",
+              "5π Hz."
+            ]
+          },
+          {
+            "id": 11,
+            "level": "Hiểu",
+            "topic": "Dao động điều hòa",
+            "question": "Một vật dao động điều hòa với phương trình $x = Acos(\\omega t + \\varphi)$ . Trong một chu kì, vật đi được quãng đường là",
+            "options": [
+              "2A.",
+              "1A.",
+              "4A.",
+              "3A."
+            ]
+          },
+          {
+            "id": 12,
+            "level": "Hiểu",
+            "topic": "Dao động điều hòa",
+            "question": "Một vật dao động điều hòa với phương trình x = Acos(ωt + φ), mét(m). Trong phương trình đại lượng chỉ độ dịch chuyển từ vị trí cân bằng đến vị trí của vật tại thời điểm t là",
+            "options": [
+              "ω.",
+              "A.",
+              "x.",
+              "φ."
+            ]
+          },
+          {
+            "id": 13,
+            "level": "Hiểu",
+            "topic": "Dao động điều hòa",
+            "question": "Một vật nhỏ dao động điều hòa với biên độ 4 cm trên trục Ox. Tại thời điểm pha của dao động là $\\dfrac{\\pi}{4} rad$ thì vật có li độ",
+            "options": [
+              "– 2 cm và theo chiều dương trục Ox.",
+              "$2\\sqrt{2} cm$ và theo chiều âm trục Ox.",
+              "– 2 cm và theo chiều âm trục Ox.",
+              "$2\\sqrt{2} cm$ và theo chiều dương của trục Ox."
+            ]
+          },
+          {
+            "id": 14,
+            "level": "Vận dụng",
+            "topic": "Dao động điều hòa",
+            "question": "Hình vẽ bên là đồ thị biểu diễn sự phụ thuộc của li độ vào thời gian t của một vật dao động điều hòa. Thời điểm vật đi qua vị trí cân bằng lần đầu tiên là<div class='my-2.5 text-center'><img src='assets/vatly11/std/b01_d7b504c147.png' alt='Hình minh họa' class='mx-auto rounded-lg max-h-56 object-contain bg-white p-1.5 border border-slate-700 shadow-sm'></div>",
+            "options": [
+              "0,4 s.",
+              "0,2 s.",
+              "0,1 s.",
+              "0,8 s."
+            ]
+          },
+          {
+            "id": 15,
+            "level": "Vận dụng",
+            "topic": "Dao động điều hòa",
+            "question": "Hình vẽ là đồ thị li độ - thời gian của hai dao động. Nhận định nào sau đây đúng khi nói về hai dao động?<div class='my-2.5 text-center'><img src='assets/vatly11/std/b01_489772771e.png' alt='Hình minh họa' class='mx-auto rounded-lg max-h-56 object-contain bg-white p-1.5 border border-slate-700 shadow-sm'></div>",
+            "options": [
+              "Hai dao động cùng biên độ và tần số.",
+              "Hai dao động khác biên độ và tần số.",
+              "Hai dao động khác biên độ và cùng tần số.",
+              "Hai dao động cùng biên độ và khác tần số."
+            ]
+          },
+          {
+            "id": 16,
+            "level": "Vận dụng",
+            "topic": "Dao động điều hòa",
+            "question": "Một vật dao động điều hòa trên trục Ox. Hình bên là đồ thị biểu diễn sự phụ thuộc của li độ x vào thời gian t. Tần số và biên độ của dao động là:<div class='my-2.5 text-center'><img src='assets/vatly11/std/b01_03c06c44d5.png' alt='Hình minh họa' class='mx-auto rounded-lg max-h-56 object-contain bg-white p-1.5 border border-slate-700 shadow-sm'></div>",
+            "options": [
+              "2Hz; 10 cm.",
+              "2 Hz; 20cm",
+              "1 Hz; 10cm.",
+              "1Hz; 20cm."
+            ]
+          },
+          {
+            "id": 17,
+            "level": "Vận dụng",
+            "topic": "Dao động điều hòa",
+            "question": "Cho một chất điểm dao động điều hòa quanh vị trí cân bằng O. Li độ biến thiên theo thời gian như hình. Biên độ dao động là<div class='my-2.5 text-center'><img src='assets/vatly11/std/b01_9d54562a28.png' alt='Hình minh họa' class='mx-auto rounded-lg max-h-56 object-contain bg-white p-1.5 border border-slate-700 shadow-sm'></div>",
+            "options": [
+              "5 cm",
+              "- 5 cm",
+              "4 cm",
+              "– 4 cm"
+            ]
+          },
+          {
+            "id": 18,
+            "level": "Vận dụng",
+            "topic": "Dao động điều hòa",
+            "question": "Một vật nhỏ dao động điều hòa theo đồ thị giữa li độ và thời gian như hình bên. Biết chu kì dao động là 12s. Tốc độ cực đại của vật gần bằng giá trị nào sau đây<div class='my-2.5 text-center'><img src='assets/vatly11/std/b01_cc377a136a.png' alt='Hình minh họa' class='mx-auto rounded-lg max-h-56 object-contain bg-white p-1.5 border border-slate-700 shadow-sm'></div>",
+            "options": [
+              "1,2 cm/s.",
+              "3,6 cm/s.",
+              "1,8 cm/s.",
+              "2,1 cm/s."
+            ]
+          }
+        ],
+        "true_false_questions": [
+          {
+            "id": 1,
+            "level": "Hiểu",
+            "topic": "Dao động điều hòa",
+            "question": "Một vật dao động điều hòa có phương trình li độ $x = 6\\cos(4\\pi t + \\frac{\\pi}{3})$ (cm, s):",
+            "items": [
+              {
+                "id": "a",
+                "text": "Biên độ dao động của vật là $6$ cm."
+              },
+              {
+                "id": "b",
+                "text": "Pha ban đầu của dao động là $\\frac{\\pi}{3}$ rad."
+              },
+              {
+                "id": "c",
+                "text": "Li độ của vật tại thời điểm $t = 0$ bằng $6$ cm."
+              },
+              {
+                "id": "d",
+                "text": "Đồ thị li độ – thời gian ($x - t$) có dạng đường hình sin."
+              }
+            ]
+          },
+          {
+            "id": 102,
+            "level": "Hiểu",
+            "topic": "Dao động điều hòa",
+            "question": "Một chất điểm dao động điều hoà theo phương trình $x=6\\cos\\left(2\\pi t-\\frac{\\pi}{2}\\right)$ (x tính bằng cm, t tính bằng s).",
+            "items": [
+              {
+                "id": "a",
+                "text": "Chiều dài quỹ đạo của chất điểm là 12 cm."
+              },
+              {
+                "id": "b",
+                "text": "Tại t = 0, chất điểm ở biên dương."
+              },
+              {
+                "id": "c",
+                "text": "Biên độ dao động là 6 cm."
+              },
+              {
+                "id": "d",
+                "text": "Pha ban đầu của dao động là $-\\frac{\\pi}{2}$ rad."
+              }
+            ]
+          },
+          {
+            "id": 3,
+            "level": "Nhận biết",
+            "topic": "Dao động điều hòa",
+            "question": "Dao động của một vật là tổng hợp của hai dao động điều hoà cùng phương có li độ lần lượt là x$_{1}$ và x$_{2}$. Hình vẽ là đồ thị biểu diễn sự phụ thuộc của x$_{1}$ và x$_{2}$ theo thời gian t.\nNhận định nào dưới đây đúng, nhận định nào sai?",
+            "items": [
+              {
+                "id": "a",
+                "text": "Tại thời điểm 0,4 s, hai dao động thành phần có cùng li độ."
+              },
+              {
+                "id": "b",
+                "text": "Chu kì dao động của vật là 1,2 s."
+              },
+              {
+                "id": "c",
+                "text": "Tại thời điểm t = 0 pha dao động của x$_{2}$ là $\\frac{\\pi}{4} rad.$"
+              },
+              {
+                "id": "d",
+                "text": "Dao động x$_{1}$ nhanh pha hơn dao động x$_{2}$ là $\\frac{2\\pi}{3} rad.$"
+              }
+            ],
+            "image": "assets/vatly11/review/x1_48344d_df69ccb33b.png"
+          },
+          {
+            "id": 4,
+            "level": "Hiểu",
+            "topic": "Dao động điều hòa",
+            "question": "Dao động của một vật là tổng hợp của hai DĐĐH cùng phương có li độ lần lượt là x$_{1}$ và x$_{2}$. Hình vẽ là đồ thị biểu diễn sự phụ thuộc của x$_{1}$ và x$_{2}$ theo thời gian t.\nNhận định nào dưới đây đúng, nhận định nào sai?",
+            "items": [
+              {
+                "id": "a",
+                "text": "Tại thời điểm 0,4 s, hai dao động thành phần có cùng li độ."
+              },
+              {
+                "id": "b",
+                "text": "Chu kì dao động của vật là 1,2 s."
+              },
+              {
+                "id": "c",
+                "text": "Tại thời điểm t = 0 pha dao động của x$_{2}$ là $\\frac{\\pi}{4} rad.$"
+              },
+              {
+                "id": "d",
+                "text": "Dao động x$_{1}$ nhanh pha hơn dao động x$_{2}$ là $\\frac{2\\pi}{3} rad.$"
+              }
+            ],
+            "image": "assets/vatly11/review/x1_2ba099_df69ccb33b.png"
+          }
+        ],
+        "short_answer_questions": [
+          {
+            "id": 1,
+            "level": "Hiểu",
+            "topic": "Dao động điều hòa",
+            "question": "Một vật DĐĐH dọc theo trục Ox. Đồ thị li độ - thời gian của vật được cho như hình bên dưới. Lấy gia tổc rơi tự do là $g = \\pi ^{2}\\approx 10 m/s^{2}$ . Chu kỳ dao động của vật bằng bao nhiêu giây?",
+            "image": "assets/vatly11/review/x1_2ba099_2b1ab523a8.jpg"
+          },
+          {
+            "id": 2,
+            "level": "Hiểu",
+            "topic": "Dao động điều hòa",
+            "question": "Một chất điểm DĐĐH trên trục Ox. Đồ thị li độ - thời gian (x -1) của vật được cho như hình bên dưới. Độ dịch chuyển của vật kể từ thời điểm t = 0 đến t = 0,125 s là bao nhiêu xentimet?(Lấy 3 chữ số có nghĩa)",
+            "image": "assets/vatly11/review/x1_2ba099_ffe2531ffd.png"
+          },
+          {
+            "id": 3,
+            "level": "Vận dụng",
+            "topic": "Dao động điều hòa",
+            "question": "Một vật dao động điều hòa theo phương trình $x = 6cos\\left(\\frac{5\\pi}{6}t - \\frac{2\\pi}{3}\\right) (cm)$ . Kể từ t = 2,8 s, khoảng thời gian để vật đi được quãng đường 117 cm bao nhiêu giây ?"
+          },
+          {
+            "id": 4,
+            "level": "Vận dụng",
+            "topic": "Dao động điều hòa",
+            "question": "Thực hiện thí nghiệm với thiết bị ghi đồ thị dao động điều hoà của một vật nhỏ, thu được kết quả như hình vẽ bên dưới. Biết quả nặng có khối lượng 100g, dây treo có chiều dài 1m, lấy g $\\approx$ m/s$^{2}$. Thời gian ngắn nhất kể từ thời điểm ban đầu đến khi vật qua vị trí cân bằng lần thứ 2 là bao nhiêu giây ?",
+            "image": "assets/vatly11/review/x1_48344d_d697547719.png"
+          },
+          {
+            "id": 5,
+            "level": "Nhận biết",
+            "topic": "Dao động điều hòa",
+            "question": "Một vật dao động điều hoà dọc theo trục Ox. Đồ thị li độ - thời gian của vật được cho như hình bên dưới. Lấy gia tổc rơi tự do là $g = \\pi ^{2}\\approx 10 m/s^{2}$ . Chu kỳ dao động của vật bằng bao nhiêu giây?",
+            "image": "assets/vatly11/review/x1_48344d_2b1ab523a8.jpg"
+          },
+          {
+            "id": 6,
+            "level": "Nhận biết",
+            "topic": "Dao động điều hòa",
+            "question": "Một chất điểm dao động điều hoà trên trục Ox. Đồ thị li độ - thời gian (x -1) của vật được cho như hình bên dưới. Độ dịch chuyển của vật kể từ thời điểm t = 0 đến t = 0,125 s là bao nhiêu xentimet?(Lấy 3 chữ số có nghĩa)",
+            "image": "assets/vatly11/review/x1_48344d_ffe2531ffd.png"
+          }
+        ]
+      }
+    },
+    "lesson_type": "lesson"
+  },
+  "media": {
+    "video_url": "",
+    "video_title": "",
+    "simulation_url": "",
+    "pdf_url": "",
+    "duration_min": 0,
+    "yt_start": 0,
+    "yt_cc": 1,
+    "yt_rel_same_channel": 1,
+    "video_visible": false,
+    "is_ai_video": false
+  },
+  "pass_score": 7.5
+}

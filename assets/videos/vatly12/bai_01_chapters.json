@@ -1,0 +1,59 @@
+{
+  "lesson_id": 1,
+  "title": "Cấu trúc của chất. Sự chuyển thể",
+  "voice": "VieNeu-TTS (Giọng Thầy Kiếm — Clone)",
+  "total_duration": 142.59,
+  "poster": "assets/videos/vatly12/bai_01_poster.png",
+  "vtt": "assets/videos/vatly12/bai_01.vtt",
+  "chapters": [
+    {
+      "index": 1,
+      "start": 0.0,
+      "duration": 6.18,
+      "label": "Intro TeenSchools",
+      "narration": "Chào mừng các em đến với TeenSchools, hệ thống luyện thi theo mục tiêu tám, chín, mười điểm."
+    },
+    {
+      "index": 2,
+      "start": 6.18,
+      "duration": 17.48,
+      "label": "Giới thiệu bài học",
+      "narration": "Trong bài giảng Vật Lý 12 hôm nay, thầy trò chúng ta cùng tìm hiểu Bài 1: Cấu trúc của chất. Sự chuyển thể. Nội dung chính gồm 3 phần: 1. Mô hình động học phân tử về cấu tạo chất; 2. Đặc điểm cấu trúc ba thể Rắn – Lỏng – Khí; 3. Sự chuyển thể của các chất."
+    },
+    {
+      "index": 3,
+      "start": 23.66,
+      "duration": 30.42,
+      "label": "1. Mô hình động học phân tử về cấu tạo chất",
+      "narration": "Phần 1: Mô hình động học phân tử về cấu tạo chất. Theo mô hình động học phân tử, mọi vật chất đều được cấu tạo từ một số rất lớn các hạt riêng biệt gọi là phân tử (nguyên tử hoặc ion), giữa chúng có khoảng cách. Các phân tử chuyển động nhiệt hỗn loạn không ngừng; nhiệt độ của vật càng cao thì tốc độ chuyển động nhiệt trung bình của các phân tử càng lớn. Giữa các phân tử đồng thời tồn tại cả lực hút và lực đẩy (lực tương tác phân tử). Khi khoảng cách rất nhỏ lực đẩy thắng thế, khi khoảng cách lớn hơn lực hút chiếm ưu thế."
+    },
+    {
+      "index": 4,
+      "start": 54.08,
+      "duration": 24.85,
+      "label": "2. Đặc điểm cấu trúc ba thể Rắn – Lỏng – Khí",
+      "narration": "Phần 2: Đặc điểm cấu trúc ba thể Rắn – Lỏng – Khí. Thể Khoảng cách & Lực tương tác Chuyển động phân tử Hình dạng & Thể tích. Rắn Rất gần, lực tương tác rất mạnh Dao động quanh vị trí cân bằng cố định Xác định cả hai. Lỏng Gần, lực tương tác trung bình Dao động quanh vị trí cân bằng di chuyển được Thể tích xác định, hình dạng theo bình. Khí Rất xa, lực tương tác rất yếu Hỗn loạn về mọi phía Chiếm toàn bộ thể tích bình chứa."
+    },
+    {
+      "index": 5,
+      "start": 78.93,
+      "duration": 40.74,
+      "label": "3. Sự chuyển thể của các chất",
+      "narration": "Phần 3: Sự chuyển thể của các chất. Nóng chảy ( Rắn dẫn tới Lỏng ) & Đông đặc ( Lỏng dẫn tới Rắn ): Chất rắn kết tinh nóng chảy ở một nhiệt độ xác định gọi là nhiệt độ nóng chảy; chất rắn vô định hình (thủy tinh, nhựa đường) mềm dần mà không có nhiệt độ nóng chảy cố định. Hóa hơi ( Lỏng dẫn tới Khí ) & Ngưng tụ ( Khí dẫn tới Lỏng ): Gồm bay hơi (xảy ra ở mặt thoáng tại mọi nhiệt độ) và sôi (xảy ra cả bên trong lòng chất lỏng và mặt thoáng ở nhiệt độ sôi xác định phụ thuộc áp suất trên mặt thoáng). 💡 Ghi nhớ: Trong suốt quá trình nóng chảy hoặc sôi của một chất tinh khiết ở áp suất không đổi, nhiệt lượng thu vào chỉ làm tăng thế năng tương tác (phá vỡ liên kết), nhiệt độ của vật giữ nguyên không đổi."
+    },
+    {
+      "index": 6,
+      "start": 119.67,
+      "duration": 14.5,
+      "label": "Tổng kết & Chặng tiếp theo",
+      "narration": "Như vậy chúng ta vừa hoàn thành phần lý thuyết trọng tâm của Bài 1: Cấu trúc của chất. Sự chuyển thể. Các em hãy bấm đánh dấu hoàn thành chặng Lý thuyết và chuyển sang Chặng 2: Phân dạng và Ví dụ mẫu để luyện giải bài tập cùng TeenSchools nhé!"
+    },
+    {
+      "index": 7,
+      "start": 134.17,
+      "duration": 8.42,
+      "label": "TeenSchools • Luyện thi mục tiêu 8, 9, 10 điểm",
+      "narration": "TeenSchools, hệ thống luyện thi theo mục tiêu tám, chín, mười điểm. Chúc các em học tập thật hiệu quả và chinh phục điểm cao nhất!"
+    }
+  ]
+}

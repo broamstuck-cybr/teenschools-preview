@@ -1,0 +1,358 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 50,
+    "number": 1,
+    "number_label": "Đề số 01",
+    "lesson_type": "mock_exam",
+    "chapter_index": 0,
+    "category": "ÔN TẬP HỌC KỲ 1",
+    "title": "Đề ôn tập Cuối kỳ 1 - Vật lý 10 - Đề số 01",
+    "subtitle": "28 câu chuẩn Bộ GD&ĐT (40% Biết • 30% Hiểu • 30% Vận dụng) — 50 phút",
+    "theory_sections": [],
+    "method_types": [],
+    "sample_exercises": [],
+    "practice_exercises": [],
+    "homework": {
+      "essay_exercises": [],
+      "exam": null
+    },
+    "exam": {
+      "title": "Đề ôn tập Cuối kỳ 1 - Vật lý 10 - Đề số 01",
+      "time_limit_minutes": 50,
+      "mcq_points_per_question": 0.25,
+      "short_points_per_question": 0.25,
+      "mcq_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "question": "Quả địa cầu đặt trên bàn học sinh dùng để minh họa chuyển động của Trái Đất là loại mô hình nào?",
+          "options": [
+            "Mô hình vật chất.",
+            "Mô hình toán học.",
+            "Mô hình lí thuyết trừu tượng.",
+            "Mô hình biểu đồ hình học."
+          ]
+        },
+        {
+          "id": 102,
+          "question": "Trong phòng thí nghiệm, cồn trên bàn bén lửa thành đám cháy nhỏ. Cách xử lí phù hợp nhất là",
+          "options": [
+            "phủ khăn ướt hoặc cát lên đám cháy.",
+            "dùng quạt để làm nguội.",
+            "rót thêm cồn cho cháy hết.",
+            "thổi mạnh vào ngọn lửa."
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 3,
+          "level": "Nhận biết",
+          "question": "Loại bình chữa cháy nào sau đây thích hợp nhất để dập tắt đám cháy thiết bị điện?",
+          "options": [
+            "Xô nước lã từ bồn rửa.",
+            "Bao tải tẩm nước muối.",
+            "Bình chữa cháy khí $CO_2$ hoặc bình bột chữa cháy khô.",
+            "Bình nước cứu hỏa thông thường."
+          ]
+        },
+        {
+          "id": 104,
+          "question": "Đo khối lượng riêng $\\rho = \\dfrac{m}{V}$ của viên bi có $V = \\dfrac{1}{6}\\pi d^3$. Sai số tỉ đối của $\\rho$ bằng",
+          "options": [
+            "$\\delta m + \\delta d$.",
+            "$3\\delta m + \\delta d$.",
+            "$\\delta m + 3\\delta d$.",
+            "$\\delta m - 3\\delta d$."
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 105,
+          "question": "Dây nối đất của thiết bị điện có tác dụng",
+          "options": [
+            "dẫn dòng điện rò xuống đất, tránh điện giật.",
+            "giữ cho thiết bị không bị đổ.",
+            "làm tăng điện áp của thiết bị.",
+            "làm thiết bị tiêu thụ ít điện hơn."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 6,
+          "level": "Nhận biết",
+          "question": "Ba bạn An, Bình, Cúc cùng đi từ trường học về nhà An theo 3 con đường khác nhau. Nhận xét nào sau đây là CHÍNH XÁC?",
+          "options": [
+            "Độ dịch chuyển của cả 3 bạn là như nhau, nhưng quãng đường đi được có thể khác nhau.",
+            "Quãng đường đi được của 3 bạn chắc chắn bằng nhau.",
+            "Độ dịch chuyển của 3 bạn chắc chắn khác nhau.",
+            "Cả quãng đường và độ dịch chuyển của 3 bạn đều hoàn toàn bằng nhau."
+          ]
+        },
+        {
+          "id": 7,
+          "level": "Nhận biết",
+          "question": "Một người bơi từ bờ này sang bờ kia của một bể bơi dài $50\\text{ m}$ rồi quay trở lại bờ xuất phát. Quãng đường và độ lớn độ dịch chuyển là",
+          "options": [
+            "$s = 100\\text{ m}$; $d = 50\\text{ m}$.",
+            "$s = 50\\text{ m}$; $d = 0\\text{ m}$.",
+            "$s = 100\\text{ m}$; $d = 0\\text{ m}$.",
+            "$s = 50\\text{ m}$; $d = 50\\text{ m}$."
+          ]
+        },
+        {
+          "id": 8,
+          "level": "Nhận biết",
+          "question": "Một người bơi từ bờ này sang bờ kia của một bể bơi dài $50\\text{ m}$ rồi quay trở lại bờ xuất phát. Độ lớn vận tốc trung bình của người đó trong cả hành trình bơi là:",
+          "options": [
+            "$1{,}67\\text{ m/s}$.",
+            "$2{,}0\\text{ m/s}$.",
+            "$1{,}0\\text{ m/s}$.",
+            "$0\\text{ m/s}$."
+          ]
+        },
+        {
+          "id": 109,
+          "question": "Một ô tô có $v > 0$ và $a < 0$. Chuyển động của ô tô là",
+          "options": [
+            "nhanh dần theo chiều dương.",
+            "thẳng đều.",
+            "chậm dần theo chiều âm.",
+            "chậm dần theo chiều dương."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 110,
+          "question": "Một vật chuyển động thẳng nhanh dần đều không vận tốc đầu. Vận tốc của vật tỉ lệ thuận với",
+          "options": [
+            "quãng đường đi được.",
+            "bình phương thời gian.",
+            "căn bậc hai của thời gian.",
+            "thời gian chuyển động."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 11,
+          "level": "Vận dụng",
+          "question": "Một xe chuyển động thẳng nhanh dần đều với vận tốc đầu 7 m/s và gia tốc 3 m/s². Quãng đường xe đi được trong 6 s đầu tiên là:",
+          "options": [
+            "108 m",
+            "150 m",
+            "96 m",
+            "42 m"
+          ]
+        },
+        {
+          "level": "Vận dụng",
+          "question": "Thả rơi tự do một viên bi từ đỉnh tháp. Biết trong giây thứ $4$, viên bi rơi được quãng đường bằng (lấy $g = 9,8\\text{ m/s}^2$)",
+          "options": [
+            "$44,1\\text{ m}$.",
+            "$78,4\\text{ m}$.",
+            "$24,5\\text{ m}$.",
+            "$34,3\\text{ m}$."
+          ],
+          "id": 12
+        },
+        {
+          "id": 113,
+          "question": "Hai đồ thị độ dịch chuyển – thời gian của hai xe cắt nhau tại một điểm. Điểm cắt cho biết",
+          "options": [
+            "lúc hai xe có cùng vận tốc.",
+            "thời điểm và vị trí hai xe gặp nhau.",
+            "lúc hai xe có cùng gia tốc.",
+            "lúc hai xe cùng dừng lại."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 14,
+          "level": "Vận dụng",
+          "question": "Một vật được ném ngang với vận tốc ban đầu $v_0 = 30\\text{ m/s}$ từ độ cao $h = 125\\text{ m}$ ($g = 10\\text{ m/s}^2$, bỏ qua ma sát không khí). Tầm bay xa của vật là:",
+          "options": [
+            "300 m",
+            "150 m",
+            "3750 m",
+            "75 m"
+          ]
+        },
+        {
+          "id": 115,
+          "question": "Khi nhảy từ thuyền lên bờ, thuyền bị đẩy lùi ra xa. Hiện tượng này được giải thích bằng",
+          "options": [
+            "định luật III Newton.",
+            "định luật Hooke.",
+            "lực đẩy Archimedes.",
+            "định luật I Newton."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 16,
+          "question": "Một vật chịu tác dụng của hai lực cân bằng thì gia tốc của vật sẽ:",
+          "options": [
+            "Biến thiên điều hòa.",
+            "Luôn mang giá trị dương.",
+            "Tỉ lệ với vận tốc.",
+            "Bằng 0."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "level": "Hiểu",
+          "question": "Khi một người ngồi trên xe ô tô đang chạy và xe đột ngột dừng lại, theo quán tính cơ thể người đó sẽ có xu hướng",
+          "image": "assets/vatly10/ck1/ck1_quan_tinh_o_to.jpg",
+          "options": [
+            "ngả về phía trước.",
+            "ngả về phía sau.",
+            "nghiêng sang trái.",
+            "nghiêng sang phải."
+          ],
+          "id": 17
+        },
+        {
+          "level": "Nhận biết",
+          "question": "Theo Định luật II Newton, độ lớn gia tốc của một vật có khối lượng xác định",
+          "options": [
+            "luôn không đổi và không phụ thuộc vào hợp lực tác dụng.",
+            "tỉ lệ thuận với độ lớn hợp lực tác dụng lên vật và tỉ lệ nghịch với khối lượng của vật.",
+            "tỉ lệ nghịch với độ lớn hợp lực tác dụng lên vật.",
+            "tỉ lệ thuận với khối lượng của vật."
+          ],
+          "id": 18
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 101,
+          "level": "Hiểu",
+          "question": "Nhóm học sinh nghiên cứu xem thời gian rơi của vật phụ thuộc độ cao thế nào:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Cần thả vật từ nhiều độ cao khác nhau và đo thời gian rơi tương ứng."
+            },
+            {
+              "id": "b",
+              "text": "Trong các lần đo nên dùng cùng một vật để kiểm soát các yếu tố khác."
+            },
+            {
+              "id": "c",
+              "text": "Nếu số liệu trái với dự đoán thì sửa số liệu cho khớp."
+            },
+            {
+              "id": "d",
+              "text": "Đồ thị không có vai trò gì trong nghiên cứu thực nghiệm."
+            }
+          ]
+        },
+        {
+          "id": 102,
+          "level": "Vận dụng",
+          "question": "Để xác định gia tốc $a = \\dfrac{2s}{t^2}$ của một xe, người ta đo $s$ với sai số tỉ đối $2\\%$ và $t$ với sai số tỉ đối $1{,}5\\%$:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Phép đo gia tốc này là phép đo trực tiếp."
+            },
+            {
+              "id": "b",
+              "text": "Sai số tỉ đối của $t^2$ là $3\\%$."
+            },
+            {
+              "id": "c",
+              "text": "Sai số tỉ đối của gia tốc là $5\\%$."
+            },
+            {
+              "id": "d",
+              "text": "Phép đo quãng đường góp phần vào sai số của gia tốc nhiều hơn phép đo thời gian."
+            }
+          ]
+        },
+        {
+          "id": 103,
+          "level": "Hiểu",
+          "question": "Một ca nô có tốc độ $2{,}4\\text{ m/s}$ so với nước chạy trên sông có dòng chảy $1\\text{ m/s}$ so với bờ:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Khi chạy xuôi dòng, tốc độ của ca nô so với bờ là $3{,}4\\text{ m/s}$."
+            },
+            {
+              "id": "b",
+              "text": "Khi chạy ngược dòng, tốc độ của ca nô so với bờ là $1{,}4\\text{ m/s}$."
+            },
+            {
+              "id": "c",
+              "text": "Nếu mũi ca nô luôn hướng vuông góc với bờ thì ca nô cập bờ đúng điểm đối diện."
+            },
+            {
+              "id": "d",
+              "text": "Tắt máy, ca nô trôi với tốc độ $1\\text{ m/s}$ so với bờ."
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "level": "Nhận biết",
+          "question": "Hai lực đồng quy $\\vec{F}_1$ và $\\vec{F}_2$ vuông góc nhau cùng tác dụng lên vật tại điểm $O$ như hình vẽ ($F_1 = 6\\text{ N}$, $F_2 = 8\\text{ N}$):",
+          "items": [
+            {
+              "id": "a",
+              "text": "Độ lớn của hợp lực $\\vec{F} = \\vec{F}_1 + \\vec{F}_2$ được xác định theo định lí Pythagore bằng $10\\text{ N}$."
+            },
+            {
+              "id": "b",
+              "text": "Hợp lực $\\vec{F}$ hướng dọc theo đường chéo hình chữ nhật dựng từ hai vectơ thành phần $\\vec{F}_1$ và $\\vec{F}_2$."
+            },
+            {
+              "id": "c",
+              "text": "Độ lớn hợp lực luôn nhỏ hơn hiệu $|F_2 - F_1|$."
+            },
+            {
+              "id": "d",
+              "text": "Để vật đứng yên cân bằng dưới tác dụng thêm của lực thứ ba $\\vec{F}_3$ thì lực $\\vec{F}_3$ phải có độ lớn $10\\text{ N}$ và ngược hướng với $\\vec{F}$."
+            }
+          ],
+          "image": "assets/vatly10/ck1/ck1_svg_tf_force_6_8.svg?v=1798279507"
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 101,
+          "question": "Kết quả đo chiều dài một vật là $l = 12{,}5 \\pm 0{,}5\\text{ cm}$. Sai số tỉ đối của phép đo bằng bao nhiêu phần trăm?",
+          "level": "Hiểu"
+        },
+        {
+          "level": "Hiểu",
+          "question": "Đồ thị độ dịch chuyển – thời gian của một xe máy điện chạy thử trên đường thẳng được biểu diễn như hình vẽ. Tốc độ trung bình của xe trên cả hành trình $15\\text{ s}$ là bao nhiêu $\\text{m/s}$ (làm tròn đến 1 chữ số thập phân)?",
+          "image": "assets/vatly10/ck1/ck1_svg_dt_4.svg?v=1798279507",
+          "id": 2
+        },
+        {
+          "id": 103,
+          "question": "Một ô tô đang chạy với tốc độ $20\\text{ m/s}$ thì hãm phanh, chuyển động chậm dần đều với gia tốc có độ lớn $4\\text{ m/s}^2$. Quãng đường ô tô đi thêm đến khi dừng bằng bao nhiêu $\\text{m}$?",
+          "level": "Vận dụng"
+        },
+        {
+          "level": "Nhận biết",
+          "question": "Một đoàn tàu rời ga chuyển động thẳng nhanh dần đều, sau $100\\text{ s}$ đạt tốc độ $54\\text{ km/h}$. Gia tốc của đoàn tàu là bao nhiêu $\\text{m/s}^2$ (dùng dấu phẩy)?",
+          "id": 4
+        },
+        {
+          "level": "Vận dụng",
+          "question": "Một học sinh thực hiện thí nghiệm đo gia tốc rơi tự do bằng cách thả vật từ độ cao $132\\text{ cm}$, đo được thời gian rơi là $0,52\\text{ s}$. Giá trị gia tốc rơi tự do tính được là bao nhiêu $\\text{m/s}^2$ (làm tròn đến 2 chữ số thập phân)?",
+          "id": 5
+        },
+        {
+          "level": "Hiểu",
+          "question": "Hai xe lăn A và B tương tác trực diện trên mặt phẳng nằm ngang. Xe A tác dụng lên xe B một lực có độ lớn $50\\text{ N}$. Độ lớn phản lực do xe B tác dụng ngược lại xe A bằng bao nhiêu niutơn?",
+          "id": 6
+        }
+      ]
+    }
+  },
+  "media": null,
+  "pass_score": 7.5
+}

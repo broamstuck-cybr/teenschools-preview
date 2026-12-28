@@ -1,0 +1,155 @@
+{
+  "id": 9,
+  "code": "DSA09",
+  "category": "Chương 3: CTDL Tuyến tính & Ưu tiên",
+  "title": "Ngăn xếp (Stack) & Ngăn xếp đơn điệu",
+  "subtitle": "Nguyên tắc LIFO (Vào sau – Ra trước), kiểm tra ngoặc hợp lệ & phần tử lớn hơn gần nhất",
+  "difficulty": "Cơ bản",
+  "visualizer": "stack_lifo",
+  "big_o": {
+    "best": "O(1) push/pop",
+    "average": "O(N) duyệt dãy",
+    "worst": "O(N)",
+    "space": "O(N)"
+  },
+  "objectives": [
+    "Hiểu rõ bản chất cấu trúc dữ liệu / thuật toán: Ngăn xếp (Stack) & Ngăn xếp đơn điệu.",
+    "Cài đặt chuẩn bằng Python 3, phân tích độ phức tạp và vận dụng giải bài tập thực chiến."
+  ],
+  "theory_sections": [
+    {
+      "heading": "1. Kiến thức trọng tâm & Cài đặt Python",
+      "content": "Stack hoạt động theo nguyên tắc **LIFO (Last In, First Out)**. Trong Python dùng trực tiếp `list` với `st.append(x)` (push) và `st.pop()` (pop) đều đạt **O(1)**.\n\n**Ứng dụng vàng:** Kiểm tra dãy ngoặc đúng `()[]{}`, tính biểu thức hậu tố, và **Monotonic Stack** tìm phần tử lớn hơn gần nhất bên phải trong O(N)."
+    }
+  ],
+  "sample_code": "s = input().strip()\nst = []\npairs = {')': '(', ']': '[', '}': '{'}\nok = True\nfor ch in s:\n    if ch in '([{':\n        st.append(ch)\n    elif ch in pairs:\n        if not st or st[-1] != pairs[ch]:\n            ok = False; break\n        st.pop()\nprint('YES' if ok and not st else 'NO')",
+  "sample_stdin": "({[]})",
+  "exercises": [
+    {
+      "title": "Bài 9.1: Kiểm tra dãy ngoặc hợp lệ",
+      "level": "Cơ bản",
+      "statement": "Cho xâu chỉ gồm các ký tự `( ) [ ] { }`. Kiểm tra xem dãy ngoặc có hợp lệ hay không (in `YES` hoặc `NO`).",
+      "input_desc": "Một dòng chứa xâu ngoặc.",
+      "output_desc": "YES hoặc NO.",
+      "constraints": "Chuẩn Python 3 • Giới hạn 2.5s",
+      "starter_code": "s = input().strip()\n# Dùng stack kiểm tra ngoặc\n",
+      "hints": [
+        "Gặp ngoặc mở thì đẩy vào stack.",
+        "Gặp ngoặc đóng thì kiểm tra đỉnh stack có khớp cặp tương ứng không rồi pop.",
+        "Cuối cùng stack phải RỖNG mới là YES."
+      ],
+      "test_cases": [
+        {
+          "input": "({[]})",
+          "expected": "YES",
+          "label": "Test mẫu 1",
+          "hidden": false
+        },
+        {
+          "input": "([)]",
+          "expected": "NO",
+          "label": "Test mẫu 2",
+          "hidden": false
+        },
+        {
+          "input": "((()))",
+          "expected": "YES",
+          "label": "Test ẩn 1",
+          "hidden": true
+        },
+        {
+          "input": "(((",
+          "expected": "NO",
+          "label": "Test ẩn 2",
+          "hidden": true
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "mcq_points_per_question": 0.5,
+    "short_points_per_question": 1,
+    "mcq_questions": [
+      {
+        "id": 1,
+        "question": "Trọng tâm kiến thức của bài \"Ngăn xếp (Stack) & Ngăn xếp đơn điệu\" gắn với độ phức tạp trung bình nào?",
+        "options": [
+          "O(N) duyệt dãy",
+          "O(N!)",
+          "O(2^(N²))",
+          "O(N⁴)"
+        ],
+        "level": "Biết"
+      },
+      {
+        "id": 2,
+        "question": "Cấu trúc / kỹ thuật chính được nhấn mạnh trong bài \"Ngăn xếp (Stack) & Ngăn xếp đơn điệu\" là gì?",
+        "options": [
+          "LIFO",
+          "Bubble Sort",
+          "In ấn thuần túy",
+          "Không liên quan thuật toán"
+        ],
+        "level": "Biết"
+      },
+      {
+        "id": 3,
+        "question": "Khi chạy mã Python trên bộ test lớn, yếu tố nào quyết định tránh lỗi TLE?",
+        "options": [
+          "Chọn đúng cấu trúc dữ liệu và thuật toán tối ưu độ phức tạp",
+          "Đặt tên biến ngắn",
+          "Xóa comment",
+          "Viết trên 1 dòng"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 4,
+        "question": "Phát biểu nào đúng nhất về bộ nhớ sử dụng của bài \"Ngăn xếp (Stack) & Ngăn xếp đơn điệu\"?",
+        "options": [
+          "O(N)",
+          "Luôn là O(2^N)",
+          "Không dùng RAM",
+          "Luôn lớn hơn 10GB"
+        ],
+        "level": "Hiểu"
+      }
+    ],
+    "true_false_questions": [
+      {
+        "id": 1,
+        "question": "Đánh giá đúng/sai về bài \"Ngăn xếp (Stack) & Ngăn xếp đơn điệu\":",
+        "items": [
+          {
+            "id": "a",
+            "text": "Có thể cài đặt hiệu quả trực tiếp bằng thư viện chuẩn Python 3.",
+            "statement": "Có thể cài đặt hiệu quả trực tiếp bằng thư viện chuẩn Python 3."
+          },
+          {
+            "id": "b",
+            "text": "Cần phân tích độ phức tạp trước khi code để đảm bảo vượt qua bộ test giới hạn thời gian.",
+            "statement": "Cần phân tích độ phức tạp trước khi code để đảm bảo vượt qua bộ test giới hạn thời gian."
+          },
+          {
+            "id": "c",
+            "text": "Chỉ cần chạy đúng với 1 test mẫu nhỏ là chắc chắn đúng với mọi test biên và test lớn.",
+            "statement": "Chỉ cần chạy đúng với 1 test mẫu nhỏ là chắc chắn đúng với mọi test biên và test lớn."
+          },
+          {
+            "id": "d",
+            "text": "Trực quan hóa từng bước chạy giúp phát hiện lỗi logic nhanh hơn.",
+            "statement": "Trực quan hóa từng bước chạy giúp phát hiện lỗi logic nhanh hơn."
+          }
+        ]
+      }
+    ],
+    "short_answer_questions": [
+      {
+        "id": 1,
+        "question": "Từ khóa tiếng Anh cốt lõi đại diện cho bài học này là gì? (Gợi ý: LIFO)",
+        "unit": ""
+      }
+    ]
+  },
+  "homework": "Vận dụng kiến thức bài \"Ngăn xếp (Stack) & Ngăn xếp đơn điệu\" để giải thêm 2 bài luyện tập mở rộng trên lớp hoặc đề thi Tin học trẻ tương ứng."
+}

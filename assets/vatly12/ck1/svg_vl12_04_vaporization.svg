@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 280" width="560" height="280" style="background:#ffffff;font-family:Segoe UI,Arial,sans-serif;">
+<line x1="75" y1="240" x2="505" y2="240" stroke="#0f172a" stroke-width="2"/>
+<line x1="75" y1="250" x2="75" y2="25" stroke="#0f172a" stroke-width="2"/>
+<polygon points="505,240 496,235 496,245" fill="#0f172a"/>
+<polygon points="75,25 70,34 80,34" fill="#0f172a"/>
+<text x="510" y="244" font-size="13" font-weight="bold" fill="#0f172a">τ (s)</text>
+<text x="20" y="30" font-size="13" font-weight="bold" fill="#0f172a">m (g)</text>
+<line x1="75" y1="65" x2="435" y2="205" stroke="#0284c7" stroke-width="3.2"/>
+<line x1="75" y1="205" x2="435" y2="205" stroke="#94a3b8" stroke-dasharray="4,3"/>
+<line x1="435" y1="205" x2="435" y2="240" stroke="#94a3b8" stroke-dasharray="4,3"/>
+<circle cx="75" cy="65" r="4.5" fill="#dc2626"/>
+<circle cx="435" cy="205" r="4.5" fill="#dc2626"/>
+<text x="38" y="70" font-size="12.5" font-weight="bold" fill="#0f172a">250</text>
+<text x="38" y="210" font-size="12.5" font-weight="bold" fill="#0f172a">210</text>
+<text x="422" y="260" font-size="12.5" font-weight="bold" fill="#0f172a">200</text>
+<text x="240" y="85" font-size="12.5" font-weight="bold" fill="#0284c7">Nước đang sôi (P = 460 W)</text>
+</svg>

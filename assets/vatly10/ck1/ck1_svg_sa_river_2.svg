@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" width="480" height="280" font-family="Arial, Helvetica, sans-serif">
+<rect width="480" height="280" fill="#ffffff" rx="8"/>
+<defs>
+  <marker id="arrDark" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><polygon points="0 0, 8 3.5, 0 7" fill="#0f172a"/></marker>
+  <marker id="arrBlue" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><polygon points="0 0, 8 3.5, 0 7" fill="#0284c7"/></marker>
+  <marker id="arrRed" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><polygon points="0 0, 8 3.5, 0 7" fill="#dc2626"/></marker>
+  <marker id="arrGreen" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><polygon points="0 0, 8 3.5, 0 7" fill="#16a34a"/></marker>
+  <marker id="arrAmber" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><polygon points="0 0, 8 3.5, 0 7" fill="#d97706"/></marker>
+</defs>
+
+<rect x="40" y="65" width="400" height="150" fill="#e0f2fe"/>
+<line x1="40" y1="65" x2="440" y2="65" stroke="#92400e" stroke-width="5"/>
+<line x1="40" y1="215" x2="440" y2="215" stroke="#92400e" stroke-width="5"/>
+<text x="240" y="50" text-anchor="middle" font-size="13" font-weight="bold" fill="#0f172a">Bờ B (rộng d = 200 m)</text>
+<text x="240" y="240" text-anchor="middle" font-size="13" font-weight="bold" fill="#0f172a">Bờ A</text>
+<line x1="140" y1="210" x2="140" y2="75" stroke="#0284c7" stroke-width="3" marker-end="url(#arrBlue)"/>
+<text x="130" y="140" text-anchor="end" font-size="13" font-weight="bold" fill="#0284c7">v₁₂ = 5 m/s</text>
+<line x1="140" y1="75" x2="245" y2="75" stroke="#d97706" stroke-width="3" marker-end="url(#arrAmber)"/>
+<text x="195" y="95" text-anchor="middle" font-size="13" font-weight="bold" fill="#d97706">v₂₃ = 12 m/s (dòng nước)</text>
+<line x1="140" y1="210" x2="245" y2="75" stroke="#dc2626" stroke-width="3" stroke-dasharray="6,3" marker-end="url(#arrRed)"/>
+<text x="235" y="155" font-size="13" font-weight="bold" fill="#dc2626">v₁₃ = ?</text>
+
+</svg>

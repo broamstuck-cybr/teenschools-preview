@@ -1,0 +1,50 @@
+.wb-chem {
+  color: var(--wb-ink);
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+.wb-chem svg {
+  display: block;
+  width: 100%;
+  max-height: 236px;
+  font: 600 22px var(--os-font-sans);
+  fill: currentColor;
+}
+.wb-chem .chem-data {
+  font: 700 26px var(--os-font-mono);
+}
+.wb-chem [data-electrode] { cursor: pointer; }
+.wb-chem [data-electrode]:hover .chem-plate {
+  stroke: var(--wb-accent);
+  stroke-width: 3;
+}
+.wb-chem .chem-ion {
+  fill: var(--wb-accent);
+  stroke: var(--wb-paper);
+  stroke-width: 1.75;
+}
+.wb-chem .chem-pulse {
+  stroke: var(--wb-accent);
+  stroke-width: 10;
+  stroke-linecap: round;
+  stroke-dasharray: 1 49;
+  animation: wb-charge .72s linear 6;
+}
+@keyframes wb-charge { to { stroke-dashoffset: -50; } }
+@media (prefers-reduced-motion: reduce) {
+  .wb-chem .chem-pulse { animation: none; }
+}
+.wb-chem + .wb-controls.wb-samples { gap: 8px; }
+.wb-chem + .wb-samples button[aria-pressed="true"] {
+  border-color: var(--wb-accent);
+  color: var(--wb-accent);
+  background: var(--wb-soft);
+}
+@media (max-width: 560px) {
+  .wb-chem + .wb-controls.wb-samples { gap: 6px; }
+  .wb-chem + .wb-samples button[type="button"] {
+    padding-inline: 6px;
+    min-width: 44px;
+    font-size: 13px;
+  }
+}

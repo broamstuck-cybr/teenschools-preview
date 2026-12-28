@@ -1,0 +1,17 @@
+{
+  "status": "success",
+  "season_key": "ck1",
+  "grade": "12",
+  "active_run": null,
+  "attempts_count": 0,
+  "completed_attempts": 0,
+  "best_score": 0,
+  "guest_trial": {
+    "is_logged_in": false,
+    "allowed": true,
+    "limit_reached": false,
+    "plays_used": 0,
+    "max_plays": 1,
+    "message": ""
+  }
+}

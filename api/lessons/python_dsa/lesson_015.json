@@ -1,0 +1,154 @@
+{
+  "id": 15,
+  "code": "DSA15",
+  "category": "Chương 4: Đệ quy, Quay lui & Tham lam",
+  "title": "Thuật toán Tham lam (Greedy)",
+  "subtitle": "Lựa chọn tối ưu cục bộ ở từng bước: Sắp xếp chọn lịch họp (Activity Selection)",
+  "difficulty": "Trung bình",
+  "visualizer": "greedy_schedule",
+  "big_o": {
+    "best": "Sắp xếp: O(N log N)",
+    "average": "Duyệt chọn: O(N)",
+    "worst": "O(N log N)",
+    "space": "O(N)"
+  },
+  "objectives": [
+    "Hiểu rõ bản chất cấu trúc dữ liệu / thuật toán: Thuật toán Tham lam (Greedy).",
+    "Cài đặt chuẩn bằng Python 3, phân tích độ phức tạp và vận dụng giải bài tập thực chiến."
+  ],
+  "theory_sections": [
+    {
+      "heading": "1. Kiến thức trọng tâm & Cài đặt Python",
+      "content": "Tham lam chọn quyết định tốt nhất ở hiện tại. Để bài toán chọn tối đa cuộc họp không giao nhau đúng tuyệt đối, phải **sắp xếp theo thời điểm KẾT THÚC `end` tăng dần** (không phải theo bắt đầu hay độ dài ngắn nhất!)."
+    }
+  ],
+  "sample_code": "n = int(input())\njobs = [tuple(map(int, input().split())) for _ in range(n)]\njobs.sort(key=lambda x: (x[1], x[0]))\ncnt, last_end = 0, -10**18\nfor s, e in jobs:\n    if s >= last_end:\n        cnt += 1\n        last_end = e\nprint(cnt)",
+  "sample_stdin": "4\n1 3\n2 4\n3 5\n0 6",
+  "exercises": [
+    {
+      "title": "Bài 15.1: Bố trí phòng họp tối đa (Activity Selection)",
+      "level": "Trung bình",
+      "statement": "Có N cuộc họp với thời gian bắt đầu s[i] và kết thúc e[i]. Hai cuộc họp có thể diễn ra liên tiếp nếu s[j] ≥ e[i]. Tìm số lượng cuộc họp nhiều nhất có thể tổ chức trong 1 phòng.",
+      "input_desc": "Dòng 1: N. N dòng sau: s[i] e[i].",
+      "output_desc": "Số cuộc họp tối đa.",
+      "constraints": "Chuẩn Python 3 • Giới hạn 2.5s",
+      "starter_code": "n = int(input())\njobs = [tuple(map(int, input().split())) for _ in range(n)]\n",
+      "hints": [
+        "Sắp xếp `jobs` theo thời điểm kết thúc `x[1]` tăng dần.",
+        "Luôn chọn cuộc họp tiếp theo có `s >= last_end`, tăng biến đếm và cập nhật `last_end = e`."
+      ],
+      "test_cases": [
+        {
+          "input": "4\n1 3\n2 4\n3 5\n0 6",
+          "expected": "2",
+          "label": "Test mẫu 1",
+          "hidden": false
+        },
+        {
+          "input": "3\n1 2\n2 3\n3 4",
+          "expected": "3",
+          "label": "Test mẫu 2",
+          "hidden": false
+        },
+        {
+          "input": "3\n1 10\n2 3\n4 5",
+          "expected": "2",
+          "label": "Test ẩn 1",
+          "hidden": true
+        },
+        {
+          "input": "1\n5 9",
+          "expected": "1",
+          "label": "Test ẩn 2",
+          "hidden": true
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "mcq_points_per_question": 0.5,
+    "short_points_per_question": 1,
+    "mcq_questions": [
+      {
+        "id": 1,
+        "question": "Trọng tâm kiến thức của bài \"Thuật toán Tham lam (Greedy)\" gắn với độ phức tạp trung bình nào?",
+        "options": [
+          "Duyệt chọn: O(N)",
+          "O(N!)",
+          "O(2^(N²))",
+          "O(N⁴)"
+        ],
+        "level": "Biết"
+      },
+      {
+        "id": 2,
+        "question": "Cấu trúc / kỹ thuật chính được nhấn mạnh trong bài \"Thuật toán Tham lam (Greedy)\" là gì?",
+        "options": [
+          "Greedy",
+          "Bubble Sort",
+          "In ấn thuần túy",
+          "Không liên quan thuật toán"
+        ],
+        "level": "Biết"
+      },
+      {
+        "id": 3,
+        "question": "Khi chạy mã Python trên bộ test lớn, yếu tố nào quyết định tránh lỗi TLE?",
+        "options": [
+          "Chọn đúng cấu trúc dữ liệu và thuật toán tối ưu độ phức tạp",
+          "Đặt tên biến ngắn",
+          "Xóa comment",
+          "Viết trên 1 dòng"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 4,
+        "question": "Phát biểu nào đúng nhất về bộ nhớ sử dụng của bài \"Thuật toán Tham lam (Greedy)\"?",
+        "options": [
+          "O(N)",
+          "Luôn là O(2^N)",
+          "Không dùng RAM",
+          "Luôn lớn hơn 10GB"
+        ],
+        "level": "Hiểu"
+      }
+    ],
+    "true_false_questions": [
+      {
+        "id": 1,
+        "question": "Đánh giá đúng/sai về bài \"Thuật toán Tham lam (Greedy)\":",
+        "items": [
+          {
+            "id": "a",
+            "text": "Có thể cài đặt hiệu quả trực tiếp bằng thư viện chuẩn Python 3.",
+            "statement": "Có thể cài đặt hiệu quả trực tiếp bằng thư viện chuẩn Python 3."
+          },
+          {
+            "id": "b",
+            "text": "Cần phân tích độ phức tạp trước khi code để đảm bảo vượt qua bộ test giới hạn thời gian.",
+            "statement": "Cần phân tích độ phức tạp trước khi code để đảm bảo vượt qua bộ test giới hạn thời gian."
+          },
+          {
+            "id": "c",
+            "text": "Chỉ cần chạy đúng với 1 test mẫu nhỏ là chắc chắn đúng với mọi test biên và test lớn.",
+            "statement": "Chỉ cần chạy đúng với 1 test mẫu nhỏ là chắc chắn đúng với mọi test biên và test lớn."
+          },
+          {
+            "id": "d",
+            "text": "Trực quan hóa từng bước chạy giúp phát hiện lỗi logic nhanh hơn.",
+            "statement": "Trực quan hóa từng bước chạy giúp phát hiện lỗi logic nhanh hơn."
+          }
+        ]
+      }
+    ],
+    "short_answer_questions": [
+      {
+        "id": 1,
+        "question": "Từ khóa tiếng Anh cốt lõi đại diện cho bài học này là gì? (Gợi ý: Greedy)",
+        "unit": ""
+      }
+    ]
+  },
+  "homework": "Vận dụng kiến thức bài \"Thuật toán Tham lam (Greedy)\" để giải thêm 2 bài luyện tập mở rộng trên lớp hoặc đề thi Tin học trẻ tương ứng."
+}

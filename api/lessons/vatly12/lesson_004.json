@@ -1,0 +1,886 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 4,
+    "number": 4,
+    "number_label": "Bài 4",
+    "lesson_type": "lesson",
+    "chapter_index": 1,
+    "slug": "bai-4-vatly12",
+    "category": "CHƯƠNG I: VẬT LÍ NHIỆT",
+    "title": "Nhiệt dung riêng",
+    "subtitle": "Khái niệm, công thức nhiệt lượng thu–tỏa, cân bằng nhiệt và thực hành đo nhiệt dung riêng của nước (SGK KNTT — Bài 4)",
+    "theory_sections": [
+      {
+        "heading": "1. Nhiệt dung riêng ($c$) và công thức nhiệt lượng",
+        "content": "<div class=\"p-4 rounded-xl bg-slate-950/75 border border-slate-800 space-y-2.5\">\n<p><strong class=\"text-sky-300\">Nhiệt dung riêng $c$</strong> của một chất là nhiệt lượng cần truyền cho $1\\text{ kg}$ chất đó để làm cho nhiệt độ của nó tăng thêm $1\\text{ K}$ (hoặc $1^\\circ\\text{C}$). Đơn vị SI: $\\text{J/(kg}\\cdot\\text{K)}$.</p><div class=\"p-3 rounded-lg bg-sky-950/35 border border-sky-700/40 text-center my-2\">$$Q = m \\cdot c \\cdot \\Delta T = m \\cdot c \\cdot (T_2 - T_1)$$</div>\n<p class=\"text-xs sm:text-sm text-slate-300\">Nước có nhiệt dung riêng rất lớn ($c_{\\text{nước}} \\approx 4180 \\div 4200\\text{ J/(kg}\\cdot\\text{K)}$) nên giữ nhiệt tốt, giúp điều hòa khí hậu và được dùng làm chất tải nhiệt trong động cơ, bộ tản nhiệt.</p></div>"
+      },
+      {
+        "heading": "2. Phương trình cân bằng nhiệt & Nguồn nhiệt điện",
+        "content": "<div class=\"p-4 rounded-xl bg-slate-950/75 border border-slate-800 space-y-2.5\">\n<ul class=\"list-disc pl-5 space-y-1.5\">\n<li>Trong hệ cô lập chỉ có sự truyền nhiệt (chưa chuyển thể): $\\sum Q_{\\text{thu}} = \\sum Q_{\\text{tỏa}}$.</li>\n<li>Nếu đun bằng bếp điện công suất $P$, thời gian $\\Delta t$, hiệu suất $H$: $Q_{\\text{có ích}} = H \\cdot P \\cdot \\Delta t$.</li>\n</ul></div>"
+      },
+      {
+        "heading": "3. Phương án thí nghiệm đo nhiệt dung riêng của nước",
+        "content": "<div class=\"p-4 rounded-xl bg-slate-950/75 border border-slate-800 space-y-2.5\">\n<p>Dùng nhiệt lượng kế có dây nung công suất $P$ (đo bằng oát kế/oát-kế điện tử), cân khối lượng nước $m$, theo dõi nhiệt độ $T$ theo thời gian $\\tau$. Bỏ qua nhiệt lượng hấp thụ bởi bình và môi trường:</p><div class=\"p-3 rounded-lg bg-sky-950/35 border border-sky-700/40 text-center my-2\">$$c = \\frac{P \\cdot (\\tau_2 - \\tau_1)}{m \\cdot (T_2 - T_1)}$$</div></div>"
+      }
+    ],
+    "method_types": [
+      {
+        "id": 1,
+        "type_number": 1,
+        "type_title": "Dạng 1: Tính nhiệt lượng đun nóng và công suất bếp điện",
+        "method_html": "<ul class='list-disc pl-5 space-y-1'><li>Tính tổng nhiệt cần thu gồm cả chất lỏng và vỏ ấm/bình chứa: $Q_{\\text{thu}} = (m_1 c_1 + m_2 c_2)\\Delta T$.</li><li>Liên hệ thời gian đun qua hiệu suất: $Q_{\\text{thu}} = H \\cdot P \\cdot t$.</li></ul>",
+        "example": {
+          "title": "Ví dụ 1",
+          "badge": "Hiểu",
+          "question": "Đun $2\\text{ lít}$ nước (khối lượng riêng $1000\\text{ kg/m}^3$, $c = 4180\\text{ J/(kg}\\cdot\\text{K)}$) đựng trong ấm nhôm khối lượng $500\\text{ g}$ ($c_{\\text{Al}} = 880\\text{ J/(kg}\\cdot\\text{K)}$) từ $20^\\circ\\text{C}$ đến $100^\\circ\\text{C}$. Tính nhiệt lượng tổng cộng cần cung cấp?",
+          "solution": "<p>Khối lượng nước $m_1 = 2\\text{ kg}$, ấm $m_2 = 0{,}5\\text{ kg}$, độ tăng $\\Delta T = 100 - 20 = 80\\text{ K}$.<br>$Q = (2 \\cdot 4180 + 0{,}5 \\cdot 880) \\cdot 80 = (8360 + 440) \\cdot 80 = 8800 \\cdot 80 = 704\\,000\\text{ J} = 704\\text{ kJ}$.</p>"
+        }
+      },
+      {
+        "id": 2,
+        "type_number": 2,
+        "type_title": "Dạng 2: Bài toán cân bằng nhiệt nhiều vật (Trộn lẫn / Thả kim loại vào nước)",
+        "method_html": "<ul class='list-disc pl-5 space-y-1'><li>Phân chia rõ các vật tỏa nhiệt ($T_i > T$) và các vật thu nhiệt ($T_j < T$).</li><li>Viết $\\sum m_{\\text{tỏa}} c_{\\text{tỏa}} (T_{\\text{đầu}} - T) = \\sum m_{\\text{thu}} c_{\\text{thu}} (T - T_{\\text{đầu}})$ rồi giải phương trình bậc nhất tìm ẩn.</li></ul>",
+        "example": {
+          "title": "Ví dụ 2",
+          "badge": "Vận dụng",
+          "question": "Thả một miếng đồng khối lượng $0{,}5\\text{ kg}$ ở nhiệt độ $120^\\circ\\text{C}$ ($c_{\\text{Cu}} = 380\\text{ J/(kg}\\cdot\\text{K)}$) vào một nhiệt lượng kế chứa $1\\text{ kg}$ nước ở $20^\\circ\\text{C}$ ($c_{\\text{nước}} = 4180\\text{ J/(kg}\\cdot\\text{K)}$). Bỏ qua nhiệt dung của bình, tính nhiệt độ khi cân bằng?",
+          "solution": "<p>$Q_{\\text{tỏa}} = Q_{\\text{thu}} \\Rightarrow 0{,}5 \\cdot 380 \\cdot (120 - t) = 1 \\cdot 4180 \\cdot (t - 20)$<br>$\\Leftrightarrow 190(120 - t) = 4180(t - 20) \\Leftrightarrow 120 - t = 22(t - 20) \\Leftrightarrow 23t = 560 \\Rightarrow t \\approx 24{,}35^\\circ\\text{C}$.</p>"
+        }
+      }
+    ],
+    "sample_exercises": [
+      {
+        "title": "Ví dụ 1",
+        "badge": "Hiểu",
+        "question": "Đun $2\\text{ lít}$ nước (khối lượng riêng $1000\\text{ kg/m}^3$, $c = 4180\\text{ J/(kg}\\cdot\\text{K)}$) đựng trong ấm nhôm khối lượng $500\\text{ g}$ ($c_{\\text{Al}} = 880\\text{ J/(kg}\\cdot\\text{K)}$) từ $20^\\circ\\text{C}$ đến $100^\\circ\\text{C}$. Tính nhiệt lượng tổng cộng cần cung cấp?",
+        "solution": "<p>Khối lượng nước $m_1 = 2\\text{ kg}$, ấm $m_2 = 0{,}5\\text{ kg}$, độ tăng $\\Delta T = 100 - 20 = 80\\text{ K}$.<br>$Q = (2 \\cdot 4180 + 0{,}5 \\cdot 880) \\cdot 80 = (8360 + 440) \\cdot 80 = 8800 \\cdot 80 = 704\\,000\\text{ J} = 704\\text{ kJ}$.</p>"
+      },
+      {
+        "title": "Ví dụ 2",
+        "badge": "Vận dụng",
+        "question": "Thả một miếng đồng khối lượng $0{,}5\\text{ kg}$ ở nhiệt độ $120^\\circ\\text{C}$ ($c_{\\text{Cu}} = 380\\text{ J/(kg}\\cdot\\text{K)}$) vào một nhiệt lượng kế chứa $1\\text{ kg}$ nước ở $20^\\circ\\text{C}$ ($c_{\\text{nước}} = 4180\\text{ J/(kg}\\cdot\\text{K)}$). Bỏ qua nhiệt dung của bình, tính nhiệt độ khi cân bằng?",
+        "solution": "<p>$Q_{\\text{tỏa}} = Q_{\\text{thu}} \\Rightarrow 0{,}5 \\cdot 380 \\cdot (120 - t) = 1 \\cdot 4180 \\cdot (t - 20)$<br>$\\Leftrightarrow 190(120 - t) = 4180(t - 20) \\Leftrightarrow 120 - t = 22(t - 20) \\Leftrightarrow 23t = 560 \\Rightarrow t \\approx 24{,}35^\\circ\\text{C}$.</p>"
+      }
+    ],
+    "practice_exercises": [
+      {
+        "id": 1,
+        "type_number": 1,
+        "level": "Hiểu",
+        "title": "Bài 1: Xác định thời gian đun sôi bằng ấm siêu tốc",
+        "description": "Một ấm điện ghi $1500\\text{ W}$, hiệu suất $80\\%$ dùng để đun $1{,}5\\text{ kg}$ nước từ $25^\\circ\\text{C}$ lên $100^\\circ\\text{C}$. Cho $c_{\\text{nước}} = 4200\\text{ J/(kg}\\cdot\\text{K)}$. Tính thời gian đun.",
+        "hint": "Dùng H.P.t = m.c.ΔT."
+      },
+      {
+        "id": 2,
+        "type_number": 2,
+        "level": "Vận dụng",
+        "title": "Bài 2: Tìm nhiệt dung riêng từ kết quả thí nghiệm",
+        "description": "Trong thí nghiệm đo $c$ của nước với $m = 0{,}15\\text{ kg}$, công suất dây nung $P = 18\\text{ W}$, sau thời gian $\\Delta t = 280\\text{ s}$ nhiệt độ nước tăng từ $25^\\circ\\text{C}$ lên $33^\\circ\\text{C}$. Tính $c$ thu được và sai số tương đối so với giá trị chuẩn $4180\\text{ J/(kg}\\cdot\\text{K)}$.",
+        "hint": "c = P.Δt / (m.ΔT)."
+      }
+    ],
+    "exam": {
+      "title": "Bài kiểm tra kết thúc Bài 4: Nhiệt dung riêng (28 câu — 50 phút)",
+      "time_limit_minutes": 50,
+      "mcq_points_per_question": 0.25,
+      "tf_points_per_question": 1,
+      "short_points_per_question": 0.25,
+      "mcq_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Nhiệt dung riêng",
+          "question": "Đơn vị đo nhiệt dung riêng của một chất là",
+          "options": [
+            "J/(kg.K).",
+            "J/kg.",
+            "$kg/J$ .",
+            "$kg/(J.K)$ ."
+          ],
+          "image": ""
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "topic": "Nhiệt dung riêng",
+          "question": "Nhiệt dung riêng có đơn vị đo là",
+          "options": [
+            "J.",
+            "K.",
+            "$\\frac{J.kg}{K}$ .",
+            "$\\frac{J}{kg\\cdot K}$ ."
+          ],
+          "image": ""
+        },
+        {
+          "id": 3,
+          "level": "Nhận biết",
+          "topic": "Nhiệt dung riêng",
+          "question": "Đơn vị của nhiệt dung riêng trong hệ SI là",
+          "options": [
+            "J/g.độ.",
+            "J/kg.độ.",
+            "kJ/kg.độ.",
+            "cal/g.độ."
+          ],
+          "image": ""
+        },
+        {
+          "id": 4,
+          "level": "Nhận biết",
+          "topic": "Nhiệt dung riêng",
+          "question": "Đơn vị đo của nhiệt dung riêng trong hệ SI là",
+          "options": [
+            "J/kg.K.",
+            "cal/g.C.",
+            "J/g.K.",
+            "cal/kg.C."
+          ],
+          "image": ""
+        },
+        {
+          "id": 5,
+          "level": "Nhận biết",
+          "topic": "Cấu trúc của chất & Sự chuyển thể",
+          "question": "Công thức nào sau đây mô tả đúng nguyên lí I của NĐLH ?",
+          "options": [
+            "$\\Delta U=A-Q$ .",
+            "$\\Delta U=A+Q$ .",
+            "$\\Delta U=Q-A$ .",
+            "$A = \\Delta U + Q$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 6,
+          "level": "Nhận biết",
+          "topic": "Cấu trúc của chất & Sự chuyển thể",
+          "question": "Đặc điểm nào sau đây không phải của phân tử ở thể khí?",
+          "options": [
+            "Chuyển động không ngừng.",
+            "Chuyển động càng nhanh thì nhiệt độ của vật càng cao.",
+            "Giữa các phân tử có khoảng cách.",
+            "Có lúc đứng yên, có lúc chuyển động."
+          ],
+          "image": ""
+        },
+        {
+          "id": 7,
+          "level": "Nhận biết",
+          "topic": "Nhiệt dung riêng",
+          "question": "Khi nung nóng khối nước bằng ấm đun điện, quá trình truyền nhiệt giữa các phân tử nước và dây may-so diễn ra sao cho nhiệt độ chỉ tăng khi vật nhận thêm nhiệt lượng. Biểu thức tính nhiệt lượng là $Q = mc\\Delta T$, trong đó $c$ là:",
+          "options": [
+            "nhiệt dung riêng của chất, đơn vị $\\text{J/(kg}\\cdot\\text{K)}$.",
+            "nhiệt độ tuyệt đối ban đầu.",
+            "khối lượng riêng của nước.",
+            "hệ số nở dài của ấm."
+          ],
+          "image": ""
+        },
+        {
+          "id": 8,
+          "level": "Hiểu",
+          "topic": "Nhiệt dung riêng",
+          "question": "Nhiệt dung riêng của một chất là nhiệt lượng cần thiết cần cung cấp để 1 kg chất đó",
+          "options": [
+            "tăng tới $100^{\\circ}C$ .",
+            "nóng chảy hoàn toàn.",
+            "bay hơi hoàn toàn.",
+            "tăng thêm 1 K ."
+          ],
+          "image": ""
+        },
+        {
+          "id": 9,
+          "level": "Hiểu",
+          "topic": "Nhiệt dung riêng",
+          "question": "Tính nhiệt lượng cần cung cấp để đun nóng 5 lít nước từ nhiệt độ $20^{\\circ}C$ lên $100^{\\circ}C$ . Biết khối lượng riêng của nước là $1000 kg/m^{3}$ , nhiệt dung riêng của nước là $4200 J/kg.K$",
+          "options": [
+            "$1,68\\cdot 10^{6} J$ .",
+            "$2,1\\cdot 10^{6} J$ .",
+            "$4,2\\cdot 10^{5} J$ .",
+            "$2,52\\cdot 10^{6} J$ ."
+          ],
+          "image": ""
+        },
+        {
+          "id": 10,
+          "level": "Hiểu",
+          "topic": "Nhiệt dung riêng",
+          "question": "Nhiệt dung riêng là một thông tin quan trọng thường được dùng trong khi tính toán, thiết kế",
+          "options": [
+            "các hệ thống điều khiển từ xa.",
+            "hệ thống giảm áp.",
+            "các hệ thống giảm xóc.",
+            "các hệ thống làm mát, sưởi ấm."
+          ],
+          "image": ""
+        },
+        {
+          "id": 11,
+          "level": "Hiểu",
+          "topic": "Nhiệt dung riêng",
+          "question": "Một tấm nhôm có khối lượng 860 gam, đang ở nhiệt độ $22^{\\circ}C$ . Biết nhiệt dung riêng của nhôm là $880 J/(kg.K)$ . Để nâng nhiệt độ tấm nhôm lên $100^{\\circ}C$ cần một nhiệt lượng là",
+          "options": [
+            "$7,6.10^{4}$ J.",
+            "$7,6.10^{3} J$ .",
+            "$5,9.10^{4} J$ .",
+            "$5,9.10^{3} J$ ."
+          ],
+          "image": ""
+        },
+        {
+          "id": 12,
+          "level": "Hiểu",
+          "topic": "Nhiệt dung riêng",
+          "question": "Một động cơ nhiệt thực hiện công $2{,}5\\cdot 10^8\\text{ J}$ trong $1\\text{ giờ}$ với hiệu suất $35\\%$. Nhiệt lượng mà động cơ nhận được từ nguồn nóng trong $1\\text{ giờ}$ xấp xỉ là:",
+          "options": [
+            "24 K .",
+            "68 K .",
+            "44 K .",
+            "88 K ."
+          ],
+          "image": ""
+        },
+        {
+          "id": 13,
+          "level": "Hiểu",
+          "topic": "Nhiệt dung riêng",
+          "question": "Nhiệt dung riêng của đồng lớn hơn chì. Vì vậy để tăng nhiệt độ của 3 kg đồng và 3 kg chì thêm $15^{\\circ}C$ thì:",
+          "options": [
+            "khối chì cần nhiều nhiệt lượng hơn khối đồng.",
+            "khối đồng cần nhiều nhiệt lượng hơn khối chì.",
+            "hai khối đều cần nhiệt lượng như nhau.",
+            "chưa thể khẳng định được khối đồng hay khối chì cần nhiều nhiệt lượng hơn."
+          ],
+          "image": ""
+        },
+        {
+          "id": 14,
+          "level": "Vận dụng",
+          "topic": "Nhiệt dung riêng",
+          "question": "Đầu thép của một búa máy có khối lượng 12 kg nóng lên thêm $20^{\\circ}C$ sau 1,5 phút hoạt động. Biết rằng chỉ có $40\\%$ cơ năng của búa máy chuyển thành nhiệt năng của đầu búa. Công suất của búa máy gần với giá trị nào dưới đây. Lấy nhiệt dung riêng của thép là $460 J/kg$ . K.",
+          "options": [
+            "5 kW",
+            "4 kW",
+            "3 kW",
+            "6 kW"
+          ],
+          "image": ""
+        },
+        {
+          "id": 15,
+          "level": "Vận dụng",
+          "topic": "Nhiệt dung riêng",
+          "question": "Hình bên là các dụng cụ của bộ thí nghiệm xác định nhiệt dung riêng của nước. Dụng cụ số (5) là",
+          "options": [
+            "nhiệt kế điện tử.",
+            "nhiệt lượng kế.",
+            "cân điện tử.",
+            "biến thế nguồn."
+          ],
+          "image": "assets/vatly12/v12c0_0ed4b0_07a98fc7eb.jpg"
+        },
+        {
+          "id": 16,
+          "level": "Vận dụng",
+          "topic": "Nhiệt dung riêng",
+          "question": "Một nhiệt lượng kế bằng đồng có khối lượng $100 g$ chứa $400 g$ nước ở $27^{\\circ}C.$ Thả vào một nhiệt lượng kế một miếng kim loại khối lượng $250 g$ ở nhiệt độ $120^{\\circ}C.$ Nhiệt độ khi cân bằng đo được là $36^{\\circ}C.$ Biết nhiệt dung riêng của nước và của đồng lần lượt là $4 180 J/kg.K$ và $380 J/kg.K.$ Nhiệt dung riêng của miếng kim loại xấp xỉ",
+          "options": [
+            "$733 J/kg.K.$",
+            "$650 J/kg.K.$",
+            "$2 280 J/kg.K.$",
+            "$460 J/kg.K.$"
+          ],
+          "image": ""
+        },
+        {
+          "id": 17,
+          "level": "Vận dụng",
+          "topic": "Nhiệt dung riêng",
+          "question": "Hình bên là két nước làm mát của ô tô, lượng nước làm mát có khối lượng 5 kg . Nhiệt độ của nước làm mát khi chạy quanh động cơ là $80^{\\circ}C$ và giảm xuống còn $25^{\\circ}C$ khi qua bộ tản nhiệt. Nhiệt dung riêng của nước là $4200 J/kg$ .K. Lượng nhiệt tỏa ra môi trường qua bộ tản nhiệt khi hết một chu trình là",
+          "options": [
+            "21 kJ .",
+            "1680 kJ .",
+            "525 kJ .",
+            "1155 kJ ."
+          ],
+          "image": "assets/vatly12/v12c0_b5e784_531b1b831e.png"
+        },
+        {
+          "id": 18,
+          "level": "Vận dụng",
+          "topic": "Nhiệt dung riêng",
+          "question": "Thả đồng thời $0,2 kg$ sắt ở $15^{\\circ}C$ và 450 g đồng ở nhiệt độ $25^{\\circ}C$ vào 150 g nước ở nhiệt độ $80^{\\circ}C$ . Biết rằng sự hao phí nhiệt vì môi trường là không đáng kể và nhiệt dung riêng của sắt, đồng, nước lần lượt bằng $460 J/kg$ . K, $400 J/kg$ . K và $4200 J/kg.K$ . Khi cân bằng, nhiệt độ của hệ",
+          "options": [
+            "$62,4^{\\circ}C$ .",
+            "$40^{\\circ}C$ .",
+            "$65^{\\circ}C$ .",
+            "$23^{\\circ}C$ ."
+          ],
+          "image": ""
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Cấu trúc của chất & Sự chuyển thể",
+          "question": "Khi nói về chất rắn thì",
+          "items": [
+            {
+              "id": "a",
+              "text": "Chất rắn kết tinh có cấu trúc tinh thể và có nhiệt độ nóng chảy xác định"
+            },
+            {
+              "id": "b",
+              "text": "Mọi chất rắn đều có nhiệt độ nóng chảy và nhiệt độ đông đặc xác định"
+            },
+            {
+              "id": "c",
+              "text": "Khi nhiệt độ của chất rắn tăng lên thì liên kết giữa các hạt cấu tạo nên nó sẽ yếu đi"
+            },
+            {
+              "id": "d",
+              "text": "Khi nhiệt độ của chất rắn tăng thì dao động của các hạt quanh nút mạng cũng tăng"
+            }
+          ],
+          "image": ""
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "topic": "Cấu trúc của chất & Sự chuyển thể",
+          "question": "Các tính chất sau đây là tính chất của các phân tử chất rắn:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Dao động quanh vị trí cân bằng di chuyển được."
+            },
+            {
+              "id": "b",
+              "text": "Lực tương tác phân tử mạnh."
+            },
+            {
+              "id": "c",
+              "text": "Có hình dạng và thể tích xác định."
+            },
+            {
+              "id": "d",
+              "text": "Các phân tử không chuyển động hỗn loạn ."
+            }
+          ],
+          "image": ""
+        },
+        {
+          "id": 3,
+          "level": "Hiểu",
+          "topic": "Nhiệt dung riêng",
+          "question": "Từ hệ thức (4.1): $c=\\frac{Q}{m.\\Delta t}$",
+          "items": [
+            {
+              "id": "a",
+              "text": "Đây là công thức tính nhiệt dung riêng ."
+            },
+            {
+              "id": "b",
+              "text": "Nhiệt lượng: là năng lượng mà vật thu khi thay đổi nhiệt độ. Đơn vị của nhiệt lượng là Joule (J)."
+            },
+            {
+              "id": "c",
+              "text": "Khối lượng: là lượng chất chứa trong vật. Đơn vị của khối lượng là kilôgam (kg). - Độ chênh lệch nhiệt độ: là hiệu số giữa nhiệt độ đầu và nhiệt độ cuối của vật. Đơn vị của độ chênh lệch nhiệt độ là Kelvin (K)."
+            },
+            {
+              "id": "d",
+              "text": "Do T(K) = 273 +t($^{0C}$) => $\\Delta T=T_{2}-T_{1}=\\left(t_{2}-273\\right)-(t_{1}-273)=t_{2}-t_{1}$ => Đơn vị của độ chênh lệch nhiệt độ là Kelvin (K) => Từ công thức trên, ta có đơn vị của c là: c = J/kg.K"
+            }
+          ],
+          "image": ""
+        },
+        {
+          "id": 4,
+          "level": "Vận dụng",
+          "topic": "Nhiệt dung riêng",
+          "question": "Một lượng nước và một lượng rượu có thể tích bằng nhau được cung cấp các nhiệt lượng tương ứng là $Q_{1}$ và $Q_{2}$ . Biết khối lượng riêng của nước là $1000 kg/m^{3}$ và của rượu là $800 kg/m^{3}$ , nhiệt dung riêng của nước là $4200 J/kg.K$ và của rượu là $2500 J/kg.K$ .",
+          "items": [
+            {
+              "id": "a",
+              "text": "Nhiệt lượng để làm tăng nhiệt độ của 1 kg nước lên 1 K là $2500 J/kg.K$ ."
+            },
+            {
+              "id": "b",
+              "text": "Nhiệt lượng để làm tăng nhiệt độ của 1 kg rượu lên 1 K là $4200 J/kg.K$ ."
+            },
+            {
+              "id": "c",
+              "text": "Dùng công thức $Q=mc\\left(t_{2}-t_{1}\\right)$ để tính nhiệt lượng cung cấp cho nước và rượu."
+            },
+            {
+              "id": "d",
+              "text": "Để độ tăng nhiệt độ của nước và rượu bằng nhau thì $Q_{1}=2,1Q_{2}$"
+            }
+          ],
+          "image": ""
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Nhiệt dung riêng",
+          "question": "Người ta thả miếng đồng m = 0,5kg vào 500g nước. Miếng đồng nguội đi từ 80°C đến 20°C Hỏi nước đã nhận được một nhiệt lượng bao nhiêu từ đồng ( tính theo kJ)? Lấy C$_{Cu}$ = 380J/kg.K, $C_{H_{2}O}$ = 4190 J/kg.K.",
+          "image": ""
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "topic": "Nhiệt dung riêng",
+          "question": "Một nhiệt lượng kế bằng đồng thau khối lượng 128 g chứa 210 g nước ở nhiệt độ 8,4 $^{o}$C. Người ta thả một miếng kim loại khối lượng 192 g đã nung nóng tới 100 $^{o}$C vào nhiệt lượng kế. Xác định nhiệt dung riêng của chất làm miếng kim loại theo J/kgK, biết nhiệt độ khi bắt đầu có sự cân bằng nhiệt là 21,5 $^{o}$C. Cho nhiệt dung riêng của nước là 4,18.10$^{3}$ J/kg.K; của đồng thau là 0,128.10$^{3}$ J/kg.K.",
+          "image": ""
+        },
+        {
+          "id": 3,
+          "level": "Hiểu",
+          "topic": "Nhiệt dung riêng",
+          "question": "Người ta thả một miếng nhôm khối lượng 500g vào 500g nước. Miếng nhôm nguội đi từ 80$^{0}$ xuống 20$^{0}$. Hỏi nước nhận một lượng nhiệt bằng bao nhiêu kJ? Cho c$_{nước}$ = 4200J/kg.K; c$_{Al}$ = 880 J/kg.K",
+          "image": "assets/vatly12/v12c1_586d17_91856c4a1c.png"
+        },
+        {
+          "id": 4,
+          "level": "Hiểu",
+          "topic": "Nhiệt dung riêng",
+          "question": "100g chì được truyền nhiệt lượng 260J thì tăng nhiệt độ từ 15$^{o}$C lên 35$^{o}$C. Tìm nhiệt dung riêng của chì theo J/kg.K",
+          "image": ""
+        },
+        {
+          "id": 5,
+          "level": "Vận dụng",
+          "topic": "Nhiệt dung riêng",
+          "question": "Một bình nhôm khối lượng 0,5 kg chứa 4 kg nước ở nhiệt độ 20 $^{o}$C. Người ta thả vào bình một miếng sắt có khối lượng 0,2 kg đã được nung nóng tới 500 $^{o}$C. Xác định nhiệt độ của nước theo độ C khi bắt đầu có sự cân bằng nhiệt (Làm tròn đến 1 chữ số thập phân). Cho nhiệt dung riêng của nhôm là 896 J/kg.K; của nước là 4,18.10$^{3}$ J/kg.K; của sắt là 0,46.10$^{3}$ J/kg.K",
+          "image": ""
+        },
+        {
+          "id": 6,
+          "level": "Vận dụng",
+          "topic": "Nhiệt dung riêng",
+          "question": "Để xác định nhiệt dung riêng của một chất lỏng, người ta đổ chất lỏng đó vào 20g nước ở 100°C. Khi có sự cân bằng nhiệt, nhiệt độ của hỗn hợp nước là 37,5°c, m$_{hh}$ = 140g. Biết nhiệt độ ban đầu của nó là 20$^{0}$C, C$_{H2O}$ = 4200 J/kg.K.",
+          "image": "assets/vatly12/v12c1_586d17_6bdcb01b0b.jpg"
+        }
+      ]
+    },
+    "homework": {
+      "essay": [
+        {
+          "title": "Bài tập về nhà 1",
+          "description": "Muốn có $30\\text{ lít}$ nước tắm ở nhiệt độ $40^\\circ\\text{C}$, cần pha bao nhiêu lít nước sôi ở $100^\\circ\\text{C}$ với nước lạnh ở $20^\\circ\\text{C}$?",
+          "hint": "Đặt m1 + m2 = 30 kg và viết phương trình cân bằng nhiệt."
+        },
+        {
+          "title": "Bài tập về nhà 2",
+          "description": "Một nhiệt lượng kế bằng đồng khối lượng $150\\text{ g}$ ($c_{\\text{Cu}} = 380\\text{ J/(kg}\\cdot\\text{K)}$) chứa $400\\text{ g}$ nước ở $20^\\circ\\text{C}$. Thả vào đó thỏi thép $200\\text{ g}$ ở $100^\\circ\\text{C}$ thì nhiệt độ cân bằng là $24^\\circ\\text{C}$. Tìm nhiệt dung riêng của thép.",
+          "hint": "Cả nhiệt lượng kế và nước đều thu nhiệt."
+        }
+      ],
+      "exam": {
+        "title": "BTVN Trắc nghiệm mở rộng — Bài 4: Nhiệt dung riêng (28 câu — 50 phút)",
+        "time_limit_minutes": 50,
+        "mcq_points_per_question": 0.25,
+        "tf_points_per_question": 1,
+        "short_points_per_question": 0.25,
+        "mcq_questions": [
+          {
+            "id": 1,
+            "level": "Nhận biết",
+            "topic": "Nhiệt dung riêng",
+            "question": "Thả một quả cầu kim loại ở nhiệt độ phòng vào một cốc chứa nước nóng như hình bên. Sau một thời gian nhất định có sự cân bằng nhiệt. So với lúc chưa thả quả cầu vào nước thì",
+            "options": [
+              "nội năng quả cầu tăng lên.",
+              "nội năng của quả cầu và nước đều giảm.",
+              "nội năng của nước tăng lên.",
+              "nội năng của quả cầu và nước đều tăng."
+            ],
+            "image": "assets/vatly12/v12c0_33edc4_9e02fb263d.png"
+          },
+          {
+            "id": 2,
+            "level": "Nhận biết",
+            "topic": "Nhiệt dung riêng",
+            "question": "Thiết bị nào sau đây không được sử dụng để đo nhiệt dung riêng của nước",
+            "options": [
+              "Nhiệt lượng kế.",
+              "Nhiệt kế.",
+              "Cân điện tử.",
+              "Biến trở."
+            ],
+            "image": "assets/vatly12/v12c0_904e4d_f0291eee53.png"
+          },
+          {
+            "id": 3,
+            "level": "Nhận biết",
+            "topic": "Nhiệt dung riêng",
+            "question": "Một bình cách nhiệt được ngăn làm hai phần bằng một vách ngăn. Hai phần bình có chứa hai chất lỏng có nhiệt dung riêng $c_{1},c_{2}=2c_{1}$ và nhiệt độ $t_{1},t_{2}$ khác nhau. Bỏ vách ngăn ra, hỗn hợp của hai chất có nhiệt độ cân bằng t . Cho biết $t_{1}-t=\\frac{1}{2}\\left(t_{1}-t_{2}\\right)$ . Ti số $\\frac{m_{1}}{m_{2}}$ có giá trị là",
+            "options": [
+              "1",
+              "4",
+              "0,5",
+              "2"
+            ],
+            "image": ""
+          },
+          {
+            "id": 4,
+            "level": "Nhận biết",
+            "topic": "Nhiệt dung riêng",
+            "question": "Nhiệt dung riêng của một chất là",
+            "options": [
+              "nhiệt lượng cần cung cấp để chất đó nóng lên thêm $1^{\\circ}C$",
+              "nhiệt lượng cần cung cấp để 1 kg chất đó nóng lên thêm $1^{\\circ}C$",
+              "nhiệt lượng cần cung cấp để chất đó nóng lên cho đến khi chuyển thể.",
+              "nhiệt lượng cần cung cấp để 1 mol chất đó nóng lên thêm $1^{\\circ}C$"
+            ],
+            "image": ""
+          },
+          {
+            "id": 5,
+            "level": "Nhận biết",
+            "topic": "Nhiệt dung riêng",
+            "question": "Người ta bỏ một miếng hợp kim chì và kẽm có khối lượng 50 g ở nhiệt độ $136^{\\circ}C$ vào một nhiệt lượng kế có nhiệt dung $50 J/K$ (nhiệt lượng cần thiết để làm cho vật nóng lên $1^{\\circ}C$ ) chứa 100 g nước ở $14^{\\circ}C$ . Biết nhiệt độ khi có sự cân bằng nhiệt trong nhiệt lượng kế là $18^{\\circ}C$ . Bỏ qua sự truyền nhiệt ra môi trường bên ngoài. Cho nhiệt dung riêng của nước là $4180 J/kg$ . K; của kẽm là $337 J/kg$ . K; của chì là $126 J/kg.K$ . Tỉ số giữa khối lượng của chì và kẽm trong hợp kim trên là:",
+            "options": [
+              "0,103",
+              "10",
+              "9,7",
+              "0,113"
+            ],
+            "image": ""
+          },
+          {
+            "id": 6,
+            "level": "Nhận biết",
+            "topic": "Nhiệt dung riêng",
+            "question": "Khối đồng có khối lượng 2 kg nhận nhiệt lượng 7600 J thì tăng thêm 10°C. Nhiệt dung riêng của đồng là:",
+            "options": [
+              "380 J/kg.K",
+              "2500 J/kg.K",
+              "4200 J/kg.K",
+              "130 J/kg.K"
+            ],
+            "image": ""
+          },
+          {
+            "id": 7,
+            "level": "Nhận biết",
+            "topic": "Nhiệt dung riêng",
+            "question": "Khối đồng có khối lượng 2 kg nhận nhiệt lượng 7600 J thì tăng thêm 10°C. Nhiệt dung riêng của đồng hồ là:",
+            "options": [
+              "380 J/kg.K",
+              "2500 J/kg.K",
+              "4200 J/kg.K",
+              "130 J/kg.K"
+            ],
+            "image": ""
+          },
+          {
+            "id": 8,
+            "level": "Hiểu",
+            "topic": "Nhiệt dung riêng",
+            "question": "Một khối chì có khối lượng 5 kg, nhiệt dung riêng là 130 J/(kg.K). Để nhiệt độ của khối chì tăng thêm 50$^{}$℃ thì cần phải cung cấp một nhiệt lượng bằng",
+            "options": [
+              "35,2 kJ.",
+              "32,5 kJ.",
+              "35,2 J.",
+              "32,5 J."
+            ],
+            "image": ""
+          },
+          {
+            "id": 9,
+            "level": "Hiểu",
+            "topic": "Nhiệt dung riêng",
+            "question": "Tính nhiệt lượng tỏa ra khi một miếng sắt có khối lượng 3 kg ở nhiệt độ $500^{\\circ}C$ hạ xuống còn 60 $^{\\circ}C$ . Biết nhiệt dung riêng của sắt là $460 J/kg.K$ .",
+            "options": [
+              "$607,2 kJ$ .",
+              "$690,0 kJ$ .",
+              "$82,8 kJ$ .",
+              "$202,4 kJ$ ."
+            ],
+            "image": ""
+          },
+          {
+            "id": 10,
+            "level": "Hiểu",
+            "topic": "Nhiệt dung riêng",
+            "question": "Tính nhiệt lượng cần cung cấp để đun nóng 5 lít nước từ nhiệt độ $20^{\\circ}C$ lên 80 $^{0}$C. Biết khối lượng riêng của nước là $1000 kg/m^{3}$ , nhiệt dung riêng của nước là $4200 J/kg.K$",
+            "options": [
+              "$1,68\\cdot 10^{6} J$ .",
+              "$2,1\\cdot 10^{6} J$ .",
+              "$1,26\\cdot 10^{6} J$ .",
+              "$2,52\\cdot 10^{6} J$ ."
+            ],
+            "image": ""
+          },
+          {
+            "id": 11,
+            "level": "Hiểu",
+            "topic": "Nhiệt dung riêng",
+            "question": "Khi xét một khối khí khối lượng m , nhiệt dung riêng c , chứa trong bình kín bị nung nóng, nhiệt độ khối khí tăng từ $t_{0}$ đến t . Nhận định nào sai?",
+            "options": [
+              "Nội năng của khối khí tăng do nhận nhiệt.",
+              "Độ biến thiên nội năng của khối khí bằng nhiệt lượng khối khí nhận vào $Q=m.c$ . $\\left(t-t_{0}\\right)$",
+              "Công khối khí nhận được khác không vì thể tích khí thay đổi.",
+              "Hệ thức phù hợp với quá trình $\\Delta U=Q;Q>0$ ."
+            ],
+            "image": ""
+          },
+          {
+            "id": 12,
+            "level": "Hiểu",
+            "topic": "Nhiệt dung riêng",
+            "question": "Biết nhiệt dung riêng của đồng là $c=380 J/(kg$ . K). Nhiệt lượng cần cung cấp cho miếng đồng $3,0 kg$ tăng nhiệt độ từ $20^{\\circ}C$ lên $250^{\\circ}C$ là",
+            "options": [
+              "305 kJ .",
+              "211 kJ .",
+              "395 kJ .",
+              "262 kJ ."
+            ],
+            "image": ""
+          },
+          {
+            "id": 13,
+            "level": "Hiểu",
+            "topic": "Cấu trúc của chất & Sự chuyển thể",
+            "question": "Khi bị sốt cao, người ta thường lau người bằng khăn thấm nước ấm. Việc làm này giúp hạ sốt vì",
+            "options": [
+              "nước làm giảm hoạt động của vi khuẩn gây sốt.",
+              "nước trên da bay hơi, lấy đi nhiệt lượng từ cơ thể.",
+              "nước làm mát da ngay lập tức.",
+              "nước có tính dẫn nhiệt cao hơn không khí."
+            ],
+            "image": ""
+          },
+          {
+            "id": 14,
+            "level": "Vận dụng",
+            "topic": "Nhiệt dung riêng",
+            "question": "Trong hệ thống làm mát của một động cơ. Động cơ được làm mát nhờ dòng chất lỏng tuần hoàn đi vào các chi tiết cần làm mát hấp thu nhiệt và đi ra các ống làm mát để giảm nhiệt độ. Cho rằng nhiệt độ của dòng chất lỏng khi đi ra khỏi các chi tiết cần làm mát là 60$^{∘}$C, chất lỏng này di chuyển qua các ống làm mát (xung quanh ống là 60 lít nước ở nhiệt độ 10$^{∘}$C). Sau khi chất lỏng di chuyển qua các ống nhiệt độ giảm xuống còn 30$^{∘}$C. Sau khoảng thời gian đó nhiệt độ của nước tăng lên thành 20$^{∘}$C. Biết nhiệt dung riêng của nước và của chất lỏng lần lượt là 1 $\\frac{cal}{g.\\circC}$ và 0,5 $\\frac{cal}{g.\\circC'}$ khối lượng riêng của nước là ρ = 1000 $\\frac{kg}{m^{3}}$ . Khối lượng chất lỏng di chuyển qua ống trong khoảng thời gian t bằng bao nhiêu kg?",
+            "options": [
+              "30 kg",
+              "20 kg",
+              "40 kg",
+              "50 kg"
+            ],
+            "image": ""
+          },
+          {
+            "id": 15,
+            "level": "Vận dụng",
+            "topic": "Nhiệt dung riêng",
+            "question": "Ba chất lỏng không tác dụng hóa học với nhau và được trộn lẫn vào nhau trong một nhiệt lượng kế; chúng có khối lượng lần lượt là m$_{1}$ = 1 kg, m$_{2}$ = 10 kg, m$_{3}$ = 5 kg có nhiệt dung riêng lần lượt là c$_{1}$ = 2000 J/kgK; c$_{2}$ = 4000 J/kgK; c$_{3}$ = 2500 J/kgK và có nhiệt độ là t$_{1}$ = 6$^{∘}$; t$_{2}$ = 20$^{∘}$; t$_{3}$ = −60$^{∘}$. Bỏ qua sự trao đổi nhiệt với nhiệt lượng kế và với môi trường. Nhiệt độ của hỗn hợp khi xảy ra cân bằng nhiệt là",
+            "options": [
+              "−2, 5$^{∘}$C.",
+              "−1, 9$^{∘}$C.",
+              "1, 1$^{∘}$C.",
+              "3, 5$^{∘}$C."
+            ],
+            "image": ""
+          },
+          {
+            "id": 16,
+            "level": "Vận dụng",
+            "topic": "Nhiệt dung riêng",
+            "question": "Một học, sau khi biết đến thí nghiệm nổi tiếng của Joule, đã phát hiện một thiết bị đạp xe cố định (tập gym), có thể chuyển hoá toàn bộ năng lượng tiêu hao thành nhiệt để làm ấm nước. Cần bao nhiêu cơ năng để tăng nhiệt độ của 300g nước $20 ^{0}C$ đến $95 ^{0}C$ . Biết nhiệt dung riêng của nước là 4200 $J/kg\\cdot K$",
+            "options": [
+              "$94500 J$",
+              "$22000 J$",
+              "$5400 J$",
+              "$14 J$"
+            ],
+            "image": ""
+          },
+          {
+            "id": 17,
+            "level": "Vận dụng",
+            "topic": "Nhiệt dung riêng",
+            "question": "Để xác định nhiệt dung riêng của của một chất bằng thực nghiệm ta không cần dùng đến dụng cụ nào sau đây?",
+            "options": [
+              "Nhiệt kế.",
+              "Cân điện tử.",
+              "Oát kế.",
+              "Lực kế"
+            ],
+            "image": ""
+          },
+          {
+            "id": 18,
+            "level": "Vận dụng",
+            "topic": "Nhiệt dung riêng",
+            "question": "Coi rằng chỉ có sự trao đổi nhiệt giữa nước và miếng thực phẩm. Biết khối lượng nước trong chậu là 6 kg , nhiệt dung riêng của nước là $4200\\frac{J}{kg.K}$ . Sau 21 phút thì miếng thực phẩm mềm ra (rã đông xong), nhiệt độ của nước trong chậu khi đó là $15^{\\circ}C$ . Công suất trao đổi nhiệt trung bình của nước và miếng thực phẩm trong quá trình rã đông là",
+            "options": [
+              "120 W .",
+              "60 W .",
+              "600 W .",
+              "100 W ."
+            ],
+            "image": ""
+          }
+        ],
+        "true_false_questions": [
+          {
+            "id": 1,
+            "level": "Nhận biết",
+            "topic": "Nhiệt dung riêng",
+            "question": "Để đo nhiệt dung riêng của nước người ta bố trí thí nghiệm như Hình 4.2. Đổ lượng nước vào bình nhiệt lượng kế. Điều chỉnh công suất đun (hiển thị trên Oát kế) ta đo được nhiệt độ nước sau khi đun thời gian $\\Delta t(s)$ như Bảng 4.2. Coi rằng khi đun, năng lượng được truyền hoàn toàn cho nước trong nhiệt lượng kế.",
+            "items": [
+              {
+                "id": "a",
+                "text": "Mục đích thí nghiệm là để xác định nhiệt lượng cần truyền cho lượng nước chứa trong nhiệt lượng kế hóa hơi hoàn toàn."
+              },
+              {
+                "id": "b",
+                "text": "Khi tính nhiệt lượng truyền cho lượng nước khối lượng m để nhiệt độ nó tăng thêm $\\Delta T$ , ta có thể sử dụng công thức $Q=m.c.\\Delta T$"
+              },
+              {
+                "id": "c",
+                "text": "Theo như thí nghiệt trên thì nhiệt lượng cung cấp cho nước được xác định qua công suất của nhiệt lượng kế theo thời gian $\\Delta t(s)$ bằng công thức là $Q=P.\\Delta t$ ."
+              },
+              {
+                "id": "d",
+                "text": "Với $\\Delta T$ là độ tăng nhiệt độ của nước trong thời gian $\\Delta t$ . Nhiệt dung riêng của nước được xác định bằng công thức $c=\\frac{P\\cdot \\Delta T}{m\\cdot \\Delta t}$ ."
+              }
+            ],
+            "image": "assets/vatly12/v12c0_2f3576_cf5099d928.png"
+          },
+          {
+            "id": 2,
+            "level": "Nhận biết",
+            "topic": "Nhiệt dung riêng",
+            "question": "Theo thống kê, vùng Tây Nguyên và Nam Trung Bộ có số giờ nắng trong năm trung bình khoảng 2300 giờ. Cường độ bức xạ Mặt Trời trung bình đo được ở vùng này trong một ngày là $5,3kWh/m^{2}$ . Một máy nước nóng năng lượng Mặt Trời có bộ thu nhiệt gồm nhiều ống thuỷ tinh có hai lớp ở giữa là lớp chân không, kích thước bộ thu nhiệt là $2000 mm\\times 1250 mm$ . Máy hoạt động nhờ nguồn năng lượng từ bức xạ Mặt Trời chuyển đổi trực tiếp thành nhiệt năng làm nóng nước. Dựa vào hiện tượng đối lưu, nước trong bình sau khi chảy vào ống được làm nóng luân phiên cho tới khi nhiệt độ của nước trong bình và ống chân không bằng nhau. Cho biết nhiệt dung riêng của nước là $4200 J/kgK$ , khối lượng riêng của nước là $1 kg/$ lít.",
+            "items": [
+              {
+                "id": "a",
+                "text": "Máy nước nóng năng lượng Mặt Trời có là thiết bị sử dụng nguồn năng lượng sạch và tiết kiệm năng lượng."
+              },
+              {
+                "id": "b",
+                "text": "Nếu xem một năm có 365 ngày thì công suất bức xạ chiếu lên bộ thu nhiệt xấp xỉ 2103 W"
+              },
+              {
+                "id": "c",
+                "text": "Nước trong bồn chứa sau khi mở van sẽ tràn vào toàn bộ các ống thuỷ tinh, ánh nắng Mặt Trời chiếu vào bộ thu nhiệt làm nước trong ống nóng lên. Để sử dụng phần nước nóng này ta cần lắp một máy bơm để đưa nước nóng ra ngoài để sử dụng."
+              },
+              {
+                "id": "d",
+                "text": "Khi mở van, có 70 lít nước tràn vào toàn bộ các ống thuỷ tinh. Biết lượng nước này ban đầu có nhiệt độ $25^{\\circ}C$ . Sau 3,5 giờ nắng liên tục, lượng nước trên được đun nóng đến nhiệt độ xấp xỉ $65,55^{\\circ}C$ . Biết rằng chỉ có $45\\%$ năng lượng ánh sáng Mặt Trời chuyển hoá thành nhiệt năng làm nóng nước."
+              }
+            ],
+            "image": "assets/vatly12/v12c0_dd1167_ecdfad6335.jpg"
+          },
+          {
+            "id": 3,
+            "level": "Hiểu",
+            "topic": "Cấu trúc của chất & Sự chuyển thể",
+            "question": "Trong các phát biểu sau, phát biểu nào không đúng khi nói về sự sôi?",
+            "items": [
+              {
+                "id": "a",
+                "text": "Nước sôi ở nhiệt độ 100$^{o}$C. Nhiệt độ này gọi là nhiệt độ sôi của nước."
+              },
+              {
+                "id": "b",
+                "text": "Trong suốt thời gian sôi, nhiệt độ của nước không thay đổi."
+              },
+              {
+                "id": "c",
+                "text": "Trong suốt thời gian sôi, nhiệt độ của nước tăng dần."
+              },
+              {
+                "id": "d",
+                "text": "Sự sôi là một sự bay hơi đặc biệt. Trong suốt thời gian sôi, nước vừa bay hơi tạo ra các bọt khí vừa bay hơi trên mặt thoáng."
+              }
+            ],
+            "image": ""
+          },
+          {
+            "id": 4,
+            "level": "Vận dụng",
+            "topic": "Nhiệt dung riêng",
+            "question": "Hình vẽ là sơ đồ bố trí thí nghiệm đo nhiệt dung riêng của nước. Một học sinh làm thí nghiệm với 150 g nước, nhiệt độ ban đầu là $32^{\\circ}C$ . Số chỉ vôn kế và ampe kế lần lượt là $3,20 V$ và 2,50",
+            "items": [
+              {
+                "id": "a",
+                "text": "Trong quá trình làm thí nghiệm, học sinh dùng đũa khuấy khuấy nước nhẹ nhàng và liên tục để nhiệt lượng nước tỏa ra môi trường xung quanh một cách đều đặn."
+              },
+              {
+                "id": "b",
+                "text": "Nhiệt lượng Q tỏa ra trên dây nung được xác định bằng biểu thức $Q=U$ . I. t."
+              },
+              {
+                "id": "c",
+                "text": "Nhiệt lượng nước cần thu vào để nhiệt độ tăng thêm $\\Delta T(K)$ là $Q=m.c.\\Delta T$ ."
+              },
+              {
+                "id": "d",
+                "text": "Nhiệt dung riêng của nước thu được từ thí nghiệm trên (làm tròn đến hàng đơn vị) xấp xỉ bằng $4200 J/(kg.K)$ ."
+              }
+            ],
+            "image": "assets/vatly12/v12c0_16c789_6d9a40e60a.png"
+          }
+        ],
+        "short_answer_questions": [
+          {
+            "id": 1,
+            "level": "Nhận biết",
+            "topic": "Nhiệt dung riêng",
+            "question": "Người ta thả miếng đồng có khối lượng 2kg vào 1 lít nước. Miếng đồng nguội đi từ 80°C đến 10°C. Hỏi nước đã nhận được một nhiệt lượng bao nhiêu từ đồng và nóng lên thêm bao nhiêu độ? Lấy C$_{Cu}$ = 380 J/kg.K, C$_{H2O}$ = 4200 J/kg.K.",
+            "image": "assets/vatly12/v12c1_586d17_6bdcb01b0b.jpg"
+          },
+          {
+            "id": 2,
+            "level": "Nhận biết",
+            "topic": "Nhiệt dung riêng",
+            "question": "Đổ 738g nước ở 15$^{0}$C vào 1 nhiệt lượng kế bằng Cu có khối lượng 100g rồi thả vào đó một miếng Cu 200g ở 100$^{0}$C. Tính nhiệt dung riêng của đồng theo J/kg.K. Cho nhiệt độ khi cân bằng là 17$^{0}$C",
+            "image": "assets/vatly12/v12c1_586d17_91856c4a1c.png"
+          },
+          {
+            "id": 3,
+            "level": "Hiểu",
+            "topic": "Bài tập Vật lí nhiệt",
+            "question": "Một ấm nhôm khối lượng $400\\text{ g}$ ($c_{\\text{Al}} = 880\\text{ J/(kg}\\cdot\\text{K)}$) chứa $1{,}5\\text{ lít}$ nước ($c = 4200\\text{ J/(kg}\\cdot\\text{K)}$) ở $20^\\circ\\text{C}$. Cần cung cấp nhiệt lượng tối thiểu bao nhiêu $\\text{kJ}$ (làm tròn 1 chữ số thập phân) để đun sôi lượng nước trên ở $100^\\circ\\text{C}$?",
+            "image": ""
+          },
+          {
+            "id": 4,
+            "level": "Hiểu",
+            "topic": "Cấu trúc của chất & Sự chuyển thể",
+            "question": "Khối lượng He sinh ra trong 01 năm là bao nhiêu kg? (làm tròn đến phần nguyên)",
+            "image": ""
+          },
+          {
+            "id": 5,
+            "level": "Hiểu",
+            "topic": "Nhiệt dung riêng",
+            "question": "Cung cấp nhiệt lượng để đun nóng $2$ kg nước ($c = 4200\\text{ J/(kg}\\cdot\\text{K)}$) từ $20^\\circ$C lên $70^\\circ$C. Nhiệt lượng nước thu vào bằng bao nhiêu kJ?",
+            "image": ""
+          },
+          {
+            "id": 6,
+            "level": "Vận dụng",
+            "topic": "Cấu trúc của chất & Sự chuyển thể",
+            "question": "Tại sao thí nghiệm của Brown được coi là một trong những thí nghiệm chứng tỏ các phân tử chuyển động hỗn loạn không ngừng? Chọn ý đúng trong các câu trả lời sau:\n1. các phân tử nước giãn nở và va chạm vào các hạt phấn hoa từ mọi phía 2. các phân tử nước chuyển động theo quỹ đạo cố định va chạm vào các hạt phấn hoa từ mọi phía 3. các phân tử nước chuyển động hỗn độn không ngừng va chạm vào các hạt phấn hoa từ mọi phía 4. các phân tử nước đứng yên còn các hạt phấn hoa chuyển động nên va chạm với các phân tử nước từ mọi phía",
+            "image": "assets/vatly12/v12c1_db0911_fe589e0dd5.jpg"
+          }
+        ]
+      }
+    }
+  },
+  "media": {
+    "video_url": "assets/videos/vatly12/bai_04.mp4",
+    "video_title": "Video Bài giảng Lý thuyết — Bài 4: Nhiệt dung riêng",
+    "duration_min": 2,
+    "is_ai_video": true,
+    "video_visible": true
+  },
+  "pass_score": 7.5
+}

@@ -1,0 +1,59 @@
+{
+  "lesson_id": 3,
+  "title": "Nhiệt độ. Thang nhiệt độ – Nhiệt kế",
+  "voice": "VieNeu-TTS (Giọng Thầy Kiếm — Clone)",
+  "total_duration": 126.34,
+  "poster": "assets/videos/vatly12/bai_03_poster.png",
+  "vtt": "assets/videos/vatly12/bai_03.vtt",
+  "chapters": [
+    {
+      "index": 1,
+      "start": 0.0,
+      "duration": 5.62,
+      "label": "Intro TeenSchools",
+      "narration": "Chào mừng các em đến với TeenSchools, hệ thống luyện thi theo mục tiêu tám, chín, mười điểm."
+    },
+    {
+      "index": 2,
+      "start": 5.62,
+      "duration": 19.21,
+      "label": "Giới thiệu bài học",
+      "narration": "Trong bài giảng Vật Lý 12 hôm nay, thầy trò chúng ta cùng tìm hiểu Bài 3: Nhiệt độ. Thang nhiệt độ – Nhiệt kế. Nội dung chính gồm 3 phần: 1. Nhiệt độ và chiều truyền năng lượng nhiệt; 2. Thang nhiệt độ Celsius và Thang nhiệt độ Kelvin (Tuyệt đối); 3. Nhiệt kế và quy đổi thang đo tuyến tính bất kỳ."
+    },
+    {
+      "index": 3,
+      "start": 24.83,
+      "duration": 16.55,
+      "label": "1. Nhiệt độ và chiều truyền năng lượng nhiệt",
+      "narration": "Phần 1: Nhiệt độ và chiều truyền năng lượng nhiệt. Nhiệt độ là đại lượng đặc trưng cho mức độ chuyển động nhiệt của các phân tử. Khi hai vật tiếp xúc nhau, năng lượng nhiệt tự truyền từ vật có nhiệt độ cao hơn sang vật có nhiệt độ thấp hơn cho tới khi hai vật đạt trạng thái cân bằng nhiệt (nhiệt độ bằng nhau)."
+    },
+    {
+      "index": 4,
+      "start": 41.38,
+      "duration": 40.92,
+      "label": "2. Thang nhiệt độ Celsius và Thang nhiệt độ Kelvin (Tuyệt đối)",
+      "narration": "Phần 2: Thang nhiệt độ Celsius và Thang nhiệt độ Kelvin (Tuyệt đối). Thang Celsius ( độ C ): Lấy nhiệt độ nước đá đang tan ở 1 atm là 0 độ C và nhiệt độ nước đang sôi ở 1 atm là 100 độ C. Thang Kelvin ( K ): Thang nhiệt độ tuyệt đối dùng trong hệ SI; mốc 0 K gọi là độ không tuyệt đối ( âm 273 phẩy 15 độ C ), tại đó động năng chuyển động nhiệt phân tử tối thiểu bằng 0; điểm ba của nước ở 273 phẩy 16 K ( 0 phẩy 01 độ C ). T( K ) bằng t( độ C ) cộng 273, ( chính xác: cộng 273 phẩy 15), đen-ta T( K ) bằng đen-ta t( độ C )."
+    },
+    {
+      "index": 5,
+      "start": 82.3,
+      "duration": 20.93,
+      "label": "3. Nhiệt kế và quy đổi thang đo tuyến tính bất kỳ",
+      "narration": "Phần 3: Nhiệt kế và quy đổi thang đo tuyến tính bất kỳ. Mọi nhiệt kế hoạt động dựa trên một đại lượng vật lý X thay đổi đều đặn theo nhiệt độ (chiều dài cột thủy ngân/rượu, điện trở, áp suất khí đẳng tích, bước sóng bức xạ hồng ngoại). Nếu X phụ thuộc tuyến tính vào t :. t bằng X t trừ X không chia cho X 100 trừ X không nhân 100 độ C."
+    },
+    {
+      "index": 6,
+      "start": 103.23,
+      "duration": 15.08,
+      "label": "Tổng kết & Chặng tiếp theo",
+      "narration": "Như vậy chúng ta vừa hoàn thành phần lý thuyết trọng tâm của Bài 3: Nhiệt độ. Thang nhiệt độ – Nhiệt kế. Các em hãy bấm đánh dấu hoàn thành chặng Lý thuyết và chuyển sang Chặng 2: Phân dạng và Ví dụ mẫu để luyện giải bài tập cùng TeenSchools nhé!"
+    },
+    {
+      "index": 7,
+      "start": 118.31,
+      "duration": 8.03,
+      "label": "TeenSchools • Luyện thi mục tiêu 8, 9, 10 điểm",
+      "narration": "TeenSchools, hệ thống luyện thi theo mục tiêu tám, chín, mười điểm. Chúc các em học tập thật hiệu quả và chinh phục điểm cao nhất!"
+    }
+  ]
+}

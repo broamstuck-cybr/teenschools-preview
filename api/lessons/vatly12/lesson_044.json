@@ -1,0 +1,402 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 44,
+    "number": 5,
+    "number_label": "Đề số 05",
+    "lesson_type": "mock_exam",
+    "chapter_index": 0,
+    "category": "BỘ ĐỀ ÔN TẬP CUỐI KỲ 1",
+    "title": "Đề ôn tập Cuối kỳ 1 - Vật lý 12 - Đề số 05",
+    "subtitle": "28 câu chuẩn Bộ GD&ĐT (50% Chương I • 50% Chương II) — 50 phút",
+    "theory_sections": [],
+    "method_types": [],
+    "sample_exercises": [],
+    "practice_exercises": [],
+    "homework": {
+      "essay_exercises": [],
+      "exam": null
+    },
+    "exam": {
+      "title": "Đề ôn tập Cuối kỳ 1 - Vật lý 12 - Đề số 05",
+      "time_limit_minutes": 50,
+      "mcq_points_per_question": 0.25,
+      "short_points_per_question": 0.25,
+      "mcq_questions": [
+        {
+          "id": 101,
+          "level": "Nhận biết",
+          "topic": "Cấu trúc của chất. Sự chuyển thể",
+          "question": "Khi đông đặc ở nhiệt độ xác định, chất rắn kết tinh",
+          "options": [
+            "thu nhiệt và nhiệt độ không đổi.",
+            "tỏa nhiệt và nhiệt độ không đổi.",
+            "tỏa nhiệt và nhiệt độ tăng.",
+            "thu nhiệt và nhiệt độ giảm."
+          ],
+          "image": ""
+        },
+        {
+          "id": 102,
+          "level": "Hiểu",
+          "topic": "Cấu trúc của chất. Sự chuyển thể",
+          "question": "Một chất rắn kết tinh được cung cấp nhiệt với công suất không đổi $500\\text{ W}$. Quá trình nóng chảy kéo dài $4$ phút. Nhiệt lượng chất nhận trong quá trình nóng chảy bằng",
+          "options": [
+            "$2\\text{ kJ}$.",
+            "$60\\text{ kJ}$.",
+            "$120\\text{ kJ}$.",
+            "$240\\text{ kJ}$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 103,
+          "level": "Nhận biết",
+          "topic": "Nội năng & Định luật I NĐLH",
+          "question": "Trường hợp nào nội năng của vật tăng do thực hiện công?",
+          "options": [
+            "Phơi thau nước ngoài nắng.",
+            "Hơ thanh sắt trên ngọn lửa.",
+            "Đặt thìa lạnh vào cốc nước nóng.",
+            "Xoa hai bàn tay vào nhau thấy nóng lên."
+          ],
+          "image": ""
+        },
+        {
+          "id": 4,
+          "level": "Vận dụng",
+          "topic": "Nhiệt độ & Thang nhiệt độ",
+          "question": "Một lượng khí xác định thực hiện quá trình biến đổi từ trạng thái (1) sang trạng thái (3) qua hai quá trình. Các quá trình biến đổi này được biểu diễn bằng đồ thị hình vẽ. Nhiệt độ của chất khí ở trạng thái (3) bằng",
+          "options": [
+            "100 K.",
+            "200 K.",
+            "300 K.",
+            "900 K."
+          ],
+          "image": "assets/vatly12/v12_pV_isotherm_300K_clean.svg?v=1798279507"
+        },
+        {
+          "id": 105,
+          "level": "Nhận biết",
+          "topic": "Nhiệt dung riêng",
+          "question": "Nhiệt dung riêng của một chất cho biết nhiệt lượng cần để",
+          "options": [
+            "1 kg chất đó tăng thêm 1 K.",
+            "1 kg chất đó nóng chảy hoàn toàn.",
+            "1 kg chất đó hóa hơi hoàn toàn.",
+            "vật bất kì tăng thêm 1 K."
+          ],
+          "image": ""
+        },
+        {
+          "id": 106,
+          "level": "Vận dụng",
+          "topic": "Nhiệt dung riêng",
+          "question": "Một ấm điện công suất $1500\\text{ W}$, hiệu suất $80\\%$ dùng để đun $1\\text{ kg}$ nước tăng thêm $60\\,^\\circ\\text{C}$. Lấy $c = 4200\\text{ J/(kg}\\cdot\\text{K)}$. Thời gian đun bằng",
+          "options": [
+            "$168\\text{ s}$.",
+            "$210\\text{ s}$.",
+            "$336\\text{ s}$.",
+            "$105\\text{ s}$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 107,
+          "question": "Trong thí nghiệm đo nhiệt nóng chảy riêng của nước đá, cần đo khối lượng của",
+          "options": [
+            "nhiệt lượng kế.",
+            "nhiệt kế.",
+            "phần nước đá đã tan.",
+            "dây đốt nóng."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 108,
+          "question": "Bịt kín đầu xilanh của bơm tiêm rồi ấn từ từ pit-tông, ta thấy càng khó ấn vì",
+          "options": [
+            "khối lượng khí tăng.",
+            "nhiệt độ khí giảm mạnh.",
+            "khí biến thành chất lỏng.",
+            "áp suất khí trong xilanh tăng khi thể tích giảm."
+          ],
+          "image": "",
+          "level": "Hiểu"
+        },
+        {
+          "id": 109,
+          "level": "Vận dụng",
+          "topic": "Cấu trúc của chất & Sự chuyển thể",
+          "question": "Một máy đun nước tiêu thụ công suất $1500\\text{ W}$, đun $2\\text{ kg}$ nước tăng $50\\,^\\circ\\text{C}$ trong $400\\text{ s}$. Lấy $c = 4200\\text{ J/(kg}\\cdot\\text{K)}$. Hiệu suất của máy bằng",
+          "options": [
+            "$70\\%$.",
+            "$30\\%$.",
+            "$58\\%$.",
+            "$35\\%$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 110,
+          "level": "Nhận biết",
+          "topic": "Mô hình động học chất khí",
+          "question": "Khi nhiệt độ của khí tăng thì các phân tử khí",
+          "options": [
+            "chuyển động chậm hơn.",
+            "chuyển động nhanh hơn.",
+            "có khối lượng lớn hơn.",
+            "có kích thước lớn hơn."
+          ],
+          "image": ""
+        },
+        {
+          "id": 111,
+          "level": "Vận dụng",
+          "topic": "Mô hình động học chất khí",
+          "question": "Một bình dung tích $10$ lít chứa $2\\text{ mol}$ khí, lấy $N_A = 6{,}02\\cdot 10^{23}\\text{ mol}^{-1}$. Mật độ phân tử khí trong bình viết dưới dạng $X\\cdot 10^{25}\\text{ phân tử/m}^3$. Giá trị của $X$ bằng",
+          "options": [
+            "$1{,}2$.",
+            "$30{,}1$.",
+            "$12{,}04$.",
+            "$6{,}02$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 112,
+          "level": "Nhận biết",
+          "topic": "Định luật Boyle",
+          "question": "Định luật Boyle mô tả quá trình biến đổi của một lượng khí xác định khi",
+          "options": [
+            "áp suất không đổi.",
+            "thể tích không đổi.",
+            "khối lượng thay đổi.",
+            "nhiệt độ không đổi."
+          ],
+          "image": ""
+        },
+        {
+          "id": 13,
+          "level": "Hiểu",
+          "topic": "Định luật Charles",
+          "question": "Thể tích của một khối lượng khí xác định tăng thêm 10% khi nhiệt độ của nó được tăng tới 47 °C mà áp suất không đổi. Nhiệt độ ban đầu của lượng khí đó bằng",
+          "options": [
+            "17,9 °C.",
+            "9,4 °C.",
+            "27 °C.",
+            "51,7 °C."
+          ],
+          "image": ""
+        },
+        {
+          "id": 14,
+          "level": "Hiểu",
+          "topic": "Quá trình đẳng tích",
+          "question": "Khi đun nóng đẳng tích một khối khí thêm 1 °C thì áp suất khối khí tăng thêm 1/360 áp suất ban đầu. Nhiệt độ ban đầu của khối khí bằng",
+          "options": [
+            "90 °C.",
+            "87 °C.",
+            "100 °C.",
+            "75 °C."
+          ],
+          "image": ""
+        },
+        {
+          "id": 115,
+          "level": "Hiểu",
+          "topic": "Phương trình trạng thái KLT",
+          "question": "Khi áp suất và nhiệt độ tuyệt đối của một lượng khí cùng tăng gấp ba thì thể tích",
+          "options": [
+            "không đổi.",
+            "tăng gấp ba.",
+            "tăng gấp chín.",
+            "giảm ba lần."
+          ],
+          "image": ""
+        },
+        {
+          "id": 116,
+          "level": "Nhận biết",
+          "topic": "Áp suất khí theo MĐHPT",
+          "question": "Khi nhiệt độ của khí lí tưởng giảm, động năng tịnh tiến trung bình của phân tử khí",
+          "options": [
+            "tăng.",
+            "giảm.",
+            "không đổi.",
+            "bằng 0."
+          ],
+          "image": ""
+        },
+        {
+          "id": 117,
+          "level": "Nhận biết",
+          "topic": "Bài tập đồ thị chất khí",
+          "question": "Trong hệ tọa độ $(V, T)$, đoạn thẳng vuông góc với trục $V$ biểu diễn quá trình",
+          "options": [
+            "đẳng áp.",
+            "đẳng nhiệt.",
+            "đẳng tích.",
+            "dãn nở."
+          ],
+          "image": ""
+        },
+        {
+          "id": 18,
+          "level": "Vận dụng",
+          "topic": "Phương trình trạng thái KLT",
+          "question": "Một bình kín chứa một mol khí Nitơ ở áp suất $10^{5}$N/m, nhiệt độ 27 °C. Nung bình đến khi áp suất khí là 5.$10^{5}$N/$m^{2}$. Nhiệt độ khí sau đó là",
+          "options": [
+            "635 °C.",
+            "1227 °C.",
+            "127 °C.",
+            "60 °C."
+          ],
+          "image": ""
+        }
+      ],
+      "true_false_questions": [
+        {
+          "level": "Hiểu",
+          "question": "Một lượng khí đựng trong xi-lanh đặt nằm ngang như hình vẽ nhận được nhiệt lượng $Q = 150\\text{ J}$ từ đèn cồn và giãn nở đẩy pít-tông chuyển động đều ra ngoài, thực hiện công có độ lớn $90\\text{ J}$. Xét các khẳng định theo Định luật I Nhiệt động lực học $\\Delta U = A + Q$:",
+          "image": "assets/vatly12/ck1/svg_vl12_10_first_law_piston.svg?v=1798279507",
+          "items": [
+            {
+              "id": "a",
+              "text": "Vì khí nhận nhiệt lượng nên giá trị đại số $Q = +150\\text{ J}$."
+            },
+            {
+              "id": "b",
+              "text": "Vì khí giãn nở đẩy pít-tông sinh công nên giá trị đại số $A = +90\\text{ J}$."
+            },
+            {
+              "id": "c",
+              "text": "Độ biến thiên nội năng của khối khí trong quá trình là $\\Delta U = +60\\text{ J}$."
+            },
+            {
+              "id": "d",
+              "text": "Nhiệt độ của khối khí sau quá trình giãn nở tăng lên so với ban đầu."
+            }
+          ],
+          "id": 1
+        },
+        {
+          "id": 102,
+          "level": "Vận dụng",
+          "topic": "Định luật Boyle",
+          "question": "Một khối khí có thể tích $8$ lít, áp suất $1\\text{ atm}$ được nén đẳng nhiệt đến thể tích $5$ lít.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Áp suất của khí sau khi nén là $0{,}625\\text{ atm}$."
+            },
+            {
+              "id": "b",
+              "text": "Mật độ phân tử khí tăng $1{,}6$ lần."
+            },
+            {
+              "id": "c",
+              "text": "Động năng trung bình của phân tử khí tăng $1{,}6$ lần."
+            },
+            {
+              "id": "d",
+              "text": "Trong hệ tọa độ $(p, V)$, đường biểu diễn quá trình là đoạn thẳng qua gốc tọa độ."
+            }
+          ],
+          "image": ""
+        },
+        {
+          "id": 103,
+          "level": "Nhận biết",
+          "topic": "Áp suất khí theo MĐHPT",
+          "question": "Một bình kín chứa khí lí tưởng ở nhiệt độ $400\\text{ K}$. Tăng nhiệt độ của khí lên $2$ lần. Lấy hằng số Boltzmann $1{,}38\\cdot 10^{-23}\\text{ J/K}$.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Động năng tịnh tiến trung bình của phân tử lúc đầu là $8{,}28\\cdot 10^{-21}\\text{ J}$."
+            },
+            {
+              "id": "b",
+              "text": "Tốc độ căn quân phương của phân tử tăng $2$ lần."
+            },
+            {
+              "id": "c",
+              "text": "Áp suất của khí tăng $2$ lần."
+            },
+            {
+              "id": "d",
+              "text": "Mật độ phân tử khí trong bình tăng $2$ lần."
+            }
+          ],
+          "image": ""
+        },
+        {
+          "id": 104,
+          "level": "Hiểu",
+          "topic": "Quá trình đẳng tích",
+          "question": "Một khối khí ở $3\\text{ atm}$, $5$ lít, $300\\text{ K}$ lần lượt được nung nóng đẳng tích đến $600\\text{ K}$, rồi dãn nở đẳng nhiệt đến áp suất ban đầu.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Áp suất cuối quá trình đẳng tích là $6\\text{ atm}$."
+            },
+            {
+              "id": "b",
+              "text": "Thể tích cuối quá trình đẳng nhiệt là $5$ lít."
+            },
+            {
+              "id": "c",
+              "text": "Trong quá trình đẳng tích, khí không sinh công."
+            },
+            {
+              "id": "d",
+              "text": "Nội năng của khí không đổi trong quá trình đẳng nhiệt."
+            }
+          ],
+          "image": ""
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 101,
+          "question": "Nhiệt độ ngoài trời là $35\\,^\\circ\\text{C}$. Nhiệt độ này theo thang Fahrenheit bằng bao nhiêu $^\\circ\\text{F}$?",
+          "level": "Hiểu"
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "topic": "Nhiệt nóng chảy riêng",
+          "question": "Biết nhiệt dung riêng của đồng là $380$ J/(kg.K) và nhiệt nóng chảy riêng của đồng ở $1084 °C$ là $1,80.10^{5}$ J/kg. Nhiệt lượng cần cung cấp cho $2,3$ kg đồng ở $50 °C$ để nó nóng chảy hoàn toàn ở $1084 °C$ là $X.10^{5}$ J. Giá trị của $X$ bằng bao nhiêu? (Kết quả làm tròn đến 3 chữ số có nghĩa).",
+          "image": ""
+        },
+        {
+          "id": 3,
+          "level": "Hiểu",
+          "topic": "Nhiệt hóa hơi riêng",
+          "question": "Nhiệt dung riêng của nước 4180J/kg.K. Để 500g nước tăng lên 50°C thì cần cung cấp bao nhiêu kJ nhiệt lượng? (làm tròn đến hàng đơn vị)",
+          "image": ""
+        },
+        {
+          "id": 104,
+          "level": "Vận dụng",
+          "topic": "Nhiệt hóa hơi riêng",
+          "question": "Biết nhiệt dung riêng của nước là $4{,}2\\text{ kJ/(kg}\\cdot\\text{K)}$, nhiệt hóa hơi riêng $2260\\text{ kJ/kg}$. Nhiệt lượng cần để $1\\text{ kg}$ nước ở $30\\,^\\circ\\text{C}$ hóa hơi hoàn toàn ở $100\\,^\\circ\\text{C}$ bằng bao nhiêu $\\text{kJ}$?",
+          "image": ""
+        },
+        {
+          "id": 105,
+          "question": "Khí trong xilanh có áp suất $2\\text{ atm}$, thể tích $4$ lít, nhiệt độ $300\\text{ K}$. Khi áp suất là $5\\text{ atm}$ và nhiệt độ $360\\text{ K}$ thì thể tích khí bằng bao nhiêu lít?",
+          "image": "",
+          "level": "Vận dụng"
+        },
+        {
+          "level": "Nhận biết",
+          "question": "Một bình kín chứa khí lí tưởng ở áp suất $1{,}5\\text{ atm}$ và nhiệt độ $300\\text{ K}$. Nung nóng bình đến nhiệt độ $400\\text{ K}$ (coi thể tích không đổi), áp suất khí lúc sau bằng bao nhiêu atm?",
+          "id": 6
+        }
+      ]
+    }
+  },
+  "media": null,
+  "pass_score": 7.5
+}

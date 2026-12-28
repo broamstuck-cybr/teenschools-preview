@@ -1,0 +1,358 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 68,
+    "number": 19,
+    "number_label": "Đề số 19",
+    "lesson_type": "mock_exam",
+    "chapter_index": 0,
+    "category": "ÔN TẬP HỌC KỲ 1",
+    "title": "Đề ôn tập Cuối kỳ 1 - Vật lý 10 - Đề số 19",
+    "subtitle": "28 câu chuẩn Bộ GD&ĐT (40% Biết • 30% Hiểu • 30% Vận dụng) — 50 phút",
+    "theory_sections": [],
+    "method_types": [],
+    "sample_exercises": [],
+    "practice_exercises": [],
+    "homework": {
+      "essay_exercises": [],
+      "exam": null
+    },
+    "exam": {
+      "title": "Đề ôn tập Cuối kỳ 1 - Vật lý 10 - Đề số 19",
+      "time_limit_minutes": 50,
+      "mcq_points_per_question": 0.25,
+      "short_points_per_question": 0.25,
+      "mcq_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "question": "Nếu xảy ra chập cháy điện trong phòng thực hành, hành động đầu tiên cần thực hiện là gì?",
+          "options": [
+            "Bỏ chạy toán loạn không thông báo cho ai.",
+            "Cầm thanh kim loại gạt dây điện cháy.",
+            "Ngắt ngay cầu dao điện tổng của phòng thí nghiệm.",
+            "Dội xô nước vào chỗ cháy điện."
+          ]
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "question": "Để giảm thiểu sai số ngẫu nhiên trong phép đo đại lượng vật lí, giải pháp chuẩn mực nhất là gì?",
+          "options": [
+            "Chỉ đo một lần duy nhất với tốc độ cực nhanh.",
+            "Dùng thước đo có độ chia lớn hơn.",
+            "Ước lượng bằng mắt mà không cần nhìn vạch chia.",
+            "Thực hiện phép đo lặp lại nhiều lần trong cùng điều kiện rồi tính giá trị trung bình."
+          ]
+        },
+        {
+          "id": 3,
+          "level": "Hiểu",
+          "question": "Một học sinh đo chiều cao $h = 1,00 \\pm 0,01\\text{ m}$ và thời gian rơi $t = 0,45 \\pm 0,01\\text{ s}$. Sai số tỉ đối của thời gian $\\delta t$ bằng bao nhiêu?",
+          "options": [
+            "$2,22\\%$.",
+            "$1,00\\%$.",
+            "$0,45\\%$.",
+            "$4,44\\%$."
+          ]
+        },
+        {
+          "id": 104,
+          "question": "Một phép đo khối lượng cho giá trị trung bình $120\\text{ g}$ với sai số tỉ đối $5\\%$. Sai số tuyệt đối của phép đo bằng",
+          "options": [
+            "$5\\text{ g}$.",
+            "$6\\text{ g}$.",
+            "$60\\text{ g}$.",
+            "$0{,}6\\text{ g}$."
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 5,
+          "level": "Nhận biết",
+          "question": "Trong các trường hợp sau, trường hợp nào độ lớn độ dịch chuyển bằng quãng đường đi được?",
+          "options": [
+            "Một con lắc đồng hồ quả lắc đang đung đưa qua lại.",
+            "Một hòn đá được ném xiên lên không trung.",
+            "Một quả táo rụng từ trên cành cây rơi thẳng đứng xuống mặt đất.",
+            "Một chiếc xe buýt chạy vòng vèo quanh bùng binh giao lộ."
+          ]
+        },
+        {
+          "id": 6,
+          "level": "Nhận biết",
+          "question": "Độ dịch chuyển tổng hợp của hai độ dịch chuyển cùng phương, cùng chiều $\\vec{d}_1$ và $\\vec{d}_2$ có độ lớn là gì?",
+          "options": [
+            "$d = |d_1 - d_2|$.",
+            "$d = \\sqrt{d_1^2 + d_2^2}$.",
+            "$d = 0$.",
+            "$d = d_1 + d_2$."
+          ]
+        },
+        {
+          "id": 7,
+          "level": "Vận dụng",
+          "question": "Một người lái xe đi $10\\text{ km}$ theo hướng Bắc, sau đó quay đầu đi ngược lại $4\\text{ km}$ theo hướng Nam. Độ dịch chuyển của người này có hướng và độ lớn là gì?",
+          "options": [
+            "Hướng Bắc, độ lớn $6\\text{ km}$.",
+            "Hướng Nam, độ lớn $6\\text{ km}$.",
+            "Hướng Bắc, độ lớn $14\\text{ km}$.",
+            "Hướng Nam, độ lớn $14\\text{ km}$."
+          ]
+        },
+        {
+          "id": 108,
+          "question": "Một ô tô đi nửa đầu quãng đường với tốc độ $40\\text{ km/h}$, nửa sau với tốc độ $60\\text{ km/h}$. Tốc độ trung bình trên cả quãng đường bằng",
+          "options": [
+            "$48\\text{ km/h}$.",
+            "$20\\text{ km/h}$.",
+            "$50\\text{ km/h}$.",
+            "$42\\text{ km/h}$."
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 109,
+          "question": "Một vật được thả rơi tự do từ trạng thái nghỉ, lấy $g = 10\\text{ m/s}^2$. Quãng đường vật rơi được sau $0{,}8\\text{ s}$ bằng",
+          "options": [
+            "$3{,}2\\text{ m}$.",
+            "$4\\text{ m}$.",
+            "$6{,}4\\text{ m}$.",
+            "$8\\text{ m}$."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 110,
+          "question": "Một ca nô chạy ngược dòng. Tốc độ của ca nô so với nước là $21\\text{ km/h}$, tốc độ dòng nước so với bờ là $2{,}5\\text{ km/h}$. Tốc độ của ca nô so với bờ bằng",
+          "options": [
+            "$18{,}5\\text{ km/h}$.",
+            "$21\\text{ km/h}$.",
+            "$23{,}5\\text{ km/h}$.",
+            "$2{,}5\\text{ km/h}$."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "level": "Nhận biết",
+          "question": "Đồ thị độ dịch chuyển – thời gian ($d - t$) trong chuyển động thẳng của một chiếc xe có dạng như hình vẽ. Trong khoảng thời gian nào xe chuyển động thẳng đều?",
+          "image": "assets/vatly10/ck1/ck1_dt_t1_t2.png",
+          "options": [
+            "Chỉ trong khoảng thời gian từ $0$ đến $t_1$.",
+            "Chỉ trong khoảng thời gian từ $t_1$ đến $t_2$.",
+            "Trong suốt khoảng thời gian từ $0$ đến $t_2$.",
+            "Không có lúc nào xe chuyển động thẳng đều."
+          ],
+          "id": 11
+        },
+        {
+          "id": 12,
+          "level": "Hiểu",
+          "question": "Một ô tô chuyển động thẳng tăng vận tốc đều từ 4 m/s lên 18 m/s trong khoảng thời gian 2 s. Độ lớn gia tốc trung bình của ô tô là:",
+          "options": [
+            "14 m/s²",
+            "7 m/s²",
+            "9 m/s²",
+            "28 m/s²"
+          ]
+        },
+        {
+          "id": 13,
+          "level": "Vận dụng",
+          "question": "Một xe chuyển động thẳng nhanh dần đều với vận tốc đầu 6 m/s và gia tốc 4 m/s². Quãng đường xe đi được trong 3 s đầu tiên là:",
+          "options": [
+            "54 m",
+            "45 m",
+            "36 m",
+            "18 m"
+          ]
+        },
+        {
+          "id": 114,
+          "question": "Một vật chuyển động thẳng nhanh dần đều với vận tốc đầu $10\\text{ m/s}$ và gia tốc $0{,}8\\text{ m/s}^2$. Vận tốc của vật sau $5\\text{ s}$ bằng",
+          "options": [
+            "$10{,}8\\text{ m/s}$.",
+            "$14\\text{ m/s}$.",
+            "$4\\text{ m/s}$.",
+            "$50\\text{ m/s}$."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "level": "Vận dụng",
+          "question": "Từ mặt đất, một vật được ném xiên lệch với phương ngang một góc $\\alpha = 45^\\circ$ với vận tốc ban đầu $v_0 = 20\\text{ m/s}$, bỏ qua sức cản không khí, lấy $g = 10\\text{ m/s}^2$. Độ cao cực đại mà vật đạt tới là",
+          "options": [
+            "10 m.",
+            "20 m.",
+            "15 m.",
+            "30 m."
+          ],
+          "id": 15
+        },
+        {
+          "id": 116,
+          "question": "Lực kéo $24\\text{ N}$ hợp với phương ngang góc $60^\\circ$. Thành phần của lực theo phương ngang có độ lớn bằng",
+          "options": [
+            "$48\\text{ N}$.",
+            "$12\\text{ N}$.",
+            "$24\\text{ N}$.",
+            "$20{,}8\\text{ N}$."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 17,
+          "question": "Xe buýt đang chạy với tốc độ cao rẽ gấp sang trái, hành khách sẽ bị:",
+          "options": [
+            "Ngả chúi người về phía trước.",
+            "Ngả người về phía sau.",
+            "Nghiêng người sang bên phải.",
+            "Nghiêng người sang bên trái."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 118,
+          "question": "Một lực $12\\text{ N}$ tác dụng lên vật có trục quay cố định, cánh tay đòn của lực dài $50\\text{ cm}$. Moment của lực đối với trục quay bằng",
+          "options": [
+            "$60\\text{ N·m}$.",
+            "$24\\text{ N·m}$.",
+            "$600\\text{ N·m}$.",
+            "$6\\text{ N·m}$."
+          ],
+          "level": "Hiểu"
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 101,
+          "level": "Vận dụng",
+          "question": "Một vật được thả rơi tự do từ độ cao $45\\text{ m}$, lấy $g = 10\\text{ m/s}^2$:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Thời gian rơi của vật là $3\\text{ s}$."
+            },
+            {
+              "id": "b",
+              "text": "Tốc độ của vật ngay trước khi chạm đất là $30\\text{ m/s}$."
+            },
+            {
+              "id": "c",
+              "text": "Trong giây cuối cùng vật rơi được $25\\text{ m}$."
+            },
+            {
+              "id": "d",
+              "text": "Sau nửa thời gian rơi, vật rơi được $22{,}5\\text{ m}$."
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "level": "Vận dụng",
+          "question": "Hình dưới đây là đồ thị vận tốc – thời gian ($v - t$) mô tả chuyển động thẳng của một vật trong $20\\text{ s}$ đầu tiên (có đổi chiều chuyển động tại $t = 5\\text{ s}$):",
+          "items": [
+            {
+              "id": "a",
+              "text": "Trong $5\\text{ s}$ đầu tiên, vật chuyển động nhanh dần đều với gia tốc $3\\text{ m/s}^2$."
+            },
+            {
+              "id": "b",
+              "text": "Trong $15\\text{ s}$ tiếp theo, vật chuyển động chậm dần đều theo chiều âm với độ lớn gia tốc xấp xỉ $0,67\\text{ m/s}^2$."
+            },
+            {
+              "id": "c",
+              "text": "Tổng quãng đường vật đi được trong $20\\text{ s}$ là $115,2\\text{ m}$."
+            },
+            {
+              "id": "d",
+              "text": "Độ dịch chuyển tổng cộng của vật sau $20\\text{ s}$ có giá trị âm."
+            }
+          ],
+          "image": "assets/vatly10/ck1/ck1_vt_bong_ban_20s.png"
+        },
+        {
+          "id": 3,
+          "level": "Hiểu",
+          "question": "Khi thực hành đo gia tốc rơi tự do $g$ bằng bộ dụng cụ có cổng quang điện, một nhóm học sinh đo với $s = 0,500 \\pm 0,002\\text{ m}$ và thu được $\\bar{t} = 0,320\\text{ s}$, $\\Delta t = 0,004\\text{ s}$.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Phép đo gia tốc rơi tự do $g$ trong thí nghiệm này là phép đo gián tiếp."
+            },
+            {
+              "id": "b",
+              "text": "Giá trị trung bình của gia tốc rơi tự do tính được là $\\bar{g} \\approx 9,77\\text{ m/s}^2$."
+            },
+            {
+              "id": "c",
+              "text": "Sai số tỉ đối của phép đo thời gian là $\\delta t = 2,5\\%$."
+            },
+            {
+              "id": "d",
+              "text": "Sai số tỉ đối của phép đo $g$ được tính bởi $\\delta g = \\delta s + 2\\delta t$."
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "level": "Nhận biết",
+          "question": "Theo Định luật III Newton, khi vật A và vật B tương tác với nhau, xét tính đúng sai của các nhận định:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Lực và phản lực luôn xuất hiện đồng thời và mất đi đồng thời."
+            },
+            {
+              "id": "b",
+              "text": "Lực và phản lực luôn có cùng giá, cùng độ lớn nhưng ngược chiều nhau."
+            },
+            {
+              "id": "c",
+              "text": "Lực và phản lực là cặp lực cân bằng vì chúng có độ lớn bằng nhau và ngược chiều."
+            },
+            {
+              "id": "d",
+              "text": "Lực và phản lực luôn đặt vào hai vật khác nhau nên không thể triệt tiêu lẫn nhau."
+            }
+          ]
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "question": "Để đo nhiệt độ tuyệt đối của vật chất trong hệ SI, người ta dùng thang nhiệt độ Kelvin (K). Điểm 'Không tuyệt đối' ứng với bao nhiêu độ C? (Nhập số âm chính xác không dấu cách, ví dụ: -273)",
+          "unit": "độ C",
+          "level": "Nhận biết"
+        },
+        {
+          "id": 102,
+          "question": "Đo đường kính một viên bi ba lần được $15\\text{ mm}$; $15{,}3\\text{ mm}$; $15{,}6\\text{ mm}$. Sai số tuyệt đối trung bình của ba lần đo bằng bao nhiêu $\\text{mm}$?",
+          "level": "Vận dụng"
+        },
+        {
+          "id": 103,
+          "question": "Một vật ném ngang từ độ cao $24{,}2\\text{ m}$, bỏ qua sức cản không khí, lấy $g = 10\\text{ m/s}^2$. Thời gian rơi của vật bằng bao nhiêu $\\text{s}$?",
+          "level": "Hiểu"
+        },
+        {
+          "level": "Vận dụng",
+          "question": "Một quả bóng được ném xiên từ mặt đất với tốc độ ban đầu $20\\text{ m/s}$ hợp với phương ngang một góc $30^\\circ$ (lấy $g = 10\\text{ m/s}^2$, bỏ qua sức cản không khí). Độ cao cực đại quả bóng đạt tới là bao nhiêu mét?",
+          "id": 4
+        },
+        {
+          "id": 105,
+          "question": "Một vật khối lượng $80\\text{ g}$ treo đứng yên ở đầu sợi dây nhẹ, lấy $g = 10\\text{ m/s}^2$. Lực căng dây có độ lớn bằng bao nhiêu $\\text{N}$?",
+          "level": "Hiểu"
+        },
+        {
+          "level": "Hiểu",
+          "question": "Tác dụng một lực không đổi độ lớn $20\\text{ N}$ vào một vật có khối lượng $4\\text{ kg}$ đang đứng yên trên mặt phẳng nhẵn (bỏ qua lực cản). Gia tốc của vật thu được là bao nhiêu $\\text{m/s}^2$?",
+          "id": 6
+        }
+      ]
+    }
+  },
+  "media": null,
+  "pass_score": 7.5
+}

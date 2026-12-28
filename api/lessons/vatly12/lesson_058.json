@@ -1,0 +1,402 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 58,
+    "number": 19,
+    "number_label": "Đề số 19",
+    "lesson_type": "mock_exam",
+    "chapter_index": 0,
+    "category": "BỘ ĐỀ ÔN TẬP CUỐI KỲ 1",
+    "title": "Đề ôn tập Cuối kỳ 1 - Vật lý 12 - Đề số 19",
+    "subtitle": "28 câu chuẩn Bộ GD&ĐT (50% Chương I • 50% Chương II) — 50 phút",
+    "theory_sections": [],
+    "method_types": [],
+    "sample_exercises": [],
+    "practice_exercises": [],
+    "homework": {
+      "essay_exercises": [],
+      "exam": null
+    },
+    "exam": {
+      "title": "Đề ôn tập Cuối kỳ 1 - Vật lý 12 - Đề số 19",
+      "time_limit_minutes": 50,
+      "mcq_points_per_question": 0.25,
+      "short_points_per_question": 0.25,
+      "mcq_questions": [
+        {
+          "id": 101,
+          "level": "Vận dụng",
+          "topic": "Nội năng & Định luật I NĐLH",
+          "question": "Một viên bi khối lượng $0{,}5\\text{ kg}$ rơi từ độ cao $8\\text{ m}$ xuống cát rồi nằm yên, lấy $g = 10\\text{ m/s}^2$. Biết $60\\%$ cơ năng chuyển thành nội năng của viên bi. Nội năng của viên bi tăng thêm bằng",
+          "options": [
+            "$40\\text{ J}$.",
+            "$24\\text{ J}$.",
+            "$16{,}7\\text{ J}$.",
+            "$2{,}4\\text{ J}$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 2,
+          "level": "Vận dụng",
+          "topic": "Nhiệt độ & Thang nhiệt độ",
+          "question": "Một tàu ngầm dùng để nghiên cứu biển đang lặn ở độ sâu 100 m. Người ta mở một bình dung tích 60 lít chứa khí ở áp suất $10^{7}$ Pa và nhiệt độ 27 °C để đẩy nước ra khỏi thùng chứa nước ở giữa hai lớp vỏ của tàu làm cho tàu nổi lên, coi khối lượng riêng của nước là 1000 kg/$m^{3}$; gia tốc trọng trường là 9.81 m/$s^{2}$; áp suất khí quyển là 1,013.$10^{5}$ Pa. Sau khi dãn nở nhiệt độ của khí là 3 °C. Thể tích nước bị đẩy ra khỏi tàu là",
+          "options": [
+            "550 lít.",
+            "410 lít.",
+            "450 lít.",
+            "510 lít."
+          ],
+          "image": ""
+        },
+        {
+          "id": 103,
+          "level": "Hiểu",
+          "topic": "Nhiệt dung riêng",
+          "question": "Cần nhiệt lượng $17{,}6\\text{ kJ}$ để $1\\text{ kg}$ một chất tăng thêm $20\\text{ K}$. Nhiệt dung riêng của chất đó bằng",
+          "options": [
+            "$1760\\text{ J/(kg}\\cdot\\text{K)}$.",
+            "$440\\text{ J/(kg}\\cdot\\text{K)}$.",
+            "$880\\text{ J/(kg}\\cdot\\text{K)}$.",
+            "$2640\\text{ J/(kg}\\cdot\\text{K)}$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 104,
+          "level": "Nhận biết",
+          "topic": "Nội năng & Định luật I NĐLH",
+          "question": "Một khối khí nhận nhiệt lượng $500\\text{ J}$ và thực hiện công $110\\text{ J}$ lên môi trường. Độ biến thiên nội năng của khối khí bằng",
+          "options": [
+            "$610\\text{ J}$.",
+            "$110\\text{ J}$.",
+            "$500\\text{ J}$.",
+            "$390\\text{ J}$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 5,
+          "level": "Hiểu",
+          "topic": "Nhiệt nóng chảy riêng",
+          "question": "Cho $0{,}25\\text{ kg}$ nước đá có nhiệt dung riêng $2100\\text{ J/(kg}\\cdot\\text{K)}$. Nhiệt lượng cần cung cấp để làm nóng nước đá từ $-18^\\circ\\text{C}$ lên $0^\\circ\\text{C}$ là:",
+          "options": [
+            "1350 J",
+            "92950 J",
+            "9450 J",
+            "1503 J"
+          ],
+          "image": ""
+        },
+        {
+          "id": 6,
+          "level": "Vận dụng",
+          "topic": "Nhiệt nóng chảy riêng",
+          "question": "Tính nhiệt lượng cần cung cấp cho 4 kg nước đá ở $0^{∘}$C để chuyển nó thành nước ở $20 ^{0}C$ Biết nhiệt nóng chảy của nước đá là $\\lambda =34\\cdot 10^{4}J/kg$ và nhiệt dung riêng của nước là $4180 J/kg\\cdot K$ .",
+          "options": [
+            "1894400 J",
+            "194400 J",
+            "164400 J",
+            "1694400 J"
+          ],
+          "image": ""
+        },
+        {
+          "id": 107,
+          "question": "Nhiệt dung riêng của nước là $4200\\text{ J/(kg}\\cdot\\text{K)}$. Nhiệt lượng cần để đun $0{,}5\\text{ kg}$ nước từ $25\\,^\\circ\\text{C}$ lên $70\\,^\\circ\\text{C}$ bằng",
+          "options": [
+            "$94{,}5\\text{ kJ}$.",
+            "$147\\text{ kJ}$.",
+            "$378\\text{ kJ}$.",
+            "$200\\text{ kJ}$."
+          ],
+          "image": "",
+          "level": "Nhận biết"
+        },
+        {
+          "id": 108,
+          "level": "Nhận biết",
+          "topic": "Nhiệt độ & Thang nhiệt độ",
+          "question": "Nhiệt độ của một vật là $127\\,^\\circ\\text{C}$. Lấy $T(\\text{K}) = t(^\\circ\\text{C})+273$. Nhiệt độ của vật theo thang Kelvin bằng",
+          "options": [
+            "$146\\text{ K}$.",
+            "$400\\text{ K}$.",
+            "$500\\text{ K}$.",
+            "$300\\text{ K}$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 109,
+          "level": "Vận dụng",
+          "topic": "Nhiệt hóa hơi riêng",
+          "question": "Một ấm điện có công suất có ích $1130\\text{ W}$ đang đun nước sôi ở $100\\,^\\circ\\text{C}$, $L = 2{,}26\\cdot 10^6\\text{ J/kg}$. Khối lượng nước hóa hơi trong $3$ phút bằng",
+          "options": [
+            "$15\\text{ g}$.",
+            "$45\\text{ g}$.",
+            "$90\\text{ g}$.",
+            "$180\\text{ g}$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 110,
+          "question": "Người ta thực hiện công $180\\text{ J}$ để nén khí trong xilanh, khí tỏa ra môi trường nhiệt lượng $70\\text{ J}$. Nội năng của khí tăng thêm bằng",
+          "options": [
+            "$250\\text{ J}$.",
+            "$70\\text{ J}$.",
+            "$180\\text{ J}$.",
+            "$110\\text{ J}$."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 111,
+          "level": "Nhận biết",
+          "topic": "Phương trình trạng thái KLT",
+          "question": "Lấy $R = 8{,}31\\text{ J/(mol}\\cdot\\text{K)}$. Áp suất của $1\\text{ mol}$ khí lí tưởng ở $300\\text{ K}$ trong bình dung tích $25$ lít bằng",
+          "options": [
+            "$99{,}72\\text{ kPa}$.",
+            "$0{,}33\\text{ kPa}$.",
+            "$49{,}86\\text{ kPa}$.",
+            "$623\\text{ kPa}$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 112,
+          "level": "Hiểu",
+          "topic": "Định luật Charles",
+          "question": "Ở áp suất không đổi, khối khí có thể tích $8$ lít ở $300\\text{ K}$. Khi thể tích là $10$ lít thì nhiệt độ của khí bằng",
+          "options": [
+            "$240\\text{ K}$.",
+            "$375\\text{ K}$.",
+            "$310\\text{ K}$.",
+            "$435\\text{ K}$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 113,
+          "level": "Nhận biết",
+          "topic": "Định luật Boyle",
+          "question": "Ở nhiệt độ không đổi, một khối khí có áp suất $120\\text{ kPa}$, thể tích $4$ lít. Khi áp suất là $200\\text{ kPa}$ thì thể tích khối khí bằng",
+          "options": [
+            "$6{,}67\\text{ lít}$.",
+            "$4{,}8\\text{ lít}$.",
+            "$2{,}4\\text{ lít}$.",
+            "$1{,}2\\text{ lít}$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 114,
+          "level": "Hiểu",
+          "topic": "Định luật Charles",
+          "question": "Nung nóng đẳng áp $6$ lít khí từ $27\\,^\\circ\\text{C}$ đến $87\\,^\\circ\\text{C}$. Thể tích của khí khi đó bằng",
+          "options": [
+            "$19{,}33\\text{ lít}$.",
+            "$5\\text{ lít}$.",
+            "$13{,}2\\text{ lít}$.",
+            "$7{,}2\\text{ lít}$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 115,
+          "level": "Nhận biết",
+          "topic": "Định luật Charles",
+          "question": "Một lượng khí có thể tích $6$ lít ở nhiệt độ $300\\text{ K}$ được nung nóng đẳng áp đến $350\\text{ K}$. Thể tích của khí khi đó bằng",
+          "options": [
+            "$7\\text{ lít}$.",
+            "$5{,}14\\text{ lít}$.",
+            "$1\\text{ lít}$.",
+            "$14\\text{ lít}$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 116,
+          "level": "Nhận biết",
+          "topic": "Định luật Boyle",
+          "question": "Một lượng khí có thể tích $12$ lít ở áp suất $1\\text{ atm}$ được nén đẳng nhiệt đến thể tích $2{,}5$ lít. Áp suất của khí khi đó bằng",
+          "options": [
+            "$0{,}21\\text{ atm}$.",
+            "$4{,}8\\text{ atm}$.",
+            "$12\\text{ atm}$.",
+            "$2{,}4\\text{ atm}$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 117,
+          "level": "Vận dụng",
+          "topic": "Áp suất khí theo MĐHPT",
+          "question": "Ở nhiệt độ $300\\text{ K}$, căn bậc hai của trung bình bình phương tốc độ phân tử của một chất khí là $500\\text{ m/s}$. Ở nhiệt độ $675\\text{ K}$, đại lượng này bằng",
+          "options": [
+            "$1125\\text{ m/s}$.",
+            "$222\\text{ m/s}$.",
+            "$750\\text{ m/s}$.",
+            "$600\\text{ m/s}$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 118,
+          "level": "Hiểu",
+          "topic": "Định luật Boyle",
+          "question": "Khí lí tưởng dãn nở đẳng áp ở áp suất $1\\cdot 10^5\\text{ Pa}$ từ thể tích $3$ lít đến $5$ lít. Công khí thực hiện bằng",
+          "options": [
+            "$500\\text{ J}$.",
+            "$800\\text{ J}$.",
+            "$20\\text{ J}$.",
+            "$200\\text{ J}$."
+          ],
+          "image": ""
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "level": "Vận dụng",
+          "topic": "Nhiệt độ & Thang nhiệt độ",
+          "question": "Dưới đáy biển sâu 200m có một bọt khí có thể tích 1 $cm^{3}$ nổi lên trên mặt nước. Nhiệt độ không khí trên mặt nước là 30°C, nhiệt độ dưới đáy biển là 4°C. Lấy g = 10 m/$s^{2}$. Khối lượng riêng của nước biển là 1200 kg/$m^{3}$; áp suất khí quyển ngay trên mặt biển là 101300 N/$m^{2}$.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Khi nổi lên, thể tích bọt khí tăng nên số mol khí giảm."
+            },
+            {
+              "id": "b",
+              "text": "Áp suất ở độ sâu 200m dưới đáy biển là 2501300 Pa."
+            },
+            {
+              "id": "c",
+              "text": "Nhiệt độ giữa đáy biển và mặt biển chênh lệch 299 K."
+            },
+            {
+              "id": "d",
+              "text": "Thể tích bọt khí khi lên tới mặt biển là 27 $cm^{3}$."
+            }
+          ],
+          "image": ""
+        },
+        {
+          "id": 102,
+          "level": "Nhận biết",
+          "topic": "Định luật Boyle",
+          "question": "Một khối khí có thể tích $8$ lít, áp suất $1\\text{ atm}$ được nén đẳng nhiệt đến thể tích $2$ lít.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Áp suất của khí sau khi nén là $4\\text{ atm}$."
+            },
+            {
+              "id": "b",
+              "text": "Mật độ phân tử khí tăng $4$ lần."
+            },
+            {
+              "id": "c",
+              "text": "Động năng trung bình của phân tử khí tăng $4$ lần."
+            },
+            {
+              "id": "d",
+              "text": "Trong hệ tọa độ $(p, V)$, đường biểu diễn quá trình là đoạn thẳng qua gốc tọa độ."
+            }
+          ],
+          "image": ""
+        },
+        {
+          "id": 103,
+          "question": "Một khối khí có thể tích $6$ lít ở $27\\,^\\circ\\text{C}$ được nung nóng đẳng áp đến $127\\,^\\circ\\text{C}$.",
+          "image": "",
+          "items": [
+            {
+              "id": "a",
+              "text": "Nhiệt độ tuyệt đối lúc sau của khí là $400\\text{ K}$."
+            },
+            {
+              "id": "b",
+              "text": "Thể tích của khí lúc sau là $8$ lít."
+            },
+            {
+              "id": "c",
+              "text": "Khối lượng riêng của khí tăng."
+            },
+            {
+              "id": "d",
+              "text": "Khí không thực hiện công."
+            }
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 4,
+          "question": "Một mẫu khí neon (Ne) được chứa trong một xilanh ở 27 °C. Biết hằng số Boltzmann k = 1,38.$10^{-23}$ J/K. Các kết quả lấy đến 2 chữ số sau dấu phẩy thập phân",
+          "items": [
+            {
+              "id": "a",
+              "text": "Khi nhiệt độ tuyệt đối của chất khí lí tưởng tăng lên 4 lần thì tốc độ căn quân phương của phân tử khí tăng lên 4 lần."
+            },
+            {
+              "id": "b",
+              "text": "Động năng tịnh tiến trung bình của các nguyên tử Ne ở 27 °C là 5,6.$10^{-22}$J."
+            },
+            {
+              "id": "c",
+              "text": "Áp suất gây ra bởi các nguyên tử Ne trong xilanh ở 243 °C cao hơn áp suất ở 27 °C"
+            },
+            {
+              "id": "d",
+              "text": "Nhiệt độ của mẫu này tăng lên đến 243 °C thì động năng tịnh tiến trung bình là 1,06. $10^{-20}$J"
+            }
+          ],
+          "level": "Hiểu"
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 101,
+          "level": "Nhận biết",
+          "topic": "Cấu trúc của chất & Sự chuyển thể",
+          "question": "Đun một chất kết tinh, nhiệt độ của nó tăng đều từ $25\\,^\\circ\\text{C}$ đến $60\\,^\\circ\\text{C}$ trong $10$ phút. Mỗi phút nhiệt độ của chất tăng thêm bằng bao nhiêu $^\\circ\\text{C}$?",
+          "image": ""
+        },
+        {
+          "id": 2,
+          "level": "Hiểu",
+          "topic": "Nhiệt dung riêng",
+          "question": "100g chì được truyền nhiệt lượng 260J thì tăng nhiệt độ từ 15°C lên 35°C. Tìm nhiệt dung riêng của chì theo J/kg.K",
+          "image": ""
+        },
+        {
+          "id": 3,
+          "level": "Vận dụng",
+          "topic": "Bài tập Vật lí nhiệt",
+          "question": "Để xác định nhiệt độ của một lò nung, người ta đưa vào lò một miếng sắt có khối lượng 22,3 g. Khi miếng sắt có nhiệt độ bằng nhiệt độ của lò, người ta lấy ra và thả ngay vào một nhiệt lượng kế có khối lượng 200 g có chứa 450 g nước ở nhiệt độ 15°C thì nhiệt độ của nước trong nhiệt lượng kế tăng lên đến 22,5°C. Cho nhiệt dung riêng của sắt là 478 J/kg.K; của chất làm nhiệt lượng kế là 418 J/kg.K; của nước là 4,18.$10^{3}$ J/kg.K. Nhiệt độ của lò là bao nhiêu °C?",
+          "image": "assets/vatly12/v12c1_b3f42f_406d6374fd.png"
+        },
+        {
+          "id": 104,
+          "level": "Hiểu",
+          "topic": "Quá trình đẳng tích",
+          "question": "Một bình kín chứa khí ở $250\\text{ K}$, áp suất $120\\text{ kPa}$. Khi nhiệt độ là $375\\text{ K}$ thì áp suất của khí bằng bao nhiêu $\\text{kPa}$?",
+          "image": ""
+        },
+        {
+          "level": "Nhận biết",
+          "question": "Một lượng khí lí tưởng thực hiện chu trình $(1)\\to(2)\\to(3)\\to(1)$ như đồ thị hình vẽ với $T_1 = 300\\text{ K}$. Nhiệt độ của khối khí tại trạng thái $(2)$ bằng bao nhiêu kelvin (K)?",
+          "image": "assets/vatly12/ck1/svg_vl12_08_cycle_pv.svg?v=1798279507",
+          "id": 5
+        },
+        {
+          "level": "Vận dụng",
+          "question": "Nén một lượng khí lí tưởng từ trạng thái $(1)$ có $p_1 = 10^5\\text{ Pa}$, $V_1 = 12\\text{ lít}$, $T_1 = 300\\text{ K}$ đến trạng thái $(2)$ có $V_2 = 4\\text{ lít}$ và $T_2 = 400\\text{ K}$. Áp suất ở trạng thái $(2)$ bằng bao nhiêu kPa?",
+          "id": 6
+        }
+      ]
+    }
+  },
+  "media": null,
+  "pass_score": 7.5
+}

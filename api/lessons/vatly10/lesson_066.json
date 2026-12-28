@@ -1,0 +1,358 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 66,
+    "number": 17,
+    "number_label": "Đề số 17",
+    "lesson_type": "mock_exam",
+    "chapter_index": 0,
+    "category": "ÔN TẬP HỌC KỲ 1",
+    "title": "Đề ôn tập Cuối kỳ 1 - Vật lý 10 - Đề số 17",
+    "subtitle": "28 câu chuẩn Bộ GD&ĐT (40% Biết • 30% Hiểu • 30% Vận dụng) — 50 phút",
+    "theory_sections": [],
+    "method_types": [],
+    "sample_exercises": [],
+    "practice_exercises": [],
+    "homework": {
+      "essay_exercises": [],
+      "exam": null
+    },
+    "exam": {
+      "title": "Đề ôn tập Cuối kỳ 1 - Vật lý 10 - Đề số 17",
+      "time_limit_minutes": 50,
+      "mcq_points_per_question": 0.25,
+      "short_points_per_question": 0.25,
+      "mcq_questions": [
+        {
+          "id": 101,
+          "question": "Sắp xếp nào đúng với trình tự của phương pháp thực nghiệm?",
+          "options": [
+            "Dự đoán, kết luận, xác định vấn đề, quan sát, thí nghiệm kiểm tra.",
+            "Thí nghiệm kiểm tra, kết luận, dự đoán, quan sát, xác định vấn đề.",
+            "Kết luận, dự đoán, quan sát, thí nghiệm kiểm tra, xác định vấn đề.",
+            "Xác định vấn đề, quan sát, dự đoán, thí nghiệm kiểm tra, kết luận."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 102,
+          "question": "Đường kính một hình tròn được đo với sai số tỉ đối $0{,}8\\%$. Coi $\\pi$ là chính xác. Sai số tỉ đối của diện tích hình tròn bằng",
+          "options": [
+            "$0{,}8\\%$.",
+            "$0{,}4\\%$.",
+            "$2{,}4\\%$.",
+            "$1{,}6\\%$."
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "level": "Nhận biết",
+          "question": "Để sử dụng an toàn các thiết bị đo điện trong phòng thực hành, người làm thí nghiệm cần",
+          "options": [
+            "chọn đúng thang đo nhưng có thể nối tùy ý các cực.",
+            "chỉ cần tắt nguồn sau khi đo xong, không cần quan tâm thang đo.",
+            "chọn đúng thang đo phù hợp với đại lượng cần đo và thực hiện đúng thao tác.",
+            "không cần chọn thang đo, chỉ cần cắm nhanh vào nguồn điện."
+          ],
+          "id": 3
+        },
+        {
+          "id": 4,
+          "level": "Hiểu",
+          "question": "Quy tắc an toàn khi sử dụng cân điện tử chính xác trong phòng thực hành là gì?",
+          "options": [
+            "Đặt cân nghiêng trên đệm mút mềm.",
+            "Thả mạnh vật nặng lên đĩa cân.",
+            "Cân các chất lỏng mà không dùng cốc chứa.",
+            "Đặt cân trên mặt phẳng nằm ngang vững chắc, không cân vật vượt quá giới hạn tải trọng của cân."
+          ]
+        },
+        {
+          "id": 5,
+          "level": "Nhận biết",
+          "question": "Phép đo gián tiếp một đại lượng vật lí là gì?",
+          "options": [
+            "Phép xác định giá trị của đại lượng thông qua công thức toán học liên hệ với các đại lượng đo trực tiếp.",
+            "Phép đo bằng thước cuộn thông thường.",
+            "Phép so sánh trực tiếp với vật chuẩn.",
+            "Phép đo lặp đi lặp lại nhiều lần bằng cùng một cái cân."
+          ]
+        },
+        {
+          "id": 6,
+          "level": "Nhận biết",
+          "question": "Một chiếc xe ô tô chuyển động quanh một bùng binh bán kính $R = 20\\text{ m}$. Khi xe đi được 1/4 vòng tròn thì độ lớn độ dịch chuyển của xe bằng bao nhiêu?",
+          "options": [
+            "$31,4\\text{ m}$.",
+            "$20\\sqrt{2}\\text{ m} \\approx 28,3\\text{ m}$.",
+            "$20\\text{ m}$.",
+            "$40\\text{ m}$."
+          ]
+        },
+        {
+          "id": 7,
+          "level": "Vận dụng",
+          "question": "Nhận định nào sau đây là SAI?",
+          "options": [
+            "Độ dịch chuyển có thể bằng 0 khi vật có chuyển động.",
+            "Độ dịch chuyển là một đại lượng vectơ.",
+            "Độ lớn độ dịch chuyển luôn luôn lớn hơn hoặc bằng quãng đường đi được ($d \\ge s$).",
+            "Quãng đường đi được không bao giờ có giá trị âm ($s \\ge 0$)."
+          ]
+        },
+        {
+          "id": 108,
+          "question": "Tấm chắn sáng rộng $5\\text{ cm}$ gắn trên xe đi qua cổng quang điện trong $0{,}04\\text{ s}$. Tốc độ của xe khi qua cổng bằng",
+          "options": [
+            "$0{,}8\\text{ m/s}$.",
+            "$12{,}5\\text{ m/s}$.",
+            "$1{,}25\\text{ m/s}$.",
+            "$125\\text{ m/s}$."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "level": "Vận dụng",
+          "question": "Một ô tô chạy thử nghiệm trên một đoạn đường thẳng. Cứ sau mỗi $5\\text{ s}$ có một giọt dầu từ động cơ rơi thẳng xuống mặt đường để lại các vết như Hình 1.1 (tổng khoảng cách giữa giọt đầu và giọt cuối là $375\\text{ m}$). Tốc độ trung bình của ô tô trên đoạn đường này là",
+          "image": "assets/vatly10/ck1/ck1_giot_dau_375m.png",
+          "options": [
+            "15 m/s.",
+            "30 m/s.",
+            "25 m/s.",
+            "12,5 m/s."
+          ],
+          "id": 9
+        },
+        {
+          "id": 110,
+          "question": "Một xe đi $100\\text{ km}$ đầu hết $2\\text{ h}$ và $50\\text{ km}$ tiếp theo hết $2\\text{ h}$. Tốc độ trung bình của xe trên cả quãng đường bằng",
+          "options": [
+            "$75\\text{ km/h}$.",
+            "$40{,}5\\text{ km/h}$.",
+            "$37{,}5\\text{ km/h}$.",
+            "$50\\text{ km/h}$."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "level": "Nhận biết",
+          "question": "Đồ thị nào dưới đây mô tả KHÔNG đúng về chất điểm chuyển động thẳng biến đổi đều?",
+          "image": "assets/vatly10/ck1/ck1_4_do_thi_bdd.png",
+          "options": [
+            "Hình 4.",
+            "Hình 1.",
+            "Hình 2.",
+            "Hình 3."
+          ],
+          "id": 11
+        },
+        {
+          "id": 12,
+          "level": "Vận dụng",
+          "question": "Một xe chuyển động thẳng nhanh dần đều với vận tốc đầu 9 m/s và gia tốc 2 m/s². Quãng đường xe đi được trong 2 s đầu tiên là:",
+          "options": [
+            "18 m",
+            "8 m",
+            "26 m",
+            "22 m"
+          ]
+        },
+        {
+          "level": "Hiểu",
+          "question": "Trong bài thực hành đo gia tốc rơi tự do ($g = \\frac{2s}{t^2}$), học sinh đo quãng đường rơi $s = 0,80\\text{ m}$ và thời gian rơi trung bình $\\bar{t} = 0,40\\text{ s}$. Giá trị trung bình của gia tốc rơi tự do thu được là",
+          "options": [
+            "$10,0\\text{ m/s}^2$.",
+            "$5,0\\text{ m/s}^2$.",
+            "$8,0\\text{ m/s}^2$.",
+            "$9,80\\text{ m/s}^2$."
+          ],
+          "id": 13
+        },
+        {
+          "id": 114,
+          "question": "Hai bến sông cách nhau $24\\text{ km}$. Ca nô có tốc độ $10\\text{ km/h}$ so với nước, dòng nước chảy $2\\text{ km/h}$ so với bờ. Tổng thời gian ca nô đi xuôi dòng rồi quay về bến cũ bằng",
+          "options": [
+            "$3{,}1\\text{ h}$.",
+            "$5\\text{ h}$.",
+            "$10\\text{ h}$.",
+            "$2\\text{ h}$."
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 115,
+          "question": "Hai lực đồng quy vuông góc với nhau có độ lớn $9\\text{ N}$ và $12\\text{ N}$. Hợp lực của chúng có độ lớn bằng",
+          "options": [
+            "$12\\text{ N}$.",
+            "$21\\text{ N}$.",
+            "$15\\text{ N}$.",
+            "$3\\text{ N}$."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 16,
+          "question": "Khi người nhảy từ trên mũi thuyền lên bờ, thuyền bị đẩy lùi về phía sau, người có xu hướng:",
+          "options": [
+            "Bị kéo lùi theo thuyền.",
+            "Rơi thẳng đứng xuống nước.",
+            "Đứng yên trên mũi thuyền.",
+            "Chúi người về phía trước theo quán tính."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 117,
+          "question": "Vật khối lượng $0{,}4\\text{ kg}$ chịu hợp lực có độ lớn $1\\text{ N}$. Gia tốc của vật có độ lớn bằng",
+          "options": [
+            "$2{,}5\\text{ m/s}^2$.",
+            "$0{,}4\\text{ m/s}^2$.",
+            "$5\\text{ m/s}^2$.",
+            "$0{,}7\\text{ m/s}^2$."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 118,
+          "question": "Một vật khối lượng $4\\text{ kg}$ trượt trên sàn ngang (lực kéo có phương ngang), hệ số ma sát trượt $0{,}35$, lấy $g = 10\\text{ m/s}^2$. Lực ma sát trượt có độ lớn bằng",
+          "options": [
+            "$114\\text{ N}$.",
+            "$14\\text{ N}$.",
+            "$40\\text{ N}$.",
+            "$1{,}4\\text{ N}$."
+          ],
+          "level": "Hiểu"
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 101,
+          "level": "Vận dụng",
+          "question": "Một ô tô bắt đầu chuyển động thẳng nhanh dần đều từ trạng thái nghỉ, sau $10\\text{ s}$ đạt vận tốc $15\\text{ m/s}$:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Gia tốc của ô tô tăng dần theo thời gian."
+            },
+            {
+              "id": "b",
+              "text": "Quãng đường đi được trong thời gian đó là $150\\text{ m}$."
+            },
+            {
+              "id": "c",
+              "text": "Ở nửa thời gian đầu, ô tô đi được $18{,}75\\text{ m}$."
+            },
+            {
+              "id": "d",
+              "text": "Tốc độ trung bình trong thời gian đó là $15\\text{ m/s}$."
+            }
+          ]
+        },
+        {
+          "id": 102,
+          "level": "Nhận biết",
+          "question": "Khi tìm hiểu về Vật lí và vai trò của Vật lí:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Nghiên cứu về nhiệt chỉ dùng để dự báo thời tiết."
+            },
+            {
+              "id": "b",
+              "text": "Kính hiển vi và kính thiên văn là ứng dụng của Quang học."
+            },
+            {
+              "id": "c",
+              "text": "Vật lí là cơ sở của nhiều ngành kĩ thuật như điện tử, xây dựng, viễn thông."
+            },
+            {
+              "id": "d",
+              "text": "Ứng dụng của Vật lí có thể gây hại cho môi trường nếu dùng không đúng cách."
+            }
+          ]
+        },
+        {
+          "id": 103,
+          "level": "Hiểu",
+          "question": "Một học sinh đo chiều dài bàn học ba lần được $120{,}2\\text{ cm}$; $120{,}5\\text{ cm}$; $120{,}8\\text{ cm}$:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Giá trị trung bình của phép đo là $120{,}8\\text{ cm}$."
+            },
+            {
+              "id": "b",
+              "text": "Sai số tuyệt đối trung bình của ba lần đo xấp xỉ $0{,}2\\text{ cm}$."
+            },
+            {
+              "id": "c",
+              "text": "Đây là phép đo gián tiếp."
+            },
+            {
+              "id": "d",
+              "text": "Sai số tỉ đối của phép đo nhỏ hơn $1\\%$."
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "level": "Vận dụng",
+          "question": "Hai lực đồng quy $\\vec{F}_1$ và $\\vec{F}_2$ tác dụng vào một chất điểm có khối lượng $2\\text{ kg}$ đang đứng yên. Biết $F_1 = 6\\text{ N}$, $F_2 = 8\\text{ N}$ và hai lực vuông góc với nhau.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Hợp lực tác dụng lên chất điểm có độ lớn là $14\\text{ N}$."
+            },
+            {
+              "id": "b",
+              "text": "Độ lớn gia tốc của chất điểm thu được là $5\\text{ m/s}^2$."
+            },
+            {
+              "id": "c",
+              "text": "Hướng chuyển động của chất điểm lệch một góc với phương của $\\vec{F}_1$ sao cho $\\tan\\alpha = \\frac{4}{3}$."
+            },
+            {
+              "id": "d",
+              "text": "Nếu thêm một lực thứ ba $\\vec{F}_3$ có độ lớn $10\\text{ N}$ cùng phương ngược chiều với hợp lực $\\vec{F}_1 + \\vec{F}_2$ thì chất điểm đứng yên cân bằng."
+            }
+          ]
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 101,
+          "question": "Một hình chữ nhật có hai cạnh được đo với sai số tỉ đối lần lượt là $1{,}5\\%$ và $2\\%$. Sai số tỉ đối của diện tích bằng bao nhiêu phần trăm?",
+          "level": "Hiểu"
+        },
+        {
+          "id": 102,
+          "question": "Một ô tô đi nửa đầu quãng đường với tốc độ $45\\text{ km/h}$, nửa sau với tốc độ $90\\text{ km/h}$. Tốc độ trung bình trên cả quãng đường bằng bao nhiêu $\\text{km/h}$?",
+          "level": "Vận dụng"
+        },
+        {
+          "id": 103,
+          "question": "Một vật rơi tự do trong tổng thời gian $8\\text{ s}$, lấy $g = 10\\text{ m/s}^2$. Quãng đường vật rơi trong giây cuối cùng bằng bao nhiêu $\\text{m}$?",
+          "level": "Vận dụng"
+        },
+        {
+          "level": "Nhận biết",
+          "question": "Cho đồ thị vận tốc – thời gian ($v - t$) của một xe chuyển động thẳng như hình vẽ. Gia tốc của xe là bao nhiêu $\\text{m/s}^2$?",
+          "image": "assets/vatly10/ck1/ck1_svg_sa_vt_5.svg?v=1798279507",
+          "id": 4
+        },
+        {
+          "level": "Hiểu",
+          "question": "Từ độ cao $20\\text{ m}$, người ta ném ngang một hòn đá với vận tốc ban đầu $10\\text{ m/s}$ (bỏ qua sức cản không khí, lấy $g = 10\\text{ m/s}^2$). Tầm bay xa của hòn đá là bao nhiêu mét?",
+          "id": 5
+        },
+        {
+          "id": 106,
+          "question": "Một ngẫu lực gồm hai lực có cùng độ lớn $10\\text{ N}$, khoảng cách giữa hai giá là $45\\text{ cm}$. Moment của ngẫu lực bằng bao nhiêu $\\text{N·m}$?",
+          "level": "Hiểu"
+        }
+      ]
+    }
+  },
+  "media": null,
+  "pass_score": 7.5
+}

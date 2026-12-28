@@ -1,0 +1,527 @@
+{
+  "id": 2,
+  "grade": "",
+  "source": "Tin học 3 - KNTT (Chủ đề F - Bài 15)",
+  "category": "Chương 1: Khởi đầu với Scratch 3.0",
+  "title": "Tạo chương trình đầu tiên: Chú mèo bước đi & Nói lời chào",
+  "subtitle": "Kết hợp khối lệnh Sự kiện, Chuyển động và khối lệnh Hiển thị bong bóng thoại",
+  "objectives": {
+    "knowledge": [
+      "Biết được vị trí và chức năng của nhóm lệnh Hiển thị (Looks - màu tím).",
+      "Phân biệt được khối lệnh \"nói [Xin chào!] trong [2] giây\" và khối lệnh \"nói [Xin chào!]\".",
+      "Hiểu nguyên tắc kịch bản được máy tính thực hiện tuần tự từ trên xuống dưới."
+    ],
+    "skills": [
+      "Ghép nối được kịch bản kết hợp vừa di chuyển vừa xuất hiện bong bóng lời thoại.",
+      "Tùy chỉnh nội dung chữ trong ô văn bản của khối lệnh nói theo ý thích.",
+      "Thiết lập thời gian hiển thị lời thoại phù hợp với tốc độ đọc của người xem."
+    ],
+    "attitude": [
+      "Tự tin tạo ra nhân vật hoạt hình biết chào hỏi lễ phép, thân thiện.",
+      "Rèn luyện kỹ năng giao tiếp và tư duy biểu đạt qua sản phẩm công nghệ.",
+      "Tạo lập thói quen kiểm thử và chỉnh sửa kịch bản khi chưa đúng ý đồ."
+    ]
+  },
+  "theory_sections": [
+    {
+      "title": "1. Nhóm lệnh Hiển thị (Looks) và khối lệnh Nói",
+      "content": "Nhóm lệnh Hiển thị có màu tím đặc trưng, giúp nhân vật thay đổi diện mạo và giao tiếp bằng văn bản.\n- Khối lệnh \"nói [...] trong [...] giây\": Nhân vật xuất hiện một bong bóng lời thoại chứa dòng chữ và tự động biến mất sau khoảng thời gian đã định.\n- Khối lệnh \"nói [...]\": Lời thoại xuất hiện và giữ nguyên trên màn hình cho đến khi có lệnh khác thay thế.",
+      "code_sample": "when green flag clicked\nsay [Xin chào, mình là Scratch!] for (2) secs"
+    },
+    {
+      "title": "2. Ghép lệnh tuần tự: Vừa đi vừa nói",
+      "content": "Trong Scratch, các khối lệnh ghép thẳng đứng sẽ được thực thi tuần tự từ trên xuống dưới:\n1. Đầu tiên chú mèo thực hiện di chuyển.\n2. Tiếp theo chú mèo mới hiển thị lời chào.\nThứ tự ghép lệnh quyết định chính xác diễn biến câu chuyện của nhân vật trên sân khấu.",
+      "code_sample": "when green flag clicked\nmove (50) steps\nsay [Chào các bạn lớp 3!] for (3) secs"
+    }
+  ],
+  "practice": {
+    "code_samples": [
+      {
+        "title": "Mã nguồn minh họa 1: Lời chào thân thiện",
+        "description": "Chú mèo tiến lên 30 bước rồi gửi lời chúc học tập vui vẻ tới các bạn học sinh.",
+        "code": "when green flag clicked\nmove (30) steps\nsay [Chúc bạn học tốt!] for (2) secs",
+        "output": "Chú mèo tiến 30 bước và hiện bong bóng nói \"Chúc bạn học tốt!\" trong đúng 2 giây."
+      },
+      {
+        "title": "Mã nguồn minh họa 2: Tự giới thiệu bản thân",
+        "description": "Chú mèo xuất phát từ bên trái, tự giới thiệu tên mình rồi tiếp tục tiến bước.",
+        "code": "when green flag clicked\ngo to x: (-100) y: (0)\nsay [Mình là chú mèo TeenBot!] for (2) secs\nmove (60) steps",
+        "output": "Chú mèo đứng ở tọa độ x=-100, hiện lời chào rồi bước tiếp sang phải 60 bước."
+      }
+    ],
+    "exercises": [
+      {
+        "level": "Mức 1 (Dễ)",
+        "title": "Cho chú mèo nói \"Xin chào các bạn!\"",
+        "task": "Lập trình ghép khối Sự kiện khi bấm cờ xanh với khối lệnh nói \"Xin chào các bạn!\" trong 2 giây.",
+        "hint": "Tìm khối lệnh nói màu tím trong nhóm Hiển thị và gõ nội dung vào ô màu trắng."
+      },
+      {
+        "level": "Mức 2 (Trung bình)",
+        "title": "Kết hợp bước đi 40 bước rồi nói lời chào",
+        "task": "Ghép khối lệnh di chuyển 40 bước trước, sau đó ghép khối lệnh nói \"Chào mừng bạn đến với TeenSchools!\" trong 3 giây.",
+        "hint": "Khối lệnh di chuyển màu xanh nằm ở trên, khối lệnh nói màu tím nằm ở dưới."
+      },
+      {
+        "level": "Mức 3 (Vận dụng)",
+        "title": "Kịch bản đối thoại 2 câu liên tiếp",
+        "task": "Lập trình để chú mèo di chuyển 30 bước, nói \"Em tên là ...\" trong 2 giây, sau đó bước tiếp 20 bước và nói \"Em rất thích học Tin học!\" trong 2 giây.",
+        "hint": "Sử dụng liên tiếp 2 cặp lệnh di chuyển và nói xen kẽ nhau."
+      }
+    ]
+  },
+  "exam": {
+    "title": "Kiểm tra kết thúc Tạo chương trình đầu tiên: Chú mèo bước đi & Nói lời chào",
+    "duration_minutes": 15,
+    "pass_score": 7.5,
+    "checkpoint_points": 10,
+    "questions": [
+      {
+        "id": 1,
+        "question": "Khối lệnh 'nói [...] trong (...) giây' nằm trong nhóm lệnh nào dưới đây?",
+        "options": [
+          "Nhóm Chuyển động (Motion) - màu xanh dương",
+          "Nhóm Sự kiện (Events) - màu vàng",
+          "Nhóm Hiển thị (Looks) - màu tím",
+          "Nhóm Âm thanh (Sound) - màu hồng tím"
+        ]
+      },
+      {
+        "id": 4,
+        "question": "Điều gì xảy ra nếu em ghép 2 khối 'nói' liên tiếp nhau mà không có khối chờ giữa chúng?",
+        "options": [
+          "Máy tính phát ra tiếng còi báo lỗi",
+          "Hai câu nói hiện đè lên nhau cùng lúc",
+          "Chương trình bị treo",
+          "Câu nói thứ nhất bị câu nói thứ hai thay thế ngay lập tức khiến mắt người không kịp đọc"
+        ]
+      },
+      {
+        "id": 18,
+        "question": "Sau khi chạy kịch bản dưới đây, bóng thoại 'Tớ là Mèo Scratch' sẽ hiển thị trong thời gian bao lâu?",
+        "block_code": "when green flag clicked\nsay [Tớ là Mèo Scratch] for (2) secs\nmove (50) steps",
+        "options": [
+          "Đúng 2 giây",
+          "Nửa giây",
+          "Mãi mãi không tắt",
+          "50 giây"
+        ]
+      },
+      {
+        "id": 7,
+        "question": "Sự khác nhau cơ bản giữa khối 'nói [...] trong (...) giây' và khối 'nói [...]' là gì?",
+        "options": [
+          "Khối có số giây sẽ tự động tắt bóng thoại sau thời gian quy định, khối không có số giây sẽ giữ nguyên bóng thoại cho đến khi có lệnh khác",
+          "Hai khối lệnh này hoàn toàn giống hệt nhau không khác gì",
+          "Khối có số giây phát ra âm thanh, khối không có số giây thì im lặng",
+          "Khối có số giây làm nhân vật di chuyển nhanh hơn"
+        ]
+      },
+      {
+        "id": 10,
+        "question": "Khối lệnh 'đợi (0.5) giây' xen giữa 2 lệnh di chuyển trong kịch bản dưới đây có tác dụng gì?",
+        "block_code": "when green flag clicked\nmove (20) steps\nwait (0.5) secs\nmove (20) steps",
+        "options": [
+          "Tăng gấp đôi số bước di chuyển",
+          "Làm máy tính chạy chậm lại",
+          "Tạm dừng một khoảng thời gian ngắn để mắt người quan sát rõ từng bước đi của nhân vật",
+          "Đổi màu sắc của chú mèo"
+        ]
+      },
+      {
+        "id": 20,
+        "question": "Nếu kịch bản không có khối Sự kiện 'Khi bấm vào cờ xanh' ở trên cùng thì kịch bản có tự động chạy khi nhấn cờ xanh không?",
+        "options": [
+          "Vẫn tự động chạy bình thường",
+          "Tự động chạy ngược lại",
+          "Không tự động chạy, kịch bản phải có khối sự kiện mở đầu tương ứng",
+          "Máy tính sẽ tự thêm khối cờ xanh vào"
+        ]
+      },
+      {
+        "id": 3,
+        "question": "Trình tự thực hiện của kịch bản dưới đây diễn ra như thế nào?",
+        "block_code": "when green flag clicked\nmove (50) steps\nsay [Xin chào!] for (2) secs",
+        "options": [
+          "Chú mèo vừa đi vừa nói cùng một lúc",
+          "Chú mèo tiến về phía trước 50 bước trước, sau đó mới nói 'Xin chào!' trong 2 giây",
+          "Chú mèo nói 'Xin chào!' trước rồi mới bước đi",
+          "Chú mèo đứng yên không làm gì cả"
+        ]
+      },
+      {
+        "id": 9,
+        "question": "Khối lệnh 'đợi (1) giây' nằm trong nhóm lệnh nào dưới đây?",
+        "options": [
+          "Nhóm Sự kiện (Events) - màu vàng",
+          "Nhóm Hiển thị (Looks) - màu tím",
+          "Nhóm Điều khiển (Control) - màu cam",
+          "Nhóm Chuyển động (Motion) - màu xanh dương"
+        ]
+      },
+      {
+        "id": 2,
+        "question": "Khi bấm cờ xanh, kịch bản dưới đây làm chú mèo thực hiện hành động gì?",
+        "block_code": "when green flag clicked\nsay [Xin chào, mình là Scratch!] for (2) secs",
+        "options": [
+          "Chú mèo xuất hiện bóng thoại nói 'Xin chào, mình là Scratch!' trong đúng 2 giây rồi biến mất",
+          "Chú mèo biến mất khỏi màn hình",
+          "Chú mèo phát ra tiếng kêu Meow to",
+          "Chú mèo chạy vòng tròn trên sân khấu"
+        ]
+      },
+      {
+        "id": 17,
+        "question": "Trong một kịch bản của chú mèo, em có thể ghép tối đa bao nhiêu khối lệnh?",
+        "options": [
+          "Tối đa 20 khối lệnh",
+          "Không giới hạn số lượng khối lệnh, tùy theo độ phức tạp của chương trình",
+          "Tối đa 5 khối lệnh",
+          "Tối đa 10 khối lệnh"
+        ]
+      },
+      {
+        "id": 6,
+        "question": "Quan sát 4 kịch bản (1, 2, 3, 4) dưới đây. Kịch bản nào làm chú mèo nói 'Bắt đầu!' trong 1 giây, sau đó mới bước đi 40 bước?",
+        "scripts_grid": [
+          "when green flag clicked\nmove (40) steps\nsay [Bắt đầu!] for (1) secs",
+          "when green flag clicked\nsay [Bắt đầu!] for (1) secs\nmove (40) steps",
+          "when green flag clicked\nsay [Bắt đầu!]\nmove (10) steps",
+          "say [Bắt đầu!] for (1) secs\nmove (40) steps"
+        ],
+        "options": [
+          "Kịch bản 2",
+          "Kịch bản 4",
+          "Kịch bản 3",
+          "Kịch bản 1"
+        ],
+        "block_html": "<div class=\"grid grid-cols-1 sm:grid-cols-2 gap-3 my-1 w-full\"><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 1</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nmove (40) steps\nsay [Bắt đầu!] for (1) secs</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 2</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nsay [Bắt đầu!] for (1) secs\nmove (40) steps</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 3</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nsay [Bắt đầu!] for (2) secs\nmove (20) steps</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 4</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nsay [Bắt đầu!]\nmove (40) steps</pre></div></div></div>"
+      },
+      {
+        "id": 8,
+        "question": "Bóng thoại trong kịch bản dưới đây sẽ biến mất khỏi màn hình khi nào?",
+        "block_code": "when green flag clicked\nsay [Chào các bạn!]",
+        "options": [
+          "Tự biến mất sau 1 giây",
+          "Tự biến mất sau 5 giây",
+          "Biến mất ngay lập tức trong tích tắc",
+          "Giữ nguyên trên màn hình cho đến khi có lệnh nói khác hoặc bấm nút Đỏ dừng chương trình"
+        ]
+      },
+      {
+        "id": 11,
+        "question": "Khi nhập tham số là số âm (-20) vào khối di chuyển như hình dưới, chú mèo sẽ di chuyển như thế nào?",
+        "block_code": "when green flag clicked\nmove (-20) steps",
+        "options": [
+          "Chú mèo lùi lại phía sau (sang trái) 20 bước",
+          "Chú mèo đứng yên không di chuyển",
+          "Chú mèo nhảy lên trên 20 bước",
+          "Chú mèo tiến về phía trước 20 bước"
+        ]
+      },
+      {
+        "id": 13,
+        "question": "Để chú mèo di chuyển quãng đường 100 bước một cách từ tốn, giải pháp lập trình nào dưới đây là hợp lý nhất?",
+        "options": [
+          "Xóa chú mèo và vẽ lại nhân vật mới",
+          "Dùng khối lệnh dừng lại tất cả",
+          "Chia nhỏ quãng đường thành nhiều bước nhỏ 20 bước và xen kẽ khối lệnh đợi ngắn",
+          "Chỉ dùng một khối lệnh di chuyển 1000 bước"
+        ]
+      },
+      {
+        "id": 15,
+        "question": "Muốn đổi nội dung lời chào từ 'Xin chào!' thành 'Chào bạn!', em thao tác như thế nào?",
+        "options": [
+          "Nhấp đúp chuột vào lá cờ đỏ",
+          "Bấm phím F5 trên bàn phím",
+          "Nhấp chuột vào ô chữ nhật màu trắng, xóa chữ cũ và gõ nội dung mới",
+          "Xóa khối lệnh đi và kéo khối khác vào"
+        ]
+      },
+      {
+        "id": 16,
+        "question": "Nguyên lý máy tính thực hiện các khối lệnh ghép nối trong vùng lập trình là gì?",
+        "options": [
+          "Thực hiện tuần tự lần lượt từng câu lệnh từ trên xuống dưới",
+          "Thực hiện từ dưới lên trên",
+          "Chỉ thực hiện câu lệnh màu vàng, bỏ qua các câu lệnh khác",
+          "Thực hiện ngẫu nhiên câu lệnh nào trước cũng được"
+        ]
+      },
+      {
+        "id": 19,
+        "question": "Để lưu kịch bản vừa tạo về ổ đĩa máy tính, em chọn thao tác nào trên thanh bảng chọn?",
+        "options": [
+          "Hướng dẫn -> Mở bài giảng",
+          "Chỉnh sửa -> Khôi phục",
+          "Tập tin (File) -> Lưu về máy tính của bạn (Save to your computer)",
+          "Quả địa cầu -> Tiếng Việt"
+        ]
+      },
+      {
+        "id": 5,
+        "question": "Sau khi chạy kịch bản dưới đây, tổng quãng đường chú mèo đã di chuyển là bao nhiêu?",
+        "block_code": "when green flag clicked\nmove (30) steps\nwait (1) secs\nmove (30) steps",
+        "options": [
+          "60 bước (30 + 30 = 60)",
+          "90 bước",
+          "1 bước",
+          "30 bước"
+        ]
+      },
+      {
+        "id": 14,
+        "question": "Em có thể gõ nội dung văn bản Tiếng Việt có dấu vào ô chữ nhật màu trắng của khối lệnh nói được không?",
+        "options": [
+          "Không được, chỉ được gõ tiếng Anh không dấu",
+          "Chỉ được gõ các con số",
+          "Được, phần mềm Scratch 3.0 hỗ trợ gõ văn bản Tiếng Việt Unicode đầy đủ",
+          "Chỉ được gõ tối đa 3 chữ cái"
+        ]
+      },
+      {
+        "id": 12,
+        "question": "Quan sát 4 kịch bản. Kịch bản nào làm chú mèo bước 20 bước, nói 'Bước 1', sau đó bước tiếp 20 bước và nói 'Bước 2'?",
+        "scripts_grid": [
+          "when green flag clicked\nmove (20) steps\nsay [Bước 1] for (1) secs\nmove (20) steps\nsay [Bước 2] for (1) secs",
+          "when green flag clicked\nmove (40) steps\nsay [Bước 1] for (1) secs",
+          "when green flag clicked\nsay [Bước 1] for (1) secs\nsay [Bước 2] for (1) secs",
+          "move (20) steps\nsay [Bước 1] for (1) secs"
+        ],
+        "options": [
+          "Kịch bản 2",
+          "Kịch bản 3",
+          "Kịch bản 1",
+          "Kịch bản 4"
+        ],
+        "block_html": "<div class=\"grid grid-cols-1 sm:grid-cols-2 gap-3 my-1 w-full\"><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 1</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nsay [Bước 1] for (1) secs\nmove (20) steps\nsay [Bước 2] for (1) secs</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 2</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nmove (40) steps\nsay [Bước 1] for (1) secs\nsay [Bước 2] for (1) secs</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 3</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nmove (20) steps\nsay [Bước 1] for (1) secs\nmove (20) steps\nsay [Bước 2] for (1) secs</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 4</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nmove (20) steps\nsay [Bước 2] for (1) secs\nmove (20) steps</pre></div></div></div>"
+      }
+    ]
+  },
+  "homework": {
+    "practice_homework": [
+      {
+        "level": "Cơ bản tại nhà",
+        "title": "Bước đi 50 bước",
+        "task": "Lập trình chú mèo khi người dùng nhấn vào lá cờ xanh sẽ di chuyển tiến về phía trước 50 bước, sau đó phát ra tiếng kêu Meow một lần.",
+        "hint": "Ghép khối lệnh \"khi bấm vào cờ xanh\" với khối \"di chuyển (50) bước\" từ nhóm Chuyển động và khối \"bắt đầu âm thanh Meow\"."
+      },
+      {
+        "level": "Nâng cao tại nhà",
+        "title": "Khám phá sân khấu ngẫu nhiên",
+        "task": "Lập trình cho chú mèo nói câu \"Bắt đầu khám phá!\" trong 2 giây, sau đó lướt từ từ trong 2 giây tới một vị trí ngẫu nhiên bất kỳ trên sân khấu.",
+        "hint": "Sử dụng khối \"lướt trong (2) giây tới [vị trí ngẫu nhiên]\" trong nhóm lệnh Chuyển động."
+      }
+    ],
+    "quiz_homework": [
+      {
+        "id": 1,
+        "question": "Khối lệnh 'di chuyển (10) bước' nằm trong nhóm lệnh nào?",
+        "options": [
+          "Hiển thị (Looks)",
+          "Sự kiện (Events)",
+          "Điều khiển (Control)",
+          "Chuyển động (Motion - màu xanh lam)"
+        ],
+        "block_svg": "<svg width=\"200\" height=\"38\" viewBox=\"0 0 200 38\" class=\"scratch-block-svg\" style=\"display:inline-block; filter:drop-shadow(0 2px 5px rgba(0,0,0,0.3));\"><path d=\"M 0,4 A 4,4 0 0,1 4,0 L 32,0 L 36,4 L 48,4 L 52,0 L 180,0 A 4,4 0 0,1 184,4 L 184,30 A 4,4 0 0,1 180,34 L 4,34 A 4,4 0 0,1 0,30 Z\" fill=\"#4C97FF\" stroke=\"#3373CC\" stroke-width=\"1.2\"/><text x=\"14\" y=\"22\" fill=\"#FFFFFF\" font-family=\"sans-serif\" font-weight=\"bold\" font-size=\"12\">di chuyển</text><rect x=\"80\" y=\"7\" width=\"34\" height=\"20\" rx=\"10\" fill=\"#FFFFFF\"/><text x=\"97\" y=\"21\" fill=\"#111827\" font-family=\"sans-serif\" font-weight=\"bold\" font-size=\"11\" text-anchor=\"middle\">10</text><text x=\"120\" y=\"22\" fill=\"#FFFFFF\" font-family=\"sans-serif\" font-weight=\"bold\" font-size=\"12\">bước</text></svg>"
+      },
+      {
+        "id": 6,
+        "question": "Khối lệnh nào dưới đây dùng để đặt lại hướng nhìn của nhân vật sang phía bên phải?",
+        "options": [
+          "đặt hướng bằng -90",
+          "đặt hướng bằng 180",
+          "đặt hướng bằng 90",
+          "đặt hướng bằng 0"
+        ]
+      },
+      {
+        "id": 11,
+        "question": "Khối lệnh \"đợi (1) giây\" thuộc nhóm lệnh nào và có màu gì?",
+        "options": [
+          "Nhóm Sự kiện (Events) - màu vàng",
+          "Nhóm Điều khiển (Control) - màu cam",
+          "Nhóm Chuyển động (Motion) - màu xanh dương",
+          "Nhóm Hiển thị (Looks) - màu tím"
+        ]
+      },
+      {
+        "id": 7,
+        "question": "Trong Scratch, các khối lệnh ghép nối liên tiếp từ trên xuống dưới sẽ được máy tính thực hiện theo nguyên tắc nào?",
+        "options": [
+          "Thực hiện lệnh dưới trước lệnh trên sau",
+          "Thực hiện tuần tự từng lệnh một từ trên xuống dưới",
+          "Chỉ thực hiện lệnh đầu tiên",
+          "Thực hiện ngẫu nhiên không theo thứ tự"
+        ]
+      },
+      {
+        "id": 5,
+        "question": "Nếu một nhân vật quay phải 90 độ đúng 4 lần liên tiếp thì tổng cộng nhân vật đã quay bao nhiêu độ?",
+        "options": [
+          "90 độ",
+          "360 độ (trở về hướng ban đầu)",
+          "180 độ",
+          "270 độ"
+        ]
+      },
+      {
+        "id": 12,
+        "question": "Nếu ghép liên tiếp 2 khối \"nói [Câu 1]\" và \"nói [Câu 2]\" mà không có khối đợi ở giữa thì sao?",
+        "options": [
+          "Câu 1 bị Câu 2 thay thế ngay lập tức khiến mắt người không kịp đọc Câu 1",
+          "Chú mèo bước lùi 20 bước",
+          "Chương trình báo lỗi đỏ",
+          "Cả hai câu hiện song song cùng lúc"
+        ]
+      },
+      {
+        "id": 10,
+        "question": "Khối lệnh \"nói [Xin chào!]\" (không có số giây) khác khối \"nói [Xin chào!] trong (2) giây\" ở điểm nào?",
+        "options": [
+          "Bóng thoại tự tắt sau 1 giây",
+          "Không hiển thị được tiếng Việt có dấu",
+          "Chỉ chạy được khi có âm thanh Meow",
+          "Bóng thoại hiển thị mãi mãi cho tới khi có lệnh nói khác hoặc bấm nút Đỏ dừng chương trình"
+        ],
+        "block_code": "say [Xin chào!]"
+      },
+      {
+        "id": 16,
+        "question": "Trong khối \"nghĩ [Hmm...] trong (2) giây\" thuộc nhóm Hiển thị, bóng thoại hiện ra có hình dạng gì?",
+        "options": [
+          "Hình ngôi sao màu vàng",
+          "Không hiện khung gì",
+          "Khung chữ nhật góc nhọn",
+          "Đám mây suy nghĩ với các chấm tròn nhỏ hướng về nhân vật"
+        ]
+      },
+      {
+        "id": 17,
+        "question": "Muốn sửa nội dung lời chào trong khối \"nói [Hello!] trong (2) giây\" thành \"Chào bạn!\", em thực hiện thế nào?",
+        "options": [
+          "Xóa toàn bộ dự án làm lại",
+          "Kéo khối lệnh vào thùng rác",
+          "Đổi tên nhân vật Sprite1",
+          "Nhấp chuột trực tiếp vào ô trắng chứa chữ \"Hello!\", xóa và gõ \"Chào bạn!\""
+        ]
+      },
+      {
+        "id": 18,
+        "question": "Khi bấm vào biểu tượng Cờ xanh trên sân khấu, điều gì xảy ra nếu kịch bản ở vùng lập trình KHÔNG có khối mũ \"Khi bấm vào lá cờ xanh\"?",
+        "options": [
+          "Máy tính tự lưu tệp .sb3",
+          "Nhân vật tự động biến mất",
+          "Kịch bản vẫn tự chạy bình thường",
+          "Kịch bản không tự động chạy khi nhấn Cờ xanh"
+        ]
+      },
+      {
+        "id": 8,
+        "question": "Khối lệnh 'nói [Xin chào!] trong (2) giây' nằm ở nhóm lệnh nào?",
+        "options": [
+          "Âm thanh (Sounds)",
+          "Sự kiện (Events)",
+          "Cảm biến (Sensing)",
+          "Hiển thị (Looks - màu tím)"
+        ],
+        "block_svg": "<svg width=\"220\" height=\"38\" viewBox=\"0 0 220 38\" class=\"scratch-block-svg\" style=\"display:inline-block; filter:drop-shadow(0 2px 5px rgba(0,0,0,0.3));\"><path d=\"M 0,4 A 4,4 0 0,1 4,0 L 32,0 L 36,4 L 48,4 L 52,0 L 206,0 A 4,4 0 0,1 210,4 L 210,30 A 4,4 0 0,1 206,34 L 4,34 A 4,4 0 0,1 0,30 Z\" fill=\"#9966FF\" stroke=\"#774DCB\" stroke-width=\"1.2\"/><text x=\"14\" y=\"22\" fill=\"#FFFFFF\" font-family=\"sans-serif\" font-weight=\"bold\" font-size=\"12\">nói</text><rect x=\"42\" y=\"7\" width=\"90\" height=\"20\" rx=\"10\" fill=\"#FFFFFF\"/><text x=\"87\" y=\"21\" fill=\"#111827\" font-family=\"sans-serif\" font-weight=\"bold\" font-size=\"11\" text-anchor=\"middle\">Xin chào!</text><text x=\"140\" y=\"22\" fill=\"#FFFFFF\" font-family=\"sans-serif\" font-weight=\"bold\" font-size=\"12\">trong 2 giây</text></svg>"
+      },
+      {
+        "id": 13,
+        "question": "Khi nhập văn bản tiếng Việt có dấu vào ô tham số của khối \"nói [...] trong (2) giây\", Scratch 3.0 xử lý như thế nào?",
+        "options": [
+          "Hỗ trợ hiển thị đầy đủ tiếng Việt Unicode có dấu",
+          "Tự dịch sang tiếng Anh",
+          "Bị lỗi font hoàn toàn",
+          "Không gõ được dấu thanh"
+        ]
+      },
+      {
+        "id": 19,
+        "question": "Thao tác nào giúp em nhân bản nhanh một chuỗi khối lệnh đang có ở Vùng lập trình?",
+        "options": [
+          "Nhấp chuột phải vào khối trên cùng của chuỗi và chọn \"Nhân bản\" (Duplicate)",
+          "Chuyển ngôn ngữ sang tiếng Anh",
+          "Nhấp vào Quả địa cầu",
+          "Bấm nút Đỏ dừng chương trình"
+        ]
+      },
+      {
+        "id": 9,
+        "question": "Điều gì xảy ra khi chạy kịch bản dưới đây?",
+        "options": [
+          "Nhân vật chờ 1 giây xong mới biến mất",
+          "Nhân vật vừa bước vừa dừng vô tận",
+          "Nhân vật bước 20 bước rồi chờ 1 giây trước khi thực hiện lệnh tiếp theo",
+          "Kịch bản không chạy vì thiếu khối nói"
+        ],
+        "block_code": "when green flag clicked\nmove (20) steps\nwait (1) secs"
+      },
+      {
+        "id": 15,
+        "question": "Để chú mèo vừa di chuyển vừa có cảm giác bước đi từ tốn thay vì phóng vụt một cái, em nên làm gì?",
+        "options": [
+          "Dùng 1 khối di chuyển 500 bước",
+          "Đặt âm lượng về 0%",
+          "Chia nhỏ quãng đường thành nhiều lần bước 20–30 bước xen kẽ khối \"đợi (0.3) giây\"",
+          "Xóa khối Cờ xanh"
+        ]
+      },
+      {
+        "id": 4,
+        "question": "Khối lệnh 'xoay phải (15) độ' có mũi tên chỉ theo chiều nào?",
+        "options": [
+          "Không có mũi tên",
+          "Ngược chiều kim đồng hồ",
+          "Hướng thẳng đứng",
+          "Cùng chiều kim đồng hồ"
+        ]
+      },
+      {
+        "id": 3,
+        "question": "Nếu nhập giá trị âm vào khối 'di chuyển (-20) bước', nhân vật sẽ chuyển động như thế nào?",
+        "options": [
+          "Xoay tròn 20 độ",
+          "Tiến về phía trước 20 bước",
+          "Lùi lại phía sau 20 bước",
+          "Đứng yên"
+        ],
+        "block_svg": "<svg width=\"200\" height=\"38\" viewBox=\"0 0 200 38\" class=\"scratch-block-svg\" style=\"display:inline-block; filter:drop-shadow(0 2px 5px rgba(0,0,0,0.3));\"><path d=\"M 0,4 A 4,4 0 0,1 4,0 L 32,0 L 36,4 L 48,4 L 52,0 L 180,0 A 4,4 0 0,1 184,4 L 184,30 A 4,4 0 0,1 180,34 L 4,34 A 4,4 0 0,1 0,30 Z\" fill=\"#4C97FF\" stroke=\"#3373CC\" stroke-width=\"1.2\"/><text x=\"14\" y=\"22\" fill=\"#FFFFFF\" font-family=\"sans-serif\" font-weight=\"bold\" font-size=\"12\">di chuyển</text><rect x=\"80\" y=\"7\" width=\"34\" height=\"20\" rx=\"10\" fill=\"#FFFFFF\"/><text x=\"97\" y=\"21\" fill=\"#111827\" font-family=\"sans-serif\" font-weight=\"bold\" font-size=\"11\" text-anchor=\"middle\">-20</text><text x=\"120\" y=\"22\" fill=\"#FFFFFF\" font-family=\"sans-serif\" font-weight=\"bold\" font-size=\"12\">bước</text></svg>"
+      },
+      {
+        "id": 20,
+        "question": "Kịch bản dưới đây thực hiện theo thứ tự nào?",
+        "options": [
+          "Bước 30 bước trước rồi mới nói \"Xin chào!\" trong 2 giây",
+          "Nói \"Xin chào!\" trong 2 giây rồi bước 30 bước",
+          "Chỉ bước 30 bước rồi dừng",
+          "Chỉ đứng yên nói \"Xin chào!\""
+        ],
+        "block_code": "when green flag clicked\nmove (30) steps\nsay [Xin chào!] for (2) secs"
+      },
+      {
+        "id": 2,
+        "question": "Khi nhân vật đang hướng sang phải (hướng 90 độ), thực hiện khối 'di chuyển 30 bước' thì nhân vật sẽ đi về đâu?",
+        "options": [
+          "Đi xuống dưới 30 bước",
+          "Lùi sang bên trái 30 bước",
+          "Đi lên trên 30 bước",
+          "Tiến sang bên phải 30 bước"
+        ]
+      },
+      {
+        "id": 14,
+        "question": "Tổng quãng đường chú mèo đi được sau khi chạy kịch bản dưới đây là bao nhiêu?",
+        "options": [
+          "80 bước",
+          "60 bước",
+          "20 bước",
+          "40 bước"
+        ],
+        "block_code": "when green flag clicked\nmove (40) steps\nwait (1) secs\nmove (20) steps"
+      }
+    ]
+  }
+}

@@ -1,0 +1,892 @@
+{
+  "id": 6,
+  "slug": "cau-lenh-lap-while",
+  "number": "06",
+  "title": "Câu lệnh lặp với điều kiện while",
+  "subtitle": "Cơ chế kiểm tra điều kiện trước, lệnh break/continue, phòng tránh lặp vô hạn và so sánh for vs while",
+  "category": "CHƯƠNG 2: CẤU TRÚC ĐIỀU KHIỂN",
+  "sgk_ref": "SGK Tin học 10 KNTT – Bài 21",
+  "xp": 75,
+  "summary": "Hiểu nguyên lí hoạt động của vòng lặp while, biết cách đặt điều kiện dừng an toàn, sử dụng break/continue và vận dụng giải các bài toán tách chữ số, số đối xứng, tìm ƯCLN (Euclid).",
+  "objectives": {
+    "knowledge": [
+      "Hiểu cú pháp và cơ chế kiểm tra điều kiện trước mỗi lượt của câu lệnh lặp `while`.",
+      "Giải thích được nguyên nhân lặp vô hạn và phân biệt được tác dụng của `break`, `continue`.",
+      "Biết lựa chọn hợp lí giữa `for` và `while` tùy bản chất bài toán."
+    ],
+    "skills": [
+      "Viết được chương trình xử lý chữ số của số nguyên, tìm ƯCLN bằng thuật toán Euclid và tìm giá trị ngưỡng bằng `while`."
+    ],
+    "attitude": [
+      "Rèn tư duy kiểm soát điều kiện biên và tính chặt chẽ khi thiết kế vòng lặp."
+    ]
+  },
+  "theory_sections": [
+    {
+      "heading": "1. Cú pháp và nguyên lí hoạt động của while",
+      "content": "<p class=\"leading-relaxed\">Khi <strong>chưa biết trước số lần lặp</strong> mà chỉ biết điều kiện để tiếp tục lặp, ta dùng câu lệnh <code>while</code>:</p><div class=\"p-3 my-2 rounded-xl bg-slate-950 border border-sky-500/30 font-mono text-sm text-sky-300\">while &lt;điều_kiện&gt;:<br>&nbsp;&nbsp;&nbsp;&nbsp;&lt;khối_lệnh_lặp&gt;</div><ul class=\"list-disc pl-5 space-y-1.5 text-slate-200\"><li>Python kiểm tra <code>&lt;điều_kiện&gt;</code> <strong>trước mỗi lượt</strong>; nếu đúng (<code>True</code>) mới chạy thân vòng lặp, nếu sai (<code>False</code>) sẽ thoát ngay.</li><li><strong>Nguyên tắc sống còn:</strong> Trong thân vòng lặp phải có câu lệnh thay đổi biến điều kiện để tới lúc nào đó điều kiện trở thành <code>False</code> (tránh <strong>lặp vô hạn</strong>).</li></ul><figure class=\"my-4 p-3 rounded-2xl bg-slate-950/90 border border-slate-800/90 text-center\"><img src=\"assets/images/python/hinh_py_b06.svg\" alt=\"Hình 6.1: Lưu đồ vòng lặp while, lệnh break/continue và so sánh for vs while\" class=\"mx-auto rounded-xl max-w-full shadow-lg\" loading=\"lazy\"><figcaption class=\"caption-text italic text-slate-400 mt-2\">Hình 6.1: Lưu đồ vòng lặp while, lệnh break/continue và so sánh for vs while</figcaption></figure>"
+    },
+    {
+      "heading": "2. Điều khiển vòng lặp với break, continue và ứng dụng kinh điển",
+      "content": "<ul class=\"list-disc pl-5 space-y-1.5 text-slate-200\"><li><code>break</code>: thoát ngay khỏi vòng lặp hiện tại.</li><li><code>continue</code>: bỏ qua phần còn lại của lượt hiện tại, quay lên kiểm tra điều kiện cho lượt sau.</li><li>Các bài toán điển hình của <code>while</code>: tách chữ số (<code>n % 10</code> và <code>n //= 10</code>), tìm ƯCLN (Euclid), dãy Fibonacci, tìm số nguyên nhỏ nhất thỏa ngưỡng.</li></ul>",
+      "code_sample": "# Thuật toán Euclid tìm ƯCLN của hai số nguyên dương a và b\na = int(input())\nb = int(input())\nx, y = a, b\nwhile y != 0:\n    x, y = y, x % y\nprint(f\"UCLN({a}, {b}) = {x}\")",
+      "sample_stdin": "48\n18\n",
+      "sample_output": "UCLN(48, 18) = 6"
+    }
+  ],
+  "practice": {
+    "code_samples": [
+      {
+        "title": "Code mẫu 1: Tính tổng và đếm số chữ số của số nguyên dương n",
+        "description": "Kĩ thuật kinh điển dùng % 10 lấy chữ số cuối và //= 10 cắt bỏ chữ số cuối.",
+        "code": "n = int(input())\ntong = 0\ndem = 0\nwhile n > 0:\n    tong += n % 10\n    dem += 1\n    n //= 10\nprint(\"So chu so:\", dem)\nprint(\"Tong chu so:\", tong)",
+        "sample_stdin": "2026\n",
+        "output": "So chu so: 4\nTong chu so: 10"
+      },
+      {
+        "title": "Code mẫu 2: Tìm k nhỏ nhất sao cho 1 + 2 + ... + k > M",
+        "description": "Bài toán chưa biết trước số lần lặp nên dùng while cực kỳ tự nhiên.",
+        "code": "M = int(input())\ns = 0\nk = 0\nwhile s <= M:\n    k += 1\n    s += k\nprint(f\"k nho nhat = {k} (tong = {s})\")",
+        "sample_stdin": "20\n",
+        "output": "k nho nhat = 6 (tong = 21)"
+      }
+    ],
+    "exercises": [
+      {
+        "id": 1,
+        "level": "Mức 1 (Nhận biết)",
+        "title": "Bài 1: Đếm số chữ số của số nguyên dương N",
+        "description": "Nhập số nguyên dương `N`. Dùng vòng lặp `while` đếm và in ra số lượng chữ số của `N`.",
+        "sample_input": "20265",
+        "sample_output": "5",
+        "starter_code": "n = int(input())\n# Dùng while n > 0 để đếm số chữ số:\n",
+        "hint": "Mỗi lượt tăng dem += 1 và cập nhật n //= 10.",
+        "test_cases": [
+          {
+            "input": "20265\n",
+            "expected": "5"
+          },
+          {
+            "input": "7\n",
+            "expected": "1"
+          },
+          {
+            "input": "1000\n",
+            "expected": "4"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "level": "Mức 2 (Thông hiểu)",
+        "title": "Bài 2: Tổng các chữ số của số nguyên dương N",
+        "description": "Nhập số nguyên dương `N`. Tính và in ra tổng tất cả các chữ số của `N`.",
+        "sample_input": "4729",
+        "sample_output": "22",
+        "starter_code": "n = int(input())\n# Cộng dồn n % 10 và chia n //= 10:\n",
+        "hint": "tong += n % 10; n //= 10 trong vòng while n > 0.",
+        "test_cases": [
+          {
+            "input": "4729\n",
+            "expected": "22"
+          },
+          {
+            "input": "999\n",
+            "expected": "27"
+          },
+          {
+            "input": "1005\n",
+            "expected": "6"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "level": "Mức 3 (Vận dụng thấp)",
+        "title": "Bài 3: Tìm số k nhỏ nhất để tổng 1 + 2 + ... + k > M",
+        "description": "Nhập số nguyên dương `M`. Tìm và in ra số nguyên dương `k` nhỏ nhất sao cho $1 + 2 + \\dots + k > M$.",
+        "sample_input": "20",
+        "sample_output": "6",
+        "starter_code": "M = int(input())\n# Dùng while s <= M:\n",
+        "hint": "Khởi tạo s = 0, k = 0; lặp while s <= M: k += 1; s += k.",
+        "test_cases": [
+          {
+            "input": "20\n",
+            "expected": "6"
+          },
+          {
+            "input": "10\n",
+            "expected": "5"
+          },
+          {
+            "input": "1\n",
+            "expected": "2"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "level": "Mức 4 (Vận dụng)",
+        "title": "Bài 4: Tìm ƯCLN và BCNN của hai số nguyên dương",
+        "description": "Nhập 2 số nguyên dương `a, b` trên 2 dòng. In ra 2 dòng: dòng 1 là ƯCLN(a, b), dòng 2 là BCNN(a, b).",
+        "sample_input": "18\n24",
+        "sample_output": "6\n72",
+        "starter_code": "a = int(input())\nb = int(input())\n# Tìm UCLN bằng thuật toán Euclid và tính BCNN:\n",
+        "hint": "Sao lưu x, y = a, b; while y != 0: x, y = y, x % y; BCNN = (a * b) // x.",
+        "test_cases": [
+          {
+            "input": "18\n24\n",
+            "expected": "6\n72"
+          },
+          {
+            "input": "15\n25\n",
+            "expected": "5\n75"
+          },
+          {
+            "input": "7\n13\n",
+            "expected": "1\n91"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "level": "Mức 5 (Vận dụng cao)",
+        "title": "Bài 5: Kiểm tra số đối xứng (Palindrome)",
+        "description": "Nhập số nguyên dương `N`. Dùng vòng lặp `while` tạo số đảo ngược rồi kiểm tra: nếu `N` là số đối xứng in `DOI XUNG`, ngược lại in `KHONG`.",
+        "sample_input": "12321",
+        "sample_output": "DOI XUNG",
+        "starter_code": "n = int(input())\n# Lưu goc = n, đảo ngược n bằng while rồi so sánh:\n",
+        "hint": "dao = dao * 10 + n % 10; n //= 10; cuối cùng so sánh dao == goc.",
+        "test_cases": [
+          {
+            "input": "12321\n",
+            "expected": "DOI XUNG"
+          },
+          {
+            "input": "1234\n",
+            "expected": "KHONG"
+          },
+          {
+            "input": "9\n",
+            "expected": "DOI XUNG"
+          }
+        ]
+      }
+    ]
+  },
+  "exam": {
+    "mcq_questions": [
+      {
+        "id": 1,
+        "question": "Câu lệnh lặp `while` thích hợp nhất trong tình huống nào?",
+        "options": [
+          "Khi chưa biết trước số lần lặp và cần lặp cho đến khi một điều kiện trở nên sai",
+          "Khi cần sắp xếp danh sách",
+          "Khi chỉ muốn thực hiện lệnh đúng 1 lần duy nhất",
+          "Khi không có điều kiện dừng nào cả"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 2,
+        "question": "Cú pháp đúng của câu lệnh lặp `while` trong Python là gì?",
+        "options": [
+          "repeat <khối_lệnh> until <điều_kiện>",
+          "while <điều_kiện>:\n    <khối_lệnh>",
+          "while (<điều_kiện>) do <khối_lệnh>",
+          "do <khối_lệnh> while <điều_kiện>"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 3,
+        "question": "Vòng lặp `while` kiểm tra điều kiện vào thời điểm nào?",
+        "options": [
+          "Sau khi thực hiện xong khối lệnh lặp",
+          "Không cần kiểm tra điều kiện",
+          "Trước mỗi lượt thực hiện khối lệnh lặp",
+          "Chỉ kiểm tra một lần duy nhất ở cuối chương trình"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 4,
+        "question": "Khi nào xảy ra hiện tượng LẶP VÔ HẠN (infinite loop) ở vòng lặp `while`?",
+        "options": [
+          "Khi bên trong thân vòng lặp có câu lệnh print()",
+          "Khi điều kiện lặp luôn luôn có giá trị True và không có lệnh thoát (break)",
+          "Khi dùng biến đếm bắt đầu từ 0",
+          "Khi điều kiện lặp có giá trị False ngay từ đầu"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 5,
+        "question": "Đoạn mã sau in ra gì?\n```python\ni = 1\nwhile i <= 4:\n    print(i, end=\" \")\n    i += 1\n```",
+        "options": [
+          "Lặp vô hạn",
+          "1 2 3 4",
+          "1 2 3 4 5",
+          "1 2 3"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 6,
+        "question": "Đoạn mã sau chạy khối lệnh bên trong bao nhiêu lần?\n```python\nx = 10\nwhile x < 5:\n    print(x)\n    x += 1\n```",
+        "options": [
+          "1 lần",
+          "Lặp vô hạn",
+          "5 lần",
+          "0 lần"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 7,
+        "question": "Câu lệnh `break` bên trong vòng lặp có tác dụng gì?",
+        "options": [
+          "Quay lại dòng đầu tiên của chương trình",
+          "Bỏ qua lượt hiện tại để sang lượt kế tiếp",
+          "Tạm dừng chương trình 1 giây",
+          "Dừng và thoát ngay lập tức khỏi vòng lặp chứa nó"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 8,
+        "question": "Câu lệnh `continue` bên trong vòng lặp có tác dụng gì?",
+        "options": [
+          "Bỏ qua phần còn lại của lượt lặp hiện tại và quay lên kiểm tra điều kiện cho lượt tiếp theo",
+          "Thoát hẳn khỏi vòng lặp",
+          "Xóa tất cả biến đã khai báo",
+          "Tự động nhân đôi biến lặp"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 9,
+        "question": "Đoạn mã sau bị lỗi logic gì?\n```python\ni = 1\nwhile i <= 5:\n    print(i)\n```",
+        "options": [
+          "Thiếu dấu hai chấm",
+          "Chỉ in ra số 5",
+          "Lặp vô hạn vì thiếu lệnh cập nhật tăng biến i (ví dụ i += 1)",
+          "Sai tên lệnh print"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 10,
+        "question": "Đoạn mã sau tính gì với số nguyên dương `n`?\n```python\ns = 0\nwhile n > 0:\n    s += n % 10\n    n //= 10\n```",
+        "options": [
+          "Tích các chữ số của n",
+          "Tổng các chữ số của n",
+          "Ước lớn nhất của n",
+          "Đếm số chữ số của n"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 11,
+        "question": "Đoạn mã sau in ra giá trị bao nhiêu khi `n = 2026`?\n```python\ndem = 0\nwhile n > 0:\n    dem += 1\n    n //= 10\nprint(dem)\n```",
+        "options": [
+          "2026",
+          "4",
+          "3",
+          "10"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 12,
+        "question": "Trong thuật toán Euclid tìm ƯCLN của hai số dương `a, b`:\n```python\nwhile b != 0:\n    a, b = b, a % b\n```sau vòng lặp kết quả ƯCLN nằm ở biến nào?",
+        "options": [
+          "Biến a + b",
+          "Biến b",
+          "Biến a",
+          "Biến a * b"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 13,
+        "question": "Giá trị cuối cùng của `s` sau đoạn mã:\n```python\ns, i = 0, 1\nwhile s < 10:\n    s += i\n    i += 1\n```là bao nhiêu?",
+        "options": [
+          "10",
+          "9",
+          "6",
+          "15"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 14,
+        "question": "Đoạn mã sau in ra các số nào?\n```python\ni = 0\nwhile i < 5:\n    i += 1\n    if i == 3:\n        break\n    print(i, end=\" \")\n```",
+        "options": [
+          "1 2 4 5",
+          "1 2 3 4 5",
+          "1 2 3",
+          "1 2"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 15,
+        "question": "Đoạn mã sau in ra các số nào?\n```python\ni = 0\nwhile i < 5:\n    i += 1\n    if i == 3:\n        continue\n    print(i, end=\" \")\n```",
+        "options": [
+          "1 2",
+          "1 2 3 4 5",
+          "1 2 4 5",
+          "3 4 5"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 16,
+        "question": "Khi muốn viết vòng lặp yêu cầu người dùng nhập cho đến khi nhập số dương (`> 0`), mẫu lệnh nào chuẩn nhất?",
+        "options": [
+          "for i in range(10): n = int(input())",
+          "while False: n = int(input())",
+          "if n > 0: break",
+          "while True:\n    n = int(input())\n    if n > 0:\n        break"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 17,
+        "question": "Đoạn mã sau in ra kết quả nào?\n```python\nx = 1\nwhile x < 20:\n    x *= 2\nprint(x)\n```",
+        "options": [
+          "32",
+          "16",
+          "64",
+          "20"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 18,
+        "question": "Điểm chung giữa hai câu lệnh lặp `for` và `while` là gì?",
+        "options": [
+          "Cả hai đều không cần dấu hai chấm :",
+          "Cả hai đều chỉ chạy được khi biết trước số lần lặp",
+          "Đều dùng để lặp lại một khối lệnh và đều hỗ trợ từ khóa break, continue",
+          "Cả hai đều bắt buộc phải dùng hàm range()"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 19,
+        "question": "Đoạn mã sau tính số bước chia đôi `n = 16` về `1`:\n```python\ndem = 0\nwhile n > 1:\n    n //= 2\n    dem += 1\n```Giá trị `dem` là bao nhiêu?",
+        "options": [
+          "4",
+          "8",
+          "3",
+          "5"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 20,
+        "question": "Cho `a = 18, b = 12`. Sau thuật toán Euclid `while b != 0: a, b = b, a % b`, biến `a` nhận giá trị nào?",
+        "options": [
+          "2",
+          "12",
+          "3",
+          "6"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 21,
+        "question": "Điều gì xảy ra nếu viết `while True:` mà KHÔNG có câu lệnh `break` bên trong?",
+        "options": [
+          "Chương trình chạy đúng 1 lần",
+          "Chương trình rơi vào vòng lặp vô hạn",
+          "Python tự dừng sau 100 lần",
+          "Chương trình không chạy lần nào"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 22,
+        "question": "Đoạn mã sau in ra số nào?\n```python\nn = 123\ndao = 0\nwhile n > 0:\n    dao = dao * 10 + n % 10\n    n //= 10\nprint(dao)\n```",
+        "options": [
+          "321",
+          "6",
+          "123",
+          "132"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 23,
+        "question": "Trong bài toán tìm số nguyên dương `k` nhỏ nhất sao cho $1 + 2 + \\dots + k > 100$, nên chọn vòng lặp nào?",
+        "options": [
+          "Chỉ dùng if-else",
+          "Dùng range(1, 5)",
+          "Không dùng vòng lặp",
+          "Vòng lặp while vì chưa biết trước giá trị k"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 24,
+        "question": "Với `n = 25`, vòng lặp `while n >= 5: n -= 5` thực hiện bao nhiêu lượt?",
+        "options": [
+          "Vô hạn",
+          "4 lượt",
+          "5 lượt",
+          "6 lượt"
+        ],
+        "level": "Vận dụng"
+      }
+    ],
+    "true_false_questions": [
+      {
+        "id": 1,
+        "question": "Xét cấu trúc và cách thực thi của câu lệnh lặp `while`:",
+        "context": "Xét cấu trúc và cách thực thi của câu lệnh lặp `while`:",
+        "items": [
+          {
+            "id": "a",
+            "text": "Nếu điều kiện sau `while` sai ngay từ đầu, khối lệnh bên trong không được thực hiện lần nào.",
+            "statement": "Nếu điều kiện sau `while` sai ngay từ đầu, khối lệnh bên trong không được thực hiện lần nào."
+          },
+          {
+            "id": "b",
+            "text": "Bên trong khối lệnh `while`, cần có lệnh làm thay đổi trạng thái điều kiện (hoặc `break`) để vòng lặp có thể kết thúc.",
+            "statement": "Bên trong khối lệnh `while`, cần có lệnh làm thay đổi trạng thái điều kiện (hoặc `break`) để vòng lặp có thể kết thúc."
+          },
+          {
+            "id": "c",
+            "text": "Mọi vòng lặp `for i in range(n)` đều có thể viết lại tương đương bằng vòng lặp `while`.",
+            "statement": "Mọi vòng lặp `for i in range(n)` đều có thể viết lại tương đương bằng vòng lặp `while`."
+          },
+          {
+            "id": "d",
+            "text": "Lệnh `continue` dùng để thoát hoàn toàn khỏi vòng lặp `while`.",
+            "statement": "Lệnh `continue` dùng để thoát hoàn toàn khỏi vòng lặp `while`."
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "question": "Cho đoạn mã tìm chữ số lớn nhất của số nguyên dương `n = 492`:\n```python\nmx = 0\nwhile n > 0:\n    cs = n % 10\n    if cs > mx:\n        mx = cs\n    n //= 10\nprint(mx)\n```",
+        "context": "Cho đoạn mã tìm chữ số lớn nhất của số nguyên dương `n = 492`:\n```python\nmx = 0\nwhile n > 0:\n    cs = n % 10\n    if cs > mx:\n        mx = cs\n    n //= 10\nprint(mx)\n```",
+        "items": [
+          {
+            "id": "a",
+            "text": "Lượt lặp thứ nhất, `cs` nhận giá trị `2` và `mx` được cập nhật thành `2`.",
+            "statement": "Lượt lặp thứ nhất, `cs` nhận giá trị `2` và `mx` được cập nhật thành `2`."
+          },
+          {
+            "id": "b",
+            "text": "Lượt lặp thứ hai, `n` có giá trị `49` và `cs` nhận giá trị `9`.",
+            "statement": "Lượt lặp thứ hai, `n` có giá trị `49` và `cs` nhận giá trị `9`."
+          },
+          {
+            "id": "c",
+            "text": "Vòng lặp chạy tổng cộng 4 lượt.",
+            "statement": "Vòng lặp chạy tổng cộng 4 lượt."
+          },
+          {
+            "id": "d",
+            "text": "Kết quả cuối cùng in ra màn hình là `9`.",
+            "statement": "Kết quả cuối cùng in ra màn hình là `9`."
+          }
+        ]
+      }
+    ],
+    "short_answer_questions": [
+      {
+        "id": 1,
+        "question": "Đoạn mã sau in ra giá trị bao nhiêu?\n```python\nn = 5432\ns = 0\nwhile n > 0:\n    s += n % 10\n    n //= 10\nprint(s)\n```"
+      },
+      {
+        "id": 2,
+        "question": "Giá trị ƯCLN tìm được bởi thuật toán Euclid cho hai số `a = 48` và `b = 18` là bao nhiêu?"
+      },
+      {
+        "id": 3,
+        "question": "Số nguyên dương `k` nhỏ nhất thỏa mãn $1 + 2 + \\dots + k > 20$ là số mấy?"
+      },
+      {
+        "id": 4,
+        "question": "Đoạn mã sau in ra số bao nhiêu?\n```python\nx = 3\nwhile x < 40:\n    x *= 2\nprint(x)\n```"
+      }
+    ]
+  },
+  "homework": {
+    "essay": [
+      {
+        "id": 1,
+        "title": "Bài 1: Tìm chữ số lớn nhất của số nguyên dương N",
+        "description": "Nhập số nguyên dương `N`. Dùng vòng lặp `while` tìm và in ra chữ số lớn nhất của `N`.",
+        "question": "Nhập số nguyên dương `N`. Dùng vòng lặp `while` tìm và in ra chữ số lớn nhất của `N`.",
+        "sample_input": "39482\n",
+        "sample_output": "9",
+        "hint": "Duyệt từng chữ số cs = n % 10 và cập nhật max_cs."
+      },
+      {
+        "id": 2,
+        "title": "Bài 2: In các số Fibonacci không vượt quá N",
+        "description": "Nhập số nguyên dương `N`. In tất cả các số trong dãy Fibonacci (bắt đầu 1, 1, 2, 3, 5, ...) không vượt quá `N`, cách nhau bởi dấu cách.",
+        "question": "Nhập số nguyên dương `N`. In tất cả các số trong dãy Fibonacci (bắt đầu 1, 1, 2, 3, 5, ...) không vượt quá `N`, cách nhau bởi dấu cách.",
+        "sample_input": "25\n",
+        "sample_output": "1 1 2 3 5 8 13 21",
+        "hint": "Duyệt a, b = 1, 1; while a <= n: lưu a rồi cập nhật a, b = b, a + b."
+      },
+      {
+        "id": 3,
+        "title": "Bài 3: Kiểm tra lũy thừa của 2",
+        "description": "Nhập số nguyên dương `N`. Kiểm tra xem `N` có dạng $2^k$ hay không (ví dụ 1, 2, 4, 8, 16...). In `CO` hoặc `KHONG`.",
+        "question": "Nhập số nguyên dương `N`. Kiểm tra xem `N` có dạng $2^k$ hay không (ví dụ 1, 2, 4, 8, 16...). In `CO` hoặc `KHONG`.",
+        "sample_input": "32\n",
+        "sample_output": "CO",
+        "hint": "Lặp while n % 2 == 0: n //= 2; sau đó kiểm tra n == 1."
+      }
+    ],
+    "exam": {
+      "mcq_questions": [
+        {
+          "id": 1,
+          "question": "Vòng lặp `while i < 0:` với `i = 5` lặp mấy lần?",
+          "options": [
+            "5 lần",
+            "1 lần",
+            "0 lần",
+            "Vô hạn"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 2,
+          "question": "Kết quả của `a = 24; b = 36; while b: a, b = b, a % b; print(a)` là bao nhiêu?",
+          "options": [
+            "72",
+            "6",
+            "12",
+            "24"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 3,
+          "question": "Đoạn mã `i = 10; while i > 0: i -= 3; print(i)` in ra giá trị cuối cùng là số mấy?",
+          "options": [
+            "0",
+            "-2",
+            "1",
+            "4"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 4,
+          "question": "Muốn tính BCNN (bội chung nhỏ nhất) của `a, b` khi đã có `ucln`, công thức nào ĐÚNG?",
+          "options": [
+            "(a + b) // ucln",
+            "(a * b) // ucln",
+            "a * b * ucln",
+            "ucln // (a * b)"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 5,
+          "question": "Đoạn mã `n = 100; dem = 0; while n >= 10: n //= 2; dem += 1` cho `dem` bằng bao nhiêu?",
+          "options": [
+            "4",
+            "3",
+            "5",
+            "10"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 6,
+          "question": "Khi nào nên chọn `for` thay cho `while`?",
+          "options": [
+            "Không bao giờ dùng for",
+            "Khi cần lặp vô hạn chờ sự kiện",
+            "Khi số lần lặp đã xác định rõ trước (ví dụ lặp đúng 10 lần)",
+            "Khi chưa biết bao giờ người dùng nhập xong"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 7,
+          "question": "Giá trị của biến `s` sau:\n```python\ns = 1\nwhile s <= 15:\n    s = s * 2 + 1\n```là bao nhiêu?",
+          "options": [
+            "31",
+            "15",
+            "16",
+            "7"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 8,
+          "question": "Trong vòng lặp `while True:`, để thoát ra khi `n == 0`, ta viết lệnh nào?",
+          "options": [
+            "if n == 0: break",
+            "if n == 0: pass",
+            "if n == 0: continue",
+            "if n == 0: return 0"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 9,
+          "question": "Số lượng chữ số của số `n = 10000` đếm bằng `while n > 0: n //= 10` là bao nhiêu?",
+          "options": [
+            "1",
+            "5",
+            "4",
+            "6"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 10,
+          "question": "Nếu viết `while n != 0: n -= 2` với `n = 5` ban đầu, chuyện gì sẽ xảy ra?",
+          "options": [
+            "Lặp vô hạn vì n đi qua 5, 3, 1, -1, -3... không bao giờ bằng 0",
+            "Chạy đúng 2 lần",
+            "Dừng khi n = 1",
+            "Dừng khi n = 0"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 11,
+          "question": "Tích các chữ số của `n = 234` bằng bao nhiêu?",
+          "options": [
+            "14",
+            "0",
+            "9",
+            "24"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 12,
+          "question": "Nếu đặt `continue` ở dòng ĐẦU TIÊN trước lệnh `i += 1` trong `while i < 5:`, điều gì xảy ra?",
+          "options": [
+            "Tự tăng i lên 1",
+            "Chạy nhanh hơn",
+            "Báo SyntaxError",
+            "Có thể gây lặp vô hạn vì i không được tăng"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 13,
+          "question": "Với `n = 1221`, số đảo ngược của `n` bằng chính nó nên gọi là gì?",
+          "options": [
+            "Số chính phương",
+            "Số nguyên tố",
+            "Số đối xứng (Palindrome)",
+            "Số hoàn hảo"
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 14,
+          "question": "Dãy Fibonacci bắt đầu bằng 1, 1, 2, 3, 5, 8, ... Số hạng tiếp theo là bao nhiêu?",
+          "options": [
+            "14",
+            "12",
+            "13",
+            "11"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 15,
+          "question": "Đoạn mã:\n```python\na, b = 1, 1\nwhile b < 10:\n    a, b = b, a + b\nprint(b)\n```in ra giá trị nào?",
+          "options": [
+            "8",
+            "13",
+            "21",
+            "10"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 16,
+          "question": "Từ khóa `else` có thể đi kèm ngay sau vòng lặp `while` không?",
+          "options": [
+            "Có, khối else chạy khi vòng lặp kết thúc tự nhiên (không bị thoát bởi break)",
+            "Chỉ dùng trong Python 2",
+            "Luôn báo lỗi",
+            "Không, else chỉ đi kèm if"
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 17,
+          "question": "Đoạn mã `x = 0; while x < 6: x += 2; print(x, end=' ')` in ra gì?",
+          "options": [
+            "2 4",
+            "0 2 4 6",
+            "2 4 6",
+            "0 2 4"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 18,
+          "question": "Kết quả của đoạn mã:\n```python\ns = 0\ni = 1\nwhile i <= 5:\n    if i % 2 == 1:\n        s += i\n    i += 1\nprint(s)\n```là bao nhiêu?",
+          "options": [
+            "15",
+            "6",
+            "10",
+            "9"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 19,
+          "question": "Trong đoạn mã:\n```python\nn = 36\nwhile n % 2 == 0:\n    n //= 2\nprint(n)\n```kết quả in ra là bao nhiêu?",
+          "options": [
+            "0",
+            "4",
+            "18",
+            "9"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 20,
+          "question": "Để kiểm tra một số `n > 0` có phải là lũy thừa của 2 hay không, ta lặp `while n % 2 == 0: n //= 2` rồi kiểm tra điều kiện nào?",
+          "options": [
+            "n == 2",
+            "n == 1",
+            "n == 0",
+            "n % 2 == 1"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 21,
+          "question": "Giá trị của `i` sau `i = 1; while i <= 10: i += 4` là bao nhiêu?",
+          "options": [
+            "13",
+            "11",
+            "10",
+            "9"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 22,
+          "question": "Biểu thức điều kiện `while n:` đối với số nguyên `n` tương đương với cách viết nào?",
+          "options": [
+            "while n < 0:",
+            "while n == 0:",
+            "while n > 1:",
+            "while n != 0:"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 23,
+          "question": "Với `a = 35, b = 14`, ƯCLN(35, 14) bằng bao nhiêu?",
+          "options": [
+            "14",
+            "7",
+            "5",
+            "1"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 24,
+          "question": "Vì sao thuật toán Euclid dùng phép chia lấy dư `%` nhanh hơn phép trừ liên tiếp khi tìm ƯCLN?",
+          "options": [
+            "Vì Python không hỗ trợ phép trừ trong while",
+            "Tốc độ hai cách hoàn toàn giống nhau với mọi số",
+            "Vì phép trừ cho kết quả sai",
+            "Vì mỗi bước giảm nhanh số lớn hơn nhờ lấy phần dư thay vì trừ từng chút một"
+          ],
+          "level": "Vận dụng"
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "question": "Xét sự giống và khác nhau giữa `for` và `while`:",
+          "context": "Xét sự giống và khác nhau giữa `for` và `while`:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Vòng lặp `while` kiểm tra điều kiện trước khi chạy mỗi lượt.",
+              "statement": "Vòng lặp `while` kiểm tra điều kiện trước khi chạy mỗi lượt."
+            },
+            {
+              "id": "b",
+              "text": "Vòng lặp `while` dễ bị lặp vô hạn hơn nếu quên cập nhật biến điều kiện.",
+              "statement": "Vòng lặp `while` dễ bị lặp vô hạn hơn nếu quên cập nhật biến điều kiện."
+            },
+            {
+              "id": "c",
+              "text": "Trong Python không thể dùng lệnh `break` bên trong vòng lặp `while`.",
+              "statement": "Trong Python không thể dùng lệnh `break` bên trong vòng lặp `while`."
+            },
+            {
+              "id": "d",
+              "text": "Khi không biết trước số lượt lặp (ví dụ chia dần cho 10 tới khi bằng 0), dùng `while` rất phù hợp.",
+              "statement": "Khi không biết trước số lượt lặp (ví dụ chia dần cho 10 tới khi bằng 0), dùng `while` rất phù hợp."
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "question": "Xét thuật toán đảo ngược số nguyên dương với `n = 407`:\n```python\ndao = 0\nwhile n > 0:\n    dao = dao * 10 + n % 10\n    n //= 10\n```",
+          "context": "Xét thuật toán đảo ngược số nguyên dương với `n = 407`:\n```python\ndao = 0\nwhile n > 0:\n    dao = dao * 10 + n % 10\n    n //= 10\n```",
+          "items": [
+            {
+              "id": "a",
+              "text": "Sau lượt 1, `dao = 7` và `n = 40`.",
+              "statement": "Sau lượt 1, `dao = 7` và `n = 40`."
+            },
+            {
+              "id": "b",
+              "text": "Sau lượt 2, `dao = 70` và `n = 4`.",
+              "statement": "Sau lượt 2, `dao = 70` và `n = 4`."
+            },
+            {
+              "id": "c",
+              "text": "Sau lượt 3, `dao = 704` và `n = 0`.",
+              "statement": "Sau lượt 3, `dao = 704` và `n = 0`."
+            },
+            {
+              "id": "d",
+              "text": "Giá trị của biến `n` ban đầu vẫn được giữ nguyên là `407` sau vòng lặp.",
+              "statement": "Giá trị của biến `n` ban đầu vẫn được giữ nguyên là `407` sau vòng lặp."
+            }
+          ]
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "question": "Tổng các chữ số của số `9876` là bao nhiêu?"
+        },
+        {
+          "id": 2,
+          "question": "ƯCLN của 60 và 45 là bao nhiêu?"
+        },
+        {
+          "id": 3,
+          "question": "Cho `n = 72`. Sau vòng lặp `while n % 2 == 0: n //= 2`, giá trị `n` còn lại là bao nhiêu?"
+        },
+        {
+          "id": 4,
+          "question": "Số Fibonacci đầu tiên lớn hơn 20 là số bao nhiêu? (dãy 1, 1, 2, 3, 5, 8, 13, ...)"
+        }
+      ]
+    }
+  }
+}

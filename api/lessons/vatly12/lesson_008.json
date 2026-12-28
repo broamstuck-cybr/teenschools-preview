@@ -1,0 +1,882 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 8,
+    "number": 8,
+    "number_label": "Bài 8",
+    "lesson_type": "lesson",
+    "chapter_index": 2,
+    "slug": "bai-8-vatly12",
+    "category": "CHƯƠNG II: KHÍ LÍ TƯỞNG",
+    "title": "Mô hình động học phân tử chất khí",
+    "subtitle": "Chuyển động nhiệt chất khí, số Avogadro, ba thông số trạng thái (p, V, T) và mô hình khí lí tưởng (SGK KNTT — Bài 8)",
+    "theory_sections": [
+      {
+        "heading": "1. Đặc điểm chuyển động phân tử khí và khí lí tưởng",
+        "content": "<div class=\"p-4 rounded-xl bg-slate-950/75 border border-slate-800 space-y-2.5\">\n<ul class=\"list-disc pl-5 space-y-1.5\">\n<li>Chất khí gồm vô số phân tử rất nhỏ so với khoảng cách giữa chúng, chuyển động nhiệt hỗn loạn không ngừng và va chạm đàn hồi vào thành bình gây ra <strong class=\"text-sky-300\">áp suất chất khí</strong>.</li>\n<li><strong class=\"text-emerald-300\">Mô hình khí lí tưởng:</strong> Coi các phân tử là <strong>chất điểm</strong> (kích thước không đáng kể) và <strong>bỏ qua lực tương tác</strong> giữa chúng khi chưa va chạm; va chạm giữa các phân tử và với thành bình là hoàn toàn đàn hồi.</li>\n</ul></div>"
+      },
+      {
+        "heading": "2. Số Avogadro, khối lượng mol và thông số trạng thái",
+        "content": "<div class=\"p-4 rounded-xl bg-slate-950/75 border border-slate-800 space-y-2.5\">\n<p>Một lượng khí xác định được mô tả bởi bộ ba thông số trạng thái: <strong>Áp suất $p$ ($\\text{Pa}$)</strong>, <strong>Thể tích $V$ ($\\text{m}^3$)</strong>, <strong>Nhiệt độ tuyệt đối $T$ ($\\text{K}$)</strong>.</p><div class=\"p-3 rounded-lg bg-sky-950/35 border border-sky-700/40 text-center my-2\">$$n = \\frac{m}{M} = \\frac{N}{N_A} \\quad (N_A = 6{,}022\\times 10^{23}\\text{ mol}^{-1})$$</div></div>"
+      }
+    ],
+    "method_types": [
+      {
+        "id": 1,
+        "type_number": 1,
+        "type_title": "Dạng 1: Tính số mol, số phân tử khí và khối lượng một phân tử",
+        "method_html": "<ul class='list-disc pl-5 space-y-1'><li>Dùng $n = \\frac{m}{M}$ (nhớ đổi đúng đơn vị gam nếu $M$ tính bằng $\\text{g/mol}$).</li><li>Số phân tử $N = n \\cdot N_A$, khối lượng 1 phân tử $m_0 = \\frac{M_{\\text{kg/mol}}}{N_A}$.</li></ul>",
+        "example": {
+          "title": "Ví dụ 1",
+          "badge": "Nhận biết",
+          "question": "Tính số mol, số phân tử và khối lượng của một phân tử khí Oxi ($\\text{O}_2$, $M = 32\\text{ g/mol}$) có trong $6{,}4\\text{ g}$ khí Oxi.",
+          "solution": "<p>$n = \\frac{6{,}4}{32} = 0{,}2\\text{ mol}$. Số phân tử: $N = 0{,}2 \\cdot 6{,}022\\times 10^{23} \\approx 1{,}204\\times 10^{23}$ phân tử.<br>Khối lượng 1 phân tử: $m_0 = \\frac{32\\times 10^{-3}}{6{,}022\\times 10^{23}} \\approx 5{,}31\\times 10^{-26}\\text{ kg}$.</p>"
+        }
+      },
+      {
+        "id": 2,
+        "type_number": 2,
+        "type_title": "Dạng 2: Giải thích nguyên nhân gây áp suất khí lên thành bình",
+        "method_html": "<ul class='list-disc pl-5 space-y-1'><li>Liên hệ áp suất thành bình với hai yếu tố vi mô: <strong>tần số va chạm</strong> (phụ thuộc mật độ phân tử $\\mu = N/V$ và tốc độ) và <strong>động lượng truyền</strong> mỗi lần va chạm (phụ thuộc khối lượng phân tử và tốc độ $v$).</li></ul>",
+        "example": {
+          "title": "Ví dụ 2",
+          "badge": "Hiểu",
+          "question": "Khi giữ nguyên nhiệt độ nhưng nén thể tích một lượng khí kín giảm đi một nửa thì áp suất khí tăng gấp đôi. Hãy giải thích theo mô hình phân tử khí.",
+          "solution": "<p>Nhiệt độ giữ nguyên nên tốc độ trung bình của mỗi phân tử và độ biến thiên động lượng mỗi va chạm không đổi. Khi thể tích giảm 2 lần, mật độ phân tử tăng gấp đôi làm số lần va chạm lên một đơn vị diện tích thành bình trong 1 giây tăng gấp đôi $\\Rightarrow$ áp suất tăng 2 lần.</p>"
+        }
+      }
+    ],
+    "sample_exercises": [
+      {
+        "title": "Ví dụ 1",
+        "badge": "Nhận biết",
+        "question": "Tính số mol, số phân tử và khối lượng của một phân tử khí Oxi ($\\text{O}_2$, $M = 32\\text{ g/mol}$) có trong $6{,}4\\text{ g}$ khí Oxi.",
+        "solution": "<p>$n = \\frac{6{,}4}{32} = 0{,}2\\text{ mol}$. Số phân tử: $N = 0{,}2 \\cdot 6{,}022\\times 10^{23} \\approx 1{,}204\\times 10^{23}$ phân tử.<br>Khối lượng 1 phân tử: $m_0 = \\frac{32\\times 10^{-3}}{6{,}022\\times 10^{23}} \\approx 5{,}31\\times 10^{-26}\\text{ kg}$.</p>"
+      },
+      {
+        "title": "Ví dụ 2",
+        "badge": "Hiểu",
+        "question": "Khi giữ nguyên nhiệt độ nhưng nén thể tích một lượng khí kín giảm đi một nửa thì áp suất khí tăng gấp đôi. Hãy giải thích theo mô hình phân tử khí.",
+        "solution": "<p>Nhiệt độ giữ nguyên nên tốc độ trung bình của mỗi phân tử và độ biến thiên động lượng mỗi va chạm không đổi. Khi thể tích giảm 2 lần, mật độ phân tử tăng gấp đôi làm số lần va chạm lên một đơn vị diện tích thành bình trong 1 giây tăng gấp đôi $\\Rightarrow$ áp suất tăng 2 lần.</p>"
+      }
+    ],
+    "practice_exercises": [
+      {
+        "id": 1,
+        "type_number": 1,
+        "level": "Nhận biết",
+        "title": "Bài 1: Mật độ phân tử ở điều kiện tiêu chuẩn",
+        "description": "Một bình dung tích $2\\text{ lít}$ chứa $0{,}25\\text{ mol}$ khí Heli. Tính số phân tử khí có trong bình và mật độ phân tử khí ($\\text{phân tử/m}^3$).",
+        "hint": "Đổi V = 2×10⁻³ m³; μ = N / V."
+      },
+      {
+        "id": 2,
+        "type_number": 2,
+        "level": "Hiểu",
+        "title": "Bài 2: So sánh khí thực và khí lí tưởng",
+        "description": "Trong điều kiện nào thì một chất khí thực (như nitơ, oxi) có thể coi gần đúng là khí lí tưởng? Khi nào mô hình khí lí tưởng mất tính chính xác?",
+        "hint": "Xét khoảng cách phân tử khi áp suất thấp / nhiệt độ cao so với khi bị nén cực mạnh / hóa lỏng."
+      }
+    ],
+    "exam": {
+      "title": "Bài kiểm tra kết thúc Bài 8: Mô hình động học phân tử chất khí (28 câu — 50 phút)",
+      "time_limit_minutes": 50,
+      "mcq_points_per_question": 0.25,
+      "tf_points_per_question": 1,
+      "short_points_per_question": 0.25,
+      "mcq_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Mô hình động học chất khí",
+          "question": "Các phân tử khí lí tưởng có các tính chất nào sau đây?",
+          "options": [
+            "Như chất điểm, chuyển động không ngừng, tương tác hút hoặc đẩy với nhau.",
+            "Như chất điểm, và chuyển động không ngừng.",
+            "Như chất điểm, tương tác hút hoặc đẩy với nhau.",
+            "Chuyển động không ngừng, tương tác hút hoặc đẩy với nhau."
+          ],
+          "image": ""
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "topic": "Mô hình động học chất khí",
+          "question": "Đơn vị của khối lượng mol trong hệ SI là gì?",
+          "options": [
+            "kg",
+            "mol",
+            "g/mol",
+            "kg/mol"
+          ],
+          "image": ""
+        },
+        {
+          "id": 3,
+          "level": "Nhận biết",
+          "topic": "Mô hình động học chất khí",
+          "question": "Khí lý tưởng có những đặc điểm nào sau đây?",
+          "options": [
+            "Các phân tử khí có kích thước rất lớn",
+            "Các phân tử khí tương tác mạnh khi không va chạm",
+            "Các phân tử khí di chuyển theo quỹ đạo thẳng đều giữa các va chạm",
+            "Các phân tử khí không bao giờ va chạm với nhau"
+          ],
+          "image": ""
+        },
+        {
+          "id": 4,
+          "level": "Nhận biết",
+          "topic": "Mô hình động học chất khí",
+          "question": "Điều nào sau đây không phải là đặc điểm của mô hình khí lý tưởng?",
+          "options": [
+            "Các phân tử khí không tương tác với nhau.",
+            "Các phân tử khí có kích thước rất nhỏ so với khoảng cách giữa chúng.",
+            "Các phân tử khí di chuyển theo đường thẳng và va chạm hoàn toàn đàn hồi với các phân tử khác.",
+            "Các phân tử khí có kích thước lớn so với khoảng cách giữa chúng."
+          ],
+          "image": ""
+        },
+        {
+          "id": 5,
+          "level": "Nhận biết",
+          "topic": "Mô hình động học chất khí",
+          "question": "Hình dưới vẽ một bình chứa không khí. Không khí bị giữ lại bởi một giọt dầu trong ống hẹp.\n\nKhi bình nóng lên, giọt dầu trong ống dâng lên. Phát biểu nào dưới đây không chính xác?",
+          "options": [
+            "Các phân tử khí chuyển động nhanh hơn.",
+            "Các phân tử khí va chạm vào bình với một lực lớn hơn.",
+            "Các phân tử khí trở nên lớn hơn.",
+            "Các phân tử khí chuyển động ra xa nhau hơn."
+          ],
+          "image": "assets/vatly12/v12c2_5057e8_4071b97681.png"
+        },
+        {
+          "id": 6,
+          "level": "Nhận biết",
+          "topic": "Mô hình động học chất khí",
+          "question": "Khi nói về khí lí tưởng, phát biểu nào sau đây là không đúng?",
+          "options": [
+            "Là khí mà các phân tử chỉ tương tác với nhau khi va chạm.",
+            "Là khí mà thể tích các phân tử khí có thể bỏ qua.",
+            "Khi va chạm với thành bình tạo nên áp suất.",
+            "Là khí mà khối lượng các phân tử khí có thể bỏ qua"
+          ],
+          "image": ""
+        },
+        {
+          "id": 7,
+          "level": "Nhận biết",
+          "topic": "Mô hình động học chất khí",
+          "question": "Chất khí được cấu tạo từ các phân tử có đặc điểm gì?",
+          "options": [
+            "Kích thước lớn so với khoảng cách giữa chúng",
+            "Kích thước rất nhỏ so với khoảng cách giữa chúng",
+            "Không chuyển động",
+            "Không có tương tác với nhau"
+          ],
+          "image": ""
+        },
+        {
+          "id": 8,
+          "level": "Hiểu",
+          "topic": "Mô hình động học chất khí",
+          "question": "Theo mô hình động học phân tử chất khí, các phân tử khí:",
+          "options": [
+            "Di chuyển theo đường thẳng và va chạm hoàn toàn đàn hồi với các phân tử khác.",
+            "Di chuyển theo đường cong và va chạm hoàn toàn đàn hồi với các phân tử khác.",
+            "Di chuyển ngẫu nhiên và va chạm không hoàn toàn đàn hồi với các phân tử khác.",
+            "Di chuyển theo đường thẳng và va chạm không hoàn toàn đàn hồi với các phân tử khác."
+          ],
+          "image": ""
+        },
+        {
+          "id": 9,
+          "level": "Hiểu",
+          "topic": "Mô hình động học chất khí",
+          "question": "Chuyển động Brown xảy ra trong môi trường nào?",
+          "options": [
+            "Chỉ trong chất lỏng",
+            "Chỉ trong chất khí",
+            "Cả chất lỏng và chất khí",
+            "Chỉ trong chất rắn"
+          ],
+          "image": ""
+        },
+        {
+          "id": 10,
+          "level": "Hiểu",
+          "topic": "Mô hình động học chất khí",
+          "question": "Số Avogadro có giá trị khác với",
+          "options": [
+            "số nguyên tử chứa trong 4 gam khí Helium.",
+            "số phân tử chứa trong 18 gam nước lỏng.",
+            "số nguyên tử chứa trong 22,4 lit khí trơ ở nhiệt độ 0$^{0}$C và áp suất 1 atm.",
+            "số phân tử chứa trong 16 gam khí Oxygen."
+          ],
+          "image": ""
+        },
+        {
+          "id": 11,
+          "level": "Hiểu",
+          "topic": "Mô hình động học chất khí",
+          "question": "Áp suất của khí lên thành bình là do lực tác dụng",
+          "options": [
+            "lực tác dụng lên thành bình.",
+            "lên một đơn vị diện tích thành bình",
+            "vuông góc lên toàn bộ diện tích thành bình.",
+            "vuông góc lên một đơn vị diện tích thành bình."
+          ],
+          "image": ""
+        },
+        {
+          "id": 12,
+          "level": "Hiểu",
+          "topic": "Mô hình động học chất khí",
+          "question": "Lực liên kết giữa các phân tử khí so với lực liên kết trong thể lỏng và thể rắn như thế nào?",
+          "options": [
+            "Mạnh hơn",
+            "Yếu hơn",
+            "Bằng nhau",
+            "Không có lực liên kết"
+          ],
+          "image": ""
+        },
+        {
+          "id": 13,
+          "level": "Hiểu",
+          "topic": "Mô hình động học chất khí",
+          "question": "Nhiệt độ của khí càng cao thì tốc độ chuyển động hỗn loạn của các phân tử khí sẽ:",
+          "options": [
+            "Giảm",
+            "Tăng",
+            "Không đổi",
+            "Giảm rồi tăng"
+          ],
+          "image": ""
+        },
+        {
+          "id": 14,
+          "level": "Vận dụng",
+          "topic": "Mô hình động học chất khí",
+          "question": "Khi ấn pit-tông bơm xe đạp, hiện tượng xảy ra với khí trong bơm là",
+          "options": [
+            "Thể tích bình chứa khí giảm và áp suất khí trong bình tăng.",
+            "Thể tích bình chứa khí giảm và áp suất khí trong bình giảm.",
+            "Thể tích bình chứa khí tăng và áp suất khí trong bình giảm.",
+            "Thể tích bình chứa khí tăng và áp suất khí trong bình tăng."
+          ],
+          "image": "assets/vatly12/v12c2_5057e8_5526b05a5d.jpg"
+        },
+        {
+          "id": 15,
+          "level": "Vận dụng",
+          "topic": "Mô hình động học chất khí",
+          "question": "Tại sao những quả bóng bay khi để lâu ngày vẫn bị xẹp mặc dù đã buộc chặt?",
+          "options": [
+            "Vì khi mới thổi, không khí từ miệng vào bóng còn nóng, sau đó lạnh dần nên co lại.",
+            "Vì giữa các phân tử của chất làm vỏ bóng có khoảng cách nên các phân tử không khí có thể qua đó thoát ra ngoài",
+            "Vì cao su là chất đàn hồi nên sau khi bị thổi căng nó tự động co lại.",
+            "Vì không khí nhẹ nên có thể chui qua chỗ buộc ra ngoài."
+          ],
+          "image": "assets/vatly12/v12c2_5057e8_8ee4a73743.jpg"
+        },
+        {
+          "id": 16,
+          "level": "Vận dụng",
+          "topic": "Mô hình động học chất khí",
+          "question": "Câu nào sau đây nói về các phân tử khí lí tưởng là không đúng?",
+          "options": [
+            "Có lực tương tác không đáng kể",
+            "Có thể tích riêng không đáng kể",
+            "Có khối lượng đáng kể",
+            "Có khối lượng không đáng kể"
+          ],
+          "image": "assets/vatly12/v12c2_5057e8_75b2b4c769.png"
+        },
+        {
+          "id": 17,
+          "level": "Vận dụng",
+          "topic": "Mô hình động học chất khí",
+          "question": "Trong các phát biểu sau , phát biểu không đúng là :",
+          "options": [
+            "Khí lí tưởng là khí mà khối lượng của các phân tử có thể bỏ qua.",
+            "Khí lí tưởng là khí mà các phân tử chỉ tương tác với nhau khi va chạm.",
+            "Khí lí tưởng là khí mà thể tích của các phân tử có thể bỏ qua.",
+            "Khí lí tưởng gây áp suất lên thành bình."
+          ],
+          "image": ""
+        },
+        {
+          "id": 18,
+          "level": "Vận dụng",
+          "topic": "Mô hình động học chất khí",
+          "question": "Thông tin nào sau đây là không đúng khi nói về khối lượng mol và thể tích mol của một chất?",
+          "options": [
+            "Khối lượng mol của một chất được đo bằng khối lượng của một mol chất ấy.",
+            "Ở điều kiện tiêu chuẩn (0$^{0}$C và 1atm) thể tích mol của các chất khí khác nhau thì khác nhau.",
+            "Thể tích mol của một chất được đo bằng thể tích của một mol chất ấy.",
+            "Ở điều kiện tiêu chuẩn (0$^{0}$C và 1atm) thể tích mol của mọi chất khí đều bằng 22,4 lit."
+          ],
+          "image": ""
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Mô hình động học chất khí",
+          "question": "Chọn đúng sai khi nói về tính chất của chất khí?",
+          "items": [
+            {
+              "id": "a",
+              "text": "Chất khí có thể dãn nở vô hạn khi nhiệt độ tăng."
+            },
+            {
+              "id": "b",
+              "text": "Chất khí luôn có hình dạng và thể tích cố định."
+            },
+            {
+              "id": "c",
+              "text": "Chất khí không dẫn nhiệt và điện tốt như chất rắn."
+            },
+            {
+              "id": "d",
+              "text": "Khi nhiệt độ tăng, áp suất của một lượng khí cố định trong bình không thay đổi thể tích sẽ tăng."
+            }
+          ],
+          "image": ""
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "topic": "Mô hình động học chất khí",
+          "question": "Khói bay lơ lửng trong không khí là vì các hạt khói:",
+          "items": [
+            {
+              "id": "a",
+              "text": "bị các phân tử khí đẩy lên cao do không khí có xu hướng bay ra xa mặt đất."
+            },
+            {
+              "id": "b",
+              "text": "nhẹ hơn phân tử khí."
+            },
+            {
+              "id": "c",
+              "text": "dù nặng hơn không khí nhưng có thể tích lớn nên bị lực Acsimet đẩy lên cao."
+            },
+            {
+              "id": "d",
+              "text": "bị các phân tử khí va chạm từ mọi hướng."
+            }
+          ],
+          "image": ""
+        },
+        {
+          "id": 3,
+          "level": "Hiểu",
+          "topic": "Mô hình động học chất khí",
+          "question": "Chọn đúng sai khi nói về các tính chất của khí lý tưởng?",
+          "items": [
+            {
+              "id": "a",
+              "text": "Các phân tử khí lý tưởng không tương tác với nhau."
+            },
+            {
+              "id": "b",
+              "text": "Khi nhiệt độ tăng, tốc độ chuyển động trung bình của các phân tử khí giảm."
+            },
+            {
+              "id": "c",
+              "text": "Trong khí lý tưởng, va chạm giữa các phân tử khí và thành bình là va chạm hoàn toàn đàn hồi."
+            },
+            {
+              "id": "d",
+              "text": "Các phân tử khí lý tưởng luôn ở trạng thái nghỉ khi nhiệt độ bằng 0°C."
+            }
+          ],
+          "image": ""
+        },
+        {
+          "id": 4,
+          "level": "Vận dụng",
+          "topic": "Mô hình động học chất khí",
+          "question": "Một khí cầu chứa khí oxygen có thể tích là 22.4 l ở điều kiện tiêu chuẩn (0°C và 1 atm). Biết bán kính của Trái Đất là 6400 km, bán kính của phân tử oxygen là $10^{-10}$ m, và $N_{A}= 6.02 x10^{23}mol^{-1}$ .",
+          "items": [
+            {
+              "id": "a",
+              "text": "Số phân tử oxygen trong khí cầu là $6.02 x10^{23}.$"
+            },
+            {
+              "id": "b",
+              "text": "Một khối lượng 16 g khí oxygen tương ứng với 1 mol khí oxygen."
+            },
+            {
+              "id": "c",
+              "text": "Tổng chiều dài của các phân tử Oxi là $L=1.204\\times10^{14}m$"
+            },
+            {
+              "id": "d",
+              "text": "Nếu xếp tất cả các phân tử oxygen trong khí cầu thành một chuỗi dọc theo xích đạo của Trái Đất, thì chuỗi đó sẽ bao quanh Trái Đất được khoảng 1.5 lần."
+            }
+          ],
+          "image": ""
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Mô hình động học chất khí",
+          "question": "Ở điều kiện tiêu chuẩn, 44 gam Carbon Dioxide (CO₂) có thể tích là bao nhiêu dm³?",
+          "image": ""
+        },
+        {
+          "id": 2,
+          "level": "Hiểu",
+          "topic": "Mô hình động học phân tử chất khí",
+          "question": "Một bình chứa $3{,}01\\cdot 10^{23}$ nguyên tử khí helium ($N_A = 6{,}02\\cdot 10^{23}\\text{ mol}^{-1}$). Số mol khí helium trong bình bằng bao nhiêu?",
+          "image": ""
+        },
+        {
+          "id": 3,
+          "level": "Hiểu",
+          "topic": "Mô hình động học chất khí",
+          "question": "Một mẫu khí có khối lượng $8\\text{ kg}$ chứa $4{,}8\\cdot 10^{25}$ nguyên tử. Biết hằng số Avogadro $N_A = 6{,}02\\cdot 10^{23}\\text{ mol}^{-1}$. Số mol của lượng khí này bằng bao nhiêu (làm tròn đến 1 chữ số sau dấu phẩy thập phân)?",
+          "image": ""
+        },
+        {
+          "id": 4,
+          "level": "Hiểu",
+          "topic": "Mô hình động học chất khí",
+          "question": "$10,03.10^{23}$ phân tử nước H$_{2}$O tương ứng với bao nhiêu g nước H$_{2}$O?",
+          "image": ""
+        },
+        {
+          "id": 5,
+          "level": "Vận dụng",
+          "topic": "Mô hình động học chất khí",
+          "question": "Bình kín đựng khí Helium chứa 1,505.10$^{23}$ nguyên tử Helium ở điều kiện 0°C và áp suất trong bình là l atm. Khối lượng He có trong bình là bao nhiêu g?",
+          "image": ""
+        },
+        {
+          "id": 6,
+          "level": "Vận dụng",
+          "topic": "Mô hình động học chất khí",
+          "question": "Bình kín đựng khí Nitrogen chứa 1,505.10$^{23}$ phân tử Nitrogen ở điều kiện 0°C và áp suất trong bình là l atm. Thể tích của bình đựng khí trên là bao nhiêu lít?",
+          "image": ""
+        }
+      ]
+    },
+    "homework": {
+      "essay": [
+        {
+          "title": "Bài tập về nhà 1",
+          "description": "Một căn phòng kín có kích thước $5\\text{ m} \\times 4\\text{ m} \\times 3\\text{ m}$ chứa không khí có khối lượng riêng $1{,}2\\text{ kg/m}^3$ (coi khối lượng mol trung bình của không khí là $29\\text{ g/mol}$). Tính số mol không khí trong phòng.",
+          "hint": "m = ρ . V; n = m / M."
+        },
+        {
+          "title": "Bài tập về nhà 2",
+          "description": "Vì sao khi bơm căng một quả bóng cao su rồi để ở ngoài nắng trưa hè, quả bóng lại căng cứng hơn và có thể bị nổ?",
+          "hint": "Nhiệt độ tăng làm tốc độ va chạm phân tử tăng mạnh dẫn đến áp suất khí tăng."
+        }
+      ],
+      "exam": {
+        "title": "BTVN Trắc nghiệm mở rộng — Bài 8: Mô hình động học phân tử chất khí (28 câu — 50 phút)",
+        "time_limit_minutes": 50,
+        "mcq_points_per_question": 0.25,
+        "tf_points_per_question": 1,
+        "short_points_per_question": 0.25,
+        "mcq_questions": [
+          {
+            "id": 1,
+            "level": "Nhận biết",
+            "topic": "Mô hình động học chất khí",
+            "question": "Khi một phân tử khí va chạm với thành bình, nó sẽ:",
+            "options": [
+              "Mất năng lượng",
+              "Truyền động lượng cho thành bình",
+              "Tăng kích thước",
+              "Giảm nhiệt độ"
+            ],
+            "image": ""
+          },
+          {
+            "id": 2,
+            "level": "Nhận biết",
+            "topic": "Mô hình động học chất khí",
+            "question": "Tại sao nhiệt độ cao làm tăng tốc độ chuyển động của các phân tử khí?",
+            "options": [
+              "Vì phân tử khí to hơn",
+              "Vì năng lượng động học của các phân tử tăng",
+              "Vì lực hút giữa các phân tử khí tăng",
+              "Vì áp suất giảm"
+            ],
+            "image": ""
+          },
+          {
+            "id": 3,
+            "level": "Nhận biết",
+            "topic": "Mô hình động học chất khí",
+            "question": "Nếu khối lượng mol của một chất khí là 44 g/mol, số mol của 88 g khí đó là bao nhiêu?",
+            "options": [
+              "1 mol",
+              "2 mol",
+              "3 mol",
+              "4 mol"
+            ],
+            "image": ""
+          },
+          {
+            "id": 4,
+            "level": "Nhận biết",
+            "topic": "Mô hình động học chất khí",
+            "question": "Cho các khí : H$_{2}$ , He, O$_{2}$ và N$_{2}_{.}_{}$ Phát biểu đúng là :",
+            "options": [
+              "Khối lượng phân tử của các khí H$_{2}$ , He, O$_{2}$ và N$_{2}$ đều bằng nhau.",
+              "Khối lượng phân tử của N$_{2}$ nặng nhất trong 4 loại khí trên.",
+              "Khối lượng phân tử của He nhẹ nhất trong 4 loại khí trên.",
+              "Khối lượng phân tử của O$_{2}$ nặng nhất trong 4 loại khí trên."
+            ],
+            "image": ""
+          },
+          {
+            "id": 5,
+            "level": "Nhận biết",
+            "topic": "Mô hình động học chất khí",
+            "question": "Một lượng khí có khối lượng là 30kg và chứa 11,28.10$^{26}$ phân tử. Phân tử khí này gồm các nguyên tử hydrogen và carbon. Biết 1 mol khí có N$_{A}$=6,02.10$^{23}$ phân tử. Khí này là",
+            "options": [
+              "CH$_{3}$",
+              "CH$_{4}$",
+              "C$_{2}$H$_{4}$",
+              "C$_{2}$H$_{2}$"
+            ],
+            "image": ""
+          },
+          {
+            "id": 6,
+            "level": "Nhận biết",
+            "topic": "Mô hình động học chất khí",
+            "question": "Tại sao trong mô hình khí lý tưởng, lực tương tác giữa các phân tử khí được xem như rất yếu?",
+            "options": [
+              "Vì các phân tử khí rất lớn",
+              "Vì khoảng cách giữa các phân tử khí rất lớn",
+              "Vì các phân tử khí không có năng lượng",
+              "Vì các phân tử khí không chuyển động"
+            ],
+            "image": ""
+          },
+          {
+            "id": 7,
+            "level": "Nhận biết",
+            "topic": "Mô hình động học chất khí",
+            "question": "1 mol H$_{2}$O có chứa bao nhiêu nguyên tử?",
+            "options": [
+              "18,066.10$^{23}$.",
+              "6,22.10$^{23}$.",
+              "22,44.10$^{23}$.",
+              "8.10$^{23}$"
+            ],
+            "image": ""
+          },
+          {
+            "id": 8,
+            "level": "Hiểu",
+            "topic": "Mô hình động học chất khí",
+            "question": "Khi các phân tử khí lý tưởng va chạm vào thành bình chứa, chúng:",
+            "options": [
+              "Mất động lượng",
+              "Truyền động lượng cho thành bình",
+              "Tăng kích thước",
+              "Giảm nhiệt độ"
+            ],
+            "image": ""
+          },
+          {
+            "id": 9,
+            "level": "Hiểu",
+            "topic": "Mô hình động học chất khí",
+            "question": "Tốc độ trung bình của các phân tử khí phụ thuộc vào yếu tố nào?",
+            "options": [
+              "Áp suất khí quyển",
+              "Nhiệt độ của khí",
+              "Khối lượng của khí",
+              "Thể tích của khí"
+            ],
+            "image": ""
+          },
+          {
+            "id": 10,
+            "level": "Hiểu",
+            "topic": "Mô hình động học chất khí",
+            "question": "Khi các phân tử khí va chạm vào thành bình, chúng gây ra hiện tượng gì?",
+            "options": [
+              "Nhiệt độ giảm",
+              "Áp suất lên thành bình",
+              "Khối lượng giảm",
+              "Tăng kích thước phân tử"
+            ],
+            "image": ""
+          },
+          {
+            "id": 11,
+            "level": "Hiểu",
+            "topic": "Mô hình động học chất khí",
+            "question": "Trong điều kiện chuẩn về nhiệt độ và áp suất thì",
+            "options": [
+              "các phân tử của các chất khí khác nhau chuyển động với vận tốc như nhau.",
+              "khoảng cách giữa các phân tử rất nhỏ so với kích thước của các phân tử.",
+              "số phân tử trong một đơn vị thể tích của các chất khí khác nhau là như nhau.",
+              "các phân tử khí khác nhau va chạm vào thành bình tác dụng vào thành bình những lực bằng nhau."
+            ],
+            "image": ""
+          },
+          {
+            "id": 12,
+            "level": "Hiểu",
+            "topic": "Mô hình động học chất khí",
+            "question": "Trong mô hình khí lý tưởng, giữa hai va chạm liên tiếp, các phân tử khí chuyển động như thế nào?",
+            "options": [
+              "Thẳng đều",
+              "Dao động",
+              "Chuyển động tròn đều",
+              "Chuyển động hỗn loạn"
+            ],
+            "image": ""
+          },
+          {
+            "id": 13,
+            "level": "Hiểu",
+            "topic": "Mô hình động học chất khí",
+            "question": "Mô hình động lực học phân tử chất khí lý tưởng giả định rằng các phân tử khí:",
+            "options": [
+              "Luôn hút nhau",
+              "Luôn đẩy nhau",
+              "Không tương tác khi không va chạm",
+              "Có kích thước lớn"
+            ],
+            "image": ""
+          },
+          {
+            "id": 14,
+            "level": "Vận dụng",
+            "topic": "Mô hình động học chất khí",
+            "question": "Câu nào sau đây nói về khí lí tưởng là không đúng?",
+            "options": [
+              "Khí lí tưởng là khí mà khối lượng của các phân tử khí có thể bỏ qua.",
+              "Khí lí tưởng là khí mà thể tích của các phân tử có thể bỏ qua.",
+              "Khí lí tưởng là khí mà các phân tử chỉ tương tác khi va chạm.",
+              "Khí lí tưởng là khí có thể gây áp suất lên thành bình."
+            ],
+            "image": ""
+          },
+          {
+            "id": 15,
+            "level": "Vận dụng",
+            "topic": "Mô hình động học chất khí",
+            "question": "Một hỗn hợp khí đồng đều có thể được tạo thành bởi hai chất khí trộn lẫn vào nhau , bởi vì\n(1). các chất khí đã cho không có phản ứng hoá học với nhau.\n(2). giữa các phân tử khí có khoảng trống.\n(3). các phân tử khí chuyển động nhiệt.",
+            "options": [
+              "(1) và (2).",
+              "(2) và (3).",
+              "(3) và (1).",
+              "cả (1), (2) và (3)."
+            ],
+            "image": ""
+          },
+          {
+            "id": 16,
+            "level": "Vận dụng",
+            "topic": "Mô hình động học chất khí",
+            "question": "Bơm căng săm xe đạp và vặn van thật chặt nhưng để lâu ngày vẫn bị xẹp lốp vì",
+            "options": [
+              "giữa các phân tử cao su dùng làm săm có khoảng cách nên các phân tử không khí có thể thoát ra ngoài làm săm xẹp dần.",
+              "lúc bơm, không khí vào săm còn nóng, sau đó không khí nguội dần, co lại, làm săm xe bị xẹp.",
+              "cao su dùng làm săm đẩy các phân tử không khí lại gần nhau nên săm bị xẹp.",
+              "săm xe làm bằng cao su là chất đàn hồi, nên sau khi giãn ra thì tự động co lại làm cho săm để lâu ngày bị xẹp."
+            ],
+            "image": "assets/vatly12/v12c2_5057e8_a0881aa6e6.jpg"
+          },
+          {
+            "id": 17,
+            "level": "Vận dụng",
+            "topic": "Mô hình động học chất khí",
+            "question": "Có bao nhiêu phân tử Oxygen trong 1 gam khí Oxygen.",
+            "options": [
+              "$2,082.10^{23}$",
+              "$6,22.10^{23}$",
+              "$2,02.10^{22}$",
+              "$1,882.10^{22}$"
+            ],
+            "image": "assets/vatly12/v12c2_5057e8_ec48d7004a.jpg"
+          },
+          {
+            "id": 18,
+            "level": "Vận dụng",
+            "topic": "Mô hình động học chất khí",
+            "question": "Với bình xịt khử trùng, khi ta ấn nút, van mở, hiện tượng nào sẽ xảy ra với khí trong bình?",
+            "options": [
+              "Thể tích khí giảm. Áp suất khí giảm.",
+              "Thể tích khí tăng. Áp suất khí giảm.",
+              "Thể tích khí giảm. Áp suất khí tăng.",
+              "Thể tích khí tăng. Áp suất khí tăng."
+            ],
+            "image": "assets/vatly12/v12c2_5057e8_0e1938e12d.jpg"
+          }
+        ],
+        "true_false_questions": [
+          {
+            "id": 1,
+            "level": "Nhận biết",
+            "topic": "Mô hình động học chất khí",
+            "question": "Biết bán kính của Trái Đất là $6400 km,$ phân tử oxygen là một quả cầu bán kính $10^{-10}m.$\nCho $N_{A}=6,02.10^{23}mol^{-1}.$ Ta có :",
+            "items": [
+              {
+                "id": "a",
+                "text": "Số phân tử oxygen trên một vòng xích đạo là $10,2.10^{17}$ phân tử."
+              },
+              {
+                "id": "b",
+                "text": "Trong $16 gam$ oxygen có số phân tử là $3,01.10^{23}$ phân tử."
+              },
+              {
+                "id": "c",
+                "text": "4g khí oxygen tương ứng với 0,3 mol khí oxygen."
+              },
+              {
+                "id": "d",
+                "text": "Nếu xếp các phân tử liền kề nhau dọc theo đường xích đạo thì với $16gam$ Oxygen sẽ xếp được số vòng là $1497512$ vòng."
+              }
+            ],
+            "image": ""
+          },
+          {
+            "id": 2,
+            "level": "Nhận biết",
+            "topic": "Mô hình động học chất khí",
+            "question": "Cho 3 bình có cùng dung tích ở cùng nhiệt độ chứa các khí như sau:\nI. Bình (1) chứa $4gam$ khí hydrogen.\nII. Bình (2) chứa $22gam$ khí carbon dioxide.\nIII. Bình (3) chứa $7gam$ khí nitrogen.",
+            "items": [
+              {
+                "id": "a",
+                "text": "Số mol của bình (1) là 2 mol."
+              },
+              {
+                "id": "b",
+                "text": "Số mol của bình (2) là 0,8 mol."
+              },
+              {
+                "id": "c",
+                "text": "Số mol của bình (3) là 0,25 mol."
+              },
+              {
+                "id": "d",
+                "text": "Bình (1) có áp suất nhỏ nhất, bình (3) có áp suất lớn nhất."
+              }
+            ],
+            "image": ""
+          },
+          {
+            "id": 103,
+            "level": "Hiểu",
+            "topic": "Mô hình động học phân tử chất khí",
+            "question": "Nén khí trong xilanh bằng công $450\\text{ J}$, đồng thời khí truyền nhiệt lượng $80\\text{ J}$ cho môi trường.",
+            "items": [
+              {
+                "id": "a",
+                "text": "Khí nhận công nên $A = 450\\text{ J}$."
+              },
+              {
+                "id": "b",
+                "text": "Khí tỏa nhiệt nên $Q = -80\\text{ J}$."
+              },
+              {
+                "id": "c",
+                "text": "Nội năng của khí tăng $530\\text{ J}$."
+              },
+              {
+                "id": "d",
+                "text": "Chỉ có thể làm thay đổi nội năng của khí bằng cách truyền nhiệt."
+              }
+            ],
+            "image": ""
+          },
+          {
+            "id": 4,
+            "level": "Vận dụng",
+            "topic": "Mô hình động học chất khí",
+            "question": "Một bình kín chứa $3,01.10^{23}$ nguyên tử khí Helium ở nhiệt độ $0^{0}C$ và áp suất $1 atm.$",
+            "items": [
+              {
+                "id": "a",
+                "text": "Với bình kín chứa $N=3,01.10^{23}$ nguyên tử khí Helium ở nhiệt độ $0^{0}C$ và áp suất $1 atm$ thì có khối lượng khí Helium trong bình là $2,5gam.$"
+              },
+              {
+                "id": "b",
+                "text": "Với bình kín chứa $N=3,01.10^{23}$ nguyên tử khí Helium ở nhiệt độ $0^{0}C$ và áp suất $1 atm$ thì có số mol là $0,5$ mol."
+              },
+              {
+                "id": "c",
+                "text": "Với bình kín chứa $N=3,01.10^{23}$ nguyên tử khí Helium ở nhiệt độ $0^{0}C$ và áp suất $1 atm$ thì có thể tích của bình là $2,11m^{3}.$"
+              },
+              {
+                "id": "d",
+                "text": "1 mol khí Helium ở điều kiện tiêu chuẩn là $0^{0}C$ và áp suất $1 atm$ thì chứa $N=6,02.10^{23}$ nguyên tử"
+              }
+            ],
+            "image": ""
+          }
+        ],
+        "short_answer_questions": [
+          {
+            "id": 1,
+            "level": "Nhận biết",
+            "topic": "Mô hình động học chất khí",
+            "question": "Hãy xem xét một mẫu khí nitrogen $(N_{2})$ có khối lượng 14 g. Biết bán kính của Trái Đất là 6400 km, bán kính của phân tử nitrogen là $10^{-10}$ m, và $N_{A}= 6.02 x10^{23}mol^{-1}.$ Chuỗi này dài bao nhiêu lần $10^{13}$ m?",
+            "image": ""
+          },
+          {
+            "id": 2,
+            "level": "Nhận biết",
+            "topic": "Áp suất khí theo MĐHPT",
+            "question": "Ở nhiệt độ phòng và áp suất 10$^{5}$ Pa, không khí có khối lượng riêng khoảng 1,29 kg/m$^{3}$. Xác định giá trị trung bình của bình phương tốc độ các phân tử không khí?",
+            "image": ""
+          },
+          {
+            "id": 3,
+            "level": "Hiểu",
+            "topic": "Mô hình động học chất khí",
+            "question": "Bình kín đựng khí Nitrogen chứa 3.01 × 10²³ nguyên tử Nitrogen ở điều kiện 0°C và áp suất trong bình là 1 atm. Thể tích của bình đựng khí trên là bao nhiêu lít?",
+            "image": ""
+          },
+          {
+            "id": 4,
+            "level": "Hiểu",
+            "topic": "Mô hình động học chất khí",
+            "question": "Một bình kín chứa $3,01.10^{23}$ nguyên tử khí Helium ở nhiệt độ $0^{0}C$ và áp suất $1 atm.$ Số mol khí Helium là bao nhiêu?",
+            "image": ""
+          },
+          {
+            "id": 5,
+            "level": "Vận dụng",
+            "topic": "Mô hình động học chất khí",
+            "question": "Bình kín đựng khí Helium chứa 3,01.10$^{23}$ nguyên tử Helium ở điều kiện 0°C và áp suất trong bình là l atm. Thể tích của bình đựng khí trên là bao nhiêu lít?",
+            "image": ""
+          },
+          {
+            "id": 106,
+            "level": "Hiểu",
+            "topic": "Mô hình động học phân tử chất khí",
+            "question": "Khí oxygen có khối lượng mol $32\\text{ g/mol}$. Số mol của $48\\text{ g}$ khí oxygen bằng bao nhiêu $\\text{mol}$?",
+            "image": ""
+          }
+        ]
+      }
+    }
+  },
+  "media": {
+    "video_url": "assets/videos/vatly12/bai_08.mp4",
+    "video_title": "Video Bài giảng Lý thuyết — Bài 8: Mô hình động học phân tử chất khí",
+    "duration_min": 1,
+    "is_ai_video": true,
+    "video_visible": true
+  },
+  "pass_score": 7.5
+}

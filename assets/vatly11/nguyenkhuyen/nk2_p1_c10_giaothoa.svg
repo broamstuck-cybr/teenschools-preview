@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 205" width="440" height="205" font-family="'Segoe UI', Arial, sans-serif">
+  <rect width="440" height="205" fill="#ffffff" rx="10"/>
+  <defs>
+    <marker id="a2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/>
+    </marker>
+  </defs>
+  <text x="90" y="28" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">Vân sáng chói</text>
+  <rect x="82" y="42" width="16" height="108" fill="#64748b" rx="2"/><rect x="147" y="42" width="16" height="108" fill="#64748b" rx="2"/><rect x="212" y="42" width="16" height="108" fill="#64748b" rx="2"/><rect x="277" y="42" width="16" height="108" fill="#64748b" rx="2"/><rect x="342" y="42" width="16" height="108" fill="#64748b" rx="2"/>
+  <line x1="90" y1="152" x2="90" y2="175" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="3,3"/>
+  <line x1="350" y1="152" x2="350" y2="175" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="3,3"/>
+  <line x1="92" y1="166" x2="348" y2="166" stroke="#0f172a" stroke-width="2.2" marker-start="url(#a2)" marker-end="url(#a2)"/>
+  <text x="220" y="190" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">72 mm</text>
+</svg>

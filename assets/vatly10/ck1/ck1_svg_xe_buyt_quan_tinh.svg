@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" width="480" height="280" font-family="Arial, Helvetica, sans-serif">
+<rect width="480" height="280" fill="#ffffff" rx="8"/>
+<defs>
+  <marker id="arrDark" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><polygon points="0 0, 8 3.5, 0 7" fill="#0f172a"/></marker>
+  <marker id="arrBlue" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><polygon points="0 0, 8 3.5, 0 7" fill="#0284c7"/></marker>
+  <marker id="arrRed" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><polygon points="0 0, 8 3.5, 0 7" fill="#dc2626"/></marker>
+  <marker id="arrGreen" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><polygon points="0 0, 8 3.5, 0 7" fill="#16a34a"/></marker>
+  <marker id="arrAmber" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><polygon points="0 0, 8 3.5, 0 7" fill="#d97706"/></marker>
+</defs>
+
+<rect x="70" y="90" width="330" height="105" rx="14" fill="#f1f5f9" stroke="#334155" stroke-width="2.5"/>
+<circle cx="135" cy="205" r="18" fill="#0f172a"/><circle cx="335" cy="205" r="18" fill="#0f172a"/>
+<circle cx="232" cy="128" r="10" fill="#fb923c"/>
+<line x1="232" y1="138" x2="232" y2="178" stroke="#0284c7" stroke-width="5" stroke-linecap="round"/>
+<line x1="232" y1="178" x2="215" y2="192" stroke="#0f172a" stroke-width="4"/>
+<line x1="232" y1="178" x2="245" y2="192" stroke="#0f172a" stroke-width="4"/>
+<line x1="120" y1="62" x2="340" y2="62" stroke="#0284c7" stroke-width="3" marker-end="url(#arrBlue)"/>
+<text x="230" y="50" text-anchor="middle" font-size="13" font-weight="bold" fill="#0284c7">Xe chuyển động tới trước rồi PHANH GẤP</text>
+
+</svg>

@@ -1,0 +1,876 @@
+{
+  "id": 10,
+  "slug": "cac-lenh-xu-ly-xau-ki-tu",
+  "number": "10",
+  "title": "Các lệnh và phương thức xử lý Xâu kí tự",
+  "subtitle": "Toán tử in, tìm kiếm find(), tách từ split(), ghép xâu join(), chuẩn hóa strip/replace/title",
+  "category": "CHƯƠNG 3: DANH SÁCH & XÂU KÍ TỰ",
+  "sgk_ref": "SGK Tin học 10 KNTT – Bài 25",
+  "xp": 85,
+  "summary": "Thành thạo bộ công cụ xử lý văn bản mạnh mẽ của Python: kiểm tra xâu con (in), tìm vị trí (find), tách xâu thành danh sách từ (split), ghép danh sách thành xâu (join) và chuẩn hóa văn bản.",
+  "objectives": {
+    "knowledge": [
+      "Hiểu tác dụng của toán tử `in` và phương thức `find()` (trả về vị trí đầu tiên hoặc `-1` nếu không thấy).",
+      "Nắm vững cặp phương thức ngược nhau `split()` (`str` → `list`) và `join()` (`list` → `str`).",
+      "Biết dùng `strip()`, `replace()`, `upper()`, `lower()`, `title()`, `count()` và nhớ mọi phương thức đều trả về xâu mới."
+    ],
+    "skills": [
+      "Chuẩn hóa họ tên, đếm số từ, tìm từ dài nhất, đảo thứ tự từ trong câu và tách dữ liệu phân cách bằng dấu phẩy/chấm phẩy."
+    ],
+    "attitude": [
+      "Chủ động làm sạch và chuẩn hóa dữ liệu văn bản trước khi xử lý."
+    ]
+  },
+  "theory_sections": [
+    {
+      "heading": "1. Đường ống xử lý Xâu: in, find(), split() và join()",
+      "content": "<p class=\"leading-relaxed\">Cặp phương thức <code>split()</code> và <code>join()</code> là cầu nối giữa <strong>Xâu kí tự (<code>str</code>)</strong> và <strong>Danh sách (<code>list</code>)</strong>, giúp xử lý văn bản cực nhanh:</p><figure class=\"my-4 p-3 rounded-2xl bg-slate-950/90 border border-slate-800/90 text-center\"><img src=\"assets/images/python/hinh_py_b10.svg\" alt=\"Hình 10.1: Đường ống chuyển đổi str ↔ list với split(), join(), find() và chuẩn hóa văn bản\" class=\"mx-auto rounded-xl max-w-full shadow-lg\" loading=\"lazy\"><figcaption class=\"caption-text italic text-slate-400 mt-2\">Hình 10.1: Đường ống chuyển đổi str ↔ list với split(), join(), find() và chuẩn hóa văn bản</figcaption></figure>"
+    },
+    {
+      "heading": "2. Kĩ thuật chuẩn hóa văn bản chuẩn thực tế",
+      "content": "<ul class=\"list-disc pl-5 space-y-1.5 text-slate-200\"><li><strong>Xóa mọi dấu cách thừa + viết hoa đầu từ:</strong> <code>\" \".join(s.split()).title()</code>.</li><li><strong>Đếm số từ chính xác:</strong> <code>len(s.split())</code>.</li><li><strong>Tìm kiếm an toàn:</strong> <code>s.find(sub)</code> trả về chỉ số đầu tiên (hoặc <code>-1</code> nếu không thấy, không gây lỗi).</li><li><strong>Lưu ý:</strong> Vì xâu bất biến nên luôn phải <strong>gán lại kết quả</strong>: <code>s = s.replace(\"a\", \"b\")</code>.</li></ul>",
+      "code_sample": "# Chuẩn hóa họ tên và tách Họ đệm + Tên\nraw = input()\nwords = raw.split()\nchuan = \" \".join(words).title()\nparts = chuan.split()\nprint(\"Chuan hoa:\", chuan)\nprint(\"Ho dem:\", \" \".join(parts[:-1]))\nprint(\"Ten:\", parts[-1])",
+      "sample_stdin": "   ngUYen    miNh    anH   \n",
+      "sample_output": "Chuan hoa: Nguyen Minh Anh\nHo dem: Nguyen Minh\nTen: Anh"
+    }
+  ],
+  "practice": {
+    "code_samples": [
+      {
+        "title": "Code mẫu 1: Đảo ngược thứ tự các từ trong câu",
+        "description": "Tách từ bằng split(), đảo danh sách [::-1] rồi ghép lại bằng join().",
+        "code": "cau = input()\ntu = cau.split()\nprint(\"So tu:\", len(tu))\nprint(\"Dao tu:\", \" \".join(tu[::-1]))",
+        "sample_stdin": "Hoc lap trinh Python rat vui\n",
+        "output": "So tu: 6\nDao tu: vui rat Python trinh lap Hoc"
+      },
+      {
+        "title": "Code mẫu 2: Tìm vị trí và thay thế từ khóa trong đoạn văn",
+        "description": "Minh họa find() và replace().",
+        "code": "s = input()\npos = s.find(\"Python\")\nprint(\"Vi tri Python:\", pos)\nprint(\"Sau thay the:\", s.replace(\"Python\", \"Python 3\"))",
+        "sample_stdin": "Em yeu ngon ngu Python\n",
+        "output": "Vi tri Python: 16\nSau thay the: Em yeu ngon ngu Python 3"
+      }
+    ],
+    "exercises": [
+      {
+        "id": 1,
+        "level": "Mức 1 (Nhận biết)",
+        "title": "Bài 1: Đếm số từ và chuẩn hóa khoảng trắng",
+        "description": "Nhập một câu bất kỳ có thể chứa nhiều khoảng trắng thừa ở đầu, cuối và giữa các từ. In dòng 1 là số lượng từ, dòng 2 là câu đã xóa mọi khoảng trắng thừa.",
+        "sample_input": "   Hoc   lap   trinh   Python  ",
+        "sample_output": "4\nHoc lap trinh Python",
+        "starter_code": "s = input()\n# Dùng split() và \" \".join(...):\n",
+        "hint": "words = s.split(); print(len(words)); print(\" \".join(words))",
+        "test_cases": [
+          {
+            "input": "   Hoc   lap   trinh   Python  \n",
+            "expected": "4\nHoc lap trinh Python"
+          },
+          {
+            "input": "Xin chao\n",
+            "expected": "2\nXin chao"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "level": "Mức 2 (Thông hiểu)",
+        "title": "Bài 2: Kiểm tra và tìm vị trí xâu con",
+        "description": "Dòng 1 nhập xâu gốc `s`, dòng 2 nhập xâu con `sub`. In dòng 1 là `TIM THAY` nếu `sub` xuất hiện trong `s`, ngược lại `KHONG THAY`; dòng 2 in vị trí đầu tiên bằng `find()` (hoặc `-1`).",
+        "sample_input": "Lap trinh Python co ban\nPython",
+        "sample_output": "TIM THAY\n10",
+        "starter_code": "s = input()\nsub = input()\n# Dùng find() để kiểm tra và lấy vị trí:\n",
+        "hint": "pos = s.find(sub); nếu pos != -1 in TIM THAY ngược lại KHONG THAY.",
+        "test_cases": [
+          {
+            "input": "Lap trinh Python co ban\nPython\n",
+            "expected": "TIM THAY\n10"
+          },
+          {
+            "input": "Lap trinh Python\nJava\n",
+            "expected": "KHONG THAY\n-1"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "level": "Mức 3 (Vận dụng thấp)",
+        "title": "Bài 3: Chuẩn hóa Họ và Tên",
+        "description": "Nhập một xâu họ tên lộn xộn chữ hoa/thường và dấu cách thừa. In ra họ tên đã chuẩn hóa (đúng 1 dấu cách giữa các từ, viết hoa chữ cái đầu mỗi từ).",
+        "sample_input": "  tRan   tHi   mAi   aNh ",
+        "sample_output": "Tran Thi Mai Anh",
+        "starter_code": "s = input()\n# Gợi ý: \" \".join(s.split()).title()\n",
+        "hint": "Dùng split(), join() và title().",
+        "test_cases": [
+          {
+            "input": "  tRan   tHi   mAi   aNh \n",
+            "expected": "Tran Thi Mai Anh"
+          },
+          {
+            "input": "NGUYEN van nam\n",
+            "expected": "Nguyen Van Nam"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "level": "Mức 4 (Vận dụng)",
+        "title": "Bài 4: Đảo ngược thứ tự các từ và thay dấu cách bằng dấu gạch nối",
+        "description": "Nhập một câu. Đảo ngược thứ tự các từ trong câu rồi ghép chúng lại bằng dấu gạch nối `-` (không có dấu cách thừa).",
+        "sample_input": "  Toi   hoc   Python  ",
+        "sample_output": "Python-hoc-Toi",
+        "starter_code": "s = input()\n# Tách từ, đảo thứ tự [::-1] rồi \"-\".join(...):\n",
+        "hint": "print(\"-\".join(s.split()[::-1]))",
+        "test_cases": [
+          {
+            "input": "  Toi   hoc   Python  \n",
+            "expected": "Python-hoc-Toi"
+          },
+          {
+            "input": "Mot Hai Ba Bon\n",
+            "expected": "Bon-Ba-Hai-Mot"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "level": "Mức 5 (Vận dụng cao)",
+        "title": "Bài 5: Tìm từ dài nhất trong câu",
+        "description": "Nhập một câu gồm ít nhất 1 từ. Tìm và in ra từ có độ dài lớn nhất (nếu nhiều từ cùng độ dài lớn nhất thì lấy từ xuất hiện đầu tiên), dòng 2 in độ dài của từ đó.",
+        "sample_input": "Hoc lap trinh Python thu vi",
+        "sample_output": "Python\n6",
+        "starter_code": "s = input()\n# Tách danh sách từ bằng split() rồi duyệt tìm từ dài nhất:\n",
+        "hint": "Khởi tạo best = words[0]; duyệt w in words: if len(w) > len(best): best = w.",
+        "test_cases": [
+          {
+            "input": "Hoc lap trinh Python thu vi\n",
+            "expected": "Python\n6"
+          },
+          {
+            "input": "An Binh Chi\n",
+            "expected": "Binh\n4"
+          },
+          {
+            "input": "code test run\n",
+            "expected": "code\n4"
+          }
+        ]
+      }
+    ]
+  },
+  "exam": {
+    "mcq_questions": [
+      {
+        "id": 1,
+        "question": "Toán tử `in` khi dùng giữa hai xâu (`\"hoc\" in \"Tin hoc 10\"`) trả về kết quả nào?",
+        "options": [
+          "\"hoc\"",
+          "True",
+          "False",
+          "4"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 2,
+        "question": "Phương thức `s.find(sub)` trả về giá trị gì nếu tìm thấy xâu con `sub` trong `s`?",
+        "options": [
+          "Vị trí (chỉ số) xuất hiện ĐẦU TIÊN của xâu con `sub` trong `s`",
+          "Số lần xuất hiện của `sub`",
+          "True",
+          "Danh sách tất cả vị trí"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 3,
+        "question": "Nếu KHÔNG tìm thấy xâu con `sub` trong `s`, phương thức `s.find(sub)` trả về giá trị nào?",
+        "options": [
+          "0",
+          "-1",
+          "False",
+          "Báo lỗi ValueError"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 4,
+        "question": "Phương thức `s.split()` (không truyền đối số) có tác dụng gì?",
+        "options": [
+          "Tách xâu `s` theo các khoảng trắng (tự bỏ qua nhiều dấu cách thừa) thành một danh sách các từ (`list`)",
+          "Nối các từ thành một xâu",
+          "Đảo ngược xâu",
+          "Xóa toàn bộ chữ cái trong xâu"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 5,
+        "question": "Kết quả của `\"An,Binh,Chi\".split(\",\")` là gì?",
+        "options": [
+          "\"An Binh Chi\"",
+          "3",
+          "[\"An,\", \"Binh,\", \"Chi\"]",
+          "[\"An\", \"Binh\", \"Chi\"]"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 6,
+        "question": "Phương thức `\"-\".join([\"20\", \"11\", \"2026\"])` trả về kết quả nào?",
+        "options": [
+          "\"-20-11-2026-\"",
+          "\"20-11-2026\"",
+          "\"20112026\"",
+          "[\"20-11-2026\"]"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 7,
+        "question": "Cho `s = \"  Python 10  \"`. Phương thức `s.strip()` trả về xâu nào?",
+        "options": [
+          "\"  Python 10\"",
+          "\"Python 10\"",
+          "\"Python10\"",
+          "\"Python 10  \""
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 8,
+        "question": "Phương thức `\"Hoc Python\".replace(\"Python\", \"Tin 10\")` trả về kết quả nào?",
+        "options": [
+          "\"Tin 10\"",
+          "Báo lỗi vì xâu bất biến",
+          "\"Hoc Tin 10\"",
+          "\"Hoc Python\""
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 9,
+        "question": "Cho `s = \"   Nguyen    Van   An   \"`. Lệnh nào chuẩn hóa xóa hết khoảng trắng thừa ở hai đầu và giữa các từ thành `\"Nguyen Van An\"`?",
+        "options": [
+          "s.strip()",
+          "s.split()",
+          "s.replace(\" \", \"\")",
+          "\" \".join(s.split())"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 10,
+        "question": "Kết quả của `\"abcabc\".find(\"bc\", 2)` (tìm từ vị trí chỉ số 2 trở đi) là bao nhiêu?",
+        "options": [
+          "-1",
+          "1",
+          "4",
+          "2"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 11,
+        "question": "Điều gì xảy ra nếu gọi `\"-\".join([1, 2, 3])` (danh sách chứa số `int` thay vì `str`)?",
+        "options": [
+          "Trả về 6",
+          "Trả về \"1-2-3\"",
+          "Báo lỗi TypeError vì các phần tử truyền vào join() bắt buộc phải là kiểu str",
+          "Trả về [1, 2, 3]"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 12,
+        "question": "Cho `s = \"lap trinh python\"`. Kết quả của `s.title()` là gì?",
+        "options": [
+          "\"Lap trinh python\"",
+          "\"lap trinh python\"",
+          "\"LAP TRINH PYTHON\"",
+          "\"Lap Trinh Python\""
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 13,
+        "question": "Cho `s = \"banana\"`. Phương thức `s.count(\"a\")` trả về bao nhiêu?",
+        "options": [
+          "6",
+          "2",
+          "3",
+          "1"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 14,
+        "question": "Kết quả của `\"TinHoc\".lower()` và `\"TinHoc\".upper()` lần lượt là gì?",
+        "options": [
+          "\"tinhoc\" và \"TINHOC\"",
+          "\"Tinhoc\" và \"TinhoC\"",
+          "Không thay đổi",
+          "\"TINHOC\" và \"tinhoc\""
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 15,
+        "question": "Để đếm SỐ TỪ trong một câu `s = \"  Hoc   lap  trinh  Python \"`, biểu thức ngắn và chính xác nhất là gì?",
+        "options": [
+          "len(s.split())",
+          "len(s)",
+          "s.find(' ')",
+          "s.count(\" \") + 1"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 16,
+        "question": "Cho `s = \"bai_tap.py\"`. Phương thức nào kiểm tra nhanh xâu `s` có kết thúc bằng `\".py\"` không?",
+        "options": [
+          "s.split(\".py\")",
+          "s.startswith(\".py\")",
+          "s.join(\".py\")",
+          "s.endswith(\".py\")"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 17,
+        "question": "Cho `s = \"10-20-30\"`. Lệnh `s.replace(\"-\", \"+\")` làm biến `s` gốc thay đổi như thế nào?",
+        "options": [
+          "Biến s gốc tự đổi thành \"10+20+30\"",
+          "s trở thành rỗng",
+          "s trở thành list",
+          "Biến s gốc KHÔNG thay đổi (vẫn là \"10-20-30\") trừ khi gán lại s = s.replace(...)"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 18,
+        "question": "Cho `ho_ten = \"Nguyen Minh Anh\"`. Để lấy TÊN (từ cuối cùng: `\"Anh\"`), biểu thức nào gọn và đúng nhất?",
+        "options": [
+          "ho_ten[0]",
+          "ho_ten.split()[0]",
+          "ho_ten[-1]",
+          "ho_ten.split()[-1]"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 19,
+        "question": "Cho `s = \"Python\"`. Kết quả của `\"py\" in s` là gì?",
+        "options": [
+          "False (vì phân biệt chữ hoa P và chữ thường p)",
+          "True",
+          "0",
+          "-1"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 20,
+        "question": "Cho `s = \"a,,b\"`. Kết quả của `s.split(\",\")` là danh sách nào?",
+        "options": [
+          "[\"a\", \"\", \"b\"]",
+          "[\"a,\", \",b\"]",
+          "[\"a,,b\"]",
+          "[\"a\", \"b\"]"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 21,
+        "question": "Phương thức `s.lstrip()` khác `s.strip()` ở điểm nào?",
+        "options": [
+          "Giống hệt nhau",
+          "lstrip() chỉ xóa khoảng trắng ở đầu bên trái; strip() xóa ở cả hai đầu trái và phải",
+          "lstrip() xóa ở bên phải",
+          "lstrip() chuyển thành danh sách"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 22,
+        "question": "Cho `s = \"1 2 3 4\"`. Giá trị của `sum(map(int, s.split()))` là bao nhiêu?",
+        "options": [
+          "Lỗi",
+          "10",
+          "1234",
+          "4"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 23,
+        "question": "Biểu thức `\" \".join([\"Xin\", \"chao\", \"cac\", \"ban\"])` có độ dài bằng bao nhiêu?",
+        "options": [
+          "17",
+          "13",
+          "16",
+          "4"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 24,
+        "question": "Cho `s = \"Lap trinh Python co ban\"`. Biểu thức `s.find(\"Python\")` trả về số mấy?",
+        "options": [
+          "10",
+          "11",
+          "-1",
+          "9"
+        ],
+        "level": "Hiểu"
+      }
+    ],
+    "true_false_questions": [
+      {
+        "id": 1,
+        "question": "Xét các phương thức `find()`, `split()`, `join()` trên xâu kí tự:",
+        "context": "Xét các phương thức `find()`, `split()`, `join()` trên xâu kí tự:",
+        "items": [
+          {
+            "id": "a",
+            "text": "`\"Tin hoc\".find(\"Toan\")` trả về `-1`.",
+            "statement": "`\"Tin hoc\".find(\"Toan\")` trả về `-1`."
+          },
+          {
+            "id": "b",
+            "text": "`\"a b c\".split()` trả về danh sách `['a', 'b', 'c']`.",
+            "statement": "`\"a b c\".split()` trả về danh sách `['a', 'b', 'c']`."
+          },
+          {
+            "id": "c",
+            "text": "`\"-\".join(['a', 'b', 'c'])` trả về xâu `\"a-b-c\"`.",
+            "statement": "`\"-\".join(['a', 'b', 'c'])` trả về xâu `\"a-b-c\"`."
+          },
+          {
+            "id": "d",
+            "text": "Phương thức `s.replace('a', 'b')` sửa trực tiếp nội dung xâu `s` mà không cần gán lại.",
+            "statement": "Phương thức `s.replace('a', 'b')` sửa trực tiếp nội dung xâu `s` mà không cần gán lại."
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "question": "Cho xâu họ tên chưa chuẩn hóa `raw = \"   nGuYen   vAn   aN  \"` và lệnh `chuan = \" \".join(raw.split()).title()`:",
+        "context": "Cho xâu họ tên chưa chuẩn hóa `raw = \"   nGuYen   vAn   aN  \"` và lệnh `chuan = \" \".join(raw.split()).title()`:",
+        "items": [
+          {
+            "id": "a",
+            "text": "`raw.split()` tạo ra danh sách gồm đúng 3 từ `['nGuYen', 'vAn', 'aN']`.",
+            "statement": "`raw.split()` tạo ra danh sách gồm đúng 3 từ `['nGuYen', 'vAn', 'aN']`."
+          },
+          {
+            "id": "b",
+            "text": "Biến `chuan` có giá trị là `\"Nguyen Van An\"`.",
+            "statement": "Biến `chuan` có giá trị là `\"Nguyen Van An\"`."
+          },
+          {
+            "id": "c",
+            "text": "Họ của người này là `chuan.split()[0]` tức `\"Nguyen\"`.",
+            "statement": "Họ của người này là `chuan.split()[0]` tức `\"Nguyen\"`."
+          },
+          {
+            "id": "d",
+            "text": "Giá trị của `chuan.find(\"An\")` là `-1`.",
+            "statement": "Giá trị của `chuan.find(\"An\")` là `-1`."
+          }
+        ]
+      }
+    ],
+    "short_answer_questions": [
+      {
+        "id": 1,
+        "question": "Cho `s = \"  Hoc   Python   that   vui  \"`. Giá trị của `len(s.split())` (số từ) là bao nhiêu?"
+      },
+      {
+        "id": 2,
+        "question": "Cho `s = \"Lap trinh Python\"`. Giá trị của `s.find(\"trinh\")` là bao nhiêu?"
+      },
+      {
+        "id": 3,
+        "question": "Cho `s = \"ababa\"`. Giá trị của `s.count(\"a\") + s.find(\"z\")` là bao nhiêu?"
+      },
+      {
+        "id": 4,
+        "question": "Cho `s = \"10,20,30,40\"`. Tổng các số nguyên sau khi tách bằng `s.split(\",\")` là bao nhiêu?"
+      }
+    ]
+  },
+  "homework": {
+    "essay": [
+      {
+        "id": 1,
+        "title": "Bài 1: Tạo mã viết tắt từ cụm từ",
+        "description": "Nhập cụm từ (ví dụ `Trung Hoc Pho Thong`). Lấy chữ cái đầu tiên (in hoa) của mỗi từ ghép lại thành mã viết tắt (`THPT`).",
+        "question": "Nhập cụm từ (ví dụ `Trung Hoc Pho Thong`). Lấy chữ cái đầu tiên (in hoa) của mỗi từ ghép lại thành mã viết tắt (`THPT`).",
+        "sample_input": "  trung hoc pho thong \n",
+        "sample_output": "THPT",
+        "hint": "Duyệt w in s.split(), lấy w[0].upper() rồi join."
+      },
+      {
+        "id": 2,
+        "title": "Bài 2: Tách danh sách điểm phân cách bởi dấu chấm phẩy và tính trung bình",
+        "description": "Nhập một xâu điểm dạng `8.5;7.0;9.5;8.0`. Tách bằng `split(';')`, tính trung bình cộng làm tròn 2 chữ số thập phân.",
+        "question": "Nhập một xâu điểm dạng `8.5;7.0;9.5;8.0`. Tách bằng `split(';')`, tính trung bình cộng làm tròn 2 chữ số thập phân.",
+        "sample_input": "8.5;7.0;9.5;8.0\n",
+        "sample_output": "8.25",
+        "hint": "nums = list(map(float, input().split(';')))"
+      },
+      {
+        "id": 3,
+        "title": "Bài 3: Thay thế tất cả khoảng trắng bằng dấu gạch dưới và chuyển chữ thường",
+        "description": "Nhập tiêu đề bài viết, tạo dạng đường dẫn thân thiện (slug đơn giản): xóa cách thừa, chuyển thường, thay khoảng trắng thành `_`.",
+        "question": "Nhập tiêu đề bài viết, tạo dạng đường dẫn thân thiện (slug đơn giản): xóa cách thừa, chuyển thường, thay khoảng trắng thành `_`.",
+        "sample_input": "  Hoc Python Co Ban 2026 \n",
+        "sample_output": "hoc_python_co_ban_2026",
+        "hint": "print(\"_\".join(input().lower().split()))"
+      }
+    ],
+    "exam": {
+      "mcq_questions": [
+        {
+          "id": 1,
+          "question": "Kết quả của `\"Python\".find(\"P\")` là bao nhiêu?",
+          "options": [
+            "1",
+            "0",
+            "-1",
+            "True"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 2,
+          "question": "Kết quả của `\"Python\".find(\"p\")` là bao nhiêu?",
+          "options": [
+            "1",
+            "False",
+            "-1",
+            "0"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 3,
+          "question": "Kết quả của `\"1:2:3\".split(\":\")` là gì?",
+          "options": [
+            "[1, 2, 3]",
+            "[\"1\", \"2\", \"3\"]",
+            "\"1 2 3\"",
+            "3"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 4,
+          "question": "Kết quả của `\"\".join([\"P\", \"y\", \"3\"])` là gì?",
+          "options": [
+            "\"P y 3\"",
+            "\"Py3\"",
+            "[\"Py3\"]",
+            "Lỗi"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 5,
+          "question": "Phương thức `\"  abc  \".rstrip()` trả về xâu nào?",
+          "options": [
+            "\"  abc  \"",
+            "\"abc  \"",
+            "\"abc\"",
+            "\"  abc\""
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 6,
+          "question": "Cho `s = \"aaa\"`. Lệnh `s.replace(\"a\", \"b\", 2)` trả về xâu nào?",
+          "options": [
+            "\"bbb\"",
+            "\"bba\"",
+            "\"baa\"",
+            "\"abb\""
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 7,
+          "question": "Kiểm tra chuỗi `email` có bắt đầu bằng `\"hs_\"` dùng phương thức nào?",
+          "options": [
+            "email.strip(\"hs_\")",
+            "email.split(\"hs_\")",
+            "email.endswith(\"hs_\")",
+            "email.startswith(\"hs_\")"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 8,
+          "question": "Cho `ds = [\"Toan\", \"Ly\", \"Hoa\"]`. Để in `Toan, Ly, Hoa`, lệnh nào gọn nhất?",
+          "options": [
+            "print(ds.split(\", \"))",
+            "print(ds + \", \")",
+            "print(ds.find(\", \"))",
+            "print(\", \".join(ds))"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 9,
+          "question": "Cho `s = \"a b c d\"`. Giá trị của `s.split(\" \", 2)` (tách tối đa 2 lần) là gì?",
+          "options": [
+            "[\"a\", \"b c d\"]",
+            "[\"a\", \"b\", \"c d\"]",
+            "[\"a\", \"b\", \"c\", \"d\"]",
+            "[\"a b\", \"c d\"]"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 10,
+          "question": "Biểu thức `\"\" in \"Python\"` trả về gì?",
+          "options": [
+            "True",
+            "False",
+            "-1",
+            "Lỗi"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 11,
+          "question": "Cho `s = \"Hello World\"`. Lệnh `s.replace(\" \", \"_\")` trả về gì?",
+          "options": [
+            "\"Hello_World\"",
+            "\"_Hello_World_\"",
+            "Lỗi",
+            "\"HelloWorld\""
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 12,
+          "question": "Nếu `s = \"100;200;300\"`, cách lấy số lớn nhất trong 3 số này là gì?",
+          "options": [
+            "int(s.split(\";\"))",
+            "s.max(\";\")",
+            "max(map(int, s.split(\";\")))",
+            "max(s)"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 13,
+          "question": "Cho `s = \"banana\"`. Phương thức `s.rfind(\"a\")` (tìm từ phải sang trái) trả về chỉ số nào?",
+          "options": [
+            "1",
+            "3",
+            "-1",
+            "5"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 14,
+          "question": "Chuỗi `\"hoc sinh\".capitalize()` trả về xâu nào?",
+          "options": [
+            "\"Hoc Sinh\"",
+            "\"HOC SINH\"",
+            "\"Hoc sinh\"",
+            "\"hoc sinh\""
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 15,
+          "question": "Cho `s = \"   \"` (3 dấu cách). Kết quả của `s.split()` là gì?",
+          "options": [
+            "[\"   \"]",
+            "Lỗi",
+            "[] (danh sách rỗng)",
+            "[\"\", \"\", \"\"]"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 16,
+          "question": "Để đếm số lần xuất hiện của từ `\"python\"` trong văn bản `s` (không phân biệt hoa/thường), cách viết nào chính xác?",
+          "options": [
+            "s.replace(\"python\", \"\")",
+            "len(s)",
+            "s.lower().split().count(\"python\")",
+            "s.find(\"python\")"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 17,
+          "question": "Cho `path = \"C:/hoc/bai10.py\"`. Lệnh `path.split(\"/\")[-1]` trả về gì?",
+          "options": [
+            "\"hoc\"",
+            "\".py\"",
+            "\"C:\"",
+            "\"bai10.py\""
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 18,
+          "question": "Biểu thức `\" - \".join(\"ABC\")` trả về xâu nào?",
+          "options": [
+            "\"A - B - C\"",
+            "\" - ABC - \"",
+            "Lỗi vì ABC không phải list",
+            "\"ABC\""
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 19,
+          "question": "Cho `s = \"Tin hoc 10\"`. Giá trị của `\" \".join(s.split()[::-1])` là gì?",
+          "options": [
+            "\"10 hoc Tin\"",
+            "\"Tin hoc 10\"",
+            "\"01 coh niT\"",
+            "\"10 Tin hoc\""
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 20,
+          "question": "Trong hai lệnh `s.find(x)` và `s.index(x)`, khi `x` KHÔNG có trong `s`, sự khác nhau là gì?",
+          "options": [
+            "Cả hai trả về -1",
+            "find() trả về -1 còn index() báo lỗi ValueError",
+            "index() trả về -1 còn find() báo lỗi",
+            "Cả hai trả về False"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 21,
+          "question": "Cho `s = \"xxHelloxx\"`. Lệnh `s.strip(\"x\")` trả về gì?",
+          "options": [
+            "\"Hello\"",
+            "\"xxHello\"",
+            "\"xxHelloxx\"",
+            "\"Helloxx\""
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 22,
+          "question": "Cho `s = \"a b  c\"`. So sánh `len(s.split())` và `len(s.split(\" \"))`:",
+          "options": [
+            "Cả hai đều báo lỗi",
+            "Cả hai đều bằng 4",
+            "len(s.split()) bằng 3 còn len(s.split(\" \")) bằng 4 (vì có phần tử rỗng giữa 2 dấu cách)",
+            "Cả hai đều bằng 3"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 23,
+          "question": "Cho `s = \"Viet Nam\"`. Biểu thức `s.lower().startswith(\"viet\")` trả về gì?",
+          "options": [
+            "True",
+            "0",
+            "False",
+            "\"viet\""
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 24,
+          "question": "Muốn tách Họ và Tên từ `\"Tran Thi Minh Thu\"` thành Họ đệm `\"Tran Thi Minh\"` và Tên `\"Thu\"`, cách gọn nhất là gì?",
+          "options": [
+            "ho_dem, ten = s.split()",
+            "ten = s[0]",
+            "ho_dem = s[:4]; ten = s[5:]",
+            "w = s.split(); ho_dem = \" \".join(w[:-1]); ten = w[-1]"
+          ],
+          "level": "Vận dụng"
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "question": "Xét sự khác nhau giữa `s.split()` và `s.split(\" \")` với `s = \"a  b\"` (2 dấu cách ở giữa):",
+          "context": "Xét sự khác nhau giữa `s.split()` và `s.split(\" \")` với `s = \"a  b\"` (2 dấu cách ở giữa):",
+          "items": [
+            {
+              "id": "a",
+              "text": "`s.split()` trả về `['a', 'b']` có độ dài 2.",
+              "statement": "`s.split()` trả về `['a', 'b']` có độ dài 2."
+            },
+            {
+              "id": "b",
+              "text": "`s.split(\" \")` trả về `['a', '', 'b']` có độ dài 3.",
+              "statement": "`s.split(\" \")` trả về `['a', '', 'b']` có độ dài 3."
+            },
+            {
+              "id": "c",
+              "text": "`\" \".join(s.split())` trả về `\"a b\"` (đã chuẩn hóa còn 1 dấu cách).",
+              "statement": "`\" \".join(s.split())` trả về `\"a b\"` (đã chuẩn hóa còn 1 dấu cách)."
+            },
+            {
+              "id": "d",
+              "text": "`\" \".join([1, 2])` trả về `\"1 2\"`.",
+              "statement": "`\" \".join([1, 2])` trả về `\"1 2\"`."
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "question": "Xét đoạn mã đếm và thay thế trên `s = \"hoc lap trinh hoc python\"`:",
+          "context": "Xét đoạn mã đếm và thay thế trên `s = \"hoc lap trinh hoc python\"`:",
+          "items": [
+            {
+              "id": "a",
+              "text": "`s.count(\"hoc\")` bằng `2`.",
+              "statement": "`s.count(\"hoc\")` bằng `2`."
+            },
+            {
+              "id": "b",
+              "text": "`s.find(\"hoc\")` bằng `0`.",
+              "statement": "`s.find(\"hoc\")` bằng `0`."
+            },
+            {
+              "id": "c",
+              "text": "`s.find(\"hoc\", 1)` bằng `14`.",
+              "statement": "`s.find(\"hoc\", 1)` bằng `14`."
+            },
+            {
+              "id": "d",
+              "text": "Sau `s.replace(\"hoc\", \"yeu\")` (không gán lại), `s` trở thành `\"yeu lap trinh yeu python\"`.",
+              "statement": "Sau `s.replace(\"hoc\", \"yeu\")` (không gán lại), `s` trở thành `\"yeu lap trinh yeu python\"`."
+            }
+          ]
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "question": "Cho `s = \"5;15;25;35\"`. Tổng các số nguyên sau khi tách bởi dấu `;` là bao nhiêu?"
+        },
+        {
+          "id": 2,
+          "question": "Cho `s = \"  Toi   yeu   lap   trinh   Python  \"`. Câu này có bao nhiêu từ?"
+        },
+        {
+          "id": 3,
+          "question": "Cho `s = \"abcdefabc\"`. Giá trị của `s.find(\"abc\", 1)` là bao nhiêu?"
+        },
+        {
+          "id": 4,
+          "question": "Cho `s = \"Python\"`. Độ dài của xâu `\"-\".join(s)` là bao nhiêu?"
+        }
+      ]
+    }
+  }
+}

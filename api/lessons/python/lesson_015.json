@@ -1,0 +1,902 @@
+{
+  "id": 15,
+  "slug": "kiem-thu-va-go-loi-chuong-trinh",
+  "number": "15",
+  "title": "Kiểm thử và gỡ lỗi chương trình",
+  "subtitle": "Thiết kế bộ test tiêu biểu/biên/ngoại lệ, truy vết print-debugging, Breakpoint, assert và sửa lỗi thực chiến",
+  "category": "CHƯƠNG 5: GỠ LỖI, KIỂM THỬ & TỔNG HỢP",
+  "sgk_ref": "SGK Tin học 10 KNTT – Bài 30",
+  "xp": 90,
+  "summary": "Làm chủ quy trình kiểm thử và gỡ lỗi 4 bước: xây dựng bộ test bao phủ trường hợp biên, truy vết giá trị biến trung gian, sử dụng Breakpoint/assert và sửa triệt để các lỗi lôgic kinh điển.",
+  "objectives": {
+    "knowledge": [
+      "Hiểu vai trò của bộ dữ liệu kiểm thử gồm: dữ liệu tiêu biểu, giá trị biên (0, 1, âm, rỗng) và trường hợp ngoại lệ.",
+      "Nắm được các phương pháp gỡ lỗi: đọc Traceback, in giá trị trung gian (`print`), đặt điểm dừng (Breakpoint) và kiểm tra tự động bằng `assert`."
+    ],
+    "skills": [
+      "Phát hiện và sửa được các lỗi lôgic kinh điển (khởi tạo `max=0`, `range(1, n)` lệch 1, quên biên `n=0/1`, xóa phần tử khi đang duyệt list)."
+    ],
+    "attitude": [
+      "Luôn tự kiểm chứng chương trình bằng nhiều bộ test trước khi nộp bài."
+    ]
+  },
+  "theory_sections": [
+    {
+      "heading": "1. Quy trình Kiểm thử (Testing) & Gỡ lỗi (Debugging) 4 bước",
+      "content": "<p class=\"leading-relaxed\">Một chương trình chạy êm không báo lỗi đỏ <strong>chưa chắc đã đúng</strong>. Lập trình viên chuyên nghiệp luôn kiểm chứng qua quy trình 4 bước với bộ test đa dạng:</p><figure class=\"my-4 p-3 rounded-2xl bg-slate-950/90 border border-slate-800/90 text-center\"><img src=\"assets/images/python/hinh_py_b15.svg\" alt=\"Hình 15.1: Quy trình Kiểm thử & Gỡ lỗi 4 bước cùng ví dụ bộ test giá trị biên\" class=\"mx-auto rounded-xl max-w-full shadow-lg\" loading=\"lazy\"><figcaption class=\"caption-text italic text-slate-400 mt-2\">Hình 15.1: Quy trình Kiểm thử & Gỡ lỗi 4 bước cùng ví dụ bộ test giá trị biên</figcaption></figure>"
+    },
+    {
+      "heading": "2. Năm lỗi lôgic kinh điển và kĩ thuật truy vết nhanh",
+      "content": "<ul class=\"list-disc pl-5 space-y-1.5 text-slate-200\"><li><strong>Lỗi khởi tạo <code>max = 0</code> / <code>min = 0</code>:</strong> Sai ngay khi danh sách toàn số âm (hoặc toàn số dương với min) → Luôn khởi tạo bằng <code>a[0]</code>.</li><li><strong>Lỗi lệch 1 (Off-by-one):</strong> Viết <code>range(1, n)</code> thay vì <code>range(1, n + 1)</code>, hoặc <code>range(2, int(n**0.5))</code> thiếu <code>+ 1</code>.</li><li><strong>Lỗi bỏ sót giá trị biên:</strong> Quên xử lý <code>n = 0</code>, <code>n = 1</code> hoặc danh sách rỗng <code>[]</code>.</li><li><strong>Lỗi sửa list khi đang duyệt:</strong> Không gọi <code>a.remove(x)</code> bên trong <code>for x in a:</code> — hãy tạo list mới.</li><li><strong>Công cụ truy vết nhanh:</strong> Dùng <code>print(f\"{i=}, {s=}\")</code> để theo dõi biến hoặc dùng <code>assert</code> kiểm tra tự động từng hàm.</li></ul>",
+      "code_sample": "# Dùng assert để tự động kiểm thử hàm tìm số lớn nhất trên cả test biên!\ndef tim_max(a):\n    m = a[0]  # Đúng: không khởi tạo m = 0!\n    for x in a:\n        if x > m:\n            m = x\n    return m\n\nassert tim_max([3, 9, 2]) == 9\nassert tim_max([-10, -3, -7]) == -3   # Test biên toàn số âm\nassert tim_max([42]) == 42            # Test biên 1 phần tử\nprint(\"Tat ca 3 bo test deu PASS!\")",
+      "sample_output": "Tat ca 3 bo test deu PASS!"
+    }
+  ],
+  "practice": {
+    "code_samples": [
+      {
+        "title": "Code mẫu 1: Truy vết vòng lặp bằng print() trung gian",
+        "description": "Quan sát giá trị biến i và s ở từng lượt để phát hiện bước sai.",
+        "code": "n = 5\ns = 0\nfor i in range(1, n + 1):\n    s += i * i\n    print(f\"Buoc i={i} -> s={s}\")\nprint(\"Ket qua cuoi:\", s)",
+        "sample_stdin": "",
+        "output": "Buoc i=1 -> s=1\nBuoc i=2 -> s=5\nBuoc i=3 -> s=14\nBuoc i=4 -> s=30\nBuoc i=5 -> s=55\nKet qua cuoi: 55"
+      },
+      {
+        "title": "Code mẫu 2: Tự kiểm thử hàm đếm chữ số gồm cả ca biên n = 0",
+        "description": "Minh họa xử lí đúng biên n = 0 và kiểm chứng bằng assert.",
+        "code": "def dem_chu_so(n):\n    n = abs(n)\n    if n == 0:\n        return 1\n    d = 0\n    while n > 0:\n        d += 1\n        n //= 10\n    return d\n\nfor val in [0, 7, 2026, -150]:\n    print(f\"dem_chu_so({val}) = {dem_chu_so(val)}\")",
+        "sample_stdin": "",
+        "output": "dem_chu_so(0) = 1\ndem_chu_so(7) = 1\ndem_chu_so(2026) = 4\ndem_chu_so(-150) = 3"
+      }
+    ],
+    "exercises": [
+      {
+        "id": 1,
+        "level": "Mức 1 (Nhận biết)",
+        "title": "Bài 1: Sửa lỗi khởi tạo cho hàm tìm số lớn nhất (kể cả số âm)",
+        "description": "Đoạn mã bị lỗi `m = 0` trong starter code sai khi nhập toàn số âm. Hãy gỡ lỗi để chương trình in ra đúng số lớn nhất cho mọi danh sách số nguyên (dương, âm, 1 phần tử).",
+        "sample_input": "-15 -4 -20 -9",
+        "sample_output": "-4",
+        "starter_code": "a = list(map(int, input().split()))\nm = 0  # <-- LỖI Ở ĐÂY! Hãy sửa lại\nfor x in a:\n    if x > m:\n        m = x\nprint(m)",
+        "hint": "Khởi tạo m = a[0] thay vì m = 0.",
+        "test_cases": [
+          {
+            "input": "-15 -4 -20 -9\n",
+            "expected": "-4"
+          },
+          {
+            "input": "3 12 7\n",
+            "expected": "12"
+          },
+          {
+            "input": "-100\n",
+            "expected": "-100"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "level": "Mức 2 (Thông hiểu)",
+        "title": "Bài 2: Gỡ lỗi biên n = 0 và số âm cho hàm đếm chữ số",
+        "description": "Nhập một số nguyên `n` bất kỳ (có thể dương, âm hoặc bằng `0`). Sửa lỗi để in ra đúng số lượng chữ số của `n` (ví dụ `0` có 1 chữ số, `-2026` có 4 chữ số).",
+        "sample_input": "0",
+        "sample_output": "1",
+        "starter_code": "n = int(input())\n# Xử lý abs(n) và trường hợp biên n == 0:\n",
+        "hint": "n = abs(n); nếu n == 0 in 1, ngược lại lặp while n > 0.",
+        "test_cases": [
+          {
+            "input": "0\n",
+            "expected": "1"
+          },
+          {
+            "input": "-2026\n",
+            "expected": "4"
+          },
+          {
+            "input": "7\n",
+            "expected": "1"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "level": "Mức 3 (Vận dụng thấp)",
+        "title": "Bài 3: Gỡ lỗi hàm kiểm tra số nguyên tố qua các ca biên",
+        "description": "Đoạn mã trong starter code có 2 lỗi kinh điển: quên kiểm tra `n < 2` và quên `+ 1` trong `range(2, int(n**0.5))` (khiến `n = 1, 4, 9` đều sai!). Hãy sửa hoàn chỉnh: nhập `n`, in `SNT` hoặc `KHONG`.",
+        "sample_input": "9",
+        "sample_output": "KHONG",
+        "starter_code": "def la_snt(n):\n    for i in range(2, int(n ** 0.5)):  # <-- Sửa lỗi biên và +1!\n        if n % i == 0:\n            return False\n    return True\n\nn = int(input())\nprint(\"SNT\" if la_snt(n) else \"KHONG\")",
+        "hint": "Thêm `if n < 2: return False` và đổi thành `range(2, int(n ** 0.5) + 1)`.",
+        "test_cases": [
+          {
+            "input": "1\n",
+            "expected": "KHONG"
+          },
+          {
+            "input": "2\n",
+            "expected": "SNT"
+          },
+          {
+            "input": "9\n",
+            "expected": "KHONG"
+          },
+          {
+            "input": "29\n",
+            "expected": "SNT"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "level": "Mức 4 (Vận dụng)",
+        "title": "Bài 4: Gỡ lỗi bỏ sót phần tử khi xóa tất cả số âm trong danh sách",
+        "description": "Đoạn mã gốc dùng `for x in a: if x < 0: a.remove(x)` bị bỏ sót khi có hai số âm đứng liền nhau. Hãy sửa lại để lọc bỏ triệt để mọi số âm và in các số còn lại (nếu rỗng in `RONG`).",
+        "sample_input": "-1 -2 5 -3 -4 8",
+        "sample_output": "5 8",
+        "starter_code": "a = list(map(int, input().split()))\n# Sửa lỗi: không xóa trực tiếp trên list đang duyệt!\n",
+        "hint": "kq = [x for x in a if x >= 0]; print(*kq) if kq else print(\"RONG\")",
+        "test_cases": [
+          {
+            "input": "-1 -2 5 -3 -4 8\n",
+            "expected": "5 8"
+          },
+          {
+            "input": "-5 -6 -7\n",
+            "expected": "RONG"
+          },
+          {
+            "input": "0 3 7\n",
+            "expected": "0 3 7"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "level": "Mức 5 (Vận dụng cao)",
+        "title": "Bài 5: Gỡ lỗi trọn bộ cho bài toán kiểm tra tam giác & phân loại",
+        "description": "Nhập 3 số thực `a, b, c` trên 3 dòng. Sửa tất cả lỗi biên (cạnh <= 0, tổng 2 cạnh == cạnh thứ 3) và phân loại: nếu không phải tam giác in `KHONG PHAI TAM GIAC`; nếu 3 cạnh bằng nhau in `TAM GIAC DEU`; nếu có 2 cạnh bằng nhau in `TAM GIAC CAN`; ngược lại in `TAM GIAC THUONG`.",
+        "sample_input": "1\n2\n3",
+        "sample_output": "KHONG PHAI TAM GIAC",
+        "starter_code": "a = float(input())\nb = float(input())\nc = float(input())\n# Kiểm tra dương, bất đẳng thức tam giác (dấu >), rồi phân loại đều -> cân -> thường:\n",
+        "hint": "Kiểm tra `a > 0 and b > 0 and c > 0 and a + b > c and a + c > b and b + c > a`; chú ý kiểm tra ĐỀU trước CÂN!",
+        "test_cases": [
+          {
+            "input": "1\n2\n3\n",
+            "expected": "KHONG PHAI TAM GIAC"
+          },
+          {
+            "input": "-3\n4\n5\n",
+            "expected": "KHONG PHAI TAM GIAC"
+          },
+          {
+            "input": "5\n5\n5\n",
+            "expected": "TAM GIAC DEU"
+          },
+          {
+            "input": "5\n5\n7\n",
+            "expected": "TAM GIAC CAN"
+          },
+          {
+            "input": "3\n4\n5\n",
+            "expected": "TAM GIAC THUONG"
+          }
+        ]
+      }
+    ]
+  },
+  "exam": {
+    "mcq_questions": [
+      {
+        "id": 1,
+        "question": "Mục đích chính của việc KIỂM THỬ (Testing) chương trình là gì?",
+        "options": [
+          "Đổi tên tệp .py sang .txt",
+          "Xóa hết chú thích trong tệp mã nguồn",
+          "Trang trí giao diện chương trình cho đẹp hơn",
+          "Chạy chương trình với nhiều bộ dữ liệu đầu vào để phát hiện lỗi và kiểm chứng kết quả đúng theo yêu cầu bài toán"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 2,
+        "question": "Gỡ lỗi (Debugging) là quá trình nào sau đây?",
+        "options": [
+          "Truy tìm nguyên nhân gốc rễ gây ra lỗi và chỉnh sửa mã nguồn cho đến khi chương trình chạy đúng toàn bộ test",
+          "Tắt thông báo lỗi của máy tính",
+          "Chỉ chạy thử đúng 1 bộ dữ liệu duy nhất",
+          "Viết thêm nhiều lỗi mới vào chương trình"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 3,
+        "question": "Một bộ dữ liệu kiểm thử (Test Suite) TỐT cần bao gồm những loại trường hợp nào?",
+        "options": [
+          "Chỉ toàn số âm",
+          "Chỉ thử với dữ liệu trong đề bài mẫu",
+          "Chỉ cần 1 dữ liệu dễ nhất",
+          "Dữ liệu tiêu biểu (bình thường), giá trị biên (boundary) và các trường hợp đặc biệt/ngoại lệ"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 4,
+        "question": "Để kiểm thử hàm kiểm tra số nguyên tố `la_snt(n)`, bộ dữ liệu kiểm thử nào ĐẦY ĐỦ nhất?",
+        "options": [
+          "Chỉ thử n = 7 và n = 11",
+          "n = -5, 0, 1 (biên/âm), n = 2 (SNT nhỏ nhất/chẵn), n = 7, 13 (SNT), n = 4, 9, 15 (hợp số)",
+          "Chỉ thử n = 2, 3, 5",
+          "Chỉ thử n = 10"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 5,
+        "question": "Kĩ thuật gỡ lỗi đơn giản và nhanh chóng nhất khi không dùng trình gỡ lỗi (Debugger) là gì?",
+        "options": [
+          "Chèn các lệnh `print()` in ra giá trị các biến trung gian tại từng bước quan trọng (print-debugging)",
+          "Xóa toàn bộ vòng lặp",
+          "Khởi động lại máy tính",
+          "Đoán ngẫu nhiên và sửa bừa"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 6,
+        "question": "Điểm dừng (Breakpoint) trong công cụ Debugger của IDE (VS Code, PyCharm, IDLE) có tác dụng gì?",
+        "options": [
+          "Tăng tốc độ chạy lên gấp đôi",
+          "Ngắt nguồn điện máy tính",
+          "Xóa dòng lệnh đó khỏi chương trình",
+          "Tạm dừng chương trình ngay tại dòng lệnh đã đánh dấu để giáo viên/lập trình viên quan sát giá trị từng biến"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 7,
+        "question": "Khi chương trình đang dừng tại Breakpoint, thao tác `Step Over` (chạy từng bước) thực hiện điều gì?",
+        "options": [
+          "Bỏ qua toàn bộ chương trình",
+          "Thực thi từng câu lệnh một theo thứ tự để quan sát sự thay đổi của từng biến sau mỗi dòng",
+          "Thoát khỏi IDE ngay lập tức",
+          "Xóa hết điểm dừng"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 8,
+        "question": "Cho hàm tìm số lớn nhất trong danh sách:\n```python\ndef tim_max(a):\n    m = 0\n    for x in a:\n        if x > m: m = x\n    return m\n```Test case nào PHÁT HIỆN ĐƯỢC LỖI của hàm này?",
+        "options": [
+          "a = [-10, -3, -7] (danh sách toàn số âm → hàm trả sai là 0 thay vì -3!)",
+          "a = [100]",
+          "a = [1, 5, 3]",
+          "a = [0, 10, 20]"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 9,
+        "question": "Cho đoạn mã kiểm tra số nguyên tố:\n```python\ndef la_snt(n):\n    for i in range(2, n):\n        if n % i == 0: return False\n    return True\n```Test case nào PHÁT HIỆN ĐƯỢC LỖI?",
+        "options": [
+          "n = 13",
+          "n = 1 (hoặc n = 0, -3) → hàm trả sai là True!",
+          "n = 4",
+          "n = 7"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 10,
+        "question": "Cho đoạn mã kiểm tra số nguyên tố viết `for i in range(2, int(n ** 0.5)):` (QUÊN `+ 1`). Test case nào làm lộ lỗi?",
+        "options": [
+          "n = 7",
+          "n = 10",
+          "n = 9 (hoặc 4, 25 — các số chính phương là bình phương của SNT)",
+          "n = 6"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 11,
+        "question": "Câu lệnh `assert <điều_kiện>` trong Python thường dùng vào việc gì khi kiểm thử tự động?",
+        "options": [
+          "Nhập dữ liệu từ bàn phím",
+          "Sắp xếp danh sách",
+          "Khẳng định điều kiện phải đúng; nếu sai sẽ lập tức báo lỗi `AssertionError` giúp phát hiện test FAIL",
+          "In đẹp tiêu đề"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 12,
+        "question": "Sau khi đã sửa một lỗi trong chương trình, bước BẮT BUỘC tiếp theo trong quy trình gỡ lỗi là gì?",
+        "options": [
+          "Chỉ đọc lại bằng mắt",
+          "Xóa bỏ toàn bộ test case",
+          "Chạy lại TOÀN BỘ bộ kiểm thử (kiểm thử hồi quy) để chắc chắn lỗi đã hết và không làm hỏng tính năng khác",
+          "Nộp ngay mà không cần chạy lại"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 13,
+        "question": "Cho hàm tính trung bình cộng `def tb(a): return sum(a) / len(a)`. Trường hợp biên nào làm hàm bị lỗi ngoại lệ?",
+        "options": [
+          "a = [5]",
+          "a = [0, 0]",
+          "a = [] (danh sách rỗng gây ZeroDivisionError)",
+          "a = [-2, -4]"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 14,
+        "question": "Cho đoạn mã đếm số từ `len(s.split(\" \"))`. Test case nào làm lộ nhược điểm so với `len(s.split())`?",
+        "options": [
+          "s = \"A B C\"",
+          "s = \"  Xin   chao  \" (có nhiều khoảng trắng liên tiếp hoặc ở đầu/cuối)",
+          "s = \"Python\"",
+          "s = \"Xin chao\""
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 15,
+        "question": "Kĩ thuật `Step Into` trong Debugger khác `Step Over` ở điểm nào?",
+        "options": [
+          "Hai lệnh giống hệt nhau",
+          "Step Into đi SÂU vào bên trong từng dòng của hàm được gọi; Step Over chạy trọn hàm đó trong 1 bước",
+          "Step Over xóa hàm",
+          "Step Into dừng hẳn chương trình"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 16,
+        "question": "Trong bài toán kiểm tra năm nhuận, bộ test giá trị biên quan trọng nhất để phát hiện lỗi viết thiếu `nam % 100 != 0` hoặc `nam % 400 == 0` là bộ năm nào?",
+        "options": [
+          "2020, 2024, 2028",
+          "1900 (không nhuận), 2000 (nhuận), 2024 (nhuận), 2026 (không nhuận)",
+          "Chỉ cần năm 2024",
+          "2021, 2022, 2023"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 17,
+        "question": "Đoạn mã sau dùng để kiểm tra danh sách `a` có tăng dần hay không:\n```python\nfor i in range(len(a)):\n    if a[i] >= a[i + 1]: ...\n```Lỗi gì xảy ra ở lượt cuối cùng của vòng lặp?",
+        "options": [
+          "Không có lỗi",
+          "SyntaxError",
+          "IndexError vì khi i = len(a) - 1 thì `a[i + 1]` là `a[len(a)]` vượt biên! (Phải sửa thành `range(len(a) - 1)`)",
+          "ZeroDivisionError"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 18,
+        "question": "Trong bảng truy vết (trace table) bằng tay hoặc bằng `print()`, ta cần ghi lại những gì qua từng lượt lặp?",
+        "options": [
+          "Chỉ ghi tên tệp .py",
+          "Không cần ghi giá trị biến",
+          "Giá trị hiện tại của từng biến điều khiển và biến tích lũy sau mỗi bước",
+          "Chỉ ghi dòng kết quả cuối cùng"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 19,
+        "question": "Khi đặt nhiều lệnh `print(\"[DEBUG]\", ...)` để tìm lỗi, sau khi sửa xong chương trình ta nên làm gì?",
+        "options": [
+          "Xóa (hoặc tắt) các lệnh print debug thừa để không làm nhiễu kết quả đầu ra chính thức",
+          "Giữ nguyên tất cả trong bài nộp chấm tự động",
+          "Thay bằng lỗi cú pháp",
+          "Xóa luôn lệnh print kết quả chính"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 20,
+        "question": "Cho hàm `def xoa_am(a):` duyệt `for x in a: if x < 0: a.remove(x)`. Test case nào làm lộ lỗi bỏ sót phần tử?",
+        "options": [
+          "a = []",
+          "a = [1, 2, 3]",
+          "a = [5, -1, 6]",
+          "a = [-1, -2, 3] (hai số âm đứng cạnh nhau: khi xóa -1, -2 bị dồn lên và bị bỏ qua!)"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 21,
+        "question": "Trong quy trình kiểm thử, trường hợp `n = 0` khi tính giai thừa $0! = 1$ thuộc loại test case nào?",
+        "options": [
+          "Test trường hợp biên (Boundary / Edge Case)",
+          "Test giao diện",
+          "Test ngẫu nhiên",
+          "Test dữ liệu lỗi cú pháp"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 22,
+        "question": "Đoạn mã sau muốn tìm tổng các số lẻ từ 1 đến `n`, nhưng viết `if i % 2 == 0: s += i`. Khi kiểm thử với `n = 5`, kết quả thực tế so với mong đợi là bao nhiêu?",
+        "options": [
+          "Thực tế ra 6 (2+4) trong khi mong đợi là 9 (1+3+5) → FAIL",
+          "Báo SyntaxError",
+          "Thực tế ra 9 và mong đợi 9 → PASS",
+          "Thực tế ra 15"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 23,
+        "question": "Nếu tất cả 3 test case đều `PASS`, điều đó chứng tỏ điều gì?",
+        "options": [
+          "Chương trình chạy đúng với 3 bộ test đó (cần kiểm tra xem bộ test đã đủ trường hợp biên chưa)",
+          "Chắc chắn 100% không bao giờ còn lỗi nào nữa với mọi dữ liệu trên đời",
+          "Cần viết lại toàn bộ",
+          "Chương trình bị lỗi cú pháp"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 24,
+        "question": "Trong kiểm thử chương trình bằng lệnh `assert`, dòng `assert (2 + 3) == 5` khi chạy sẽ xảy ra điều gì?",
+        "options": [
+          "In chữ PASS",
+          "Dừng chương trình",
+          "Báo AssertionError",
+          "Chạy êm không in gì (vì khẳng định đúng)"
+        ],
+        "level": "Hiểu"
+      }
+    ],
+    "true_false_questions": [
+      {
+        "id": 1,
+        "question": "Xét các nguyên tắc kiểm thử (Testing) và gỡ lỗi (Debugging) chương trình Python:",
+        "context": "Xét các nguyên tắc kiểm thử (Testing) và gỡ lỗi (Debugging) chương trình Python:",
+        "items": [
+          {
+            "id": "a",
+            "text": "Một chương trình chạy không báo lỗi ngoại lệ vẫn có thể chứa lỗi lôgic.",
+            "statement": "Một chương trình chạy không báo lỗi ngoại lệ vẫn có thể chứa lỗi lôgic."
+          },
+          {
+            "id": "b",
+            "text": "Thiết kế bộ dữ liệu kiểm thử cần bao gồm cả giá trị tiêu biểu và giá trị biên (như 0, 1, rỗng, số âm).",
+            "statement": "Thiết kế bộ dữ liệu kiểm thử cần bao gồm cả giá trị tiêu biểu và giá trị biên (như 0, 1, rỗng, số âm)."
+          },
+          {
+            "id": "c",
+            "text": "In giá trị biến trung gian bằng `print()` hoặc đặt điểm dừng (Breakpoint) giúp truy vết nhanh vị trí phát sinh sai lệch.",
+            "statement": "In giá trị biến trung gian bằng `print()` hoặc đặt điểm dừng (Breakpoint) giúp truy vết nhanh vị trí phát sinh sai lệch."
+          },
+          {
+            "id": "d",
+            "text": "Khi vừa duyệt `for x in a:` vừa gọi `a.remove(x)` trên chính `a` luôn an toàn và không bao giờ bỏ sót phần tử.",
+            "statement": "Khi vừa duyệt `for x in a:` vừa gọi `a.remove(x)` trên chính `a` luôn an toàn và không bao giờ bỏ sót phần tử."
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "question": "Xét hàm có lỗi tìm số lớn nhất:\n```python\ndef tim_max(ds):\n    m = 0\n    for x in ds:\n        if x > m:\n            m = x\n    return m\n```",
+        "context": "Xét hàm có lỗi tìm số lớn nhất:\n```python\ndef tim_max(ds):\n    m = 0\n    for x in ds:\n        if x > m:\n            m = x\n    return m\n```",
+        "items": [
+          {
+            "id": "a",
+            "text": "Với bộ test `ds = [3, 9, 2]`, hàm trả về `9` (đúng).",
+            "statement": "Với bộ test `ds = [3, 9, 2]`, hàm trả về `9` (đúng)."
+          },
+          {
+            "id": "b",
+            "text": "Với bộ test biên `ds = [-5, -2, -8]`, hàm trả về `0` (SAI, kết quả đúng phải là `-2`).",
+            "statement": "Với bộ test biên `ds = [-5, -2, -8]`, hàm trả về `0` (SAI, kết quả đúng phải là `-2`)."
+          },
+          {
+            "id": "c",
+            "text": "Nguyên nhân lỗi là khởi tạo `m = 0` thay vì khởi tạo `m = ds[0]`.",
+            "statement": "Nguyên nhân lỗi là khởi tạo `m = 0` thay vì khởi tạo `m = ds[0]`."
+          },
+          {
+            "id": "d",
+            "text": "Đây là ví dụ điển hình của lỗi cú pháp `SyntaxError`.",
+            "statement": "Đây là ví dụ điển hình của lỗi cú pháp `SyntaxError`."
+          }
+        ]
+      }
+    ],
+    "short_answer_questions": [
+      {
+        "id": 1,
+        "question": "Với hàm `la_snt` viết sai `for i in range(2, int(n**0.5)):` (quên `+ 1`), số hợp số NHỎ NHẤT lớn hơn 1 mà hàm nhận nhầm là số nguyên tố là số mấy?"
+      },
+      {
+        "id": 2,
+        "question": "Cho `a = [-1, -2, -3, 4]`. Nếu viết sai `for x in a: if x < 0: a.remove(x)`, sau vòng lặp danh sách `a` còn lại bao nhiêu phần tử?"
+      },
+      {
+        "id": 3,
+        "question": "Cho bảng truy vết vòng lặp `s = 0; for i in range(1, 5): s += i * 2`. Sau lượt `i = 3`, giá trị trung gian của `s` là bao nhiêu?"
+      },
+      {
+        "id": 4,
+        "question": "Đoạn mã `a = [10, 20, 30, 40]; for i in range(len(a) - 1): ...` duyệt tối đa đến chỉ số `i` bằng bao nhiêu?"
+      }
+    ]
+  },
+  "homework": {
+    "essay": [
+      {
+        "id": 1,
+        "title": "Bài 1: Gỡ lỗi chương trình đếm số từ có dấu cách thừa",
+        "description": "Viết chương trình nhập một dòng văn bản (có thể rỗng hoặc toàn dấu cách), đếm chính xác số từ (dùng `split()` thay cho `split(' ')`).",
+        "question": "Viết chương trình nhập một dòng văn bản (có thể rỗng hoặc toàn dấu cách), đếm chính xác số từ (dùng `split()` thay cho `split(' ')`).",
+        "sample_input": "   Xin   chao   Python  \n",
+        "sample_output": "3",
+        "hint": "len(input().split()) trả đúng 0 khi xâu rỗng/toàn dấu cách."
+      },
+      {
+        "id": 2,
+        "title": "Bài 2: Gỡ lỗi bài toán tìm số lớn thứ hai khi có phần tử trùng lặp",
+        "description": "Nhập 1 dòng số nguyên (ví dụ `10 10 8 5` — số lớn thứ hai khác max phải là `8`, không phải `10`!). Nếu không tồn tại số lớn thứ hai khác max thì in `KHONG CO`.",
+        "question": "Nhập 1 dòng số nguyên (ví dụ `10 10 8 5` — số lớn thứ hai khác max phải là `8`, không phải `10`!). Nếu không tồn tại số lớn thứ hai khác max thì in `KHONG CO`.",
+        "sample_input": "10 10 8 5\n",
+        "sample_output": "8",
+        "hint": "Loại trùng lặp bằng `set(a)` rồi sắp xếp: `u = sorted(set(a))`, kiểm tra `len(u) >= 2`."
+      },
+      {
+        "id": 3,
+        "title": "Bài 3: Kiểm thử hàm tính lũy thừa nhanh với mũ 0 và mũ dương",
+        "description": "Viết hàm `mu(a, n)` tự tính $a^n$ ($n \\ge 0$, kể cả biên $n = 0 \\Rightarrow 1$), kèm 3 dòng `assert` tự kiểm tra rồi in `PASS`.",
+        "question": "Viết hàm `mu(a, n)` tự tính $a^n$ ($n \\ge 0$, kể cả biên $n = 0 \\Rightarrow 1$), kèm 3 dòng `assert` tự kiểm tra rồi in `PASS`.",
+        "sample_input": "(Không có dữ liệu vào)",
+        "sample_output": "PASS",
+        "hint": "Khởi tạo kq = 1; lặp n lần kq *= a."
+      }
+    ],
+    "exam": {
+      "mcq_questions": [
+        {
+          "id": 1,
+          "question": "Bộ test giá trị biên cho bài toán xếp loại học lực (`>= 8.0` Giỏi, `>= 6.5` Khá, `>= 5.0` Đạt) bắt buộc nên có những điểm số nào?",
+          "options": [
+            "Chỉ 8.5",
+            "Chỉ 9.0 và 7.0",
+            "8.0, 6.5, 5.0, 4.9, 0.0, 10.0",
+            "Chỉ 3.0"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 2,
+          "question": "Lỗi viết `if diem > 8.0:` thay vì `if diem >= 8.0:` sẽ bị phát hiện bởi test case nào?",
+          "options": [
+            "diem = 7.5",
+            "diem = 4.0",
+            "diem = 8.0",
+            "diem = 9.0"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 3,
+          "question": "Phương pháp chạy chương trình trên giấy bằng cách lập bảng ghi giá trị biến ở từng bước gọi là gì?",
+          "options": [
+            "Cài đặt hệ điều hành",
+            "Nén dữ liệu",
+            "Biên dịch",
+            "Truy vết thủ công (Trace table / Dry run)"
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 4,
+          "question": "Khi hàm `f(x)` trả sai kết quả, bước đầu tiên hợp lí để gỡ lỗi là gì?",
+          "options": [
+            "Tái hiện lỗi với test case nhỏ nhất rồi in giá trị các biến trung gian hoặc đặt Breakpoint kiểm tra từng bước",
+            "Tăng cỡ chữ",
+            "Đổi màu giao diện IDE",
+            "Xóa toàn bộ tệp và bỏ bài"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 5,
+          "question": "Câu lệnh `assert 5 * 2 == 11` sẽ gây ra ngoại lệ nào?",
+          "options": [
+            "ValueError",
+            "SyntaxError",
+            "AssertionError",
+            "TypeError"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 6,
+          "question": "Để kiểm thử hàm `tim_min(ds)`, test case nào dễ làm lộ lỗi nếu người lập trình lỡ khởi tạo `mn = 100`?",
+          "options": [
+            "ds = [0]",
+            "ds = [1, 2, 3]",
+            "ds = [50, 60]",
+            "ds = [200, 350, 500] (mọi phần tử đều > 100)"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 7,
+          "question": "Cho hàm tính tổng các số chẵn nhưng viết `s = 1; for x in a: if x % 2 == 0: s += x`. Mọi kết quả đều bị sai lệch như thế nào?",
+          "options": [
+            "Chỉ sai với số âm",
+            "Luôn lớn hơn kết quả đúng đúng 1 đơn vị (do khởi tạo sai s = 1 thay vì s = 0)",
+            "Báo lỗi TypeError",
+            "Luôn bằng 0"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 8,
+          "question": "Trong VS Code / IDLE, hình chấm tròn màu đỏ bên lề trái số dòng mã nguồn biểu thị điều gì?",
+          "options": [
+            "Dòng chú thích",
+            "Điểm dừng (Breakpoint) để gỡ lỗi",
+            "Dòng đã bị xóa",
+            "Lỗi chính tả tiếng Việt"
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 9,
+          "question": "Khi kiểm thử hàm kiểm tra tam giác `a, b, c`, bộ test biên nào rất cần kiểm tra?",
+          "options": [
+            "(5, 5, 5)",
+            "(1, 2, 3) — tổng hai cạnh BẰNG cạnh thứ 3 (không lập thành tam giác)",
+            "(6, 8, 10)",
+            "(3, 4, 5)"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 10,
+          "question": "Đoạn mã nào sửa ĐÚNG lỗi xóa hết số âm khỏi danh sách `a`?",
+          "options": [
+            "a.remove(-1)",
+            "a = [x for x in a if x >= 0]",
+            "for x in a:\n    if x < 0: a.remove(x)",
+            "del a[0]"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 11,
+          "question": "Cho hàm `def dao_xau(s):` nhưng viết `for i in range(len(s), 0, -1): kq += s[i]`. Lỗi gì xảy ra ngay lượt đầu tiên?",
+          "options": [
+            "IndexError vì `i` bắt đầu từ `len(s)` (phải bắt đầu từ `len(s) - 1` và dừng ở `-1`)",
+            "NameError",
+            "SyntaxError",
+            "TypeError"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 12,
+          "question": "Cho hàm đếm chữ số của số nguyên không âm `n`: `dem = 0; while n > 0: dem += 1; n //= 10`. Trường hợp biên nào làm hàm trả về `0` (SAI vì số đó có 1 chữ số)?",
+          "options": [
+            "n = 10",
+            "n = 0",
+            "n = 1",
+            "n = 99"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 13,
+          "question": "Kiểm thử đơn vị (Unit Testing) là gì?",
+          "options": [
+            "Chỉ kiểm thử khi đã xong toàn bộ dự án 10.000 dòng",
+            "Kiểm tra tốc độ gõ phím",
+            "Kiểm thử độc lập từng hàm/mô-đun nhỏ riêng lẻ trước khi ghép vào chương trình lớn",
+            "Đo dung lượng ổ cứng"
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 14,
+          "question": "Trong bảng truy vết cho `x = 1; while x < 10: x = x * 2 + 1`, các giá trị `x` lần lượt đi qua là gì?",
+          "options": [
+            "1 → 3 → 7 → 15",
+            "1 → 3 → 9 → 27",
+            "1 → 2 → 4 → 8 → 16",
+            "1 → 3 → 6 → 12"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 15,
+          "question": "Nếu chương trình đọc dữ liệu `s = input()` có khoảng trắng thừa ở cuối dòng gây so sánh `s == \"YES\"` bị False, cách khắc phục tốt nhất là gì?",
+          "options": [
+            "Ép kiểu `int(s)`",
+            "Đổi `==` thành `!=`",
+            "Dùng `s = input().strip()` để cắt bỏ khoảng trắng thừa hai đầu",
+            "Yêu cầu người dùng không bao giờ gõ cách"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 16,
+          "question": "Khi kiểm thử hàm tính BCNN `(a * b) // ucln(a, b)`, test case biên nào giúp kiểm tra 2 số nguyên tố cùng nhau?",
+          "options": [
+            "a = 4, b = 8",
+            "a = 6, b = 12",
+            "a = 10, b = 10",
+            "a = 7, b = 13 (ƯCLN = 1, BCNN = 91)"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 17,
+          "question": "Đoạn mã:\n```python\ndef dem_duong(a):\n    for x in a:\n        d = 0\n        if x > 0: d += 1\n    return d\n```trả về kết quả gì cho `a = [5, 8, -2]`?",
+          "options": [
+            "2",
+            "1",
+            "3",
+            "0 (SAI vì `d = 0` bị đặt bên trong vòng lặp và phần tử cuối là -2!)"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 18,
+          "question": "Khi gỡ lỗi một vòng lặp bị chạy vô hạn trên IDE hoặc trình duyệt, cần kiểm tra điều gì đầu tiên?",
+          "options": [
+            "Điều kiện dừng của `while` và kiểm tra xem biến điều kiện có đang được cập nhật tiến về trạng thái dừng hay không",
+            "Kiểm tra màu chữ",
+            "Kiểm tra dấu phẩy trong print()",
+            "Kiểm tra tên tệp .py"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 19,
+          "question": "Để kiểm thử hàm `la_doi_xung(s)`, ngoài xâu đối xứng lẻ kí tự (`\"aba\"`) cần thêm test nào?",
+          "options": [
+            "Chỉ cần `\"123\"`",
+            "Xâu đối xứng chẵn kí tự (`\"abba\"`), xâu 1 kí tự (`\"a\"`) và xâu không đối xứng (`\"abca\"`)",
+            "Không cần thêm",
+            "Chỉ cần `\"aba\"`"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 20,
+          "question": "Câu lệnh nào giúp in nhanh vừa TÊN BIẾN vừa GIÁ TRỊ BIẾN để gỡ lỗi gọn gàng trong Python 3.8+?",
+          "options": [
+            "debug(x, tong)",
+            "print(x, tong, debug=True)",
+            "print(f\"{x=}, {tong=}\")",
+            "trace(x)"
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 21,
+          "question": "Khi hàm `phan_tich(n)` dùng `while d * d <= n:` để tìm thừa số nguyên tố, trường hợp nào dễ bị sót thừa số cuối cùng sau vòng lặp?",
+          "options": [
+            "Khi phần `n` còn lại sau vòng lặp lớn hơn 1 (ví dụ `n = 14`: chia 2 còn 7 > 1; nếu quên `if n > 1: kq.append(n)` sẽ bị thiếu số 7!)",
+            "Khi n = 8",
+            "Khi n = 4",
+            "Khi n = 16"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 22,
+          "question": "Đâu là lợi ích của hệ thống chấm test tự động (Auto-Judge) khi học lập trình?",
+          "options": [
+            "Chỉ kiểm tra độ dài code",
+            "Bỏ qua mọi lỗi cú pháp",
+            "Tự động viết code hộ học sinh",
+            "Tự động kiểm tra mã nguồn qua nhiều bộ test (cả trường hợp biên) và phản hồi PASS/FAIL tức thì"
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 23,
+          "question": "Nếu phát hiện 1 hàm trong chương trình trả sai kết quả khi truyền số âm, ta nên làm gì?",
+          "options": [
+            "Sửa thuật toán trong hàm đó, rồi chạy lại CẢ test số âm lẫn các test số dương/biên cũ",
+            "Xóa test số âm đi",
+            "Chỉ viết `if n == -5: return ...` cho riêng số -5",
+            "Cấm người dùng nhập số âm trong test"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 24,
+          "question": "Trình tự 4 bước chuẩn của quy trình Kiểm thử & Gỡ lỗi là gì?",
+          "options": [
+            "Sửa lỗi → Xóa test → Chạy thử → Viết code",
+            "Chạy 1 lần → Nộp bài → Không cần sửa",
+            "Đặt Breakpoint → Xóa hàm → Đổi tên tệp → Tắt máy",
+            "Tạo bộ test đa dạng → Chạy & so sánh kết quả → Truy vết nguyên nhân lỗi → Sửa lỗi & kiểm thử lại toàn bộ"
+          ],
+          "level": "Nhận biết"
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "question": "Xét bài toán tìm số nhỏ nhất trong danh sách số nguyên `a`:",
+          "context": "Xét bài toán tìm số nhỏ nhất trong danh sách số nguyên `a`:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Khởi tạo `mn = a[0]` rồi duyệt `for x in a:` luôn đúng với cả danh sách toàn số dương, toàn số âm lẫn hỗn hợp.",
+              "statement": "Khởi tạo `mn = a[0]` rồi duyệt `for x in a:` luôn đúng với cả danh sách toàn số dương, toàn số âm lẫn hỗn hợp."
+            },
+            {
+              "id": "b",
+              "text": "Khởi tạo `mn = 0` sẽ trả sai kết quả `0` cho test case `a = [10, 20, 30]`.",
+              "statement": "Khởi tạo `mn = 0` sẽ trả sai kết quả `0` cho test case `a = [10, 20, 30]`."
+            },
+            {
+              "id": "c",
+              "text": "Test case biên `a = [7]` (chỉ có 1 phần tử) giúp kiểm tra vòng lặp có bị lỗi chỉ số không.",
+              "statement": "Test case biên `a = [7]` (chỉ có 1 phần tử) giúp kiểm tra vòng lặp có bị lỗi chỉ số không."
+            },
+            {
+              "id": "d",
+              "text": "Nếu danh sách có 100 phần tử thì chỉ cần thử với 1 danh sách toàn số 0 là đủ.",
+              "statement": "Nếu danh sách có 100 phần tử thì chỉ cần thử với 1 danh sách toàn số 0 là đủ."
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "question": "Xét đoạn mã đếm chữ số của số nguyên không âm `n`:\n```python\ndef dem_cs(n):\n    if n == 0:\n        return 1\n    d = 0\n    while n > 0:\n        d += 1\n        n //= 10\n    return d\n```",
+          "context": "Xét đoạn mã đếm chữ số của số nguyên không âm `n`:\n```python\ndef dem_cs(n):\n    if n == 0:\n        return 1\n    d = 0\n    while n > 0:\n        d += 1\n        n //= 10\n    return d\n```",
+          "items": [
+            {
+              "id": "a",
+              "text": "Với giá trị biên `n = 0`, hàm trả về `1` (ĐÚNG).",
+              "statement": "Với giá trị biên `n = 0`, hàm trả về `1` (ĐÚNG)."
+            },
+            {
+              "id": "b",
+              "text": "Nếu xóa 2 dòng `if n == 0: return 1`, hàm sẽ trả về `0` khi `n = 0` (SAI).",
+              "statement": "Nếu xóa 2 dòng `if n == 0: return 1`, hàm sẽ trả về `0` khi `n = 0` (SAI)."
+            },
+            {
+              "id": "c",
+              "text": "Với `n = 1000`, hàm trả về `4`.",
+              "statement": "Với `n = 1000`, hàm trả về `4`."
+            },
+            {
+              "id": "d",
+              "text": "Lệnh `assert dem_cs(0) == 1` sẽ gây lỗi `AssertionError` với đoạn mã trên.",
+              "statement": "Lệnh `assert dem_cs(0) == 1` sẽ gây lỗi `AssertionError` với đoạn mã trên."
+            }
+          ]
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "question": "Hàm `def tim_min(a): mn = 0; ...` chạy với `a = [5, 9, 12]` sẽ trả về giá trị SAI là bao nhiêu?"
+        },
+        {
+          "id": 2,
+          "question": "Hàm `def dem_duong(a):` bị đặt nhầm `d = 0` trong vòng lặp `for x in a:`. Với `a = [3, 5, 7, 9]`, hàm trả về bao nhiêu (thay vì 4)?"
+        },
+        {
+          "id": 3,
+          "question": "Truy vết đoạn mã `x = 2; for i in range(1, 4): x = x * 2 + i`. Giá trị cuối cùng của `x` là bao nhiêu?"
+        },
+        {
+          "id": 4,
+          "question": "Nếu bộ kiểm thử gồm 3 test tiêu biểu, 4 test giá trị biên và 2 test ngoại lệ thì tổng cộng có bao nhiêu test case?"
+        }
+      ]
+    }
+  }
+}

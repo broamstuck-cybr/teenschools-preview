@@ -1,0 +1,52 @@
+{
+  "lesson_id": 7,
+  "title": "Bài tập về Vật lí nhiệt",
+  "voice": "VieNeu-TTS (Giọng Thầy Kiếm — Clone)",
+  "total_duration": 96.25,
+  "poster": "assets/videos/vatly12/bai_07_poster.png",
+  "vtt": "assets/videos/vatly12/bai_07.vtt",
+  "chapters": [
+    {
+      "index": 1,
+      "start": 0.0,
+      "duration": 6.02,
+      "label": "Intro TeenSchools",
+      "narration": "Chào mừng các em đến với TeenSchools, hệ thống luyện thi theo mục tiêu tám, chín, mười điểm."
+    },
+    {
+      "index": 2,
+      "start": 6.02,
+      "duration": 15.93,
+      "label": "Giới thiệu bài học",
+      "narration": "Trong bài giảng Vật Lý 12 hôm nay, thầy trò chúng ta cùng tìm hiểu Bài 7: Bài tập về Vật lí nhiệt. Nội dung chính gồm 2 phần: 1. Sơ đồ giải bài toán nhiệt học tổng hợp nhiều quá trình; 2. Phân tích đồ thị nhiệt độ – nhiệt lượng hoặc nhiệt độ – thời gian."
+    },
+    {
+      "index": 3,
+      "start": 21.95,
+      "duration": 30.49,
+      "label": "1. Sơ đồ giải bài toán nhiệt học tổng hợp nhiều quá trình",
+      "narration": "Phần 1: Sơ đồ giải bài toán nhiệt học tổng hợp nhiều quá trình. Một quá trình biến đổi nhiệt độ và chuyển thể tổng quát luôn tuân theo trình tự chuẩn:. Rắn (t 1 ) qua quá trình c r tới Rắn (t nc ) qua quá trình lam-đa tới Lỏng (t nc ) qua quá trình c l tới Lỏng (t s ) qua quá trình L tới Hơi (t s ). Nếu dùng nguồn điện / nhiên liệu: Q ích bằng H nhân P nhân t bằng H nhân q nhân m nhiên liệu. Nếu có va chạm cơ học: đen-ta U bằng A cộng Q hoặc Q ích bằng H nhân (W đầu trừ W sau )."
+    },
+    {
+      "index": 4,
+      "start": 52.44,
+      "duration": 22.2,
+      "label": "2. Phân tích đồ thị nhiệt độ – nhiệt lượng hoặc nhiệt độ – thời gian",
+      "narration": "Phần 2: Phân tích đồ thị nhiệt độ – nhiệt lượng hoặc nhiệt độ – thời gian. Khi nguồn nhiệt cung cấp công suất P không đổi: Q bằng P nhân tô. Trên đồ thị T( tô ), hệ số góc của mỗi đoạn nghiêng tỉ lệ nghịch với nhiệt dung m c :. đen-ta T 1 chia cho đen-ta tô 1 bằng P chia cho m c 1, lam-đa chia cho c 1 bằng đen-ta tô ngang chia cho đen-ta tô nghiêng / đen-ta T."
+    },
+    {
+      "index": 5,
+      "start": 74.64,
+      "duration": 13.67,
+      "label": "Tổng kết & Chặng tiếp theo",
+      "narration": "Như vậy chúng ta vừa hoàn thành phần lý thuyết trọng tâm của Bài 7: Bài tập về Vật lí nhiệt. Các em hãy bấm đánh dấu hoàn thành chặng Lý thuyết và chuyển sang Chặng 2: Phân dạng và Ví dụ mẫu để luyện giải bài tập cùng TeenSchools nhé!"
+    },
+    {
+      "index": 6,
+      "start": 88.31,
+      "duration": 7.94,
+      "label": "TeenSchools • Luyện thi mục tiêu 8, 9, 10 điểm",
+      "narration": "TeenSchools, hệ thống luyện thi theo mục tiêu tám, chín, mười điểm. Chúc các em học tập thật hiệu quả và chinh phục điểm cao nhất!"
+    }
+  ]
+}

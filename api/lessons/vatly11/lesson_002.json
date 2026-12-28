@@ -1,0 +1,837 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 2,
+    "number": "02",
+    "slug": "bai-02-mo-ta-dao-dong-dieu-hoa",
+    "title": "Mô tả dao động điều hòa",
+    "subtitle": "Chu kì, tần số, tần số góc, pha dao động và độ lệch pha giữa hai dao động (SGK KNTT - Bài 2)",
+    "category": "CHƯƠNG I: DAO ĐỘNG",
+    "theory_sections": [
+      {
+        "heading": "1. Các đại lượng đặc trưng của dao động điều hòa",
+        "content": "<div class=\"p-4 rounded-xl bg-slate-950/75 border border-slate-800 space-y-2.5\">\n                    <ul class=\"list-disc pl-5 space-y-1.5 text-slate-200\">\n                        <li><strong class=\"text-sky-300\">Chu kì $T$ (s):</strong> khoảng thời gian để vật thực hiện được một dao động toàn phần: $T = \\frac{\\Delta t}{N}$.</li>\n                        <li><strong class=\"text-emerald-400\">Tần số $f$ (Hz):</strong> số dao động toàn phần vật thực hiện được trong $1\\text{ s}$: $f = \\frac{1}{T} = \\frac{N}{\\Delta t}$.</li>\n                        <li><strong class=\"text-amber-300\">Tần số góc $\\omega$ (rad/s):</strong> đại lượng đo bằng góc quét trong một đơn vị thời gian.</li>\n                    </ul>\n                </div><div class=\"p-3.5 rounded-xl bg-slate-900/90 border border-sky-500/35 text-center my-2\"><span class=\"text-[11px] font-mono font-bold text-sky-400 uppercase tracking-wider block mb-1\">Công thức liên hệ giữa T, f và ω</span><div class=\"text-amber-300 font-bold\">$$\\omega = \\frac{2\\pi}{T} = 2\\pi f \\quad \\Longleftrightarrow \\quad T = \\frac{1}{f} = \\frac{2\\pi}{\\omega}$$</div></div>"
+      },
+      {
+        "heading": "2. Pha dao động và Độ lệch pha giữa hai dao động cùng chu kì",
+        "content": "<div class=\"p-4 rounded-xl bg-slate-950/75 border border-slate-800 space-y-2.5\">\n                    <p>• <strong class=\"text-sky-300\">Pha dao động $(\\omega t + \\varphi)$:</strong> xác định trạng thái dao động của vật tại thời điểm $t$ bất kì.</p>\n                    <p>• <strong class=\"text-amber-300\">Độ lệch pha $\\Delta\\varphi$</strong> giữa hai dao động cùng chu kì $T$: $\\Delta\\varphi = \\varphi_1 - \\varphi_2$ hoặc xác định qua độ lệch thời gian $\\Delta t$ giữa hai đỉnh kế tiếp trên đồ thị:</p>\n                </div><div class=\"p-3.5 rounded-xl bg-slate-900/90 border border-sky-500/35 text-center my-2\"><span class=\"text-[11px] font-mono font-bold text-sky-400 uppercase tracking-wider block mb-1\">Độ lệch pha của hai dao động cùng chu kì</span><div class=\"text-amber-300 font-bold\">$$|\\Delta\\varphi| = 2\\pi \\frac{\\Delta t}{T} = \\omega \\Delta t$$</div><ul class=\"text-left text-sm text-slate-200 mt-2.5 space-y-1 list-none\"><li>• <span class=\"text-emerald-300 font-semibold\">Cùng pha:</span> $\\Delta\\varphi = 2k\\pi$ ($k \\in \\mathbb{Z}$).</li><li>• <span class=\"text-rose-300 font-semibold\">Ngược pha:</span> $\\Delta\\varphi = (2k+1)\\pi$.</li><li>• <span class=\"text-amber-300 font-semibold\">Vuông pha:</span> $\\Delta\\varphi = (2k+1)\\frac{\\pi}{2}$.</li></ul></div>\n<div class=\"mt-3 text-center\"><img src=\"assets/vatly11/hinh_v11_l02_do_thi_xt.svg?v=1796747923\" alt=\"Đồ thị dao động điều hòa và độ lệch pha\" class=\"mx-auto w-full max-w-3xl rounded-xl object-contain bg-[#020617] p-1.5 border border-sky-500/40 shadow-lg cursor-zoom-in\"></div>"
+      }
+    ],
+    "method_types": [
+      {
+        "id": 1,
+        "type_number": 1,
+        "type_title": "1. Dạng 1: Tính chu kì, tần số, tần số góc và biên độ",
+        "method_html": "\n                    <ul class=\"list-disc pl-5 space-y-1.5\">\n                        <li>Dùng trực tiếp hệ thức $T = \\frac{\\Delta t}{N}$, $f = \\frac{1}{T}$, $\\omega = 2\\pi f = \\frac{2\\pi}{T}$.</li>\n                        <li>Chú ý đơn vị: $T$ tính bằng giây ($\\text{s}$), $f$ tính bằng Héc ($\\text{Hz}$), $\\omega$ tính bằng $\\text{rad/s}$, chiều dài quỹ đạo $L = 2A$.</li>\n                    </ul>\n                ",
+        "example": {
+          "title": "Ví dụ minh họa (SGK KNTT Vật lí 11)",
+          "badge": "Ví dụ SGK KNTT",
+          "question": "Một pit-tông trong động cơ đốt trong dao động điều hòa trên một đoạn thẳng dài $12\\text{ cm}$ và thực hiện $1200$ dao động toàn phần mỗi phút. Tính biên độ, chu kì, tần số và tần số góc của pit-tông.",
+          "solution": "\n                        <p>• Biên độ dao động: $A = \\frac{L}{2} = \\frac{12}{2} = 6\\text{ cm}$.</p>\n                        <p>• Đổi thời gian $\\Delta t = 1\\text{ phút} = 60\\text{ s}$.</p>\n                        <p>• Tần số dao động: $f = \\frac{N}{\\Delta t} = \\frac{1200}{60} = 20\\text{ Hz}$.</p>\n                        <p>• Chu kì dao động: $T = \\frac{1}{f} = \\frac{1}{20} = 0,05\\text{ s}$.</p>\n                        <p>• Tần số góc: $\\omega = 2\\pi f = 40\\pi\\text{ rad/s}$.</p>\n                    "
+        }
+      },
+      {
+        "id": 2,
+        "type_number": 2,
+        "type_title": "2. Dạng 2: Xác định độ lệch pha của hai dao động điều hòa cùng chu kì",
+        "method_html": "\n                    <ul class=\"list-disc pl-5 space-y-1.5\">\n                        <li><strong>Từ phương trình:</strong> Đưa cả hai phương trình về cùng hàm $\\cos$ với $A > 0$, sau đó tính $\\Delta\\varphi = \\varphi_1 - \\varphi_2$. Nếu $\\Delta\\varphi > 0$ thì dao động (1) sớm pha hơn dao động (2).</li>\n                        <li><strong>Từ đồ thị $(x-t)$:</strong> Đọc chu kì $T$ chung và khoảng thời gian lệch nhau $\\Delta t$ giữa hai thời điểm cùng trạng thái (ví dụ hai đỉnh dương kế tiếp), suy ra $|\\Delta\\varphi| = 2\\pi\\frac{\\Delta t}{T}$. Đỉnh nào xuất hiện trước (nhỏ hơn về $t$) thì dao động đó <strong>sớm pha hơn</strong>.</li>\n                    </ul>\n                ",
+        "example": {
+          "title": "Ví dụ minh họa (SGK KNTT Vật lí 11)",
+          "badge": "Ví dụ SGK KNTT",
+          "question": "Hai vật dao động điều hòa cùng tần số có đồ thị $(x-t)$ cùng chu kì $T = 0,8\\text{ s}$. Đỉnh dương đầu tiên của dao động (1) xuất hiện ở thời điểm $t_1 = 0,2\\text{ s}$, còn đỉnh dương đầu tiên của dao động (2) xuất hiện ở thời điểm $t_2 = 0,4\\text{ s}$. Tính độ lệch pha và cho biết dao động nào sớm pha hơn.",
+          "solution": "\n                        <p>• Độ lệch thời gian giữa hai đỉnh dương liên tiếp: $\\Delta t = t_2 - t_1 = 0,4 - 0,2 = 0,2\\text{ s}$.</p>\n                        <p>• Độ lớn độ lệch pha giữa hai dao động: $$|\\Delta\\varphi| = 2\\pi \\frac{\\Delta t}{T} = 2\\pi \\cdot \\frac{0,2}{0,8} = \\frac{\\pi}{2}\\text{ rad}.$$</p>\n                        <p>• Vì dao động (1) đạt đỉnh dương sớm hơn dao động (2) ($t_1 < t_2$) nên dao động (1) <strong>sớm pha hơn</strong> dao động (2) một góc $\\frac{\\pi}{2}\\text{ rad}$ (hai dao động vuông pha).</p>\n                    "
+        }
+      }
+    ],
+    "sample_exercises": [
+      {
+        "title": "1. Dạng 1: Tính chu kì, tần số, tần số góc và biên độ — Ví dụ minh họa (SGK KNTT Vật lí 11)",
+        "badge": "Ví dụ SGK KNTT",
+        "question": "Một pit-tông trong động cơ đốt trong dao động điều hòa trên một đoạn thẳng dài $12\\text{ cm}$ và thực hiện $1200$ dao động toàn phần mỗi phút. Tính biên độ, chu kì, tần số và tần số góc của pit-tông.",
+        "solution": "\n                        <p>• Biên độ dao động: $A = \\frac{L}{2} = \\frac{12}{2} = 6\\text{ cm}$.</p>\n                        <p>• Đổi thời gian $\\Delta t = 1\\text{ phút} = 60\\text{ s}$.</p>\n                        <p>• Tần số dao động: $f = \\frac{N}{\\Delta t} = \\frac{1200}{60} = 20\\text{ Hz}$.</p>\n                        <p>• Chu kì dao động: $T = \\frac{1}{f} = \\frac{1}{20} = 0,05\\text{ s}$.</p>\n                        <p>• Tần số góc: $\\omega = 2\\pi f = 40\\pi\\text{ rad/s}$.</p>\n                    "
+      },
+      {
+        "title": "2. Dạng 2: Xác định độ lệch pha của hai dao động điều hòa cùng chu kì — Ví dụ minh họa (SGK KNTT Vật lí 11)",
+        "badge": "Ví dụ SGK KNTT",
+        "question": "Hai vật dao động điều hòa cùng tần số có đồ thị $(x-t)$ cùng chu kì $T = 0,8\\text{ s}$. Đỉnh dương đầu tiên của dao động (1) xuất hiện ở thời điểm $t_1 = 0,2\\text{ s}$, còn đỉnh dương đầu tiên của dao động (2) xuất hiện ở thời điểm $t_2 = 0,4\\text{ s}$. Tính độ lệch pha và cho biết dao động nào sớm pha hơn.",
+        "solution": "\n                        <p>• Độ lệch thời gian giữa hai đỉnh dương liên tiếp: $\\Delta t = t_2 - t_1 = 0,4 - 0,2 = 0,2\\text{ s}$.</p>\n                        <p>• Độ lớn độ lệch pha giữa hai dao động: $$|\\Delta\\varphi| = 2\\pi \\frac{\\Delta t}{T} = 2\\pi \\cdot \\frac{0,2}{0,8} = \\frac{\\pi}{2}\\text{ rad}.$$</p>\n                        <p>• Vì dao động (1) đạt đỉnh dương sớm hơn dao động (2) ($t_1 < t_2$) nên dao động (1) <strong>sớm pha hơn</strong> dao động (2) một góc $\\frac{\\pi}{2}\\text{ rad}$ (hai dao động vuông pha).</p>\n                    "
+      }
+    ],
+    "practice_exercises": [
+      {
+        "id": 1,
+        "type_number": 1,
+        "level": "Dạng 1",
+        "title": "Bài tự luận Dạng 1: Tính các đại lượng đặc trưng từ thông số dao động",
+        "description": "Một vật nhỏ dao động điều hòa thực hiện $50$ dao động toàn phần trong thời gian $25\\text{ s}$. Khoảng cách giữa hai vị trí biên là $18\\text{ cm}$.<br>a) Tính biên độ $A$, chu kì $T$, tần số $f$ và tần số góc $\\omega$.<br>b) Tính pha dao động của vật tại $t = 1,25\\text{ s}$, biết pha ban đầu $\\varphi = -\\frac{\\pi}{6}\\text{ rad}$.",
+        "hint": "Dùng $A = L/2$, $T = \\Delta t / N$, $f = 1/T$, $\\omega = 2\\pi f$ và $\\Phi = \\omega t + \\varphi$."
+      },
+      {
+        "id": 2,
+        "type_number": 2,
+        "level": "Dạng 2",
+        "title": "Bài tự luận Dạng 2: Xác định độ lệch pha và biểu diễn đồ thị hai dao động",
+        "description": "Cho hai dao động điều hòa có phương trình $x_1 = 4\\cos\\left(2\\pi t + \\frac{\\pi}{3}\\right)\\text{ (cm)}$ và $x_2 = 4\\sin\\left(2\\pi t + \\frac{\\pi}{3}\\right)\\text{ (cm)}$.<br>a) Đưa $x_2$ về dạng hàm côsin và tính độ lệch pha $\\Delta\\varphi = \\varphi_1 - \\varphi_2$.<br>b) Nhận xét mối quan hệ về pha giữa hai dao động và phác họa hai đồ thị trên cùng hệ trục $(x-t)$.",
+        "hint": "Chuyển $\\sin\\alpha = \\cos(\\alpha - \\pi/2)$ rồi lấy $\\varphi_1 - \\varphi_2$."
+      }
+    ],
+    "exam": {
+      "title": "Bài kiểm tra kết thúc Bài 2: Mô tả dao động điều hòa (28 câu — 50 phút)",
+      "time_limit_minutes": 50,
+      "mcq_points_per_question": 0.25,
+      "tf_points_per_question": 1,
+      "short_points_per_question": 0.25,
+      "mcq_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Mô tả DĐĐH",
+          "question": "Trong phương trình dao động điều hoà: x = Acos($\\omega$t + $\\varphi$), radian (rad) là đơn vị của đại lượng",
+          "options": [
+            "biên độ A",
+            "tần số góc $\\omega$",
+            "pha dao động ($\\omega$t + $\\varphi$)",
+            "chu kỳ dao động T"
+          ]
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "topic": "Mô tả DĐĐH",
+          "question": "Công thức nào sau đây biểu diễn sự liên hệ giữa tần số góc $\\omega$ , tần số $f$ và chu kì $T$ của một dao động điều hòa?",
+          "options": [
+            "$\\omega=2\\pi T=\\dfrac{2\\pi}{f}.$",
+            "$\\omega=2\\pi f=\\dfrac{T}{2\\pi}.$",
+            "$T=\\dfrac{1}{f}=\\dfrac{\\omega}{2\\pi}.$",
+            "$\\omega=2\\pi f=\\dfrac{2\\pi}{T}.$"
+          ]
+        },
+        {
+          "id": 3,
+          "level": "Nhận biết",
+          "topic": "Mô tả DĐĐH",
+          "question": "Một chất điểm dao động điều hòa với phương trình x = Acos(ωt + φ), trong đó ω có giá trị dương. Đại lượng ω gọi là",
+          "options": [
+            "biên độ dao động.",
+            "chu kì của daođộng.",
+            "tần số góc của dao động.",
+            "pha ban đầu của daođộng."
+          ]
+        },
+        {
+          "id": 4,
+          "level": "Nhận biết",
+          "topic": "Mô tả DĐĐH",
+          "question": "Trong phương trình dao động điều hòa x = Acos(ωt + φ), đại lượng (ωt + φ) được gọi là",
+          "options": [
+            "biên độ dao động.",
+            "tần số góc của dao động.",
+            "pha của dao động.",
+            "chu kì của dao động."
+          ]
+        },
+        {
+          "id": 5,
+          "level": "Nhận biết",
+          "topic": "Mô tả DĐĐH",
+          "question": "Trong dao động điều hòa, đại lượng nào sau đây không có giá trị âm?",
+          "options": [
+            "Pha dao động",
+            "Pha ban đầu",
+            "Li độ",
+            "Biên độ."
+          ]
+        },
+        {
+          "id": 6,
+          "level": "Nhận biết",
+          "topic": "Mô tả DĐĐH",
+          "question": "Tần số góc có đơn vị là",
+          "options": [
+            "Hz.",
+            "cm.",
+            "rad.",
+            "rad/s."
+          ]
+        },
+        {
+          "id": 7,
+          "level": "Nhận biết",
+          "topic": "Mô tả DĐĐH",
+          "question": "Vật dao động điều hòa với li độ, biên độ, tần số và pha ban đầu lần lượt là x, A, f, φ. Đại lượng luôn dương trong bốn đại lượng trên là",
+          "options": [
+            "f, x.",
+            "A, f.",
+            "A, φ.",
+            "A, x."
+          ]
+        },
+        {
+          "id": 8,
+          "level": "Hiểu",
+          "topic": "Mô tả DĐĐH",
+          "question": "Một chất điểm dao động có phương trình x = 5cos(10t + π) (x tính bằng cm, t tính bằng s). Chất điểm này dao động với biên độ là",
+          "options": [
+            "5 cm.",
+            "10 cm.",
+            "20 cm.",
+            "15 cm."
+          ]
+        },
+        {
+          "id": 9,
+          "level": "Hiểu",
+          "topic": "Mô tả DĐĐH",
+          "question": "Dựa vào đồ thị li độ – thời gian của hai dao động điều hòa như hình bên, độ lệch pha của hai dao động là:",
+          "options": [
+            "0,5π rad.",
+            "0,75π rad.",
+            "0,25π rad.",
+            "π rad."
+          ],
+          "image": "assets/vatly11/std/b02_819bd5bdc7.png"
+        },
+        {
+          "id": 10,
+          "level": "Hiểu",
+          "topic": "Mô tả DĐĐH",
+          "question": "Dựa vào đồ thị li độ – thời gian của hai dao động điều hòa như hình bên, biết phương trình dao động của một trong hai vật là $x_1 = 8\\cos(5\\pi t)\\text{ (cm)}$. Phương trình dao động của vật còn lại là:",
+          "options": [
+            "$x=6cos(5\\pi t-\\frac{\\pi }{2}) cm.$",
+            "$x=6cos(5\\pi t) cm$",
+            "$x=6cos(4\\pi t) cm$ .",
+            "$x=6cos(4\\pi t-\\frac{\\pi }{2}) cm.$"
+          ],
+          "image": "assets/vatly11/std/b02_819bd5bdc7.png"
+        },
+        {
+          "id": 11,
+          "level": "Hiểu",
+          "topic": "Mô tả DĐĐH",
+          "question": "Một con lắc lò xo thực hiện 15 dao động toàn phần hết $30\\text{ s}$. Tần số góc dao động của con lắc là:",
+          "options": [
+            "π rad/s.",
+            "2π rad/s.",
+            "$0,5\\pi$ rad/s.",
+            "$0,25\\pi$ rad/s."
+          ]
+        },
+        {
+          "id": 12,
+          "level": "Hiểu",
+          "topic": "Mô tả DĐĐH",
+          "question": "Một vật dao động điều hoà theo phương trình x = 2cos(5πt + π/3) cm. Biên độ dao động và tần số góc của vật là",
+          "options": [
+            "A = 2 cm và ω = π/3 (rad/s).",
+            "A = 2 cm và ω = 5 (rad/s).",
+            "A = – 2 cm và ω = 5π (rad/s).",
+            "A = 2 cm và ω = 5π (rad/s)."
+          ]
+        },
+        {
+          "id": 13,
+          "level": "Hiểu",
+          "topic": "Mô tả DĐĐH",
+          "question": "Một vật dao động điều hoà theo phương trình x = 2cos(4πt + π/3) cm. Chu kỳ và tần số dao động của vật là",
+          "options": [
+            "T = 2 (s) và f = 0,5 Hz.",
+            "T = 0,5 (s) và f = 2 Hz",
+            "T = 0,25 (s) và f = 4 Hz.",
+            "T = 4 (s) và f = 0,5 Hz."
+          ]
+        },
+        {
+          "id": 14,
+          "level": "Vận dụng",
+          "topic": "Mô tả DĐĐH",
+          "question": "Một vật dao động điều hòa có đồ thị biểu diễn như hình bên. Phương trình dao động của vật là<div class='my-2.5 text-center'><img src='assets/vatly11/std/b02_8edb997a0e.png' alt='Hình minh họa' class='mx-auto rounded-lg max-h-56 object-contain bg-white p-1.5 border border-slate-700 shadow-sm'></div>",
+          "options": [
+            "$x=10cos\\left(0,5\\pi t\\right) cm.$",
+            "$x=10cos\\left(4t+\\dfrac{\\pi}{2}\\right) cm.$",
+            "$x = 4cos\\left(10t\\right) cm.$",
+            "$x =10cos\\left(8\\pi t\\right) cm.$"
+          ]
+        },
+        {
+          "id": 15,
+          "level": "Vận dụng",
+          "topic": "Mô tả DĐĐH",
+          "question": "Chu kì dao động của vật là<div class='my-2.5 text-center'><img src='assets/vatly11/std/b02_819bd5bdc7.png' alt='Hình minh họa' class='mx-auto rounded-lg max-h-56 object-contain bg-white p-1.5 border border-slate-700 shadow-sm'></div>",
+          "options": [
+            "0,5 s",
+            "0,02 s",
+            "0,4 s",
+            "0,05 s"
+          ]
+        },
+        {
+          "id": 16,
+          "level": "Vận dụng",
+          "topic": "Mô tả DĐĐH",
+          "question": "Một chất điểm dao động điều hòa với phương trình li độ $x=2cos\\left(2\\pi t+\\frac{\\pi}{2}\\right)$ (x tính bằng cm, t tính bằng s). Tại thời điểm t = 0,25 s, chất điểm có li độ bằng",
+          "options": [
+            "2 cm.",
+            "$\\sqrt{3}$ cm.",
+            "$-\\sqrt{3}$ cm.",
+            "– 2 cm."
+          ]
+        },
+        {
+          "id": 17,
+          "level": "Vận dụng",
+          "topic": "Mô tả DĐĐH",
+          "question": "Một vật dao động điều hòa có phương trình x = 2cos(2πt – π/6) cm. Li độ của vật tại thời điểm t = 0,25 (s) là",
+          "options": [
+            "1 cm.",
+            "1,5 cm.",
+            "0,5 cm.",
+            "–1 cm."
+          ]
+        },
+        {
+          "id": 18,
+          "level": "Vận dụng",
+          "topic": "Dao động điều hòa",
+          "question": "Độ lệch pha (rad) của hai dao động được biểu diễn trong đồ thị li độ - thời gian như hình là",
+          "options": [
+            "$\\frac{\\pi}{4}$ .",
+            "$\\frac{\\pi}{2}$",
+            "$\\frac{3\\pi}{4}$",
+            "$\\frac{2\\pi}{3}$"
+          ],
+          "image": "assets/vatly11/review/x1_48344d_8d6c4ba11e.png"
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Mô tả DĐĐH",
+          "question": "Cho đồ thị li độ theo thời gian của một vật dao động điều hoà như hình vẽ:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Biên độ dao động của vật bằng 0,2 cm"
+            },
+            {
+              "id": "b",
+              "text": "Chu kì dao động của vật bằng 0,4 s"
+            },
+            {
+              "id": "c",
+              "text": "Pha ban đầu của dao động là 0,5π rad"
+            },
+            {
+              "id": "d",
+              "text": "Tại thời điểm t = 0,5 s vật ở vị trí biên"
+            }
+          ],
+          "image": "assets/vatly11/review/x1_ebb34f_a8ed08ee39.png"
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "topic": "Mô tả DĐĐH",
+          "question": "Xét tính đúng/sai của các phát biểu sau về dao động điều hoà:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Chu kì là khoảng thời gian để vật thực hiện được một dao động."
+            },
+            {
+              "id": "b",
+              "text": "Pha ban đầu cho biết tại thời điểm bất kì vật dao động điều hoà ở đâu và sẽ đi về phía nào."
+            },
+            {
+              "id": "c",
+              "text": "Đồ thị của dao động điều hoà là một đường hình sin."
+            },
+            {
+              "id": "d",
+              "text": "Các đại lượng biên độ, chu kì, tần số và tần số góc là những đại lượng xác định, không phụ thuộc vào thời điểm quan sát."
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "level": "Vận dụng",
+          "topic": "Mô tả DĐĐH",
+          "question": "Cho hai dao động điều hoà có đồ thị dao động như hình vẽ.<div class='my-2.5 text-center'><img src='assets/vatly11/std/b02_3cbc283ac0.png' alt='Hình minh họa' class='mx-auto rounded-lg max-h-56 object-contain bg-white p-1.5 border border-slate-700 shadow-sm'></div>",
+          "items": [
+            {
+              "id": "a",
+              "text": "Hai dao động có cùng chu kì"
+            },
+            {
+              "id": "b",
+              "text": "Tần số của hai dao động là 0,5 Hz"
+            },
+            {
+              "id": "c",
+              "text": "Hai dao động cùng pha"
+            },
+            {
+              "id": "d",
+              "text": "Biên độ của hai dao động là 2cm và 6cm"
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "level": "Hiểu",
+          "topic": "Mô tả DĐĐH",
+          "question": "Cho hai dao động điều hòa cùng tần số có đồ thị như sau:<div class='my-2.5 text-center'><img src='assets/vatly11/std/b02_2674888b72.png' alt='Hình minh họa' class='mx-auto rounded-lg max-h-56 object-contain bg-white p-1.5 border border-slate-700 shadow-sm'></div>",
+          "items": [
+            {
+              "id": "a",
+              "text": "Hai dao động có cùng chu kì"
+            },
+            {
+              "id": "b",
+              "text": "Chu kì của hai dao động là 4s"
+            },
+            {
+              "id": "c",
+              "text": "Hai dao động cùng pha"
+            },
+            {
+              "id": "d",
+              "text": "Biên độ của hai dao động là 3cm và 2cm"
+            }
+          ]
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Mô tả DĐĐH",
+          "question": "Sau khi chạy một quãng đường ngắn, nhịp tim của một bạn học sinh là 90 nhịp mỗi phút. Tần số đập của tim bạn học sinh đó là bao nhiêu Hz (làm tròn đến một chữ số thập phân sau dấu phẩy)?"
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "topic": "Mô tả DĐĐH",
+          "question": "Một chất điểm dao động điều hoà. Trong thời gian 1 phút, vật thực hiện được 30 dao động. Chu kì dao động của chất điểm bằng bao nhiêu giây?"
+        },
+        {
+          "id": 3,
+          "level": "Hiểu",
+          "topic": "Mô tả DĐĐH",
+          "question": "Cho đồ thị li độ theo thời gian của một vật dao động điều hoà như hình vẽ. Tính chu kì dao động của vật theo đơn vị giây?<div class='my-2.5 text-center'><img src='assets/vatly11/std/b02_2afdb2faf5.png' alt='Hình minh họa' class='mx-auto rounded-lg max-h-56 object-contain bg-white p-1.5 border border-slate-700 shadow-sm'></div>"
+        },
+        {
+          "id": 4,
+          "level": "Hiểu",
+          "topic": "Mô tả DĐĐH",
+          "question": "Một chất điểm dao động điều hoà theo phương trình $x=3\\cos(4\\pi t+\\frac{\\pi }{3})$ ( $x$ tính bằng cm, $t$ tính bằng s). Trong một chu kì chất điểm đi được bao nhiêu cm?"
+        },
+        {
+          "id": 5,
+          "level": "Vận dụng",
+          "topic": "Mô tả DĐĐH",
+          "question": "Cho đồ thị li độ theo thời gian của một vật dao động điều hoà như hình vẽ. Tính tần số dao động của vật theo đơn vị Hz (làm tròn đến hai chữ số thập phân sau giấu phẩy)?<div class='my-2.5 text-center'><img src='assets/vatly11/std/b02_e00536604c.png' alt='Hình minh họa' class='mx-auto rounded-lg max-h-56 object-contain bg-white p-1.5 border border-slate-700 shadow-sm'></div>"
+        },
+        {
+          "id": 6,
+          "level": "Vận dụng",
+          "topic": "Mô tả DĐĐH",
+          "question": "Cho đồ thị li độ theo thời gian của hai chất điểm dao động điều hoà như hình vẽ. Xác định thời điểm gần nhất (theo đơn vị giây) kể từ t = 0 mà li độ của $x_{1}$ = 0 cm, li độ của $x_{2}$ = 5 cm? (làm tròn đến chữ số thập phân thứ nhất sau dấu phẩy)",
+          "image": "assets/vatly11/review/x1_ebb34f_4a7046006f.png"
+        }
+      ]
+    },
+    "homework": {
+      "essay": [
+        {
+          "id": 1,
+          "title": "Bài 1: Xác định chu kì, tần số từ đồ thị dao động",
+          "description": "Trên đồ thị $(x-t)$ của một con lắc, khoảng thời gian giữa 4 đỉnh dương liên tiếp là $1,8\\text{ s}$ và biên độ đạt $5\\text{ cm}$. Tính chu kì, tần số, tần số góc và quãng đường vật đi được trong 1 chu kì.",
+          "hint": "Khoảng cách giữa $n$ đỉnh dương liên tiếp bằng $(n-1)T$."
+        },
+        {
+          "id": 2,
+          "title": "Bài 2: Độ lệch pha của hai con lắc dao động cùng chu kì",
+          "description": "Hai con lắc dao động điều hòa cùng chu kì $T = 1,2\\text{ s}$. Con lắc thứ nhất đi qua biên dương lúc $t_1 = 0,1\\text{ s}$, con lắc thứ hai đi qua biên dương lần đầu lúc $t_2 = 0,3\\text{ s}$. Tìm độ lệch pha giữa hai dao động.",
+          "hint": "Áp dụng $|\\Delta\\varphi| = 2\\pi \\frac{\\Delta t}{T}$."
+        },
+        {
+          "id": 3,
+          "title": "Bài 3: So sánh trạng thái pha của hai dao động điều hòa",
+          "description": "Cho hai dao động điều hòa $x_1 = 6\\cos\\left(10\\pi t - \\frac{\\pi}{4}\\right)\\text{ cm}$ và $x_2 = 6\\cos\\left(10\\pi t + \\frac{3\\pi}{4}\\right)\\text{ cm}$. Tính độ lệch pha và cho biết khi vật 1 ở li độ $x_1 = +3\\text{ cm}$ thì vật 2 có li độ bằng bao nhiêu?",
+          "hint": "Kiểm tra xem hai dao động có ngược pha ($|\\Delta\\varphi| = \\pi$) hay không."
+        }
+      ],
+      "exam": {
+        "title": "BTVN Trắc nghiệm Bài 2: Mô tả dao động điều hòa (28 câu — 50 phút)",
+        "time_limit_minutes": 50,
+        "mcq_points_per_question": 0.25,
+        "tf_points_per_question": 1,
+        "short_points_per_question": 0.25,
+        "mcq_questions": [
+          {
+            "id": 1,
+            "level": "Nhận biết",
+            "topic": "Mô tả DĐĐH",
+            "question": "Một chất điểm dao động điều hòa với phương trình x = Acos(ωt + φ), trong đó A, ω là các hằng số dương. Pha của dao động ở thởi điểm t là",
+            "options": [
+              "ωt + φ.",
+              "ω.",
+              "φ.",
+              "ωt."
+            ]
+          },
+          {
+            "id": 2,
+            "level": "Hiểu",
+            "topic": "Mô tả DĐĐH",
+            "question": "Một vật dao động điều hòa với phương trình x = 2cos(20t + $\\pi$ /2) cm. Pha của dao động tại thời điểm t là:",
+            "options": [
+              "$\\pi$ /2 (rad)",
+              "20t + $\\pi$ /2 (rad)",
+              "2 rad/s",
+              "20 (rad)"
+            ]
+          },
+          {
+            "id": 3,
+            "level": "Hiểu",
+            "topic": "Mô tả DĐĐH",
+            "question": "Vật dao động điều hòa với phương trình $x=5\\cos\\left(8\\pi t-\\dfrac{\\pi}{4}\\right)$ cm, $t$ được tính bằng giây. Pha ban đầu của dao động là",
+            "options": [
+              "$-\\dfrac{\\pi}{4}.$",
+              "$\\dfrac{\\pi}{4}.$",
+              "$8\\pi.$",
+              "$8\\pi t-\\dfrac{\\pi}{4}.$"
+            ]
+          },
+          {
+            "id": 4,
+            "level": "Hiểu",
+            "topic": "Mô tả DĐĐH",
+            "question": "Một vật dao động điều hoà có phương trình x = 4cos(20πt – π/6) cm. Tần số và pha ban đầu của dao động lần lượt là",
+            "options": [
+              "10 Hz và -π/6 rad",
+              "1/10 Hz và π/6 rad",
+              "1/10 Hz và –π/6 rad",
+              "10 Hz và π/6 rad"
+            ]
+          },
+          {
+            "id": 5,
+            "level": "Hiểu",
+            "topic": "Mô tả DĐĐH",
+            "question": "Hai dao động điều hoà với phương trình lần lượt là $x_{1}=5\\cos\\left(2\\pi t+0,75\\pi\\right) \\left(cm\\right)$ và $x_{2}=10\\cos\\left(2\\pi t+0,5\\pi\\right) \\left(cm\\right)$ Độ lệch pha của hai dao động này có độ lớn là",
+            "options": [
+              "$0,5\\pi$ rad.",
+              "$0,25\\pi$ rad.",
+              "$0,75\\pi$ rad.",
+              "$1,25\\pi$ rad."
+            ]
+          },
+          {
+            "id": 6,
+            "level": "Hiểu",
+            "topic": "Mô tả DĐĐH",
+            "question": "Một vật dao động điều hòa với biên độ A = 5 cm. Trong các giá trị sau, giá trị nào có thể là li độ của vật ?",
+            "options": [
+              "x = 6 cm.",
+              "x = 10 cm.",
+              "x = – 6 cm.",
+              "x = 1,2 cm."
+            ]
+          },
+          {
+            "id": 7,
+            "level": "Hiểu",
+            "topic": "Mô tả DĐĐH",
+            "question": "Một vật nhỏ dao động theo phương trình x = 4cos(ωt – π/3) cm. Gọi T là chu kì dao động của vật. Pha của vật dao động tại thời điểm t = T/3 là",
+            "options": [
+              "0 rad",
+              "$-\\pi/3$ rad",
+              "$2\\pi/3$ rad",
+              "$\\pi/3$ rad"
+            ]
+          },
+          {
+            "id": 8,
+            "level": "Vận dụng",
+            "topic": "Dao động điều hòa",
+            "question": "Một vật dao động điều hòa theo phương trình x = 5cos(10πt + π/3) cm. Pha dao động của vật ở thời điểm t = 0,1 s là",
+            "options": [
+              "4π/3 rad.",
+              "40π/3 rad.",
+              "π/3 rad.",
+              "5π/3 rad."
+            ]
+          },
+          {
+            "id": 9,
+            "level": "Nhận biết",
+            "topic": "Mô tả DĐĐH",
+            "question": "Pha ban đầu của dao động là",
+            "options": [
+              "0,5π rad.",
+              "– 0,5π rad.",
+              "0,25π rad.",
+              "π rad."
+            ]
+          },
+          {
+            "id": 10,
+            "level": "Nhận biết",
+            "topic": "Mô tả DĐĐH",
+            "question": "Chu kì của dao động là",
+            "options": [
+              "0,2 s.",
+              "0,4 s.",
+              "5 s.",
+              "2,5 s."
+            ]
+          },
+          {
+            "id": 11,
+            "level": "Nhận biết",
+            "topic": "Mô tả DĐĐH",
+            "question": "Biên độ của dao động là",
+            "options": [
+              "-5 cm.",
+              "5 cm.",
+              "10 cm.",
+              "-10 cm."
+            ]
+          },
+          {
+            "id": 12,
+            "level": "Nhận biết",
+            "topic": "Mô tả DĐĐH",
+            "question": "Tần số của dao động là",
+            "options": [
+              "0,2 Hz.",
+              "0,1 Hz.",
+              "5 Hz.",
+              "10 Hz."
+            ]
+          },
+          {
+            "id": 13,
+            "level": "Nhận biết",
+            "topic": "Mô tả DĐĐH",
+            "question": "Một chất điểm dao động điều hòa trên đoạn thẳng có chiều dài quỹ đạo L. Biên độ của dao động là:",
+            "options": [
+              "2L.",
+              "L/2.",
+              "L.",
+              "L/4."
+            ]
+          },
+          {
+            "id": 14,
+            "level": "Nhận biết",
+            "topic": "Mô tả DĐĐH",
+            "question": "Một vật nhỏ dao động điều hòa theo một quỹ đạo dài 8cm. Dao động này có biên độ là:",
+            "options": [
+              "16 cm.",
+              "8 cm.",
+              "48 cm.",
+              "4 cm."
+            ]
+          },
+          {
+            "id": 15,
+            "level": "Vận dụng",
+            "topic": "Mô tả DĐĐH",
+            "question": "Một chất điểm dao động điều hoà có phương trình li độ theo thời gian là: $x=2\\sqrt{3}cos⁡(10\\pi t+\\frac{\\pi }{3})(cm)$ Tần số của dao động là",
+            "options": [
+              "$10 Hz$ .",
+              "$20 Hz$ .",
+              "$10\\pi Hz$ .",
+              "$5 Hz$ ."
+            ]
+          },
+          {
+            "id": 16,
+            "level": "Vận dụng",
+            "topic": "Mô tả DĐĐH",
+            "question": "Một chất điểm dao động điều hoà có phương trình li độ theo thời gian là: $x=3cos⁡(4\\pi t+\\frac{\\pi }{3})(cm)$ Chu kì của dao động là",
+            "options": [
+              "$4 s$ .",
+              "$2 s$ .",
+              "$0,25 cm$ .",
+              "$0,5 s$ ."
+            ]
+          },
+          {
+            "id": 17,
+            "level": "Vận dụng",
+            "topic": "Mô tả DĐĐH",
+            "question": "Một vật dao động điều hòa theo phương trình $x = 5cos10\\left(\\pi t +\\dfrac{\\pi}{4}\\right)$ , x tính bằng cm, t tính bằng s. Tần số dao động của vật là",
+            "options": [
+              "5 Hz.",
+              "15 Hz.",
+              "10 Hz.",
+              "6 Hz."
+            ]
+          },
+          {
+            "id": 18,
+            "level": "Vận dụng",
+            "topic": "Mô tả DĐĐH",
+            "question": "Một vật dao động điều hòa theo phương trình $x = 4cos\\left(4\\pi t + \\dfrac{\\pi}{3}\\right)$ cm, t tính bằng giây. Thời gian vật thực hiện được một dao động toàn phần là",
+            "options": [
+              "4 s.",
+              "0,5 s.",
+              "2 s.",
+              "1 s."
+            ]
+          }
+        ],
+        "true_false_questions": [
+          {
+            "id": 1,
+            "level": "Hiểu",
+            "topic": "Mô tả dao động điều hòa",
+            "question": "Một vật dao động điều hòa với phương trình $x = 8\\cos(2\\pi t - \\frac{\\pi}{6})$ (cm, s):",
+            "items": [
+              {
+                "id": "a",
+                "text": "Tần số góc của dao động là $2\\pi$ rad/s."
+              },
+              {
+                "id": "b",
+                "text": "Chu kì dao động của vật là $1$ s."
+              },
+              {
+                "id": "c",
+                "text": "Tần số dao động của vật là $2$ Hz."
+              },
+              {
+                "id": "d",
+                "text": "Pha ban đầu của dao động là $-\\frac{\\pi}{6}$ rad."
+              }
+            ]
+          },
+          {
+            "id": 102,
+            "level": "Hiểu",
+            "topic": "Mô tả dao động điều hòa",
+            "question": "Một vật dao động điều hoà trên quỹ đạo dài 8 cm, thực hiện 20 dao động toàn phần trong 10 s.",
+            "items": [
+              {
+                "id": "a",
+                "text": "Quãng đường vật đi được trong một chu kì là 8 cm."
+              },
+              {
+                "id": "b",
+                "text": "Chu kì dao động là 0,5 s."
+              },
+              {
+                "id": "c",
+                "text": "Biên độ dao động là 8 cm."
+              },
+              {
+                "id": "d",
+                "text": "Tần số góc của dao động là $4\\pi$ rad/s."
+              }
+            ]
+          },
+          {
+            "id": 103,
+            "level": "Hiểu",
+            "topic": "Mô tả dao động điều hòa",
+            "question": "Hai vật dao động điều hoà trên hai trục song song, cùng gốc toạ độ, có phương trình $x_{1}=4\\cos(10t)$ và $x_{2}=4\\cos(10t+\\pi)$ (x tính bằng cm, t tính bằng s).",
+            "items": [
+              {
+                "id": "a",
+                "text": "Hai dao động có cùng biên độ và cùng tần số."
+              },
+              {
+                "id": "b",
+                "text": "Hai vật luôn đi qua vị trí cân bằng cùng một lúc."
+              },
+              {
+                "id": "c",
+                "text": "Hai dao động ngược pha nhau."
+              },
+              {
+                "id": "d",
+                "text": "Khi vật thứ nhất có li độ 4 cm thì vật thứ hai cũng có li độ 4 cm."
+              }
+            ]
+          },
+          {
+            "id": 4,
+            "level": "Vận dụng",
+            "topic": "Mô tả DĐĐH",
+            "question": "Một vật dao động điều hòa theo phương trình $x=5cos\\left(10\\pi t\\right)\\left(cm\\right).$",
+            "items": [
+              {
+                "id": "a",
+                "text": "Pha ban đầu của dao động là 10π (rad)"
+              },
+              {
+                "id": "b",
+                "text": "Tần số của dao động là 5 Hz"
+              },
+              {
+                "id": "c",
+                "text": "Pha của dao động là tại thời điểm t = 0,075 s là $\\frac{3\\pi}{4}rad$"
+              },
+              {
+                "id": "d",
+                "text": "Tại thời điểm t = 0,075 s li độ của vật là $-2,5\\sqrt{2}\\left(cm\\right).$"
+              }
+            ]
+          }
+        ],
+        "short_answer_questions": [
+          {
+            "id": 1,
+            "level": "Hiểu",
+            "topic": "Mô tả DĐĐH",
+            "question": "Một chất điểm dao động điều hoà theo phương trình $x=2\\cos(2\\pi t)$ ( $x$ tính bằng cm, $t$ tính bằng s). Tại thời điểm $t=\\dfrac{1}{3}$ s chất điểm có li độ bằng bao nhiêu cm."
+          },
+          {
+            "id": 2,
+            "level": "Hiểu",
+            "topic": "Mô tả DĐĐH",
+            "question": "Một vật dao động điều hòa với phương trình $x=2\\cos(2\\pi t-\\frac{\\pi }{6}) (cm).$ Xác định li độ của vật theo đơn vị cm ở thời điểm t = 2 s. (Làm tròn đến số thập phân thứ 2 sau giấu phẩy)"
+          },
+          {
+            "id": 3,
+            "level": "Nhận biết",
+            "topic": "Mô tả DĐĐH",
+            "question": "Hình vẽ là đồ thị phụ thuộc thời gian của li độ dao động điều hòa. Chu kì dao động là bao nhiêu giây?<div class='my-2.5 text-center'><img src='assets/vatly11/std/b02_5277681f39.png' alt='Hình minh họa' class='mx-auto rounded-lg max-h-56 object-contain bg-white p-1.5 border border-slate-700 shadow-sm'></div>"
+          },
+          {
+            "id": 4,
+            "level": "Nhận biết",
+            "topic": "Mô tả DĐĐH",
+            "question": "Một chất điểm dao động điều hoà theo phương trình $x=2\\cos\\left(2\\pi t\\right)$ ( $x$ tính bằng cm, $t$ tính bằng s). Tại thời điểm $t=\\frac{1}{3}$ s chất điểm có li độ bằng bao nhiêu cm."
+          },
+          {
+            "id": 5,
+            "level": "Vận dụng",
+            "topic": "Mô tả DĐĐH",
+            "question": "Một vật dao động điều hòa với phương trình $x=2\\cos\\left(2\\pi t-\\frac{\\pi}{6}\\right)\\left(cm\\right).$ Xác định li độ của vật theo đơn vị cm ở thời điểm t = 2 s. (Làm tròn đến số thập phân thứ 2 sau giấu phẩy)"
+          },
+          {
+            "id": 6,
+            "level": "Vận dụng",
+            "topic": "Mô tả DĐĐH",
+            "question": "Một chất điểm dao động điều hoà theo phương trình $x=6\\cos\\left(4\\pi t+\\frac{\\pi}{3}\\right)$ ( $x$ tính bằng cm, $t$ tính bằng s). Tại thời điểm $t=\\frac{1}{3}$ s chất điểm có li độ bằng bao nhiêu cm."
+          }
+        ]
+      }
+    },
+    "lesson_type": "lesson"
+  },
+  "media": {
+    "video_url": "",
+    "video_title": "",
+    "duration_min": 0,
+    "is_ai_video": false,
+    "video_visible": false
+  },
+  "pass_score": 7.5
+}

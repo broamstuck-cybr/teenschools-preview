@@ -1,0 +1,646 @@
+{
+  "status": "success",
+  "game": "VẬT LÝ VƯƠNG",
+  "mode": 15,
+  "grade": "10",
+  "questions": [
+    {
+      "id": 1122,
+      "grade": 10,
+      "level": 1,
+      "topic": "THPT FPT Đà Nẵng • Đề số 2 (Sự rơi tự do)",
+      "question": "Trong ống chân không, một viên bi sắt và một chiếc lông chim được thả rơi cùng lúc từ cùng một độ cao. Kết luận nào sau đây đúng?",
+      "options": {
+        "A": "Lông chim chạm đáy ống trước.",
+        "B": "Lông chim lơ lửng, không rơi.",
+        "C": "Hai vật chạm đáy ống cùng một lúc.",
+        "D": "Viên bi chạm đáy ống trước."
+      },
+      "answer": "C",
+      "explanation": "Trong chân không không có lực cản không khí, mọi vật đều rơi tự do với cùng gia tốc $g$ nên hai vật chạm đáy ống cùng một lúc.",
+      "newton_hint": "Hãy vận dụng kiến thức chuẩn phần THPT FPT Đà Nẵng • Đề số 2 (Sự rơi tự do) (Vật lí 10 - HK1) và kiểm tra kỹ đơn vị đại lượng!"
+    },
+    {
+      "id": 1059,
+      "grade": 10,
+      "level": 1,
+      "topic": "Đề minh họa 2 Trần Phú 2026 (Định luật 1 Newton)",
+      "question": "Khi bút tắc mực, ta vẩy mạnh bút rồi đột ngột dừng tay lại, mực sẽ chảy ra, đó là nhờ",
+      "options": {
+        "A": "lực tương tác giữa mực và bút.",
+        "B": "quán tính của mực.",
+        "C": "lực của tay tác động vào bút.",
+        "D": "trọng lượng của mực."
+      },
+      "answer": "B",
+      "explanation": "Khi tay dừng bút đột ngột, mực bên trong theo quán tính vẫn tiếp tục chuyển động về phía đầu ngòi nên chảy ra. Chọn B.",
+      "newton_hint": "Hãy vận dụng kiến thức chuẩn phần Đề minh họa 2 Trần Phú 2026 (Định luật 1 Newton) (Vật lí 10 - HK1) và kiểm tra kỹ đơn vị đại lượng!"
+    },
+    {
+      "id": 1063,
+      "grade": 10,
+      "level": 1,
+      "topic": "Đề minh họa 1 Nguyễn Khuyến 2026 (Làm quen với Vật lí)",
+      "question": "Thành tựu nghiên cứu nào sau đây của vật lí được coi là có vai trò quan trọng trong việc mở đầu cho cuộc cách mạng công nghiệp lần thứ nhất?",
+      "options": {
+        "A": "Nghiên cứu về nhiệt động lực học.",
+        "B": "Nghiên cứu về cảm ứng điện từ.",
+        "C": "Nghiên cứu về lực hấp dẫn.",
+        "D": "Nghiên cứu về thuyết tương đối."
+      },
+      "answer": "A",
+      "explanation": "Nghiên cứu về nhiệt động lực học giúp chế tạo động cơ hơi nước, mở đầu cuộc cách mạng công nghiệp lần thứ nhất. Chọn A.",
+      "newton_hint": "Hãy vận dụng kiến thức chuẩn phần Đề minh họa 1 Nguyễn Khuyến 2026 (Làm quen với Vật lí) (Vật lí 10 - HK1) và kiểm tra kỹ đơn vị đại lượng!"
+    },
+    {
+      "id": 1024,
+      "grade": 10,
+      "level": 1,
+      "topic": "Đề minh họa 3 Thái Phiên 2026 (An toàn phòng thực hành)",
+      "question": "Quy tắc an toàn trong phòng thí nghiệm là",
+      "options": {
+        "A": "không cần tắt nguồn điện trước khi cắm hoặc tháo thiết bị.",
+        "B": "đọc kỹ hướng dẫn sử dụng thiết bị, các kí hiệu trên thiết bị.",
+        "C": "khi nơi có các thiết bị điện xảy ra cháy thì cần lấy nước để dập tắt đám cháy.",
+        "D": "khi thực hành cần để các thiết bị và hóa chất gần nhau để dễ lấy."
+      },
+      "answer": "B",
+      "explanation": "Phải đọc kĩ hướng dẫn và các kí hiệu an toàn trên thiết bị trước khi sử dụng. Chọn B.",
+      "newton_hint": "Hãy vận dụng kiến thức chuẩn phần Đề minh họa 3 Thái Phiên 2026 (An toàn phòng thực hành) (Vật lí 10 - HK1) và kiểm tra kỹ đơn vị đại lượng!"
+    },
+    {
+      "id": 1062,
+      "grade": 10,
+      "level": 1,
+      "topic": "Đề minh họa 2 Trần Phú 2026 (Trọng lực)",
+      "question": "Phát biểu nào sau đây sai khi nói về trọng lực?",
+      "options": {
+        "A": "Tại một nơi trên Trái Đất trọng lực tác dụng lên vật tỉ lệ thuận với gia tốc rơi tự do.",
+        "B": "Trọng lực là lực hút của Trái Đất tác dụng lên vật.",
+        "C": "Trọng lực xác định bởi biểu thức $\\vec{P} = m\\vec{g}$.",
+        "D": "Trọng lực tác dụng lên vật tỷ lệ thuận với khối lượng vật."
+      },
+      "answer": "A",
+      "explanation": "Tại một nơi cố định trên Trái Đất thì gia tốc rơi tự do $g$ có giá trị không đổi; trọng lực tại đó tỉ lệ thuận với khối lượng $m$ của vật chứ không biến thiên theo $g$. Chọn A.",
+      "newton_hint": "Hãy vận dụng kiến thức chuẩn phần Đề minh họa 2 Trần Phú 2026 (Trọng lực) (Vật lí 10 - HK1) và kiểm tra kỹ đơn vị đại lượng!"
+    },
+    {
+      "id": 1188,
+      "grade": 10,
+      "level": 2,
+      "topic": "Chương 3 • Định luật 2 Newton",
+      "question": "Biểu thức của Định luật 2 Newton dưới dạng vectơ là:",
+      "options": {
+        "A": "$\\vec{F} = \\frac{\\vec{a}}{m}$.",
+        "B": "$m = \\vec{F} \\cdot \\vec{a}$.",
+        "C": "$\\vec{a} = m \\vec{F}$.",
+        "D": "$\\vec{a} = \\frac{\\vec{F}}{m}$."
+      },
+      "answer": "D",
+      "explanation": "Gia tốc của vật cùng hướng với hợp lực và có độ lớn tỉ lệ thuận với hợp lực, tỉ lệ nghịch với khối lượng.",
+      "newton_hint": "Hãy vận dụng kiến thức chuẩn phần Chương 3 • Định luật 2 Newton (Vật lí 10 - HK1) và kiểm tra kỹ đơn vị đại lượng!"
+    },
+    {
+      "id": 1044,
+      "grade": 10,
+      "level": 2,
+      "topic": "Đề minh họa 1 Trần Phú 2026 (Tốc độ và vận tốc)",
+      "question": "Chọn đáp án đúng. Số chỉ của tốc kế trên đầu xe máy là $50\\text{ km/h}$ cho biết",
+      "options": {
+        "A": "vận tốc trung bình của xe máy.",
+        "B": "tốc độ trung bình của xe máy.",
+        "C": "tốc độ tức thời của xe máy.",
+        "D": "vận tốc tức thời của xe máy."
+      },
+      "answer": "C",
+      "explanation": "Số chỉ của tốc kế cho biết độ lớn tốc độ tại thời điểm quan sát tức là tốc độ tức thời. Chọn C.",
+      "newton_hint": "Hãy vận dụng kiến thức chuẩn phần Đề minh họa 1 Trần Phú 2026 (Tốc độ và vận tốc) (Vật lí 10 - HK1) và kiểm tra kỹ đơn vị đại lượng!"
+    },
+    {
+      "id": 1017,
+      "grade": 10,
+      "level": 2,
+      "topic": "Đề minh họa 2 Thái Phiên 2026 (Chuyển động biến đổi đều)",
+      "question": "Xét một chuyển động biến đổi đều trên một đoạn đường thẳng và chất điểm chưa đổi chiều chuyển động. Gọi $v_0$ là vận tốc ở điểm đầu đoạn đường, $a$ là gia tốc của chất điểm và $t$ là thời gian chuyển động của chất điểm. Công thức tính độ lớn của độ dịch chuyển trong chuyển động trên là",
+      "options": {
+        "A": "$d = v_0^2\\cdot t + \\dfrac{1}{2}a\\cdot t^2$.",
+        "B": "$d = v_0\\cdot t^2 + \\dfrac{1}{2}a\\cdot t$.",
+        "C": "$d = v_0\\cdot t + \\dfrac{1}{2}a^2\\cdot t$.",
+        "D": "$d = v_0\\cdot t + \\dfrac{1}{2}a\\cdot t^2$."
+      },
+      "answer": "D",
+      "explanation": "Công thức độ dịch chuyển của chuyển động thẳng biến đổi đều là $d = v_0 t + \\dfrac{1}{2}at^2$. Chọn D.",
+      "newton_hint": "Hãy vận dụng kiến thức chuẩn phần Đề minh họa 2 Thái Phiên 2026 (Chuyển động biến đổi đều) (Vật lí 10 - HK1) và kiểm tra kỹ đơn vị đại lượng!"
+    },
+    {
+      "id": 1083,
+      "grade": 10,
+      "level": 2,
+      "topic": "Đề minh họa 2 Nguyễn Khuyến 2026 (Tổng hợp và phân tích lực)",
+      "question": "Có hai lực đồng qui có độ lớn bằng $9\\text{ N}$ và $12\\text{ N}$. Trong số các giá trị sau đây, giá trị nào có thể là độ lớn của hợp lực?",
+      "options": {
+        "A": "$2\\text{ N}$.",
+        "B": "$1\\text{ N}$.",
+        "C": "$15\\text{ N}$.",
+        "D": "$25\\text{ N}$."
+      },
+      "answer": "C",
+      "explanation": "Độ lớn hợp lực thỏa $|12 - 9| \\le F \\le 12 + 9 \\Leftrightarrow 3\\text{ N} \\le F \\le 21\\text{ N}$, nên $15\\text{ N}$ hợp lệ. Chọn C.",
+      "newton_hint": "Hãy vận dụng kiến thức chuẩn phần Đề minh họa 2 Nguyễn Khuyến 2026 (Tổng hợp và phân tích lực) (Vật lí 10 - HK1) và kiểm tra kỹ đơn vị đại lượng!"
+    },
+    {
+      "id": 1206,
+      "grade": 10,
+      "level": 2,
+      "topic": "Chương 3 • Lực cản và lực nâng",
+      "question": "Công thức tính lực đẩy Ác-si-mét tác dụng lên vật có phần thể tích chìm $V$ trong chất lỏng có khối lượng riêng $\\rho$ là:",
+      "options": {
+        "A": "$F_A = \\rho V$.",
+        "B": "$F_A = m g$.",
+        "C": "$F_A = \\rho g V$.",
+        "D": "$F_A = \\frac{\\rho g}{V}$."
+      },
+      "answer": "C",
+      "explanation": "Lực đẩy Ác-si-mét có độ lớn bằng trọng lượng phần chất lỏng bị vật chiếm chỗ: $F_A = \\rho g V$.",
+      "newton_hint": "Hãy vận dụng kiến thức chuẩn phần Chương 3 • Lực cản và lực nâng (Vật lí 10 - HK1) và kiểm tra kỹ đơn vị đại lượng!"
+    },
+    {
+      "id": 1179,
+      "grade": 10,
+      "level": 3,
+      "topic": "Chương 2 • Chuyển động ném",
+      "question": "Một vật được ném xiên lên từ mặt đất với góc nghiêng $60^\\circ$ so với phương ngang và vận tốc ban đầu $10\\text{ m/s}$ (bỏ qua lực cản). Lấy $g = 10\\text{ m/s}^2$. Tầm cao cực đại của vật là",
+      "options": {
+        "A": "3,75 m.",
+        "B": "3,5 m.",
+        "C": "10 m.",
+        "D": "4,75 m."
+      },
+      "answer": "A",
+      "explanation": "Tầm cao cực đại $H = \\dfrac{v_0^2 \\sin^2\\alpha}{2g} = \\dfrac{10^2 \\cdot \\sin^2 60^\\circ}{2 \\cdot 10} = \\dfrac{100 \\cdot 0{,}75}{20} = 3{,}75\\text{ m}$.",
+      "newton_hint": "Hãy vận dụng kiến thức chuẩn phần Chương 2 • Chuyển động ném (Vật lí 10 - HK1) và kiểm tra kỹ đơn vị đại lượng!"
+    },
+    {
+      "id": 1011,
+      "grade": 10,
+      "level": 3,
+      "topic": "Đề minh họa 1 Thái Phiên 2026 (Trọng lực và lực căng)",
+      "question": "Một vật có khối lượng $1\\text{ kg}$ được treo vào một sợi dây mảnh, không dãn. Lấy $g = 9{,}8\\text{ m/s}^2$. Khi vật đứng yên, lực căng của sợi dây có độ lớn",
+      "options": {
+        "A": "nhỏ hơn $9{,}8\\text{ N}$.",
+        "B": "bằng $19{,}6\\text{ N}$.",
+        "C": "lớn hơn $9{,}8\\text{ N}$.",
+        "D": "bằng $9{,}8\\text{ N}$."
+      },
+      "answer": "D",
+      "explanation": "Khi vật cân bằng đứng yên: $T = P = mg = 1\\cdot 9{,}8 = 9{,}8\\text{ N}$. Chọn D.",
+      "newton_hint": "Hãy vận dụng kiến thức chuẩn phần Đề minh họa 1 Thái Phiên 2026 (Trọng lực và lực căng) (Vật lí 10 - HK1) và kiểm tra kỹ đơn vị đại lượng!"
+    },
+    {
+      "id": 1219,
+      "grade": 10,
+      "level": 3,
+      "topic": "Chương 3 • Định luật II Newton",
+      "question": "Một vật khối lượng $4\\text{ kg}$ đang đứng yên trên mặt phẳng ngang nhẵn chịu tác dụng đồng thời của hai lực cùng phương, ngược chiều có độ lớn $F_1 = 18\\text{ N}$ và $F_2 = 6\\text{ N}$. Độ lớn gia tốc của vật là",
+      "options": {
+        "A": "$1{,}5\\text{ m/s}^2$.",
+        "B": "$3\\text{ m/s}^2$.",
+        "C": "$6\\text{ m/s}^2$.",
+        "D": "$4{,}5\\text{ m/s}^2$."
+      },
+      "answer": "B",
+      "explanation": "Hợp lực hai lực ngược chiều có độ lớn $F = |F_1 - F_2| = 18 - 6 = 12\\text{ N}$. Gia tốc của vật $a = \\dfrac{F}{m} = \\dfrac{12}{4} = 3\\text{ m/s}^2$.",
+      "newton_hint": "Hãy vận dụng kiến thức chuẩn phần Chương 3 • Định luật II Newton (Vật lí 10 - HK1) và kiểm tra kỹ đơn vị đại lượng!"
+    },
+    {
+      "id": 1153,
+      "grade": 10,
+      "level": 3,
+      "topic": "Chương 2 • Thực hành: Đo tốc độ của vật chuyển động",
+      "question": "Khi đo 3 lần thời gian chắn sáng của tấm chắn $2\\text{ cm}$ ta được thời gian trung bình là $0{,}050\\text{ s}$. Tốc độ trung bình tính từ số liệu này là:",
+      "options": {
+        "A": "$0{,}20\\text{ m/s}$.",
+        "B": "$0{,}10\\text{ m/s}$.",
+        "C": "$0{,}50\\text{ m/s}$.",
+        "D": "$0{,}40\\text{ m/s}$."
+      },
+      "answer": "D",
+      "explanation": "$v = 0{,}02 / 0{,}050 = 0{,}40\\text{ m/s}$.",
+      "newton_hint": "Hãy vận dụng kiến thức chuẩn phần Chương 2 • Thực hành: Đo tốc độ của vật chuyển động (Vật lí 10 - HK1) và kiểm tra kỹ đơn vị đại lượng!"
+    },
+    {
+      "id": 1107,
+      "grade": 10,
+      "level": 3,
+      "topic": "THPT FPT Đà Nẵng • Đề số 1 (Sự rơi tự do)",
+      "question": "Một vật được thả rơi tự do từ độ cao $45\\text{ m}$ so với mặt đất, lấy $g = 10\\text{ m/s}^2$. Thời gian rơi của vật là",
+      "options": {
+        "A": "$t = 9\\text{ s}$.",
+        "B": "$t = 4{,}5\\text{ s}$.",
+        "C": "$t = 2\\text{ s}$.",
+        "D": "$t = 3\\text{ s}$."
+      },
+      "answer": "D",
+      "explanation": "Thời gian rơi tự do của vật là $t = \\sqrt{\\dfrac{2h}{g}} = \\sqrt{\\dfrac{2 \\cdot 45}{10}} = \\sqrt{9} = 3\\text{ s}$.",
+      "newton_hint": "Hãy vận dụng kiến thức chuẩn phần THPT FPT Đà Nẵng • Đề số 1 (Sự rơi tự do) (Vật lí 10 - HK1) và kiểm tra kỹ đơn vị đại lượng!"
+    }
+  ],
+  "backup_pool": {
+    "easy": [
+      {
+        "id": 1168,
+        "grade": 10,
+        "level": 1,
+        "topic": "Chương 2 • Chuyển động thẳng biến đổi đều",
+        "question": "Trong chuyển động thẳng biến đổi đều, vectơ gia tốc tức thời có đặc điểm",
+        "options": {
+          "A": "Hướng thay đổi, độ lớn thay đổi.",
+          "B": "Hướng không đổi, độ lớn thay đổi.",
+          "C": "Hướng thay đổi, độ lớn không đổi.",
+          "D": "Hướng không đổi, độ lớn không đổi."
+        },
+        "answer": "D",
+        "explanation": "Chuyển động thẳng biến đổi đều có vectơ gia tốc không đổi cả về hướng và độ lớn.",
+        "newton_hint": "Hãy vận dụng kiến thức chuẩn phần Chương 2 • Chuyển động thẳng biến đổi đều (Vật lí 10 - HK1) và kiểm tra kỹ đơn vị đại lượng!"
+      },
+      {
+        "id": 1051,
+        "grade": 10,
+        "level": 1,
+        "topic": "Đề minh họa 1 Trần Phú 2026 (Định luật 3 Newton)",
+        "question": "Chọn câu đúng. Cặp \"lực và phản lực\" trong định luật III Niutơn",
+        "options": {
+          "A": "tác dụng vào cùng một vật.",
+          "B": "bằng nhau về độ lớn nhưng không cùng giá.",
+          "C": "không bằng nhau về độ lớn.",
+          "D": "tác dụng vào hai vật khác nhau."
+        },
+        "answer": "D",
+        "explanation": "Lực và phản lực luôn tác dụng vào hai vật khác nhau (nên không thể cân bằng nhau). Chọn D.",
+        "newton_hint": "Hãy vận dụng kiến thức chuẩn phần Đề minh họa 1 Trần Phú 2026 (Định luật 3 Newton) (Vật lí 10 - HK1) và kiểm tra kỹ đơn vị đại lượng!"
+      },
+      {
+        "id": 1003,
+        "grade": 10,
+        "level": 1,
+        "topic": "Đề minh họa 1 Thái Phiên 2026 (Tốc độ và vận tốc)",
+        "question": "Tốc độ là đại lượng đặc trưng cho",
+        "options": {
+          "A": "tính chất nhanh hay chậm của chuyển động.",
+          "B": "khả năng duy trì chuyển động của vật.",
+          "C": "sự thay đổi vị trí của vật trong không gian.",
+          "D": "sự thay đổi hướng của chuyển động."
+        },
+        "answer": "A",
+        "explanation": "Tốc độ là đại lượng vô hướng đặc trưng cho mức độ nhanh hay chậm của chuyển động. Chọn A.",
+        "newton_hint": "Hãy vận dụng kiến thức chuẩn phần Đề minh họa 1 Thái Phiên 2026 (Tốc độ và vận tốc) (Vật lí 10 - HK1) và kiểm tra kỹ đơn vị đại lượng!"
+      },
+      {
+        "id": 1054,
+        "grade": 10,
+        "level": 1,
+        "topic": "Đề minh họa 2 Trần Phú 2026 (Độ dịch chuyển và quãng đường)",
+        "question": "Bạn Minh chuyển động trên sân vận động xuất phát từ điểm $A$ qua $B$ rồi đến $C$. Kết luận nào sau đây là đúng.",
+        "options": {
+          "A": "Quãng đường gấp đôi độ dịch chuyển khi tam giác $ABC$ là tam giác vuông.",
+          "B": "Quãng đường gấp đôi độ dịch chuyển khi tam giác $ABC$ là tam giác đều.",
+          "C": "Quãng đường bằng độ dịch chuyển khi tam giác $ABC$ là tam giác vuông.",
+          "D": "Quãng đường bằng độ dịch chuyển khi tam giác $ABC$ là tam giác đều."
+        },
+        "answer": "B",
+        "explanation": "Khi $ABC$ là tam giác đều cạnh $a$, quãng đường đi $s = AB + BC = 2a$, còn độ lớn độ dịch chuyển $d = AC = a \\Rightarrow s = 2d$. Chọn B.",
+        "newton_hint": "Hãy vận dụng kiến thức chuẩn phần Đề minh họa 2 Trần Phú 2026 (Độ dịch chuyển và quãng đường) (Vật lí 10 - HK1) và kiểm tra kỹ đơn vị đại lượng!"
+      },
+      {
+        "id": 1108,
+        "grade": 10,
+        "level": 1,
+        "topic": "THPT FPT Đà Nẵng • Đề số 1 (Làm quen với Vật lí)",
+        "question": "Lĩnh vực nào sau đây thuộc phạm vi nghiên cứu của vật lí?",
+        "options": {
+          "A": "Cơ học, nhiệt học, điện học, quang học.",
+          "B": "Sự hình thành các hợp chất hữu cơ.",
+          "C": "Cấu tạo và chức năng của tế bào sinh vật.",
+          "D": "Lịch sử phát triển của xã hội loài người."
+        },
+        "answer": "A",
+        "explanation": "Cơ học, nhiệt học, điện học, quang học đều là các lĩnh vực nghiên cứu cốt lõi của Vật lí học.",
+        "newton_hint": "Hãy vận dụng kiến thức chuẩn phần THPT FPT Đà Nẵng • Đề số 1 (Làm quen với Vật lí) (Vật lí 10 - HK1) và kiểm tra kỹ đơn vị đại lượng!"
+      },
+      {
+        "id": 1023,
+        "grade": 10,
+        "level": 1,
+        "topic": "Đề minh họa 3 Thái Phiên 2026 (Làm quen với Vật lí)",
+        "question": "Chọn cụm từ thích hợp điền vào chỗ trống: Đối tượng nghiên cứu của Vật lí gồm các dạng vận động của vật chất và ……… .",
+        "options": {
+          "A": "chất.",
+          "B": "trường.",
+          "C": "vận động.",
+          "D": "năng lượng."
+        },
+        "answer": "D",
+        "explanation": "Đối tượng nghiên cứu của Vật lí là các dạng vận động của vật chất và năng lượng. Chọn D.",
+        "newton_hint": "Hãy vận dụng kiến thức chuẩn phần Đề minh họa 3 Thái Phiên 2026 (Làm quen với Vật lí) (Vật lí 10 - HK1) và kiểm tra kỹ đơn vị đại lượng!"
+      },
+      {
+        "id": 1042,
+        "grade": 10,
+        "level": 1,
+        "topic": "Đề minh họa 1 Phan Châu Trinh 2026 (Lực ma sát)",
+        "question": "Hệ số ma sát trượt",
+        "options": {
+          "A": "phụ thuộc tốc độ.",
+          "B": "không có đơn vị.",
+          "C": "phụ thuộc diện tích tiếp xúc.",
+          "D": "phụ thuộc vào áp lực."
+        },
+        "answer": "B",
+        "explanation": "Hệ số ma sát trượt $\\mu = \\dfrac{F_{\\text{mst}}}{N}$ là đại lượng không có đơn vị (tỉ số giữa hai lực). Chọn B.",
+        "newton_hint": "Hãy vận dụng kiến thức chuẩn phần Đề minh họa 1 Phan Châu Trinh 2026 (Lực ma sát) (Vật lí 10 - HK1) và kiểm tra kỹ đơn vị đại lượng!"
+      },
+      {
+        "id": 1110,
+        "grade": 10,
+        "level": 1,
+        "topic": "THPT FPT Đà Nẵng • Đề số 1 (An toàn phòng thí nghiệm)",
+        "question": "Việc làm nào sau đây đảm bảo an toàn khi sử dụng thiết bị điện trong phòng thí nghiệm?",
+        "options": {
+          "A": "Cắm phích điện vào ổ khi tay còn ướt.",
+          "B": "Chạm tay trực tiếp vào vật đang nóng khi không có dụng cụ bảo hộ.",
+          "C": "Tắt công tắc nguồn trước khi cắm hoặc tháo thiết bị điện.",
+          "D": "Để chất lỏng dễ cháy gần nguồn điện."
+        },
+        "answer": "C",
+        "explanation": "Tắt công tắc nguồn trước khi cắm hoặc tháo thiết bị điện giúp phòng tránh nguy cơ điện giật và chập cháy.",
+        "newton_hint": "Hãy vận dụng kiến thức chuẩn phần THPT FPT Đà Nẵng • Đề số 1 (An toàn phòng thí nghiệm) (Vật lí 10 - HK1) và kiểm tra kỹ đơn vị đại lượng!"
+      }
+    ],
+    "medium": [
+      {
+        "id": 1086,
+        "grade": 10,
+        "level": 2,
+        "topic": "Đề minh họa 3 Nguyễn Khuyến 2026 (Chuyển động ném)",
+        "question": "Công thức tính thời gian của vật chuyển động ném ngang là",
+        "options": {
+          "A": "$t = \\sqrt{2hg}$.",
+          "B": "$t = \\sqrt{\\dfrac{h}{2g}}$.",
+          "C": "$t = \\sqrt{\\dfrac{2h}{g}}$.",
+          "D": "$t = \\sqrt{\\dfrac{h}{g}}$."
+        },
+        "answer": "C",
+        "explanation": "Thời gian rơi của vật ném ngang là $t = \\sqrt{\\dfrac{2h}{g}}$. Chọn C.",
+        "newton_hint": "Hãy vận dụng kiến thức chuẩn phần Đề minh họa 3 Nguyễn Khuyến 2026 (Chuyển động ném) (Vật lí 10 - HK1) và kiểm tra kỹ đơn vị đại lượng!"
+      },
+      {
+        "id": 1096,
+        "grade": 10,
+        "level": 2,
+        "topic": "Đề minh họa 4 Nguyễn Khuyến 2026 (An toàn phòng thực hành)",
+        "question": "Trong các hoạt động dưới đây:\n1. Sử dụng phương tiện phòng hộ cá nhân như quần áo phòng hộ, mũ, găng tay, áo chì.\n2. Tẩy xạ khi bị nhiễm bẩn phóng xạ theo quy định.\n3. Kiểm tra sức khỏe định kì.\n4. Ăn uống, trang điểm trong phòng làm việc có chứa chất phóng xạ.\n5. Đổ rác thải phóng xạ tại các khu tập trung rác thải sinh hoạt.\nHoạt động không tuân thủ nguyên tắc an toàn khi làm việc với các nguồn phóng xạ là",
+        "options": {
+          "A": "$4, 5$.",
+          "B": "$1, 3$.",
+          "C": "$2, 4$.",
+          "D": "$3, 5$."
+        },
+        "answer": "A",
+        "explanation": "Các hoạt động $4$ và $5$ vi phạm nghiêm trọng nguyên tắc an toàn bức xạ. Chọn A.",
+        "newton_hint": "Hãy vận dụng kiến thức chuẩn phần Đề minh họa 4 Nguyễn Khuyến 2026 (An toàn phòng thực hành) (Vật lí 10 - HK1) và kiểm tra kỹ đơn vị đại lượng!"
+      },
+      {
+        "id": 1146,
+        "grade": 10,
+        "level": 2,
+        "topic": "Chương 1 • Thực hành tính sai số trong phép đo. Ghi kết quả đo",
+        "question": "Nếu đại lượng gián tiếp $X = A + B$ hoặc $X = A - B$, sai số tuyệt đối $\\Delta X$ tính theo $\\Delta A$ và $\\Delta B$ như thế nào?",
+        "options": {
+          "A": "$\\Delta X = \\Delta A \\times \\Delta B$.",
+          "B": "$\\Delta X = \\frac{\\Delta A}{\\Delta B}$.",
+          "C": "$\\Delta X = \\Delta A + \\Delta B$.",
+          "D": "$\\Delta X = \\Delta A - \\Delta B$."
+        },
+        "answer": "C",
+        "explanation": "Sai số tuyệt đối của một tổng hoặc hiệu bằng tổng các sai số tuyệt đối.",
+        "newton_hint": "Hãy vận dụng kiến thức chuẩn phần Chương 1 • Thực hành tính sai số trong phép đo. Ghi kết quả đo (Vật lí 10 - HK1) và kiểm tra kỹ đơn vị đại lượng!"
+      },
+      {
+        "id": 1034,
+        "grade": 10,
+        "level": 2,
+        "topic": "Đề minh họa 1 Phan Châu Trinh 2026 (Tổng hợp vận tốc)",
+        "question": "Một chiếc thuyền đi từ $A$ đến $B$ cách nhau $6\\text{ km}$ rồi quay về $A$. Vận tốc thuyền trong nước yên lặng là $5\\text{ km/h}$, vận tốc dòng nước là $1\\text{ km/h}$. Thời gian chuyển động là",
+        "options": {
+          "A": "$5\\text{ h}$.",
+          "B": "$2\\text{h}30'$.",
+          "C": "$1\\text{h}30'$.",
+          "D": "$2\\text{h}$."
+        },
+        "answer": "B",
+        "explanation": "Tổng thời gian cả đi và về: $t = \\dfrac{6}{5 + 1} + \\dfrac{6}{5 - 1} = 1 + 1{,}5 = 2{,}5\\text{ h} = 2\\text{h}30'$. Chọn B.",
+        "newton_hint": "Hãy vận dụng kiến thức chuẩn phần Đề minh họa 1 Phan Châu Trinh 2026 (Tổng hợp vận tốc) (Vật lí 10 - HK1) và kiểm tra kỹ đơn vị đại lượng!"
+      },
+      {
+        "id": 1115,
+        "grade": 10,
+        "level": 2,
+        "topic": "THPT FPT Đà Nẵng • Đề số 1 (Độ dịch chuyển và quãng đường)",
+        "question": "Một vật chuyển động thẳng và không đổi chiều. Gọi $s$ là quãng đường đi được, $d$ là độ lớn độ dịch chuyển. Kết luận nào sau đây đúng?",
+        "options": {
+          "A": "$d = s$.",
+          "B": "$d = 0$.",
+          "C": "$d > s$.",
+          "D": "$d < s$."
+        },
+        "answer": "A",
+        "explanation": "Khi vật chuyển động thẳng và không đổi chiều, độ lớn độ dịch chuyển luôn bằng quãng đường đi được: $d = s$.",
+        "newton_hint": "Hãy vận dụng kiến thức chuẩn phần THPT FPT Đà Nẵng • Đề số 1 (Độ dịch chuyển và quãng đường) (Vật lí 10 - HK1) và kiểm tra kỹ đơn vị đại lượng!"
+      },
+      {
+        "id": 1092,
+        "grade": 10,
+        "level": 2,
+        "topic": "Đề minh họa 3 Nguyễn Khuyến 2026 (Định luật 2 Newton)",
+        "question": "Trong các cách viết công thức của định luật II Newton sau đây, cách viết nào đúng?",
+        "options": {
+          "A": "$\\vec{F} = m\\vec{a}$.",
+          "B": "$\\vec{F} = -m\\vec{a}$.",
+          "C": "$-\\vec{F} = m\\vec{a}$.",
+          "D": "$\\vec{F} = ma$."
+        },
+        "answer": "A",
+        "explanation": "Biểu thức vectơ của định luật II Newton là $\\vec{F} = m\\vec{a}$. Chọn A.",
+        "newton_hint": "Hãy vận dụng kiến thức chuẩn phần Đề minh họa 3 Nguyễn Khuyến 2026 (Định luật 2 Newton) (Vật lí 10 - HK1) và kiểm tra kỹ đơn vị đại lượng!"
+      },
+      {
+        "id": 1006,
+        "grade": 10,
+        "level": 2,
+        "topic": "Đề minh họa 1 Thái Phiên 2026 (Tổng hợp và phân tích lực)",
+        "question": "Tổng hợp lực là phép thay thế",
+        "options": {
+          "A": "một lực bằng hai hay nhiều lực thành phần.",
+          "B": "các lực tác dụng đồng thời vào một vật bằng một lực có tác dụng giống hệt như các lực ấy.",
+          "C": "các lực tác dụng vào các vật khác nhau bằng một lực có tác dụng giống hệt như các lực ấy.",
+          "D": "một lực tác dụng lên một vật bằng một lực khác cũng tác dụng lên vật ấy."
+        },
+        "answer": "B",
+        "explanation": "Tổng hợp lực là phép thay thế các lực tác dụng đồng thời vào cùng một vật bằng một lực có tác dụng giống hệt như các lực ấy. Chọn B.",
+        "newton_hint": "Hãy vận dụng kiến thức chuẩn phần Đề minh họa 1 Thái Phiên 2026 (Tổng hợp và phân tích lực) (Vật lí 10 - HK1) và kiểm tra kỹ đơn vị đại lượng!"
+      },
+      {
+        "id": 1078,
+        "grade": 10,
+        "level": 2,
+        "topic": "Đề minh họa 2 Nguyễn Khuyến 2026 (Sự rơi tự do)",
+        "question": "Gia tốc rơi tự do $g$ phụ thuộc vào yếu tố nào?",
+        "options": {
+          "A": "Độ cao.",
+          "B": "Vĩ độ địa lí và độ cao.",
+          "C": "Quãng đường vật đi được.",
+          "D": "Vĩ độ địa lí."
+        },
+        "answer": "B",
+        "explanation": "Gia tốc rơi tự do $g$ phụ thuộc vào vĩ độ địa lí và độ cao so với mặt nước biển. Chọn B.",
+        "newton_hint": "Hãy vận dụng kiến thức chuẩn phần Đề minh họa 2 Nguyễn Khuyến 2026 (Sự rơi tự do) (Vật lí 10 - HK1) và kiểm tra kỹ đơn vị đại lượng!"
+      }
+    ],
+    "hard": [
+      {
+        "id": 1140,
+        "grade": 10,
+        "level": 3,
+        "topic": "Chương 1 • Làm quen với Vật lí",
+        "question": "Tại sao các nhà khoa học luôn công bố chi tiết phương pháp thí nghiệm trong các bài báo khoa học?",
+        "options": {
+          "A": "Để các nhà nghiên cứu độc lập khác có thể lặp lại và kiểm chứng kết quả.",
+          "B": "Để quảng cáo cho thiết bị đo của mình.",
+          "C": "Để tăng độ dài bài báo cho đủ trang.",
+          "D": "Để giấu bí quyết công nghệ."
+        },
+        "answer": "A",
+        "explanation": "Tính tái lập (reproducibility) là nguyên tắc cốt lõi của khoa học thực nghiệm.",
+        "newton_hint": "Hãy vận dụng kiến thức chuẩn phần Chương 1 • Làm quen với Vật lí (Vật lí 10 - HK1) và kiểm tra kỹ đơn vị đại lượng!"
+      },
+      {
+        "id": 1221,
+        "grade": 10,
+        "level": 3,
+        "topic": "Chương 3 • Bài toán Động lực học",
+        "question": "Kéo một vật khối lượng $2\\text{ kg}$ trượt trên mặt bàn nằm ngang bằng lực kéo theo phương ngang có độ lớn $10\\text{ N}$. Biết hệ số ma sát trượt giữa vật và mặt bàn là $\\mu = 0{,}2$, lấy $g = 10\\text{ m/s}^2$. Gia tốc của vật bằng",
+        "options": {
+          "A": "$2\\text{ m/s}^2$.",
+          "B": "$5\\text{ m/s}^2$.",
+          "C": "$3\\text{ m/s}^2$.",
+          "D": "$7\\text{ m/s}^2$."
+        },
+        "answer": "C",
+        "explanation": "Lực ma sát trượt $F_{\\text{mst}} = \\mu mg = 0{,}2 \\cdot 2 \\cdot 10 = 4\\text{ N}$. Theo định luật II Newton: $a = \\dfrac{F_k - F_{\\text{mst}}}{m} = \\dfrac{10 - 4}{2} = 3\\text{ m/s}^2$.",
+        "newton_hint": "Hãy vận dụng kiến thức chuẩn phần Chương 3 • Bài toán Động lực học (Vật lí 10 - HK1) và kiểm tra kỹ đơn vị đại lượng!"
+      },
+      {
+        "id": 1218,
+        "grade": 10,
+        "level": 3,
+        "topic": "Chương 2 • Chuyển động thẳng biến đổi đều",
+        "question": "Một ô tô đang chạy với tốc độ $72\\text{ km/h}$ thì hãm phanh chuyển động thẳng chậm dần đều với độ lớn gia tốc $4\\text{ m/s}^2$. Quãng đường ô tô đi thêm được cho đến khi dừng hẳn là",
+        "options": {
+          "A": "$40\\text{ m}$.",
+          "B": "$25\\text{ m}$.",
+          "C": "$100\\text{ m}$.",
+          "D": "$50\\text{ m}$."
+        },
+        "answer": "D",
+        "explanation": "Đổi $v_0 = 72\\text{ km/h} = 20\\text{ m/s}$, $a = -4\\text{ m/s}^2$, $v = 0$. Từ $v^2 - v_0^2 = 2as \\Rightarrow s = \\dfrac{0 - 20^2}{2\\cdot(-4)} = 50\\text{ m}$.",
+        "newton_hint": "Hãy vận dụng kiến thức chuẩn phần Chương 2 • Chuyển động thẳng biến đổi đều (Vật lí 10 - HK1) và kiểm tra kỹ đơn vị đại lượng!"
+      },
+      {
+        "id": 1117,
+        "grade": 10,
+        "level": 3,
+        "topic": "THPT FPT Đà Nẵng • Đề số 2 (Sự rơi tự do)",
+        "question": "Một vật được thả rơi tự do từ độ cao $125\\text{ m}$ so với mặt đất, lấy $g = 10\\text{ m/s}^2$. Thời gian rơi của vật là",
+        "options": {
+          "A": "$t = 5\\text{ s}$.",
+          "B": "$t = 12{,}5\\text{ s}$.",
+          "C": "$t = 25\\text{ s}$.",
+          "D": "$t = 2{,}5\\text{ s}$."
+        },
+        "answer": "A",
+        "explanation": "Thời gian rơi tự do của vật là $t = \\sqrt{\\dfrac{2h}{g}} = \\sqrt{\\dfrac{2 \\cdot 125}{10}} = \\sqrt{25} = 5\\text{ s}$.",
+        "newton_hint": "Hãy vận dụng kiến thức chuẩn phần THPT FPT Đà Nẵng • Đề số 2 (Sự rơi tự do) (Vật lí 10 - HK1) và kiểm tra kỹ đơn vị đại lượng!"
+      },
+      {
+        "id": 1186,
+        "grade": 10,
+        "level": 3,
+        "topic": "Chương 3 • Định luật 1 Newton",
+        "question": "Một vật đang chuyển động thẳng với tốc độ 10 m/s thì tổng các lực tác dụng lên vật triệt tiêu bằng $\\vec{0}$. Sau 2 s tiếp theo, quãng đường vật đi được là:",
+        "options": {
+          "A": "20 m",
+          "B": "10 m",
+          "C": "25 m",
+          "D": "0 m"
+        },
+        "answer": "A",
+        "explanation": "Theo Định luật 1 Newton, hợp lực bằng $\\vec{0}$ nên vật giữ nguyên tốc độ 10 m/s: $s = v_0 t = 20\\text{ m}$.",
+        "newton_hint": "Hãy vận dụng kiến thức chuẩn phần Chương 3 • Định luật 1 Newton (Vật lí 10 - HK1) và kiểm tra kỹ đơn vị đại lượng!"
+      },
+      {
+        "id": 1109,
+        "grade": 10,
+        "level": 3,
+        "topic": "THPT FPT Đà Nẵng • Đề số 1 (Định luật II Newton)",
+        "question": "Một vật khối lượng $2\\text{ kg}$ đang đứng yên thì chịu tác dụng của một lực theo phương ngang có độ lớn $6\\text{ N}$. Bỏ qua ma sát. Gia tốc của vật là",
+        "options": {
+          "A": "$3\\text{ m/s}^2$.",
+          "B": "$12\\text{ m/s}^2$.",
+          "C": "$0{,}33\\text{ m/s}^2$.",
+          "D": "$4\\text{ m/s}^2$."
+        },
+        "answer": "A",
+        "explanation": "Theo định luật II Newton: $a = \\dfrac{F}{m} = \\dfrac{6}{2} = 3\\text{ m/s}^2$.",
+        "newton_hint": "Hãy vận dụng kiến thức chuẩn phần THPT FPT Đà Nẵng • Đề số 1 (Định luật II Newton) (Vật lí 10 - HK1) và kiểm tra kỹ đơn vị đại lượng!"
+      },
+      {
+        "id": 1156,
+        "grade": 10,
+        "level": 3,
+        "topic": "Chương 2 • Đồ thị độ dịch chuyển – thời gian",
+        "question": "Có 3 điểm nằm dọc theo trục Ox (có chiều từ A đến B) theo thứ tự là A, B và C. Cho AB = 200 m, BC = 300 m. Một người xuất phát từ A qua B đến C. Quãng đường và độ lớn độ dịch chuyển của người này trong cả chuyến đi là",
+        "options": {
+          "A": "s = 200 m và d = 300 m.",
+          "B": "s = 500 m và d = 200 m.",
+          "C": "s = 200 m và d = 200 m.",
+          "D": "s = 500 m và d = 500 m."
+        },
+        "answer": "D",
+        "explanation": "Người này chuyển động thẳng một chiều từ A qua B đến C nên quãng đường và độ lớn độ dịch chuyển bằng nhau: $s = d = AB + BC = 200 + 300 = 500\\text{ m}$.",
+        "newton_hint": "Hãy vận dụng kiến thức chuẩn phần Chương 2 • Đồ thị độ dịch chuyển – thời gian (Vật lí 10 - HK1) và kiểm tra kỹ đơn vị đại lượng!"
+      },
+      {
+        "id": 1080,
+        "grade": 10,
+        "level": 3,
+        "topic": "Đề minh họa 2 Nguyễn Khuyến 2026 (Chuyển động ném)",
+        "question": "Một vật có khối lượng $M$, được ném ngang với vận tốc ban đầu $v_0$ ở độ cao $h$. Bỏ qua sức cản của không khí. Thời gian rơi",
+        "options": {
+          "A": "phụ thuộc vào $v_0$ và $h$.",
+          "B": "chỉ phụ thuộc vào $M$.",
+          "C": "phụ thuộc vào $M, v_0$ và $h$.",
+          "D": "chỉ phụ thuộc vào $h$."
+        },
+        "answer": "D",
+        "explanation": "Thời gian rơi $t = \\sqrt{\\dfrac{2h}{g}}$ (tại cùng nơi có $g$ xác định) chỉ phụ thuộc độ cao $h$. Chọn D.",
+        "newton_hint": "Hãy vận dụng kiến thức chuẩn phần Đề minh họa 2 Nguyễn Khuyến 2026 (Chuyển động ném) (Vật lí 10 - HK1) và kiểm tra kỹ đơn vị đại lượng!"
+      }
+    ]
+  },
+  "guest_trial": {
+    "is_logged_in": false,
+    "plays_used": 1,
+    "max_plays": 1,
+    "limit_reached": true
+  }
+}

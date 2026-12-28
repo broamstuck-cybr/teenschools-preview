@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <script>window.__TS_GH_PAGES__=true;window.__TS_BASE__="/teenschools-preview";</script><script src="/teenschools-preview/assets/academy/gh-pages-shim.js"></script>
+
+  <script src="/teenschools-preview/assets/academy/world-boot.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <script>(function(){try{var r=document.documentElement;var t=localStorage.getItem('ts:theme');r.dataset.theme=t==='dark'?'dark':'light';}catch(e){}})();</script>
+  <title>Phòng Làm Đề Luyện Tập | TeenSchools</title>
+  <link rel="icon" href="/teenschools-preview/assets/logo_clean_transparent.png">
+  <link rel="stylesheet" href="/teenschools-preview/assets/academy/lesson-theater.css">
+  <link rel="stylesheet" href="/teenschools-preview/assets/academy/bigtech-lesson-engine.css">
+  <link rel="stylesheet" href="/teenschools-preview/assets/fonts/fonts.css">
+  <link rel="stylesheet" href="/teenschools-preview/assets/academy/fonts.css">
+  <link rel="stylesheet" href="/teenschools-preview/assets/academy/search-card.css">
+  <link rel="stylesheet" href="/teenschools-preview/assets/academy/pinui-theme-switch.css">
+  <link rel="stylesheet" href="/teenschools-preview/assets/academy/swiss-os.css">
+  <link id="tsSubpageArchetypesCss" rel="stylesheet" href="/teenschools-preview/assets/academy/subpage-archetypes.css">
+  <link rel="stylesheet" href="/teenschools-preview/assets/academy/v2-worlds.css">
+  <link rel="stylesheet" href="/teenschools-preview/assets/academy/seasonal-theme.css">
+  <script type="module" src="/teenschools-preview/assets/academy/swiss-shell.js"></script>
+</head>
+<body class="ts-lesson-zen wb-session">
+  <main class="ex-wrap">
+    <div class="ex-top">
+      <a href="/teenschools-preview/luyen_thi.html" class="wb-btn wb-tool" title="Về kho đề" aria-label="Về kho đề">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+      </a>
+      <h1 id="exSubjectBadge"></h1>
+      <span role="timer" id="exTimer">10:00</span>
+    </div>
+    <progress id="exProgress" aria-label="Số câu đã chọn" value="0" max="8"></progress>
+    <div id="exStage"></div>
+  </main>
+  <div class="ex-bar">
+    <div class="ex-bar-in">
+      <span id="exStatus" role="status"></span>
+      <div class="wb-actions" id="exActions"></div>
+    </div>
+  </div>
+  <script type="module">
+    import { addGlobalXp, playSfx, spawnCelebrationConfetti } from '/assets/academy/bigtech-lesson-engine.js'
+
+    const BANKS = {
+      math: {
+        label: 'Toán học · Đề luyện nhanh',
+        qs: [
+          { q: 'Phủ định của mệnh đề “∀x ∈ ℝ, x² ≥ 0” là:', o: ['∀x ∈ ℝ, x² < 0', '∃x ∈ ℝ, x² < 0', '∃x ∈ ℝ, x² ≤ 0', '∀x ∈ ℝ, x² ≤ 0'], a: 1, e: 'Đổi ∀ thành ∃ và đảo dấu ≥ thành <.' },
+          { q: 'Cho A = (−∞; 3] và B = (0; +∞). Tập A ∩ B là:', o: ['(0; 3]', '[0; 3]', '(0; 3)', 'ℝ'], a: 0, e: 'Các số thực thỏa mãn 0 < x ≤ 3 tạo thành (0; 3].' },
+          { q: 'Hoành độ đỉnh parabol y = 2x² − 8x + 5 là:', o: ['x = −2', 'x = 2', 'x = 4', 'x = −4'], a: 1, e: 'x = −b/(2a) = 8/4 = 2.' },
+          { q: 'Đạo hàm của hàm số f(x) = x³ − 3x + 2 là:', o: ['3x² − 3', '3x² + 2', 'x² − 3', '3x − 3'], a: 0, e: 'Áp dụng (xⁿ)′ = n·xⁿ⁻¹.' },
+          { q: 'Cho tam giác có b = 3, c = 4, góc A = 90°. Cạnh a bằng:', o: ['5', '6', '7', '√7'], a: 0, e: 'Theo định lý Côsin (Pythagoras): a = √(9 + 16) = 5.' },
+          { q: 'Cho u⃗ = (3; 4). Độ dài |u⃗| bằng:', o: ['7', '12', '5', '√7'], a: 2, e: '|u⃗| = √(3² + 4²) = 5.' },
+          { q: 'Số tập con của tập hợp A = {1, 2, 3} là:', o: ['6', '7', '8', '9'], a: 2, e: 'Số tập con = 2³ = 8.' },
+          { q: 'Phương sai s² = 9 thì độ lệch chuẩn s bằng:', o: ['81', '4,5', '3', '−3'], a: 2, e: 's = √s² = √9 = 3.' },
+        ],
+      },
+      phys: {
+        label: 'Vật lý · Đề luyện nhanh',
+        qs: [
+          { q: 'Trong phương trình x = A·cos(ωt + φ), đơn vị rad/s là của:', o: ['Biên độ A', 'Tần số góc ω', 'Pha ban đầu φ', 'Chu kì T'], a: 1, e: 'Tần số góc ω = 2πf có đơn vị rad/s.' },
+          { q: 'Khi vật dao động điều hòa qua vị trí cân bằng, động năng:', o: ['Bằng 0', 'Cực đại', 'Không đổi', 'Âm'], a: 1, e: 'Tại VTCB vận tốc cực đại nên động năng cực đại.' },
+          { q: 'Bước sóng λ liên hệ với tốc độ v và tần số f theo công thức:', o: ['λ = v·f', 'λ = f / v', 'λ = v / f', 'λ = 2πv/f'], a: 2, e: 'Trong 1 chu kì T = 1/f sóng truyền đi λ = v·T = v/f.' },
+          { q: 'Đơn vị chuẩn (SI) của điện dung tụ điện là:', o: ['Ohm (Ω)', 'Volt (V)', 'Farad (F)', 'Tesla (T)'], a: 2, e: 'Điện dung C có đơn vị chuẩn SI là Farad (F).' },
+          { q: 'Theo định luật II Newton, gia tốc tỉ lệ thuận với:', o: ['Khối lượng', 'Hợp lực tác dụng', 'Thể tích', 'Nhiệt độ'], a: 1, e: 'a = F / m nên a tỉ lệ thuận với hợp lực F.' },
+          { q: 'Chuyển thể từ rắn trực tiếp sang khí gọi là:', o: ['Nóng chảy', 'Ngưng tụ', 'Thăng hoa', 'Đông đặc'], a: 2, e: 'Thăng hoa là rắn → khí không qua thể lỏng.' },
+          { q: 'Đường sức từ bên ngoài nam châm đi theo chiều:', o: ['Bắc sang Nam', 'Nam sang Bắc', 'Ngẫu nhiên', 'Song song trục y'], a: 0, e: 'Quy ước đường sức ra Bắc vào Nam.' },
+          { q: 'Trong quá trình đẳng nhiệt khí lí tưởng, đại lượng không đổi là:', o: ['p / V', 'p · V', 'p + V', 'V / T'], a: 1, e: 'Định luật Boyle: p·V = hằng số.' },
+        ],
+      },
+      cs: {
+        label: 'Tin học · Đề luyện nhanh',
+        qs: [
+          { q: 'Kết quả của len("TeenSchools") trong Python là:', o: ['10', '11', '12', '9'], a: 1, e: 'Chuỗi TeenSchools có đúng 11 ký tự.' },
+          { q: 'Toán tử lấy phần dư trong Python là:', o: ['//', '/', '%', '**'], a: 2, e: 'Toán tử % trả về phần dư của phép chia.' },
+          { q: 'Độ phức tạp trung bình tra cứu khóa trong dict Python:', o: ['O(1)', 'O(n)', 'O(log n)', 'O(n²)'], a: 0, e: 'dict dùng bảng băm (hash table) nên trung bình O(1).' },
+          { q: 'Thuật toán tìm kiếm nhị phân yêu cầu mảng đầu vào:', o: ['Ngẫu nhiên', 'Đã sắp xếp', 'Toàn số âm', 'Độ dài chẵn'], a: 1, e: 'Phải sắp xếp để loại bỏ một nửa khoảng mỗi bước.' },
+          { q: 'Cấu trúc dữ liệu hoạt động theo nguyên tắc LIFO là:', o: ['Queue', 'Stack', 'Graph', 'Set'], a: 1, e: 'Ngăn xếp (Stack): vào sau ra trước (LIFO).' },
+          { q: 'Cấu trúc dữ liệu hoạt động theo nguyên tắc FIFO là:', o: ['Stack', 'Queue', 'Tree', 'Dict'], a: 1, e: 'Hàng đợi (Queue): vào trước ra trước (FIFO).' },
+          { q: 'Kết quả biểu thức 2 ** 3 trong Python là:', o: ['6', '8', '9', '5'], a: 1, e: 'Toán tử ** là lũy thừa: 2³ = 8.' },
+          { q: 'Độ phức tạp của duyệt đồ thị BFS theo đỉnh V, cạnh E:', o: ['O(V · E)', 'O(V + E)', 'O(V²)', 'O(log V)'], a: 1, e: 'Mỗi đỉnh và cạnh được thăm tối đa 1 lần.' },
+        ],
+      },
+    }
+
+    const params = new URLSearchParams(location.search)
+    const examId = Number(params.get('id') || 0)
+    const subjParam = params.get('subject') || ''
+    const bankKey = subjParam === '1' ? 'math' : (subjParam === '2' ? 'cs' : (examId === 172 || examId === 171 ? 'math' : (examId >= 100 && examId <= 140 ? 'phys' : (subjParam === '3' ? 'phys' : 'phys'))))
+    const bank = BANKS[bankKey] || BANKS.phys
+    document.getElementById('exSubjectBadge').textContent = `${bank.label}${examId ? ` · #${examId}` : ''}`
+
+    const answers = new Array(bank.qs.length).fill(-1)
+    let cur = 0
+    let submitted = false
+    let secs = 600
+
+    const timerEl = document.getElementById('exTimer')
+    const timer = setInterval(() => {
+      if (submitted) return
+      secs = Math.max(0, secs - 1)
+      timerEl.textContent = `${String(Math.floor(secs / 60)).padStart(2, '0')}:${String(secs % 60).padStart(2, '0')}`
+      if (secs === 0) submitExam()
+    }, 1000)
+
+    const stage = document.getElementById('exStage')
+    const statusEl = document.getElementById('exStatus')
+    const actsEl = document.getElementById('exActions')
+
+    function renderQuestion() {
+      const q = bank.qs[cur]
+      const answeredCount = answers.filter(x => x >= 0).length
+      stage.innerHTML = `
+        <article class="ts-qrunner-card ts-micro-enter">
+          <div class="ts-qrunner-kicker"><span>Câu ${cur + 1} / ${bank.qs.length}</span><span>Chọn một đáp án</span></div>
+          <h2 class="ts-qrunner-stem">${q.q}</h2>
+          <div class="ts-qrunner-opts">
+            ${q.o.map((opt, i) => `<button type="button" class="ts-qopt ${answers[cur] === i ? 'is-picked' : ''}" data-oi="${i}" aria-pressed="${answers[cur] === i}"><span class="ts-qopt-key">${'ABCD'[i]}</span><span>${opt}</span></button>`).join('')}
+          </div>
+          <div class="ex-nav-row">
+            ${bank.qs.map((_, i) => `<button type="button" class="ex-dot ${i === cur ? 'is-active' : ''} ${answers[i] >= 0 ? 'is-done' : ''}" data-jump="${i}" aria-label="Câu ${i + 1}" aria-current="${i === cur ? 'step' : 'false'}">${i + 1}</button>`).join('')}
+          </div>
+        </article>
+      `
+      stage.querySelectorAll('[data-oi]').forEach(btn => btn.onclick = () => {
+        answers[cur] = Number(btn.dataset.oi)
+        playSfx('tap')
+        renderQuestion()
+        stage.querySelector(`[data-oi="${answers[cur]}"]`)?.focus({ preventScroll: true })
+      })
+      stage.querySelectorAll('[data-jump]').forEach(btn => btn.onclick = () => {
+        cur = Number(btn.dataset.jump)
+        renderQuestion()
+      })
+      const progress = document.getElementById('exProgress')
+      progress.max = bank.qs.length
+      progress.value = answeredCount
+      statusEl.textContent = `Đã chọn ${answeredCount} / ${bank.qs.length} câu`
+      actsEl.innerHTML = `
+        <button type="button" class="wb-btn" id="exPrev" ${cur === 0 ? 'disabled' : ''}>Trước</button>
+        ${cur < bank.qs.length - 1
+          ? `<button type="button" class="wb-btn wb-primary" id="exNext">Câu tiếp</button>`
+          : `<button type="button" class="wb-btn wb-primary" id="exSubmit">Nộp bài</button>`}
+      `
+      document.getElementById('exPrev')?.addEventListener('click', () => { if (cur > 0) { cur--; renderQuestion() } })
+      document.getElementById('exNext')?.addEventListener('click', () => { if (cur < bank.qs.length - 1) { cur++; renderQuestion() } })
+      document.getElementById('exSubmit')?.addEventListener('click', submitExam)
+    }
+
+    function submitExam() {
+      if (submitted) return
+      submitted = true
+      clearInterval(timer)
+      const correct = bank.qs.reduce((s, q, i) => s + (answers[i] === q.a ? 1 : 0), 0)
+      const score = ((correct / bank.qs.length) * 10).toFixed(1).replace('.', ',')
+      const xp = correct * 10
+      if (xp > 0) addGlobalXp(xp, `exam:${examId || bankKey}:${correct}`)
+      playSfx(correct >= 5 ? 'complete' : 'wrong')
+      stage.innerHTML = `
+        <article class="t10-stage-card bt-celebrate ts-micro-enter" id="exResultCard">
+          <div class="t10-kicker">Kết quả làm bài</div>
+          <h2>${score} / 10 điểm</h2>
+          <div class="bt-stats-row">
+            <div class="bt-stat-box"><b>${correct}/${bank.qs.length}</b><span>Số câu đúng</span></div>
+            <div class="bt-stat-box"><b>+${xp}</b><span>Điểm XP</span></div>
+            <div class="bt-stat-box"><b>${timerEl.textContent}</b><span>Thời gian còn</span></div>
+          </div>
+          ${bank.qs.map((q, i) => {
+            const ok = answers[i] === q.a
+            return `<div class="ex-review-item"><h4>Câu ${i + 1}: ${q.q}</h4><p><strong class="${ok ? 'ex-correct' : 'ex-wrong'}">${ok ? 'Đúng' : 'Chưa đúng'}</strong> · Đáp án đúng: <strong>${'ABCD'[q.a]}. ${q.o[q.a]}</strong> — ${q.e}</p></div>`
+          }).join('')}
+        </article>
+      `
+      if (correct >= 5) spawnCelebrationConfetti(document.getElementById('exResultCard'))
+      statusEl.textContent = `Hoàn thành · ${score}/10 điểm`
+      actsEl.innerHTML = `
+        <button type="button" class="wb-btn wb-primary" id="exRetry">Làm lại</button>
+      `
+      document.getElementById('exRetry').onclick = () => location.reload()
+      window.scrollTo(0, 0)
+    }
+
+    renderQuestion()
+  </script>
+</body>
+</html>

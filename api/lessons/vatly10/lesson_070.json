@@ -1,0 +1,260 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 70,
+    "number": 70,
+    "number_label": "Thái Phiên 1",
+    "lesson_type": "mock_exam",
+    "semester": 1,
+    "chapter_index": 0,
+    "category": "ÔN TẬP HỌC KỲ 1",
+    "title": "Đề minh họa 1 Thái Phiên 2026",
+    "subtitle": "Đề minh họa Cuối kỳ 1 — THPT Thái Phiên (12 TN × 0,5đ + 2 Đ/S × 1,0đ + 4 TLN × 0,5đ • 45 phút)",
+    "theory_sections": [],
+    "method_types": [],
+    "sample_exercises": [],
+    "practice_exercises": [],
+    "exam": {
+      "title": "Đề minh họa 1 Thái Phiên 2026",
+      "time_limit_minutes": 45,
+      "mcq_points_per_question": 0.5,
+      "tf_points_per_question": 1,
+      "short_points_per_question": 0.5,
+      "mcq_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Làm quen với Vật lí",
+          "question": "Lĩnh vực nghiên cứu nào sau đây là của vật lí?",
+          "options": [
+            "Nghiên cứu về sự thay đổi của các chất khi kết hợp với nhau.",
+            "Nghiên cứu sự phát minh và phát triển của các vi khuẩn.",
+            "Nghiên cứu về các dạng chuyển động và các dạng năng lượng khác nhau.",
+            "Nghiên cứu về sự hình thành và phát triển của các tầng lớp, giai cấp trong xã hội."
+          ]
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "topic": "An toàn phòng thực hành",
+          "question": "Để sử dụng an toàn thiết bị đo điện khi sử dụng cần",
+          "options": [
+            "Không chọn đúng thang đo, nhầm lẫn thao tác.",
+            "Chọn đúng thang đo, nhầm lẫn thao tác.",
+            "Không chọn đúng thang đo, thực hiện đúng thao tác.",
+            "Chọn đúng thang đo, thực hiện đúng thao tác."
+          ]
+        },
+        {
+          "id": 3,
+          "level": "Hiểu",
+          "topic": "Đồ thị d - t",
+          "question": "Đồ thị độ dịch chuyển – thời gian trong chuyển động thẳng của một chiếc xe có dạng như hình vẽ. Trong khoảng thời gian nào xe chuyển động thẳng đều?",
+          "options": [
+            "Chỉ trong khoảng thời gian từ $0$ đến $t_1$.",
+            "Chỉ trong khoảng thời gian từ $t_1$ đến $t_2$.",
+            "Trong khoảng thời gian từ $0$ đến $t_2$.",
+            "Không có lúc nào xe chuyển động thẳng đều."
+          ],
+          "image": "assets/vatly10/cac_truong/tp1_p1_c3_dt.png"
+        },
+        {
+          "id": 4,
+          "level": "Nhận biết",
+          "topic": "Tốc độ và vận tốc",
+          "question": "Tốc độ là đại lượng đặc trưng cho",
+          "options": [
+            "tính chất nhanh hay chậm của chuyển động.",
+            "sự thay đổi hướng của chuyển động.",
+            "khả năng duy trì chuyển động của vật.",
+            "sự thay đổi vị trí của vật trong không gian."
+          ]
+        },
+        {
+          "id": 5,
+          "level": "Nhận biết",
+          "topic": "Chuyển động biến đổi đều",
+          "question": "Vectơ gia tốc của chuyển động thẳng biến đổi đều",
+          "options": [
+            "có phương vuông góc với vectơ vận tốc.",
+            "có độ lớn không đổi.",
+            "cùng hướng với vectơ vận tốc.",
+            "ngược hướng với vectơ vận tốc."
+          ]
+        },
+        {
+          "id": 6,
+          "level": "Nhận biết",
+          "topic": "Tốc độ và vận tốc",
+          "question": "Một người chuyển động thẳng có độ dịch chuyển $d_1$ tại thời điểm $t_1$ và độ dịch chuyển $d_2$ tại thời điểm $t_2$. Vận tốc trung bình của vật trong khoảng thời gian từ $t_1$ đến $t_2$ là",
+          "options": [
+            "$v_{\\text{tb}} = \\dfrac{d_1 - d_2}{t_1 + t_2}$.",
+            "$v_{\\text{tb}} = \\dfrac{d_2 - d_1}{t_2 - t_1}$.",
+            "$v_{\\text{tb}} = \\dfrac{d_1 + d_2}{t_2 - t_1}$.",
+            "$v_{\\text{tb}} = \\dfrac{1}{2}\\left(\\dfrac{d_1}{t_1} + \\dfrac{d_2}{t_2}\\right)$."
+          ]
+        },
+        {
+          "id": 7,
+          "level": "Nhận biết",
+          "topic": "Tổng hợp và phân tích lực",
+          "question": "Tổng hợp lực là phép thay thế",
+          "options": [
+            "một lực tác dụng lên một vật bằng một lực khác cũng tác dụng lên vật ấy.",
+            "một lực bằng hai hay nhiều lực thành phần.",
+            "các lực tác dụng vào các vật khác nhau bằng một lực có tác dụng giống hệt như các lực ấy.",
+            "các lực tác dụng đồng thời vào một vật bằng một lực có tác dụng giống hệt như các lực ấy."
+          ]
+        },
+        {
+          "id": 8,
+          "level": "Nhận biết",
+          "topic": "Định luật 1 Newton",
+          "question": "Quán tính là tính chất của mọi vật có xu hướng bảo toàn",
+          "options": [
+            "độ lớn vận tốc.",
+            "hướng chuyển động của vật.",
+            "vận tốc cả hướng và độ lớn.",
+            "gia tốc."
+          ]
+        },
+        {
+          "id": 9,
+          "level": "Nhận biết",
+          "topic": "Định luật 1 và 2 Newton",
+          "question": "Lực là nguyên nhân làm cho",
+          "options": [
+            "vật chuyển động.",
+            "chuyển động của vật được duy trì.",
+            "vận tốc của vật thay đổi.",
+            "vật dịch chuyển."
+          ]
+        },
+        {
+          "id": 10,
+          "level": "Nhận biết",
+          "topic": "Định luật 2 Newton",
+          "question": "Chọn phát biểu đúng khi nói về định luật 2 Newton.",
+          "options": [
+            "Khi lực tác dụng lên vật bằng không thì vật chuyển động thẳng biến đổi đều.",
+            "Khi chịu tác dụng của lực không đổi thì vật chuyển động với vận tốc không đổi.",
+            "Gia tốc của một vật có độ lớn tỉ lệ thuận với độ lớn của hợp lực tác dụng lên vật và tỉ lệ nghịch với khối lượng của vật.",
+            "Vật luôn chuyển động cùng hướng với lực tác dụng lên vật."
+          ]
+        },
+        {
+          "id": 11,
+          "level": "Nhận biết",
+          "topic": "Định luật 2 Newton",
+          "question": "Chọn từ thích hợp điền vào chỗ trống (1) và (2): \".....(1)..... của vật là đại lượng đặc trưng cho mức quán tính của vật. Vật có khối lượng nhỏ hơn thì có mức quán tính .....(2)......\"",
+          "options": [
+            "(1) Khối lượng, (2) lớn hơn.",
+            "(1) Khối lượng, (2) nhỏ hơn.",
+            "(1) Vận tốc, (2) lớn hơn.",
+            "(1) Vận tốc, (2) nhỏ hơn."
+          ]
+        },
+        {
+          "id": 12,
+          "level": "Hiểu",
+          "topic": "Trọng lực và lực căng",
+          "question": "Một vật có khối lượng $1\\text{ kg}$ được treo vào một sợi dây mảnh, không dãn. Lấy $g = 9{,}8\\text{ m/s}^2$. Khi vật đứng yên, lực căng của sợi dây có độ lớn",
+          "options": [
+            "nhỏ hơn $9{,}8\\text{ N}$.",
+            "lớn hơn $9{,}8\\text{ N}$.",
+            "bằng $9{,}8\\text{ N}$.",
+            "bằng $19{,}6\\text{ N}$."
+          ]
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "level": "Vận dụng",
+          "topic": "Đồ thị d - t",
+          "question": "Một chất điểm chuyển động trên một đường thẳng. Đồ thị độ dịch chuyển theo thời gian của chất điểm được mô tả như hình vẽ.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Trong suốt $5\\text{ s}$ đầu, chất điểm chuyển động không đổi chiều."
+            },
+            {
+              "id": "b",
+              "text": "Trong giây đầu tiên chất điểm chuyển động thẳng đều với tốc độ $4\\text{ cm/s}$."
+            },
+            {
+              "id": "c",
+              "text": "Từ thời điểm $2{,}5\\text{ s}$ đến $4\\text{ s}$ chất điểm không chuyển động."
+            },
+            {
+              "id": "d",
+              "text": "Tốc độ trung bình của chất điểm trong khoảng thời gian từ $0$ đến $5\\text{ s}$ là $1{,}2\\text{ cm/s}$."
+            }
+          ],
+          "image": "assets/vatly10/cac_truong/tp1_p2_c1_dt.png"
+        },
+        {
+          "id": 2,
+          "level": "Vận dụng",
+          "topic": "Định luật 1 và 2 Newton",
+          "question": "Một máy bay chở khách có khối lượng tổng cộng là $300\\text{ tấn}$. Lực đẩy tối đa của động cơ là $450\\text{ kN}$. Máy bay phải đạt tốc độ $288\\text{ km/h}$ mới có thể cất cánh. Bỏ qua ma sát giữa bánh xe của máy bay và mặt đường băng và lực cản không khí.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Máy bay có khối lượng rất lớn nên quán tính của nó cũng rất lớn, do đó cần có thời gian để máy bay đạt đến tốc độ cần thiết để cất cánh, nên đường băng phải dài."
+            },
+            {
+              "id": "b",
+              "text": "Gia tốc của máy bay là $1{,}5\\text{ m/s}^2$."
+            },
+            {
+              "id": "c",
+              "text": "Chiều dài tối thiểu của đường băng để đảm bảo máy bay cất cánh được là $213{,}3\\text{ m}$."
+            },
+            {
+              "id": "d",
+              "text": "Khi hạ cánh, máy bay có quán tính nên không thể dừng lại ngay được mà phải trượt thêm $1$ khoảng nữa mới dừng lại được, để máy bay không gây ra tai nạn và để đảm bảo an toàn cho mọi người."
+            }
+          ],
+          "image": "assets/vatly10/cac_truong/tp1_p2_c2_plane.png"
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "level": "Hiểu",
+          "topic": "Tổng hợp vận tốc",
+          "question": "Một chiếc thuyền chạy xuôi dòng nước đi được $20\\text{ km}$ trong $1\\text{ giờ}$; nước chảy với vận tốc $2\\text{ km/h}$. Tính vận tốc của thuyền đối với nước theo đơn vị $\\text{km/h}$."
+        },
+        {
+          "id": 2,
+          "level": "Hiểu",
+          "topic": "Chuyển động biến đổi đều",
+          "question": "Một đoàn tàu rời ga và chuyển động thẳng nhanh dần đều, sau $100\\text{ s}$ tàu đạt vận tốc $54\\text{ km/h}$. Tính gia tốc của đoàn tàu theo đơn vị $\\text{m/s}^2$."
+        },
+        {
+          "id": 3,
+          "level": "Vận dụng",
+          "topic": "Định luật 2 Newton",
+          "question": "Một vật có khối lượng $400\\text{ g}$ đang chuyển động thẳng theo chiều dương của trục $Ox$ dưới tác dụng của lực cản có độ lớn không đổi $1\\text{ N}$. Tính gia tốc của vật theo đơn vị $\\text{m/s}^2$."
+        },
+        {
+          "id": 4,
+          "level": "Hiểu",
+          "topic": "Định luật 2 Newton",
+          "question": "Khi vật có khối lượng $m$ chỉ chịu tác dụng của lực có độ lớn $F_1$ thì vật thu được gia tốc $a_1$. Khi vật có khối lượng $m$ chỉ chịu tác dụng của lực có độ lớn $F_2$ thì vật thu được gia tốc $a_2$. Biết $1{,}5F_1 = F_2$. Tỉ số $\\dfrac{a_2}{a_1}$ bằng bao nhiêu?"
+        }
+      ]
+    },
+    "homework": {
+      "essay": [],
+      "exam": {
+        "mcq_questions": [],
+        "true_false_questions": [],
+        "short_answer_questions": []
+      }
+    }
+  },
+  "media": null,
+  "pass_score": 7.5
+}

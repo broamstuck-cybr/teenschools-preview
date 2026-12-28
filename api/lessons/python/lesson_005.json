@@ -1,0 +1,891 @@
+{
+  "id": 5,
+  "slug": "cau-lenh-lap-for",
+  "number": "05",
+  "title": "Câu lệnh lặp với số lần biết trước for",
+  "subtitle": "Cú pháp for ... in range(start, stop, step), kĩ thuật cộng dồn, đếm điều kiện và lặp lồng nhau",
+  "category": "CHƯƠNG 2: CẤU TRÚC ĐIỀU KHIỂN",
+  "sgk_ref": "SGK Tin học 10 KNTT – Bài 20",
+  "xp": 75,
+  "summary": "Thành thạo vòng lặp for và 3 dạng hàm range(), giải quyết các bài toán cộng dồn, nhân tích, đếm theo điều kiện, tìm ước số và in hình quy luật.",
+  "objectives": {
+    "knowledge": [
+      "Hiểu cú pháp và cơ chế hoạt động của câu lệnh lặp với số lần biết trước `for i in range(...)`.",
+      "Nắm vững 3 cách gọi hàm `range(n)`, `range(start, stop)`, `range(start, stop, step)` kể cả bước nhảy âm."
+    ],
+    "skills": [
+      "Áp dụng được 3 mẫu lập trình kinh điển với `for`: tính tổng/tích, đếm điều kiện và vòng lặp lồng nhau."
+    ],
+    "attitude": [
+      "Phát triển tư duy nhận diện quy luật lặp và viết mã ngắn gọn, không trùng lặp."
+    ]
+  },
+  "theory_sections": [
+    {
+      "heading": "1. Cú pháp câu lệnh lặp for và hàm range()",
+      "content": "<p class=\"leading-relaxed\">Khi biết trước số lần lặp, Python sử dụng câu lệnh <code>for</code> kết hợp hàm <code>range()</code> để tạo vùng giá trị số nguyên:</p><div class=\"p-3 my-2 rounded-xl bg-slate-950 border border-sky-500/30 font-mono text-sm text-sky-300\">for &lt;biến_lặp&gt; in range(start, stop, step):<br>&nbsp;&nbsp;&nbsp;&nbsp;&lt;khối_lệnh_lặp&gt;</div><p class=\"leading-relaxed\"><strong>Quy tắc cần nhớ:</strong> vùng sinh bởi <code>range()</code> luôn <strong>dừng trước <code>stop</code></strong> (không bao gồm giá trị <code>stop</code>) và mọi tham số đều phải là số nguyên (<code>int</code>).</p><figure class=\"my-4 p-3 rounded-2xl bg-slate-950/90 border border-slate-800/90 text-center\"><img src=\"assets/images/python/hinh_py_b05.svg\" alt=\"Hình 5.1: Cơ chế từng bước của vòng lặp for và 3 dạng hàm range()\" class=\"mx-auto rounded-xl max-w-full shadow-lg\" loading=\"lazy\"><figcaption class=\"caption-text italic text-slate-400 mt-2\">Hình 5.1: Cơ chế từng bước của vòng lặp for và 3 dạng hàm range()</figcaption></figure>"
+    },
+    {
+      "heading": "2. Ba khuôn mẫu giải bài toán kinh điển với for",
+      "content": "<div class=\"grid grid-cols-1 md:grid-cols-3 gap-3\"><div class=\"p-3 rounded-xl bg-slate-900 border border-slate-800\"><span class=\"text-sky-400 font-bold block mb-1\">➕ Mẫu 1: Cộng dồn / Tích</span><p class=\"text-xs text-slate-300\">Khởi tạo <code>s = 0</code> (tổng) hoặc <code>p = 1</code> (tích) <strong>ngoài vòng lặp</strong>, rồi cập nhật <code>s += i</code> bên trong.</p></div><div class=\"p-3 rounded-xl bg-slate-900 border border-slate-800\"><span class=\"text-sky-300 font-bold block mb-1\">🔢 Mẫu 2: Đếm điều kiện</span><p class=\"text-xs text-slate-300\">Khởi tạo <code>dem = 0</code>, duyệt từng phần tử và dùng <code>if ...: dem += 1</code>.</p></div><div class=\"p-3 rounded-xl bg-slate-900 border border-slate-800\"><span class=\"text-sky-300 font-bold block mb-1\">🔁 Mẫu 3: Lặp lồng nhau</span><p class=\"text-xs text-slate-300\">Dùng 2 vòng <code>for</code> lồng nhau để xử lý bảng cửu chương, ma trận hoặc hình vẽ nhiều dòng.</p></div></div>",
+      "code_sample": "# Tính tổng và đếm các số chia hết cho 3 từ 1 đến n\nn = int(input())\ntong = 0\ndem = 0\nfor i in range(1, n + 1):\n    if i % 3 == 0:\n        tong += i\n        dem += 1\nprint(\"So luong:\", dem)\nprint(\"Tong:\", tong)",
+      "sample_stdin": "15\n",
+      "sample_output": "So luong: 5\nTong: 45"
+    }
+  ],
+  "practice": {
+    "code_samples": [
+      {
+        "title": "Code mẫu 1: In bảng cửu chương của số n",
+        "description": "Dùng for i in range(1, 11) kết hợp f-string in gọn đẹp.",
+        "code": "n = int(input())\nfor i in range(1, 11):\n    print(f\"{n} x {i} = {n * i}\")",
+        "sample_stdin": "6\n",
+        "output": "6 x 1 = 6\n6 x 2 = 12\n6 x 3 = 18\n6 x 4 = 24\n6 x 5 = 30\n6 x 6 = 36\n6 x 7 = 42\n6 x 8 = 48\n6 x 9 = 54\n6 x 10 = 60"
+      },
+      {
+        "title": "Code mẫu 2: Đếm ngược phóng tên lửa với bước nhảy âm",
+        "description": "Minh họa range(start, stop, -1) để duyệt giảm dần.",
+        "code": "for i in range(5, 0, -1):\n    print(i, end=\" -> \")\nprint(\"PHONG!\")",
+        "sample_stdin": "",
+        "output": "5 -> 4 -> 3 -> 2 -> 1 -> PHONG!"
+      }
+    ],
+    "exercises": [
+      {
+        "id": 1,
+        "level": "Mức 1 (Nhận biết)",
+        "title": "Bài 1: Tính tổng các số từ 1 đến N",
+        "description": "Nhập số nguyên dương `N`. Dùng vòng lặp `for` tính và in ra tổng $S = 1 + 2 + \\dots + N$.",
+        "sample_input": "10",
+        "sample_output": "55",
+        "starter_code": "n = int(input())\ns = 0\n# Viết vòng lặp for cộng dồn vào s:\n",
+        "hint": "for i in range(1, n + 1): s += i",
+        "test_cases": [
+          {
+            "input": "10\n",
+            "expected": "55"
+          },
+          {
+            "input": "1\n",
+            "expected": "1"
+          },
+          {
+            "input": "100\n",
+            "expected": "5050"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "level": "Mức 2 (Thông hiểu)",
+        "title": "Bài 2: Tính tổng các số chẵn từ 1 đến N",
+        "description": "Nhập số nguyên dương `N`. Tính và in ra tổng tất cả các số chẵn nằm trong đoạn từ 1 đến `N`.",
+        "sample_input": "10",
+        "sample_output": "30",
+        "starter_code": "n = int(input())\n# Tính tổng các số chẵn <= n:\n",
+        "hint": "Dùng range(2, n + 1, 2) hoặc kiểm tra if i % 2 == 0.",
+        "test_cases": [
+          {
+            "input": "10\n",
+            "expected": "30"
+          },
+          {
+            "input": "7\n",
+            "expected": "12"
+          },
+          {
+            "input": "1\n",
+            "expected": "0"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "level": "Mức 3 (Vận dụng thấp)",
+        "title": "Bài 3: Tính giai thừa N!",
+        "description": "Nhập số nguyên không âm `N`. Tính và in ra giá trị giai thừa $N! = 1 \\times 2 \\times \\dots \\times N$ (quy ước $0! = 1$).",
+        "sample_input": "5",
+        "sample_output": "120",
+        "starter_code": "n = int(input())\np = 1\n# Tính giai thừa n!:\n",
+        "hint": "Khởi tạo p = 1; lặp i từ 1 đến n nhân dồn p *= i.",
+        "test_cases": [
+          {
+            "input": "5\n",
+            "expected": "120"
+          },
+          {
+            "input": "0\n",
+            "expected": "1"
+          },
+          {
+            "input": "7\n",
+            "expected": "5040"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "level": "Mức 4 (Vận dụng)",
+        "title": "Bài 4: Đếm số ước dương của số nguyên N",
+        "description": "Nhập số nguyên dương `N`. Đếm và in ra số lượng các ước số nguyên dương của `N`.",
+        "sample_input": "12",
+        "sample_output": "6",
+        "starter_code": "n = int(input())\ndem = 0\n# Duyệt i từ 1 đến n và kiểm tra n % i == 0:\n",
+        "hint": "Nếu n % i == 0 thì tăng biến dem lên 1.",
+        "test_cases": [
+          {
+            "input": "12\n",
+            "expected": "6"
+          },
+          {
+            "input": "7\n",
+            "expected": "2"
+          },
+          {
+            "input": "1\n",
+            "expected": "1"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "level": "Mức 5 (Vận dụng cao)",
+        "title": "Bài 5: Tổng bình phương các số lẻ từ 1 đến N",
+        "description": "Nhập số nguyên dương `N`. Tính và in ra tổng $S = 1^2 + 3^2 + 5^2 + \\dots$ với các số lẻ không vượt quá `N`.",
+        "sample_input": "7",
+        "sample_output": "84",
+        "starter_code": "n = int(input())\n# Tính tổng bình phương các số lẻ <= n:\n",
+        "hint": "for i in range(1, n + 1, 2): s += i * i",
+        "test_cases": [
+          {
+            "input": "7\n",
+            "expected": "84"
+          },
+          {
+            "input": "5\n",
+            "expected": "35"
+          },
+          {
+            "input": "1\n",
+            "expected": "1"
+          }
+        ]
+      }
+    ]
+  },
+  "exam": {
+    "mcq_questions": [
+      {
+        "id": 1,
+        "question": "Câu lệnh lặp `for` trong Python thường được sử dụng khi nào?",
+        "options": [
+          "Chỉ dùng để kiểm tra đúng sai một lần duy nhất",
+          "Chỉ dùng cho số thực",
+          "Khi không muốn viết câu lệnh print()",
+          "Khi đã biết trước số lần lặp hoặc cần duyệt lần lượt qua một dãy giá trị"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 2,
+        "question": "Hàm `range(5)` tạo ra dãy các số nguyên nào?",
+        "options": [
+          "0, 1, 2, 3, 4",
+          "1, 2, 3, 4, 5",
+          "1, 2, 3, 4",
+          "0, 1, 2, 3, 4, 5"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 3,
+        "question": "Hàm `range(2, 7)` tạo ra dãy số nào?",
+        "options": [
+          "2, 3, 4, 5, 6, 7",
+          "2, 3, 4, 5, 6",
+          "3, 4, 5, 6, 7",
+          "1, 2, 3, 4, 5, 6"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 4,
+        "question": "Hàm `range(1, 10, 2)` tạo ra những giá trị nào?",
+        "options": [
+          "2, 4, 6, 8, 10",
+          "1, 3, 5, 7, 9",
+          "1, 2, 3, 4, 5",
+          "1, 3, 5, 7, 9, 10"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 5,
+        "question": "Vòng lặp `for i in range(10):` thực hiện khối lệnh bên trong bao nhiêu lần?",
+        "options": [
+          "11 lần",
+          "Vô hạn lần",
+          "9 lần",
+          "10 lần"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 6,
+        "question": "Vòng lặp `for i in range(3, 8):` lặp bao nhiêu lần?",
+        "options": [
+          "5 lần",
+          "8 lần",
+          "6 lần",
+          "4 lần"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 7,
+        "question": "Để đếm ngược từ 5 về 1 (`5, 4, 3, 2, 1`), lời gọi `range()` nào ĐÚNG?",
+        "options": [
+          "range(5, 1, -1)",
+          "range(5, 0, 1)",
+          "range(1, 5, -1)",
+          "range(5, 0, -1)"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 8,
+        "question": "Đoạn mã sau in ra tổng bằng bao nhiêu?\n```python\ns = 0\nfor i in range(1, 6):\n    s += i\nprint(s)\n```",
+        "options": [
+          "5",
+          "15",
+          "21",
+          "10"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 9,
+        "question": "Cú pháp đúng của câu lệnh lặp `for` trong Python là gì?",
+        "options": [
+          "for <biến_lặp> := 1 to n do",
+          "for <biến_lặp> in range(...):\n    <khối_lệnh>",
+          "for <biến_lặp> in range(...) { <khối_lệnh> }",
+          "for (<biến_lặp> = 0; <biến_lặp> < n; <biến_lặp>++)"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 10,
+        "question": "Đoạn mã sau in ra bao nhiêu dấu `*`?\n```python\nfor i in range(1, 5):\n    print(\"*\" * i)\n```",
+        "options": [
+          "10",
+          "5",
+          "15",
+          "4"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 11,
+        "question": "Khi tính TÍCH `P = 1 * 2 * ... * n`, ta phải khởi tạo giá trị ban đầu cho biến `P` là bao nhiêu?",
+        "options": [
+          "P = n",
+          "P = 0",
+          "P = -1",
+          "P = 1"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 12,
+        "question": "Khi tính TỔNG `S = 1 + 2 + ... + n`, ta khởi tạo biến `S` ban đầu bằng bao nhiêu?",
+        "options": [
+          "S = 0",
+          "S = 1",
+          "S = -1",
+          "S = n"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 13,
+        "question": "Đoạn mã sau in ra màn hình dãy số nào?\n```python\nfor i in range(2, 9, 2):\n    print(i, end=\" \")\n```",
+        "options": [
+          "2 4 6 8",
+          "2 4 6 8 10",
+          "0 2 4 6 8",
+          "2 3 4 5 6 7 8"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 14,
+        "question": "Vòng lặp `for i in range(5, 2):` thực hiện bao nhiêu lần?",
+        "options": [
+          "4 lần",
+          "Lặp vô hạn",
+          "0 lần (không chạy lần nào)",
+          "3 lần"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 15,
+        "question": "Đoạn mã đếm số lượng các số chẵn từ 1 đến 10 nào ĐÚNG?",
+        "options": [
+          "for i in range(1, 10):\n    dem = 0\n    if i % 2 == 0: dem += 1",
+          "dem = 0\nfor i in range(1, 11):\n    if i % 2 == 0:\n        dem += 1",
+          "dem = 0\nfor i in range(1, 11):\n    if i % 2 == 1: dem += 1",
+          "dem = 1\nfor i in range(1, 10):\n    if i % 2 == 0:\n        dem += 1"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 16,
+        "question": "Vì sao đặt lệnh `s = 0` BÊN TRONG vòng lặp `for` khi tính tổng lại gây ra kết quả sai?",
+        "options": [
+          "Vì Python báo lỗi SyntaxError",
+          "Không sai, kết quả vẫn y hệt",
+          "Vì mỗi lượt lặp biến s bị xóa về 0 nên cuối cùng chỉ giữ giá trị lượt cuối",
+          "Vì vòng lặp sẽ chạy vô hạn"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 17,
+        "question": "Giá trị của biến `s` sau đoạn mã sau là gì?\n```python\ns = 0\nfor i in range(1, 10, 3):\n    s += i\n```",
+        "options": [
+          "10",
+          "22",
+          "15",
+          "12"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 18,
+        "question": "Vòng lặp lồng nhau sau thực hiện lệnh `print()` tổng cộng bao nhiêu lần?\n```python\nfor i in range(3):\n    for j in range(4):\n        print(i, j)\n```",
+        "options": [
+          "7 lần",
+          "4 lần",
+          "12 lần",
+          "3 lần"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 19,
+        "question": "Hàm `range()` trong Python chấp nhận tham số có kiểu dữ liệu nào?",
+        "options": [
+          "Kiểu nào cũng được",
+          "Số thực (float)",
+          "Xâu kí tự (str)",
+          "Số nguyên (int)"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 20,
+        "question": "Nếu gọi `range(1, 5, 0)` (bước nhảy bằng 0), Python sẽ làm gì?",
+        "options": [
+          "Lặp vô hạn",
+          "Trả về dãy rỗng",
+          "Báo lỗi ValueError: range() arg 3 must not be zero",
+          "Tự đổi bước thành 1"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 21,
+        "question": "Đoạn mã sau in ra giá trị nào của `dem`?\n```python\ndem = 0\nfor i in range(1, 21):\n    if i % 3 == 0:\n        dem += 1\nprint(dem)\n```",
+        "options": [
+          "20",
+          "6",
+          "7",
+          "5"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 22,
+        "question": "Để lặp qua từng kí tự của xâu `s = \"Python\"`, câu lệnh nào ĐÚNG?",
+        "options": [
+          "for ch to s:",
+          "loop ch in s:",
+          "for ch in s:",
+          "for ch in range(s):"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 23,
+        "question": "Câu lệnh `for i in range(1, n + 1):` tính $n!$ (giai thừa). Nếu `n = 5` thì kết quả là bao nhiêu?",
+        "options": [
+          "120",
+          "720",
+          "15",
+          "24"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 24,
+        "question": "Sau khi vòng lặp `for i in range(1, 5): pass` kết thúc, giá trị cuối cùng của biến `i` là bao nhiêu?",
+        "options": [
+          "0",
+          "5",
+          "4",
+          "1"
+        ],
+        "level": "Hiểu"
+      }
+    ],
+    "true_false_questions": [
+      {
+        "id": 1,
+        "question": "Xét cách hoạt động của hàm `range()` trong câu lệnh lặp `for`:",
+        "context": "Xét cách hoạt động của hàm `range()` trong câu lệnh lặp `for`:",
+        "items": [
+          {
+            "id": "a",
+            "text": "`range(6)` tạo ra 6 số nguyên từ 0 đến 5.",
+            "statement": "`range(6)` tạo ra 6 số nguyên từ 0 đến 5."
+          },
+          {
+            "id": "b",
+            "text": "`range(1, 10)` bao gồm cả giá trị `10` ở cuối dãy.",
+            "statement": "`range(1, 10)` bao gồm cả giá trị `10` ở cuối dãy."
+          },
+          {
+            "id": "c",
+            "text": "`range(10, 0, -2)` sinh ra các số `10, 8, 6, 4, 2`.",
+            "statement": "`range(10, 0, -2)` sinh ra các số `10, 8, 6, 4, 2`."
+          },
+          {
+            "id": "d",
+            "text": "`range(0, 5, 0.5)` là lời gọi hợp lệ để sinh các số thập phân cách nhau 0.5.",
+            "statement": "`range(0, 5, 0.5)` là lời gọi hợp lệ để sinh các số thập phân cách nhau 0.5."
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "question": "Cho đoạn chương trình tính tổng các số chẵn từ 1 đến `n` (với `n = 8`):\n```python\ns = 0\nfor i in range(2, n + 1, 2):\n    s += i\nprint(s)\n```",
+        "context": "Cho đoạn chương trình tính tổng các số chẵn từ 1 đến `n` (với `n = 8`):\n```python\ns = 0\nfor i in range(2, n + 1, 2):\n    s += i\nprint(s)\n```",
+        "items": [
+          {
+            "id": "a",
+            "text": "Biến lặp `i` nhận lần lượt các giá trị `2, 4, 6, 8`.",
+            "statement": "Biến lặp `i` nhận lần lượt các giá trị `2, 4, 6, 8`."
+          },
+          {
+            "id": "b",
+            "text": "Vòng lặp thực hiện đúng 4 lượt.",
+            "statement": "Vòng lặp thực hiện đúng 4 lượt."
+          },
+          {
+            "id": "c",
+            "text": "Kết quả in ra màn hình là `12`.",
+            "statement": "Kết quả in ra màn hình là `12`."
+          },
+          {
+            "id": "d",
+            "text": "Nếu thay `n + 1` thành `n` thì giá trị `8` sẽ bị bỏ sót.",
+            "statement": "Nếu thay `n + 1` thành `n` thì giá trị `8` sẽ bị bỏ sót."
+          }
+        ]
+      }
+    ],
+    "short_answer_questions": [
+      {
+        "id": 1,
+        "question": "Đoạn mã sau in ra giá trị bao nhiêu?\n```python\ns = 0\nfor i in range(1, 10, 2):\n    s += i\nprint(s)\n```"
+      },
+      {
+        "id": 2,
+        "question": "Vòng lặp `for i in range(10, 30, 5):` thực hiện tổng cộng bao nhiêu lần?"
+      },
+      {
+        "id": 3,
+        "question": "Đoạn mã sau in ra số bao nhiêu?\n```python\np = 1\nfor i in range(1, 5):\n    p *= i\nprint(p)\n```"
+      },
+      {
+        "id": 4,
+        "question": "Từ 1 đến 30 có bao nhiêu số chia hết cho 4?"
+      }
+    ]
+  },
+  "homework": {
+    "essay": [
+      {
+        "id": 1,
+        "title": "Bài 1: Liệt kê các bội số của 3 nhỏ hơn hoặc bằng N",
+        "description": "Nhập số nguyên dương `N`. In các bội số dương của 3 không vượt quá `N` trên cùng 1 dòng cách nhau bởi dấu cách.",
+        "question": "Nhập số nguyên dương `N`. In các bội số dương của 3 không vượt quá `N` trên cùng 1 dòng cách nhau bởi dấu cách.",
+        "sample_input": "15\n",
+        "sample_output": "3 6 9 12 15",
+        "hint": "Dùng range(3, n + 1, 3) với print(i, end=' ')."
+      },
+      {
+        "id": 2,
+        "title": "Bài 2: Kiểm tra số hoàn hảo",
+        "description": "Số hoàn hảo là số bằng tổng các ước dương nhỏ hơn nó (ví dụ 6 = 1 + 2 + 3). Nhập `n`, in `HOAN HAO` hoặc `KHONG`.",
+        "question": "Số hoàn hảo là số bằng tổng các ước dương nhỏ hơn nó (ví dụ 6 = 1 + 2 + 3). Nhập `n`, in `HOAN HAO` hoặc `KHONG`.",
+        "sample_input": "28\n",
+        "sample_output": "HOAN HAO",
+        "hint": "Tính tổng các ước i trong range(1, n) rồi so sánh với n."
+      },
+      {
+        "id": 3,
+        "title": "Bài 3: In hình chữ nhật rỗng kích thước m x n",
+        "description": "Nhập số dòng `m` và số cột `n` (m, n >= 2). In khung hình chữ nhật dấu `*` viền ngoài và khoảng trắng ở giữa.",
+        "question": "Nhập số dòng `m` và số cột `n` (m, n >= 2). In khung hình chữ nhật dấu `*` viền ngoài và khoảng trắng ở giữa.",
+        "sample_input": "4\n6\n",
+        "sample_output": "******\n*    *\n*    *\n******",
+        "hint": "Dòng đầu và cuối in '*' * n; các dòng giữa in '*' + ' '*(n-2) + '*'."
+      }
+    ],
+    "exam": {
+      "mcq_questions": [
+        {
+          "id": 1,
+          "question": "Dãy giá trị do `range(4)` sinh ra là gì?",
+          "options": [
+            "0, 1, 2, 3",
+            "4",
+            "1, 2, 3, 4",
+            "0, 1, 2, 3, 4"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 2,
+          "question": "Dãy giá trị do `range(3, 12, 3)` sinh ra là gì?",
+          "options": [
+            "3, 4, 5",
+            "3, 6, 9",
+            "0, 3, 6, 9",
+            "3, 6, 9, 12"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 3,
+          "question": "Để lặp đúng `n` lần với `i` chạy từ `1` đến `n`, ta viết như thế nào?",
+          "options": [
+            "for i in range(0, n + 1):",
+            "for i in range(n, 1):",
+            "for i in range(1, n):",
+            "for i in range(1, n + 1):"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 4,
+          "question": "Đoạn mã sau in ra gì?\n```python\nfor i in range(3):\n    print(\"Hi\", end=\"-\")\n```",
+          "options": [
+            "Hi-Hi-Hi-",
+            "Hi\nHi\nHi",
+            "Hi3",
+            "Hi-Hi-Hi"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 5,
+          "question": "Tổng bình phương $1^2 + 2^2 + 3^2 + 4^2$ bằng bao nhiêu?",
+          "options": [
+            "20",
+            "100",
+            "10",
+            "30"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 6,
+          "question": "Đếm số ước dương của số nguyên `n = 12` dùng `for i in range(1, n + 1): if n % i == 0: dem += 1` cho kết quả là bao nhiêu?",
+          "options": [
+            "5",
+            "12",
+            "4",
+            "6"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 7,
+          "question": "Vòng lặp `for i in range(10, 4, -2):` sinh ra dãy số nào?",
+          "options": [
+            "10, 9, 8, 7, 6, 5",
+            "10, 8, 6",
+            "Dãy rỗng",
+            "10, 8, 6, 4"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 8,
+          "question": "Biến `s` có giá trị bao nhiêu sau `s = 10; for i in range(4): s -= 2`?",
+          "options": [
+            "2",
+            "0",
+            "8",
+            "4"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 9,
+          "question": "Trong vòng lặp `for i in range(1, 6):`, giá trị nào KHÔNG được gán cho `i`?",
+          "options": [
+            "3",
+            "5",
+            "1",
+            "6"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 10,
+          "question": "Để in bảng cửu chương 7 từ `7 x 1 = 7` đến `7 x 10 = 70`, ta dùng vòng lặp nào?",
+          "options": [
+            "for i in range(1, 10): print(7*i)",
+            "for i in range(1, 11): print(f\"7 x {i} = {7*i}\")",
+            "for i in range(7): print(7*i)",
+            "for i in range(10): print(7*i)"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 11,
+          "question": "Vòng lặp `for i in range(0):` chạy mấy lần?",
+          "options": [
+            "1 lần",
+            "Lỗi",
+            "0 lần",
+            "Vô hạn"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 12,
+          "question": "Vòng lặp lồng nhau `for i in range(2): for j in range(5):` lặp tổng cộng bao nhiêu lượt bên trong?",
+          "options": [
+            "5",
+            "10",
+            "25",
+            "7"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 13,
+          "question": "Nếu quên dấu hai chấm `:` ở dòng `for i in range(5)`, Python báo lỗi gì?",
+          "options": [
+            "TypeError",
+            "NameError",
+            "SyntaxError",
+            "IndexError"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 14,
+          "question": "Đoạn mã nào tính đúng tổng $S = 2 + 4 + 6 + ... + 20$?",
+          "options": [
+            "s = 0\nfor i in range(2, 20, 2): s += i",
+            "s = 1\nfor i in range(2, 21, 2): s += i",
+            "s = 0\nfor i in range(2, 21, 2): s += i",
+            "s = 0\nfor i in range(1, 21, 2): s += i"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 15,
+          "question": "Cho `s = 0`. Sau `for i in range(5): s += i`, giá trị `s` bằng bao nhiêu?",
+          "options": [
+            "4",
+            "15",
+            "10",
+            "5"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 16,
+          "question": "Lệnh `sum(range(1, 11))` cho kết quả bằng bao nhiêu?",
+          "options": [
+            "45",
+            "100",
+            "55",
+            "50"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 17,
+          "question": "Nếu dùng biến `_` trong `for _ in range(5): print(\"OK\")`, điều đó có ý nghĩa gì?",
+          "options": [
+            "Lặp vô hạn",
+            "Báo lỗi vì không được đặt tên biến là _",
+            "In ra 5 dấu gạch dưới",
+            "Quy ước chỉ cần lặp 5 lần mà không cần dùng tới giá trị của biến đếm"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 18,
+          "question": "Kết quả của đoạn mã:\n```python\nkq = \"\"\nfor i in range(1, 4):\n    kq += str(i)\nprint(kq)\n```là gì?",
+          "options": [
+            "1234",
+            "6",
+            "123",
+            "1 2 3"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 19,
+          "question": "Số lượng số lẻ trong `range(1, 100)` là bao nhiêu?",
+          "options": [
+            "99",
+            "50",
+            "49",
+            "51"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 20,
+          "question": "Trong vòng lặp `for i in range(1, 10):`, nếu gặp lệnh `break` khi `i == 4`, vòng lặp dừng lại và đã lặp bao nhiêu lần?",
+          "options": [
+            "4 lần (i = 1, 2, 3, 4)",
+            "3 lần",
+            "9 lần",
+            "5 lần"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 21,
+          "question": "Trong vòng lặp `for i in range(1, 6):`, nếu `if i == 3: continue`, các số được in ra là gì?",
+          "options": [
+            "1, 2, 4, 5",
+            "1, 2",
+            "4, 5",
+            "1, 2, 3"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 22,
+          "question": "Biểu thức nào kiểm tra số nguyên `n > 1` có là số nguyên tố bằng cách đếm ước trong `range(1, n + 1)`?",
+          "options": [
+            "Số lượng ước lớn hơn 2",
+            "Số lượng ước bằng 1",
+            "n chia hết cho 2",
+            "Số lượng ước đúng bằng 2"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 23,
+          "question": "Đoạn mã:\n```python\nfor i in range(4, 0, -1):\n    print(i, end=\"\")\n```in ra chuỗi nào?",
+          "options": [
+            "4321",
+            "43210",
+            "1234",
+            "4 3 2 1"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 24,
+          "question": "Hàm `range(10, 10)` sinh ra bao nhiêu phần tử?",
+          "options": [
+            "10 phần tử",
+            "0 phần tử",
+            "1 phần tử",
+            "Báo lỗi"
+          ],
+          "level": "Hiểu"
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "question": "Xét vòng lặp `for i in range(1, 16):` dùng để đếm các số chia hết cho 5:",
+          "context": "Xét vòng lặp `for i in range(1, 16):` dùng để đếm các số chia hết cho 5:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Vòng lặp duyệt các giá trị `i` từ 1 đến 15.",
+              "statement": "Vòng lặp duyệt các giá trị `i` từ 1 đến 15."
+            },
+            {
+              "id": "b",
+              "text": "Các số chia hết cho 5 trong khoảng này là 5, 10, 15.",
+              "statement": "Các số chia hết cho 5 trong khoảng này là 5, 10, 15."
+            },
+            {
+              "id": "c",
+              "text": "Có đúng 2 số chia hết cho 5 trong vòng lặp trên.",
+              "statement": "Có đúng 2 số chia hết cho 5 trong vòng lặp trên."
+            },
+            {
+              "id": "d",
+              "text": "Có thể viết gọn hơn bằng `for i in range(5, 16, 5):`.",
+              "statement": "Có thể viết gọn hơn bằng `for i in range(5, 16, 5):`."
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "question": "Xét đoạn mã vòng lặp lồng nhau:\n```python\ndem = 0\nfor i in range(1, 4):\n    for j in range(1, 3):\n        dem += 1\nprint(dem)\n```",
+          "context": "Xét đoạn mã vòng lặp lồng nhau:\n```python\ndem = 0\nfor i in range(1, 4):\n    for j in range(1, 3):\n        dem += 1\nprint(dem)\n```",
+          "items": [
+            {
+              "id": "a",
+              "text": "Vòng lặp ngoài chạy 3 lần (`i = 1, 2, 3`).",
+              "statement": "Vòng lặp ngoài chạy 3 lần (`i = 1, 2, 3`)."
+            },
+            {
+              "id": "b",
+              "text": "Vòng lặp trong chạy 2 lần cho mỗi giá trị `i` (`j = 1, 2`).",
+              "statement": "Vòng lặp trong chạy 2 lần cho mỗi giá trị `i` (`j = 1, 2`)."
+            },
+            {
+              "id": "c",
+              "text": "Kết quả in ra của `dem` là `5`.",
+              "statement": "Kết quả in ra của `dem` là `5`."
+            },
+            {
+              "id": "d",
+              "text": "Lệnh `print(dem)` nằm ngoài cả hai vòng lặp nên chỉ in ra 1 lần duy nhất.",
+              "statement": "Lệnh `print(dem)` nằm ngoài cả hai vòng lặp nên chỉ in ra 1 lần duy nhất."
+            }
+          ]
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "question": "Tổng tất cả các số nguyên từ 1 đến 20 bằng bao nhiêu?"
+        },
+        {
+          "id": 2,
+          "question": "Đoạn mã `s = 0; for i in range(3, 16, 3): s += i` cho giá trị `s` bằng bao nhiêu?"
+        },
+        {
+          "id": 3,
+          "question": "Giá trị của $6!$ (6 giai thừa) là bao nhiêu?"
+        },
+        {
+          "id": 4,
+          "question": "Vòng lặp `for i in range(20, 0, -4):` thực hiện bao nhiêu lần?"
+        }
+      ]
+    }
+  }
+}

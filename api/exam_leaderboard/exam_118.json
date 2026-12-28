@@ -1,0 +1,20 @@
+{
+  "success": true,
+  "exam": {
+    "id": 118,
+    "title": "ĐỀ 1 ÔN TẬP GIỮA KỲ 1 - VẬT LÝ 12, 2026-2027",
+    "class_name": "KIỂM THỬ",
+    "duration": 45,
+    "target_score": "8.0",
+    "start_time_text": "Mở tự do",
+    "end_time_text": "Không giới hạn"
+  },
+  "stats": {
+    "total_candidates": 0,
+    "achieved_count": 0,
+    "top_score": "0",
+    "avg_score": 0
+  },
+  "current_user_rank": null,
+  "leaderboard": []
+}

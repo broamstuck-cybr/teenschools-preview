@@ -1,0 +1,5 @@
+Lõi trình soạn thảo: TurboWarp (https://turbowarp.org), giấy phép GPL-3.0, xem LICENSE.txt.
+Mã nguồn: https://github.com/TurboWarp/scratch-gui và các kho liên quan tại https://github.com/TurboWarp
+TurboWarp dựa trên Scratch của Scratch Foundation / MIT Media Lab (https://github.com/scratchfoundation).
+Tải về: 25/12/2026. Chỉnh sửa của TeenSchools: xem tools/scratch_engine/cai_loi.php
+TeenSchools không liên kết với TurboWarp hay Scratch Foundation.

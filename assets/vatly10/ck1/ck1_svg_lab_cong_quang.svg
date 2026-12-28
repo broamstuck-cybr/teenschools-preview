@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" width="480" height="280" font-family="Arial, Helvetica, sans-serif">
+<rect width="480" height="280" fill="#ffffff" rx="8"/>
+<defs>
+  <marker id="arrDark" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><polygon points="0 0, 8 3.5, 0 7" fill="#0f172a"/></marker>
+  <marker id="arrBlue" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><polygon points="0 0, 8 3.5, 0 7" fill="#0284c7"/></marker>
+  <marker id="arrRed" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><polygon points="0 0, 8 3.5, 0 7" fill="#dc2626"/></marker>
+  <marker id="arrGreen" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><polygon points="0 0, 8 3.5, 0 7" fill="#16a34a"/></marker>
+  <marker id="arrAmber" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><polygon points="0 0, 8 3.5, 0 7" fill="#d97706"/></marker>
+</defs>
+
+<line x1="40" y1="190" x2="440" y2="190" stroke="#334155" stroke-width="4"/>
+<rect x="95" y="158" width="55" height="28" rx="4" fill="#0284c7"/>
+<circle cx="108" cy="187" r="5" fill="#0f172a"/>
+<circle cx="137" cy="187" r="5" fill="#0f172a"/>
+<line x1="152" y1="172" x2="195" y2="172" stroke="#0284c7" stroke-width="2" marker-end="url(#arrBlue)"/>
+<rect x="210" y="135" width="14" height="55" fill="#d97706"/>
+<text x="217" y="125" text-anchor="middle" font-size="12" font-weight="bold" fill="#d97706">Cổng 1</text>
+<rect x="350" y="135" width="14" height="55" fill="#d97706"/>
+<text x="357" y="125" text-anchor="middle" font-size="12" font-weight="bold" fill="#d97706">Cổng 2</text>
+<line x1="217" y1="215" x2="357" y2="215" stroke="#16a34a" stroke-width="2"/>
+<text x="287" y="233" text-anchor="middle" font-size="13" font-weight="bold" fill="#16a34a">s = 0,60 m  •  Δt = 0,15 s</text>
+
+</svg>

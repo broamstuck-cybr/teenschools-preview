@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 265" width="560" height="265" style="background:#ffffff;font-family:Segoe UI,Arial,sans-serif;">
+<text x="35" y="38" font-size="14" font-weight="bold" fill="#0f172a">Thang sóng điện từ (bước sóng λ tăng dần từ trái sang phải →)</text>
+<rect x="32" y="70" width="82" height="95" rx="8" fill="#7e22ce"/>
+<text x="73.0" y="115" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#ffffff">Tia Gamma</text>
+<text x="73.0" y="188" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#334155">&lt; 10⁻¹¹ m</text>
+<rect x="116" y="70" width="82" height="95" rx="8" fill="#4338ca"/>
+<text x="157.0" y="115" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#ffffff">Tia X</text>
+<text x="157.0" y="188" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#334155">10⁻¹¹ – 10⁻⁸ m</text>
+<rect x="200" y="70" width="82" height="95" rx="8" fill="#2563eb"/>
+<text x="241.0" y="115" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#ffffff">Tử ngoại</text>
+<text x="241.0" y="188" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#334155">10⁻⁸ – 0,38 µm</text>
+<rect x="284" y="70" width="82" height="95" rx="8" fill="#16a34a"/>
+<text x="325.0" y="106" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">Ánh sáng</text>
+<text x="325.0" y="122" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">nhìn thấy</text>
+<text x="325.0" y="188" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#334155">0,38 – 0,76 µm</text>
+<rect x="368" y="70" width="82" height="95" rx="8" fill="#dc2626"/>
+<text x="409.0" y="115" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#ffffff">Hồng ngoại</text>
+<text x="409.0" y="188" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#334155">0,76 µm – 10⁻³ m</text>
+<rect x="452" y="70" width="82" height="95" rx="8" fill="#ea580c"/>
+<text x="493.0" y="106" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">Vi ba &amp;</text>
+<text x="493.0" y="122" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">Vô tuyến</text>
+<text x="493.0" y="188" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#334155">&gt; 10⁻³ m</text>
+<text x="35" y="232" font-size="12" fill="#334155">Tần số f giảm dần theo chiều mũi tên → (với c = 3·10⁸ m/s trong chân không)</text>
+</svg>

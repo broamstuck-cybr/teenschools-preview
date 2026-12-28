@@ -1,0 +1,882 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 12,
+    "number": 12,
+    "number_label": "Bài 12",
+    "lesson_type": "lesson",
+    "chapter_index": 2,
+    "slug": "bai-12-vatly12",
+    "category": "CHƯƠNG II: KHÍ LÍ TƯỞNG",
+    "title": "Phương trình trạng thái khí lí tưởng",
+    "subtitle": "Phương trình trạng thái gộp (pV/T = const) và phương trình Clapeyron (pV = nRT) (SGK KNTT — Bài 11)",
+    "theory_sections": [
+      {
+        "heading": "1. Phương trình trạng thái của một lượng khí xác định",
+        "content": "<div class=\"p-4 rounded-xl bg-slate-950/75 border border-slate-800 space-y-2.5\">\n<p>Khi cả ba thông số $p, V, T$ đều thay đổi nhưng lượng khí (số mol $n$, khối lượng $m$) không đổi:</p><div class=\"p-3 rounded-lg bg-sky-950/35 border border-sky-700/40 text-center my-2\">$$\\frac{p_1 V_1}{T_1} = \\frac{p_2 V_2}{T_2}$$</div>\n<p class=\"text-xs sm:text-sm text-slate-300\">Ba định luật Boyle ($T=\\text{const}$), Charles ($p=\\text{const}$), đẳng tích ($V=\\text{const}$) đều là trường hợp riêng của phương trình trạng thái.</p></div>"
+      },
+      {
+        "heading": "2. Phương trình Clapeyron (Khí lí tưởng bất kỳ)",
+        "content": "<div class=\"p-4 rounded-xl bg-slate-950/75 border border-slate-800 space-y-2.5\">\n<p>Liên hệ giữa $p, V, T$ với số mol $n = m/M$:</p><div class=\"p-3 rounded-lg bg-sky-950/35 border border-sky-700/40 text-center my-2\">$$p V = n R T = \\frac{m}{M} R T \\quad \\text{với } R = 8{,}31\\text{ J/(mol}\\cdot\\text{K)}$$</div><div class=\"p-3 rounded-lg bg-amber-950/35 border border-amber-700/40 text-xs sm:text-sm text-amber-200\">⚠️ Chú ý đơn vị khi thay $R = 8{,}31$: bắt buộc $p$ ($\\text{Pa}$), $V$ ($\\text{m}^3$), $T$ ($\\text{K}$). Đổi $1\\text{ lít} = 10^{-3}\\text{ m}^3$; $1\\text{ atm} = 1{,}013\\times 10^5\\text{ Pa}$.</div></div>"
+      }
+    ],
+    "method_types": [
+      {
+        "id": 1,
+        "type_number": 1,
+        "type_title": "Dạng 1: Biến đổi tổng quát từ $(p_1, V_1, T_1) \\to (p_2, V_2, T_2)$",
+        "method_html": "<ul class='list-disc pl-5 space-y-1'><li>Liệt kê đủ hai bộ thông số ở hai trạng thái, đảm bảo $p$ cùng đơn vị, $V$ cùng đơn vị, $T$ là Kelvin.</li><li>Giải $\\frac{p_1 V_1}{T_1} = \\frac{p_2 V_2}{T_2}$.</li></ul>",
+        "example": {
+          "title": "Ví dụ 1",
+          "badge": "Hiểu",
+          "question": "Một lượng khí có thể tích $6\\text{ lít}$ ở $27^\\circ\\text{C}$ và áp suất $1\\text{ atm}$. Nén khí để thể tích còn $2\\text{ lít}$ và nhiệt độ tăng lên $127^\\circ\\text{C}$. Tính áp suất của khối khí lúc này.",
+          "solution": "<p>$T_1 = 300\\text{ K}$, $T_2 = 400\\text{ K}$.<br>$p_2 = p_1 \\frac{V_1}{V_2} \\frac{T_2}{T_1} = 1 \\cdot \\frac{6}{2} \\cdot \\frac{400}{300} = 4\\text{ atm}$.</p>"
+        }
+      },
+      {
+        "id": 2,
+        "type_number": 2,
+        "type_title": "Dạng 2: Tìm khối lượng khí hoặc khí bị thoát ra bằng Clapeyron",
+        "method_html": "<ul class='list-disc pl-5 space-y-1'><li>Khi có khí thoát ra hoặc nạp thêm: tính số mol ở từng trạng thái $n_1 = \\frac{p_1 V_1}{R T_1}$, $n_2 = \\frac{p_2 V_2}{R T_2}$ rồi suy ra $\\Delta m = (n_1 - n_2)M$.</li></ul>",
+        "example": {
+          "title": "Ví dụ 2",
+          "badge": "Vận dụng",
+          "question": "Một bình dung tích $40\\text{ lít}$ chứa khí Hiđrô ($M = 2\\text{ g/mol}$) ở $27^\\circ\\text{C}$ dưới áp suất $6{,}2325\\text{ MPa}$. Tính khối lượng khí Hiđrô trong bình.",
+          "solution": "<p>$V = 0{,}04\\text{ m}^3$; $p = 6{,}2325\\times 10^6\\text{ Pa}$; $T = 300\\text{ K}$.<br>$n = \\frac{pV}{RT} = \\frac{6{,}2325\\times 10^6 \\cdot 0{,}04}{8{,}31 \\cdot 300} = \\frac{249300}{2493} = 100\\text{ mol}$.<br>Khối lượng $m = 100 \\cdot 2 = 200\\text{ g}$.</p>"
+        }
+      }
+    ],
+    "sample_exercises": [
+      {
+        "title": "Ví dụ 1",
+        "badge": "Hiểu",
+        "question": "Một lượng khí có thể tích $6\\text{ lít}$ ở $27^\\circ\\text{C}$ và áp suất $1\\text{ atm}$. Nén khí để thể tích còn $2\\text{ lít}$ và nhiệt độ tăng lên $127^\\circ\\text{C}$. Tính áp suất của khối khí lúc này.",
+        "solution": "<p>$T_1 = 300\\text{ K}$, $T_2 = 400\\text{ K}$.<br>$p_2 = p_1 \\frac{V_1}{V_2} \\frac{T_2}{T_1} = 1 \\cdot \\frac{6}{2} \\cdot \\frac{400}{300} = 4\\text{ atm}$.</p>"
+      },
+      {
+        "title": "Ví dụ 2",
+        "badge": "Vận dụng",
+        "question": "Một bình dung tích $40\\text{ lít}$ chứa khí Hiđrô ($M = 2\\text{ g/mol}$) ở $27^\\circ\\text{C}$ dưới áp suất $6{,}2325\\text{ MPa}$. Tính khối lượng khí Hiđrô trong bình.",
+        "solution": "<p>$V = 0{,}04\\text{ m}^3$; $p = 6{,}2325\\times 10^6\\text{ Pa}$; $T = 300\\text{ K}$.<br>$n = \\frac{pV}{RT} = \\frac{6{,}2325\\times 10^6 \\cdot 0{,}04}{8{,}31 \\cdot 300} = \\frac{249300}{2493} = 100\\text{ mol}$.<br>Khối lượng $m = 100 \\cdot 2 = 200\\text{ g}$.</p>"
+      }
+    ],
+    "practice_exercises": [
+      {
+        "id": 1,
+        "type_number": 1,
+        "level": "Hiểu",
+        "title": "Bài 1: Xác định nhiệt độ từ phương trình Clapeyron",
+        "description": "Một bình chứa $8{,}31\\text{ mol}$ khí lí tưởng có thể tích $20\\text{ lít}$ dưới áp suất $1{,}2465\\times 10^6\\text{ Pa}$. Tính nhiệt độ khí theo độ C.",
+        "hint": "T = pV / (nR)."
+      },
+      {
+        "id": 2,
+        "type_number": 2,
+        "level": "Vận dụng",
+        "title": "Bài 2: Xả bớt khí trong bình thép",
+        "description": "Một bình thép dung tích $20\\text{ lít}$ chứa khí Nitơ ($M = 28\\text{ g/mol}$) ở $27^\\circ\\text{C}$, áp suất $5\\times 10^5\\text{ Pa}$. Mở van xả bớt khí ra ngoài thì áp suất còn $2\\times 10^5\\text{ Pa}$ và nhiệt độ khí giảm xuống $7^\\circ\\text{C}$. Tính khối lượng khí đã thoát ra ngoài.",
+        "hint": "Tính m1 và m2 theo m = pVM/(RT) rồi lấy m1 - m2."
+      }
+    ],
+    "exam": {
+      "title": "Bài kiểm tra kết thúc Bài 12: Phương trình trạng thái khí lí tưởng (28 câu — 50 phút)",
+      "time_limit_minutes": 50,
+      "mcq_points_per_question": 0.25,
+      "tf_points_per_question": 1,
+      "short_points_per_question": 0.25,
+      "mcq_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Phương trình trạng thái KLT",
+          "question": "Phát biểu nào sau đây không phù hợp với khí lí tưởng?",
+          "options": [
+            "Kích thước của các phân tử có thể bỏ qua.",
+            "Khối lượng của các phân tử khí có thể bỏ qua.",
+            "Các phân tử khí chuyển động càng nhanh khi nhiệt độ càng cao.",
+            "Các phân tử chỉ tương tác với nhau khi va chạm."
+          ],
+          "image": ""
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "topic": "Phương trình trạng thái KLT",
+          "question": "Quá trình nào sau đây có thể xem là quá trình đẳng tích?",
+          "options": [
+            "Đun nóng khí trong 1 bình hở.",
+            "Đun nóng khí trong 1 bình đậy kín.",
+            "Không khí trong quả bóng bị phơi nắng ,nóng lên làm bong bóng căng ra (to hơn).",
+            "Đun nóng khí trong 1 xilanh, khí nở đẩy pittông di chuyển lên trên."
+          ],
+          "image": ""
+        },
+        {
+          "id": 3,
+          "level": "Nhận biết",
+          "topic": "Mô hình động học chất khí",
+          "question": "Tính chất nào sau đây không phải là tính chất của chất khí?",
+          "options": [
+            "Các phân tử chuyển động hỗn loạn và không ngừng.",
+            "Các phân tử chuyển động hỗn loạn xung quanh các vị trí cân bằng cố định.",
+            "Chất khí dễ nén hơn chất lỏng và chất rắn.",
+            "Chất khí có tính bành trướng, luôn chiếm toàn bộ thể tích bình chứa."
+          ],
+          "image": ""
+        },
+        {
+          "id": 4,
+          "level": "Nhận biết",
+          "topic": "Mô hình động học chất khí",
+          "question": "Tính chất của các phân tử khí ở áp suất thấp và nhiệt độ tiêu chuẩn là",
+          "options": [
+            "coi như chất điểm và tương tác hút hoặc đẩy với nhau.",
+            "chuyển động không ngừng và coi như chất điểm.",
+            "chuyển động không ngừng và tương tác hút hoặc đẩy với nhau.",
+            "Chuyển động không ngừng, coi như chất điểm, và tương tác hút hoặc đẩy với nhau."
+          ],
+          "image": ""
+        },
+        {
+          "id": 5,
+          "level": "Hiểu",
+          "topic": "Phương trình trạng thái khí lí tưởng",
+          "question": "Một lượng khí lí tưởng xác định biến đổi từ trạng thái 1 ($p_1 = 1\\text{ atm}, V_1 = 7\\text{ lít}, T_1 = 300\\text{ K}$) sang trạng thái 2 ($p_2 = 2\\text{ atm}, T_2 = 450\\text{ K}$). Thể tích $V_2$ của khối khí bằng:",
+          "options": [
+            "5,25 lít.",
+            "10,5 lít.",
+            "2,63 lít.",
+            "21 lít."
+          ],
+          "image": ""
+        },
+        {
+          "id": 6,
+          "level": "Nhận biết",
+          "topic": "Áp suất khí theo MĐHPT",
+          "question": "Quá trình nào sau đây có thể xem là đẳng quá trình?",
+          "options": [
+            "đun nóng khí trong 1 bình đậy kín.",
+            "không khí trong quả bóng bay bị phơi nắng, nóng lên, nở ra làm căng bóng.",
+            "đun nóng khí trong 1 xilanh, khí nở ra đẩy pit-tông chuyển động.",
+            "không khí trong quả bóng da khi để ngoài nắng nở ra làm căng bóng."
+          ],
+          "image": ""
+        },
+        {
+          "id": 7,
+          "level": "Nhận biết",
+          "topic": "Định luật Boyle",
+          "question": "Khi nén khí đẳng nhiệt thì số phân tử trong một đơn vị thể tích",
+          "options": [
+            "không đổi.",
+            "tăng tỉ lệ với bình phương áp suất.",
+            "tăng tỉ lệ thuận với áp suất.",
+            "giảm tỉ lệ nghịch với áp suất."
+          ],
+          "image": ""
+        },
+        {
+          "id": 8,
+          "level": "Hiểu",
+          "topic": "Phương trình trạng thái KLT",
+          "question": "Một khối khí lí tưởng xác định có thể tích bằng V . Nếu giữ áp suất của khối khí đó không đổi và làm cho thể tích của khối khí tăng lên 2 V thì nhiệt độ tuyệt đối của khối khí",
+          "options": [
+            "giảm 2 lần.",
+            "tăng 2 lần.",
+            "giảm 4 lần.",
+            "tăng 4 lần."
+          ],
+          "image": ""
+        },
+        {
+          "id": 9,
+          "level": "Hiểu",
+          "topic": "Phương trình trạng thái KLT",
+          "question": "Nén 10 lít khí ở nhiệt độ 27 $^{o}$C để cho thể tích của nó chỉ là 4 lít, vì nén nhanh khí bị nóng lên đến 60 $^{o}$C. Hỏi áp suất khí tăng lên bao nhiêu lần?",
+          "options": [
+            "2,17.",
+            "3,51.",
+            "2,22.",
+            "2,78."
+          ],
+          "image": ""
+        },
+        {
+          "id": 10,
+          "level": "Hiểu",
+          "topic": "Phương trình trạng thái KLT",
+          "question": "Một bình chứa khí oxi dung tích 10 lít ở áp suất 250 kPa và nhiệt độ 27 °C. Khối lượng khí oxi trong bình bằng",
+          "options": [
+            "32,1 g.",
+            "25,8 g.",
+            "12,6 g.",
+            "22,4 g."
+          ],
+          "image": ""
+        },
+        {
+          "id": 11,
+          "level": "Hiểu",
+          "topic": "Phương trình trạng thái KLT",
+          "question": "Một lượng khí có áp suất 750 mmHg, nhiệt độ 27 $^{o}$C và thể tích 76 cm$^{3}$. Thể tích khí ở điều kiện tiêu chuẩn (nhiệt độ 0 $^{o}$C và áp suất 760 mmHg) có giá trị bằng",
+          "options": [
+            "22,4 cm$^{3}$.",
+            "32,7 cm$^{3}$.",
+            "68,25 cm$^{3}$.",
+            "78 cm$^{3}$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 12,
+          "level": "Hiểu",
+          "topic": "Phương trình trạng thái KLT",
+          "question": "Một bình kín có thể tích 12 lít chứa khí nitrogen ở áp suất 80 atm có nhiệt độ $17^{\\circ}C$ , xem nitrogen là khí lí tưởng. Khối lượng khí nitơ có trong bình là",
+          "options": [
+            "$1,13 kg$ .",
+            "$0,113 kg$ .",
+            "0,113 gam.",
+            "1,13 gam."
+          ],
+          "image": ""
+        },
+        {
+          "id": 13,
+          "level": "Hiểu",
+          "topic": "Phương trình trạng thái KLT",
+          "question": "Ở áp suất không đổi, thể tích của một khối lượng khí lí tưởng xác định",
+          "options": [
+            "tỉ lệ nghịch với bình phương nhiệt độ tuyệt đối.",
+            "tỉ lệ thuận với bình phương nhiệt độ tuyệt đối.",
+            "tỉ lệ thuận với nhiệt độ tuyệt đối.",
+            "tỉ lệ nghịch với nhiệt độ tuyệt đối."
+          ],
+          "image": ""
+        },
+        {
+          "id": 14,
+          "level": "Vận dụng",
+          "topic": "Phương trình trạng thái KLT",
+          "question": "Một khối khí lí tưởng có các quá trình biến đổi trạng thái được biểu diễn trong hệ tọa độ áp suất $(P)$ - thể tích (V) như hình vẽ. Nhiệt độ cao nhất và thấp nhất của khối khí đạt được lần lượt tại các điểm là",
+          "options": [
+            "$M$ và $N$ .",
+            "$Q$ và $P$ .",
+            "$N$ và Q .",
+            "$M$ và $P$ ."
+          ],
+          "image": "assets/vatly12/v12c0_813f86_34ddffa7f0.png"
+        },
+        {
+          "id": 15,
+          "level": "Vận dụng",
+          "topic": "Phương trình trạng thái KLT",
+          "question": "Khi chưa đóng cửa, không khí bên trong ô tô có nhiệt độ là 25$^{∘}$C. Sau khi đóng cửa và đỗ ô tô dưới trời nắng một thời gian, nhiệt độ không khí trong ô tô là 55$^{∘}$C. So với số mol khí trong ô tô ngay khi vừa đóng cửa, phần trăm số mol khí đã thoát ra là (Coi xe không hoàn toàn kín nên áp suất khí trong xe luôn bằng áp suất khí quyển).",
+          "options": [
+            "9%.",
+            "91%.",
+            "10%.",
+            "55%."
+          ],
+          "image": ""
+        },
+        {
+          "id": 16,
+          "level": "Vận dụng",
+          "topic": "Phương trình trạng thái KLT",
+          "question": "Một khối lượng khí lí tưởng có áp suất ban đầu là $2 atm$ được làm tăng áp suất lên đến $10 atm$ ở nhiệt độ không đổi. Biết rằng thể tích cuối cùng của khối khí là $4 L$ , thể tích ban đầu của khối khí là",
+          "options": [
+            "$3,75 L$ .",
+            "$5 L$ .",
+            "$12 L$ .",
+            "$20 L$ ."
+          ],
+          "image": ""
+        },
+        {
+          "id": 17,
+          "level": "Vận dụng",
+          "topic": "Phương trình trạng thái KLT",
+          "question": "Một lượng khí lí tưởng không đổi biến đổi trạng thái có đồ thị $V-T$ như hình vẽ. Quá trình biến đổi trạng thái của lượng khí này",
+          "options": [
+            "không phải là một đẳng quá trình.",
+            "là quá trình đẳng áp.",
+            "là quá trình đẳng tích.",
+            "là quá trình đẳng nhiệt."
+          ],
+          "image": "assets/vatly12/v12c0_b5e784_0556fdee77.png"
+        },
+        {
+          "id": 18,
+          "level": "Vận dụng",
+          "topic": "Phương trình trạng thái KLT",
+          "question": "Một căn phòng mở cửa, không khí trong phòng vào sáng sớm có nhiệt độ $t_{0}=25^{\\circ}C$ . Đến giữa trưa, không khí trong phòng có nhiệt độ $t=30^{\\circ}C$ . Coi không khí trong phòng là khí lí tưởng, trời gần như lặng gió. So với khối lượng không khí trong phòng vào sáng sớm, tính đến giữa trưa, phần trăm khối lượng không khí đã thoát ra ngoài phòng là",
+          "options": [
+            "$98,35\\%$ .",
+            "$20\\%$ .",
+            "$80\\%$ .",
+            "$1,65\\%$ ."
+          ],
+          "image": ""
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Phương trình trạng thái KLT",
+          "question": "Ở một nhà máy điều chế khí oxygen và san sang các bình, người ta bơm khí oxygen ở điều kiện tiêu chuẩn ($0^\\circ\\text{C}, 1\\text{ atm}$) vào một bình có thể tích $5000\\text{ lít}$. Sau $30\\text{ phút}$, thu được bình chứa khí ở nhiệt độ $24^\\circ\\text{C}$ và áp suất $1{,}1\\text{ atm}$. Biết ở điều kiện tiêu chuẩn, khối lượng riêng của khí oxygen bằng $1{,}43\\text{ kg/m}^3$, một mol khí có thể tích $22{,}4\\text{ lít}$. Coi quá trình bơm diễn ra đều đặn, liên tục.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Thể tích khí ở điều kiện tiêu chuẩn đã bơm vào bình xấp xỉ bằng 5055,56 lít."
+            },
+            {
+              "id": "b",
+              "text": "Khối lượng khí đã bơm vào bình bằng 7,52 kg."
+            },
+            {
+              "id": "c",
+              "text": "Khối lượng riêng của chất khí trong bình bằng 2,25 kg/m$^{3}$."
+            },
+            {
+              "id": "d",
+              "text": "Khối lượng khí bơm vào bình sau mỗi giây xấp xỉ bằng $4\\cdot 10^{-3}\\text{ kg}$."
+            }
+          ],
+          "image": "assets/vatly12/v12c2_348f7d_e9e2b0199a.png"
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "topic": "Phương trình trạng thái KLT",
+          "question": "Một lượng khí xác định có thể tích V = 100 cm$^{3}$, nhiệt độ 27 $^{o}$C và áp suất 10$^{5}$Pa. Biết ở điều kiện tiêu chuẩn (0 $^{o}$C ; 1,013. 10$^{5}$Pa), 1 mol khí có thể tích bằng 22,4 lít.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Đưa khối khí về điều kiện tiêu chuẩn thì thể tích của nó bằng 92,7 cm$^{3}$."
+            },
+            {
+              "id": "b",
+              "text": "Nếu kết quả được làm tròn đến chữ số thứ ba sau dấu phẩy thập phân thì số mol của khối khí bằng 0,014 mol."
+            },
+            {
+              "id": "c",
+              "text": "Từ trạng thái ban đầu, nén khí để thể tích giảm đi 20 cm$^{3}$, nhiệt độ khí tăng lên đến 39 $^{o}$C$^{}$thì áp suất khí lúc này bằng 1,3.10$^{5}$ Pa."
+            },
+            {
+              "id": "d",
+              "text": "Nếu thể tích giảm bằng $\\frac{1}{3}$ thể tích ban đầu và áp suất tăng 20% so với áp suất ban đầu thì nhiệt độ của khối khí sau khi nén bằng $-153 ^{o}C$ ."
+            }
+          ],
+          "image": ""
+        },
+        {
+          "id": 3,
+          "level": "Hiểu",
+          "topic": "Áp suất khí theo MĐHPT",
+          "question": "Khi xây dựng công thức tính áp suất chất khí từ mô hình động học phân tử khí, trong các phát biểu sau đây, phát biểu nào là đúng, phát biểu nào là sai?",
+          "items": [
+            {
+              "id": "a",
+              "text": "Trong thời gian giữa hai va chạm liên tiếp với thành bình, động lượng của phân tử khí thay đổi một lượng bằng tích khối lượng phân tử và tốc độ trung bình của nó."
+            },
+            {
+              "id": "b",
+              "text": "Giữa hai va chạm với thành bình, phân tử khí chuyển động thẳng đều."
+            },
+            {
+              "id": "c",
+              "text": "Lực gây ra thay đổi động lượng của phân tử khí là lực do phân tử khí tác dụng lên thành bình."
+            },
+            {
+              "id": "d",
+              "text": "Các phân tử khí chuyển động không có phương ưu tiên, số phân tử đến va chạm với các mặt của thành bình trong mỗi giây là khác nhau."
+            }
+          ],
+          "image": ""
+        },
+        {
+          "id": 4,
+          "level": "Vận dụng",
+          "topic": "Phương trình trạng thái KLT",
+          "question": "Một ống nghiệm tiết diện đều có chiều dài 80 cm, đặt thẳng đứng chứa một khối khí đến nửa ống, phía trên của ống là một cột thủy ngân. Nhiệt độ lúc đầu của khối khí là 27 $^{o}$C.$^{}$Áp suất khí quyển là 76 cmHg.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Áp suất của khối khí trong ống nghiệm ban đầu bằng 36 cmHg."
+            },
+            {
+              "id": "b",
+              "text": "Nếu đặt ống nằm ngang, coi nhiệt độ không đổi, thì cột thủy ngân còn lại trong ống dài 15,5 cm."
+            },
+            {
+              "id": "c",
+              "text": "Khi đặt ống thẳng đứng, hơ nóng khí trong ống tới 47 $^{o}$C thì chiều cao của cột thủy ngân còn lại trong ống bằng 38,76 cm."
+            },
+            {
+              "id": "d",
+              "text": "Khi đặt ống thẳng đứng, làm lạnh khí trong ống tới 20 $^{o}$C thì chiều cao của cột thủy ngân trong ống di chuyển một đoạn bằng 20,5 cm."
+            }
+          ],
+          "image": "assets/vatly12/v12c2_348f7d_bc38f49483.png"
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Phương trình trạng thái KLT",
+          "question": "Một khối khí có nhiệt độ tăng từ 207 $^{o}$C đến 480 $^{o}$C, thể tích giảm từ 300 dm$^{3}$ xuống còn 180 dm$^{3}$. Nếu áp suất cuối cùng của khối khí bằng 3 atm thì áp suất ban đầu của nó bằng bao nhiêu atm? (kết quả làm tròn đến hai chữ số sau dấp phẩy thập phân).",
+          "image": ""
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "topic": "Phương trình trạng thái KLT",
+          "question": "Một bình kín chứa 12,04.10$^{23}$ nguyên tử khí Heli ở 0 $^{o}$C và áp suất trong bình là 1 atm. Hằng số Avogadro bằng 6,02.10$^{23}$ mol$^{-1}$. Thể tích của bình đựng khí bằng bao nhiêu lít (kết quả làm tròn lấy 1 số sau dấu phẩy thập phân)?",
+          "image": ""
+        },
+        {
+          "id": 3,
+          "level": "Hiểu",
+          "topic": "Phương trình trạng thái KLT",
+          "question": "Cho biết khối lượng mol phân tử nước là 18 g, khối lượng của phân tử nước là $x.10^{-23}$ g. Cho số Avogadro $N_{A}=6,02.10^{23}$ phân tử /mol. Tìm x, làm tròn kết quả đến hàng đơn vị.",
+          "image": ""
+        },
+        {
+          "id": 104,
+          "level": "Hiểu",
+          "topic": "Mô hình động học chất khí",
+          "question": "Trong một bình kín có $9{,}03\\cdot 10^{23}$ phân tử khí, lấy $N_A = 6{,}02\\cdot 10^{23}\\text{ mol}^{-1}$. Số mol khí trong bình bằng bao nhiêu $\\text{mol}$?",
+          "image": ""
+        },
+        {
+          "id": 5,
+          "level": "Vận dụng",
+          "topic": "Phương trình trạng thái KLT",
+          "question": "Sử dụng một cái bơm để bơm không khí vào một quả bóng đá, mỗi lần bơm được 0,4 g vào bóng. Sau 35 lần bơm, quả bóng có bán kính 11 cm, ở nhiệt độ 30 $^{o}$C. Khối lượng mol của không khí bằng 29 g/mol. Áp suất của khí trong bóng sau bơm bằng bao nhiêu atm (kết quả làm tròn lấy 2 số sau dấu phẩy thập phân)?",
+          "image": ""
+        },
+        {
+          "id": 6,
+          "level": "Vận dụng",
+          "topic": "Phương trình trạng thái KLT",
+          "question": "Trong một khu hội chợ người ta bơm một quả bóng có thể tích 200 lít ở nhiệt độ 27$^{0}$C trên mặt đất. Sau đó bóng được thả bay lên độ cao mà ở đó áp suất khí quyển chỉ còn 0,8 lần áp suất khí quyển ở mặt đất và có nhiệt độ 17$^{0}$C. Hỏi thể tích của quả bóng bay ở độ cao đó là bao nhiêu lít? Bỏ qua áp suất phụ gây ra bởi vỏ bóng (kết quả lấy đến 0 chữ số thập phân).",
+          "image": ""
+        }
+      ]
+    },
+    "homework": {
+      "essay": [
+        {
+          "title": "Bài tập về nhà 1",
+          "description": "Một quả bóng thời tiết ở mặt đất ($p_1 = 1\\text{ atm}, t_1 = 27^\\circ\\text{C}$) được bơm thể tích $10\\text{ m}^3$. Khi bay lên cao ở $-53^\\circ\\text{C}$ và áp suất $0{,}2\\text{ atm}$, thể tích quả bóng bằng bao nhiêu?",
+          "hint": "Dùng p1 V1 / T1 = p2 V2 / T2."
+        },
+        {
+          "title": "Bài tập về nhà 2",
+          "description": "Tính khối lượng riêng của không khí ($M = 29\\text{ g/mol}$) ở áp suất $10^5\\text{ Pa}$ và nhiệt độ $27^\\circ\\text{C}$.",
+          "hint": "ρ = m/V = pM / (RT)."
+        }
+      ],
+      "exam": {
+        "title": "BTVN Trắc nghiệm mở rộng — Bài 12: Phương trình trạng thái khí lí tưởng (28 câu — 50 phút)",
+        "time_limit_minutes": 50,
+        "mcq_points_per_question": 0.25,
+        "tf_points_per_question": 1,
+        "short_points_per_question": 0.25,
+        "mcq_questions": [
+          {
+            "id": 1,
+            "level": "Nhận biết",
+            "topic": "Phương trình trạng thái KLT",
+            "question": "Phương trình nào sau đây là phương trình trạng thái của một khối khí lí tưởng xác định?",
+            "options": [
+              "$pV$ = hằng số.",
+              "$\\frac{p}{T}$ = hằng số.",
+              "$\\frac{V}{T}$ = hằng số.",
+              "$\\frac{pV}{T}$ = hằng số."
+            ],
+            "image": ""
+          },
+          {
+            "id": 2,
+            "level": "Nhận biết",
+            "topic": "Phương trình trạng thái KLT",
+            "question": "Một khí chứa trong một bình dung tích 3 lít có áp suất 200 kPa và nhiệt độ 16 $^{o}$C có khối lượng 11 g. Khối lượng mol của khí ấy bằng",
+            "options": [
+              "32g/mol.",
+              "44 g/mol.",
+              "2 g/mol.",
+              "28g / mol."
+            ],
+            "image": ""
+          },
+          {
+            "id": 3,
+            "level": "Nhận biết",
+            "topic": "Phương trình trạng thái KLT",
+            "question": "Trong phòng thí nghiệm người ta điều chế được 0,4 lít khí H$_{2}$ ở nhiệt độ 27 $^{0}$C và áp suất 1 atm. Hỏi thể tích của lượng khí trên ở áp suất 0,5 atm và nhiệt độ 17 $^{0}$C bằng bao nhiêu?",
+            "options": [
+              "0,77 lít.",
+              "0,83 lít.",
+              "0,5 lít.",
+              "1,27 lít."
+            ],
+            "image": ""
+          },
+          {
+            "id": 4,
+            "level": "Nhận biết",
+            "topic": "Phương trình trạng thái KLT",
+            "question": "Nén 10 lít khí ở nhiệt độ 27 °C để thể tích của nó giảm chỉ còn 4 lít, quá trình nén nhanh nên nhiệt độ tăng đến 60°C. Áp suất khí đã tăng bao nhiêu lần?",
+            "options": [
+              "2,78.",
+              "3,2.",
+              "2,24.",
+              "2,85."
+            ],
+            "image": ""
+          },
+          {
+            "id": 5,
+            "level": "Nhận biết",
+            "topic": "Phương trình trạng thái KLT",
+            "question": "Quá trình nào dưới đây có thể coi quá trình đẳng tích",
+            "options": [
+              "săm xe đạp để ngoài nắng có thể bị nổ.",
+              "quả bóng bay bị vỡ khi dùng tay bóp mạnh.",
+              "bọt khí nổi lên từ đáy một hồ nước.",
+              "mở lọ nước hoa và mùi nước hoa lan tỏa khắp phòng."
+            ],
+            "image": ""
+          },
+          {
+            "id": 6,
+            "level": "Nhận biết",
+            "topic": "Phương trình trạng thái KLT",
+            "question": "Một khối khí lí tưởng có n mol khí, có nhiệt độ tuyệt đối T , có thể tích V thì áp suất p tác dụng lên thành bình là",
+            "options": [
+              "$p=\\frac{nRT}{V}$",
+              "$p=\\frac{RT}{nV}$",
+              "$p=\\frac{pV}{RT}$",
+              "$p=\\frac{V}{nRT}$"
+            ],
+            "image": ""
+          },
+          {
+            "id": 7,
+            "level": "Nhận biết",
+            "topic": "Phương trình trạng thái KLT",
+            "question": "Cho một quá trình biến đổi trạng thái của một lượng khí lí tưởng xác định được biểu diễn như hình vẽ. Các thông số trạng thái p , $V,T$ của lượng khí đã thay đổi như thế nào khi nó chuyển từ trạng thái 1 sang trạng thái 2 ?",
+            "options": [
+              "$T$ không đổi, $p$ tăng, $V$ giảm.",
+              "$V$ không đổi, $p$ tăng, $T$ giảm.",
+              "$V$ tăng, $p$ tăng, $T$ giảm.",
+              "$p$ tăng, $V$ tăng, $T$ tăng."
+            ],
+            "image": "assets/vatly12/v12c0_3b51ea_eb86fdbb28.png"
+          },
+          {
+            "id": 8,
+            "level": "Hiểu",
+            "topic": "Phương trình trạng thái KLT",
+            "question": "Nếu thể tích của một lượng khí giảm đi 10%, áp suất tăng 20% và nhiệt độ tăng thêm 16 $^{o}$C so với ban đầu. Nhiệt độ ban đầu của khối khí đó bằng",
+            "options": [
+              "300 K.",
+              "216 K.",
+              "200 K.",
+              "289 K."
+            ],
+            "image": ""
+          },
+          {
+            "id": 9,
+            "level": "Hiểu",
+            "topic": "Phương trình trạng thái KLT",
+            "question": "Một lượng khí Hiđrô đựng trong bình ở áp suất 3atm, nhiệt độ 27$^{0}$C. Đun nóng khí đến 127$^{0}$C. Do bình hở nên $\\frac{3}{4}$ lượng khí thoát ra. Áp suất khí trong bình bây giờ là",
+            "options": [
+              "2 atm.",
+              "0,75 atm.",
+              "1 atm.",
+              "4 atm."
+            ],
+            "image": ""
+          },
+          {
+            "id": 10,
+            "level": "Hiểu",
+            "topic": "Phương trình trạng thái KLT",
+            "question": "Hằng số khí lí tưởng R có giá trị bằng",
+            "options": [
+              "0,083 at.lit/mol.K.",
+              "8,31 J/mol.K.",
+              "0,081 atm.lit/mol.K.",
+              "0,831 J/mol.K."
+            ],
+            "image": ""
+          },
+          {
+            "id": 11,
+            "level": "Hiểu",
+            "topic": "Phương trình trạng thái KLT",
+            "question": "Một bình chứa khí oxi dung tích 10 lít ở áp suất 250 kPa và nhiệt độ 27$^{0}$C. khối lượng khí oxi trong bình là",
+            "options": [
+              "32,1 g.",
+              "25,8 g.",
+              "12,6 g.",
+              "22,4 g."
+            ],
+            "image": ""
+          },
+          {
+            "id": 12,
+            "level": "Hiểu",
+            "topic": "Phương trình trạng thái KLT",
+            "question": "Theo phương trình trạng thái của khí lí tưởng, tích của áp suất p và thể tích V của một khối lượng khí lí tưởng xác định",
+            "options": [
+              "không phụ thuộc vào nhiệt độ.",
+              "tỉ lệ thuận với nhiệt độ tuyệt đối.",
+              "tỉ lệ thuận với nhiệt độ Xenxiut.",
+              "tỉ lệ nghịch với nhiệt độ tuyệt đối."
+            ],
+            "image": ""
+          },
+          {
+            "id": 13,
+            "level": "Hiểu",
+            "topic": "Phương trình trạng thái KLT",
+            "question": "Cho biết khối lượng mol của khí Hêli là 4 g/mol. Cho R = 0,082 atm.lít/mol.K. Ở điều kiện tiêu chuẩn khối lượng riêng của khí này bằng",
+            "options": [
+              "0,18 g/lít.",
+              "18 g/lít.",
+              "18 kg/m$^{3}$.",
+              "18 g/m$^{3}$."
+            ],
+            "image": ""
+          },
+          {
+            "id": 14,
+            "level": "Vận dụng",
+            "topic": "Phương trình trạng thái KLT",
+            "question": "Làm thí nghiệm người ta thấy bình chứa l kg khí nitơ bị nổ ở nhiệt độ 350 °C. Tính khối lượng khí hiđrô có thế chứa trong bình cùng loại nếu nhiệt độ tối đa bị nổ là 50 °C và hệ số an toàn bằng 5, nghĩa là áp suất tối đa chỉ bằng 1/5 áp suất gây nổ. Cho H = 1; N = 14; R = 8,31 J/mol.K.",
+            "options": [
+              "20,85g.",
+              "20,65g.",
+              "27,55 g.",
+              "16,16g."
+            ],
+            "image": ""
+          },
+          {
+            "id": 15,
+            "level": "Vận dụng",
+            "topic": "Phương trình trạng thái KLT",
+            "question": "Trước khi nén, hỗn hợp khí trong xi lanh của một động cơ có áp suất 0,8 at, nhiệt độ 50 $^{o}$C. Sau khi nén, thể tích giảm 80%, áp suất bằng 8 at. Nhiệt độ khí sau khi nén bằng",
+            "options": [
+              "373 $^{o}$C.",
+              "392 $^{o}$C.",
+              "350 $^{o}$C.",
+              "353 $^{o}$C."
+            ],
+            "image": ""
+          },
+          {
+            "id": 16,
+            "level": "Vận dụng",
+            "topic": "Phương trình trạng thái KLT",
+            "question": "Một lượng khí đựng trong một xilanh có pittông chuyển động được. Các thông số trạng thái của lượng khí này là: 2 at, 15 lít, 300 K. Khi pittông nén khí, áp suất của khí tăng lên tới 3,5 at, thể tích giảm còn 12 lít. Nhiệt độ của khí nén bằng",
+            "options": [
+              "400 K.",
+              "420 K.",
+              "600 K.",
+              "150 K."
+            ],
+            "image": ""
+          },
+          {
+            "id": 17,
+            "level": "Vận dụng",
+            "topic": "Phương trình trạng thái KLT",
+            "question": "Trong một động cơ điêzen, khối khí có nhiệt độ ban đầu là 627 $^{o}$C được nén để thể tích giảm bằng $\\frac{1}{3}$ thể tích ban đầu và áp suất tăng 20% so với áp suất ban đầu. Nhiệt độ của khối khí sau khi nén bằng",
+            "options": [
+              "360 $^{o}$C.",
+              "87 $^{o}$C.",
+              "267 $^{o}$C.",
+              "251 $^{o}$C."
+            ],
+            "image": ""
+          },
+          {
+            "id": 18,
+            "level": "Vận dụng",
+            "topic": "Phương trình trạng thái KLT",
+            "question": "Đại lượng nào sau đây không phải là thông số trạng thái của lượng khí?",
+            "options": [
+              "thể tích.",
+              "áp suất.",
+              "nhiệt độ.",
+              "khối lượng."
+            ],
+            "image": ""
+          }
+        ],
+        "true_false_questions": [
+          {
+            "id": 101,
+            "level": "Hiểu",
+            "topic": "Phương trình trạng thái khí lí tưởng",
+            "question": "Nén khí trong xilanh bằng công $300\\text{ J}$, đồng thời khí truyền nhiệt lượng $120\\text{ J}$ cho môi trường.",
+            "items": [
+              {
+                "id": "a",
+                "text": "Khí nhận công nên $A = 300\\text{ J}$."
+              },
+              {
+                "id": "b",
+                "text": "Khí tỏa nhiệt nên $Q = 120\\text{ J}$."
+              },
+              {
+                "id": "c",
+                "text": "Nội năng của khí tăng $420\\text{ J}$."
+              },
+              {
+                "id": "d",
+                "text": "Có thể làm thay đổi nội năng của khí bằng cách thực hiện công hoặc truyền nhiệt."
+              }
+            ],
+            "image": ""
+          },
+          {
+            "id": 2,
+            "level": "Nhận biết",
+            "topic": "Phương trình trạng thái KLT",
+            "question": "Một lượng khí lí tưởng xác định biến đổi từ trạng thái (1) sang trạng thái (2), từ trạng thái (2) sang trạng thái (3) bằng hai đẳng quá trình như hình vẽ. Biết nhiệt độ của khí ở trạng thái (1) là $T_{1}=300 K$ .",
+            "items": [
+              {
+                "id": "a",
+                "text": "Quá trình biến đổi từ trạng thái (1) sang trạng thái (2) là quá trình đẳng tích"
+              },
+              {
+                "id": "b",
+                "text": "Áp suất khí ở trạng thái (2) lớn hơn áp suất khí ở trạng thái (3) hai lần."
+              },
+              {
+                "id": "c",
+                "text": "Nhiệt độ khí ở trạng thái (3) lớn hơn nhiệt độ khí ở trạng thái (2)."
+              },
+              {
+                "id": "d",
+                "text": "Nhiệt độ của khối khí ở trạng thái (3) bằng 300 K ."
+              }
+            ],
+            "image": "assets/vatly12/v12c0_6d2bb2_594013d401.png"
+          },
+          {
+            "id": 3,
+            "level": "Hiểu",
+            "topic": "Phương trình trạng thái KLT",
+            "question": "Cho 16 g khí oxygen biến đổi trạng thái theo đồ thị dưới đây. Ở trạng thái (1), khối khí có nhiệt độ 27 $^{o}$C. Biết nhiệt dung riêng đẳng tích và đẳng áp của khí oxygen lần lượt bằng 657 J/kg.K và 920 J/kg.K.",
+            "items": [
+              {
+                "id": "a",
+                "text": "Trong quá trình biến đổi từ trạng thái (1) sang trạng thái (2), khối khí nhận một công bằng 27 J."
+              },
+              {
+                "id": "b",
+                "text": "Trong quá trình biến đổi từ trạng thái (1) sang trạng thái (2), khối khí nhận một nhiệt lượng bằng 3412 J."
+              },
+              {
+                "id": "c",
+                "text": "Trong quá trình biến đổi từ trạng thái (2) sang trạng thái (3), khối khí nhận một nhiệt lượng bằng 3520,75 J."
+              },
+              {
+                "id": "d",
+                "text": "Độ biến thiên nội năng của khối khí khi biến đổi từ trạng thái (1) sang trạng thái (3) bằng 5688,88 J."
+              }
+            ],
+            "image": "assets/vatly12/v12c2_348f7d_089173b7ce.png"
+          },
+          {
+            "id": 104,
+            "level": "Hiểu",
+            "topic": "Phương trình trạng thái khí lí tưởng",
+            "question": "Một bình kín chứa 1 mol khí oxygen (khối lượng mol 32 g/mol) ở nhiệt độ 300 K và áp suất $10^{5}$ Pa. Lấy R = 8,31 J/(mol.K).",
+            "items": [
+              {
+                "id": "a",
+                "text": "Thể tích của khí xấp xỉ 24,9 lít."
+              },
+              {
+                "id": "b",
+                "text": "Khối lượng khí trong bình là 32 g."
+              },
+              {
+                "id": "c",
+                "text": "Nếu nén đẳng nhiệt để áp suất tăng gấp đôi thì thể tích khí cũng tăng gấp đôi."
+              },
+              {
+                "id": "d",
+                "text": "Nếu nung nóng khí đến 600 K ở thể tích không đổi thì áp suất vẫn là $10^{5}$ Pa."
+              }
+            ],
+            "image": ""
+          }
+        ],
+        "short_answer_questions": [
+          {
+            "id": 1,
+            "level": "Hiểu",
+            "topic": "Phương trình trạng thái khí lí tưởng",
+            "question": "Biến đổi $4$ lít khí từ trạng thái ($p_1 = 1$ atm, $T_1 = 300$ K) sang ($p_2 = 2$ atm, $T_2 = 450$ K). Thể tích $V_2$ bằng bao nhiêu lít?",
+            "image": ""
+          },
+          {
+            "id": 102,
+            "level": "Nhận biết",
+            "topic": "Mô hình động học chất khí",
+            "question": "Khối lượng mol của khí nitrogen là $28\\text{ g/mol}$. Khối lượng của $0{,}4\\text{ mol}$ khí nitrogen bằng bao nhiêu $\\text{g}$?",
+            "image": ""
+          },
+          {
+            "id": 103,
+            "level": "Hiểu",
+            "topic": "Phương trình trạng thái khí lí tưởng",
+            "question": "Một lượng khí ở trạng thái có áp suất 1 atm, thể tích 6 lít, nhiệt độ 300 K được nén đến áp suất 2 atm, khi đó nhiệt độ là 400 K. Thể tích của khí sau khi nén bằng bao nhiêu lít?",
+            "image": ""
+          },
+          {
+            "id": 104,
+            "level": "Hiểu",
+            "topic": "Mô hình động học chất khí",
+            "question": "Số phân tử có trong $8\\text{ g}$ khí helium (khối lượng mol $4\\text{ g/mol}$) được viết là $X\\cdot 10^{23}$, lấy $N_A = 6{,}02\\cdot 10^{23}\\text{ mol}^{-1}$. Giá trị của $X$ bằng bao nhiêu?",
+            "image": ""
+          },
+          {
+            "id": 5,
+            "level": "Vận dụng",
+            "topic": "Phương trình trạng thái KLT",
+            "question": "Trong một xilanh của một động cơ đốt trong có 2 dm$^{3}$ hỗn hợp khí dưới áp suất 1,5 atm và nhiệt độ 47$^{0}$C. Pít tông nén xuống làm cho thể tích của hỗn hợp khí chỉ còn 0,2 dm$^{3}$ và áp suất tăng lên 21 atm. Hỏi nhiệt độ của hỗn hợp khí nén là bao nhiêu $^{0}$C?",
+            "image": ""
+          },
+          {
+            "id": 6,
+            "level": "Vận dụng",
+            "topic": "Phương trình trạng thái KLT",
+            "question": "Trên một đỉnh núi cao, nơi có áp suất 5,5.10$^{4}$ Pa và nhiệt độ 7$^{o}$C, không khí có khối lượng riêng bằng bao nhiêu kg/m$^{3}$? Khối lượng mol của không khí bằng 29 g/mol, kết quả làm tròn lấy 2 số sau dấu phẩy thập phân.",
+            "image": ""
+          }
+        ]
+      }
+    }
+  },
+  "media": {
+    "video_url": "assets/videos/vatly12/bai_12.mp4",
+    "video_title": "Video Bài giảng Lý thuyết — Bài 12: Phương trình trạng thái khí lí tưởng",
+    "duration_min": 2,
+    "is_ai_video": true,
+    "video_visible": true
+  },
+  "pass_score": 7.5
+}

@@ -1,0 +1,358 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 59,
+    "number": 10,
+    "number_label": "Đề số 10",
+    "lesson_type": "mock_exam",
+    "chapter_index": 0,
+    "category": "ÔN TẬP HỌC KỲ 1",
+    "title": "Đề ôn tập Cuối kỳ 1 - Vật lý 10 - Đề số 10",
+    "subtitle": "28 câu chuẩn Bộ GD&ĐT (40% Biết • 30% Hiểu • 30% Vận dụng) — 50 phút",
+    "theory_sections": [],
+    "method_types": [],
+    "sample_exercises": [],
+    "practice_exercises": [],
+    "homework": {
+      "essay_exercises": [],
+      "exam": null
+    },
+    "exam": {
+      "title": "Đề ôn tập Cuối kỳ 1 - Vật lý 10 - Đề số 10",
+      "time_limit_minutes": 50,
+      "mcq_points_per_question": 0.25,
+      "short_points_per_question": 0.25,
+      "mcq_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "question": "Khi một giả thuyết bị kết quả thực nghiệm tin cậy bác bỏ, nhà vật lí cần làm gì?",
+          "options": [
+            "Từ bỏ vĩnh viễn việc nghiên cứu khoa học.",
+            "Sửa đổi hoặc xây dựng giả thuyết mới phù hợp với thực nghiệm.",
+            "Tiêu hủy số liệu thực nghiệm để giữ nguyên giả thuyết cũ.",
+            "Cố ý sửa số liệu cho khớp với giả thuyết ban đầu."
+          ]
+        },
+        {
+          "id": 102,
+          "question": "Vì sao không được chạm tay ướt vào ổ cắm điện?",
+          "options": [
+            "Vì nước làm ổ cắm nóng lên.",
+            "Vì nước làm giảm điện áp của ổ cắm.",
+            "Vì nước làm mờ kí hiệu trên ổ cắm.",
+            "Vì nước lẫn tạp chất dẫn điện, dễ gây điện giật."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 3,
+          "level": "Nhận biết",
+          "question": "Quy tắc làm tròn số: nếu chữ số ngay sau hàng làm tròn lớn hơn 5 thì ta làm gì?",
+          "options": [
+            "Giữ nguyên chữ số hàng làm tròn.",
+            "Giảm chữ số hàng làm tròn đi 1 đơn vị.",
+            "Thay toàn bộ bằng số 0.",
+            "Tăng chữ số hàng làm tròn thêm 1 đơn vị."
+          ]
+        },
+        {
+          "id": 4,
+          "level": "Hiểu",
+          "question": "Đo khối lượng $m = 2,00 \\pm 0,02\\text{ kg}$ và thể tích $V = 0,0010 \\pm 0,0001\\text{ m}^3$. Sai số tỉ đối của thể tích $\\delta V$ bằng bao nhiêu?",
+          "options": [
+            "$10\\%$.",
+            "$1\\%$.",
+            "$2\\%$.",
+            "$0,1\\%$."
+          ]
+        },
+        {
+          "id": 5,
+          "level": "Nhận biết",
+          "question": "Một chiếc thuyền đi xuôi dòng $12\\text{ km}$, sau đó quay lại ngược dòng $5\\text{ km}$. Quãng đường và độ lớn độ dịch chuyển của thuyền so với điểm xuất phát ban đầu là",
+          "options": [
+            "$s = 7\\text{ km}$; $d = 7\\text{ km}$.",
+            "$s = 17\\text{ km}$; $d = 7\\text{ km}$.",
+            "$s = 7\\text{ km}$; $d = 17\\text{ km}$.",
+            "$s = 17\\text{ km}$; $d = 17\\text{ km}$."
+          ]
+        },
+        {
+          "id": 106,
+          "question": "Một quả bóng được ném ngang với tốc độ $8\\text{ m/s}$. Bỏ qua sức cản không khí, lấy $g = 10\\text{ m/s}^2$. Tốc độ của bóng sau $1{,}5\\text{ s}$ bằng",
+          "options": [
+            "$15\\text{ m/s}$.",
+            "$8\\text{ m/s}$.",
+            "$17\\text{ m/s}$.",
+            "$23\\text{ m/s}$."
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "level": "Hiểu",
+          "question": "Một chiếc thuyền đi xuôi dòng từ A đến B cách nhau $6\\text{ km}$ rồi quay ngay ngược dòng về A. Biết tốc độ của thuyền trong nước yên lặng là $5\\text{ km/h}$ và tốc độ dòng nước là $1\\text{ km/h}$. Tổng thời gian chuyển động cả đi và về của thuyền là",
+          "options": [
+            "2 giờ.",
+            "1 giờ 30 phút.",
+            "5 giờ.",
+            "2 giờ 30 phút."
+          ],
+          "id": 7
+        },
+        {
+          "id": 8,
+          "level": "Vận dụng",
+          "question": "Tốc độ truyền âm trong không khí ở điều kiện nhiệt độ thường có độ lớn khoảng:",
+          "options": [
+            "$340\\text{ m/s}$.",
+            "$3 \\times 10^8\\text{ m/s}$.",
+            "$1500\\text{ m/s}$.",
+            "$5000\\text{ m/s}$."
+          ]
+        },
+        {
+          "id": 109,
+          "question": "Bỏ qua sức cản không khí, tầm xa của vật ném ngang được tính bằng công thức",
+          "options": [
+            "$L = v_0\\sqrt{\\dfrac{h}{2g}}$.",
+            "$L = \\dfrac{v_0^2}{2g}$.",
+            "$L = v_0\\sqrt{\\dfrac{2h}{g}}$.",
+            "$L = v_0\\sqrt{2gh}$."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 110,
+          "question": "Một xe máy tăng tốc đều từ $8\\text{ m/s}$ lên $14\\text{ m/s}$ trong $3\\text{ s}$. Gia tốc của xe bằng",
+          "options": [
+            "$2\\text{ m/s}^2$.",
+            "$4{,}77\\text{ m/s}^2$.",
+            "$6\\text{ m/s}^2$.",
+            "$7{,}63\\text{ m/s}^2$."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "level": "Nhận biết",
+          "question": "Trong bốn đồ thị vận tốc – thời gian ($v - t$) dưới đây, đồ thị nào mô tả chuyển động thẳng đều?",
+          "image": "assets/vatly10/ck1/ck1_4_do_thi_vt_thang_deu.png",
+          "options": [
+            "Đồ thị 2.",
+            "Đồ thị 3.",
+            "Đồ thị 4.",
+            "Đồ thị 1."
+          ],
+          "id": 11
+        },
+        {
+          "id": 112,
+          "question": "Một ô tô đi nửa đầu quãng đường với tốc độ $60\\text{ km/h}$, nửa sau với tốc độ $90\\text{ km/h}$. Tốc độ trung bình trên cả quãng đường bằng",
+          "options": [
+            "$72\\text{ km/h}$.",
+            "$62\\text{ km/h}$.",
+            "$75\\text{ km/h}$.",
+            "$30\\text{ km/h}$."
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "level": "Hiểu",
+          "question": "Một máy bay bay ngang ở độ cao $490\\text{ m}$ với tốc độ $150\\text{ m/s}$ thì thả một gói hàng xuống đất (bỏ qua sức cản không khí, lấy $g = 9,8\\text{ m/s}^2$). Tầm bay xa của gói hàng là",
+          "options": [
+            "$500\\text{ m}$.",
+            "$1500\\text{ m}$.",
+            "$750\\text{ m}$.",
+            "$1000\\text{ m}$."
+          ],
+          "id": 13
+        },
+        {
+          "id": 114,
+          "question": "Cánh tay đòn của lực là",
+          "options": [
+            "khoảng cách từ trục quay đến điểm đặt lực.",
+            "khoảng cách từ trục quay đến giá của lực.",
+            "độ dài của vật.",
+            "độ lớn của lực."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 115,
+          "question": "Dây cáp kéo một thùng hàng khối lượng $80\\text{ kg}$ lên thẳng đứng nhanh dần đều với gia tốc $0{,}5\\text{ m/s}^2$, lấy $g = 10\\text{ m/s}^2$. Lực căng của dây có độ lớn bằng",
+          "options": [
+            "$40\\text{ N}$.",
+            "$840\\text{ N}$.",
+            "$760\\text{ N}$.",
+            "$800\\text{ N}$."
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 116,
+          "question": "Quy tắc dùng để tổng hợp hai lực đồng quy không cùng phương là",
+          "options": [
+            "quy tắc nắm tay phải.",
+            "quy tắc đòn bẩy.",
+            "quy tắc bàn tay trái.",
+            "quy tắc hình bình hành."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "level": "Vận dụng",
+          "question": "Một vật khối lượng $m = 500\\text{ g}$ đang chuyển động thẳng thì thu được gia tốc $a = 2\\text{ m/s}^2$ theo hướng chuyển động (bỏ qua mọi lực cản). Độ lớn hợp lực tác dụng lên vật là",
+          "options": [
+            "$1000\\text{ N}$.",
+            "$1\\text{ N}$.",
+            "$0,25\\text{ N}$.",
+            "$4\\text{ N}$."
+          ],
+          "id": 17
+        },
+        {
+          "id": 118,
+          "question": "Biểu thức của định luật II Newton là",
+          "options": [
+            "$\\vec a = \\dfrac{\\vec F}{m}$.",
+            "$\\vec a = m\\vec F$.",
+            "$\\vec F = \\dfrac{m}{\\vec a}$.",
+            "$\\vec F = \\dfrac{\\vec a}{m}$."
+          ],
+          "level": "Nhận biết"
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "level": "Vận dụng",
+          "question": "Đồ thị độ dịch chuyển – thời gian ($d - t$) của ba xe chuyển động thẳng (1), (2), (3) được vẽ trên cùng một hệ trục như hình bên ($d$ tính bằng mét, $t$ tính bằng giờ). Xét tính đúng sai của các nhận định sau:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Xe (1) và xe (2) chuyển động cùng chiều dương, còn xe (3) chuyển động ngược chiều dương."
+            },
+            {
+              "id": "b",
+              "text": "Xe (2) xuất phát muộn hơn xe (1) và xe (3) một khoảng thời gian là $1\\text{ giờ}$."
+            },
+            {
+              "id": "c",
+              "text": "Tại thời điểm $t = 2\\text{ giờ}$, cả ba xe gặp nhau tại vị trí cách gốc tọa độ $150\\text{ m}$."
+            },
+            {
+              "id": "d",
+              "text": "Từ $t = 2\\text{ giờ}$ đến $t = 4\\text{ giờ}$, xe (3) chuyển động thẳng đều với vận tốc $50\\text{ m/h}$."
+            }
+          ],
+          "image": "assets/vatly10/ck1/ck1_dt_3_xe_250m.jpg"
+        },
+        {
+          "id": 2,
+          "level": "Hiểu",
+          "question": "Một xe ô tô đang chạy với tốc độ $72\\text{ km/h}$ trên đường thẳng thì tài xế hãm phanh cho xe chuyển động thẳng chậm dần đều với độ lớn gia tốc $2\\text{ m/s}^2$ cho đến khi dừng hẳn. Xét các nhận định sau:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Vận tốc ban đầu của xe khi bắt đầu hãm phanh bằng $20\\text{ m/s}$."
+            },
+            {
+              "id": "b",
+              "text": "Nếu chọn chiều dương là chiều chuyển động thì gia tốc của xe là $a = -2\\text{ m/s}^2$."
+            },
+            {
+              "id": "c",
+              "text": "Thời gian từ lúc hãm phanh đến khi xe dừng hẳn là $10\\text{ s}$."
+            },
+            {
+              "id": "d",
+              "text": "Quãng đường xe đi được từ lúc hãm phanh đến khi dừng hẳn là $200\\text{ m}$."
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "level": "Hiểu",
+          "question": "Một học sinh dùng đồng hồ bấm giây đo $4$ lần thời gian rơi tự do của một viên bi qua quãng đường $h = 1,25\\text{ m}$ thu được các giá trị: $0,50\\text{ s};\\ 0,51\\text{ s};\\ 0,49\\text{ s};\\ 0,50\\text{ s}$. Lấy $\\Delta t_{\\text{dc}} = 0,01\\text{ s}$.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Giá trị trung bình của thời gian rơi qua $4$ lần đo là $\\bar{t} = 0,50\\text{ s}$."
+            },
+            {
+              "id": "b",
+              "text": "Sai số ngẫu nhiên tuyệt đối trung bình của phép đo thời gian bằng $0,005\\text{ s}$."
+            },
+            {
+              "id": "c",
+              "text": "Phép đo thời gian bằng đồng hồ bấm giây trong thí nghiệm này là phép đo gián tiếp."
+            },
+            {
+              "id": "d",
+              "text": "Sai số tỉ đối của phép đo thời gian (tính theo $\\Delta t = \\overline{\\Delta t} + \\Delta t_{\\text{dc}}$) bằng $3\\%$."
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "level": "Nhận biết",
+          "question": "Xét mối quan hệ giữa hợp lực $\\vec{F}$, khối lượng $m$ và gia tốc $\\vec{a}$ của một vật chuyển động:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Vectơ gia tốc $\\vec{a}$ của vật luôn cùng hướng với vectơ hợp lực $\\vec{F}$ tác dụng lên vật."
+            },
+            {
+              "id": "b",
+              "text": "Khi hợp lực tác dụng lên vật tăng gấp đôi thì độ lớn gia tốc cũng tăng gấp đôi (với cùng một vật)."
+            },
+            {
+              "id": "c",
+              "text": "Đơn vị của lực trong hệ SI là niutơn ($1\\text{ N} = 1\\text{ kg}\\cdot\\text{m/s}$)."
+            },
+            {
+              "id": "d",
+              "text": "Nếu hợp lực tác dụng lên vật bằng $0$ thì gia tốc của vật bằng $0$."
+            }
+          ]
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 101,
+          "question": "Đo thời gian rơi của một vật ba lần được $0{,}62\\text{ s}$; $0{,}64\\text{ s}$; $0{,}66\\text{ s}$. Giá trị trung bình của phép đo bằng bao nhiêu $\\text{s}$?",
+          "level": "Hiểu"
+        },
+        {
+          "id": 102,
+          "question": "Một phép đo khối lượng cho giá trị trung bình $500\\text{ g}$ với sai số tỉ đối $0{,}4\\%$. Sai số tuyệt đối của phép đo bằng bao nhiêu $\\text{g}$?",
+          "level": "Vận dụng"
+        },
+        {
+          "level": "Hiểu",
+          "question": "Một người đi xe máy từ Nhà (A) theo hướng Đông $3\\text{ km}$ tới Ngã tư (B), rồi rẽ theo hướng Bắc $4\\text{ km}$ tới Trường (C) như hình minh họa. Độ lớn độ dịch chuyển của người đó bằng bao nhiêu km?",
+          "image": "assets/vatly10/ck1/ck1_svg_sa_route_2.svg?v=1798279507",
+          "id": 3
+        },
+        {
+          "level": "Hiểu",
+          "question": "Một chiếc thuyền chạy xuôi dòng đi được $20\\text{ km}$ trong $1\\text{ giờ}$. Biết dòng nước chảy với tốc độ $2\\text{ km/h}$. Tốc độ của thuyền đối với nước là bao nhiêu $\\text{km/h}$?",
+          "id": 4
+        },
+        {
+          "level": "Vận dụng",
+          "question": "Trong bài thực hành đo gia tốc rơi tự do $g = \\frac{2s}{t^2}$, biết sai số tỉ đối của quãng đường $s$ là $1,2\\%$ và của thời gian $t$ là $1,5\\%$. Sai số tỉ đối của phép đo $g$ là bao nhiêu phần trăm?",
+          "id": 5
+        },
+        {
+          "id": 106,
+          "question": "Lực kéo $90\\text{ N}$ hợp với phương ngang góc $60^\\circ$. Thành phần của lực theo phương ngang có độ lớn bằng bao nhiêu $\\text{N}$?",
+          "level": "Hiểu"
+        }
+      ]
+    }
+  },
+  "media": null,
+  "pass_score": 7.5
+}

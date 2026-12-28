@@ -1,0 +1,670 @@
+/* TeenSchools 2027 — Focused Lesson Theater (Duolingo × Brilliant × Blooket)
+ * Zero permanent left syllabus wall, 1-icon slide-over drawer, card-by-card micro-learning,
+ * 1-question-at-a-time interactive quiz runner, bespoke diagrams, interactive formula symbols.
+ * Enforces ANG-L01..L04, ANG-S01..S04, ANG-P01..P06, ANG-V01..V04.
+ */
+
+/* --- Bespoke Inline SVG Diagrams & Mind Maps --- */
+.ts-diag-card {
+  margin: 14px 0;
+  padding: 16px;
+  border-radius: 16px;
+  border: 1px solid var(--os-border-strong);
+  background: var(--os-surface-2);
+  color: var(--os-ink);
+  overflow: hidden;
+}
+.ts-diag-ink { color: var(--os-ink); }
+.ts-diag-accent { stroke: var(--os-accent); }
+.ts-diag-accent-fill { fill: var(--os-accent); }
+.ts-diag-accent-txt { fill: var(--os-accent); }
+.ts-diag-muted { stroke: var(--os-muted); }
+.ts-diag-dot { fill: #fbbf24; stroke: var(--os-surface); stroke-width: 2; }
+.ts-diag-cap {
+  margin-top: 10px;
+  text-align: center;
+  font: 500 12px/1.45 var(--os-font-sans);
+  color: var(--os-muted);
+}
+.ts-diag-placeholder {
+  margin: 8px 0;
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--os-border);
+  background: var(--os-surface-2);
+  color: var(--os-muted);
+  font: 500 12px/1.4 var(--os-font-sans);
+  text-align: center;
+}
+.ts-mindmap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+.ts-mm-hub {
+  padding: 12px 22px;
+  border-radius: 16px;
+  background: var(--os-accent-bg);
+  color: var(--os-accent-ink);
+  font: 800 15px/1.2 var(--os-font-display);
+  text-align: center;
+  box-shadow: 0 3px 0 var(--os-lip-accent);
+}
+.ts-mm-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+@media (max-width: 560px) {
+  .ts-mm-grid { grid-template-columns: 1fr; }
+}
+.ts-mm-node {
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--os-border-strong);
+  background: var(--os-surface);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.ts-mm-node strong {
+  font: 700 12px/1.2 var(--os-font-mono);
+  color: var(--os-accent);
+}
+.ts-mm-node span {
+  font: 600 13px/1.35 var(--os-font-sans);
+  color: var(--os-ink);
+}
+
+/* --- Interactive Formula Symbol Breakdown Box (ANG-P06) --- */
+.ts-formula-legend-box {
+  margin-top: 10px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid var(--os-border);
+  background: color-mix(in srgb, var(--os-surface-2) 86%, var(--os-surface));
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  text-align: left;
+}
+.ts-formula-legend-box .ts-sym-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.ts-formula-legend-box .ts-sym-chip {
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0 11px;
+  border-radius: 9px;
+  border: 1px solid var(--os-border-strong);
+  background: var(--os-surface);
+  color: var(--os-ink-2);
+  font: 700 12px/1 var(--os-font-mono);
+  cursor: pointer;
+  box-shadow: 0 3px 0 var(--os-lip-surface);
+  transition: transform 0.12s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.ts-formula-legend-box .ts-sym-chip:hover {
+  border-color: var(--os-accent);
+  color: var(--os-accent);
+}
+.ts-formula-legend-box .ts-sym-chip.is-active {
+  background: var(--os-accent-bg);
+  color: var(--os-accent-ink);
+  border-color: transparent;
+  box-shadow: 0 3px 0 var(--os-lip-accent);
+}
+.ts-formula-legend-box .ts-sym-def {
+  font: 500 12.5px/1.45 var(--os-font-sans);
+  color: var(--os-ink-2);
+}
+.ts-formula-legend-box .ts-sym-def strong {
+  font-family: var(--os-font-mono);
+  color: var(--os-accent);
+}
+.ts-formula-legend-box .ts-sym-def em {
+  color: var(--os-muted);
+  font-style: normal;
+  font-size: 11.5px;
+}
+
+/* --- Focused Zen Topbar (56px, Duolingo × Brilliant) --- */
+#tsZenTopbar[hidden],
+#tsZenBottomBar[hidden] {
+  display: none !important;
+}
+#tsZenTopbar {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 960;
+  height: 58px;
+  padding: 0 clamp(12px, 2.5vw, 24px);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: color-mix(in srgb, var(--os-surface) 92%, transparent);
+  backdrop-filter: blur(18px) saturate(145%);
+  -webkit-backdrop-filter: blur(18px) saturate(145%);
+  border-bottom: 1px solid var(--os-border);
+}
+.ts-zen-icon-btn {
+  width: 44px;
+  height: 44px;
+  flex: none;
+  border-radius: 11px;
+  border: 1px solid var(--os-border-strong);
+  background: var(--os-surface-2);
+  color: var(--os-ink);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  box-shadow: 0 3px 0 var(--os-lip-surface);
+  transition: transform 0.12s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.ts-zen-icon-btn:hover {
+  border-color: var(--os-accent);
+  color: var(--os-accent);
+  transform: translateY(-1px);
+}
+.ts-zen-icon-btn:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 var(--os-lip-surface);
+}
+.ts-zen-prog {
+  flex: 1;
+  min-width: 80px;
+  max-width: 440px;
+  height: 12px;
+  border-radius: 999px;
+  background: var(--os-surface-2);
+  border: 1px solid var(--os-border);
+  overflow: hidden;
+  padding: 1px;
+}
+.ts-zen-prog-fill {
+  display: block;
+  height: 100%;
+  width: 100%;
+  transform: scaleX(0.08);
+  border-radius: 999px;
+  background: var(--os-accent);
+  transition: transform 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+  transform-origin: left center;
+}
+.ts-zen-steps {
+  display: none;
+  align-items: center;
+  gap: 6px;
+}
+@media (min-width: 980px) {
+  .ts-zen-steps { display: flex; }
+}
+.ts-zen-step {
+  height: 34px;
+  padding: 0 12px;
+  border-radius: 10px;
+  border: 1px solid var(--os-border);
+  background: var(--os-surface-2);
+  color: var(--os-ink-2);
+  font: 700 12px/1 var(--os-font-sans);
+  cursor: pointer;
+  white-space: nowrap;
+  box-shadow: 0 3px 0 var(--os-lip-surface);
+  transition: transform 0.12s ease;
+}
+.ts-zen-step.is-active {
+  background: var(--os-accent-bg);
+  color: var(--os-accent-ink);
+  border-color: transparent;
+  box-shadow: 0 3px 0 var(--os-lip-accent);
+}
+.ts-zen-spacer { display: block !important; flex: 1 1 auto; }
+.ts-zen-streak {
+  height: 34px;
+  padding: 0 11px;
+  border-radius: 999px;
+  border: 1px solid var(--os-border-strong);
+  background: var(--os-surface-2);
+  color: var(--os-accent);
+  font: 800 12px/1 var(--os-font-mono);
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  box-shadow: 0 3px 0 var(--os-lip-surface);
+}
+
+/* --- Lesson Zen Mode: Full-Focus Canvas + Slide-Over Syllabus Drawer --- */
+body.ts-lesson-zen #viewLearner,
+body.ts-lesson-zen #viewLesson {
+  padding-top: 72px !important;
+  padding-bottom: 144px !important;
+}
+/* Collapse outer sidebar layout to centered single learning canvas */
+body.ts-lesson-zen #viewLearner > div:has(#learnerSidebar),
+body.ts-lesson-zen #viewLearner > div:has(#courseSidebar),
+body.ts-lesson-zen #viewLearner > div:has(#dsaSidebar),
+body.ts-lesson-zen #viewLearner .cs-shell {
+  display: block !important;
+  max-width: 860px !important;
+  margin: 0 auto !important;
+  padding-left: 16px !important;
+  padding-right: 16px !important;
+}
+body.ts-lesson-zen #learnerCanvas {
+  max-width: 820px !important;
+  margin: 0 auto !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+/* Hide legacy top sub-bars, horizontal stepper & duplicate presenter button inside Zen lesson */
+body.ts-lesson-zen #viewLearner > div:has(#learnerBreadcrumb),
+body.ts-lesson-zen #viewLearner #learnerStepper,
+body.ts-lesson-zen #learnerStepper,
+body.ts-lesson-zen #dsaLessonSubheader,
+body.ts-lesson-zen #btnOpenOnlinePresenter {
+  display: none !important;
+}
+body.ts-lesson-zen #learnerSidebar,
+body.ts-lesson-zen #courseSidebar,
+body.ts-lesson-zen #dsaSidebar {
+  position: fixed !important;
+  inset: 0 auto 0 0 !important;
+  z-index: 990 !important;
+  width: min(330px, 88vw) !important;
+  height: 100dvh !important;
+  max-height: 100dvh !important;
+  overflow-y: auto !important;
+  background: var(--os-surface) !important;
+  border-right: 1px solid var(--os-border-strong) !important;
+  box-shadow: 18px 0 48px rgba(0, 0, 0, 0.42) !important;
+  visibility: hidden;
+  transform: translateX(-104%) !important;
+  transition: transform 0.34s cubic-bezier(0.22, 1, 0.36, 1) !important;
+  padding: 20px 14px 32px !important;
+  margin: 0 !important;
+}
+body.ts-lesson-zen.ts-drawer-open #learnerSidebar,
+body.ts-lesson-zen.ts-drawer-open #courseSidebar,
+body.ts-lesson-zen.ts-drawer-open #dsaSidebar {
+  display: flex !important;
+  flex-direction: column;
+  visibility: visible;
+  transform: translateX(0) !important;
+}
+#tsZenDrawerBackdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 980;
+  background: rgba(2, 6, 23, 0.54);
+  backdrop-filter: blur(4px);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.24s ease;
+}
+body.ts-drawer-open #tsZenDrawerBackdrop {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* --- Card-by-Card Spring Transitions --- */
+.ts-micro-enter {
+  animation: tsMicroIn 0.34s cubic-bezier(0.22, 1.14, 0.36, 1);
+}
+@keyframes tsMicroIn {
+  from { opacity: 0; transform: translateX(18px) scale(0.985); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+.ts-micro-hidden {
+  display: none !important;
+}
+
+/* --- Sticky Tactile Bottom Check / Continue Bar --- */
+#tsZenBottomBar {
+  position: fixed;
+  inset: auto 0 0;
+  z-index: 950;
+  padding: 12px clamp(14px, 3vw, 28px) calc(12px + env(safe-area-inset-bottom));
+  background: color-mix(in srgb, var(--os-surface) 94%, transparent);
+  backdrop-filter: blur(18px);
+  border-top: 1px solid var(--os-border-strong);
+}
+#tsZenBottomBar.is-ok {
+  background: color-mix(in srgb, #10b981 18%, var(--os-surface));
+}
+#tsZenBottomBar.is-wrong {
+  background: color-mix(in srgb, #ef4444 16%, var(--os-surface));
+}
+.ts-zen-bot-in {
+  max-width: 820px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+.ts-zen-fb {
+  min-width: 0;
+  flex: 1;
+  font: 600 13.5px/1.4 var(--os-font-sans);
+  color: var(--os-ink);
+}
+.ts-zen-fb small {
+  display: block;
+  margin-top: 2px;
+  font: 500 12.5px/1.4 var(--os-font-sans);
+  color: var(--os-ink-2);
+}
+.ts-zen-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 46px;
+  padding: 0 20px;
+  border-radius: 13px;
+  border: 1px solid var(--os-border-strong);
+  background: var(--os-surface-2);
+  color: var(--os-ink);
+  font: 800 13.5px/1 var(--os-font-sans);
+  cursor: pointer;
+  white-space: nowrap;
+  box-shadow: 0 3px 0 var(--os-lip-surface);
+  transition: transform 0.12s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.ts-zen-btn:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 var(--os-lip-surface);
+}
+.ts-zen-btn.is-primary {
+  background: var(--os-accent-bg);
+  color: var(--os-accent-ink);
+  border-color: transparent;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.34), 0 3px 0 var(--os-lip-accent);
+}
+.ts-zen-btn.is-primary:disabled {
+  opacity: 1;
+  color: var(--os-muted);
+  background: var(--os-surface-2);
+  border-color: var(--os-border);
+  cursor: not-allowed;
+}
+.ts-zen-btn.is-ok {
+  background: #10b981;
+  color: #032218;
+  border-color: transparent;
+  box-shadow: 0 3px 0 #047857;
+}
+.ts-zen-btn.is-wrong {
+  background: #ef4444;
+  color: #ffffff;
+  border-color: transparent;
+  box-shadow: 0 3px 0 #b91c1c;
+}
+
+/* --- Unified Presentation / Slide Mode Polish (#tsOnlinePresenterRoot) --- */
+#tsOnlinePresenterRoot,
+#tsOnlinePresenterRoot .ts-pres-stage {
+  background: var(--os-bg) !important;
+  color: var(--os-ink) !important;
+}
+#tsOnlinePresenterRoot .ts-pres-callout {
+  border: 1px solid var(--os-border-strong) !important;
+  border-radius: 14px !important;
+  background: var(--os-surface-2) !important;
+}
+#tsOnlinePresenterRoot button {
+  border-radius: 10px !important;
+  box-shadow: 0 3px 0 var(--os-lip-surface) !important;
+}
+
+/* Unified tactile 3D styling for ALL buttons inside Physics practice/homework cards */
+body.ts-lesson-zen #learnerStepBody button:not(.ts-sym-chip):not(.bt-ctrl-btn) {
+  box-shadow: 0 3px 0 var(--os-lip-surface) !important;
+  transition: transform 0.1s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+body.ts-lesson-zen #learnerStepBody button:not(.ts-sym-chip):not(.bt-ctrl-btn):active {
+  transform: translateY(2px) !important;
+  box-shadow: 0 1px 0 var(--os-lip-surface) !important;
+}
+body.ts-lesson-zen #learnerStepBody button[class*="from-sky-500"],
+body.ts-lesson-zen #learnerStepBody button[class*="from-blue-600"] {
+  background-image: none !important;
+  background: var(--os-accent-bg) !important;
+  color: var(--os-accent-ink) !important;
+  border: 1px solid transparent !important;
+  box-shadow: 0 3px 0 var(--os-lip-accent) !important;
+}
+html:not([data-theme="dark"]) body.ts-lesson-zen #learnerStepBody button[class*="from-sky-500"],
+html:not([data-theme="dark"]) body.ts-lesson-zen #learnerStepBody button[class*="from-blue-600"] {
+  background: var(--os-accent) !important;
+  color: #ffffff !important;
+  box-shadow: 0 3px 0 color-mix(in oklab, var(--os-accent) 62%, black) !important;
+}
+body.ts-lesson-zen #learnerStepBody [class*="ring-sky-400"] {
+  --tw-ring-shadow: 0 0 #0000 !important;
+}
+body.ts-lesson-zen #viewLesson > div:has(#dsaSidebar) {
+  max-width: 860px !important;
+  margin: 0 auto !important;
+  padding: 0 16px !important;
+}
+body.ts-lesson-zen #viewLesson .bg-\[\#070d1c\] {
+  background: var(--os-surface) !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ts-micro-enter,
+  .ts-zen-prog-fill,
+  #learnerSidebar,
+  #courseSidebar,
+  #dsaSidebar {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+#tsZenTopbar [hidden], .ts-lesson-zen [onclick*="closeLearnerSidebarMobile"],
+.ts-lesson-zen #learnerDrawerBackdrop,
+.ts-lesson-zen #learnerStepBody > div:has(.rv-jump-bar) { display: none !important; }
+#tsZenTopbar, #tsZenBottomBar, body.ts-lesson-zen {
+  font-variant-numeric: tabular-nums;
+  --cs-text: var(--os-ink);
+  --cs-body: var(--os-ink-2);
+  --cs-muted: var(--os-muted);
+  --cs-surface: var(--os-surface);
+  --cs-surface-2: var(--os-surface-2);
+  --cs-accent: var(--os-accent);
+  --cs-border: var(--os-border);
+}
+#tsZenTopbar { box-sizing: border-box; height: 62px; }
+#tsZenActions { display: flex; align-items: center; gap: 8px; }
+#tsZenActions .ts-zen-btn:disabled { cursor: not-allowed; --key-lip: var(--os-lip-surface); }
+#tsZenActions .is-primary, #tsZenTopbar .is-active { --key-lip: var(--os-lip-accent); }
+#tsZenTopbar [aria-pressed=true] { color: var(--os-accent-ink); background: var(--os-accent-bg); }
+#tsZenDrawerBackdrop { z-index: 1090; }
+body.ts-drawer-open { overflow: hidden; }
+body.ts-lesson-zen :is(#learnerSidebar, #courseSidebar, #dsaSidebar) {
+  z-index: 1100 !important;
+  overscroll-behavior: contain;
+  box-sizing: border-box;
+  gap: 12px;
+}
+body.ts-lesson-zen :is(#learnerSidebar, #courseSidebar, #dsaSidebar):not(:focus-visible) { outline: none; }
+body.ts-lesson-zen .ts-zen-close { margin-left: auto; }
+body.ts-lesson-zen :is(#learnerSidebar, #courseSidebar, #dsaSidebar) button { min-height: 44px; }
+body.ts-lesson-zen #viewLesson, body.ts-lesson-zen #lessonMainContainer {
+  width: 100%;
+  max-width: 820px;
+  margin: 0 auto;
+  min-width: 0;
+}
+body.ts-lesson-zen #viewLearner > div:has(#learnerSidebar),
+body.ts-lesson-zen #viewLearner > div:has(#courseSidebar) {
+  box-sizing: border-box;
+  width: 100%;
+}
+body.ts-lesson-zen #lessonHeaderBanner { order: 0; }
+html.ts-zen-on #viewLearner .cs-card:has(> #learnerStepper),
+html.ts-zen-on #viewLearner #lessonHeaderBanner {
+  background: transparent !important;
+  padding: 0 !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+html.ts-zen-on :is(#learnerLessonTitle,#activeLessonTitle,#lessonMainTitle,#thLessonTitle) {
+  font: 700 clamp(23px, 3vw, 32px)/1.28 var(--os-font-display) !important;
+  text-transform: none !important;
+  letter-spacing: -.03em;
+  color: var(--os-ink) !important;
+  text-wrap: balance;
+}
+html.ts-zen-on #viewLearner :is(#codeSamplesContainer,#practiceSamplesContainer):has(.ts-micro-hidden) {
+  grid-template-columns: minmax(0, 1fr);
+}
+html.ts-zen-on :is(#learnerStepBody, #theorySectionsContainer, #lsTheorySections) {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  line-height: 1.75;
+}
+html.ts-zen-on :is(#learnerStepBody, #theorySectionsContainer, #lsTheorySections) :is(pre, table, mjx-container[display="true"]) {
+  max-width: 100%;
+  overflow-x: auto;
+}
+html.ts-zen-on :is(#learnerStepBody, #theorySectionsContainer) :is(img,video,iframe,svg) { max-width: 100%; }
+html.ts-zen-on :is(#theorySectionsContainer > section, #theorySectionsContainer > .theory-section-card),
+html.ts-zen-on #theorySectionsContainer :is(h3,h4),
+html.ts-zen-on #learnerStepBody article > .cs-body > div:not(.ts-formula-legend-box,.t10-formula,.rv-formula-card,.bg-white):not(:has(img)) {
+  border: 0 !important;
+  padding: 0 !important;
+  box-shadow: none !important;
+  background: transparent !important;
+}
+html.ts-zen-on #learnerStepBody article p { max-width: 60ch; }
+html.ts-zen-on :is(#learnerStepBody,#theorySectionsContainer) h3 {
+  color: var(--os-ink) !important;
+  font: 700 clamp(17px,2vw,21px)/1.45 var(--os-font-sans) !important;
+}
+html.ts-zen-on .ts-diag-card > summary {
+  min-height: 44px;
+  cursor: pointer;
+  color: var(--os-accent);
+  font-weight: 700;
+  line-height: 44px;
+}
+@media (max-width: 720px) {
+  #tsZenTopbar { gap: 8px; padding-inline: 12px; }
+  .ts-zen-streak, .ts-zen-spacer { display: none !important; }
+  .ts-zen-prog { min-width: 0; }
+  .ts-zen-btn { padding-inline: 14px; }
+  .ts-zen-bot-in { gap: 8px; }
+  html.ts-zen-on #viewLearner > div:has(#learnerSidebar),
+  html.ts-zen-on #viewLearner > div:has(#courseSidebar) { padding-inline: 12px !important; }
+  html.ts-zen-on :is(#viewLesson, #lessonMainContainer, #learnerStepBody) > :is(.cs-card, .dsa-panel, section) {
+    padding: 16px !important;
+  }
+}
+
+html.ts-zen-on :is(#csImgLightbox,#presImageLightbox) > .ts-zen-icon-btn {
+  position: absolute;
+  inset: 16px 16px auto auto;
+  width: 44px;
+  height: 44px;
+  color: var(--os-ink) !important;
+  background: var(--os-surface) !important;
+}
+html.ts-zen-on #learnerStepBody article span[hidden] { display: none !important; }
+html.ts-zen-on :is(#learnerSidebar, #courseSidebar, #dsaSidebar) .truncate {
+  white-space: normal !important;
+  overflow-wrap: anywhere;
+}
+html.ts-zen-on :is(#learnerSidebar, #courseSidebar, #dsaSidebar) :is(.opacity-65,[data-locked="true"]) {
+  opacity: 1;
+  color: var(--os-muted);
+}
+html.ts-zen-on #learnerStepBody :is(.rv-formula-box,.rv-formula-box mjx-container,.t10-formula) {
+  color: var(--os-ink) !important;
+  background: var(--os-surface-2) !important;
+  border-color: var(--os-border) !important;
+}
+html.ts-zen-on #learnerStepBody .rv-formula-grid { grid-template-columns: repeat(auto-fit,minmax(min(100%,320px),1fr)); }
+html.ts-zen-on #learnerStepBody :is(.ts-sym-chip,.ts-sym-def strong) {
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+html.ts-zen-on #learnerStepBody .ts-sym-chip { min-width: 44px; min-height: 44px; }
+html.ts-zen-on #learnerStepBody .ts-sym-chip:is(.is-active,[aria-pressed="true"]) {
+  background: var(--os-accent-bg) !important;
+  color: var(--os-accent-ink) !important;
+  --key-lip: var(--os-lip-accent);
+}
+html.ts-zen-on #lessonHeaderBanner :is(summary,a,button) { min-height: 44px; }
+html.ts-zen-on #lessonHeaderBanner summary { align-content: center; }
+html.ts-zen-on #lessonHeaderBanner a { min-width: 44px; justify-content: center; }
+html.ts-zen-on #lessonMainContainer :is(#python-section-1,#scratch-section-1) > div:first-child:not(#theorySectionsContainer) {
+  display: none;
+}
+html.ts-zen-on #viewLesson { background: transparent !important; }
+html.ts-zen-on #stepPanel_theory .dsa-subpanel { background: var(--os-surface-2) !important; border: 0 !important; }
+html.ts-zen-on #stepPanel_theory .dsa-subpanel:has(#boBest) > div > div { flex-wrap: wrap; gap: 6px; }
+html.ts-zen-on #stepPanel_theory .dsa-subpanel:has(#boBest) .font-mono { overflow-wrap: anywhere; }
+html.ts-zen-on[data-world="chem"] #viewLearner {
+  /* The shell's section backdrop would trap the fixed drawer below its scrim. */
+  z-index: auto;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  background: transparent !important;
+  border: none !important;
+  padding: clamp(96px, 16vh, 152px) 16px 120px !important;
+}
+html.ts-zen-on .chem-reading {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: minmax(0,1fr);
+  padding: clamp(20px,4vw,40px);
+  border-radius: 24px;
+  border: 1px solid var(--os-border);
+  background: var(--os-surface);
+  box-shadow: var(--os-shadow-sm);
+  color: var(--os-ink);
+}
+.chem-reading small {
+  font: 600 13px/1.6 var(--os-font-mono);
+  color: var(--os-accent);
+}
+.chem-reading h2 {
+  font: 700 clamp(23px,3vw,32px)/1.35 var(--os-font-display);
+  letter-spacing: -.03em;
+}
+.chem-reading > p { font-size: 15px; color: var(--os-ink-2); }
+.chem-reading .chem-equation {
+  padding: 16px;
+  background: var(--os-surface-2);
+  border-radius: 16px;
+  overflow-x: auto;
+  font-size: clamp(14px,2vw,18px);
+}
+.chem-reading .ts-sym-row { display: flex; flex-wrap: wrap; gap: 10px; }
+.chem-reading .ts-sym-chip {
+  padding: 0 16px;
+  border-radius: 12px;
+  font: 600 14px var(--os-font-mono);
+  background: var(--os-surface-2);
+  border: 1px solid var(--os-border);
+}
+html.ts-zen-on[data-world="chem"] #learnerSidebar .cs-rail-item {
+  text-align: left;
+  font: 600 14px/1.5 var(--os-font-sans);
+  color: var(--os-ink);
+  height: auto;
+  border-radius: 12px;
+  flex: none;
+  padding: 10px;
+}
+html.ts-zen-on[data-world="chem"] #learnerSidebar .cs-rail-item.is-active {
+  color: var(--os-accent-ink);
+  background: var(--os-accent-bg);
+}

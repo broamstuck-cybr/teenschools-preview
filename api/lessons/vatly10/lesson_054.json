@@ -1,0 +1,359 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 54,
+    "number": 5,
+    "number_label": "Đề số 05",
+    "lesson_type": "mock_exam",
+    "chapter_index": 0,
+    "category": "ÔN TẬP HỌC KỲ 1",
+    "title": "Đề ôn tập Cuối kỳ 1 - Vật lý 10 - Đề số 05",
+    "subtitle": "28 câu chuẩn Bộ GD&ĐT (40% Biết • 30% Hiểu • 30% Vận dụng) — 50 phút",
+    "theory_sections": [],
+    "method_types": [],
+    "sample_exercises": [],
+    "practice_exercises": [],
+    "homework": {
+      "essay_exercises": [],
+      "exam": null
+    },
+    "exam": {
+      "title": "Đề ôn tập Cuối kỳ 1 - Vật lý 10 - Đề số 05",
+      "time_limit_minutes": 50,
+      "mcq_points_per_question": 0.25,
+      "short_points_per_question": 0.25,
+      "mcq_questions": [
+        {
+          "level": "Nhận biết",
+          "question": "Quan sát hai biển báo an toàn trong phòng thực hành Vật lí như hình vẽ. Ý nghĩa đúng của biển báo (1) và biển báo (2) lần lượt là",
+          "image": "assets/vatly10/ck1/ck1_svg_bien_bao_an_toan.svg?v=1798279507",
+          "options": [
+            "nguy hiểm về điện và khu vực có chất phóng xạ.",
+            "nhiệt độ cao và chất dễ cháy.",
+            "nơi cấm lửa và dụng cụ thủy tinh dễ vỡ.",
+            "chú ý tia laser và vật sắc nhọn."
+          ],
+          "id": 1
+        },
+        {
+          "id": 102,
+          "question": "Trong thí nghiệm có nguồn laser công suất nhỏ, hành động nào sau đây nguy hiểm nhất?",
+          "options": [
+            "Tắt nguồn khi không sử dụng.",
+            "Chiếu tia laser lên màn chắn.",
+            "Đeo kính bảo hộ phù hợp.",
+            "Nhìn trực tiếp vào chùm tia laser."
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 3,
+          "level": "Nhận biết",
+          "question": "Sai số tuyệt đối của lần đo thứ $i$ được tính bằng công thức nào?",
+          "options": [
+            "$\\Delta A_i = \\frac{\\bar{A}}{A_i}$.",
+            "$\\Delta A_i = A_i^2 - \\bar{A}^2$.",
+            "$\\Delta A_i = |\\bar{A} - A_i|$.",
+            "$\\Delta A_i = \\bar{A} + A_i$."
+          ]
+        },
+        {
+          "id": 4,
+          "level": "Nhận biết",
+          "question": "Sai số ngẫu nhiên của phép đo là gì?",
+          "options": [
+            "Sai số do kim đồng hồ bị lệch số 0 trước khi đo.",
+            "Sai số do vạch chia của thước bị in mờ cố định.",
+            "Sai số do dùng sai công thức tính toán.",
+            "Sai số không có quy luật, biến thiên ngẫu nhiên do sự thay đổi của môi trường hoặc phản xạ người đo."
+          ]
+        },
+        {
+          "id": 5,
+          "level": "Vận dụng",
+          "question": "Khi một vật chuyển động trên quỹ đạo cong bất kì từ A đến B, khẳng định nào sau đây LUÔN ĐÚNG?",
+          "options": [
+            "$s > d$ (quãng đường đi được luôn lớn hơn độ lớn độ dịch chuyển).",
+            "$s < d$.",
+            "$s = d$.",
+            "$s \\le 0$."
+          ]
+        },
+        {
+          "level": "Vận dụng",
+          "question": "Một chiếc thuyền chạy qua sông rộng $120\\text{ m}$ hướng mũi vuông góc với bờ với tốc độ riêng $v_{12} = 4\\text{ m/s}$, trong khi nước sông chảy xuôi dòng với tốc độ $v_{23} = 3\\text{ m/s}$ như hình vẽ. Độ lớn vận tốc của thuyền so với bờ ($v_{13}$) bằng",
+          "image": "assets/vatly10/ck1/ck1_svg_thuyen_qua_song.svg?v=1798279507",
+          "options": [
+            "$1\\text{ m/s}$.",
+            "$5\\text{ m/s}$.",
+            "$3,5\\text{ m/s}$.",
+            "$7\\text{ m/s}$."
+          ],
+          "id": 6
+        },
+        {
+          "id": 7,
+          "question": "Trong bài thực hành đo tốc độ của vật chuyển động bằng đồng hồ đo thời gian hiện số và cổng quang điện, thước kẹp điện tử hoặc thước panme thường được dùng để làm gì?",
+          "options": [
+            "Đo độ nghiêng của máng thí nghiệm.",
+            "Đo khối lượng xe.",
+            "Đo chính xác bề rộng tấm chắn sáng $d$.",
+            "Đo thời gian chuyển động của xe."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 8,
+          "level": "Hiểu",
+          "question": "Nếu cổng quang điện bị bám bụi che khuất đầu thu quang điện thì hiện tượng gì sẽ xảy ra?",
+          "options": [
+            "Xe chuyển động nhanh hơn bình thường.",
+            "Thước đo bị cong vênh.",
+            "Đồng hồ tự động đo tốc độ chính xác gấp đôi.",
+            "Đồng hồ có thể đếm thời gian liên tục hoặc báo lỗi không nhận xung quang."
+          ]
+        },
+        {
+          "id": 9,
+          "level": "Hiểu",
+          "question": "Một ô tô đi được $30\\text{ km}$ trong $0{,}5\\text{ h}$, sau đó dừng lại nghỉ $0{,}5\\text{ h}$, rồi đi tiếp $40\\text{ km}$ trong $1\\text{ h}$. Tổng thời gian cả hành trình của ô tô là:",
+          "options": [
+            "$2\\text{ giờ}$.",
+            "$1{,}5\\text{ giờ}$.",
+            "$1\\text{ giờ}$.",
+            "$2{,}5\\text{ giờ}$."
+          ]
+        },
+        {
+          "id": 10,
+          "level": "Hiểu",
+          "question": "Một ô tô chuyển động thẳng tăng vận tốc đều từ 16 m/s lên 26 m/s trong khoảng thời gian 5 s. Độ lớn gia tốc trung bình của ô tô là:",
+          "options": [
+            "4 m/s²",
+            "2 m/s²",
+            "5,2 m/s²",
+            "50 m/s²"
+          ]
+        },
+        {
+          "id": 11,
+          "level": "Vận dụng",
+          "question": "Một xe chuyển động thẳng nhanh dần đều với vận tốc đầu 4 m/s và gia tốc 4 m/s². Quãng đường xe đi được trong 3 s đầu tiên là:",
+          "options": [
+            "36 m",
+            "48 m",
+            "30 m",
+            "12 m"
+          ]
+        },
+        {
+          "level": "Hiểu",
+          "question": "Hai vật rơi tự do tại cùng một nơi từ độ cao $h_1$ và $h_2 = 4h_1$. Tỉ số thời gian rơi $t_2 / t_1$ bằng",
+          "options": [
+            "$\\sqrt{2}$.",
+            "$0,5$.",
+            "$4$.",
+            "$2$."
+          ],
+          "id": 12
+        },
+        {
+          "id": 113,
+          "question": "Một xe đạp đi $300\\text{ m}$ về phía Bắc rồi rẽ đi $400\\text{ m}$ về phía Đông. Độ lớn độ dịch chuyển của xe bằng",
+          "options": [
+            "$100\\text{ m}$.",
+            "$400\\text{ m}$.",
+            "$500\\text{ m}$.",
+            "$700\\text{ m}$."
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 114,
+          "question": "Hệ số ma sát trượt có đơn vị là",
+          "options": [
+            "$\\text{N/m}$.",
+            "niutơn.",
+            "không có đơn vị.",
+            "$\\text{kg}$."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 115,
+          "question": "Lực và phản lực trong định luật III Newton luôn",
+          "options": [
+            "xuất hiện cái trước, cái sau.",
+            "cùng loại và xuất hiện đồng thời.",
+            "khác loại nhau.",
+            "cùng đặt vào một vật."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 116,
+          "question": "Một vật khối lượng $1200\\text{ g}$ treo đứng yên ở đầu sợi dây nhẹ, lấy $g = 10\\text{ m/s}^2$. Lực căng dây có độ lớn bằng",
+          "options": [
+            "$1{,}2\\text{ N}$.",
+            "$120\\text{ N}$.",
+            "$12\\,000\\text{ N}$.",
+            "$12\\text{ N}$."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 117,
+          "question": "Điều kiện cân bằng của vật rắn có trục quay cố định là",
+          "options": [
+            "tổng moment lực làm vật quay theo chiều kim đồng hồ bằng tổng moment lực làm vật quay ngược chiều kim đồng hồ.",
+            "vật chỉ chịu một lực đi qua trục quay.",
+            "tổng độ lớn các lực bằng nhau.",
+            "các lực có cánh tay đòn bằng nhau."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 18,
+          "level": "Nhận biết",
+          "question": "Khi một chiếc xe buýt đang chuyển động thẳng bỗng phanh gấp, hành khách đứng trên xe có xu hướng ngả người về phía trước. Hiện tượng này giải thích dựa vào:",
+          "options": [
+            "Tác dụng của lực đẩy từ thành ghế về phía trước.",
+            "Quán tính của người có xu hướng bảo toàn vận tốc cũ về phía trước.",
+            "Lực hấp dẫn tăng đột ngột khi xe phanh.",
+            "Phản lực của sàn xe hướng về phía trước."
+          ]
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 101,
+          "level": "Hiểu",
+          "question": "Đồ thị độ dịch chuyển – thời gian của một xe gồm ba đoạn thẳng nối các điểm $(0;\\,0)$, $(2\\text{ s};\\,12\\text{ m})$, $(5\\text{ s};\\,12\\text{ m})$ và $(8\\text{ s};\\,0)$:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Trong đoạn đầu xe chuyển động nhanh dần đều."
+            },
+            {
+              "id": "b",
+              "text": "Xe đứng yên trong $3\\text{ s}$ ở đoạn giữa."
+            },
+            {
+              "id": "c",
+              "text": "Ở đoạn cuối xe tiếp tục chuyển động theo chiều dương."
+            },
+            {
+              "id": "d",
+              "text": "Tổng quãng đường xe đã đi bằng 0."
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "level": "Hiểu",
+          "question": "Đồ thị ở hình bên mô tả chuyển động thẳng của hai xe (I) và (II). Nhận xét nào dưới đây là đúng hay sai?",
+          "items": [
+            {
+              "id": "a",
+              "text": "Hai xe chuyển động thẳng theo chiều dương và không đổi chiều nên độ lớn độ dịch chuyển bằng quãng đường đi được."
+            },
+            {
+              "id": "b",
+              "text": "Tổng quãng đường hai xe đi được trong $3\\text{ h}$ là $240\\text{ km}$."
+            },
+            {
+              "id": "c",
+              "text": "Tốc độ của xe (I) là $80\\text{ km/h}$ và của xe (II) là $20\\text{ km/h}$."
+            },
+            {
+              "id": "d",
+              "text": "Phương trình độ dịch chuyển của xe (I) là $d_1 = 60t\\text{ (km)}$ ($t$ tính bằng giờ)."
+            }
+          ],
+          "image": "assets/vatly10/ck1/ck1_dt_hai_xe_180km.jpg"
+        },
+        {
+          "id": 3,
+          "level": "Vận dụng",
+          "question": "Từ mép bàn nằm ngang cao $h = 1,25\\text{ m}$, một hòn bi lăn rời khỏi bàn với vận tốc ban đầu $v_0 = 3\\text{ m/s}$ (lấy $g = 10\\text{ m/s}^2$, bỏ qua sức cản không khí).",
+          "items": [
+            {
+              "id": "a",
+              "text": "Thời gian để hòn bi rơi từ mép bàn xuống nền nhà là $0,5\\text{ s}$."
+            },
+            {
+              "id": "b",
+              "text": "Điểm chạm nền nhà của hòn bi cách chân bàn theo phương ngang một đoạn $1,5\\text{ m}$."
+            },
+            {
+              "id": "c",
+              "text": "Thành phần vận tốc theo phương thẳng đứng ngay khi hòn bi vừa chạm nền nhà là $10\\text{ m/s}$."
+            },
+            {
+              "id": "d",
+              "text": "Nếu tăng tốc độ rời mép bàn lên $6\\text{ m/s}$ thì tầm bay xa trên nền nhà sẽ tăng gấp đôi."
+            }
+          ]
+        },
+        {
+          "id": 104,
+          "level": "Hiểu",
+          "question": "Một quyển sách nằm yên trên mặt bàn nằm ngang:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Lực sách ép lên bàn và lực bàn đỡ sách có cùng độ lớn."
+            },
+            {
+              "id": "b",
+              "text": "Hợp lực tác dụng lên sách bằng 0."
+            },
+            {
+              "id": "c",
+              "text": "Trái Đất hút sách nhưng sách không hút Trái Đất."
+            },
+            {
+              "id": "d",
+              "text": "Khi đẩy nhẹ theo phương ngang mà sách chưa trượt, lực ma sát bằng 0."
+            }
+          ]
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 101,
+          "question": "Đo thời gian rơi của một vật ba lần được $0{,}4\\text{ s}$; $0{,}42\\text{ s}$; $0{,}47\\text{ s}$. Giá trị trung bình của phép đo bằng bao nhiêu $\\text{s}$?",
+          "level": "Hiểu"
+        },
+        {
+          "id": 2,
+          "question": "Đo chu kì con lắc đơn qua công thức $T = 2\\pi \\sqrt{\\frac{l}{g}}$. Nếu sai số tỉ đối của chiều dài $\\delta l = 2\\%$ và sai số tỉ đối của gia tốc trọng trường $\\delta g = 2\\%$, sai số tỉ đối của chu kì $\\delta T$ bằng bao nhiêu phần trăm (%)? (Nhập số nguyên)",
+          "unit": "%",
+          "level": "Nhận biết"
+        },
+        {
+          "id": 103,
+          "question": "Một quả bóng được ném ngang với tốc độ $12\\text{ m/s}$. Bỏ qua sức cản không khí, lấy $g = 10\\text{ m/s}^2$. Tốc độ của bóng sau $0{,}5\\text{ s}$ bằng bao nhiêu $\\text{m/s}$?",
+          "level": "Vận dụng"
+        },
+        {
+          "level": "Vận dụng",
+          "question": "Một vật chuyển động thẳng nhanh dần đều không vận tốc đầu đi được $100\\text{ m}$ trong $10\\text{ s}$ đầu tiên. Gia tốc của vật là bao nhiêu $\\text{m/s}^2$?",
+          "id": 4
+        },
+        {
+          "level": "Hiểu",
+          "question": "Thả rơi tự do một vật không vận tốc đầu từ độ cao $20\\text{ m}$ xuống đất tại nơi có $g = 10\\text{ m/s}^2$. Tốc độ của vật ngay khi vừa chạm đất là bao nhiêu $\\text{m/s}$?",
+          "id": 5
+        },
+        {
+          "id": 106,
+          "question": "Một lực $8\\text{ N}$ tác dụng lên vật có trục quay cố định, cánh tay đòn của lực dài $25\\text{ cm}$. Moment của lực đối với trục quay bằng bao nhiêu $\\text{N·m}$?",
+          "level": "Hiểu"
+        }
+      ]
+    }
+  },
+  "media": null,
+  "pass_score": 7.5
+}

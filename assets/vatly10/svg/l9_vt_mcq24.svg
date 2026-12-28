@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 240" width="420" height="240" font-family="Arial, sans-serif">
+  <rect width="420" height="240" fill="#ffffff" rx="8"/>
+  <!-- Grid -->
+  <g stroke="#e2e8f0" stroke-width="1">
+    <line x1="60" y1="40" x2="380" y2="40"/>
+    <line x1="60" y1="90" x2="380" y2="90"/>
+    <line x1="60" y1="140" x2="380" y2="140"/>
+    <line x1="130" y1="30" x2="130" y2="190"/>
+    <line x1="200" y1="30" x2="200" y2="190"/>
+    <line x1="270" y1="30" x2="270" y2="190"/>
+    <line x1="340" y1="30" x2="340" y2="190"/>
+  </g>
+  <!-- Axes -->
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/>
+    </marker>
+  </defs>
+  <line x1="60" y1="190" x2="395" y2="190" stroke="#0f172a" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="60" y1="195" x2="60" y2="25" stroke="#0f172a" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="400" y="194" font-size="14" font-weight="bold" fill="#0f172a">t (s)</text>
+  <text x="18" y="24" font-size="14" font-weight="bold" fill="#0f172a">v (m/s)</text>
+  <!-- Labels -->
+  <text x="44" y="204" font-size="12" fill="#334155">0</text>
+  <text x="126" y="207" font-size="12" fill="#334155">4</text>
+  <text x="196" y="207" font-size="12" fill="#334155">8</text>
+  <text x="263" y="207" font-size="12" fill="#334155">12</text>
+  <text x="333" y="207" font-size="12" fill="#334155">16</text>
+  <text x="38" y="94" font-size="12" fill="#334155">12</text>
+  <!-- Graph M-N-O-P-Q -->
+  <polyline points="60,190 130,90 200,90 270,190 340,190" fill="none" stroke="#2563eb" stroke-width="3"/>
+  <circle cx="60" cy="190" r="4" fill="#dc2626"/>
+  <circle cx="130" cy="90" r="4" fill="#dc2626"/>
+  <circle cx="200" cy="90" r="4" fill="#dc2626"/>
+  <circle cx="270" cy="190" r="4" fill="#dc2626"/>
+  <circle cx="340" cy="190" r="4" fill="#dc2626"/>
+  <text x="66" y="182" font-size="13" font-weight="bold" fill="#dc2626">M</text>
+  <text x="124" y="78" font-size="13" font-weight="bold" fill="#dc2626">N</text>
+  <text x="198" y="78" font-size="13" font-weight="bold" fill="#dc2626">O</text>
+  <text x="266" y="178" font-size="13" font-weight="bold" fill="#dc2626">P</text>
+  <text x="336" y="178" font-size="13" font-weight="bold" fill="#dc2626">Q</text>
+</svg>

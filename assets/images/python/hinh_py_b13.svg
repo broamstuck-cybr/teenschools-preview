@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 370" width="100%" height="100%" role="img" aria-label="PHẠM VI HOẠT ĐỘNG CỦA BIẾN: TOÀN CỤC (GLOBAL) &amp; CỤC BỘ (LOCAL)">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1326"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="emGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#059669" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="ambGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="roseGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#e11d48" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="vioGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#334155" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#1e293b" stop-opacity="0.12"/>
+    </linearGradient>
+    <marker id="arrSky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrEm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34d399"/>
+    </marker>
+    <marker id="arrAmb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrRose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#fb7185"/>
+    </marker>
+    <marker id="arrSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+  <rect x="2" y="2" width="896" height="366" rx="18" fill="url(#bgGrad)" stroke="#1e293b" stroke-width="2"/>
+  <rect x="2" y="2" width="896" height="58" rx="18" fill="#111c33"/>
+  <rect x="2" y="42" width="896" height="18" fill="#111c33"/>
+  <line x1="2" y1="60" x2="898" y2="60" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="450" y="29" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="17.5" font-weight="800" fill="#f8fafc" letter-spacing="0.6">PHẠM VI HOẠT ĐỘNG CỦA BIẾN: TOÀN CỤC (GLOBAL) &amp; CỤC BỘ (LOCAL)</text>
+  <text x="450" y="49" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="500" fill="#94a3b8">Biến tạo bên trong hàm chỉ sống trong hàm (cục bộ); muốn thay đổi biến toàn cục bên trong hàm phải khai báo global</text>
+  
+    <!-- Outer Global Scope -->
+    <rect x="34" y="74" width="520" height="276" rx="16" fill="url(#skyGrad)" stroke="#38bdf8" stroke-width="2"/>
+    <text x="54" y="100" text-anchor="start" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="800" fill="#38bdf8">PHẠM VI TOÀN CỤC (GLOBAL SCOPE — Chương trình chính)</text>
+    <text x="54" y="126" text-anchor="start" font-family="'Fira Code', 'Consolas', monospace" font-size="12.5" font-weight="700" fill="#f8fafc">tong = 100        # Biến toàn cục (đọc được ở mọi nơi)</text>
+
+    <!-- Inner Local Scope -->
+    <rect x="64" y="146" width="460" height="144" rx="14" fill="#0b1224" stroke="#475569" stroke-width="1.8" stroke-dasharray="6,4"/>
+    <text x="84" y="172" text-anchor="start" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="800" fill="#e2e8f0">PHẠM VI CỤC BỘ (LOCAL SCOPE — Bên trong def tinh():)</text>
+    <text x="84" y="198" text-anchor="start" font-family="'Fira Code', 'Consolas', monospace" font-size="12" font-weight="700" fill="#cbd5e1">x = 20            # Biến cục bộ (chỉ tồn tại trong hàm)</text>
+    <text x="84" y="224" text-anchor="start" font-family="'Fira Code', 'Consolas', monospace" font-size="12" font-weight="600" fill="#34d399">print(tong + x)   # ✓ Đọc được cả biến toàn cục &amp; cục bộ</text>
+    <text x="84" y="252" text-anchor="start" font-family="'Fira Code', 'Consolas', monospace" font-size="12" font-weight="700" fill="#38bdf8">global tong       # Muốn SỬA biến toàn cục phải khai báo</text>
+    <text x="84" y="274" text-anchor="start" font-family="'Fira Code', 'Consolas', monospace" font-size="12" font-weight="600" fill="#34d399">tong = tong + x   # ✓ Cập nhật tong ngoài chương trình</text>
+
+    <text x="54" y="318" text-anchor="start" font-family="'Fira Code', 'Consolas', monospace" font-size="12.5" font-weight="700" fill="#fb7185">print(x)          # ✗ NameError! x không tồn tại ngoài hàm</text>
+    <text x="54" y="338" text-anchor="start" font-family="'Fira Code', 'Consolas', monospace" font-size="12.5" font-weight="700" fill="#34d399">print(tong)       # ✓ In ra 120</text>
+
+    <!-- Right: Golden Rules -->
+    <rect x="576" y="74" width="296" height="276" rx="14" fill="#0d162a" stroke="#334155" stroke-width="1.5"/>
+    <text x="724" y="102" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#38bdf8">3 QUY TẮC VÀNG CẦN NHỚ</text>
+
+    <rect x="594" y="120" width="260" height="64" rx="10" fill="#060b16" stroke="#38bdf8" stroke-width="1.2"/>
+    <text x="724" y="142" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="800" fill="#38bdf8">1. Biến cục bộ tách biệt</text>
+    <text x="724" y="162" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="500" fill="#cbd5e1">Khởi tạo trong hàm → tự hủy</text>
+    <text x="724" y="177" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="500" fill="#cbd5e1">ngay khi hàm kết thúc.</text>
+
+    <rect x="594" y="196" width="260" height="64" rx="10" fill="#060b16" stroke="#38bdf8" stroke-width="1.2"/>
+    <text x="724" y="218" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="800" fill="#e2e8f0">2. Trùng tên trong &amp; ngoài</text>
+    <text x="724" y="238" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="500" fill="#cbd5e1">Gán trong hàm (không global)</text>
+    <text x="724" y="253" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="500" fill="#cbd5e1">tạo biến cục bộ mới, ko đổi gốc.</text>
+
+    <rect x="594" y="272" width="260" height="64" rx="10" fill="#060b16" stroke="#334155" stroke-width="1.2"/>
+    <text x="724" y="294" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="800" fill="#38bdf8">3. Khuyến nghị viết code sạch</text>
+    <text x="724" y="314" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="500" fill="#cbd5e1">Ưu tiên truyền tham số &amp; return</text>
+    <text x="724" y="329" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="500" fill="#cbd5e1">thay vì lạm dụng biến global.</text>
+    
+</svg>

@@ -1,0 +1,260 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 75,
+    "number": 75,
+    "number_label": "Trần Phú 2",
+    "lesson_type": "mock_exam",
+    "semester": 1,
+    "chapter_index": 0,
+    "category": "ÔN TẬP HỌC KỲ 1",
+    "title": "Đề minh họa 2 Trần Phú 2026",
+    "subtitle": "Đề minh họa Cuối kỳ 1 — THPT Trần Phú (12 TN × 0,5đ + 2 Đ/S × 1,0đ + 4 TLN × 0,5đ • 45 phút)",
+    "theory_sections": [],
+    "method_types": [],
+    "sample_exercises": [],
+    "practice_exercises": [],
+    "exam": {
+      "title": "Đề minh họa 2 Trần Phú 2026",
+      "time_limit_minutes": 45,
+      "mcq_points_per_question": 0.5,
+      "tf_points_per_question": 1,
+      "short_points_per_question": 0.5,
+      "mcq_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Làm quen với Vật lí",
+          "question": "Biểu hiện nào sau đây <strong>không phải</strong> là biểu hiện để phát triển năng lực Vật lí?",
+          "options": [
+            "Có được những kiến thức, kĩ năng cơ bản về vật lí.",
+            "Vận dụng được kiến thức, kĩ năng để khám phá, giải quyết các vấn đề có liên quan trong học tập cũng như trong đời sống.",
+            "Nhận biết được năng lực, sở trường của bản thân, định hướng nghề nghiệp.",
+            "Nhận biết được hạn chế của bản thân để tìm cách khắc phục."
+          ]
+        },
+        {
+          "id": 2,
+          "level": "Hiểu",
+          "topic": "Độ dịch chuyển và quãng đường",
+          "question": "Bạn Minh chuyển động trên sân vận động xuất phát từ điểm $A$ qua $B$ rồi đến $C$. Kết luận nào sau đây là đúng.",
+          "options": [
+            "Quãng đường gấp đôi độ dịch chuyển khi tam giác $ABC$ là tam giác đều.",
+            "Quãng đường gấp đôi độ dịch chuyển khi tam giác $ABC$ là tam giác vuông.",
+            "Quãng đường bằng độ dịch chuyển khi tam giác $ABC$ là tam giác đều.",
+            "Quãng đường bằng độ dịch chuyển khi tam giác $ABC$ là tam giác vuông."
+          ]
+        },
+        {
+          "id": 3,
+          "level": "Nhận biết",
+          "topic": "Chuyển động ném",
+          "question": "Chọn câu <strong>sai</strong>. Ở độ cao được xác định thì",
+          "options": [
+            "thời gian bay của vật ném ngang không phụ thuộc vận tốc đầu ném vật.",
+            "thời gian bay của vật ném ngang phụ thuộc vận tốc đầu ném vật.",
+            "tầm xa của vật ném ngang tỉ lệ thuận với vận tốc đầu ném vật.",
+            "thời gian bay của vật ném ngang phụ thuộc độ cao ném vật."
+          ]
+        },
+        {
+          "id": 4,
+          "level": "Nhận biết",
+          "topic": "Sự rơi tự do",
+          "question": "Sự rơi tự do là",
+          "options": [
+            "một dạng chuyển động thẳng đều.",
+            "chuyển động không chịu bất cứ lực tác dụng nào.",
+            "chuyển động chỉ chịu tác dụng của trọng lực.",
+            "chuyển động khi bỏ qua mọi lực cản."
+          ]
+        },
+        {
+          "id": 5,
+          "level": "Hiểu",
+          "topic": "Đồ thị chuyển động",
+          "question": "Đồ thị nào dưới đây mô tả <strong>không đúng</strong> về chất điểm chuyển động biến đổi đều?",
+          "options": [
+            "Hình $4$.",
+            "Hình $1$.",
+            "Hình $2$.",
+            "Hình $3$."
+          ],
+          "image": "assets/vatly10/ck1/ck1_4_do_thi_bdd.png"
+        },
+        {
+          "id": 6,
+          "level": "Nhận biết",
+          "topic": "Chuyển động biến đổi đều",
+          "question": "Chọn phát biểu đúng.",
+          "options": [
+            "Gia tốc của chuyển động thẳng nhanh dần đều bao giờ cũng lớn hơn gia tốc của chuyển động thẳng chậm dần đều.",
+            "Chuyển động thẳng nhanh dần đều có gia tốc lớn thì có vận tốc lớn.",
+            "Chuyển động thẳng biến đổi đều có gia tốc tăng, giảm đều theo thời gian.",
+            "Gia tốc trong chuyển động thẳng nhanh dần đều có phương, chiều và độ lớn không đổi."
+          ]
+        },
+        {
+          "id": 7,
+          "level": "Nhận biết",
+          "topic": "Tốc độ và vận tốc",
+          "question": "Phát biểu nào sau đây <strong>không đúng</strong>?",
+          "options": [
+            "Nếu độ dời của chất điểm trong một khoảng thời gian bằng không thì vận tốc trung bình trong khoảng thời gian đó cũng bằng không.",
+            "Nếu chất điểm chuyển động thẳng không đổi chiều thì tốc độ trung bình của nó bằng độ lớn vận tốc trung bình trên đoạn đường đó.",
+            "Vận tốc trung bình có thể âm, dương hoặc bằng không.",
+            "Tốc độ trung bình có thể âm, dương hoặc bằng không."
+          ]
+        },
+        {
+          "id": 8,
+          "level": "Nhận biết",
+          "topic": "Định luật 1 Newton",
+          "question": "Khi bút tắc mực, ta vẩy mạnh bút rồi đột ngột dừng tay lại, mực sẽ chảy ra, đó là nhờ",
+          "options": [
+            "trọng lượng của mực.",
+            "lực của tay tác động vào bút.",
+            "quán tính của mực.",
+            "lực tương tác giữa mực và bút."
+          ]
+        },
+        {
+          "id": 9,
+          "level": "Nhận biết",
+          "topic": "Lực ma sát",
+          "question": "Hệ số ma sát trượt",
+          "options": [
+            "không phụ thuộc vào vật liệu và tình trạng của hai mặt tiếp xúc.",
+            "luôn nhỏ hơn hệ số ma sát lăn.",
+            "không có đơn vị.",
+            "tỉ lệ thuận với áp lực của vật lên mặt tiếp xúc."
+          ]
+        },
+        {
+          "id": 10,
+          "level": "Nhận biết",
+          "topic": "Tổng hợp và phân tích lực",
+          "question": "Phép phân tích lực cho phép ta thay thế",
+          "options": [
+            "một lực bằng một lực khác.",
+            "một lực bằng hai hay nhiều lực thành phần.",
+            "nhiều lực bằng một lực duy nhất.",
+            "các vectơ lực bằng vectơ gia tốc."
+          ]
+        },
+        {
+          "id": 11,
+          "level": "Nhận biết",
+          "topic": "Định luật 3 Newton",
+          "question": "Chọn câu đúng. Theo định luật III Niutơn, cặp \"lực và phản lực\"",
+          "options": [
+            "tác dụng vào cùng một vật.",
+            "tác dụng vào hai vật khác nhau.",
+            "không bằng nhau về độ lớn.",
+            "bằng nhau về độ lớn nhưng không cùng giá."
+          ]
+        },
+        {
+          "id": 12,
+          "level": "Nhận biết",
+          "topic": "Trọng lực",
+          "question": "Phát biểu nào sau đây <strong>sai</strong> khi nói về trọng lực?",
+          "options": [
+            "Trọng lực xác định bởi biểu thức $\\vec{P} = m\\vec{g}$.",
+            "Trọng lực là lực hút của Trái Đất tác dụng lên vật.",
+            "Trọng lực tác dụng lên vật tỷ lệ thuận với khối lượng vật.",
+            "Tại một nơi trên Trái Đất trọng lực tác dụng lên vật tỉ lệ thuận với gia tốc rơi tự do."
+          ]
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "level": "Hiểu",
+          "topic": "Đồ thị v - t",
+          "question": "Chất điểm chuyển động có đồ thị vận tốc theo thời gian như hình.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Khoảng thời gian từ $0$ đến $2\\text{ s}$, chất điểm chuyển động nhanh dần đều."
+            },
+            {
+              "id": "b",
+              "text": "Khoảng thời gian từ $7$ đến $8\\text{ s}$, chất điểm chuyển động nhanh dần đều."
+            },
+            {
+              "id": "c",
+              "text": "Khoảng thời gian từ $0$ đến $2\\text{ s}$, chất điểm chuyển động với gia tốc $2{,}5\\text{ m/s}^2$."
+            },
+            {
+              "id": "d",
+              "text": "Quãng đường mà chất điểm đi được từ khi bắt đầu chuyển động cho tới khi dừng lại là $50\\text{ m}$."
+            }
+          ],
+          "image": "assets/vatly10/cac_truong/trp2_p2_c1_vt.png"
+        },
+        {
+          "id": 2,
+          "level": "Hiểu",
+          "topic": "Định luật 1 và 2 Newton",
+          "question": "Một thùng hàng đang đứng yên trên mặt phẳng nằm ngang thì được một bạn học sinh đẩy như hình. Lực đẩy $\\vec{F}$ có độ lớn $F = 12\\text{ N}$ thì thùng hàng thu được gia tốc $a = 0{,}2\\text{ m/s}^2$. Bỏ qua mọi lực cản tác dụng lên thùng hàng.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Vectơ gia tốc $\\vec{a}$ cùng hướng với lực tác dụng $\\vec{F}$."
+            },
+            {
+              "id": "b",
+              "text": "Thùng hàng có khối lượng $60\\text{ kg}$."
+            },
+            {
+              "id": "c",
+              "text": "Khi thùng hàng đạt vận tốc $2\\text{ m/s}$ thì thời gian đẩy của bạn học sinh là $20\\text{ s}$."
+            },
+            {
+              "id": "d",
+              "text": "Khi thùng hàng đạt vận tốc $2\\text{ m/s}$ thì bạn học sinh thôi không đẩy thì thùng hàng chuyển động chậm dần rồi dừng lại."
+            }
+          ],
+          "image": "assets/vatly10/cac_truong/trp2_p2_c2_box.png"
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "level": "Hiểu",
+          "topic": "Sai số phép đo",
+          "question": "Trong thí nghiệm đo tốc độ trung bình của một vật chuyển động, kết quả phép đo là: $s = 1{,}045 \\pm 0{,}003\\text{ m}$; $t = 1{,}250 \\pm 0{,}040\\text{ s}$. Tính sai số tỉ đối của phép đo tốc độ trung bình theo đơn vị phần trăm (lấy đến hai chữ số thập phân)."
+        },
+        {
+          "id": 2,
+          "level": "Vận dụng",
+          "topic": "Định luật 2 Newton",
+          "question": "Một quả bóng khối lượng $200\\text{ g}$ bay với tốc độ $90\\text{ km/h}$ đến đập vuông góc vào tường rồi bật trở lại theo phương cũ với tốc độ $54\\text{ km/h}$. Thời gian va chạm giữa bóng và tường là $0{,}05\\text{ s}$. Độ lớn lực của tường tác dụng lên quả bóng là bao nhiêu Niu-tơn? Kết quả làm tròn đến hàng đơn vị."
+        },
+        {
+          "id": 3,
+          "level": "Vận dụng",
+          "topic": "Định luật 2 Newton & Lực căng",
+          "question": "Một cần cẩu được sử dụng để nâng một vật có khối lượng $500\\text{ kg}$ lên thẳng đứng với gia tốc $1\\text{ m/s}^2$. Lực căng dây cáp giữa cầu trục và vật là bao nhiêu Niu-tơn (lấy $g = 10\\text{ m/s}^2$ hoặc $9{,}8\\text{ m/s}^2$, kết quả làm tròn đến hàng đơn vị)?"
+        },
+        {
+          "id": 4,
+          "level": "Hiểu",
+          "topic": "Chuyển động ném",
+          "question": "Một vật được ném theo phương ngang với vận tốc ban đầu là $v_0 = 30\\text{ m/s}$ từ một độ cao $h = 80\\text{ m}$ so với mặt đất. Lấy $g = 10\\text{ m/s}^2$. Bỏ qua sức cản của không khí. Tầm xa của vật là bao nhiêu $\\text{m}$? Kết quả làm tròn đến hàng đơn vị."
+        }
+      ]
+    },
+    "homework": {
+      "essay": [],
+      "exam": {
+        "mcq_questions": [],
+        "true_false_questions": [],
+        "short_answer_questions": []
+      }
+    }
+  },
+  "media": null,
+  "pass_score": 7.5
+}

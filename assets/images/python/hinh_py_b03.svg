@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 370" width="100%" height="100%" role="img" aria-label="LUỒNG VÀO – RA DỮ LIỆU &amp; CHUYỂN ĐỔI KIỂU TRONG PYTHON">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1326"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="emGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#059669" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="ambGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="roseGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#e11d48" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="vioGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#334155" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#1e293b" stop-opacity="0.12"/>
+    </linearGradient>
+    <marker id="arrSky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrEm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34d399"/>
+    </marker>
+    <marker id="arrAmb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrRose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#fb7185"/>
+    </marker>
+    <marker id="arrSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+  <rect x="2" y="2" width="896" height="366" rx="18" fill="url(#bgGrad)" stroke="#1e293b" stroke-width="2"/>
+  <rect x="2" y="2" width="896" height="58" rx="18" fill="#111c33"/>
+  <rect x="2" y="42" width="896" height="18" fill="#111c33"/>
+  <line x1="2" y1="60" x2="898" y2="60" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="450" y="29" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="17.5" font-weight="800" fill="#f8fafc" letter-spacing="0.6">LUỒNG VÀO – RA DỮ LIỆU &amp; CHUYỂN ĐỔI KIỂU TRONG PYTHON</text>
+  <text x="450" y="49" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="500" fill="#94a3b8">Lệnh input() LUÔN trả về xâu kí tự (str) — cần ép kiểu int() / float() trước khi tính toán số học</text>
+  
+    <!-- Top pipeline -->
+    <rect x="26" y="82" width="168" height="102" rx="12" fill="url(#skyGrad)" stroke="#38bdf8" stroke-width="1.8"/>
+    <text x="110" y="106" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="800" fill="#38bdf8">1. NHẬP DỮ LIỆU</text>
+    <text x="110" y="130" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="12" font-weight="700" fill="#f8fafc">input(&quot;Tuổi: &quot;)</text>
+    <text x="110" y="152" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="12.5" font-weight="700" fill="#e2e8f0">Trả về: &quot;16&quot;</text>
+    <text x="110" y="171" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#94a3b8">Kiểu str (xâu)</text>
+
+    <line x1="194" y1="133" x2="240" y2="133" stroke="#38bdf8" stroke-width="2.2" marker-end="url(#arrSky)"/>
+
+    <rect x="246" y="82" width="194" height="102" rx="12" fill="url(#ambGrad)" stroke="#475569" stroke-width="1.8"/>
+    <text x="343" y="106" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="800" fill="#e2e8f0">2. ÉP KIỂU DỮ LIỆU</text>
+    <text x="343" y="130" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="12" font-weight="700" fill="#f8fafc">tuoi = int(&quot;16&quot;)</text>
+    <text x="343" y="152" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="12.5" font-weight="700" fill="#34d399">Giá trị: 16</text>
+    <text x="343" y="171" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#cbd5e1">Kiểu int (số nguyên)</text>
+
+    <line x1="440" y1="133" x2="486" y2="133" stroke="#e2e8f0" stroke-width="2.2" marker-end="url(#arrAmb)"/>
+
+    <rect x="492" y="82" width="176" height="102" rx="12" fill="url(#vioGrad)" stroke="#334155" stroke-width="1.8"/>
+    <text x="580" y="106" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="800" fill="#38bdf8">3. XỬ LÝ TÍNH TOÁN</text>
+    <text x="580" y="130" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="12.5" font-weight="700" fill="#f8fafc">nam = 2026 - tuoi</text>
+    <text x="580" y="152" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="12.5" font-weight="700" fill="#38bdf8">nam = 2010</text>
+    <text x="580" y="171" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#cbd5e1">Tính toán chính xác</text>
+
+    <line x1="668" y1="133" x2="714" y2="133" stroke="#38bdf8" stroke-width="2.2" marker-end="url(#arrSky)"/>
+
+    <rect x="720" y="82" width="154" height="102" rx="12" fill="url(#skyGrad)" stroke="#38bdf8" stroke-width="1.8"/>
+    <text x="797" y="106" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="800" fill="#38bdf8">4. XUẤT KẾT QUẢ</text>
+    <text x="797" y="130" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="11" font-weight="700" fill="#f8fafc">print(&quot;Sinh:&quot;, nam)</text>
+    <text x="797" y="152" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="12.5" font-weight="800" fill="#ffffff">Sinh: 2010</text>
+    <text x="797" y="171" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#cbd5e1">Hỗ trợ sep, end</text>
+
+    <!-- Bottom: 4 Core Types -->
+    <text x="450" y="218" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="800" fill="#94a3b8">4 KIỂU DỮ LIỆU CHUẨN CƠ BẢN (KIỂM TRA BẰNG HÀM type())</text>
+    <rect x="26" y="232" width="198" height="114" rx="12" fill="#0d162a" stroke="#334155" stroke-width="1.5"/>
+    <text x="125" y="258" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="13.5" font-weight="800" fill="#38bdf8">int (Số nguyên)</text>
+    <text x="125" y="286" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="13" font-weight="700" fill="#f8fafc">-15,  0,  2026</text>
+    <text x="125" y="314" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#94a3b8">Chuyển kiểu: int(x)</text>
+    <text x="125" y="333" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="500" fill="#64748b">Số nguyên không giới hạn</text>
+
+    <rect x="242" y="232" width="198" height="114" rx="12" fill="#0d162a" stroke="#334155" stroke-width="1.5"/>
+    <text x="341" y="258" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="13.5" font-weight="800" fill="#38bdf8">float (Số thực)</text>
+    <text x="341" y="286" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="13" font-weight="700" fill="#f8fafc">3.14,  -0.5,  8.0</text>
+    <text x="341" y="314" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#94a3b8">Chuyển kiểu: float(x)</text>
+    <text x="341" y="333" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="500" fill="#64748b">Dùng dấu chấm thập phân</text>
+
+    <rect x="458" y="232" width="198" height="114" rx="12" fill="#0d162a" stroke="#334155" stroke-width="1.5"/>
+    <text x="557" y="258" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="13.5" font-weight="800" fill="#e2e8f0">str (Xâu kí tự)</text>
+    <text x="557" y="286" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="13" font-weight="700" fill="#f8fafc">&quot;Python&quot;, &#x27;10A1&#x27;</text>
+    <text x="557" y="314" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#94a3b8">Chuyển kiểu: str(x)</text>
+    <text x="557" y="333" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="500" fill="#64748b">Đặt trong nháy đơn/kép</text>
+
+    <rect x="674" y="232" width="200" height="114" rx="12" fill="#0d162a" stroke="#334155" stroke-width="1.5"/>
+    <text x="774" y="258" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="13.5" font-weight="800" fill="#38bdf8">bool (Lôgic)</text>
+    <text x="774" y="286" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="13" font-weight="700" fill="#f8fafc">True,  False</text>
+    <text x="774" y="314" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#94a3b8">Chuyển kiểu: bool(x)</text>
+    <text x="774" y="333" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="500" fill="#64748b">Viết hoa chữ cái đầu</text>
+    
+</svg>

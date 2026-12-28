@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <defs>
+    <radialGradient id="walnutTop" cx="32%" cy="22%" r="78%">
+      <stop offset="0%" stop-color="#9a643b"/>
+      <stop offset="52%" stop-color="#6b3e1f"/>
+      <stop offset="100%" stop-color="#3c200d"/>
+    </radialGradient>
+    <linearGradient id="walnutFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7c4a26"/>
+      <stop offset="58%" stop-color="#563015"/>
+      <stop offset="100%" stop-color="#331b0a"/>
+    </linearGradient>
+    <linearGradient id="walnutSide" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5b3419"/>
+      <stop offset="100%" stop-color="#2b1608"/>
+    </linearGradient>
+    <linearGradient id="goldBand" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffe799"/>
+      <stop offset="32%" stop-color="#f5b93d"/>
+      <stop offset="72%" stop-color="#c47e11"/>
+      <stop offset="100%" stop-color="#7f4c05"/>
+    </linearGradient>
+    <linearGradient id="goldRim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff1ba"/>
+      <stop offset="50%" stop-color="#e59e20"/>
+      <stop offset="100%" stop-color="#8c5407"/>
+    </linearGradient>
+    <radialGradient id="gemGlow" cx="42%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#a7f3d0"/>
+      <stop offset="40%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#045a40"/>
+    </radialGradient>
+    <filter id="softDrop" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="10" flood-color="#140c04" flood-opacity="0.42"/>
+    </filter>
+    <filter id="emeraldAura" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <g filter="url(#softDrop)">
+    <ellipse cx="128" cy="212" rx="74" ry="15" fill="#180d04" opacity="0.28"/>
+    <!-- Left Base Face -->
+    <path d="M48 124 L128 164 L128 208 C128 212 124 214 120 212 L54 179 C50 177 48 173 48 168 Z" fill="url(#walnutFront)"/>
+    <!-- Right Base Face -->
+    <path d="M208 124 L128 164 L128 208 C128 212 132 214 136 212 L202 179 C206 177 208 173 208 168 Z" fill="url(#walnutSide)"/>
+    <!-- Lid Rounded Arch Back & Top -->
+    <path d="M48 124 C44 90 68 62 104 48 C118 43 130 43 142 49 L204 80 C216 86 216 106 208 124 L128 164 Z" fill="url(#walnutTop)"/>
+    <!-- Plank seam on lid -->
+    <path d="M62 88 L144 129" stroke="#301808" stroke-width="2.5" opacity="0.45"/>
+    <path d="M78 69 L160 110" stroke="#301808" stroke-width="2" opacity="0.35"/>
+    <!-- Left Lid End Cap -->
+    <path d="M48 124 C45 96 62 72 88 85 C106 94 123 120 128 164 Z" fill="url(#walnutFront)"/>
+    <!-- Specular Top Highlight -->
+    <path d="M88 60 C114 48 134 50 156 61 L194 80 C180 78 158 76 130 68 Z" fill="#fff3d6" opacity="0.18"/>
+    <!-- Gold Straps on Base -->
+    <path d="M68 134 L82 141 L82 193 L68 186 Z" fill="url(#goldBand)"/>
+    <path d="M174 141 L188 134 L188 186 L174 193 Z" fill="url(#goldBand)"/>
+    <!-- Center Rim Band -->
+    <path d="M44 122 L128 164 L212 122 L212 135 L128 177 L44 135 Z" fill="url(#goldRim)"/>
+    <path d="M44 122 L128 164 L212 122" stroke="#fff6cf" stroke-width="1.6" opacity="0.78"/>
+    <!-- Left Gold Lid Strap -->
+    <path d="M62 129 C59 95 72 72 95 57 L109 64 C86 79 73 102 76 136 Z" fill="url(#goldBand)"/>
+    <!-- Right Gold Lid Strap -->
+    <path d="M112 154 C109 119 124 91 153 74 L167 81 C138 98 123 126 126 161 Z" fill="url(#goldBand)"/>
+    <!-- Back Gold Lid Strap -->
+    <path d="M162 129 C161 102 170 84 185 75 L199 82 C184 91 175 109 176 136 Z" fill="url(#goldBand)"/>
+    <!-- Corner Studs -->
+    <circle cx="75" cy="180" r="3" fill="#fff3c4"/>
+    <circle cx="181" cy="180" r="3" fill="#f5c962"/>
+    <circle cx="54" cy="133" r="2.6" fill="#fff3c4"/>
+    <circle cx="202" cy="133" r="2.6" fill="#e59e20"/>
+    <!-- Front Lock Plate (Right Front Face Center) -->
+    <path d="M150 144 C150 137 156 134 162 131 L176 124 C182 121 186 124 186 131 L186 154 C186 161 181 167 175 170 L161 177 C155 180 150 176 150 169 Z" fill="url(#goldBand)"/>
+    <path d="M154 146 L176 135 C179 133.5 182 135 182 139 L182 153 C182 158 179 162 174 164.5 L160 171.5 C156 173.5 154 171 154 167 Z" fill="#6b3e06" opacity="0.28"/>
+    <!-- Glowing Emerald Gem Clasp -->
+    <g filter="url(#emeraldAura)">
+      <path d="M168 139 L176 146 L168 162 L160 154 Z" fill="url(#gemGlow)" stroke="#d1fae5" stroke-width="1.2"/>
+    </g>
+    <path d="M164 148 L168 142 L171 146 Z" fill="#ffffff" opacity="0.72"/>
+    <!-- Subtle Gold Corner Bottom Caps -->
+    <path d="M119 160 L128 164 L137 160 L137 210 L128 214 L119 210 Z" fill="url(#goldBand)"/>
+  </g>
+</svg>

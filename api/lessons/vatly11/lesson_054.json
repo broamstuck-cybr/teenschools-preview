@@ -1,0 +1,257 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 54,
+    "number": 54,
+    "number_label": "Đề Thái Phiên 3",
+    "lesson_type": "mock_exam",
+    "semester": 1,
+    "chapter_index": 0,
+    "category": "ÔN TẬP HỌC KỲ 1",
+    "title": "Đề minh họa 3 Thái Phiên 2027",
+    "subtitle": "Trích từ Đề số 3 đề cương CKI Vật lí 11 THPT Thái Phiên • 12 TN (6,0đ) + 2 Đ/S (2,0đ) + 4 TLN (2,0đ) • 45 phút",
+    "theory_sections": [],
+    "method_types": [],
+    "sample_exercises": [],
+    "practice_exercises": [],
+    "exam": {
+      "title": "Đề minh họa 3 Thái Phiên 2027",
+      "time_limit_minutes": 45,
+      "mcq_points_per_question": 0.5,
+      "tf_points_per_question": 1,
+      "short_points_per_question": 0.5,
+      "mcq_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Dao động điều hòa",
+          "question": "Dao động điều hòa là loại dao động trong đó",
+          "options": [
+            "Li độ của vật biến thiên đều theo thời gian.",
+            "Li độ của vật biến thiên tuần hoàn theo thời gian nhưng không nhất thiết là hàm điều hòa.",
+            "Li độ của vật theo thời gian được biểu diễn bằng một hàm sin hoặc hàm cosin.",
+            "Biên độ và tần số của dao động luôn thay đổi theo thời gian."
+          ]
+        },
+        {
+          "id": 2,
+          "level": "Hiểu",
+          "topic": "Độ lệch pha trong DĐĐH",
+          "question": "Chọn câu đúng khi so sánh pha của các đại lượng trong dao động điều hòa?",
+          "options": [
+            "li độ và gia tốc ngược pha nhau.",
+            "li độ sớm pha hơn vận tốc góc $\\frac{\\pi}{2}$.",
+            "gia tốc chậm pha hơn vận tốc góc $\\frac{\\pi}{2}$.",
+            "gia tốc cùng pha với li độ."
+          ]
+        },
+        {
+          "id": 3,
+          "level": "Nhận biết",
+          "topic": "Cơ năng dao động điều hòa",
+          "question": "Trong dao động điều hoà của con lắc lò xo, cơ năng của nó bằng",
+          "options": [
+            "tổng động năng và thế năng của vật nặng khi qua một vị trí bất kì.",
+            "thế năng của vật nặng khi qua vị trí cân bằng.",
+            "động năng của vật nặng khi qua vị trí biên âm.",
+            "động năng của vật nặng khi qua vị trí biên dương."
+          ]
+        },
+        {
+          "id": 4,
+          "level": "Hiểu",
+          "topic": "Ứng dụng giảm chấn động",
+          "question": "Trong các tòa nhà cao tầng hiện đại, người ta thường lắp đặt thiết bị giảm dao động kiểu Tuned Mass Damper (TMD). Chức năng chính của thiết bị này là",
+          "options": [
+            "Làm tăng biên độ dao động của tòa nhà khi có gió mạnh để dễ quan sát.",
+            "Làm giảm rung lắc của tòa nhà bằng một hệ dao động phụ có pha dao động thích hợp để triệt bớt dao động.",
+            "Làm tòa nhà dao động cưỡng bức mạnh hơn khi có ngoại lực tác dụng.",
+            "Tăng khả năng cộng hưởng của tòa nhà khi xảy ra động đất."
+          ]
+        },
+        {
+          "id": 5,
+          "level": "Nhận biết",
+          "topic": "Khái niệm sóng cơ",
+          "question": "Sóng cơ học là",
+          "options": [
+            "Chuyển động tịnh tiến của các phần tử môi trường.",
+            "Sự lan truyền dao động cơ trong môi trường đàn hồi.",
+            "Chỉ truyền trong chất rắn.",
+            "Không truyền năng lượng."
+          ]
+        },
+        {
+          "id": 6,
+          "level": "Hiểu",
+          "topic": "Sóng ngang và sóng dọc",
+          "question": "Hình bên dưới, đầu $A$ của lò xo được giữ cố định, đầu $B$ dao động tuần hoàn theo phương ngang. Sóng trên lò xo là sóng (1)……… vì (2)…….",
+          "options": [
+            "(1) ngang, (2) mỗi điểm trên lò xo dao động theo phương thẳng đứng.",
+            "(1) dọc, (2) mỗi điểm trên lò xo dao động theo phương thẳng đứng.",
+            "(1) dọc, (2) mỗi điểm trên lò xo dao động theo phương ngang.",
+            "(1) ngang, (2) mỗi điểm trên lò xo dao động theo phương ngang."
+          ],
+          "image": "assets/vatly11/thaiphien/de3_p1_c6_loxo.jpg"
+        },
+        {
+          "id": 107,
+          "level": "Nhận biết",
+          "topic": "Bản chất truyền sóng",
+          "question": "Trong thí nghiệm giao thoa ánh sáng, khoảng cách từ vân sáng trung tâm đến vân sáng bậc $5$ là $6\\text{ mm}$. Khoảng vân bằng",
+          "options": [
+            "$1\\text{ mm}$.",
+            "$1{,}5\\text{ mm}$.",
+            "$1{,}2\\text{ mm}$.",
+            "$2{,}4\\text{ mm}$."
+          ]
+        },
+        {
+          "id": 8,
+          "level": "Hiểu",
+          "topic": "Thang sóng điện từ",
+          "question": "Với $f_1, f_2, f_3$ lần lượt là tần số của tia hồng ngoại, tia tử ngoại và tia gamma (tia $\\gamma$) thì",
+          "options": [
+            "$f_1 > f_3 > f_2$.",
+            "$f_3 > f_1 > f_2$.",
+            "$f_3 > f_2 > f_1$.",
+            "$f_2 > f_1 > f_3$."
+          ]
+        },
+        {
+          "id": 9,
+          "level": "Nhận biết",
+          "topic": "Tia tử ngoại",
+          "question": "Tại sao người thợ hàn hồ quang phải cần “mặt nạ” che mặt, mỗi khi cho phóng hồ quang?",
+          "options": [
+            "Bức xạ phát ra từ hồ quang điện lúc hàn điện chứa rất nhiều tia tử ngoại có thể làm hỏng giác mạc của mắt và gây ung thư da.",
+            "Bức xạ phát ra từ hồ quang điện lúc hàn điện chứa rất nhiều tia hồng ngoại có thể làm nóng cơ thể.",
+            "Bức xạ phát ra từ hồ quang điện lúc hàn điện chứa rất nhiều tia tử ngoại có thể làm ion hóa không khí xung quanh thợ hàn.",
+            "Bức xạ phát ra từ hồ quang điện lúc hàn điện chứa rất nhiều tia hồng ngoại có thể kích thích các phản ứng hóa học không có ích trong cơ thể con người."
+          ],
+          "image": "assets/vatly11/thaiphien/de3_p1_c9_thohan.png"
+        },
+        {
+          "id": 10,
+          "level": "Nhận biết",
+          "topic": "Giao thoa sóng cơ",
+          "question": "Điều kiện giao thoa sóng cơ:",
+          "options": [
+            "Hai nguồn cùng biên độ.",
+            "Hai nguồn luôn cùng pha.",
+            "Hai nguồn cùng tần số, cùng phương, hiệu số pha không đổi theo thời gian.",
+            "Hai nguồn ở hai môi trường khác nhau."
+          ]
+        },
+        {
+          "id": 11,
+          "level": "Nhận biết",
+          "topic": "Khoảng vân giao thoa",
+          "question": "Chọn định nghĩa đúng khi nói về khoảng vân trong giao thoa ánh sáng:",
+          "options": [
+            "Khoảng vân là khoảng cách giữa hai vân sáng kế tiếp.",
+            "Khoảng vân là khoảng cách giữa hai vân sáng bất kì.",
+            "Khoảng vân là khoảng cách giữa hai vân tối bất kì.",
+            "Khoảng vân là khoảng cách giữa vân sáng và vân tối kế tiếp"
+          ]
+        },
+        {
+          "id": 12,
+          "level": "Hiểu",
+          "topic": "Giao thoa màng mỏng",
+          "question": "Quan sát một lớp váng dầu trên mặt nước ta thấy những quầng màu khác nhau, đó là do:",
+          "options": [
+            "ánh sáng trắng qua lớp dầu bị tán sắc.",
+            "Mảng dầu có thể dầy không bằng nhau, tạo ra những lăng kính có tác dụng là cho ánh sáng bị tán sắc.",
+            "Màng dầu có khả năng hấp thụ và phản xạ khác nhau đối với các ánh sáng đơn sắc trong ánh sáng trắng.",
+            "Mỗi ánh sáng đơn sắc trong ánh sáng trắng sau khi phản xạ ở mặt trên và mặt dưới của màng dầu giao thoa với nhau tạo ra những vân màu đơn sắc."
+          ]
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "level": "Vận dụng",
+          "topic": "Liên hệ chuyển động tròn đều và DĐĐH",
+          "question": "Hình 4.2 là sơ đồ của một bàn xoay hình tròn, có gắn một thanh nhỏ cách tâm bàn $15\\text{ cm}$. Bàn xoay được chiếu sáng bằng nguồn sáng rộng, song song, hướng chiếu sáng từ phía trước màn để bóng đổ lên màn hình. Một con lắc đơn dao động điều hòa phía sau bàn xoay với biên độ bằng khoảng cách từ thanh nhỏ đến tâm bàn xoay. Tốc độ quay của bàn quay được điều chỉnh là $3\\pi\\text{ rad/s}$. Vị trí bóng của thanh nhỏ con lắc luôn trùng nhau. Chọn trục $Ox$ nằm ngang, chiều dương hướng sang phải, gốc tọa độ tại vị trí cân bằng của con lắc. Gốc thời gian ($t = 0$) là lúc con lắc và thanh nhỏ ở vị trí như hình vẽ.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Chuyển động của bóng thanh nhỏ trên màn là dao động điều hòa cùng tần số và cùng pha với dao động của quả nặng con lắc."
+            },
+            {
+              "id": "b",
+              "text": "Phương trình dao động của quả nặng con lắc là $x = 15\\cos\\left(3\\pi t + \\frac{\\pi}{2}\\right)\\text{ (cm)}$."
+            },
+            {
+              "id": "c",
+              "text": "Kể từ thời điểm ban đầu, khi bàn xoay quay được một góc $60^\\circ$ thì li độ của con lắc là $7{,}5\\text{ cm}$."
+            },
+            {
+              "id": "d",
+              "text": "Tại thời điểm bàn xoay quay được một góc $60^\\circ$ kể từ lúc bắt đầu, tốc độ của quả nặng con lắc là $22{,}5\\pi\\sqrt{3}\\text{ cm/s}$."
+            }
+          ],
+          "image": "assets/vatly11/thaiphien/de3_p2_c1_banxoay.png"
+        },
+        {
+          "id": 2,
+          "level": "Vận dụng",
+          "topic": "Giao thoa hai sóng nước",
+          "question": "Hình 12.1 mô tả thí nghiệm tạo ra sự giao thoa của hai sóng nước.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Để xảy ra hiện tượng giao thoa sóng nước thì hai nguồn phải giống nhau hoàn toàn."
+            },
+            {
+              "id": "b",
+              "text": "Cần rung có gắn hai quả cầu $S_1$ và $S_2$ để tạo ra hai nguồn kết hợp thỏa mãn điều kiện cần thiết để quan sát được hệ vân giao thoa."
+            },
+            {
+              "id": "c",
+              "text": "Khi tiến hành thí nghiệm, ta quan sát thấy trên mặt nước có những điểm đứng yên và những điểm dao động rất mạnh tạo thành hình ảnh các gợn sóng trên màn thẳng đứng là các đường sáng, tối ổn định."
+            },
+            {
+              "id": "d",
+              "text": "Khoảng cách giữa $2$ điểm $S_1, S_2$ là $d = 11\\text{ cm}$. Khi cần rung, ta thấy hai điểm $S_1, S_2$ gần như đứng yên và giữa chúng còn $10$ điểm đứng yên không dao động. Biết tần số rung là $26\\text{ Hz}$. Tốc độ truyền sóng là $52\\text{ cm/s}$."
+            }
+          ],
+          "image": "assets/vatly11/thaiphien/de3_p2_c2_giaothoa.png"
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "level": "Hiểu",
+          "topic": "Hệ thức độc lập DĐĐH",
+          "question": "Một vật dao động điều hòa với tần số góc $10\\text{ rad/s}$. Khi vật có vận tốc bằng $0{,}4\\text{ m/s}$ thì li độ của nó là $3\\text{ cm}$. Gia tốc cực đại của vật là bao nhiêu $\\text{cm/s}^2$?"
+        },
+        {
+          "id": 2,
+          "level": "Vận dụng",
+          "topic": "Động năng DĐĐH",
+          "question": "Một vật khối lượng $100\\text{ gam}$ dao động điều hòa theo phương trình $x = 4\\cos\\left(2\\pi t - \\frac{\\pi}{3}\\right)\\text{ (cm)}$, $t$ tính bằng giây (s). Lấy $\\pi^2 = 10$, gốc thế năng tại vị trí cân bằng. Khi vật có li độ $1\\text{ cm}$ thì động năng của vật bằng bao nhiêu $\\text{miliJun (mJ)}$ (kết quả làm tròn đến chữ số hàng đơn vị)?"
+        },
+        {
+          "id": 3,
+          "level": "Hiểu",
+          "topic": "Số vân sáng giao thoa",
+          "question": "Trong thí nghiệm Young, khoảng cách giữa $7$ vân sáng liên tiếp trên màn là $21{,}6\\text{ mm}$, nếu độ rộng của vùng có giao thoa trên màn quan sát là $31\\text{ mm}$ thì số vân sáng quan sát được trên màn là bao nhiêu?"
+        },
+        {
+          "id": 4,
+          "level": "Hiểu",
+          "topic": "Sóng dừng trên dây",
+          "question": "Trên một sợi dây đàn hồi dài $1{,}2\\text{ m}$, hai đầu cố định, đang có sóng dừng. Biết sóng trên dây có tần số $100\\text{ Hz}$ và tốc độ $80\\text{ m/s}$. Số bụng sóng trên dây là bao nhiêu?"
+        }
+      ]
+    },
+    "homework": {
+      "essay": [],
+      "exam": null
+    }
+  },
+  "media": null,
+  "pass_score": 7.5
+}

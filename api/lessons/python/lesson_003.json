@@ -1,0 +1,889 @@
+{
+  "id": 3,
+  "slug": "kieu-du-lieu-chuan-va-vao-ra",
+  "number": "03",
+  "title": "Các kiểu dữ liệu chuẩn và lệnh vào – ra",
+  "subtitle": "Hàm input(), print() với sep/end/f-string, 4 kiểu int/float/str/bool và kỹ thuật ép kiểu",
+  "category": "CHƯƠNG 1: NỀN TẢNG PYTHON & VÀO - RA",
+  "sgk_ref": "SGK Tin học 10 KNTT – Bài 18",
+  "xp": 60,
+  "summary": "Thành thạo nhập dữ liệu từ bàn phím với input(), nhận biết 4 kiểu dữ liệu chuẩn (int, float, str, bool), chuyển đổi kiểu an toàn và trình bày đầu ra chuyên nghiệp với print().",
+  "objectives": {
+    "knowledge": [
+      "Hiểu chức năng lệnh input() và đặc biệt ghi nhớ input() luôn trả về xâu kí tự (str).",
+      "Phân biệt 4 kiểu dữ liệu cơ bản: int, float, str, bool và cách kiểm tra bằng hàm type().",
+      "Hiểu công dụng các hàm chuyển kiểu int(), float(), str(), bool() và tham số sep, end của print()."
+    ],
+    "skills": [
+      "Viết được chương trình nhập dữ liệu số từ bàn phím, xử lý tính toán và xuất kết quả có định dạng.",
+      "Khắc phục được lỗi nối chuỗi thay vì cộng số do quên ép kiểu sau input()."
+    ],
+    "attitude": [
+      "Cẩn thận khi xử lý kiểu dữ liệu đầu vào và định dạng đầu ra thân thiện với người dùng."
+    ]
+  },
+  "theory_sections": [
+    {
+      "heading": "1. Nhập dữ liệu với input() và chuyển đổi kiểu",
+      "content": "<p class=\"leading-relaxed\">Lệnh <code>input()</code> dùng để nhận dữ liệu người dùng gõ từ bàn phím. <strong>Quy tắc quan trọng nhất:</strong> giá trị <code>input()</code> trả về <strong>luôn là kiểu xâu kí tự (<code>str</code>)</strong>. Do đó, muốn tính toán số học, ta phải <strong>ép kiểu</strong>:</p><ul class=\"list-disc pl-5 space-y-1.5 text-slate-200 mt-2\"><li>Nhập số nguyên: <code>n = int(input())</code></li><li>Nhập số thực: <code>diem = float(input())</code></li><li>Nhập nhiều số nguyên trên 1 dòng: <code>a, b = map(int, input().split())</code></li></ul><figure class=\"my-4 p-3 rounded-2xl bg-slate-950/90 border border-slate-800/90 text-center\"><img src=\"assets/images/python/hinh_py_b03.svg\" alt=\"Hình 3.1: Luồng xử lý vào – ra dữ liệu và 4 kiểu dữ liệu chuẩn cơ bản\" class=\"mx-auto rounded-xl max-w-full shadow-lg\" loading=\"lazy\"><figcaption class=\"caption-text italic text-slate-400 mt-2\">Hình 3.1: Luồng xử lý vào – ra dữ liệu và 4 kiểu dữ liệu chuẩn cơ bản</figcaption></figure>"
+    },
+    {
+      "heading": "2. Bốn kiểu dữ liệu chuẩn và hàm type()",
+      "content": "<p class=\"leading-relaxed mb-2\">Dùng hàm <code>type(x)</code> để kiểm tra kiểu dữ liệu của biến <code>x</code>:</p><div class=\"overflow-x-auto\"><table class=\"w-full text-sm text-left\"><thead><tr class=\"bg-slate-900 text-sky-300\"><th>Kiểu</th><th>Tên gọi</th><th>Ví dụ</th><th>Hàm ép kiểu</th></tr></thead><tbody><tr><td><code>int</code></td><td>Số nguyên</td><td><code>-10, 0, 2026</code></td><td><code>int(x)</code></td></tr><tr><td><code>float</code></td><td>Số thực</td><td><code>3.14, 8.5, -0.2</code></td><td><code>float(x)</code></td></tr><tr><td><code>str</code></td><td>Xâu kí tự</td><td><code>\"Python\", '10A1'</code></td><td><code>str(x)</code></td></tr><tr><td><code>bool</code></td><td>Lôgic</td><td><code>True, False</code></td><td><code>bool(x)</code></td></tr></tbody></table></div>"
+    },
+    {
+      "heading": "3. Xuất dữ liệu đẹp với sep, end và f-string",
+      "content": "<ul class=\"list-disc pl-5 space-y-1.5 text-slate-200\"><li><code>sep</code>: đổi kí tự ngăn cách giữa các đối số (mặc định là 1 dấu cách).</li><li><code>end</code>: đổi kí tự kết thúc cuối lệnh (mặc định là xuống dòng <code>\\n</code>).</li><li><strong>f-string:</strong> <code>print(f\"Điểm TB: {tb:.2f}\")</code> giúp chèn biến và làm tròn số thực siêu gọn.</li></ul>",
+      "code_sample": "# Nhập tên và 2 đầu điểm, tính điểm trung bình\nten = input()\ntoan = float(input())\ntin = float(input())\ntb = (toan + tin) / 2\nprint(f\"Hoc sinh: {ten} | Diem TB: {tb:.2f}\")\nprint(\"Kieu du lieu cua tb:\", type(tb))",
+      "sample_stdin": "Minh Anh\n8.5\n9.5\n",
+      "sample_output": "Hoc sinh: Minh Anh | Diem TB: 9.00\nKieu du lieu cua tb: <class 'float'>"
+    }
+  ],
+  "practice": {
+    "code_samples": [
+      {
+        "title": "Code mẫu 1: Nhập tuổi và tính năm sinh",
+        "description": "Minh họa nhập chuỗi + nhập số nguyên bằng int(input()).",
+        "code": "ten = input()\ntuoi = int(input())\nnam_sinh = 2026 - tuoi\nprint(f\"Chao {ten}, ban sinh nam {nam_sinh}!\")",
+        "sample_stdin": "Lan\n16\n",
+        "output": "Chao Lan, ban sinh nam 2010!"
+      },
+      {
+        "title": "Code mẫu 2: Nhập hai số trên cùng một dòng và dùng sep/end",
+        "description": "Dùng map(int, input().split()) để đọc 2 số trên 1 dòng và trình bày biểu thức đẹp mắt.",
+        "code": "a, b = map(int, input().split())\nprint(a, b, sep=\" + \", end=\" = \")\nprint(a + b)",
+        "sample_stdin": "18 27\n",
+        "output": "18 + 27 = 45"
+      }
+    ],
+    "exercises": [
+      {
+        "id": 1,
+        "level": "Mức 1 (Nhận biết)",
+        "title": "Bài 1: Chào hỏi theo tên nhập vào",
+        "description": "Nhập tên học sinh trên 1 dòng từ bàn phím. In ra màn hình đúng định dạng `Xin chao <tên>!`.",
+        "sample_input": "Minh",
+        "sample_output": "Xin chao Minh!",
+        "starter_code": "ten = input()\n# In ra câu chào:\n",
+        "hint": "Dùng f-string: print(f\"Xin chao {ten}!\")",
+        "test_cases": [
+          {
+            "input": "Minh\n",
+            "expected": "Xin chao Minh!"
+          },
+          {
+            "input": "Lan Anh\n",
+            "expected": "Xin chao Lan Anh!"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "level": "Mức 2 (Thông hiểu)",
+        "title": "Bài 2: Tổng và tích hai số nguyên nhập vào",
+        "description": "Nhập hai số nguyên `a` và `b` trên 2 dòng riêng biệt. In ra 2 dòng: dòng 1 là tổng `a + b`, dòng 2 là tích `a * b`.",
+        "sample_input": "7\n5",
+        "sample_output": "12\n35",
+        "starter_code": "a = int(input())\nb = int(input())\n# In tổng và tích:\n",
+        "hint": "Ép kiểu int(input()) cho cả a và b.",
+        "test_cases": [
+          {
+            "input": "7\n5\n",
+            "expected": "12\n35"
+          },
+          {
+            "input": "-3\n8\n",
+            "expected": "5\n-24"
+          },
+          {
+            "input": "0\n15\n",
+            "expected": "15\n0"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "level": "Mức 3 (Vận dụng thấp)",
+        "title": "Bài 3: Đổi nhiệt độ từ độ C sang độ F",
+        "description": "Nhập nhiệt độ theo độ C (số thực). Tính độ F theo công thức $F = C \\times 1.8 + 32$ và in kết quả làm tròn đúng 1 chữ số thập phân.",
+        "sample_input": "25",
+        "sample_output": "77.0",
+        "starter_code": "c = float(input())\n# Tính f và in 1 chữ số thập phân:\n",
+        "hint": "Dùng print(f\"{f:.1f}\")",
+        "test_cases": [
+          {
+            "input": "25\n",
+            "expected": "77.0"
+          },
+          {
+            "input": "0\n",
+            "expected": "32.0"
+          },
+          {
+            "input": "36.5\n",
+            "expected": "97.7"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "level": "Mức 4 (Vận dụng)",
+        "title": "Bài 4: Định dạng ngày/tháng/năm với tham số sep",
+        "description": "Nhập 3 số nguyên ngày, tháng, năm trên 3 dòng riêng biệt. Dùng tham số `sep=\"/\"` để in ra dạng `ngay/thang/nam`.",
+        "sample_input": "20\n11\n2026",
+        "sample_output": "20/11/2026",
+        "starter_code": "d = int(input())\nm = int(input())\ny = int(input())\n# In dùng sep=\"/\":\n",
+        "hint": "print(d, m, y, sep=\"/\")",
+        "test_cases": [
+          {
+            "input": "20\n11\n2026\n",
+            "expected": "20/11/2026"
+          },
+          {
+            "input": "1\n5\n2025\n",
+            "expected": "1/5/2025"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "level": "Mức 5 (Vận dụng cao)",
+        "title": "Bài 5: Tính chỉ số BMI cơ thể",
+        "description": "Nhập cân nặng `w` (kg) và chiều cao `h` (m) trên 2 dòng (số thực). Tính $BMI = \\frac{w}{h^2}$ và in kết quả theo mẫu `BMI = XX.XX` (làm tròn 2 chữ số thập phân).",
+        "sample_input": "58\n1.65",
+        "sample_output": "BMI = 21.30",
+        "starter_code": "w = float(input())\nh = float(input())\n# Tính và in BMI làm tròn 2 chữ số:\n",
+        "hint": "bmi = w / (h ** 2); print(f\"BMI = {bmi:.2f}\")",
+        "test_cases": [
+          {
+            "input": "58\n1.65\n",
+            "expected": "BMI = 21.30"
+          },
+          {
+            "input": "70\n1.75\n",
+            "expected": "BMI = 22.86"
+          },
+          {
+            "input": "48.5\n1.60\n",
+            "expected": "BMI = 18.95"
+          }
+        ]
+      }
+    ]
+  },
+  "exam": {
+    "mcq_questions": [
+      {
+        "id": 1,
+        "question": "Hàm `input()` trong Python có chức năng gì?",
+        "options": [
+          "Nhập dữ liệu từ bàn phím vào chương trình",
+          "Tính tổng các số nguyên",
+          "In kết quả ra màn hình",
+          "Xóa giá trị của biến"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 2,
+        "question": "Giá trị do hàm `input()` trả về LUÔN có kiểu dữ liệu nào?",
+        "options": [
+          "Số thực (float)",
+          "Xâu kí tự (str)",
+          "Số nguyên (int)",
+          "Kiểu lôgic (bool)"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 3,
+        "question": "Để nhập một SỐ NGUYÊN từ bàn phím và gán cho biến `n`, cách viết nào ĐÚNG?",
+        "options": [
+          "n = input(int)",
+          "int(n) = input()",
+          "n = str(input())",
+          "n = int(input())"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 4,
+        "question": "Để nhập một SỐ THỰC (ví dụ điểm 8.5) từ bàn phím, ta dùng câu lệnh nào?",
+        "options": [
+          "diem = int(input())",
+          "diem = bool(input())",
+          "diem = float(input())",
+          "diem = input().float()"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 5,
+        "question": "Hàm nào trong Python dùng để kiểm tra kiểu dữ liệu hiện tại của một biến hoặc giá trị?",
+        "options": [
+          "type()",
+          "datatype()",
+          "typeof()",
+          "kind()"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 6,
+        "question": "Bốn kiểu dữ liệu chuẩn cơ bản nhất trong Python là gì?",
+        "options": [
+          "integer, real, char, boolean",
+          "int, float, str, bool",
+          "number, text, array, null",
+          "byte, short, long, double"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 7,
+        "question": "Nếu người dùng nhập `10` và `20` cho đoạn mã:\n```python\na = input()\nb = input()\nprint(a + b)\n```kết quả in ra là gì?",
+        "options": [
+          "30",
+          "Báo lỗi TypeError",
+          "10 20",
+          "1020"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 8,
+        "question": "Giá trị của lệnh `int(7.9)` trong Python là bao nhiêu?",
+        "options": [
+          "7.9",
+          "7",
+          "Báo lỗi ValueError",
+          "8"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 9,
+        "question": "Kết quả của biểu thức `type(True)` trong Python là gì?",
+        "options": [
+          "<class 'bool'>",
+          "<class 'int'>",
+          "<class 'str'>",
+          "<class 'boolean'>"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 10,
+        "question": "Lệnh `int(\"abc\")` khi chạy sẽ xảy ra điều gì?",
+        "options": [
+          "Trả về độ dài 3",
+          "Trả về số 0",
+          "Báo lỗi ValueError vì \"abc\" không phải là biểu diễn số nguyên",
+          "Tự chuyển sang chữ thường"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 11,
+        "question": "Tham số `sep` trong hàm `print(..., sep=\"-\")` có tác dụng gì?",
+        "options": [
+          "Sắp xếp các số theo thứ tự tăng dần",
+          "Xóa toàn bộ khoảng trắng trong xâu",
+          "Quy định chuỗi ngăn cách giữa các đối số được in ra",
+          "Quy định kí tự kết thúc ở cuối dòng"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 12,
+        "question": "Tham số `end` trong hàm `print(\"A\", end=\" \")` có tác dụng gì?",
+        "options": [
+          "Chèn khoảng trắng vào đầu dòng",
+          "Kết thúc ngay lập tức toàn bộ chương trình",
+          "Thay kí tự xuống dòng mặc định ở cuối print() bằng một dấu cách",
+          "Lặp lại chữ A nhiều lần"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 13,
+        "question": "Kết quả của hai lệnh sau là gì?\n```python\nprint(\"Xin\", end=\" \")\nprint(\"chào\")\n```",
+        "options": [
+          "Xinchào",
+          "Xin\nchào",
+          "Xin  chào",
+          "Xin chào"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 14,
+        "question": "Kết quả của lệnh `print(20, 11, 2026, sep=\"/\")` là gì?",
+        "options": [
+          "20/11/2026",
+          "20,11,2026",
+          "/20/11/2026",
+          "20 11 2026/"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 15,
+        "question": "Hàm `str(2026)` trả về kết quả nào?",
+        "options": [
+          "2026.0 (kiểu float)",
+          "True",
+          "\"2026\" (kiểu str)",
+          "2026 (kiểu int)"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 16,
+        "question": "Kết quả của lệnh `float(\"15\")` trong Python là gì?",
+        "options": [
+          "15.0",
+          "Báo lỗi",
+          "15",
+          "\"15.0\""
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 17,
+        "question": "Khi muốn định dạng số thực `tb = 8.33333` hiển thị đúng 2 chữ số thập phân bằng f-string, cách viết nào ĐÚNG?",
+        "options": [
+          "print(f\"{tb:.2d}\")",
+          "print(f\"{tb:2f}\")",
+          "print(\"{tb:.2f}\")",
+          "print(f\"{tb:.2f}\")"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 18,
+        "question": "Biểu thức `bool(0)` và `bool(\"\")` lần lượt cho kết quả nào?",
+        "options": [
+          "True và False",
+          "False và True",
+          "False và False",
+          "True và True"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 19,
+        "question": "Hàm `round(3.14159, 2)` trả về giá trị nào?",
+        "options": [
+          "3.1",
+          "3",
+          "3.15",
+          "3.14"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 20,
+        "question": "Phát biểu nào ĐÚNG khi viết `ten = input(\"Nhập tên: \")`?",
+        "options": [
+          "Gán luôn chữ \"Nhập tên: \" vào biến ten",
+          "Hiển thị lời nhắc \"Nhập tên: \" rồi chờ người dùng nhập chuỗi và gán vào biến ten",
+          "Chỉ cho phép nhập số nguyên",
+          "Báo lỗi vì input() không được có tham số"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 21,
+        "question": "Kết quả của `type(10 / 2)` là gì?",
+        "options": [
+          "<class 'bool'>",
+          "<class 'int'>",
+          "<class 'str'>",
+          "<class 'float'>"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 22,
+        "question": "Đoạn mã nào sau đây báo lỗi `TypeError` khi chạy?",
+        "options": [
+          "print(\"Tuổi: \" + 16)",
+          "print(f\"Tuổi: {16}\")",
+          "print(\"Tuổi: \" + str(16))",
+          "print(\"Tuổi:\", 16)"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 23,
+        "question": "Nếu người dùng nhập `3.5` cho câu lệnh `x = int(input())`, điều gì xảy ra?",
+        "options": [
+          "x nhận giá trị 4",
+          "Báo lỗi ValueError vì int() không chuyển trực tiếp xâu chứa dấu chấm \"3.5\"",
+          "x nhận giá trị 3.5",
+          "x nhận giá trị 3"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 24,
+        "question": "Cách viết nào nhập hai số nguyên `a, b` trên CÙNG MỘT DÒNG cách nhau bởi dấu cách?",
+        "options": [
+          "a, b = int(input())",
+          "a, b = map(int, input().split())",
+          "a = input(); b = a",
+          "a, b = input(int, int)"
+        ],
+        "level": "Vận dụng"
+      }
+    ],
+    "true_false_questions": [
+      {
+        "id": 1,
+        "question": "Xét các đặc điểm của câu lệnh vào – ra dữ liệu và kiểu dữ liệu trong Python:",
+        "context": "Xét các đặc điểm của câu lệnh vào – ra dữ liệu và kiểu dữ liệu trong Python:",
+        "items": [
+          {
+            "id": "a",
+            "text": "Dữ liệu nhận được từ câu lệnh `input()` luôn mang kiểu dữ liệu `str`.",
+            "statement": "Dữ liệu nhận được từ câu lệnh `input()` luôn mang kiểu dữ liệu `str`."
+          },
+          {
+            "id": "b",
+            "text": "Muốn nhập số thực từ bàn phím để tính toán, ta viết `x = float(input())`.",
+            "statement": "Muốn nhập số thực từ bàn phím để tính toán, ta viết `x = float(input())`."
+          },
+          {
+            "id": "c",
+            "text": "Trong Python, `\"15\" + 5` sẽ tự động cộng thành số `20`.",
+            "statement": "Trong Python, `\"15\" + 5` sẽ tự động cộng thành số `20`."
+          },
+          {
+            "id": "d",
+            "text": "Tham số `sep` trong `print()` dùng để thay đổi kí tự ngăn cách giữa các đối số.",
+            "statement": "Tham số `sep` trong `print()` dùng để thay đổi kí tự ngăn cách giữa các đối số."
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "question": "Cho đoạn mã sau với dữ liệu người dùng nhập lần lượt là `6` và `4`:\n```python\na = input()\nb = int(input())\nprint(a * 2, b * 2, sep=\"-\")\n```",
+        "context": "Cho đoạn mã sau với dữ liệu người dùng nhập lần lượt là `6` và `4`:\n```python\na = input()\nb = int(input())\nprint(a * 2, b * 2, sep=\"-\")\n```",
+        "items": [
+          {
+            "id": "a",
+            "text": "Biến `a` có kiểu dữ liệu là `str` và mang giá trị `\"6\"`.",
+            "statement": "Biến `a` có kiểu dữ liệu là `str` và mang giá trị `\"6\"`."
+          },
+          {
+            "id": "b",
+            "text": "Biến `b` có kiểu dữ liệu là `int` và mang giá trị `4`.",
+            "statement": "Biến `b` có kiểu dữ liệu là `int` và mang giá trị `4`."
+          },
+          {
+            "id": "c",
+            "text": "Biểu thức `a * 2` có giá trị bằng `12`.",
+            "statement": "Biểu thức `a * 2` có giá trị bằng `12`."
+          },
+          {
+            "id": "d",
+            "text": "Kết quả in ra màn hình là `66-8`.",
+            "statement": "Kết quả in ra màn hình là `66-8`."
+          }
+        ]
+      }
+    ],
+    "short_answer_questions": [
+      {
+        "id": 1,
+        "question": "Cho `a = int(\"12\")`, `b = float(\"3.5\")`. Giá trị của `int(a + b)` là số nguyên nào?"
+      },
+      {
+        "id": 2,
+        "question": "Nếu người dùng nhập `7` và `3` cho đoạn mã:\n```python\nx = input()\ny = input()\nprint(int(x + y) - 13)\n```kết quả in ra là bao nhiêu?"
+      },
+      {
+        "id": 3,
+        "question": "Giá trị của biểu thức `int(9.99) + int(\"10\")` là bao nhiêu?"
+      },
+      {
+        "id": 4,
+        "question": "Hàm `round(4.6) + int(4.6)` trả về kết quả bằng bao nhiêu?"
+      }
+    ]
+  },
+  "homework": {
+    "essay": [
+      {
+        "id": 1,
+        "title": "Bài 1: Tính trung bình cộng 3 số thực",
+        "description": "Nhập 3 số thực trên 3 dòng, tính và in trung bình cộng làm tròn 2 chữ số thập phân.",
+        "question": "Nhập 3 số thực trên 3 dòng, tính và in trung bình cộng làm tròn 2 chữ số thập phân.",
+        "sample_input": "7.5\n8.0\n9.25\n",
+        "sample_output": "8.25",
+        "hint": "Dùng float(input()) cho 3 biến và print(f'{tb:.2f}')."
+      },
+      {
+        "id": 2,
+        "title": "Bài 2: Tính tiền mua hàng có giảm giá 10%",
+        "description": "Nhập số lượng (số nguyên) và đơn giá (số nguyên). Tính số tiền phải trả sau khi giảm 10% (in làm tròn 0 chữ số thập phân).",
+        "question": "Nhập số lượng (số nguyên) và đơn giá (số nguyên). Tính số tiền phải trả sau khi giảm 10% (in làm tròn 0 chữ số thập phân).",
+        "sample_input": "4\n25000\n",
+        "sample_output": "90000",
+        "hint": "Thành tiền sau giảm = so_luong * don_gia * 0.9."
+      },
+      {
+        "id": 3,
+        "title": "Bài 3: Chu vi và diện tích hình tròn nhập bán kính",
+        "description": "Nhập bán kính `r` (số thực), dùng `pi = 3.14159`, in chu vi và diện tích trên 2 dòng (2 chữ số thập phân).",
+        "question": "Nhập bán kính `r` (số thực), dùng `pi = 3.14159`, in chu vi và diện tích trên 2 dòng (2 chữ số thập phân).",
+        "sample_input": "5\n",
+        "sample_output": "31.42\n78.54",
+        "hint": "Chu vi = 2*pi*r; Diện tích = pi*r**2."
+      }
+    ],
+    "exam": {
+      "mcq_questions": [
+        {
+          "id": 1,
+          "question": "Để hỏi và lưu tuổi của người dùng dưới dạng số nguyên, câu lệnh nào chính xác nhất?",
+          "options": [
+            "tuoi = int(input(\"Nhập tuổi: \"))",
+            "tuoi = str(input(\"Nhập tuổi: \"))",
+            "int = input(\"Nhập tuổi\")",
+            "tuoi = input(\"Nhập tuổi: \")"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 2,
+          "question": "Kết quả của `type(\"123\")` là gì?",
+          "options": [
+            "<class 'float'>",
+            "<class 'int'>",
+            "<class 'str'>",
+            "<class 'bool'>"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 3,
+          "question": "Kết quả của `type(5.0)` là gì?",
+          "options": [
+            "<class 'int'>",
+            "<class 'float'>",
+            "<class 'bool'>",
+            "<class 'str'>"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 4,
+          "question": "Câu lệnh `print(1, 2, 3, sep=\"\")` in ra màn hình chuỗi nào?",
+          "options": [
+            "1,2,3",
+            "6",
+            "123",
+            "1 2 3"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 5,
+          "question": "Giá trị của `bool(\"False\")` là gì?",
+          "options": [
+            "None",
+            "Báo lỗi",
+            "False",
+            "True"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 6,
+          "question": "Để in ra đúng 1 chữ số thập phân của biến `x = 6.789`, ta dùng lệnh nào?",
+          "options": [
+            "print(f\"{x:.1f}\")",
+            "print(int(x))",
+            "print(x, 1)",
+            "print(f\"{x:.1d}\")"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 7,
+          "question": "Lệnh `str(3) + str(5)` trả về giá trị nào?",
+          "options": [
+            "Báo lỗi",
+            "8",
+            "35 (kiểu int)",
+            "\"35\""
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 8,
+          "question": "Lệnh `int(\"007\")` trong Python trả về giá trị nào?",
+          "options": [
+            "0",
+            "7",
+            "Báo lỗi",
+            "\"007\""
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 9,
+          "question": "Khi chạy `a = float(input())` và nhập `12`, biến `a` mang giá trị nào?",
+          "options": [
+            "Báo lỗi",
+            "\"12\"",
+            "12 (kiểu int)",
+            "12.0"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 10,
+          "question": "Kết quả của đoạn lệnh:\n```python\nprint(\"A\", \"B\", sep=\":\", end=\"!\")\nprint(\"C\")\n```là gì?",
+          "options": [
+            "A:B!\nC",
+            "A:B!C",
+            "A:B:C",
+            "A B!C"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 11,
+          "question": "Hàm nào chuyển số nguyên `n = 20` sang số thực `20.0`?",
+          "options": [
+            "float(n)",
+            "str(n)",
+            "int(n)",
+            "bool(n)"
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 12,
+          "question": "Kiểu dữ liệu `bool` trong Python có bao nhiêu giá trị khả dĩ?",
+          "options": [
+            "1 giá trị duy nhất",
+            "3 giá trị: True, False, None",
+            "Vô số giá trị",
+            "2 giá trị: True và False"
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 13,
+          "question": "Trong Python, cách viết nào ĐÚNG để in giá trị biến `diem = 9.5` bằng f-string?",
+          "options": [
+            "print(\"Điểm của em là {diem}\")",
+            "print(f'Điểm: [diem]')",
+            "print(f\"Điểm của em là {diem}\")",
+            "print(f\"Điểm của em là (diem)\")"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 14,
+          "question": "Kết quả của `int(True) + int(False)` là bao nhiêu?",
+          "options": [
+            "1",
+            "0",
+            "2",
+            "Báo lỗi"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 15,
+          "question": "Câu lệnh nào nhập một xâu họ tên và bỏ qua khoảng trắng thừa hai đầu?",
+          "options": [
+            "ho_ten = int(input())",
+            "ho_ten = input().strip()",
+            "ho_ten = float(input())",
+            "ho_ten = print()"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 16,
+          "question": "Đoạn mã nào tính đúng tổng 2 số nguyên nhập trên 2 dòng riêng biệt?",
+          "options": [
+            "a, b = int(input()); print(a + b)",
+            "a = int(input()); b = int(input()); print(a + b)",
+            "print(input() + input())",
+            "a = input(); b = input(); print(a + b)"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 17,
+          "question": "Giá trị của `round(2.345, 2)` là gì?",
+          "options": [
+            "2.3",
+            "2.34",
+            "2.35",
+            "2"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 18,
+          "question": "Kí tự `\\t` bên trong xâu kí tự của lệnh `print()` có tác dụng gì?",
+          "options": [
+            "Xóa kí tự trước đó",
+            "Xuống dòng mới",
+            "Tạo một khoảng tab (căn cột)",
+            "In ra chữ t"
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 19,
+          "question": "Trong các giá trị sau, giá trị nào có kiểu `str`?",
+          "options": [
+            "3.14",
+            "True",
+            "\"True\"",
+            "100"
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 20,
+          "question": "Nếu viết `x = input()` rồi người dùng chỉ nhấn Enter (không gõ gì), biến `x` nhận giá trị nào?",
+          "options": [
+            "0",
+            "Báo lỗi",
+            "None",
+            "\"\" (xâu rỗng)"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 21,
+          "question": "Kết quả của lệnh `print(10, 20, sep=\" + \", end=\" = \"); print(30)` là gì?",
+          "options": [
+            "10 + 20 = 30",
+            "10 20 = 30",
+            "10 + 20 =\n30",
+            "30 = 10 + 20"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 22,
+          "question": "Phép chuyển kiểu `int(-4.9)` trả về số nguyên nào?",
+          "options": [
+            "4",
+            "0",
+            "-5",
+            "-4"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 23,
+          "question": "Biểu thức `bool(-5)` trả về kết quả nào?",
+          "options": [
+            "-5",
+            "True",
+            "Báo lỗi",
+            "False"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 24,
+          "question": "Để nhập chiều dài và chiều rộng (số thực) trên 2 dòng và tính chu vi, đoạn mã nào ĐÚNG?",
+          "options": [
+            "d = float(input()); r = float(input()); print((d + r) * 2)",
+            "print((input() + input()) * 2)",
+            "d = int(input()); r = str(input()); print((d + r) * 2)",
+            "d = input(); r = input(); print((d + r) * 2)"
+          ],
+          "level": "Vận dụng"
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "question": "Xét các lệnh chuyển đổi kiểu dữ liệu trong Python:",
+          "context": "Xét các lệnh chuyển đổi kiểu dữ liệu trong Python:",
+          "items": [
+            {
+              "id": "a",
+              "text": "`int(\"45\")` chuyển đổi thành công sang số nguyên `45`.",
+              "statement": "`int(\"45\")` chuyển đổi thành công sang số nguyên `45`."
+            },
+            {
+              "id": "b",
+              "text": "`float(\"3.14\")` chuyển đổi thành công sang số thực `3.14`.",
+              "statement": "`float(\"3.14\")` chuyển đổi thành công sang số thực `3.14`."
+            },
+            {
+              "id": "c",
+              "text": "`int(\"3.14\")` chuyển đổi thành công sang số nguyên `3`.",
+              "statement": "`int(\"3.14\")` chuyển đổi thành công sang số nguyên `3`."
+            },
+            {
+              "id": "d",
+              "text": "`str(100)` chuyển đổi số nguyên `100` sang xâu kí tự `\"100\"`.",
+              "statement": "`str(100)` chuyển đổi số nguyên `100` sang xâu kí tự `\"100\"`."
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "question": "Xét đoạn lệnh:\n```python\nprint(\"Tin\", \"hoc\", \"10\", sep=\"-\", end=\"!\")\n```",
+          "context": "Xét đoạn lệnh:\n```python\nprint(\"Tin\", \"hoc\", \"10\", sep=\"-\", end=\"!\")\n```",
+          "items": [
+            {
+              "id": "a",
+              "text": "Tham số `sep=\"-\"` đặt dấu gạch ngang giữa các từ.",
+              "statement": "Tham số `sep=\"-\"` đặt dấu gạch ngang giữa các từ."
+            },
+            {
+              "id": "b",
+              "text": "Chuỗi kết quả in ra là `Tin-hoc-10!`.",
+              "statement": "Chuỗi kết quả in ra là `Tin-hoc-10!`."
+            },
+            {
+              "id": "c",
+              "text": "Sau khi in xong dấu `!`, con trỏ tự động xuống dòng mới.",
+              "statement": "Sau khi in xong dấu `!`, con trỏ tự động xuống dòng mới."
+            },
+            {
+              "id": "d",
+              "text": "Nếu bỏ `sep=\"-\"`, mặc định giữa các từ là dấu phẩy `,`.",
+              "statement": "Nếu bỏ `sep=\"-\"`, mặc định giữa các từ là dấu phẩy `,`."
+            }
+          ]
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "question": "Kết quả của biểu thức `int(\"25\") + int(7.8)` là bao nhiêu?"
+        },
+        {
+          "id": 2,
+          "question": "Với `a = 5`, `b = 2`, lệnh `print(int(str(a) + str(b)) + 8)` in ra số nào?"
+        },
+        {
+          "id": 3,
+          "question": "Giá trị của `int(True) * 10 + int(False) * 5` là bao nhiêu?"
+        },
+        {
+          "id": 4,
+          "question": "Kết quả của `round(6.6) * 2` là bao nhiêu?"
+        }
+      ]
+    }
+  }
+}

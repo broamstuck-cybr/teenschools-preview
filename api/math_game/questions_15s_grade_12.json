@@ -1,0 +1,560 @@
+{
+  "status": "success",
+  "game": "NỮ HOÀNG TOÁN HỌC",
+  "mode": 15,
+  "grade": "12",
+  "questions": [
+    {
+      "id": 302,
+      "grade": 12,
+      "level": 1,
+      "topic": "Cực trị hàm số",
+      "question": "Cho hàm số f(x) có f'(x₀) = 0 và f''(x₀) < 0. Điểm x₀ là điểm gì của hàm số?",
+      "options": {
+        "A": "Điểm cực đại",
+        "B": "Không phải cực trị",
+        "C": "Điểm uốn",
+        "D": "Điểm cực tiểu"
+      },
+      "answer": "A",
+      "explanation": "Theo quy tắc II tìm cực trị: f'(x₀) = 0 và f''(x₀) < 0 thì x₀ là điểm cực đại của hàm số.",
+      "queen_hint": "Đạo hàm cấp hai âm thể hiện bề lõm quay xuống dưới, đỉnh parabol úp là điểm cực đại."
+    },
+    {
+      "id": 310,
+      "grade": 12,
+      "level": 1,
+      "topic": "Khối đa diện & Thể tích",
+      "question": "Thể tích V của khối chóp có diện tích đáy B và chiều cao h được tính theo công thức:",
+      "options": {
+        "A": "V = B · h",
+        "B": "V = 1/2 · B · h",
+        "C": "V = 4/3 · B · h",
+        "D": "V = 1/3 · B · h"
+      },
+      "answer": "D",
+      "explanation": "Thể tích khối chóp nhọn bằng một phần ba diện tích đáy nhân với chiều cao tương ứng: V = ⅓ B·h.",
+      "queen_hint": "Bất kỳ khối chóp nào có đỉnh nhọn cũng đều có hệ số 1/3 trước tích diện tích đáy và chiều cao."
+    },
+    {
+      "id": 305,
+      "grade": 12,
+      "level": 1,
+      "topic": "Hàm số mũ & logarit",
+      "question": "Đạo hàm của hàm số y = e^(2x) là:",
+      "options": {
+        "A": "e^(2x) / 2",
+        "B": "e^(2x)",
+        "C": "2e^(2x)",
+        "D": "2x e^(2x-1)"
+      },
+      "answer": "C",
+      "explanation": "Theo quy tắc [e^u]' = u' · e^u. Với u = 2x ⇒ u' = 2, ta có đạo hàm là 2e^(2x).",
+      "queen_hint": "Hàm số mũ cơ số tự nhiên e giữ nguyên chính nó nhân thêm đạo hàm của số mũ."
+    },
+    {
+      "id": 307,
+      "grade": 12,
+      "level": 1,
+      "topic": "Nguyên hàm & Tích phân",
+      "question": "Họ nguyên hàm của hàm số f(x) = 3x² là:",
+      "options": {
+        "A": "x³ + C",
+        "B": "6x + C",
+        "C": "x³ / 3 + C",
+        "D": "3x³ + C"
+      },
+      "answer": "A",
+      "explanation": "∫ 3x² dx = 3 · (x³/3) + C = x³ + C.",
+      "queen_hint": "Nguyên hàm là phép toán ngược của đạo hàm: đạo hàm của x³ chính là 3x²!"
+    },
+    {
+      "id": 301,
+      "grade": 12,
+      "level": 1,
+      "topic": "Tính đơn điệu hàm số",
+      "question": "Hàm số y = f(x) có đạo hàm f'(x) > 0 với mọi x ∈ (a; b). Kết luận nào sau đây là đúng?",
+      "options": {
+        "A": "Hàm số đạt cực đại trên khoảng (a; b)",
+        "B": "Hàm số là hàm hằng trên khoảng (a; b)",
+        "C": "Hàm số nghịch biến trên khoảng (a; b)",
+        "D": "Hàm số đồng biến trên khoảng (a; b)"
+      },
+      "answer": "D",
+      "explanation": "Định lý cơ bản về tính đơn điệu: Đạo hàm mang dấu dương trên một khoảng thì hàm số đồng biến (tăng) trên khoảng đó.",
+      "queen_hint": "Đạo hàm dương tượng trưng cho độ dốc đi lên từ trái sang phải."
+    },
+    {
+      "id": 316,
+      "grade": 12,
+      "level": 2,
+      "topic": "Hình học Oxyz",
+      "question": "Một vectơ pháp tuyến của mặt phẳng (P): 2x - 3y + z - 5 = 0 là:",
+      "options": {
+        "A": "n = (2; -3; -5)",
+        "B": "n = (2; 3; 1)",
+        "C": "n = (-3; 1; -5)",
+        "D": "n = (2; -3; 1)"
+      },
+      "answer": "D",
+      "explanation": "Các hệ số trước x, y, z trong phương trình tổng quát Ax + By + Cz + D = 0 chính là tọa độ vectơ pháp tuyến: n = (2; -3; 1).",
+      "queen_hint": "Đọc thẳng các hệ số gắn với x, y, z trong phương trình mặt phẳng."
+    },
+    {
+      "id": 322,
+      "grade": 12,
+      "level": 2,
+      "topic": "Đổi cơ số logarit",
+      "question": "Biểu thức log₂(8) có giá trị bằng:",
+      "options": {
+        "A": "8",
+        "B": "3",
+        "C": "2",
+        "D": "4"
+      },
+      "answer": "B",
+      "explanation": "Vì 8 = 2³ nên log₂(8) = log₂(2³) = 3.",
+      "queen_hint": "Hỏi 2 nâng lên lũy thừa mấy thì bằng 8? Câu trả lời là 3."
+    },
+    {
+      "id": 314,
+      "grade": 12,
+      "level": 2,
+      "topic": "Ứng dụng tích phân tính diện tích",
+      "question": "Diện tích hình phẳng giới hạn bởi đồ thị y = x², trục hoành Ox và hai đường thẳng x = 0, x = 3 bằng:",
+      "options": {
+        "A": "27",
+        "B": "18",
+        "C": "3",
+        "D": "9"
+      },
+      "answer": "D",
+      "explanation": "S = ∫₀³ x² dx = [x³/3]₀³ = 27/3 - 0 = 9.",
+      "queen_hint": "Tích phân của x² là x³/3, thế cận 3 vào ta được 3³ / 3 = 9."
+    },
+    {
+      "id": 317,
+      "grade": 12,
+      "level": 2,
+      "topic": "Phương trình mũ",
+      "question": "Nghiệm của phương trình 2^(x - 1) = 16 là:",
+      "options": {
+        "A": "x = 4",
+        "B": "x = 3",
+        "C": "x = 6",
+        "D": "x = 5"
+      },
+      "answer": "D",
+      "explanation": "Ta có 16 = 2⁴. Phương trình trở thành 2^(x - 1) = 2⁴ ⇔ x - 1 = 4 ⇔ x = 5.",
+      "queen_hint": "Đưa về cùng cơ số 2: 2⁴ = 16, do đó x - 1 phải bằng 4."
+    },
+    {
+      "id": 318,
+      "grade": 12,
+      "level": 2,
+      "topic": "Phương trình logarit",
+      "question": "Nghiệm của phương trình log₃(2x - 1) = 2 là:",
+      "options": {
+        "A": "x = 3.5",
+        "B": "x = 5",
+        "C": "x = 9",
+        "D": "x = 4"
+      },
+      "answer": "B",
+      "explanation": "Điều kiện 2x - 1 > 0 ⇔ x > ½. Phương trình: 2x - 1 = 3² = 9 ⇔ 2x = 10 ⇔ x = 5 (thỏa mãn).",
+      "queen_hint": "Đội mũ cơ số 3 lên: 2x - 1 = 3² = 9, từ đó giải ra x = 5."
+    },
+    {
+      "id": 332,
+      "grade": 12,
+      "level": 3,
+      "topic": "Thể tích khối lăng trụ đứng",
+      "question": "Cho hình lăng trụ đứng ABC.A'B'C' có đáy ABC là tam giác vuông tại A, AB = 3, AC = 4 và cạnh bên AA' = 5. Thể tích V của khối lăng trụ bằng:",
+      "options": {
+        "A": "20",
+        "B": "10",
+        "C": "60",
+        "D": "30"
+      },
+      "answer": "D",
+      "explanation": "Diện tích đáy S_ABC = ½ · AB · AC = ½ · 3 · 4 = 6. Chiều cao lăng trụ h = AA' = 5. Thể tích lăng trụ V = B · h = 6 · 5 = 30.",
+      "queen_hint": "Khối lăng trụ có thể tích bằng diện tích đáy nhân chiều cao (không có hệ số ⅓)."
+    },
+    {
+      "id": 326,
+      "grade": 12,
+      "level": 3,
+      "topic": "Hình học Oxyz nâng cao",
+      "question": "Khoảng cách từ điểm M(1; 2; 3) đến mặt phẳng (P): 2x - y + 2z + 3 = 0 bằng:",
+      "options": {
+        "A": "3",
+        "B": "9",
+        "C": "2",
+        "D": "1"
+      },
+      "answer": "A",
+      "explanation": "d(M, P) = |2(1) - 2 + 2(3) + 3| / √(2² + (-1)² + 2²) = |2 - 2 + 6 + 3| / √(4 + 1 + 4) = |9| / √9 = 9 / 3 = 3.",
+      "queen_hint": "Tử số là trị tuyệt đối 9, mẫu số là độ dài vectơ pháp tuyến √(4 + 1 + 4) = 3."
+    },
+    {
+      "id": 333,
+      "grade": 12,
+      "level": 3,
+      "topic": "Vị trí tương đối mặt cầu & mặt phẳng",
+      "question": "Trong không gian Oxyz, mặt phẳng (P): x + 2y - 2z + 1 = 0 tiếp xúc với mặt cầu (S): (x - 1)² + (y - 2)² + (z + 1)² = R² khi bán kính R bằng:",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "7/3",
+        "D": "8/3"
+      },
+      "answer": "D",
+      "explanation": "Mặt phẳng tiếp xúc với mặt cầu khi và chỉ khi khoảng cách từ tâm I(1; 2; -1) đến mặt phẳng bằng bán kính R: R = d(I, P) = |1 + 2(2) - 2(-1) + 1| / √(1² + 2² + (-2)²) = |1 + 4 + 2 + 1| / √9 = 8 / 3.",
+      "queen_hint": "Điều kiện tiếp xúc là khoảng cách từ tâm mặt cầu đến mặt phẳng bằng đúng bán kính R."
+    },
+    {
+      "id": 331,
+      "grade": 12,
+      "level": 3,
+      "topic": "Số phức nâng cao",
+      "question": "Tập hợp các điểm biểu diễn số phức z thỏa mãn |z - (1 + 2i)| = 3 trên mặt phẳng phức là:",
+      "options": {
+        "A": "Đường tròn tâm I(-1; -2), bán kính R = 3",
+        "B": "Đường tròn tâm I(1; 2), bán kính R = 3",
+        "C": "Đường tròn tâm I(1; 2), bán kính R = 9",
+        "D": "Đường thẳng 2x + y - 3 = 0"
+      },
+      "answer": "B",
+      "explanation": "Đặt z = x + yi. Phương trình |(x - 1) + (y - 2)i| = 3 ⇔ (x - 1)² + (y - 2)² = 3² = 9. Đây là phương trình đường tròn tâm I(1; 2) và bán kính R = 3.",
+      "queen_hint": "|z - z₀| = R biểu diễn tập hợp điểm có khoảng cách tới điểm z₀ bằng bán kính R, tức là một đường tròn."
+    },
+    {
+      "id": 324,
+      "grade": 12,
+      "level": 3,
+      "topic": "Tích phân từng phần",
+      "question": "Giá trị của tích phân I = ∫₀¹ x · e^x dx bằng:",
+      "options": {
+        "A": "e - 1",
+        "B": "2",
+        "C": "e",
+        "D": "1"
+      },
+      "answer": "D",
+      "explanation": "Đặt u = x ⇒ du = dx; dv = e^x dx ⇒ v = e^x. Ta có I = [x e^x]₀¹ - ∫₀¹ e^x dx = (1·e - 0) - [e^x]₀¹ = e - (e - 1) = 1.",
+      "queen_hint": "Dùng tích phân từng phần với quy tắc 'Nhất lô, nhì đa, tam lượng, tứ mũ'. Kết quả rút gọn kỳ diệu đúng bằng 1."
+    }
+  ],
+  "backup_pool": {
+    "easy": [
+      {
+        "id": 306,
+        "grade": 12,
+        "level": 1,
+        "topic": "Hàm số mũ & logarit",
+        "question": "Tập xác định D của hàm số y = ln(x - 3) là:",
+        "options": {
+          "A": "(3; +∞)",
+          "B": "ℝ \\ {3}",
+          "C": "(-∞; 3)",
+          "D": "[3; +∞)"
+        },
+        "answer": "A",
+        "explanation": "Điều kiện xác định của hàm logarit: biểu thức dưới dấu logarit phải dương ngặt: x - 3 > 0 ⇔ x > 3. Vậy D = (3; +∞).",
+        "queen_hint": "Không thể lấy logarit của số 0 hoặc số âm, biểu thức bên trong bắt buộc phải lớn hơn 0."
+      },
+      {
+        "id": 309,
+        "grade": 12,
+        "level": 1,
+        "topic": "Hình học Oxyz",
+        "question": "Trong không gian Oxyz, khoảng cách từ điểm M(1; 2; 2) đến gốc tọa độ O(0; 0; 0) bằng:",
+        "options": {
+          "A": "3",
+          "B": "√5",
+          "C": "5",
+          "D": "9"
+        },
+        "answer": "A",
+        "explanation": "OM = √(x² + y² + z²) = √(1² + 2² + 2²) = √(1 + 4 + 4) = √9 = 3.",
+        "queen_hint": "Độ dài đường chéo hình hộp: căn bậc hai của 1 + 4 + 4 = 9, cho kết quả là 3."
+      },
+      {
+        "id": 308,
+        "grade": 12,
+        "level": 1,
+        "topic": "Hình học Oxyz",
+        "question": "Trong không gian Oxyz, tọa độ của vectơ đơn vị k trên trục Oz là:",
+        "options": {
+          "A": "(1; 1; 1)",
+          "B": "(0; 0; 1)",
+          "C": "(1; 0; 0)",
+          "D": "(0; 1; 0)"
+        },
+        "answer": "B",
+        "explanation": "Các vectơ đơn vị trên hệ trục Oxyz lần lượt là: i = (1; 0; 0) trên Ox, j = (0; 1; 0) trên Oy, và k = (0; 0; 1) trên Oz.",
+        "queen_hint": "Trục cao độ Oz nằm ở vị trí thứ ba nên thành phần thứ ba nhận giá trị 1."
+      },
+      {
+        "id": 303,
+        "grade": 12,
+        "level": 1,
+        "topic": "Đường tiệm cận",
+        "question": "Tiệm cận ngang của đồ thị hàm số y = (2x + 1) / (x - 3) là đường thẳng có phương trình:",
+        "options": {
+          "A": "y = 2",
+          "B": "y = -1/3",
+          "C": "x = 3",
+          "D": "x = 2"
+        },
+        "answer": "A",
+        "explanation": "lim(x → ±∞) (2x + 1)/(x - 3) = 2. Do đó tiệm cận ngang là đường thẳng y = 2.",
+        "queen_hint": "Tiệm cận ngang của hàm phân thức bậc nhất lấy hệ số của x ở tử chia hệ số của x ở mẫu: 2/1 = 2."
+      },
+      {
+        "id": 311,
+        "grade": 12,
+        "level": 1,
+        "topic": "Khối tròn xoay",
+        "question": "Thể tích V của khối cầu có bán kính R được tính theo công thức nào sau đây?",
+        "options": {
+          "A": "V = 4 · πR²",
+          "B": "V = 2 · πR³",
+          "C": "V = 1/3 · πR³",
+          "D": "V = 4/3 · πR³"
+        },
+        "answer": "D",
+        "explanation": "Công thức thể tích khối cầu kinh điển của Archimedes: V = ⁴/₃ πR³.",
+        "queen_hint": "Nhà bác học vĩ đại Archimedes đã yêu cầu khắc hình khối cầu nội tiếp hình trụ lên bia mộ của mình!"
+      },
+      {
+        "id": 304,
+        "grade": 12,
+        "level": 1,
+        "topic": "Đường tiệm cận",
+        "question": "Tiệm cận đứng của đồ thị hàm số y = (x + 1) / (x - 2) là đường thẳng:",
+        "options": {
+          "A": "y = 1",
+          "B": "x = 2",
+          "C": "y = 2",
+          "D": "x = -1"
+        },
+        "answer": "B",
+        "explanation": "Mẫu số bằng 0 tại x = 2 (tử số 2 + 1 = 3 ≠ 0). Giới hạn một bên tiến tới vô cùng nên x = 2 là tiệm cận đứng.",
+        "queen_hint": "Nghiệm của mẫu số không trùng với nghiệm tử số chính là phương trình tiệm cận đứng."
+      }
+    ],
+    "medium": [
+      {
+        "id": 312,
+        "grade": 12,
+        "level": 2,
+        "topic": "Giá trị lớn nhất & nhỏ nhất",
+        "question": "Giá trị lớn nhất của hàm số y = -x² + 4x - 1 trên đoạn [0; 3] bằng:",
+        "options": {
+          "A": "3",
+          "B": "-1",
+          "C": "2",
+          "D": "4"
+        },
+        "answer": "A",
+        "explanation": "Đạo hàm y' = -2x + 4 = 0 ⇔ x = 2 ∈ [0; 3]. Tính các giá trị: y(0) = -1, y(2) = -4 + 8 - 1 = 3, y(3) = -9 + 12 - 1 = 2. Vậy giá trị lớn nhất là 3 tại x = 2.",
+        "queen_hint": "Đỉnh của parabol quay bề lõm xuống dưới đạt cực đại tại x = -b/(2a) = 2, cho giá trị là 3."
+      },
+      {
+        "id": 315,
+        "grade": 12,
+        "level": 2,
+        "topic": "Hình học Oxyz",
+        "question": "Phương trình mặt cầu có tâm I(1; -2; 3) và bán kính R = 2 là:",
+        "options": {
+          "A": "(x + 1)² + (y - 2)² + (z + 3)² = 4",
+          "B": "(x - 1)² + (y + 2)² + (z - 3)² = 2",
+          "C": "(x - 1)² + (y - 2)² + (z - 3)² = 4",
+          "D": "(x - 1)² + (y + 2)² + (z - 3)² = 4"
+        },
+        "answer": "D",
+        "explanation": "Phương trình chính tắc mặt cầu tâm I(a; b; c): (x - a)² + (y - b)² + (z - c)² = R². Thay số: (x - 1)² + (y + 2)² + (z - 3)² = 2² = 4.",
+        "queen_hint": "Nhớ đổi dấu tọa độ tâm khi đưa vào ngoặc và vế phải là R² = 4."
+      },
+      {
+        "id": 319,
+        "grade": 12,
+        "level": 2,
+        "topic": "Số phức cơ bản",
+        "question": "Môđun của số phức z = 3 - 4i bằng:",
+        "options": {
+          "A": "1",
+          "B": "7",
+          "C": "5",
+          "D": "25"
+        },
+        "answer": "C",
+        "explanation": "Môđun của số phức z = a + bi là |z| = √(a² + b²) = √(3² + (-4)²) = √(9 + 16) = √25 = 5.",
+        "queen_hint": "Khoảng cách từ điểm biểu diễn (3; -4) đến gốc tọa độ trên mặt phẳng phức theo Pythagoras."
+      },
+      {
+        "id": 313,
+        "grade": 12,
+        "level": 2,
+        "topic": "Nguyên hàm & Tích phân",
+        "question": "Tích phân I = ∫₀¹ (2x + 1) dx có giá trị bằng:",
+        "options": {
+          "A": "1",
+          "B": "2",
+          "C": "0.5",
+          "D": "3"
+        },
+        "answer": "B",
+        "explanation": "Nguyên hàm F(x) = x² + x. Áp dụng công thức Newton-Leibniz: I = F(1) - F(0) = (1² + 1) - 0 = 2.",
+        "queen_hint": "Diện tích hình thang vuông có hai đáy là f(0) = 1 và f(1) = 3, chiều cao bằng 1: (1 + 3)×1 / 2 = 2."
+      },
+      {
+        "id": 320,
+        "grade": 12,
+        "level": 2,
+        "topic": "Số phức liên hợp",
+        "question": "Số phức liên hợp của số phức z = -2 + 5i là:",
+        "options": {
+          "A": "z̄ = 2 - 5i",
+          "B": "z̄ = 2 + 5i",
+          "C": "z̄ = -2 - 5i",
+          "D": "z̄ = -5 + 2i"
+        },
+        "answer": "C",
+        "explanation": "Số phức liên hợp của z = a + bi là z̄ = a - bi (giữ nguyên phần thực, đổi dấu phần ảo). Vậy z̄ = -2 - 5i.",
+        "queen_hint": "Số phức liên hợp đối xứng với z qua trục thực, chỉ phần ảo đổi dấu."
+      },
+      {
+        "id": 321,
+        "grade": 12,
+        "level": 2,
+        "topic": "Khối nón & Diện tích",
+        "question": "Một hình nón có bán kính đáy r = 3 và đường sinh l = 5. Chiều cao h của hình nón bằng:",
+        "options": {
+          "A": "2",
+          "B": "4",
+          "C": "6",
+          "D": "√34"
+        },
+        "answer": "B",
+        "explanation": "Mối quan hệ giữa đường sinh, bán kính và chiều cao hình nón là l² = h² + r² ⇒ h = √(l² - r²) = √(5² - 3²) = √(25 - 9) = √16 = 4.",
+        "queen_hint": "Bộ ba số Pythagoras kinh điển trong thiết diện qua trục của nón: 3 - 4 - 5."
+      }
+    ],
+    "hard": [
+      {
+        "id": 323,
+        "grade": 12,
+        "level": 3,
+        "topic": "Khảo sát hàm số & Nhận dạng đồ thị",
+        "question": "Đồ thị hàm số y = (ax + b) / (cx + d) có tiệm cận đứng x = 1 và tiệm cận ngang y = 2. Đồ thị đi qua điểm A(0; -1). Khi đó biểu thức a + b + c + d (với c = 1) bằng:",
+        "options": {
+          "A": "5",
+          "B": "1",
+          "C": "-1",
+          "D": "3"
+        },
+        "answer": "D",
+        "explanation": "Với c = 1: TCĐ x = -d/c = -d = 1 ⇒ d = -1. TCN y = a/c = a = 2. Đồ thị qua A(0; -1) ⇒ b/d = -1 ⇒ b/(-1) = -1 ⇒ b = 1. Khi đó a + b + c + d = 2 + 1 + 1 + (-1) = 3.",
+        "queen_hint": "Lần lượt khai thác tiệm cận đứng để tìm d, tiệm cận ngang để tìm a, và điểm cắt trục tung để tìm b."
+      },
+      {
+        "id": 325,
+        "grade": 12,
+        "level": 3,
+        "topic": "Thể tích tròn xoay",
+        "question": "Thể tích khối tròn xoay sinh ra khi quay hình phẳng giới hạn bởi đường y = √x, trục Ox và x = 4 quanh trục Ox là:",
+        "options": {
+          "A": "8",
+          "B": "8π",
+          "C": "16π",
+          "D": "4π"
+        },
+        "answer": "B",
+        "explanation": "Công thức V = π ∫₀⁴ y² dx = π ∫₀⁴ (√x)² dx = π ∫₀⁴ x dx = π [x²/2]₀⁴ = π · (16/2) = 8π.",
+        "queen_hint": "Bình phương của √x chính là x. Tích phân của x từ 0 đến 4 bằng 8, nhân thêm hằng số π."
+      },
+      {
+        "id": 330,
+        "grade": 12,
+        "level": 3,
+        "topic": "Cực trị hàm số có tham số",
+        "question": "Hàm số y = x³ - 3mx² + 3(m² - 1)x + 2 đạt cực tiểu tại x = 2 khi tham số m bằng:",
+        "options": {
+          "A": "m = 1",
+          "B": "m = 3",
+          "C": "m = -1",
+          "D": "m = 2"
+        },
+        "answer": "A",
+        "explanation": "y' = 3x² - 6mx + 3(m² - 1) = 3(x² - 2mx + m² - 1) = 3(x - m - 1)(x - m + 1). Hai nghiệm là x₁ = m - 1 (cực đại) và x₂ = m + 1 (cực tiểu). Để đạt cực tiểu tại x = 2 thì m + 1 = 2 ⇔ m = 1.",
+        "queen_hint": "Vì hệ số bậc 3 dương nên nghiệm lớn hơn (m + 1) chính là điểm cực tiểu."
+      },
+      {
+        "id": 328,
+        "grade": 12,
+        "level": 3,
+        "topic": "Phương trình đường thẳng Oxyz",
+        "question": "Đường thẳng d đi qua điểm M(1; -1; 2) và có VTCP u = (2; 1; -3) có phương trình chính tắc là:",
+        "options": {
+          "A": "(x - 1)/2 = (y + 1)/1 = (z - 2)/(-3)",
+          "B": "(x + 1)/2 = (y - 1)/1 = (z + 2)/(-3)",
+          "C": "(x - 1)/2 = (y - 1)/1 = (z - 2)/3",
+          "D": "(x - 2)/1 = (y - 1)/(-1) = (z + 3)/2"
+        },
+        "answer": "A",
+        "explanation": "Phương trình chính tắc đường thẳng qua M(x₀; y₀; z₀) có VTCP u = (a; b; c): (x - x₀)/a = (y - y₀)/b = (z - z₀)/c. Thay số được (x - 1)/2 = (y + 1)/1 = (z - 2)/(-3).",
+        "queen_hint": "Tọa độ điểm đi qua đổi dấu ở tử số, tọa độ vectơ chỉ phương đặt ở mẫu số."
+      },
+      {
+        "id": 329,
+        "grade": 12,
+        "level": 3,
+        "topic": "Bất phương trình mũ & logarit",
+        "question": "Tập nghiệm S của bất phương trình log₂(x - 1) < 3 là khoảng:",
+        "options": {
+          "A": "(1; 8)",
+          "B": "[1; 9)",
+          "C": "(1; 9)",
+          "D": "(-∞; 9)"
+        },
+        "answer": "C",
+        "explanation": "Điều kiện xác định: x - 1 > 0 ⇔ x > 1. Bất phương trình: log₂(x - 1) < 3 ⇔ x - 1 < 2³ = 8 ⇔ x < 9. Kết hợp điều kiện ta được S = (1; 9).",
+        "queen_hint": "Rất nhiều người quên điều kiện xác định x > 1! Nghiệm phải nằm trong khoảng (1; 9)."
+      },
+      {
+        "id": 334,
+        "grade": 12,
+        "level": 3,
+        "topic": "Toán tối ưu thực tế (GTLN & GTNN)",
+        "question": "Một người nông dân muốn rào một khu vườn hình chữ nhật có một cạnh giáp bờ sông thẳng (không cần rào cạnh này). Biết người đó có 40 mét lưới rào. Diện tích lớn nhất của khu vườn rào được là:",
+        "options": {
+          "A": "400 m²",
+          "B": "100 m²",
+          "C": "150 m²",
+          "D": "200 m²"
+        },
+        "answer": "D",
+        "explanation": "Gọi x là chiều rộng (2 cạnh vuông góc với bờ sông). Chiều dài giáp bờ sông là 40 - 2x. Diện tích S(x) = x(40 - 2x) = -2x² + 40x. Hàm bậc hai đạt cực đại tại x = -40 / (2·(-2)) = 10 m. Khi đó diện tích lớn nhất là S = 10 · (40 - 20) = 200 m².",
+        "queen_hint": "Bài toán tối ưu hóa kinh điển: 2x = 20 m (chiều rộng 10 m) và chiều dài 20 m cho diện tích 200 m²."
+      },
+      {
+        "id": 327,
+        "grade": 12,
+        "level": 3,
+        "topic": "Hình học Oxyz - Tích có hướng",
+        "question": "Cho hai vectơ a = (1; 0; 2) và b = (0; 1; -1). Tích có hướng [a, b] có tọa độ là:",
+        "options": {
+          "A": "(-2; 1; 1)",
+          "B": "(2; 1; 1)",
+          "C": "(2; -1; -1)",
+          "D": "(-2; -1; 1)"
+        },
+        "answer": "A",
+        "explanation": "Tọa độ tích có hướng: x = 0·(-1) - 2·1 = -2; y = 2·0 - 1·(-1) = 1; z = 1·1 - 0·0 = 1. Vậy [a, b] = (-2; 1; 1).",
+        "queen_hint": "Định thức các ma trận con cấp 2 theo quy tắc con cá: (-2; 1; 1)."
+      }
+    ]
+  }
+}

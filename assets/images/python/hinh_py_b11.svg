@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 370" width="100%" height="100%" role="img" aria-label="MÔ HÌNH HÀM (FUNCTION) TRONG PYTHON: ĐỊNH NGHĨA DEF &amp; TRẢ VỀ RETURN">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1326"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="emGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#059669" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="ambGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="roseGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#e11d48" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="vioGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#334155" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#1e293b" stop-opacity="0.12"/>
+    </linearGradient>
+    <marker id="arrSky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrEm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34d399"/>
+    </marker>
+    <marker id="arrAmb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrRose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#fb7185"/>
+    </marker>
+    <marker id="arrSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+  <rect x="2" y="2" width="896" height="366" rx="18" fill="url(#bgGrad)" stroke="#1e293b" stroke-width="2"/>
+  <rect x="2" y="2" width="896" height="58" rx="18" fill="#111c33"/>
+  <rect x="2" y="42" width="896" height="18" fill="#111c33"/>
+  <line x1="2" y1="60" x2="898" y2="60" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="450" y="29" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="17.5" font-weight="800" fill="#f8fafc" letter-spacing="0.6">MÔ HÌNH HÀM (FUNCTION) TRONG PYTHON: ĐỊNH NGHĨA DEF &amp; TRẢ VỀ RETURN</text>
+  <text x="450" y="49" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="500" fill="#94a3b8">Hàm đóng gói khối lệnh giải quyết một nhiệm vụ trọn vẹn để tái sử dụng nhiều lần, giúp mã nguồn gọn và dễ bảo trì</text>
+  
+    <!-- Black-box model -->
+    <rect x="34" y="114" width="186" height="86" rx="12" fill="url(#skyGrad)" stroke="#38bdf8" stroke-width="1.6"/>
+    <text x="127" y="140" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="800" fill="#38bdf8">DỮ LIỆU ĐẦU VÀO</text>
+    <text x="127" y="164" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="13.5" font-weight="700" fill="#ffffff">a = 6,  b = 4</text>
+    <text x="127" y="186" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="11" font-weight="600" fill="#bae6fd">Lời gọi: dien_tich(6, 4)</text>
+
+    <line x1="220" y1="157" x2="286" y2="157" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#arrSky)"/>
+
+    <rect x="292" y="82" width="316" height="150" rx="14" fill="#060b16" stroke="#38bdf8" stroke-width="2"/>
+    <text x="450" y="108" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#e2e8f0">ĐỊNH NGHĨA HÀM (def)</text>
+    <text x="314" y="138" text-anchor="start" font-family="'Fira Code', 'Consolas', monospace" font-size="13" font-weight="700" fill="#38bdf8">def dien_tich(dai, rong):</text>
+    <text x="332" y="164" text-anchor="start" font-family="'Fira Code', 'Consolas', monospace" font-size="13" font-weight="600" fill="#f8fafc">s = dai * rong</text>
+    <text x="332" y="190" text-anchor="start" font-family="'Fira Code', 'Consolas', monospace" font-size="13.5" font-weight="800" fill="#34d399">return s</text>
+    <text x="450" y="219" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="500" fill="#94a3b8">Thân hàm thụt lề • Dấu : cuối dòng def</text>
+
+    <line x1="608" y1="157" x2="674" y2="157" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#arrSky)"/>
+
+    <rect x="680" y="114" width="186" height="86" rx="12" fill="url(#skyGrad)" stroke="#38bdf8" stroke-width="1.6"/>
+    <text x="773" y="140" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="800" fill="#38bdf8">GIÁ TRỊ TRẢ VỀ</text>
+    <text x="773" y="166" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="18" font-weight="800" fill="#ffffff">24</text>
+    <text x="773" y="188" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="11" font-weight="600" fill="#cbd5e1">kq = dien_tich(6, 4)</text>
+
+    <!-- Bottom comparison: return vs no return -->
+    <rect x="34" y="256" width="404" height="92" rx="12" fill="#0d162a" stroke="#334155" stroke-width="1.4"/>
+    <text x="236" y="280" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="800" fill="#38bdf8">HÀM CÓ GIÁ TRỊ TRẢ VỀ (có return)</text>
+    <text x="236" y="304" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#e2e8f0">Trả kết quả về nơi gọi để gán biến / tính tiếp</text>
+    <text x="236" y="328" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="11.5" font-weight="600" fill="#94a3b8">Ví dụ: len(), int(), max(), dien_tich(6, 4)</text>
+
+    <rect x="462" y="256" width="404" height="92" rx="12" fill="#0d162a" stroke="#334155" stroke-width="1.4"/>
+    <text x="664" y="280" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="800" fill="#38bdf8">HÀM KHÔNG TRẢ VỀ GIÁ TRỊ (không return)</text>
+    <text x="664" y="304" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#e2e8f0">Thực hiện hành động (in màn hình...) và trả về None</text>
+    <text x="664" y="328" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="11.5" font-weight="600" fill="#94a3b8">Ví dụ: print(), chao_mung(ten)</text>
+    
+</svg>

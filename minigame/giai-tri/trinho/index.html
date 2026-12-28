@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Siêu Trí Nhớ</title>
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; script-src 'self'; worker-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'">
+    <script src="../chung/theme-boot.js"></script>
+    <link rel="icon" href="../chung/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../chung/arcade-leaderboard.css">
+    <link rel="stylesheet" href="../chung/typing-games.css">
+    <link rel="stylesheet" href="../chung/brain-arcade.css">
+    <link rel="stylesheet" href="assets/app.css">
+    <link rel="stylesheet" href="../chung/rieng.css">
+<meta data-osh-rid="01MASDZ2NR5XB1Y5E10H2RP5M5" data-osh-rid-cap="b4033b0398ca7bcacf0b18472eb008b009ddd0373d71bd87b9cdd826e62495b2"></head>
+<body class="typing-game">
+<main class="tg-main">
+    <header class="tg-top">
+        <h1>Siêu Trí Nhớ</h1>
+        <div class="tg-controls">
+            <div class="tg-segment" role="group" aria-label="Chế độ">
+                <button class="selected" data-mode="ranked" type="button" aria-pressed="true">Một mình</button>
+                <button data-mode="solo" type="button" aria-pressed="false">Solo 1-1</button>
+            </div>
+            <button id="soundButton" class="tg-chip" type="button" aria-pressed="false">Bật tiếng</button>
+        </div>
+    </header>
+    <div id="notice" class="tg-notice" role="status" aria-live="polite" hidden></div>
+
+    <div class="arcade-game-layout tg-layout">
+        <section id="playArea" class="ba-play tm-play" aria-label="Khu vực chơi">
+<section id="roomPanel" class="tg-room" aria-label="Phòng Solo 1-1" hidden>
+    <div class="tg-room-row" data-room-lobby>
+        <button class="tg-primary" type="button" data-room-create>Tạo phòng</button>
+        <label class="tg-visually-hidden" for="roomCode">Mã phòng</label>
+        <input id="roomCode" maxlength="6" placeholder="Mã phòng" autocomplete="off" spellcheck="false" data-room-code>
+        <button type="button" data-room-join>Vào phòng</button>
+    </div>
+    <div class="tg-room-row" data-room-active hidden>
+        <span>Phòng <strong data-room-label></strong></span>
+        <button type="button" data-room-copy>Sao chép lời mời</button>
+        <div class="tg-segment" role="group" aria-label="Thời gian mỗi ván" data-room-duration hidden>
+            <button type="button" data-seconds="60" aria-pressed="false">1 phút</button>
+            <button type="button" data-seconds="180" aria-pressed="false">3 phút</button>
+        </div>
+        <button class="tg-primary" type="button" data-room-ready>Sẵn sàng</button>
+        <button type="button" data-room-leave>Rời phòng</button>
+    </div>
+    <div class="tg-room-players" data-room-players></div>
+    <p class="tg-room-status" role="status" aria-live="polite" data-room-status></p>
+</section>
+            <dl class="ba-hud">
+                <div><dt id="scoreLabelTitle">Điểm</dt><dd id="scoreLabel">0</dd></div>
+                <div><dt id="levelLabelTitle">Màn</dt><dd id="levelLabel">0</dd></div>
+                <div><dt id="livesLabelTitle">Mạng</dt><dd id="livesLabel">0</dd></div>
+                <div class="ba-hud-extra"><dt id="hitsLabelTitle">Đã qua</dt><dd id="hitsLabel">0</dd></div>
+            </dl>
+            <div id="stage" class="ba-stage tm-stage">
+                <div class="tm-view" aria-hidden="true"><i id="viewBar"></i></div>
+                <div id="board" class="tm-board" role="grid" aria-label="Lưới 8 × 5: nhớ vị trí các số rồi bấm lại theo thứ tự 1, 2, 3…"></div>
+                <div id="banner" class="ba-banner" aria-hidden="true" hidden></div>
+                <div id="overlay" class="ba-overlay">
+                    <div class="ba-overlay-card">
+                        <h2 id="overlayTitle">Sẵn sàng?</h2>
+                        <p id="overlayText"></p>
+                        <dl id="overlayStats" class="ba-stats" hidden></dl>
+                        <p id="saveStatus" class="ba-save" role="status" aria-live="polite"></p>
+                        <button id="startButton" class="tg-primary" type="button">Bắt đầu</button>
+                    </div>
+                </div>
+            </div>
+            <div class="ba-controls">
+                <p id="hint" class="ba-hint ba-grow">Nhớ vị trí các số rồi bấm 1, 2, 3… theo đúng thứ tự.</p>
+                <button id="resignButton" class="tg-chip ba-resign" type="button" hidden>Nhận thua</button>
+                <button id="fullButton" class="tg-chip ba-full" type="button" aria-pressed="false" title="Toàn màn hình" aria-label="Toàn màn hình">⛶</button>
+            </div>
+        </section>
+
+        <aside id="topView" class="arcade-ranking tg-ranking" aria-labelledby="rankingTitle">
+            <header class="arcade-ranking-heading"><h2 id="rankingTitle">Kỷ lục của bạn</h2><button data-ranking-refresh type="button" aria-label="Đọc lại kỷ lục">↻</button></header>
+            <p data-ranking-own class="arcade-ranking-own"></p>
+            <div data-ranking-scroll class="arcade-ranking-scroll" tabindex="0" role="region" aria-label="Danh sách kỷ lục"><table><colgroup><col><col><col></colgroup><thead><tr><th scope="col">#</th><th scope="col">Lúc chơi</th><th scope="col">Điểm</th></tr></thead><tbody data-ranking-body></tbody></table></div>
+            <p data-ranking-status class="arcade-ranking-status" role="status" aria-live="polite"></p>
+        </aside>
+    </div>
+</main>
+<script id="gameConfig" type="application/json">{"userId":1,"csrf":"","guest":false}</script>
+<script type="module" src="main.mjs"></script>
+</body>
+</html>

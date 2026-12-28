@@ -1,0 +1,883 @@
+{
+  "id": 8,
+  "slug": "cac-lenh-lam-viec-voi-danh-sach",
+  "number": "08",
+  "title": "Các lệnh và phương thức làm việc với Danh sách",
+  "subtitle": "Toán tử in, duyệt for x in a, thêm/xóa (append, insert, remove, pop, del, clear), sort và cắt lát",
+  "category": "CHƯƠNG 3: DANH SÁCH & XÂU KÍ TỰ",
+  "sgk_ref": "SGK Tin học 10 KNTT – Bài 23",
+  "xp": 80,
+  "summary": "Thành thạo trọn bộ lệnh và phương thức thao tác trên list: kiểm tra thuộc tập (in), duyệt phần tử, thêm (append/insert), xóa (remove/pop/del/clear), thống kê (sum/min/max/count), sắp xếp và cắt lát.",
+  "objectives": {
+    "knowledge": [
+      "Hiểu cách sử dụng toán tử `in` và vòng lặp `for x in a:` duyệt trực tiếp từng phần tử của danh sách.",
+      "Phân biệt rõ nhóm phương thức thêm (`append`, `insert`), xóa (`remove`, `pop`, `del`, `clear`), sắp xếp (`sort`/`sorted`) và cắt lát (`a[start:stop:step]`)."
+    ],
+    "skills": [
+      "Giải được các bài toán thực tế trên danh sách: lọc chẵn/lẻ, loại bỏ phần tử trùng lặp, sắp xếp, thống kê và chèn/xóa phần tử."
+    ],
+    "attitude": [
+      "Biết tận dụng các công cụ có sẵn chuẩn Pythonic để viết chương trình ngắn gọn và ít lỗi."
+    ]
+  },
+  "theory_sections": [
+    {
+      "heading": "1. Bản đồ các thao tác & phương thức quan trọng với Danh sách",
+      "content": "<p class=\"leading-relaxed\">Python trang bị nhiều toán tử và phương thức tích hợp giúp thao tác với <code>list</code> cực kỳ linh hoạt mà không cần viết vòng lặp phức tạp:</p><figure class=\"my-4 p-3 rounded-2xl bg-slate-950/90 border border-slate-800/90 text-center\"><img src=\"assets/images/python/hinh_py_b08.svg\" alt=\"Hình 8.1: Bản đồ 4 nhóm thao tác và phương thức xử lý Danh sách (list)\" class=\"mx-auto rounded-xl max-w-full shadow-lg\" loading=\"lazy\"><figcaption class=\"caption-text italic text-slate-400 mt-2\">Hình 8.1: Bản đồ 4 nhóm thao tác và phương thức xử lý Danh sách (list)</figcaption></figure>"
+    },
+    {
+      "heading": "2. Những điểm cần đặc biệt lưu ý khi dùng phương thức list",
+      "content": "<ul class=\"list-disc pl-5 space-y-1.5 text-slate-200\"><li><strong><code>remove(x)</code> vs <code>del a[i]</code> / <code>pop(i)</code>:</strong> <code>remove(x)</code> xóa theo <em>giá trị</em> (và chỉ xóa lần xuất hiện đầu tiên; báo <code>ValueError</code> nếu không có); còn <code>del</code> và <code>pop</code> xóa theo <em>chỉ số</em>.</li><li><strong><code>a.sort()</code> vs <code>sorted(a)</code>:</strong> <code>a.sort()</code> sắp xếp tại chỗ và trả về <code>None</code>; <code>sorted(a)</code> trả về danh sách mới giữ nguyên bản gốc.</li><li><strong>Cắt lát (Slicing):</strong> <code>a[start:stop]</code> lấy từ <code>start</code> đến <code>stop - 1</code>; đảo ngược nhanh: <code>a[::-1]</code>.</li></ul>",
+      "code_sample": "# Lọc số chẵn và sắp xếp tăng dần\na = list(map(int, input().split()))\nchan = []\nfor x in a:\n    if x % 2 == 0:\n        chan.append(x)\nchan.sort()\nprint(\"Cac so chan tang dan:\", chan)\nprint(\"Tong:\", sum(chan), \"| Max:\", max(chan) if chan else None)",
+      "sample_stdin": "9 4 7 2 10 3 6\n",
+      "sample_output": "Cac so chan tang dan: [2, 4, 6, 10]\nTong: 22 | Max: 10"
+    }
+  ],
+  "practice": {
+    "code_samples": [
+      {
+        "title": "Code mẫu 1: Loại bỏ phần tử trùng lặp giữ nguyên thứ tự",
+        "description": "Kết hợp toán tử `not in` và phương thức `append()`.",
+        "code": "a = list(map(int, input().split()))\nkq = []\nfor x in a:\n    if x not in kq:\n        kq.append(x)\nprint(*kq)",
+        "sample_stdin": "4 2 4 7 2 9 7\n",
+        "output": "4 2 7 9"
+      },
+      {
+        "title": "Code mẫu 2: Chèn, xóa và cắt lát danh sách",
+        "description": "Minh họa thao tác insert, remove và slicing.",
+        "code": "ds = [10, 20, 30, 40]\nds.insert(2, 25)\nds.append(50)\nif 20 in ds:\n    ds.remove(20)\nprint(\"Danh sach:\", ds)\nprint(\"3 phan tu dau:\", ds[:3])",
+        "sample_stdin": "",
+        "output": "Danh sach: [10, 25, 30, 40, 50]\n3 phan tu dau: [10, 25, 30]"
+      }
+    ],
+    "exercises": [
+      {
+        "id": 1,
+        "level": "Mức 1 (Nhận biết)",
+        "title": "Bài 1: Kiểm tra tồn tại và đếm số lần xuất hiện",
+        "description": "Dòng 1 nhập danh sách số nguyên; dòng 2 nhập số nguyên `x`. In dòng 1 là `CO` hoặc `KHONG` (tùy `x` có trong danh sách hay không), dòng 2 là số lần xuất hiện của `x`.",
+        "sample_input": "3 5 2 5 8 5\n5",
+        "sample_output": "CO\n3",
+        "starter_code": "a = list(map(int, input().split()))\nx = int(input())\n# Dùng toán tử in và phương thức count():\n",
+        "hint": "print(\"CO\" if x in a else \"KHONG\"); print(a.count(x))",
+        "test_cases": [
+          {
+            "input": "3 5 2 5 8 5\n5\n",
+            "expected": "CO\n3"
+          },
+          {
+            "input": "1 2 3 4\n9\n",
+            "expected": "KHONG\n0"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "level": "Mức 2 (Thông hiểu)",
+        "title": "Bài 2: Tách danh sách chẵn và lẻ",
+        "description": "Nhập 1 dòng gồm các số nguyên. In dòng 1 là các số chẵn (nếu rỗng in `RONG`), dòng 2 là các số lẻ (nếu rỗng in `RONG`), giữ đúng thứ tự ban đầu.",
+        "sample_input": "5 2 8 3 1 6",
+        "sample_output": "2 8 6\n5 3 1",
+        "starter_code": "a = list(map(int, input().split()))\nchan, le = [], []\n# Tách chẵn và lẻ bằng append():\n",
+        "hint": "Nếu len(chan) > 0 thì print(*chan) ngược lại print(\"RONG\").",
+        "test_cases": [
+          {
+            "input": "5 2 8 3 1 6\n",
+            "expected": "2 8 6\n5 3 1"
+          },
+          {
+            "input": "2 4 6\n",
+            "expected": "2 4 6\nRONG"
+          },
+          {
+            "input": "7 9\n",
+            "expected": "RONG\n7 9"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "level": "Mức 3 (Vận dụng thấp)",
+        "title": "Bài 3: Sắp xếp tăng dần và tìm phần tử lớn thứ hai",
+        "description": "Nhập 1 dòng gồm ít nhất 2 số nguyên đôi một khác nhau. In dòng 1 là danh sách sau khi sắp xếp tăng dần, dòng 2 là số lớn thứ hai.",
+        "sample_input": "14 5 22 9 18",
+        "sample_output": "5 9 14 18 22\n18",
+        "starter_code": "a = list(map(int, input().split()))\n# Sắp xếp a tăng dần và in a[-2]:\n",
+        "hint": "Gọi a.sort(); in *a và a[-2].",
+        "test_cases": [
+          {
+            "input": "14 5 22 9 18\n",
+            "expected": "5 9 14 18 22\n18"
+          },
+          {
+            "input": "-10 -3 -7\n",
+            "expected": "-10 -7 -3\n-7"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "level": "Mức 4 (Vận dụng)",
+        "title": "Bài 4: Loại bỏ phần tử trùng lặp giữ nguyên thứ tự",
+        "description": "Nhập 1 dòng các số nguyên. Loại bỏ các phần tử bị lặp lại (chỉ giữ lần xuất hiện đầu tiên) và in kết quả cách nhau bằng 1 dấu cách.",
+        "sample_input": "4 7 4 2 7 9 2 1",
+        "sample_output": "4 7 2 9 1",
+        "starter_code": "a = list(map(int, input().split()))\n# Lọc phần tử chưa xuất hiện vào danh sách mới:\n",
+        "hint": "Dùng kq = []; for x in a: if x not in kq: kq.append(x).",
+        "test_cases": [
+          {
+            "input": "4 7 4 2 7 9 2 1\n",
+            "expected": "4 7 2 9 1"
+          },
+          {
+            "input": "5 5 5\n",
+            "expected": "5"
+          },
+          {
+            "input": "1 2 3\n",
+            "expected": "1 2 3"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "level": "Mức 5 (Vận dụng cao)",
+        "title": "Bài 5: Xóa toàn bộ số âm và tính tổng k phần tử lớn nhất",
+        "description": "Dòng 1 nhập danh sách số nguyên; dòng 2 nhập số nguyên dương `k`. Loại bỏ hết mọi số âm (`< 0`), sắp xếp các số còn lại giảm dần rồi tính tổng `k` phần tử lớn nhất (nếu ít hơn `k` phần tử thì tính tổng tất cả).",
+        "sample_input": "5 -3 12 -8 9 4 7\n3",
+        "sample_output": "28",
+        "starter_code": "a = list(map(int, input().split()))\nk = int(input())\n# Lọc số >= 0, sắp giảm dần, cắt lấy [:k] và tính tổng:\n",
+        "hint": "duong = [x for x in a if x >= 0]; duong.sort(reverse=True); print(sum(duong[:k]))",
+        "test_cases": [
+          {
+            "input": "5 -3 12 -8 9 4 7\n3\n",
+            "expected": "28"
+          },
+          {
+            "input": "-1 -5 10 2\n5\n",
+            "expected": "12"
+          },
+          {
+            "input": "-4 -9 -2\n2\n",
+            "expected": "0"
+          }
+        ]
+      }
+    ]
+  },
+  "exam": {
+    "mcq_questions": [
+      {
+        "id": 1,
+        "question": "Toán tử `in` khi dùng với danh sách (ví dụ `5 in [1, 3, 5, 7]`) trả về kết quả gì?",
+        "options": [
+          "[5]",
+          "True (vì 5 có mặt trong danh sách)",
+          "2 (vị trí của số 5)",
+          "5"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 2,
+        "question": "Phương thức `a.append(x)` thực hiện thao tác nào trên danh sách `a`?",
+        "options": [
+          "Thêm phần tử x vào CUỐI danh sách a",
+          "Xóa phần tử x khỏi danh sách a",
+          "Sắp xếp danh sách a",
+          "Chèn phần tử x vào ĐẦU danh sách a"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 3,
+        "question": "Phương thức `a.insert(k, x)` có tác dụng gì?",
+        "options": [
+          "Ghi đè thay thế phần tử tại chỉ số k",
+          "Xóa phần tử tại chỉ số k",
+          "Chèn phần tử x vào tại chỉ số k (đẩy các phần tử từ k trở đi sang phải)",
+          "Tìm chỉ số k của phần tử x"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 4,
+        "question": "Phương thức `a.remove(x)` thực hiện điều gì?",
+        "options": [
+          "Xóa phần tử ĐẦU TIÊN có giá trị bằng x trong danh sách",
+          "Xóa phần tử tại chỉ số x",
+          "Xóa tất cả mọi phần tử có giá trị bằng x",
+          "Xóa toàn bộ danh sách thành rỗng"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 5,
+        "question": "Lệnh `del a[1]` trên danh sách `a = [10, 20, 30, 40]` làm `a` trở thành gì?",
+        "options": [
+          "[20, 30, 40]",
+          "[10, 20, 40]",
+          "[10, 20, 30]",
+          "[10, 30, 40]"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 6,
+        "question": "Phương thức `a.clear()` thực hiện thao tác nào?",
+        "options": [
+          "Xóa phần tử cuối cùng",
+          "Sắp xếp danh sách giảm dần",
+          "Xóa các số 0 trong danh sách",
+          "Xóa toàn bộ các phần tử, biến danh sách `a` thành danh sách rỗng `[]`"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 7,
+        "question": "Phương thức `a.pop()` (không truyền đối số) làm gì?",
+        "options": [
+          "Thêm phần tử vào cuối",
+          "Đảo ngược danh sách",
+          "Xóa phần tử CUỐI CÙNG của danh sách và trả về chính giá trị phần tử đó",
+          "Xóa phần tử đầu tiên"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 8,
+        "question": "Cho `a = [10, 20, 30]`. Sau `a.append(40)` và `a.remove(20)`, danh sách `a` là gì?",
+        "options": [
+          "[40, 10, 30]",
+          "[10, 20, 40]",
+          "[10, 30, 40]",
+          "[20, 30, 40]"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 9,
+        "question": "Câu lệnh duyệt trực tiếp từng GIÁ TRỊ phần tử của danh sách `ds` ngắn gọn nhất trong Python là gì?",
+        "options": [
+          "for x in ds:",
+          "for x to ds:",
+          "while x in ds:",
+          "for each x of ds:"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 10,
+        "question": "Cho `a = [5, 2, 9, 1]`. Lệnh `a.sort()` làm danh sách `a` trở thành gì?",
+        "options": [
+          "[1, 2, 5, 9]",
+          "[5, 2, 9, 1]",
+          "Trả về 9",
+          "[9, 5, 2, 1]"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 11,
+        "question": "Để sắp xếp danh sách `a` theo thứ tự GIẢM DẦN tại chỗ, ta viết lệnh nào?",
+        "options": [
+          "a.sort(desc=True)",
+          "a.sort(reverse=True)",
+          "a.reverse_sort()",
+          "a.sort(-1)"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 12,
+        "question": "Cho `a = [10, 20, 30, 40, 50]`. Phép cắt lát (slicing) `a[1:4]` trả về danh sách nào?",
+        "options": [
+          "[10, 20, 30, 40]",
+          "[20, 30, 40]",
+          "[30, 40]",
+          "[20, 30, 40, 50]"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 13,
+        "question": "Cho `a = [1, 2, 3, 2, 4, 2]`. Phương thức `a.count(2)` trả về giá trị nào?",
+        "options": [
+          "2",
+          "6",
+          "3",
+          "1"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 14,
+        "question": "Cho `a = [4, 7, 2, 9]`. Ba hàm có sẵn `sum(a)`, `min(a)`, `max(a)` lần lượt trả về các giá trị nào?",
+        "options": [
+          "20, 2 và 7",
+          "22, 4 và 9",
+          "22, 2 và 9",
+          "4, 2 và 9"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 15,
+        "question": "Điều gì xảy ra khi gọi `a.remove(99)` mà số `99` KHÔNG có trong danh sách `a`?",
+        "options": [
+          "Danh sách không đổi và không báo lỗi",
+          "Python báo lỗi ValueError",
+          "Danh sách bị xóa hết",
+          "Python tự thêm 99 vào danh sách"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 16,
+        "question": "Cho `a = [1, 2, 3]`. Sự khác nhau giữa `a.append([4, 5])` và `a.extend([4, 5])` là gì?",
+        "options": [
+          "append xóa phần tử còn extend thêm phần tử",
+          "Cả hai cho kết quả hoàn toàn giống nhau",
+          "extend báo lỗi cú pháp",
+          "append thêm cả list [4, 5] như 1 phần tử; extend nối rời từng phần tử 4 và 5 vào cuối a"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 17,
+        "question": "Phép cắt lát `a[::-1]` trên danh sách `a = [1, 2, 3, 4]` tạo ra danh sách mới nào?",
+        "options": [
+          "[3, 2, 1]",
+          "[1, 2, 3, 4]",
+          "[4]",
+          "[4, 3, 2, 1]"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 18,
+        "question": "Cho `a = [10, 20, 30, 40]`. Lệnh `a.index(30)` trả về kết quả nào?",
+        "options": [
+          "2",
+          "3",
+          "True",
+          "30"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 19,
+        "question": "Biểu thức `7 not in [2, 4, 6, 8]` trả về giá trị nào?",
+        "options": [
+          "True",
+          "None",
+          "False",
+          "7"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 20,
+        "question": "Cho `a = [1, 2, 3]`. Sau lệnh `a.insert(0, 99)`, phần tử `a[0]` có giá trị là bao nhiêu?",
+        "options": [
+          "3",
+          "1",
+          "99",
+          "0"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 21,
+        "question": "Điểm khác biệt giữa `a.sort()` và `sorted(a)` là gì?",
+        "options": [
+          "sorted(a) chỉ sắp xếp được số âm",
+          "Cả hai đều trả về None",
+          "a.sort() không thay đổi list a",
+          "a.sort() sắp xếp trực tiếp làm thay đổi list a (trả về None); sorted(a) trả về một list mới đã sắp xếp và giữ nguyên a"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 22,
+        "question": "Cho `a = [1, 2, 3, 4, 5]`. Lệnh `a[:3]` trả về danh sách nào?",
+        "options": [
+          "[1, 2, 3]",
+          "[4, 5]",
+          "[1, 2, 3, 4]",
+          "[3, 4, 5]"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 23,
+        "question": "Cho `a = [2, 5, 8]`. Sau hai lệnh `x = a.pop()` và `a.append(x * 2)`, danh sách `a` là gì?",
+        "options": [
+          "[2, 10, 8]",
+          "[2, 5, 8, 16]",
+          "[4, 5, 8]",
+          "[2, 5, 16]"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 24,
+        "question": "Biểu thức list comprehension `[x * 2 for x in [1, 2, 3]]` tạo ra danh sách nào?",
+        "options": [
+          "[1, 4, 9]",
+          "[2, 4, 6]",
+          "[1, 2, 3, 1, 2, 3]",
+          "12"
+        ],
+        "level": "Hiểu"
+      }
+    ],
+    "true_false_questions": [
+      {
+        "id": 1,
+        "question": "Xét các phương thức thêm và xóa phần tử trên danh sách `a = [10, 20, 30, 20]`:",
+        "context": "Xét các phương thức thêm và xóa phần tử trên danh sách `a = [10, 20, 30, 20]`:",
+        "items": [
+          {
+            "id": "a",
+            "text": "Sau `a.remove(20)`, danh sách trở thành `[10, 30, 20]` (chỉ xóa số 20 đầu tiên).",
+            "statement": "Sau `a.remove(20)`, danh sách trở thành `[10, 30, 20]` (chỉ xóa số 20 đầu tiên)."
+          },
+          {
+            "id": "b",
+            "text": "Sau `a.append(50)`, số `50` được thêm vào cuối danh sách.",
+            "statement": "Sau `a.append(50)`, số `50` được thêm vào cuối danh sách."
+          },
+          {
+            "id": "c",
+            "text": "Lệnh `del a[0]` xóa phần tử có giá trị bằng 0 khỏi danh sách.",
+            "statement": "Lệnh `del a[0]` xóa phần tử có giá trị bằng 0 khỏi danh sách."
+          },
+          {
+            "id": "d",
+            "text": "Lệnh `a.clear()` xóa toàn bộ phần tử làm `len(a)` trở về 0.",
+            "statement": "Lệnh `a.clear()` xóa toàn bộ phần tử làm `len(a)` trở về 0."
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "question": "Cho đoạn mã xử lý danh sách:\n```python\na = [4, 1, 7, 2, 9]\na.sort()\nb = a[1:4]\n```",
+        "context": "Cho đoạn mã xử lý danh sách:\n```python\na = [4, 1, 7, 2, 9]\na.sort()\nb = a[1:4]\n```",
+        "items": [
+          {
+            "id": "a",
+            "text": "Sau `a.sort()`, danh sách `a` là `[1, 2, 4, 7, 9]`.",
+            "statement": "Sau `a.sort()`, danh sách `a` là `[1, 2, 4, 7, 9]`."
+          },
+          {
+            "id": "b",
+            "text": "Danh sách `b` có giá trị là `[2, 4, 7]`.",
+            "statement": "Danh sách `b` có giá trị là `[2, 4, 7]`."
+          },
+          {
+            "id": "c",
+            "text": "Giá trị của `sum(b)` bằng `13`.",
+            "statement": "Giá trị của `sum(b)` bằng `13`."
+          },
+          {
+            "id": "d",
+            "text": "Biểu thức `9 in b` có giá trị là `True`.",
+            "statement": "Biểu thức `9 in b` có giá trị là `True`."
+          }
+        ]
+      }
+    ],
+    "short_answer_questions": [
+      {
+        "id": 1,
+        "question": "Cho `a = [5, 10, 15, 20]`. Sau `a.append(25); a.pop(1); print(sum(a))`, kết quả in ra là bao nhiêu?"
+      },
+      {
+        "id": 2,
+        "question": "Cho `a = [3, 1, 3, 5, 3, 2]`. Giá trị của `a.count(3) * max(a)` là bao nhiêu?"
+      },
+      {
+        "id": 3,
+        "question": "Cho `a = [10, 20, 30, 40, 50]`. Tổng các phần tử trong lát cắt `a[1:4]` bằng bao nhiêu?"
+      },
+      {
+        "id": 4,
+        "question": "Cho `a = [8, 3, 12, 5]`. Sau `a.insert(2, 10); a.remove(3)`, phần tử `a[2]` có giá trị là bao nhiêu?"
+      }
+    ]
+  },
+  "homework": {
+    "essay": [
+      {
+        "id": 1,
+        "title": "Bài 1: Chèn một số vào đúng vị trí trong danh sách đã sắp xếp",
+        "description": "Dòng 1 nhập danh sách số nguyên đã tăng dần; dòng 2 nhập số nguyên `x`. Chèn `x` vào danh sách sao cho vẫn giữ nguyên thứ tự tăng dần rồi in ra.",
+        "question": "Dòng 1 nhập danh sách số nguyên đã tăng dần; dòng 2 nhập số nguyên `x`. Chèn `x` vào danh sách sao cho vẫn giữ nguyên thứ tự tăng dần rồi in ra.",
+        "sample_input": "2 5 9 14\n7\n",
+        "sample_output": "2 5 7 9 14",
+        "hint": "Có thể append(x) rồi sort(), hoặc tìm vị trí đầu tiên >= x rồi insert()."
+      },
+      {
+        "id": 2,
+        "title": "Bài 2: Xóa toàn bộ các số có giá trị bằng X",
+        "description": "Dòng 1 nhập danh sách số nguyên; dòng 2 nhập `x`. Xóa hết mọi số bằng `x` và in danh sách còn lại (nếu rỗng in `RONG`).",
+        "question": "Dòng 1 nhập danh sách số nguyên; dòng 2 nhập `x`. Xóa hết mọi số bằng `x` và in danh sách còn lại (nếu rỗng in `RONG`).",
+        "sample_input": "3 5 3 8 3 1\n3\n",
+        "sample_output": "5 8 1",
+        "hint": "kq = [v for v in a if v != x]"
+      },
+      {
+        "id": 3,
+        "title": "Bài 3: Xoay vòng danh sách sang phải k bước",
+        "description": "Dòng 1 nhập danh sách số nguyên; dòng 2 nhập `k >= 0`. Dịch chuyển `k` phần tử cuối lên đầu danh sách bằng cắt lát.",
+        "question": "Dòng 1 nhập danh sách số nguyên; dòng 2 nhập `k >= 0`. Dịch chuyển `k` phần tử cuối lên đầu danh sách bằng cắt lát.",
+        "sample_input": "1 2 3 4 5\n2\n",
+        "sample_output": "4 5 1 2 3",
+        "hint": "k = k % len(a); kq = a[-k:] + a[:-k] nếu k > 0."
+      }
+    ],
+    "exam": {
+      "mcq_questions": [
+        {
+          "id": 1,
+          "question": "Cho `a = [1, 2, 3]`. Lệnh `a.append(4)` làm `len(a)` tăng lên mấy?",
+          "options": [
+            "1",
+            "5",
+            "4",
+            "3"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 2,
+          "question": "Lệnh `x = [10, 20, 30].pop(0)` gán giá trị nào cho `x`?",
+          "options": [
+            "10",
+            "20",
+            "[20, 30]",
+            "30"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 3,
+          "question": "Cho `a = [5, 3, 8, 1]`. Lệnh `a.reverse()` biến `a` thành gì?",
+          "options": [
+            "[1, 8, 3, 5]",
+            "[8, 5, 3, 1]",
+            "[5, 3, 8, 1]",
+            "[1, 3, 5, 8]"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 4,
+          "question": "Biểu thức `15 in [5, 10, 15, 20]` trả về gì?",
+          "options": [
+            "False",
+            "True",
+            "15",
+            "2"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 5,
+          "question": "Cho `a = [2, 4, 6, 8, 10]`. Lát cắt `a[::2]` trả về danh sách nào?",
+          "options": [
+            "[4, 8]",
+            "[6, 8, 10]",
+            "[2, 4]",
+            "[2, 6, 10]"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 6,
+          "question": "Để tạo bản sao độc lập (không cùng tham chiếu bộ nhớ) của danh sách `a`, ta dùng cách nào?",
+          "options": [
+            "b = a.sort()",
+            "b = a.clear()",
+            "b = a.copy() hoặc b = a[:]",
+            "b = a"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 7,
+          "question": "Cho `a = [1, 2, 3]`; `b = a`; `b.append(4)`. Khi đó `a` có giá trị là gì?",
+          "options": [
+            "[1, 2, 3, 4]",
+            "[1, 2, 3]",
+            "Lỗi",
+            "[4]"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 8,
+          "question": "Cho `a = [7, 2, 9, 2, 5]`. Lệnh `a.index(2)` trả về bao nhiêu?",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "0"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 9,
+          "question": "Hàm `sum([1.5, 2.5, 3.0])` trả về giá trị nào?",
+          "options": [
+            "7.0",
+            "7",
+            "6",
+            "Lỗi"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 10,
+          "question": "Cho `a = [10, 20, 30, 40]`. Lệnh `a[-2:]` trả về danh sách nào?",
+          "options": [
+            "[20, 30]",
+            "[30, 40]",
+            "[10, 20]",
+            "[40, 30]"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 11,
+          "question": "Đoạn mã nào xóa TẤT CẢ các phần tử có giá trị `0` khỏi danh sách `a`?",
+          "options": [
+            "del a[0]",
+            "a.pop(0)",
+            "while 0 in a:\n    a.remove(0)",
+            "a.remove(0)"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 12,
+          "question": "Cho `a = [4, 2, 8]`. Kết quả của `max(a) - min(a)` là bao nhiêu?",
+          "options": [
+            "2",
+            "8",
+            "4",
+            "6"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 13,
+          "question": "Lệnh `del a[1:3]` với `a = [10, 20, 30, 40, 50]` cho kết quả nào?",
+          "options": [
+            "[10, 50]",
+            "[10, 20, 50]",
+            "[10, 40, 50]",
+            "[20, 30]"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 14,
+          "question": "Để chèn số `0` vào ĐẦU danh sách `a`, ta dùng lệnh nào?",
+          "options": [
+            "a.add(0)",
+            "a.insert(0, 0)",
+            "a.push(0)",
+            "a.append(0)"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 15,
+          "question": "Biểu thức `[x for x in [1, 2, 3, 4, 5] if x % 2 == 0]` tạo ra danh sách nào?",
+          "options": [
+            "[0, 0]",
+            "[1, 3, 5]",
+            "[2, 4, 6]",
+            "[2, 4]"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 16,
+          "question": "Nếu gọi `[].pop()` trên danh sách rỗng thì xảy ra lỗi gì?",
+          "options": [
+            "Trả về None",
+            "ValueError",
+            "TypeError",
+            "IndexError: pop from empty list"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 17,
+          "question": "Cho `a = [\"cam\", \"tao\", \"xoai\"]`. Biểu thức `\"le\" not in a` có giá trị là gì?",
+          "options": [
+            "True",
+            "False",
+            "None",
+            "-1"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 18,
+          "question": "Cho `a = [1, 2, 3]`. Lệnh `a.insert(100, 9)` (chỉ số chèn lớn hơn độ dài) sẽ làm gì?",
+          "options": [
+            "Không làm gì cả",
+            "Chèn số 9 vào cuối danh sách: [1, 2, 3, 9]",
+            "Chèn vào đầu",
+            "Báo lỗi IndexError"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 19,
+          "question": "Cho `a = [5, 1, 9, 3]`. Giá trị của `sorted(a)[-2]` (số lớn thứ hai) là bao nhiêu?",
+          "options": [
+            "1",
+            "9",
+            "3",
+            "5"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 20,
+          "question": "Để loại bỏ các phần tử trùng lặp mà vẫn GIỮ NGUYÊN THỨ TỰ xuất hiện ban đầu trong danh sách `a`, cách làm chuẩn là gì?",
+          "options": [
+            "Gọi a.clear()",
+            "Gọi a.sort()",
+            "Tạo list mới `kq = []`, duyệt `for x in a: if x not in kq: kq.append(x)`",
+            "Gọi a.reverse()"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 21,
+          "question": "Cho `a = [2, 4, 6]`. Sau `a.extend([8, 10])`, độ dài `len(a)` là bao nhiêu?",
+          "options": [
+            "6",
+            "5",
+            "2",
+            "4"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 22,
+          "question": "Cho `a = [1, 5, 2, 5, 3]`. Giá trị `a.count(9)` là bao nhiêu?",
+          "options": [
+            "None",
+            "Báo lỗi ValueError",
+            "-1",
+            "0"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 23,
+          "question": "Đoạn mã:\n```python\ns = 0\nfor x in [2, 5, 3]:\n    s += x * x\nprint(s)\n```in ra bao nhiêu?",
+          "options": [
+            "100",
+            "25",
+            "38",
+            "10"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 24,
+          "question": "Khi muốn tách danh sách `a` thành 2 danh sách `chan` và `le`, ta làm thế nào?",
+          "options": [
+            "Dùng `a // 2`",
+            "Khởi tạo `chan, le = [], []`, duyệt `for x in a:` dùng `if x % 2 == 0: chan.append(x)` ngược lại `le.append(x)`",
+            "Dùng `a.remove(2)`",
+            "Dùng `a.split()`"
+          ],
+          "level": "Vận dụng"
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "question": "Xét sự khác nhau giữa `a.sort()` và `sorted(a)` với `a = [3, 1, 2]`:",
+          "context": "Xét sự khác nhau giữa `a.sort()` và `sorted(a)` với `a = [3, 1, 2]`:",
+          "items": [
+            {
+              "id": "a",
+              "text": "`sorted(a)` trả về danh sách mới `[1, 2, 3]` và giữ nguyên `a = [3, 1, 2]`.",
+              "statement": "`sorted(a)` trả về danh sách mới `[1, 2, 3]` và giữ nguyên `a = [3, 1, 2]`."
+            },
+            {
+              "id": "b",
+              "text": "`a.sort()` sắp xếp trực tiếp làm `a` thành `[1, 2, 3]`.",
+              "statement": "`a.sort()` sắp xếp trực tiếp làm `a` thành `[1, 2, 3]`."
+            },
+            {
+              "id": "c",
+              "text": "Giá trị trả về của biểu thức `b = a.sort()` là `[1, 2, 3]`.",
+              "statement": "Giá trị trả về của biểu thức `b = a.sort()` là `[1, 2, 3]`."
+            },
+            {
+              "id": "d",
+              "text": "Cả `a.sort(reverse=True)` và `sorted(a, reverse=True)` đều sắp xếp giảm dần.",
+              "statement": "Cả `a.sort(reverse=True)` và `sorted(a, reverse=True)` đều sắp xếp giảm dần."
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "question": "Xét phép cắt lát (slicing) trên `a = [10, 20, 30, 40, 50, 60]`:",
+          "context": "Xét phép cắt lát (slicing) trên `a = [10, 20, 30, 40, 50, 60]`:",
+          "items": [
+            {
+              "id": "a",
+              "text": "`a[:3]` là `[10, 20, 30]`.",
+              "statement": "`a[:3]` là `[10, 20, 30]`."
+            },
+            {
+              "id": "b",
+              "text": "`a[3:]` là `[40, 50, 60]`.",
+              "statement": "`a[3:]` là `[40, 50, 60]`."
+            },
+            {
+              "id": "c",
+              "text": "`a[2:5]` gồm đúng 4 phần tử.",
+              "statement": "`a[2:5]` gồm đúng 4 phần tử."
+            },
+            {
+              "id": "d",
+              "text": "`a[::-1]` tạo ra danh sách đảo ngược `[60, 50, 40, 30, 20, 10]`.",
+              "statement": "`a[::-1]` tạo ra danh sách đảo ngược `[60, 50, 40, 30, 20, 10]`."
+            }
+          ]
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "question": "Cho `a = [1, 2, 3, 4]`. Sau `a.append(5); a.insert(0, 0); del a[2]`, tổng `sum(a)` bằng bao nhiêu?"
+        },
+        {
+          "id": 2,
+          "question": "Cho `a = [12, 4, 19, 7, 15]`. Số lớn thứ nhì trong danh sách này là số mấy?"
+        },
+        {
+          "id": 3,
+          "question": "Cho `a = [2, 2, 5, 2, 8, 5]`. Giá trị của `a.count(2) + a.count(5)` là bao nhiêu?"
+        },
+        {
+          "id": 4,
+          "question": "Cho `a = [10, 20, 30, 40, 50]`. Giá trị `sum(a[::2])` bằng bao nhiêu?"
+        }
+      ]
+    }
+  }
+}

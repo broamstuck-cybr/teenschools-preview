@@ -1,0 +1,451 @@
+
+        .custom-scrollbar::-webkit-scrollbar { width: 6px; height: 6px; }
+        .custom-scrollbar::-webkit-scrollbar-track { background: rgba(15, 23, 42, 0.6); }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background: #334155; border-radius: 9999px; }
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover { background: #475569; }
+
+                /* Khung hiển thị khối lệnh Scratchblocks SVG chuẩn 100% */
+        .scratch-block-display {
+            background: #090e17;
+            border: 1px solid #1e293b;
+            border-radius: 12px;
+            padding: 12px 16px;
+            overflow-x: auto;
+            display: inline-block;
+            min-width: 220px;
+            box-shadow: inset 0 2px 10px rgba(0, 0, 0, 0.5), 0 4px 12px rgba(0,0,0,0.2);
+            margin: 6px 0;
+        }
+        .scratch-block-display svg.scratchblocks {
+            display: block !important;
+            filter: drop-shadow(0 3px 6px rgba(0, 0, 0, 0.4));
+        }
+        .scratch-block-display pre.scratchblocks {
+            margin: 0;
+            font-family: inherit;
+        }
+
+        .text-justify {
+            text-align: justify !important;
+            text-justify: inter-word !important;
+        }
+
+        /* Thẻ khối lệnh Scratch 3.0 */
+        .scratch-block-badge {
+            transition: transform 0.15s ease, box-shadow 0.15s ease;
+            user-select: none;
+            display: inline-flex;
+            align-items: center;
+        }
+        .scratch-block-badge:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 12px rgba(0,0,0,0.4);
+        }
+
+        .lock-hover-tip {
+            transition: opacity 0.2s, visibility 0.2s, transform 0.2s;
+        }
+        .lesson-nav-btn[data-locked="true"]:hover ~ .lock-hover-tip,
+        .group:hover .lock-hover-tip {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        /* ======================================================== */
+        /* ĐỒNG BỘ KÍCH THƯỚC CHỮ CHUẨN MỰC THEO TRANG HOC_VATLY */
+        /* (MỤC TIÊU BÀI HỌC, NỘI DUNG LÝ THUYẾT, BÀI TẬP THỰC HÀNH) */
+        /* ======================================================== */
+        #theorySectionsContainer p,
+        #theorySectionsContainer li,
+        #theorySectionsContainer .text-xs:not(.badge):not(.tag),
+        #theorySectionsContainer .text-\[11px\],
+        #theorySectionsContainer .text-sm,
+        #objectivesContainer p,
+        #objectivesContainer li,
+        #objectivesContainer .text-xs:not(.badge):not(.tag),
+        #objectivesContainer .text-\[11px\],
+        #objectivesContainer .text-sm,
+        #practiceSamplesContainer p,
+        #practiceSamplesContainer li,
+        #practiceSamplesContainer .text-xs:not(.badge):not(.tag),
+        #practiceSamplesContainer .text-\[11px\],
+        #practiceSamplesContainer .text-sm,
+        #practiceTasksContainer p,
+        #practiceTasksContainer li,
+        #practiceTasksContainer .text-xs:not(.badge):not(.tag),
+        #practiceTasksContainer .text-\[11px\],
+        #practiceTasksContainer .text-sm,
+        #studentPracticePanel p,
+        #studentPracticePanel li,
+        #studentPracticePanel .text-xs:not(.badge):not(.tag),
+        #studentPracticePanel .text-\[11px\],
+        #studentPracticePanel .text-sm {
+            font-size: 1rem !important; /* 16px chuẩn desktop */
+            line-height: 1.7 !important;
+        }
+        @media (max-width: 640px) {
+            #theorySectionsContainer p,
+            #theorySectionsContainer li,
+            #theorySectionsContainer .text-xs:not(.badge):not(.tag),
+            #theorySectionsContainer .text-\[11px\],
+            #theorySectionsContainer .text-sm,
+            #objectivesContainer p,
+            #objectivesContainer li,
+            #objectivesContainer .text-xs:not(.badge):not(.tag),
+            #objectivesContainer .text-\[11px\],
+            #objectivesContainer .text-sm,
+            #practiceSamplesContainer p,
+            #practiceSamplesContainer li,
+            #practiceSamplesContainer .text-xs:not(.badge):not(.tag),
+            #practiceSamplesContainer .text-\[11px\],
+            #practiceSamplesContainer .text-sm,
+            #practiceTasksContainer p,
+            #practiceTasksContainer li,
+            #practiceTasksContainer .text-xs:not(.badge):not(.tag),
+            #practiceTasksContainer .text-\[11px\],
+            #practiceTasksContainer .text-sm,
+            #studentPracticePanel p,
+            #studentPracticePanel li,
+            #studentPracticePanel .text-xs:not(.badge):not(.tag),
+            #studentPracticePanel .text-\[11px\],
+            #studentPracticePanel .text-sm {
+                font-size: 0.9375rem !important; /* 15px mobile */
+                line-height: 1.65 !important;
+            }
+        }
+        /* Phụ đề, chú thích & chữ nghiêng */
+        #theorySectionsContainer p.italic,
+        #theorySectionsContainer .caption-text,
+        #objectivesContainer p.italic,
+        #objectivesContainer .caption-text,
+        #practiceSamplesContainer p.italic,
+        #practiceTasksContainer p.italic {
+            font-size: 0.875rem !important; /* 14px */
+            line-height: 1.55 !important;
+            color: #94a3b8 !important; /* slate-400 */
+        }
+        /* Tiêu đề mục con trong nội dung lý thuyết */
+        #theorySectionsContainer h4,
+        #theorySectionsContainer p[class*="uppercase"],
+        #practiceSamplesContainer h4,
+        #practiceTasksContainer h4 {
+            font-size: 1.05rem !important;
+            letter-spacing: 0.02em;
+        }
+    
+        /* ======================================================== */
+        /* CHẾ ĐỘ TRÌNH CHIẾU GIẢNG DẠY (ĐỒNG BỘ CHUẨN VATLY11) */
+        /* ======================================================== */
+        body.is-presentation-mode {
+            --pres-zoom: 1.15;
+            background-color: #070c18 !important;
+            overflow-x: hidden;
+        }
+        body.is-presentation-mode nav,
+        body.is-presentation-mode #courseSidebar,
+        body.is-presentation-mode #mobileDrawerSidebar,
+        body.is-presentation-mode footer {
+            display: none !important;
+        }
+        body.is-presentation-mode #presentationControlBar {
+            display: block !important;
+        }
+        body.is-presentation-mode #scratchMainLayout {
+            max-width: 100% !important;
+            width: 100% !important;
+            display: block !important;
+            padding: 0.25rem 1.5rem 4rem 1.5rem !important;
+            margin-top: 3.2rem !important;
+        }
+        body.is-presentation-mode #lessonMainContainer {
+            max-width: 88rem !important;
+            width: 100% !important;
+            margin: 0 auto !important;
+            font-size: calc(1.05rem * var(--pres-zoom, 1.15)) !important;
+        }
+        body.is-presentation-mode button[onclick*="enterPresentationMode"] {
+            display: none !important;
+        }
+        body.is-presentation-mode .pres-slide-card {
+            min-height: calc(100vh - 80px) !important;
+            margin-bottom: 3.5rem !important;
+            scroll-margin-top: 65px !important;
+            padding-top: 1rem !important;
+            box-sizing: border-box !important;
+            display: flex !important;
+            flex-direction: column !important;
+            justify-content: flex-start !important;
+        }
+        body.is-presentation-mode .pres-slide-card p,
+        body.is-presentation-mode .pres-slide-card li {
+            line-height: 1.75 !important;
+        }
+    
+        /* ======================================================== */
+        /* ĐỒNG BỘ PHIẾU TRẢ LỜI INTERACTIVE GIỐNG MODULE EXAMS */
+        /* ======================================================== */
+        .sheet-opt-btn {
+            width: 28px !important;
+            height: 28px !important;
+            min-width: 28px !important;
+            padding: 0 !important;
+            margin: 0 !important;
+            font-size: 11px !important;
+            line-height: 28px !important;
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            border-radius: 6px !important;
+            border: 1px solid #475569 !important;
+            background: #1e293b !important;
+            color: #cbd5e1 !important;
+            cursor: pointer !important;
+            user-select: none !important;
+            transition: transform 0.15s ease-in-out !important;
+        }
+        .sheet-opt-btn:hover {
+            border-color: #818cf8 !important;
+            background: #334155 !important;
+            color: #ffffff !important;
+        }
+        .sheet-opt-btn.selected,
+        .sheet-opt-btn.ts-selected {
+            background: linear-gradient(135deg, #059669, #0d9488) !important;
+            border-color: #10b981 !important;
+            color: #ffffff !important;
+            box-shadow: 0 0 14px rgba(16, 185, 129, 0.45) !important;
+        }
+        .tf-btn {
+            width: 24px !important;
+            height: 24px !important;
+            min-width: 24px !important;
+            padding: 0 !important;
+            margin: 0 !important;
+            font-size: 11px !important;
+            line-height: 24px !important;
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            border-radius: 4px !important;
+            background: #1e293b !important;
+            color: #cbd5e1 !important;
+            border: 1.5px solid #475569 !important;
+            font-weight: 800 !important;
+            cursor: pointer !important;
+            user-select: none !important;
+            transition: transform 0.15s ease-in-out !important;
+        }
+        .tf-btn:hover {
+            background: #334155 !important;
+            border-color: #818cf8 !important;
+            color: #ffffff !important;
+        }
+        .tf-btn.selected[data-val="D"],
+        .tf-btn.selected[data-val="true"],
+        .tf-btn.ts-selected[data-val="D"],
+        .tf-btn.ts-selected[data-val="true"] {
+            background: linear-gradient(135deg, #059669, #0d9488) !important;
+            border-color: #10b981 !important;
+            color: #ffffff !important;
+            box-shadow: 0 0 14px rgba(16, 185, 129, 0.45) !important;
+        }
+        .tf-btn.selected[data-val="S"],
+        .tf-btn.selected[data-val="false"],
+        .tf-btn.ts-selected[data-val="S"],
+        .tf-btn.ts-selected[data-val="false"] {
+            background: linear-gradient(135deg, #e11d48, #be123c) !important;
+            border-color: #f43f5e !important;
+            color: #ffffff !important;
+            box-shadow: 0 0 14px rgba(244, 63, 94, 0.45) !important;
+        }
+        .sheet-card-active {
+            border-color: #818cf8 !important;
+            background-color: rgba(49, 46, 129, 0.45) !important;
+            box-shadow: 0 0 16px rgba(99, 102, 241, 0.35), inset 0 0 0 1px rgba(129, 140, 248, 0.4) !important;
+        }
+        .sa-student-input {
+            background-color: #020617 !important;
+            border-color: #475569 !important;
+            color: #fbbf24 !important;
+        }
+        .sa-student-input:focus {
+            border-color: #818cf8 !important;
+            box-shadow: 0 0 14px rgba(129, 140, 248, 0.35) !important;
+        }
+
+        /* ======================================================== */
+        /* ĐỒNG BỘ GIAO DIỆN COURSERA & LÝ THUYẾT CHUẨN HOC_PYTHON  */
+        /* ======================================================== */
+        :root {
+            --cs-bg: #070d1b;
+            --cs-surface: #0f172a;
+            --cs-surface-2: #111c33;
+            --cs-border: #1e293b;
+            --cs-border-strong: #334155;
+            --cs-text: #f1f5f9;
+            --cs-body: #cbd5e1;
+            --cs-muted: #94a3b8;
+            --cs-accent: #38bdf8;
+            --cs-accent-solid: #0284c7;
+            --cs-accent-soft: rgba(56, 189, 248, 0.14);
+            --cs-green: #10b981;
+            --cs-green-soft: rgba(16, 185, 129, 0.16);
+            --cs-amber: #f59e0b;
+            --cs-amber-soft: rgba(245, 158, 11, 0.15);
+            --cs-shadow: 0 12px 32px rgba(2, 6, 23, 0.45);
+        }
+        html.theme-light {
+            --cs-bg: #f4f8fd;
+            --cs-surface: #ffffff;
+            --cs-surface-2: #f6faff;
+            --cs-border: #dbe9f5;
+            --cs-border-strong: #b9d6ee;
+            --cs-text: #0e2036;
+            --cs-body: #33465e;
+            --cs-muted: #51647b;
+            --cs-accent: #0072bc;
+            --cs-accent-solid: #0072bc;
+            --cs-accent-soft: rgba(0, 114, 188, 0.10);
+            --cs-green: #15803d;
+            --cs-green-soft: #dcfce7;
+            --cs-amber: #b45309;
+            --cs-amber-soft: #fef3c7;
+            --cs-shadow: 0 10px 28px rgba(10, 50, 100, 0.07);
+        }
+        body {
+            background-color: var(--cs-bg);
+            color: var(--cs-text);
+            max-width: 100%;
+            overflow-x: clip;
+        }
+        .cs-card {
+            background-color: var(--cs-surface);
+            border: 1px solid var(--cs-border);
+            box-shadow: var(--cs-shadow);
+        }
+        .cs-card-soft {
+            background-color: var(--cs-surface-2);
+            border: 1px solid var(--cs-border);
+        }
+        .cs-text { color: var(--cs-text); }
+        .cs-body { color: var(--cs-body); }
+        .cs-muted { color: var(--cs-muted); }
+        .cs-accent { color: var(--cs-accent); }
+        .cs-divider { border-color: var(--cs-border); }
+        .cs-step-btn {
+            border: 1.5px solid var(--cs-border);
+            background: var(--cs-surface);
+            color: var(--cs-body);
+            transition: transform 0.18s ease;
+        }
+        .cs-step-btn:hover { border-color: var(--cs-accent); color: var(--cs-text); }
+        .cs-step-btn.is-active {
+            border-color: var(--cs-accent-solid);
+            background: var(--cs-accent-soft);
+            color: var(--cs-accent);
+            font-weight: 800;
+        }
+        .cs-btn-primary {
+            background: linear-gradient(135deg, #0072bc 0%, #0a63a8 100%);
+            color: #ffffff !important;
+            border: 0;
+            box-shadow: 0 8px 22px rgba(0, 114, 188, 0.28);
+            transition: transform 0.15s ease, box-shadow 0.2s ease;
+        }
+        .cs-btn-primary:hover {
+            background: linear-gradient(135deg, #0a63a8 0%, #004f8b 100%);
+            box-shadow: 0 12px 28px rgba(0, 114, 188, 0.38);
+            transform: translateY(-1px);
+        }
+        .cs-btn-primary * { color: #ffffff !important; }
+        .cs-btn-success {
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+            color: #ffffff !important;
+            border: 0;
+            box-shadow: 0 8px 22px rgba(16, 185, 129, 0.28);
+            transition: transform 0.15s ease, box-shadow 0.2s ease;
+        }
+        .cs-btn-success:hover {
+            background: linear-gradient(135deg, #059669 0%, #047857 100%);
+            box-shadow: 0 12px 28px rgba(16, 185, 129, 0.38);
+            transform: translateY(-1px);
+        }
+        .cs-btn-success * { color: #ffffff !important; }
+        .cs-btn-outline {
+            background: var(--cs-surface);
+            color: var(--cs-text);
+            border: 1.5px solid var(--cs-border-strong);
+            transition: transform 0.15s ease;
+        }
+        .cs-btn-outline:hover { border-color: var(--cs-accent); color: var(--cs-accent); }
+        .cs-chk {
+            width: 22px; height: 22px; border-radius: 9999px;
+            display: inline-flex; align-items: center; justify-content: center;
+            font-size: 11px; font-weight: 800; flex-shrink: 0;
+        }
+        .cs-chk-done { background-color: #16a34a; color: #ffffff !important; border: 1.5px solid #16a34a; }
+        .cs-chk-active { background-color: var(--cs-accent-soft); color: var(--cs-accent); border: 2px solid var(--cs-accent-solid); }
+        .cs-chk-locked { background-color: var(--cs-surface-2); color: var(--cs-muted); border: 1.5px dashed var(--cs-border-strong); }
+        .cs-rail-item {
+            position: relative;
+            border: 1px solid transparent;
+            transition: background-color 0.18s ease, border-color 0.18s ease;
+        }
+        .cs-rail-item:hover:not([data-locked="true"]) { background-color: var(--cs-accent-soft); }
+        .cs-rail-item.is-active {
+            border-color: var(--os-border-strong);
+            background-color: var(--cs-accent-soft);
+        }
+        .cs-scroll::-webkit-scrollbar { width: 6px; height: 6px; }
+        .cs-scroll::-webkit-scrollbar-track { background: transparent; }
+        .cs-scroll::-webkit-scrollbar-thumb { background: rgba(148,163,184,0.35); border-radius: 999px; }
+
+        /* Chuẩn hóa kiểu chữ Lý thuyết lớn, thoáng và dịu mắt hệt hoc_python.php */
+        #theorySectionsContainer > .theory-section-card {
+            padding: 1.25rem 1.45rem;
+            border-radius: 1rem;
+            background: rgba(9, 14, 28, 0.72);
+            border: 1px solid rgba(51, 65, 85, 0.6);
+        }
+        #theorySectionsContainer .theory-sec-content-text {
+            font-size: 1.0625rem;
+            line-height: 1.75;
+            color: #e2e8f0;
+        }
+        #theorySectionsContainer .theory-sec-title-text {
+            font-size: 1.125rem;
+            line-height: 1.4;
+        }
+        #currentExTask,
+        #currentHwExTask {
+            font-size: 1.02rem;
+            line-height: 1.72;
+        }
+
+        body.is-presentation-mode #scratchBreadcrumbBar,
+        body.is-presentation-mode #lessonHeaderBanner,
+        body.is-presentation-mode #lessonBottomNavBar,
+        body.is-presentation-mode .pres-hide-in-presentation,
+        body.is-presentation-mode #viewCourseHome {
+            display: none !important;
+        }
+        body.is-presentation-mode #viewLearner {
+            display: flex !important;
+        }
+
+        @media (max-width: 1023px) {
+            #courseSidebar {
+                position: fixed; top: 0; bottom: 0; left: 0;
+                width: min(88vw, 340px); z-index: 9995;
+                transform: translateX(-105%); transition: transform 0.25s ease;
+                display: flex !important;
+                border-radius: 0 !important; max-height: 100dvh !important;
+            }
+            #courseSidebar.is-open { transform: translateX(0); }
+        }
+        @media (min-width: 1024px) {
+            #courseSidebar.is-collapsed { display: none !important; }
+        }
+
+    

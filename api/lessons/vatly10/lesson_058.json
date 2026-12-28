@@ -1,0 +1,360 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 58,
+    "number": 9,
+    "number_label": "Đề số 09",
+    "lesson_type": "mock_exam",
+    "chapter_index": 0,
+    "category": "ÔN TẬP HỌC KỲ 1",
+    "title": "Đề ôn tập Cuối kỳ 1 - Vật lý 10 - Đề số 09",
+    "subtitle": "28 câu chuẩn Bộ GD&ĐT (40% Biết • 30% Hiểu • 30% Vận dụng) — 50 phút",
+    "theory_sections": [],
+    "method_types": [],
+    "sample_exercises": [],
+    "practice_exercises": [],
+    "homework": {
+      "essay_exercises": [],
+      "exam": null
+    },
+    "exam": {
+      "title": "Đề ôn tập Cuối kỳ 1 - Vật lý 10 - Đề số 09",
+      "time_limit_minutes": 50,
+      "mcq_points_per_question": 0.25,
+      "short_points_per_question": 0.25,
+      "mcq_questions": [
+        {
+          "id": 101,
+          "question": "Biết chu kì một con lắc khoảng $1\\text{ s}$ và sai số do phản xạ khi bấm giờ khoảng $0{,}2\\text{ s}$. Để đo chu kì chính xác hơn, nên",
+          "options": [
+            "bấm đồng hồ thật mạnh tay.",
+            "đo thời gian của nửa dao động rồi nhân đôi.",
+            "đo thời gian của 20 dao động rồi chia cho 20.",
+            "đo thời gian của đúng một dao động."
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "question": "Khi bị hóa chất axit hoặc kiềm văng dính vào da hoặc mắt, sơ cứu đầu tiên cần làm ngay lập tức là gì?",
+          "options": [
+            "Lấy axit khác để trung hòa kiềm trên da.",
+            "Rửa liên tục dưới vòi nước sạch chảy nhẹ trong ít nhất 15 phút rồi báo ngay cho nhân viên y tế.",
+            "Dùng giẻ khô lau chà xát thật mạnh lên vết thương.",
+            "Bôi dầu ăn hoặc mỡ trăn lên vết thương."
+          ]
+        },
+        {
+          "id": 3,
+          "level": "Nhận biết",
+          "question": "Khi đo một đại lượng nhiều lần mà kim của dụng cụ đo lúc nào cũng bị lệch về phía dương một khoảng cố định do chưa chỉnh điểm 0, phép đo đã mắc phải loại sai số nào?",
+          "options": [
+            "Sai số do người đo cố tình gian lận.",
+            "Sai số tỉ đối bằng 0.",
+            "Sai số hệ thống.",
+            "Sai số ngẫu nhiên."
+          ]
+        },
+        {
+          "id": 4,
+          "level": "Vận dụng",
+          "question": "Kết quả đo gia tốc trọng trường được viết $g = 9,789 \\pm 0,024\\text{ m/s}^2$. Nếu làm tròn sai số tuyệt đối đến 1 chữ số có nghĩa thì cách viết chuẩn là gì?",
+          "options": [
+            "$g = 9,8 \\pm 0,02\\text{ m/s}^2$.",
+            "$g = 9,789 \\pm 0,02\\text{ m/s}^2$.",
+            "$g = 9,79 \\pm 0,2\\text{ m/s}^2$.",
+            "$g = 9,79 \\pm 0,02\\text{ m/s}^2$."
+          ]
+        },
+        {
+          "id": 105,
+          "question": "Đồ thị độ dịch chuyển – thời gian của chuyển động thẳng nhanh dần đều là",
+          "options": [
+            "một nhánh parabol.",
+            "một đường thẳng xiên góc.",
+            "một đường tròn.",
+            "một đường thẳng nằm ngang."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "level": "Hiểu",
+          "question": "Một ô tô chuyển động trên đường thẳng. Tại thời điểm $t_1$ ô tô ở cách điểm xuất phát $5\\text{ km}$, đến thời điểm $t_2$ ô tô ở cách điểm xuất phát $12\\text{ km}$ về cùng một phía như hình vẽ. Độ dịch chuyển của ô tô từ $t_1$ đến $t_2$ bằng",
+          "image": "assets/vatly10/ck1/ck1_truc_5km_12km.png",
+          "options": [
+            "17 km.",
+            "7 km.",
+            "5 km.",
+            "0 km."
+          ],
+          "id": 6
+        },
+        {
+          "id": 107,
+          "question": "Trong chân không, thả cùng lúc, cùng độ cao một chiếc lông chim và một viên bi thép. Kết quả là",
+          "options": [
+            "hai vật chạm đáy cùng lúc.",
+            "viên bi chạm đáy trước.",
+            "cả hai lơ lửng.",
+            "lông chim chạm đáy trước."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 108,
+          "question": "Một vật có vận tốc $v = -3\\text{ m/s}$ theo trục $Ox$. Dấu trừ cho biết",
+          "options": [
+            "vật đang chuyển động chậm dần.",
+            "vật chuyển động ngược chiều dương của trục.",
+            "vật có gia tốc âm.",
+            "vật đang đứng yên."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 109,
+          "question": "Một vật rơi tự do trong tổng thời gian $5\\text{ s}$, lấy $g = 10\\text{ m/s}^2$. Quãng đường vật rơi trong giây cuối cùng bằng",
+          "options": [
+            "$50\\text{ m}$.",
+            "$125\\text{ m}$.",
+            "$45\\text{ m}$.",
+            "$5\\text{ m}$."
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "level": "Hiểu",
+          "question": "Cho đồ thị vận tốc – thời gian ($v - t$) của một ô tô chuyển động thẳng như hình vẽ. Gia tốc của ô tô trong $4\\text{ s}$ đầu tiên bằng",
+          "image": "assets/vatly10/ck1/ck1_svg_vt_1.svg?v=1798279507",
+          "options": [
+            "$4\\text{ m/s}^2$.",
+            "$2\\text{ m/s}^2$.",
+            "$3\\text{ m/s}^2$.",
+            "$1\\text{ m/s}^2$."
+          ],
+          "id": 10
+        },
+        {
+          "id": 111,
+          "question": "Trong chuyển động thẳng đều, đồ thị vận tốc – thời gian là",
+          "options": [
+            "đường thẳng song song với trục thời gian.",
+            "đường parabol.",
+            "đường thẳng xiên góc qua gốc toạ độ.",
+            "đường tròn."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 12,
+          "level": "Vận dụng",
+          "question": "Một xe chuyển động thẳng nhanh dần đều với vận tốc đầu 10 m/s và gia tốc 3 m/s². Quãng đường xe đi được trong 3 s đầu tiên là:",
+          "options": [
+            "30 m",
+            "27 m",
+            "57 m",
+            "43,5 m"
+          ]
+        },
+        {
+          "level": "Nhận biết",
+          "question": "Trong bộ thí nghiệm đo gia tốc rơi tự do bằng đồng hồ đo thời gian hiện số và cổng quang điện, dây dọi gắn trên giá đỡ đứng dùng để",
+          "options": [
+            "đảm bảo máng và thước thẳng đứng, trụ thép rơi qua đúng tâm cổng quang.",
+            "điều chỉnh điện áp nam châm điện.",
+            "giảm tốc độ rơi của trụ thép.",
+            "đo khối lượng của trụ thép."
+          ],
+          "id": 13
+        },
+        {
+          "id": 114,
+          "question": "Một vật chuyển động thẳng nhanh dần đều với vận tốc đầu $5\\text{ m/s}$ và gia tốc $4\\text{ m/s}^2$. Quãng đường vật đi được trong $3\\text{ s}$ đầu bằng",
+          "options": [
+            "$18\\text{ m}$.",
+            "$33\\text{ m}$.",
+            "$15\\text{ m}$.",
+            "$51\\text{ m}$."
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 15,
+          "question": "Phát biểu nào sau đây đúng với Định luật I Newton?",
+          "options": [
+            "Lực là nguyên nhân tạo ra vận tốc.",
+            "Mọi vật đứng yên đều không có khối lượng.",
+            "Vật không thể tự thay đổi vận tốc nếu không có ngoại lực tác dụng.",
+            "Muốn duy trì chuyển động bắt buộc phải có ngoại lực tác dụng."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "level": "Hiểu",
+          "question": "Một lực không đổi tác dụng vào vật khối lượng $2,5\\text{ kg}$ làm tốc độ tăng đều từ $2\\text{ m/s}$ lên $6\\text{ m/s}$ trong $2\\text{ s}$. Độ lớn lực tác dụng bằng",
+          "options": [
+            "$2,5\\text{ N}$.",
+            "$10\\text{ N}$.",
+            "$7,5\\text{ N}$.",
+            "$5\\text{ N}$."
+          ],
+          "id": 16
+        },
+        {
+          "id": 117,
+          "question": "Hai lực đồng quy có độ lớn $5\\text{ N}$ và $9\\text{ N}$. Độ lớn nào sau đây không thể là hợp lực của chúng?",
+          "options": [
+            "$4\\text{ N}$.",
+            "$14\\text{ N}$.",
+            "$10\\text{ N}$.",
+            "$3\\text{ N}$."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 118,
+          "question": "Tính chất của mọi vật có xu hướng giữ nguyên vận tốc cả về hướng và độ lớn gọi là",
+          "options": [
+            "quán tính.",
+            "trọng lực.",
+            "ma sát.",
+            "đàn hồi."
+          ],
+          "level": "Nhận biết"
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "question": "Xét tính đúng sai của các phát biểu về quy tắc an toàn khi làm việc trong phòng thực hành Vật lí:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Khi làm thí nghiệm với thiết bị điện, cần đặt nơi khô ráo và kiểm tra dây dẫn cách điện trước khi đóng mạch."
+            },
+            {
+              "id": "b",
+              "text": "Nếu xảy ra chập cháy thiết bị điện đang đóng nguồn, cần dùng ngay nước sạch đổ trực tiếp lên thiết bị để dập lửa."
+            },
+            {
+              "id": "c",
+              "text": "Không nhìn trực tiếp vào chùm tia laser hoặc hướng tia laser vào mắt người khác."
+            },
+            {
+              "id": "d",
+              "text": "Khi kết thúc buổi thí nghiệm, phải tắt công tắc nguồn điện, vệ sinh và sắp xếp dụng cụ gọn gàng đúng quy định."
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "level": "Vận dụng",
+          "question": "Một chất điểm chuyển động trên một đường thẳng có đồ thị độ dịch chuyển theo thời gian ($d - t$) như hình vẽ. Xét tính đúng sai của các nhận định sau:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Trong suốt $5\\text{ s}$ đầu tiên, chất điểm chuyển động thẳng không đổi chiều."
+            },
+            {
+              "id": "b",
+              "text": "Trong giây đầu tiên, chất điểm chuyển động thẳng đều với tốc độ $4\\text{ cm/s}$."
+            },
+            {
+              "id": "c",
+              "text": "Từ thời điểm $2,5\\text{ s}$ đến $4\\text{ s}$, chất điểm đứng yên."
+            },
+            {
+              "id": "d",
+              "text": "Tốc độ trung bình của chất điểm trong $5\\text{ s}$ đầu là $2,4\\text{ cm/s}$."
+            }
+          ],
+          "image": "assets/vatly10/ck1/ck1_dt_4cm_5s.png"
+        },
+        {
+          "id": 3,
+          "level": "Hiểu",
+          "question": "Một người đi xe đạp tăng tốc đều trên đoạn đường thẳng từ tốc độ $2\\text{ m/s}$ lên $10\\text{ m/s}$ trong thời gian $4\\text{ s}$.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Gia tốc của xe đạp trong giai đoạn tăng tốc là $2\\text{ m/s}^2$."
+            },
+            {
+              "id": "b",
+              "text": "Quãng đường xe đạp đi được trong $4\\text{ s}$ tăng tốc là $24\\text{ m}$."
+            },
+            {
+              "id": "c",
+              "text": "Tốc độ trung bình của xe trong $4\\text{ s}$ trên bằng $5\\text{ m/s}$."
+            },
+            {
+              "id": "d",
+              "text": "Ở thời điểm $t = 2\\text{ s}$ sau khi bắt đầu tăng tốc, vận tốc của xe là $6\\text{ m/s}$."
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "level": "Hiểu",
+          "question": "Một người ngồi trên thuyền dùng mái chèo đẩy nước về phía sau để thuyền tiến về phía trước.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Lực mà mái chèo tác dụng vào nước hướng về phía sau."
+            },
+            {
+              "id": "b",
+              "text": "Nước tác dụng trở lại mái chèo một phản lực hướng về phía trước giúp thuyền di chuyển."
+            },
+            {
+              "id": "c",
+              "text": "Độ lớn lực của mái chèo đẩy nước lớn hơn độ lớn lực của nước đẩy mái chèo."
+            },
+            {
+              "id": "d",
+              "text": "Hiện tượng trên minh họa trực tiếp cho Định luật III Newton về sự tương tác hai chiều."
+            }
+          ]
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "level": "Vận dụng",
+          "question": "Khi đo chiều dài của một chiếc bàn học bằng thước có độ chia nhỏ nhất $1\\text{ cm}$, một học sinh ghi kết quả $l = 120 \\pm 2\\text{ cm}$. Sai số tỉ đối của phép đo này bằng bao nhiêu phần trăm (làm tròn đến 1 chữ số thập phân)?",
+          "id": 1
+        },
+        {
+          "id": 2,
+          "question": "Một người bơi dọc theo chiều dài bể bơi 100 m mất 50 s rồi bơi quay lại hết 50 s. Tốc độ trung bình trong cả quá trình bơi bằng bao nhiêu m/s?",
+          "unit": "m/s",
+          "level": "Nhận biết"
+        },
+        {
+          "level": "Hiểu",
+          "question": "Hai ô tô chạy ngược chiều trên một đoạn đường thẳng với tốc độ lần lượt là $100\\text{ km/h}$ và $80\\text{ km/h}$. Tốc độ của xe thứ nhất đối với xe thứ hai là bao nhiêu $\\text{km/h}$?",
+          "id": 3
+        },
+        {
+          "level": "Nhận biết",
+          "question": "Một quả bóng được ném theo phương ngang với tốc độ đầu $v_0 = 20\\text{ m/s}$ và rơi chạm đất sau $3\\text{ s}$ (bỏ qua sức cản không khí). Tầm bay xa của quả bóng theo phương ngang là bao nhiêu mét?",
+          "id": 4
+        },
+        {
+          "level": "Hiểu",
+          "question": "Hai lực đồng quy vuông góc $\\vec{F}_1$ và $\\vec{F}_2$ ($F_1 = 12\\text{ N}$, $F_2 = 5\\text{ N}$) tác dụng đồng thời lên một vật tại điểm $O$ như hình vẽ. Độ lớn hợp lực tác dụng lên vật bằng bao nhiêu niutơn?",
+          "image": "assets/vatly10/ck1/ck1_svg_force_perp_5_12.svg?v=1798279507",
+          "id": 5
+        },
+        {
+          "id": 106,
+          "question": "Kéo một thùng khối lượng $10\\text{ kg}$ trên sàn ngang bằng lực ngang $40\\text{ N}$. Hệ số ma sát trượt là $0{,}2$, lấy $g = 10\\text{ m/s}^2$. Gia tốc của thùng có độ lớn bằng bao nhiêu $\\text{m/s}^2$?",
+          "level": "Vận dụng"
+        }
+      ]
+    }
+  },
+  "media": null,
+  "pass_score": 7.5
+}

@@ -1,0 +1,1493 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 27,
+    "number": 27,
+    "number_label": "Ôn tập Chương II",
+    "lesson_type": "chapter_review",
+    "chapter_index": 2,
+    "category": "CHƯƠNG II: KHÍ LÍ TƯỞNG",
+    "title": "Ôn tập kết thúc Chương II: Khí lí tưởng",
+    "subtitle": "Tổng hợp công thức, lưu ý giải nhanh, 5 bẫy thường gặp và bộ 80 câu luyện tập + KT cuối Chương II",
+    "theory_sections": [
+      {
+        "heading": "Sổ tay công thức & kiến thức trọng tâm Chương II",
+        "content": "<div class=\"rv-formula-grid\">\n<div class=\"rv-formula-card rv-accent-sky\">\n  <div class=\"rv-kicker\">NHÓM 1 • BA ĐỊNH LUẬT &amp; PHƯƠNG TRÌNH TRẠNG THÁI</div>\n  <h4 class=\"rv-card-h\">Boyle, Charles, Đẳng tích &amp; Clapeyron</h4>\n  <div class=\"rv-formula-box\">\n    <div class=\"rv-eq-item\">$$\\frac{p_1 V_1}{T_1} = \\frac{p_2 V_2}{T_2} \\quad (\\text{Đẳng nhiệt: } p_1V_1=p_2V_2 \\;;\\; \\text{Đẳng áp: }\\frac{V_1}{T_1}=\\frac{V_2}{T_2})$$</div>\n    <div class=\"rv-eq-item\">$$p V = n R T = \\frac{m}{M} R T \\quad (R = 8{,}31\\text{ J/(mol}\\cdot\\text{K)})$$</div>\n    <div class=\"rv-eq-item\">$$\\text{Đẳng tích: } \\frac{p_1}{T_1} = \\frac{p_2}{T_2}$$</div>\n  </div>\n  <p class=\"rv-card-note\">Trong công thức $pV = nRT$ với $R = 8{,}31$, bắt buộc dùng chuẩn SI: $p$ ($\\text{Pa}$), $V$ ($\\text{m}^3$), $T$ ($\\text{K}$). Đổi: $1\\text{ atm} \\approx 1{,}013\\times 10^5\\text{ Pa}$; $1\\text{ lít} = 10^{-3}\\text{ m}^3$.</p>\n</div>\n<div class=\"rv-formula-card rv-accent-emerald\">\n  <div class=\"rv-kicker\">NHÓM 2 • MÔ HÌNH ĐỘNG HỌC PHÂN TỬ CHẤT KHÍ</div>\n  <h4 class=\"rv-card-h\">Áp suất khí &amp; Động năng tịnh tiến trung bình</h4>\n  <div class=\"rv-formula-box\">\n    <div class=\"rv-eq-item\">$$p = \\frac{1}{3} \\mu m_0 \\overline{v^2} = \\frac{2}{3} \\mu \\overline{E_đ} = \\frac{1}{3}\\rho \\overline{v^2}$$</div>\n    <div class=\"rv-eq-item\">$$\\overline{E_đ} = \\frac{3}{2} k T \\quad (k = 1{,}38\\times 10^{-23}\\text{ J/K}) \\;;\\; p = \\mu k T$$</div>\n    <div class=\"rv-eq-item\">$$v_{\\text{rms}} = \\sqrt{\\overline{v^2}} = \\sqrt{\\frac{3kT}{m_0}} = \\sqrt{\\frac{3RT}{M}}$$</div>\n  </div>\n  <p class=\"rv-card-note\">Động năng trung bình $\\overline{E_đ}$ của phân tử khí lí tưởng <strong>chỉ phụ thuộc vào nhiệt độ tuyệt đối $T$</strong> ($\\overline{E_đ} \\sim T$), không phụ thuộc bản chất khí hay áp suất.</p>\n</div>\n<div class=\"rv-formula-card rv-accent-amber\">\n  <div class=\"rv-kicker\">NHÓM 3 • ĐỒ THỊ CÁC ĐẲNG QUÁ TRÌNH</div>\n  <h4 class=\"rv-card-h\">Nhận dạng nhanh đường đẳng nhiệt, đẳng tích, đẳng áp</h4>\n  <div class=\"rv-formula-box\">\n    <div class=\"rv-eq-item\">$$\\text{Đẳng nhiệt }(p-V):\\text{ Hypebol }(pV=\\text{hằng số}), \\text{ xa gốc } \\Rightarrow T \\text{ lớn hơn}$$</div>\n    <div class=\"rv-eq-item\">$$\\text{Đẳng áp }(V-T):\\text{ Đường thẳng qua gốc }O,\\; \\tan\\alpha \\propto \\frac{1}{p}$$</div>\n    <div class=\"rv-eq-item\">$$\\text{Đẳng tích }(p-T):\\text{ Đường thẳng qua gốc }O,\\; \\tan\\alpha \\propto \\frac{1}{V}$$</div>\n  </div>\n  <p class=\"rv-card-note\">Trên $(V-T)$ hoặc $(p-T)$ dùng $T(\\text{K})$, đường kéo dài đi qua gốc tọa độ $O(0,0)$. Nếu dùng $t(^\\circ\\text{C})$, đường kéo dài cắt trục hoành tại $-273^\\circ\\text{C}$.</p>\n</div>\n<div class=\"rv-formula-card rv-accent-violet\">\n  <div class=\"rv-kicker\">NHÓM 4 • BÀI TOÁN CỘT THỦY NGÂN, PIT-TÔNG &amp; BƠM KHÍ</div>\n  <h4 class=\"rv-card-h\">Cân bằng áp suất &amp; Bảo toàn số mol</h4>\n  <div class=\"rv-formula-box\">\n    <div class=\"rv-eq-item\">$$p_{\\text{khí}} = p_0 \\pm h \\text{ (mmHg)} \\quad \\text{hoặc} \\quad p_{\\text{khí}} = p_0 \\pm \\frac{mg}{S}$$</div>\n    <div class=\"rv-eq-item\">$$\\text{Nối bình / bơm khí (}T=\\text{const): } p_1V_1 + p_2V_2 = p_{\\text{chung}}(V_1+V_2)$$</div>\n    <div class=\"rv-eq-item\">$$\\text{Nội năng khí đơn nguyên tử: } U = \\frac{3}{2} n R T$$</div>\n  </div>\n  <p class=\"rv-card-note\">Khi thông hai bình khác nhiệt độ $T_1 \\neq T_2$, bảo toàn tổng số mol: $n = n_1 + n_2 \\Rightarrow \\frac{p_1V_1}{T_1} + \\frac{p_2V_2}{T_2} = \\frac{p'_1 V_1}{T'_1} + \\frac{p'_2 V_2}{T'_2}$.</p>\n</div>\n</div>"
+      },
+      {
+        "heading": "Chiến thuật & lưu ý quan trọng khi giải bài tập Chương II",
+        "content": "<div class=\"rv-strategy-grid\">\n<div class=\"rv-strategy-card\">\n  <div class=\"rv-strategy-head\"><span class=\"rv-strategy-num\">01</span><h4 class=\"rv-strategy-title\">Lập bảng tóm tắt trạng thái $(p_1, V_1, T_1) \\to (p_2, V_2, T_2)$</h4></div>\n  <p class=\"rv-strategy-body\">Mọi bài biến đổi khí đều nên viết hai cột Trạng thái 1 và Trạng thái 2 kèm <strong>nhiệt độ tuyệt đối $T = t + 273$</strong>. So sánh xem đại lượng nào không đổi để chọn định luật nhanh hoặc dùng thẳng $\\frac{p_1V_1}{T_1} = \\frac{p_2V_2}{T_2}$.</p>\n</div>\n<div class=\"rv-strategy-card\">\n  <div class=\"rv-strategy-head\"><span class=\"rv-strategy-num\">02</span><h4 class=\"rv-strategy-title\">Bài toán bơm khí: tính tổng thể tích ban đầu $V_1$</h4></div>\n  <p class=\"rv-strategy-body\">Nếu bơm $N$ lần vào bình dung tích $V$, mỗi lần hút thể tích $V_0$ ở áp suất khí quyển $p_0$, khi $T$ không đổi: $p_1 V_1 + N p_0 V_0 = p_2 V$ (lưu ý xem lúc đầu bình đã chứa khí ở $p_0$ hay là bình chân không $p_1 = 0$).</p>\n</div>\n<div class=\"rv-strategy-card\">\n  <div class=\"rv-strategy-head\"><span class=\"rv-strategy-num\">03</span><h4 class=\"rv-strategy-title\">Chuyển trục tọa độ khi đọc đồ thị chu trình kín</h4></div>\n  <p class=\"rv-strategy-body\">Để so sánh hai đường đẳng nhiệt trên đồ thị $(p-V)$, kẻ đường $V = V_0$ song song trục $Op$: đường nào cắt ở $p$ cao hơn thì $T$ cao hơn. Tương tự trên $(V-T)$, kẻ $T = T_0$: đường cắt ở $V$ lớn hơn thì $p$ nhỏ hơn.</p>\n</div>\n<div class=\"rv-strategy-card\">\n  <div class=\"rv-strategy-head\"><span class=\"rv-strategy-num\">04</span><h4 class=\"rv-strategy-title\">Kiểm tra khối lượng mol $M$ ($\\text{kg/mol}$) khi tính $v_{\\text{rms}}$</h4></div>\n  <p class=\"rv-strategy-body\">Trong $v_{\\text{rms}} = \\sqrt{\\frac{3RT}{M}}$, phải đổi $M$ từ $\\text{g/mol}$ sang $\\text{kg/mol}$ (nhân $10^{-3}$). Ví dụ khí $\\text{O}_2$ có $M = 32\\times 10^{-3}\\text{ kg/mol}$; $\\text{N}_2$ là $28\\times 10^{-3}$; $\\text{He}$ là $4\\times 10^{-3}$.</p>\n</div>\n</div>"
+      },
+      {
+        "heading": "5 bẫy thường gặp cần tránh trong bài toán Chương II",
+        "content": "<div class=\"rv-trap-list\">\n<div class=\"rv-trap-card\">\n  <div class=\"rv-trap-tag\">BẪY 01 • THAY NHIỆT ĐỘ CELSIUS $t(^\\circ\\text{C})$ VÀO ĐỊNH LUẬT CHARLES / ĐẲNG TÍCH</div>\n  <div class=\"rv-trap-grid\">\n    <div class=\"rv-trap-wrong\"><div class=\"rv-trap-badge\">✕ HAY NHẦM</div><div class=\"rv-trap-text\">Viết $\\frac{V_1}{t_1} = \\frac{V_2}{t_2}$ và kết luận nhiệt độ từ $20^\\circ\\text{C}$ lên $40^\\circ\\text{C}$ thì thể tích tăng gấp đôi.</div></div>\n    <div class=\"rv-trap-right\"><div class=\"rv-trap-badge\">✓ BẢN CHẤT ĐÚNG</div><div class=\"rv-trap-text\">Bắt buộc dùng Kelvin $T = t + 273$: $\\frac{V_2}{V_1} = \\frac{40+273}{20+273} = \\frac{313}{293} \\approx 1{,}068$.</div></div>\n  </div>\n</div>\n<div class=\"rv-trap-card\">\n  <div class=\"rv-trap-tag\">BẪY 02 • ĐỔI NHẦM $\\text{mmHg}$ VỚI $\\text{m}$ NƯỚC HOẶC ÁP SUẤT PIT-TÔNG</div>\n  <div class=\"rv-trap-grid\">\n    <div class=\"rv-trap-wrong\"><div class=\"rv-trap-badge\">✕ HAY NHẦM</div><div class=\"rv-trap-text\">Cộng trực tiếp $p_0 = 10^5\\text{ Pa}$ với chiều cao $h = 76\\text{ cm}$ thủy ngân thành $10^5 + 76$.</div></div>\n    <div class=\"rv-trap-right\"><div class=\"rv-trap-badge\">✓ BẢN CHẤT ĐÚNG</div><div class=\"rv-trap-text\">Phải cùng đơn vị: cùng quy về $\\text{cmHg}$ ($1\\text{ atm} = 76\\text{ cmHg} = 760\\text{ mmHg}$) hoặc cùng quy về $\\text{Pa}$ ($p_{\\text{Hg}} = \\rho g h$).</div></div>\n  </div>\n</div>\n<div class=\"rv-trap-card\">\n  <div class=\"rv-trap-tag\">BẪY 03 • QUÊN $V_1 + V_0$ HAY BỎ SÓT LƯỢNG KHÍ ĐÃ CÓ SẴN TRONG BÌNH KHI BƠM</div>\n  <div class=\"rv-trap-grid\">\n    <div class=\"rv-trap-wrong\"><div class=\"rv-trap-badge\">✕ HAY NHẦM</div><div class=\"rv-trap-text\">Chỉ tính lượng khí từ $N$ lần bơm $N p_0 V_0 = p V$, quên lượng khí $p_0 V$ có sẵn trong quả bóng/bình ban đầu.</div></div>\n    <div class=\"rv-trap-right\"><div class=\"rv-trap-badge\">✓ BẢN CHẤT ĐÚNG</div><div class=\"rv-trap-text\">Nếu bình ban đầu chứa sẵn không khí ở $p_0$: $p_0 V + N p_0 V_0 = p_2 V$. Chỉ không cộng $p_0 V$ nếu ban đầu bình hút chân không hoặc bóng xẹp hoàn toàn ($V_{\\text{đầu}} \\approx 0$).</div></div>\n  </div>\n</div>\n<div class=\"rv-trap-card\">\n  <div class=\"rv-trap-tag\">BẪY 04 • NHẦM TRUNG BÌNH BÌNH PHƯƠNG VẬN TỐC $\\overline{v^2}$ VỚI $(\\bar{v})^2$</div>\n  <div class=\"rv-trap-grid\">\n    <div class=\"rv-trap-wrong\"><div class=\"rv-trap-badge\">✕ HAY NHẦM</div><div class=\"rv-trap-text\">Tính trung bình vận tốc $\\bar{v} = \\frac{v_1+v_2+\\dots+v_N}{N}$ rồi bình phương lên để thay vào $p = \\frac{1}{3}\\mu m_0 \\overline{v^2}$.</div></div>\n    <div class=\"rv-trap-right\"><div class=\"rv-trap-badge\">✓ BẢN CHẤT ĐÚNG</div><div class=\"rv-trap-text\">$\\overline{v^2} = \\frac{v_1^2 + v_2^2 + \\dots + v_N^2}{N} \\ge (\\bar{v})^2$. Cần bình phương từng giá trị trước rồi mới lấy trung bình cộng.</div></div>\n  </div>\n</div>\n<div class=\"rv-trap-card\">\n  <div class=\"rv-trap-tag\">BẪY 05 • DÙNG PHƯƠNG TRÌNH $\\frac{pV}{T} = \\text{HẰNG SỐ}$ KHI LƯỢNG KHÍ BỊ RÒ RỈ (THOÁT RA)</div>\n  <div class=\"rv-trap-grid\">\n    <div class=\"rv-trap-wrong\"><div class=\"rv-trap-badge\">✕ HAY NHẦM</div><div class=\"rv-trap-text\">Mở van xả bớt khí ra ngoài nhưng vẫn áp dụng $\\frac{p_1 V_1}{T_1} = \\frac{p_2 V_2}{T_2}$.</div></div>\n    <div class=\"rv-trap-right\"><div class=\"rv-trap-badge\">✓ BẢN CHẤT ĐÚNG</div><div class=\"rv-trap-text\">Khi khối lượng $m$ (hoặc số mol $n$) thay đổi, phải dùng Clapeyron cho từng trạng thái: $\\frac{p_1 V_1}{m_1 T_1} = \\frac{p_2 V_2}{m_2 T_2}$.</div></div>\n  </div>\n</div>\n</div>"
+      }
+    ],
+    "review_drills": {
+      "mcq": {
+        "title": "Bài tập Trắc nghiệm 1 lựa chọn — Chương II",
+        "points_per_question": 0.2,
+        "max_score": 10,
+        "questions": [
+          {
+            "id": 1,
+            "level": "Nhận biết",
+            "topic": "Phương trình trạng thái KLT",
+            "question": "Hình bên biểu diễn quá trình biến đổi trạng thái của một lượng khí lí tưởng không đổi. Trong đó, (1) - (2) là quá trình đằng nhiệt, áp suất khi tăng gấp đôi. Ti số giữa nội năng của trạng thâi (1) và nội năng của trạng thái (3) là",
+            "options": [
+              "$\\frac{1}{4}$ .",
+              "$\\frac{2}{1}$ .",
+              "$\\frac{1}{2}$ .",
+              "$\\frac{4}{1}$ ."
+            ],
+            "image": "assets/vatly12/v12c0_476c97_af6464cc3c.png"
+          },
+          {
+            "id": 2,
+            "level": "Nhận biết",
+            "topic": "Phương trình trạng thái KLT",
+            "question": "Phương trình trạng thái khí lí tưởng cho biết mối liên hệ giữa các đại lượng nào sau đây?",
+            "options": [
+              "nhiệt độ và áp suất.",
+              "nhiệt độ và thể tích.",
+              "thể tích và áp suất.",
+              "nhiệt độ, thể tích và áp suất."
+            ],
+            "image": ""
+          },
+          {
+            "id": 3,
+            "level": "Nhận biết",
+            "topic": "Phương trình trạng thái KLT",
+            "question": "Một xilanh của một động cơ có thể tích 1 dm$^{3}$ chứa hỗn hợp khí ở nhiệt độ 47 $^{0}$C và áp suất 1 atm. Khi động cơ hoạt động, pittong nén xuống làm cho thể tích của hỗn hợp khí trong xilanh chỉ còn 0,2 dm$^{3}$ và áp suất trong xilanh tăng lên tới 15 atm. Hãy tính nhiệt độ của hỗn hợp khí trong xilanh khi động cơ hoạt động.",
+            "options": [
+              "960 $^{0}$C.",
+              "141 $^{0}$C.",
+              "687 $^{0}$C.",
+              "414 $^{0}$C."
+            ],
+            "image": ""
+          },
+          {
+            "id": 4,
+            "level": "Nhận biết",
+            "topic": "Định luật Charles",
+            "question": "Cho đồ thị biến đổi trạng thái của một khối khí trong hệ tọa độ V – T như hình vẽ bên dưới. Đồ thị nào dưới đây biểu diễn đúng quá trình biến đổi trạng thái của khối khí này trong hệ tọa độ p - T?",
+            "options": [
+              "Hình 3",
+              "Hình 4",
+              "Hình 1",
+              "Hình 2"
+            ],
+            "image": "assets/vatly12/v12c2_aea1ff_b81825b60d.png"
+          },
+          {
+            "id": 5,
+            "level": "Nhận biết",
+            "topic": "Định luật Charles",
+            "question": "Trên đồ thị V – T biểu diễn hai trạng thái (1) và (2) của cùng một khối lượng khí xác định. Gọi áp suất của các trạng thái (1), (2) lần lượt là p$_{1}$, p$_{2}$. Thông tin nào sau đây là đúng?",
+            "options": [
+              "p$_{1}$ > p$_{2}$.",
+              "p$_{1}$ < p$_{2}$.",
+              "p$_{1}$ = p$_{2}$.",
+              "p$_{1}$ ≥ p$_{2}$."
+            ],
+            "image": "assets/vatly12/v12c2_aea1ff_48ffc0b3ac.png"
+          },
+          {
+            "id": 6,
+            "level": "Nhận biết",
+            "topic": "Phương trình trạng thái KLT",
+            "question": "Cho 4 bình có dung tích như nhau và cùng nhiệt độ, đựng các khí khác nhau, bình 1 đựng 4 g hiđro, bình hai đựng 22 g khí cacbonic, bình 3 đựng 7 g khí nitơ, bình 4 đựng 4 g oxi. Bình khí có áp suất lớn nhất là",
+            "options": [
+              "bình 1.",
+              "bình 2.",
+              "bình 3.",
+              "bình 4."
+            ],
+            "image": ""
+          },
+          {
+            "id": 7,
+            "level": "Nhận biết",
+            "topic": "Phương trình trạng thái KLT",
+            "question": "Hai bình cùng dung tích chứa cùng một loại khí lí tưởng với khối lượng $m_{1}$ và $m_{2}$ có đồ thị biến đổi áp suất theo nhiệt độ như hình bên. Tỉ số khối lượng của $\\frac{m_{2}}{m}$ bằng bao nhiêu?",
+            "options": [
+              "0,75 .",
+              "1,25 .",
+              "1,75 .",
+              "0,8 ."
+            ],
+            "image": "assets/vatly12/v12c0_4c51cd_e885a9ace4.png"
+          },
+          {
+            "id": 8,
+            "level": "Nhận biết",
+            "topic": "Phương trình trạng thái KLT",
+            "question": "Hai phòng kín có thể tích bằng nhau thông với nhau bằng một cửa mở. Nhiệt độ không khí trong hai phòng khác nhau thì số phân tử trong mỗi phòng so với nhau là",
+            "options": [
+              "Bằng nhau.",
+              "Ở phòng nóng nhiều hơn.",
+              "Ở phòng lạnh nhiều hơn.",
+              "tùy kích thước của cửa."
+            ],
+            "image": ""
+          },
+          {
+            "id": 9,
+            "level": "Nhận biết",
+            "topic": "Định luật Charles",
+            "question": "Trên đồ thị V – T vẽ hai đường đẳng áp của cùng một khối lượng khí xác định. Thông tin nào sau đây là đúng?",
+            "options": [
+              "p$_{1}$ > p$_{2}$.",
+              "p$_{1}$ < p$_{2}$.",
+              "p$_{1}$ = p$_{2}$.",
+              "p$_{1}$ ≥ p$_{2}$."
+            ],
+            "image": "assets/vatly12/v12c2_aea1ff_75665b5f86.png"
+          },
+          {
+            "id": 10,
+            "level": "Nhận biết",
+            "topic": "Phương trình trạng thái KLT",
+            "question": "Một khối khí lí tưởng có thể tích 5 lít ở 27 $^{o}$C, áp suất 1 atm, biến đổi qua hai quá trình: quá trình đẳng tích áp suất tăng gấp 2 lần; quá trình đẳng áp và thể tích sau cùng là 10 lít. Nhiệt độ sau cùng của khối khí bằng",
+            "options": [
+              "125 $^{o}$C.",
+              "500 $^{o}$C.",
+              "875 $^{o}$C.",
+              "927 $^{o}$C."
+            ],
+            "image": ""
+          },
+          {
+            "id": 11,
+            "level": "Nhận biết",
+            "topic": "Định luật Charles",
+            "question": "Biểu thức của định luật Charles là:",
+            "options": [
+              "PV= hằng",
+              "V/T= hằng",
+              "P∝T",
+              "V∝P"
+            ],
+            "image": ""
+          },
+          {
+            "id": 12,
+            "level": "Nhận biết",
+            "topic": "Định luật Boyle",
+            "question": "Đồ thị biểu diễn hai đường đẳng nhiệt của cùng một lượng khí lí tưởng như hình vẽ. Mối quan hệ về nhiệt độ của hai đường đẳng nhiệt này là",
+            "options": [
+              "$T_{2}>T_{1}$ .",
+              "$T_{2}=T_{1}$ .",
+              "$T_{2}<T_{1}$ .",
+              "$T_{2}\\le T_{1}$ ."
+            ],
+            "image": "assets/vatly12/v12c0_3c01df_0da6cb2b86.png"
+          },
+          {
+            "id": 13,
+            "level": "Nhận biết",
+            "topic": "Quá trình đẳng tích",
+            "question": "Trong một quá trình đẳng tích, nếu nhiệt độ Celsius giảm một nửa, áp suất sẽ:",
+            "options": [
+              "Giảm 2 lần",
+              "Tăng gấp đôi",
+              "Tăng ít hơn gấp đôi",
+              "Giảm ít hơn 2 lần"
+            ],
+            "image": ""
+          },
+          {
+            "id": 14,
+            "level": "Nhận biết",
+            "topic": "Định luật Boyle",
+            "question": "Phía trên cột thủy ngân của áp kế có lọt một khối lượng nhỏ không khí, nên áp kế đó chỉ áp suất nhỏ hơn áp suất khí quyển. Khi áp suất khí quyển là 768mmHg thì áp kế chỉ 748 mmHg, chiều dài khoảng chân không khi đó là 80 mm. Coi nhiêt độ trong hai lần đo là như nhau. Nếu áp kế chỉ 734 mmHg thì áp suất khí quyển thực bằng bao nhiêu mmHg?",
+            "options": [
+              "760 mmHg",
+              "755 mmHg",
+              "745 mmHg",
+              "751 mmHg"
+            ],
+            "image": "assets/vatly12/v12c2_efa946_c99fa01613.png"
+          },
+          {
+            "id": 15,
+            "level": "Nhận biết",
+            "topic": "Định luật Charles",
+            "question": "Một bình chứa khí có thể tích 9 lít ở 27°C. Khi nhiệt độ tăng lên 127°C, thể tích khí sẽ thay đổi bao nhiêu phần trăm?",
+            "options": [
+              "15 %",
+              "35 %",
+              "33%",
+              "66%"
+            ],
+            "image": ""
+          },
+          {
+            "id": 16,
+            "level": "Nhận biết",
+            "topic": "Phương trình trạng thái KLT",
+            "question": "bình chứa được 7g khí nitơ ở nhiệt độ 27$^{0}$C dưới áp suất 5,11.10$^{5}$ N/m$^{2}$. Người ta thay khí nitơ bằng khí X khác. Lúc này nhiệt độ là 53$^{0}$C bình chỉ chứa được 4 g khí đó dưới áp suất 44,4.10$^{5}$ N/m$^{2}$. X là khí",
+            "options": [
+              "khí hidrô.",
+              "Khí hêli.",
+              "Khí ôxi.",
+              "Khí cacbonic."
+            ],
+            "image": ""
+          },
+          {
+            "id": 17,
+            "level": "Nhận biết",
+            "topic": "Phương trình trạng thái KLT",
+            "question": "Một bình kín có thể tích rỗng V , chứa một khối khí lí tưởng ở nhiệt độ T , áp suất của khối khí là p. Số mol khí chứa trong bình là",
+            "options": [
+              "$n=\\frac{pT}{VR}$ .",
+              "$n=\\frac{RT}{pV}$ .",
+              "$n=\\frac{pV}{RT}$ .",
+              "$n=\\frac{pR}{VT}$ ."
+            ],
+            "image": ""
+          },
+          {
+            "id": 18,
+            "level": "Nhận biết",
+            "topic": "Phương trình trạng thái KLT",
+            "question": "Biết p là áp suất chất khí. V là thể tích khí, N là số phân tử khí, m là khối lượng phân tử khí, $\\rho$ là khối lượng riêng của chất khí, $\\overline{v^{2}}$ là giá trị trung bình của bình phương tốc độ phân tử khí, $\\mu$ là mật độ phân tử khí. Công thức nào sau đây là công thức tính áp suất chất khí theo mô hình động học phân tử chất khí?",
+            "options": [
+              "$p=\\frac{1}{3}Nm\\overline{v^{2}}$",
+              "$pV=\\frac{1}{3}\\mu m\\overline{v^{2}}$",
+              "$p=\\frac{1}{3}\\frac{Nm\\overline{v^{2}}}{V}$",
+              "$p=\\frac{1}{3}\\frac{\\rho \\overline{v^{2}}}{V}$"
+            ],
+            "image": ""
+          },
+          {
+            "id": 19,
+            "level": "Nhận biết",
+            "topic": "Định luật Boyle",
+            "question": "Trong hệ tọa độ (p,V), đường biểu diễn nào sau đây là đường đẳng nhiệt ?",
+            "options": [
+              "Đường thẳng không đi qua gốc tọa độ.",
+              "Đường thẳng kéo dài qua gốc tọa độ.",
+              "Đường hypebol",
+              "Đường thẳng cắt trục p tại điểm p = p$_{0}$."
+            ],
+            "image": ""
+          },
+          {
+            "id": 20,
+            "level": "Nhận biết",
+            "topic": "Phương trình trạng thái KLT",
+            "question": "Đồ thị nào dưới đây biểu diễn quá trình đẳng tích của một lượng khí nhất định?\n<div class=\"overflow-x-auto my-2\"><table class=\"w-full text-xs sm:text-sm border-collapse border border-slate-500/40\"><tr><th class=\"px-2.5 py-1.5 border border-slate-500/40 font-bold bg-sky-500/10 text-center\"></th><th class=\"px-2.5 py-1.5 border border-slate-500/40 font-bold bg-sky-500/10 text-center\"></th><th class=\"px-2.5 py-1.5 border border-slate-500/40 font-bold bg-sky-500/10 text-center\"></th><th class=\"px-2.5 py-1.5 border border-slate-500/40 font-bold bg-sky-500/10 text-center\"></th><th class=\"px-2.5 py-1.5 border border-slate-500/40 font-bold bg-sky-500/10 text-center\"></th></tr><tr><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">(a)</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\"></td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">(b)</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">(c)</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">(d)</td></tr></table></div>",
+            "options": [
+              "(a).",
+              "(b).",
+              "(c).",
+              "(d)."
+            ],
+            "image": "assets/vatly12/v12c2_96e75d_15a9f694b0.png"
+          },
+          {
+            "id": 21,
+            "level": "Hiểu",
+            "topic": "Định luật Boyle",
+            "question": "Khi áp suất và thể tích của một khí không đổi, sản phẩm của chúng:",
+            "options": [
+              "Thay đổi",
+              "Tăng",
+              "Giảm",
+              "Không đổi"
+            ],
+            "image": ""
+          },
+          {
+            "id": 22,
+            "level": "Hiểu",
+            "topic": "Định luật Boyle",
+            "question": "Một bình khí có thể tích 8 lít chứa không khí ở áp suất 2 atm. Nếu nén không khí vào bình đi thể tích 4 lít, áp suất trong bình sẽ thay đổi bao nhiêu phần trăm?",
+            "options": [
+              "100%",
+              "50%",
+              "75%",
+              "25%"
+            ],
+            "image": ""
+          },
+          {
+            "id": 23,
+            "level": "Hiểu",
+            "topic": "Phương trình trạng thái KLT",
+            "question": "Ở điều kiện tiêu chuẩn: 1 mol khí ở 0 $^{0}$C có áp suất 1atm và thể tích là 22,4 lít. Hỏi một bình có dung tích 5 lít chứa 0,5 mol khí ở nhiệt độ 0 $^{0}$C có áp suất là bao nhiêu?",
+            "options": [
+              "2,24 atm.",
+              "2,56 atm.",
+              "4,48 atm.",
+              "1,12 atm."
+            ],
+            "image": ""
+          },
+          {
+            "id": 24,
+            "level": "Hiểu",
+            "topic": "Phương trình trạng thái KLT",
+            "question": "Biểu thức liên hệ giữa hằng số Boltzmann k , và hằng số khí lí tưởng R , số $AvogadroN_{A}$ là",
+            "options": [
+              "$k=\\frac{1}{R. N_{A}}$",
+              "$k=$ R. $N_{A}$",
+              "$k=\\frac{N_{A}}{R}$",
+              "$k=\\frac{R}{N_{A}}$"
+            ],
+            "image": ""
+          },
+          {
+            "id": 25,
+            "level": "Hiểu",
+            "topic": "Định luật Charles",
+            "question": "Một lượng khí lý tưởng có thể tích 5 lít ở 100 K. Khi nhiệt độ tăng lên 300 K, thể tích khí sẽ tăng thêm bao nhiêu ở áp suất không đổi?",
+            "options": [
+              "10 lít",
+              "15 lít",
+              "20 lít",
+              "25 lít"
+            ],
+            "image": ""
+          },
+          {
+            "id": 26,
+            "level": "Hiểu",
+            "topic": "Định luật Charles",
+            "question": "Khi nhiệt độ tuyệt đối của khí là 0 K, thể tích của khí sẽ:",
+            "options": [
+              "Tăng",
+              "Giảm",
+              "Bằng 0",
+              "Không đổi"
+            ],
+            "image": ""
+          },
+          {
+            "id": 27,
+            "level": "Hiểu",
+            "topic": "Định luật Boyle",
+            "question": "Trong hệ tọa độ ( p, V ) đường đẳng nhiệt là đường:",
+            "options": [
+              "Elip.",
+              "Parabol.",
+              "Thẳng.",
+              "Hypebol."
+            ],
+            "image": ""
+          },
+          {
+            "id": 28,
+            "level": "Hiểu",
+            "topic": "Định luật Charles",
+            "question": "Nhiệt độ 0 K được gọi là gì?",
+            "options": [
+              "Nhiệt độ tuyệt đối",
+              "Điểm đóng băng",
+              "Nhiệt độ phòng",
+              "Nhiệt độ sôi"
+            ],
+            "image": ""
+          },
+          {
+            "id": 29,
+            "level": "Hiểu",
+            "topic": "Quá trình đẳng tích",
+            "question": "Một lượng khí lý tưởng nằm trong một bình kín được đun nóng, áp suất của nó tăng gấp đôi. Nếu ban đầu nhiệt độ là $T_{1}$ ​, nhiệt độ cuối cùng $T_{2}​$ sẽ là:",
+            "options": [
+              "2 $T_{1}$ ​",
+              "$\\frac{T_{1}}{2}$",
+              "$2T_{1}\\sqrt{2}$ ​",
+              "$4T_{1}​$"
+            ],
+            "image": ""
+          },
+          {
+            "id": 30,
+            "level": "Hiểu",
+            "topic": "Định luật Boyle",
+            "question": "Nén đẳng nhiệt một lượng khí lý tưởng trong bình kín thì:",
+            "options": [
+              "Áp suất tăng, nhiệt độ tỉ lệ thuận với áp suất.",
+              "Áp suất giảm, thể tích giảm.",
+              "Áp suất giảm, nhiệt độ tỉ lệ nghịch với áp suất.",
+              "Áp suất tăng tỷ lệ nghịch với thể tích khí."
+            ],
+            "image": ""
+          },
+          {
+            "id": 31,
+            "level": "Hiểu",
+            "topic": "Định luật Charles",
+            "question": "Một khối lượng khí có thể tích 15 lít ở nhiệt độ 27 $^{o}$C. Nung nóng đẳng áp khối khí này tới 87 $^{o}$C thì thể tích của nó bằng",
+            "options": [
+              "25 lít.",
+              "12 lít.",
+              "18 lít.",
+              "16,5 lít."
+            ],
+            "image": ""
+          },
+          {
+            "id": 32,
+            "level": "Hiểu",
+            "topic": "Định luật Boyle",
+            "question": "Một lượng khí có thể tích 6 lít dưới áp suất 2 atm. Nếu nhiệt độ được giữ không đổi và áp suất tăng lên 50% so với ban đầu thì thể tích của lượng khí này là bao nhiêu?",
+            "options": [
+              "3 lít",
+              "4 lít",
+              "2.5 lít",
+              "6 lít"
+            ],
+            "image": ""
+          },
+          {
+            "id": 33,
+            "level": "Hiểu",
+            "topic": "Quá trình đẳng tích",
+            "question": "Trong một quá trình đẳng tích, khi nhiệt độ của khí tăng, áp suất sẽ:",
+            "options": [
+              "Giảm",
+              "Tăng",
+              "Không đổi",
+              "Không xác định"
+            ],
+            "image": ""
+          },
+          {
+            "id": 34,
+            "level": "Hiểu",
+            "topic": "Quá trình đẳng tích",
+            "question": "Khi làm nóng một lượng khí có thể tích không đổi thì",
+            "options": [
+              "áp suất khí không đổi.",
+              "số phân tử trong một đơn vị thể tích không đổi.",
+              "số phân tử trong một đơn vị thể tích tăng tỉ lệ thuận với nhiệt độ.",
+              "số phân tử trong một đơn vị thể tích giảm tỉ lệ nghịch với nhiệt độ."
+            ],
+            "image": ""
+          },
+          {
+            "id": 35,
+            "level": "Hiểu",
+            "topic": "Định luật Charles",
+            "question": "Một khối khí lý tưởng ở nhiệt độ T có khối lượng riêng ρ. Nếu nhiệt độ của khí tăng gấp đôi ở áp suất không đổi, khối lượng riêng của khí sẽ:",
+            "options": [
+              "Tăng gấp đôi",
+              "Không thay đổi",
+              "Giảm một nửa",
+              "Giảm một phần tư"
+            ],
+            "image": ""
+          },
+          {
+            "id": 36,
+            "level": "Vận dụng",
+            "topic": "Định luật Charles",
+            "question": "Cho đồ thị biến đổi trạng thái của một khối khí trong hệ tọa độ p – V như hình vẽ bên. Đồ thị nào dưới đây biểu diễn đúng quá trình biến đổi trạng thái của khối khí này trong hệ tọa độ V - T?",
+            "options": [
+              "Hình 2",
+              "Hình 4",
+              "Hình 1",
+              "Hình 3"
+            ],
+            "image": "assets/vatly12/v12c2_aea1ff_0ea6b2cb0d.png"
+          },
+          {
+            "id": 37,
+            "level": "Vận dụng",
+            "topic": "Phương trình trạng thái KLT",
+            "question": "Bình dung tích 4 lít chứa khí có áp suất 840 mmHg, khối lượng tổng cộng của bình và khí bằng 546 g. Cho một phần khí thoát ra ngoài, áp suất giảm đến 735 mmHg, nhiệt độ như cũ, khối lượng của bình và khí còn lại bằng 543 g. Khối lượng riêng của khí ban đầu bằng",
+            "options": [
+              "5 g/lít.",
+              "5,5 g/lít.",
+              "6 g/lít.",
+              "6,5 g/lít."
+            ],
+            "image": ""
+          },
+          {
+            "id": 38,
+            "level": "Vận dụng",
+            "topic": "Phương trình trạng thái KLT",
+            "question": "Trong một khu hội chợ, người ta bơm một quả bóng có thể tích 200 lít ở nhiệt độ 27 °C trên mặt đất. Sau đó bóng được thả bay lên đến độ cao mà ở đó áp suất khí quyển chỉ còn 0,8 lần áp suất khí quyển ở mặt đất và có nhiệt độ 17 °C. Bỏ qua áp suất phụ gây ra bởi vỏ bóng, thể tích của quả bóng ở độ cao đó bằng",
+            "options": [
+              "241,67 lít.",
+              "600,25 lít.",
+              "900 lít.",
+              "450 lít."
+            ],
+            "image": ""
+          },
+          {
+            "id": 39,
+            "level": "Vận dụng",
+            "topic": "Quá trình đẳng tích",
+            "question": "Một chai chứa không khí được nút kín bằng một nút có trọng lượng không đáng kể, tiết diện 2,5cm$^{2}$. Hỏi phải đun nóng không khí trong chai lên tới nhiệt độ tối thiểu bằng bao nhiêu để nút bật ra? Biết lực ma sát giữa nút và chai có độ lớn là 12 N, áp suất ban đầu của không khí trong chai bằng áp suất khí quyển và bằng 9,8.10$^{4}$Pa, nhiệt độ ban đầu của không khí trong chai là -3°C.",
+            "options": [
+              "402 K.",
+              "256 K.",
+              "305 $^{}$K.",
+              "250$^{}$K."
+            ],
+            "image": ""
+          },
+          {
+            "id": 40,
+            "level": "Vận dụng",
+            "topic": "Định luật Boyle",
+            "question": "Người ta bơm không khí áp suất 1 atm, vào bình có dung tích 10 lít. Biết mỗi lần bơm, bơm được 250 $cm^{3}$ không khí. Trước khi bơm đã có không khí 1 atm trong bình và trong khi bơm nhiệt độ không khí không đổi. Tính áp suất khí trong bình sau 50 lần bơm.",
+            "options": [
+              "1,45 atm.",
+              "4,25 atm.",
+              "2,85 atm.",
+              "2,25 atm."
+            ],
+            "image": ""
+          },
+          {
+            "id": 41,
+            "level": "Vận dụng",
+            "topic": "Định luật Boyle",
+            "question": "Trong thí nghiệm kiểm chứng lại định luật Boyle, việc dịch chuyển pit-tông từ từ giúp đảm bảo điều kiện nào sau đây?",
+            "options": [
+              "Khối lượng khí trong xi lanh không đổi.",
+              "Áp suất khí trong xi lanh không đồi.",
+              "Thể tích khí trong xi lanh không đổi.",
+              "Nhiệt độ khí trong xi lanh không đổi."
+            ],
+            "image": "assets/vatly12/v12c0_0ed4b0_42757cdfb0.jpg"
+          },
+          {
+            "id": 42,
+            "level": "Vận dụng",
+            "topic": "Quá trình đẳng tích",
+            "question": "Một bình thuỷ tinh chứa không khí được đậy kín bằng một nút có khối lượng m. Tiết diện của miệng bình là 1,5 cm$^{2}$. Khi ở nhiệt độ phòng (27 $^{o}$C) người ta xác định được áp suất của khối khi trong bình bằng với áp suất khí quyển và bằng 10$^{5}$ Pa. Đun nóng bình tới nhiệt độ 87 $^{o}$C thì người ta thấy nút bị đẩy lên. Lấy g = 9,8 m/s$^{2}$. Giá trị của m bằng",
+            "options": [
+              "0,31 kg.",
+              "2,05 kg.",
+              "0,25 kg.",
+              "1,25kg."
+            ],
+            "image": ""
+          },
+          {
+            "id": 43,
+            "level": "Vận dụng",
+            "topic": "Quá trình đẳng tích",
+            "question": "Trong một quá trình đẳng tích, đại lượng nào sau đây không thay đổi?",
+            "options": [
+              "Áp suất",
+              "Nhiệt độ",
+              "Thể tích",
+              "Nội năng"
+            ],
+            "image": ""
+          },
+          {
+            "id": 44,
+            "level": "Vận dụng",
+            "topic": "Quá trình đẳng tích",
+            "question": "Trong một quá trình đẳng tích, đại lượng nào sau đây tỉ lệ thuận với nhiệt độ tuyệt đối?",
+            "options": [
+              "Thể tích",
+              "Khối lượng",
+              "Áp suất",
+              "Nội năng"
+            ],
+            "image": ""
+          },
+          {
+            "id": 45,
+            "level": "Vận dụng",
+            "topic": "Định luật Boyle",
+            "question": "Một xilanh đang chứa một khối khí, khi đó pit-tông cách đáy xilanh một khoảng 15cm. Hỏi phải đẩy pít-tông theo chiều nào, một đoạn bằng bao nhiêu để áp\nsuất khí trong xilanh tăng gấp 3 lần? Coi nhiệt độ của khí không đổi.",
+            "options": [
+              "Pit tông dịch sang trái một đoạn là 5 cm.",
+              "Pit tông dịch sang trái một đoạn là 10 cm.",
+              "Pit tông dịch sang phải một đoạn là 10 cm.",
+              "Pit tông dịch sang phải một đoạn là 6 cm."
+            ],
+            "image": ""
+          },
+          {
+            "id": 46,
+            "level": "Vận dụng",
+            "topic": "Phương trình trạng thái KLT",
+            "question": "Một phòng có kích thước 8 m x 5 m x 4 m. Ban đầu không khí trong phòng ở điều kiện chuẩn, sau đó nhiệt độ của không khí tăng lên tới 10 °C, trong khi áp suất là 78 cmHg. Biết khối lượng riêng của không khí ở điều kiện chuẩn là 1,29 kg/m$^{3}$. Khối lượng không khí còn lại trong phòng bằng",
+            "options": [
+              "208,5 kg.",
+              "206,4 kg.",
+              "204,3 kg.",
+              "161,6 kg."
+            ],
+            "image": ""
+          },
+          {
+            "id": 47,
+            "level": "Vận dụng",
+            "topic": "Định luật Boyle",
+            "question": "Người ta dùng bơm để nén khí vào một bánh xe đạp sau 30 lần bơm diện tích tiếp xúc với mặt đất phẳng là 60cm$^{3}$. Vậy sau 10 lần bơm nữa thì diện tích tiếp xúc sẽ là bao nhiêu? Cho rằng thể tích săm xe không đổi, lượng khí mỗi lần bơm là như nhau. Cho rằng nhiệt độ không đổi.",
+            "options": [
+              "30 cm$^{2}$",
+              "45 cm$^{2}$",
+              "15 cm$^{2}$",
+              "25 cm$^{2}$"
+            ],
+            "image": ""
+          },
+          {
+            "id": 48,
+            "level": "Vận dụng",
+            "topic": "Định luật Boyle",
+            "question": "Dùng một bơm không khí có áp suất 0.9 atm và nhiệt độ không đổi để bơm vào bình có thể tích là 3 lít có áp suất là 0,4 atm. Mỗi lần bơm, ta đưa được 100 cm³ không khí vào trong quả bóng đó. Sau khi bơm 30 lần, áp suất bên trong quả bóng có giá trị là:",
+            "options": [
+              "1.8 atm",
+              "1.3 atm",
+              "2.7 atm",
+              "3.0 atm"
+            ],
+            "image": ""
+          },
+          {
+            "id": 49,
+            "level": "Vận dụng",
+            "topic": "Quá trình đẳng tích",
+            "question": "Trong một quá trình đẳng tích, đại lượng nào sau đây thay đổi khi nhiệt độ thay đổi?",
+            "options": [
+              "Thể tích",
+              "Áp suất",
+              "Khối lượng",
+              "Không có đáp án đúng"
+            ],
+            "image": ""
+          },
+          {
+            "id": 50,
+            "level": "Vận dụng",
+            "topic": "Định luật Charles",
+            "question": "Hệ thức nào sau đây không phù hợp với quá trình đẳng áp?",
+            "options": [
+              "$\\frac{V}{T}=hằng số.$",
+              "$\\frac{V_{1}}{T_{1}}=\\frac{V_{2}}{T_{2}}.$",
+              "$V~T$ .",
+              "$V~\\frac{1}{T}$ ."
+            ],
+            "image": ""
+          }
+        ]
+      },
+      "tf": {
+        "title": "Bài tập Trắc nghiệm Đúng / Sai — Chương II",
+        "points_per_question": 1,
+        "max_score": 10,
+        "questions": [
+          {
+            "id": 1,
+            "level": "Nhận biết",
+            "topic": "Định luật Boyle",
+            "question": "Một khối khí lí tuởng đơn nguyên tử có thể tích $V=5l$ ở áp suất khí quyển $p=1 atm$ và nhiệt độ $T=300 K$ (điểm A trong hình). Nó được làm nóng ở thể tích không đổi đến áp suất 3 atm (điểm B). Sau đó, nó được giãn nở đẳng nhiệt đến áp suất 1 atm (điểm C) và cuối cùng bị nén đẳng áp về trạng thái ban đầu.",
+            "items": [
+              {
+                "id": "a",
+                "text": "Số mol của khí trong mẫu xấp xỉ là $0,203 mol$ ."
+              },
+              {
+                "id": "b",
+                "text": "Thể tích của khí ở C là 1,5 lít"
+              },
+              {
+                "id": "c",
+                "text": "Nhiệt lượng khí nhận được trong quá trình $A\\rightarrow B$ xấp xi là $1,52 kJ$"
+              },
+              {
+                "id": "d",
+                "text": "Trong quá trình $B\\rightarrow C$ độ biến thiên nội năng của khí $\\Delta U=0$"
+              }
+            ],
+            "image": "assets/vatly12/v12c0_f367bc_4cc484d2e6.png"
+          },
+          {
+            "id": 2,
+            "level": "Nhận biết",
+            "topic": "Định luật Charles",
+            "question": "Một áp kế gồm một bình cầu thủy tinh có thể tích 250 cm$^{3}$ gắn với ống nhỏ AB nằm ngang rất dài có tiết diện 0,1 cm$^{2}$, trong ống có một giọt thủy ngân như hình bên (đầu B hở). Khi nhiệt độ trong bình là 10 $^{o}$C thì giọt thủy ngân cách A 50 cm. Khi hơ nóng đẳng áp để nhiệt độ trong bình là 15 $^{o}$C. Coi dung tích của bình không đổi, áp suất khí quyển bằng 10$^{5}$ Pa.",
+            "items": [
+              {
+                "id": "a",
+                "text": "Thể tích ban đầu của khí bằng 200 cm$^{3}$."
+              },
+              {
+                "id": "b",
+                "text": "Thể tích của khí sau khi hơ nóng bằng 275,5 cm$^{3}$."
+              },
+              {
+                "id": "c",
+                "text": "Trong quá trình hơ nóng, giọt thủy ngân đã dịch chuyển một đoạn 45 cm."
+              },
+              {
+                "id": "d",
+                "text": "Công do khối khí thực hiện khi hơ nóng bằng 0,8 J."
+              }
+            ],
+            "image": "assets/vatly12/v12c2_aea1ff_b3a833a4f5.png"
+          },
+          {
+            "id": 3,
+            "level": "Nhận biết",
+            "topic": "Định luật Charles",
+            "question": "Một nhóm học sinh thực hiện thí nghiệm để kiểm chứng định luật Charles về thể tích của khí. Họ sử dụng một ống thủy tinh kín một đầu để chứa khí và đo chiều cao của cột khí trong ống thủy tinh ở các nhiệt độ khác nhau. Dưới đây là bảng số liệu đo được trong phòng thí nghiệm:\nBảng số liệu đo:\n<div class=\"overflow-x-auto my-2\"><table class=\"w-full text-xs sm:text-sm border-collapse border border-slate-500/40\"><tr><th class=\"px-2.5 py-1.5 border border-slate-500/40 font-bold bg-sky-500/10 text-center\">Lần đo</th><th class=\"px-2.5 py-1.5 border border-slate-500/40 font-bold bg-sky-500/10 text-center\">Nhiệt độ (°C)</th><th class=\"px-2.5 py-1.5 border border-slate-500/40 font-bold bg-sky-500/10 text-center\">Nhiệt độ (K)</th><th class=\"px-2.5 py-1.5 border border-slate-500/40 font-bold bg-sky-500/10 text-center\">Chiều cao cột không khí (cm)</th></tr><tr><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">1</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">20</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">293</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">25,00</td></tr><tr><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">2</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">30</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">303</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">25,83</td></tr><tr><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">3</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">40</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">313</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">26,70</td></tr><tr><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">4</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">50</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">323</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">27,60</td></tr><tr><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">5</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">60</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">333</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">28,53</td></tr></table></div>",
+            "items": [
+              {
+                "id": "a",
+                "text": "Khi nhiệt độ tăng thì chiều cao của cột không khí tăng theo."
+              },
+              {
+                "id": "b",
+                "text": "Hệ số tỉ lệ giữa nhiệt độ và chiều dài gần bằng 11,5"
+              },
+              {
+                "id": "c",
+                "text": "Chiều cao của cột không khí ở nhiệt độ 80 độ C gần bằng 30,42 cm khi đã biết tỉ số nhiệt độ và chiều cao."
+              },
+              {
+                "id": "d",
+                "text": "Độ dài thêm của cột không khí nhiệt độ tăng từ 40$^{}$độ C đến 80 độ C gần bằng 3,5cm"
+              }
+            ],
+            "image": ""
+          },
+          {
+            "id": 4,
+            "level": "Nhận biết",
+            "topic": "Định luật Boyle",
+            "question": "Người ta dùng bơm để bơm một bánh xe đạp sao cho áp lực của bánh xe đạp lên mặt đường là 350N thì diện tích tiếp xúc là 50 cm2. Ban đầu bánh xe đạp chứa không khí ở áp suất khí quyển p$_{0}$ = 10$^{5}$ Pa và có thể tích là V$_{0}$ = 1500 cm$^{3}$. Giả thiết khi áp suất không khí trong bánh xe đạp vượt quá 1,5p$_{0}$ thì thể tích của bánh xe đạp là 2000 cm$^{3}$.",
+            "items": [
+              {
+                "id": "a",
+                "text": "Có thể xem đây là quá trình đẳng nhiệt vì nhiệt độ không đổi"
+              },
+              {
+                "id": "b",
+                "text": "Áp suất của bánh xe sau khi bơm xong là $1,25.10^{5}Pa$"
+              },
+              {
+                "id": "c",
+                "text": "Thể tích của bánh xe đạp sau khi bơm xong là 1850 cm$^{3}$"
+              },
+              {
+                "id": "d",
+                "text": "Nếu mỗi lần đẩy bơm chỉ đưa được 100 cm$^{3}$ không khí vào bánh xe thì phải đẩy bơm 19 lần"
+              }
+            ],
+            "image": "assets/vatly12/v12c2_efa946_ebd3b66d53.png"
+          },
+          {
+            "id": 5,
+            "level": "Hiểu",
+            "topic": "Định luật Charles",
+            "question": "0,5 mol khí ở điều kiện chuẩn (25 $^{o}$C, 1 Bar) được hơ nóng đến nhiệt độ 125 $^{o}$C và áp suất 1 Bar. Biết 1 mol khí ở điều kiện chuẩn có thể tích bằng 24,79 lít.",
+            "items": [
+              {
+                "id": "a",
+                "text": "Đây là quá trình nén đẳng áp."
+              },
+              {
+                "id": "b",
+                "text": "Thể tích ban đầu của khối khí bằng 10,5 lít."
+              },
+              {
+                "id": "c",
+                "text": "Tốc độ chuyển động nhiệt của các phân tử giảm ."
+              },
+              {
+                "id": "d",
+                "text": "Thể tích của khối khí sau khi hơ nóng bằng 16,55 lít."
+              }
+            ],
+            "image": ""
+          },
+          {
+            "id": 6,
+            "level": "Hiểu",
+            "topic": "Quá trình đẳng tích",
+            "question": "Một bình kín hình trụ chứa một lượng khí lý tưởng ở nhiệt độ ban đầu là 300 K và áp suất $1.10^{5}N/m^{2}$ . Bạn tiến hành thí nghiệm bằng cách đun nóng khí trong bình đến nhiệt độ 450 K. Hãy tính áp suất mới của khí trong bình và xác định các nhận định sau đây.",
+            "items": [
+              {
+                "id": "a",
+                "text": "Áp suất mới của khí trong bình sẽ là $1,5.10^{5}\\frac{N}{m^{2}}$"
+              },
+              {
+                "id": "b",
+                "text": "Áp suất mới của khí trong bình sẽ tăng gấp đôi so với áp suất ban đầu."
+              },
+              {
+                "id": "c",
+                "text": "Tỉ số áp suất mới trên áp suất ban đầu bằng tỉ số nhiệt độ mới trên nhiệt độ ban đầu."
+              },
+              {
+                "id": "d",
+                "text": "Nhiệt độ càng tăng, áp suất trong bình càng giảm."
+              }
+            ],
+            "image": ""
+          },
+          {
+            "id": 7,
+            "level": "Hiểu",
+            "topic": "Định luật Boyle",
+            "question": "Khi bạn đóng gói hành lý vào một vali và nén chặt nó lại, bạn có thể quan sát thấy một số hiện tượng liên quan đến áp suất và thể tích không khí bên trong vali.",
+            "items": [
+              {
+                "id": "a",
+                "text": "Áp suất bên trong vali tăng lên so với áp suất bên ngoài khi bạn nén hành lý bên trong vali."
+              },
+              {
+                "id": "b",
+                "text": "Áp suất tăng lên trong vali là do không khí bên trong bị nén lại, làm tăng áp suất và giúp giữ hành lý chặt hơn."
+              },
+              {
+                "id": "c",
+                "text": "Định luật Boyle được áp dụng để giải thích sự tăng áp suất bên trong vali khi nén hành lý."
+              },
+              {
+                "id": "d",
+                "text": "Khi đóng gói hành lý trong vali, bạn không cần phải quan tâm đến việc điều chỉnh vị trí và số lượng hành lý."
+              }
+            ],
+            "image": ""
+          },
+          {
+            "id": 8,
+            "level": "Vận dụng",
+            "topic": "Định luật Boyle",
+            "question": "Một khối khí lý tưởng thực hiện quá trình được biểu diễn trên đồ thị. Biết áp suất của khối khí ở cuối quá trình là 1,2atm.",
+            "items": [
+              {
+                "id": "a",
+                "text": "Quá trình biến đổi từ trạng thái 1 đến trạng thái 2 là là quá trình đẳng nhiệt."
+              },
+              {
+                "id": "b",
+                "text": "Thể tích và áp suất của khối khí biến đổi thông qua định luật Boyle"
+              },
+              {
+                "id": "c",
+                "text": "Áp suất của khối khí ở trạng thái 1 là 1,6 atm"
+              },
+              {
+                "id": "d",
+                "text": "Đường đẳng nhiệt biểu diễn trong hệ tọa độ (p,V) có dạng là 1 nhánh parabol"
+              }
+            ],
+            "image": "assets/vatly12/v12c2_efa946_7422f7da82.png"
+          },
+          {
+            "id": 9,
+            "level": "Vận dụng",
+            "topic": "Định luật Boyle",
+            "question": "Cột không khí chứa trong một ống nhỏ, dài, tiết diện đều. Cột không khí được ngăn cách với khí quyển bởi một cột thủy ngân có chiều dài h = 150 mm. Áp suất khí quyển là p$_{0}$ = 750 mmHg. Chiều dài cột không khí khi ống nằm ngang là l$_{0}$ = 120 mm. Cột không khí khi ống đặt nghiêng góc 30$^{0}$ so với phương ngang, miệng ống ở dưới .",
+            "items": [
+              {
+                "id": "a",
+                "text": "Áp suất và thể tích của lượng khí bị giam trong ống thủy tinh mang tỉ lệ thuận với nhau."
+              },
+              {
+                "id": "b",
+                "text": "Khi ống nằm ngang: $p_{1}=750mmHg$ và $V_{1}=S.l_{0}$"
+              },
+              {
+                "id": "c",
+                "text": "Đổ thêm thuỷ ngân thì độ chênh lệch mực thủy ngân ở hai nhánh h$_{2}$ = 24 cm"
+              },
+              {
+                "id": "d",
+                "text": "Thể tích thủy ngân đã đổ thêm bằng 3 cm$^{3}$"
+              }
+            ],
+            "image": ""
+          },
+          {
+            "id": 10,
+            "level": "Vận dụng",
+            "topic": "Định luật Boyle",
+            "question": "Một bạn nam dùng bơm tay để bơm không khí vào một quả bóng cao su có thể tích là 3 lít, với áp suất không khí là 10$^{5}$ Pa. Xung quanh của bơm có chiều cao là 42 cm, đường kính xilanh là 5cm. Biết trong quá trình bơm nhiệt độ không thay đổi.",
+            "items": [
+              {
+                "id": "a",
+                "text": "Thể tích mỗi lần bơm là 824,25 cm$^{3}$."
+              },
+              {
+                "id": "b",
+                "text": "Có thể áp dụng định luật Boyle cho quá trình biến đổi này."
+              },
+              {
+                "id": "c",
+                "text": "Trước khi bơm trong quả bóng không có không khí, để áp suất quả bóng là 5.10$^{5}$N/m$^{2}$ ta cần bơm 12 lần."
+              },
+              {
+                "id": "d",
+                "text": "Trước khi bơm trong quả bóng có áp suất là 10$^{5}$ N/m$^{2}$ . Để áp suất trong quả bóng là 5.10$^{5}$ N/m$^{2}$ thì cần bơm 8 lần"
+              }
+            ],
+            "image": "assets/vatly12/v12c2_efa946_af9dd2a365.jpg"
+          }
+        ]
+      },
+      "short": {
+        "title": "Bài tập Trả lời ngắn — Chương II",
+        "points_per_question": 0.5,
+        "max_score": 10,
+        "questions": [
+          {
+            "id": 1,
+            "level": "Nhận biết",
+            "topic": "Mô hình động học chất khí",
+            "question": "Bình kín đựng khí Helium chứa 3,01.10$^{23}$ nguyên tử Helium ở điều kiện 0°C và áp suất trong bình là l atm. Thể tích của bình đựng khí trên là bao nhiêu lít?",
+            "image": ""
+          },
+          {
+            "id": 2,
+            "level": "Nhận biết",
+            "topic": "Áp suất khí theo MĐHPT",
+            "question": "Tính tốc độ căn quân phương ( đơn vị m/s) trong chuyển động nhiệt của phân tử khí Helium có khối lượng mol là 4g/mol ở nhiệt độ 320K. Coi các phân tử khí là giống nhau. (Kết quả làm tròn đến hàng đơn vị).",
+            "image": ""
+          },
+          {
+            "id": 3,
+            "level": "Nhận biết",
+            "topic": "Phương trình trạng thái KLT",
+            "question": "Trong một xilanh của một động cơ đốt trong có 2 dm$^{3}$ hỗn hợp khí dưới áp suất 1,5 atm và nhiệt độ 47$^{0}$C. Pít tông nén xuống làm cho thể tích của hỗn hợp khí chỉ còn 0,2 dm$^{3}$ và áp suất tăng lên 21 atm. Hỏi nhiệt độ của hỗn hợp khí nén là bao nhiêu $^{0}$C?",
+            "image": ""
+          },
+          {
+            "id": 4,
+            "level": "Nhận biết",
+            "topic": "Định luật Boyle",
+            "question": "Nén khí đẳng nhiệt từ thể tích 10 lít đến thể tích 7 lít thì thấy áp suất tăng lên một lượng $\\Delta$p = 30 kPa. Áp suất ban đầu của khí là bao nhiêu kPa?\n(kết quả lấy 0 chữ số sau dấu phẩy thập phân)",
+            "image": ""
+          },
+          {
+            "id": 5,
+            "level": "Nhận biết",
+            "topic": "Bài tập khí lí tưởng",
+            "question": "Nồi áp suất có van là 1 lỗ tròn có diện tích 2 cm² luôn được áp chặt bởi 1 lò xo có độ cứng 1500 N/m và luôn bị nén 2 cm. Ban đầu ở áp suất khí quyển 101000 N/m² và nhiệt độ 30°C. Hỏi để van mở ra thì phải đun đến nhiệt độ bằng bao nhiêu °C?",
+            "image": ""
+          },
+          {
+            "id": 6,
+            "level": "Nhận biết",
+            "topic": "Áp suất khí theo MĐHPT",
+            "question": "Cho đồ thị biến đổi trạng thái của một lượng khí lí tưởng từ 1 đến 2.\nNhiệt độ $T_{2}$ gấp bao nhiêu lần nhiệt độ $T_{1}$ ?",
+            "image": "assets/vatly12/v12c2_9674fe_1bec42a886.png"
+          },
+          {
+            "id": 7,
+            "level": "Nhận biết",
+            "topic": "Định luật Boyle",
+            "question": "Dùng một bơm không khí có áp suất 0.9 atm và nhiệt độ không đổi để bơm vào bình có thể tích là 3 lít có áp suất là 0,45 atm. Mỗi lần bơm, ta đưa được 100 cm³ không khí vào trong quả bóng đó. Sau khi bơm 50 lần, áp suất bên trong quả bóng có giá trị là bao nhiêu atm?",
+            "image": ""
+          },
+          {
+            "id": 8,
+            "level": "Nhận biết",
+            "topic": "Quá trình đẳng tích",
+            "question": "Một bình chứa 5 g khí Hidrogen ở nhiệt độ 27 °C và áp suất 1 atm. Nhiệt dung riêng đẳng tích của Hidrogen bằng 14,3 kJ/(kg.K). Coi sự nở vì nhiệt của bình là không đáng kể. Cần truyền cho khối khí một nhiệt lượng bằng bao nhiêu kJ để áp suất của khí trong bình tăng tới 1,2 atm?",
+            "image": ""
+          },
+          {
+            "id": 9,
+            "level": "Hiểu",
+            "topic": "Mô hình động học chất khí",
+            "question": "Biết khối lượng của 1 mol khí Chlorine là 70 g. 168 g khí Chlorine là khối lượng của bao nhiêu mol khí này?",
+            "image": ""
+          },
+          {
+            "id": 10,
+            "level": "Hiểu",
+            "topic": "Mô hình động học chất khí",
+            "question": "Biết khối lượng của 1 mol khí Oxygen là 32 g thì 4,8 g khí Oxygen là khối lượng của bao nhiêu mol khí này?",
+            "image": ""
+          },
+          {
+            "id": 11,
+            "level": "Hiểu",
+            "topic": "Mô hình động học chất khí",
+            "question": "1.204 × 10²⁴ phân tử oxy (O₂) tương ứng với bao nhiêu gam oxy (O₂)?",
+            "image": ""
+          },
+          {
+            "id": 12,
+            "level": "Hiểu",
+            "topic": "Mô hình động học chất khí",
+            "question": "Một bình kín chứa 3,01.10$^{23}$ phân tử khí Hydrogen. Khối lượng khí Hydrogen trong bình là bao nhiêu g?",
+            "image": ""
+          },
+          {
+            "id": 13,
+            "level": "Hiểu",
+            "topic": "Định luật Boyle",
+            "question": "Khí được nén đẳng nhiệt từ thể tích 40 lít đến thể tích 20 lít, áp suất khí tăng thêm 2,5 atm. Áp suất ban đầu của khí gần bằng atm?",
+            "image": ""
+          },
+          {
+            "id": 14,
+            "level": "Hiểu",
+            "topic": "Quá trình đẳng tích",
+            "question": "Một học sinh tiến hành thí nghiệm khảo sát sự phụ thuộc của áp suất p theo nhiệt độ tuyệt đối T theo sơ đồ như hình vẽ . Trong đó, pit-tông được giữ cố định. Áp suất của khí trong xi lanh được đo bởi áp kế. Sử dụng bếp điện để đun nóng từ từ nước trong bình chứa, nhiệt độ của nước được đo bởi nhiệt kế điện tử.\n\nTỉ số p/T có giá trị trung bình xấp xỉ (làm tròn đến phần nguyên) bằng bao nhiêu Pa/K.\n<div class=\"overflow-x-auto my-2\"><table class=\"w-full text-xs sm:text-sm border-collapse border border-slate-500/40\"><tr><th class=\"px-2.5 py-1.5 border border-slate-500/40 font-bold bg-sky-500/10 text-center\">T (K)</th><th class=\"px-2.5 py-1.5 border border-slate-500/40 font-bold bg-sky-500/10 text-center\">p (x10$^{5}$ Pa)</th><th class=\"px-2.5 py-1.5 border border-slate-500/40 font-bold bg-sky-500/10 text-center\">$\\frac{p}{T}(Pa/K)$</th></tr><tr><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">280</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">1,0</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">357.14</td></tr><tr><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">310</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">1,1</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">354.84</td></tr><tr><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">365</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">1,3</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">356.16</td></tr><tr><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">Trung bình</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">356.05</td></tr></table></div>",
+            "image": "assets/vatly12/v12c2_85af89_c7d7173aa2.png"
+          },
+          {
+            "id": 15,
+            "level": "Vận dụng",
+            "topic": "Quá trình đẳng tích",
+            "question": "Một săm xe máy được bơm không khí ở 20 $^{o}$C tới áp suất 2 atm. Săm chỉ có thể chịu được áp suất tối đa bằng 2,5 atm. Bỏ qua sự nở nhiệt của săm. Nhiệt độ của không khí trong săm có thể có giá trị lớn nhất bằng bao nhiêu $^{o}$C để săm không bị nổ?",
+            "image": ""
+          },
+          {
+            "id": 16,
+            "level": "Vận dụng",
+            "topic": "Định luật Boyle",
+            "question": "Một ống thủy tinh tiết diện đều có chiều dài 60,0cm gồm một đầu kín, một đầu hở hướng lên, trong ống có cột không khí ngăn cách với bên ngoài bằng cột thủy ngân dài a, cột thủy ngân bằng miệng ống. Khi ống thẳng đứng miệng ở dưới thì một phần thủy ngân chảy ra ngoài còn lại 12,0cm. Tìm cột thủy ngân ban đầu trong ống là bao nhiêu cm? Biết áp suất khí quyến là 80cmHg.",
+            "image": ""
+          },
+          {
+            "id": 17,
+            "level": "Vận dụng",
+            "topic": "Áp suất khí theo MĐHPT",
+            "question": "Xét khối khí chứa trong một bình kín, biết mật độ động năng phân tử (tổng động năng tịnh tiến trung bình của các phân tử khí trong 1m$^{3}$ thể tích khí) có giá trị 10$^{-4}$ J/m$^{3}$. Áp suất của khí trong bình bằng bao nhiêu 10$^{-5}$Pa? (Kết quả làm tròn đến 2 chữ số thập phân)",
+            "image": ""
+          },
+          {
+            "id": 18,
+            "level": "Vận dụng",
+            "topic": "Phương trình trạng thái KLT",
+            "question": "Trên một đỉnh núi cao, nơi có áp suất 5,5.10$^{4}$ Pa và nhiệt độ 7$^{o}$C, không khí có khối lượng riêng bằng bao nhiêu kg/m$^{3}$? Khối lượng mol của không khí bằng 29 g/mol, kết quả làm tròn lấy 2 số sau dấu phẩy thập phân.",
+            "image": ""
+          },
+          {
+            "id": 19,
+            "level": "Vận dụng",
+            "topic": "Phương trình trạng thái KLT",
+            "question": "Một quả bóng có thể tích 2 lít, chứa khí ở 27$^{0}$C có áp suất 1 at. Người ta nung nóng quả bóng đến nhiệt độ 57 $^{o}$C đồng thời giảm thể tích còn 1 lít. Áp suất lúc sau là bao nhiêu atm ? (kết quả lấy đến 1 chữ số sau dấu phẩy thập phân).",
+            "image": ""
+          },
+          {
+            "id": 20,
+            "level": "Vận dụng",
+            "topic": "Áp suất khí theo MĐHPT",
+            "question": "Bình kín đựng khí Helium chứa 1,505.10$^{23}$ nguyên tử Helium ở điều kiện 0°C và áp suất trong bình là 1 atm. Khối lượng Helium có trong bình là bao nhiêu gam?",
+            "image": ""
+          }
+        ]
+      }
+    },
+    "method_types": [],
+    "sample_exercises": [],
+    "practice_exercises": [],
+    "exam": {
+      "title": "Bài kiểm tra kết thúc Chương II (28 câu — 50 phút)",
+      "time_limit_minutes": 50,
+      "mcq_points_per_question": 0.25,
+      "tf_points_per_question": 1,
+      "short_points_per_question": 0.25,
+      "mcq_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Quá trình đẳng tích",
+          "question": "Đường biểu diễn sự biến thiên của áp suất theo nhiệt độ tuyệt đối trong quá trình đẳng tích có dạng:",
+          "options": [
+            "Đường thẳng đi qua gốc tọa độ",
+            "Đường thẳng không đi qua gốc tọa độ",
+            "Đường cong đi qua gốc tọa độ",
+            "Đường cong không đi qua gốc tọa độ"
+          ],
+          "image": ""
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "topic": "Định luật Boyle",
+          "question": "Trong hệ tọa độ ( pOV ) đường đẳng nhiệt là",
+          "options": [
+            "đường thẳng kéo dài qua O .",
+            "đường cong hypebol.",
+            "đường thẳng song song trục OV .",
+            "đường thẳng song song trục Op ."
+          ],
+          "image": ""
+        },
+        {
+          "id": 3,
+          "level": "Nhận biết",
+          "topic": "Quá trình đẳng tích",
+          "question": "Trong một quá trình đẳng tích, nhiệt độ tăng, điều này có nghĩa là:",
+          "options": [
+            "Nội năng của khí giảm",
+            "Nội năng của khí không thay đổi",
+            "Nội năng của khí tăng",
+            "Áp suất của khí giảm"
+          ],
+          "image": ""
+        },
+        {
+          "id": 4,
+          "level": "Nhận biết",
+          "topic": "Quá trình đẳng tích",
+          "question": "Ở 0 $^{o}$C, chất khí có áp suất p$_{o}$. Để áp suất tăng lên đến 3p$_{o}$ trong điều kiện thể tích không đổi thì cần đun nóng chất khí lên đến nhiệt độ bằng",
+          "options": [
+            "354 $^{o}$C.",
+            "150 $^{o}$C.",
+            "546 $^{o}$C.",
+            "256 $^{o}$C."
+          ],
+          "image": ""
+        },
+        {
+          "id": 5,
+          "level": "Nhận biết",
+          "topic": "Quá trình đẳng tích",
+          "question": "Trong điều kiện thể tích không đổi, một lượng khí có nhiệt độ ban đầu là 27 °C, áp suất p$_{o}$ cần đun nóng chất khí lên bao nhiêu độ để áp suất của nó tăng lên 2 lần.",
+          "options": [
+            "327$^{o}$C.",
+            "230 $^{o}$C.",
+            "120°C.",
+            "500°C."
+          ],
+          "image": ""
+        },
+        {
+          "id": 6,
+          "level": "Nhận biết",
+          "topic": "Định luật Charles",
+          "question": "Trong quá trình đẳng áp, khối lượng riêng ρ của khí và nhiệt độ tuyệt đối T có liên hệ với nhau bởi biểu thức nào dưới đây?",
+          "options": [
+            "$\\frac{\\rho_{1}}{\\rho_{2}}=\\frac{T_{2}}{T_{1}}$",
+            "$\\frac{\\rho_{1}}{\\rho_{2}}=\\frac{T_{1}}{T_{2}}$",
+            "$\\frac{\\rho_{1}}{T_{1}}=\\frac{\\rho_{2}}{T_{2}}$",
+            "$\\rho_{1}.T_{2}=\\rho_{2}.T_{1}$"
+          ],
+          "image": ""
+        },
+        {
+          "id": 7,
+          "level": "Hiểu",
+          "topic": "Định luật Charles",
+          "question": "Trong một quá trình đẳng áp, nếu nhiệt độ của khí tăng thêm $200^\\circ\\text{C}$ làm thể tích tăng từ $10\\text{ lít}$ lên $20\\text{ lít}$ thì nhiệt độ ban đầu của khí là bao nhiêu?",
+          "options": [
+            "$-73^{0}C$",
+            "$200^{0}C$",
+            "$20K$",
+            "400K"
+          ],
+          "image": ""
+        },
+        {
+          "id": 8,
+          "level": "Hiểu",
+          "topic": "Áp suất khí theo MĐHPT",
+          "question": "Có bao nhiêu phân tử oxygen trong 1 gam khí oxygen.",
+          "options": [
+            "4,22.10$^{23}$",
+            "1,5.10$^{22}$",
+            "1,882.10$^{22}$",
+            "3,8.10$^{23}$"
+          ],
+          "image": ""
+        },
+        {
+          "id": 9,
+          "level": "Hiểu",
+          "topic": "Mô hình động học chất khí",
+          "question": "Thể tích mol của mọi chất khí ở điều kiện tiêu chuẩn là:",
+          "options": [
+            "22,4 lít",
+            "20 lít",
+            "25 lít",
+            "30 lít"
+          ],
+          "image": ""
+        },
+        {
+          "id": 10,
+          "level": "Hiểu",
+          "topic": "Định luật Boyle",
+          "question": "Một khối khí lí tưởng xác định có thể tích 10 lít đang ở áp suất $1,6 atm$ thì được nén đẳng nhiệt cho đến khi áp suất bằng 4 atm . Thể tích của khối khí đã giảm đi một lượng là",
+          "options": [
+            "25 lít.",
+            "15 lit.",
+            "4 lít.",
+            "6 lit."
+          ],
+          "image": ""
+        },
+        {
+          "id": 11,
+          "level": "Hiểu",
+          "topic": "Áp suất khí theo MĐHPT",
+          "question": "Công thức liên hệ giữa động năng tịnh tiến trung bình của các phân tử chất khí vào nhiệt độ là",
+          "options": [
+            "$\\overline{E_{d}}=kT$ .",
+            "$\\overline{E_{d}}=\\frac{1}{2}RT$ .",
+            "$\\overline{E_{d}}=\\frac{1}{2} m\\overline{v^{2}}$ .",
+            "$\\overline{E_{d}}=\\frac{3}{2}kT$ ."
+          ],
+          "image": ""
+        },
+        {
+          "id": 12,
+          "level": "Hiểu",
+          "topic": "Áp suất khí theo MĐHPT",
+          "question": "Động năng trung bình của phân tử có mối liên hệ như thế nào với nhiệt độ tuyệt đối?",
+          "options": [
+            "Động năng trung bình của phân tử không tỉ lệ với nhiệt độ tuyệt đối.",
+            "Động năng trung bình của phân tử tỉ lệ nghịch với nhiệt độ tuyệt đối.",
+            "Động năng trung bình của phân tử tỉ lệ thuận với bình phương nhiệt độ tuyệt đối.",
+            "Động năng trung bình của phân tử tỉ lệ thuận với nhiệt độ tuyệt đối."
+          ],
+          "image": ""
+        },
+        {
+          "id": 13,
+          "level": "Vận dụng",
+          "topic": "Định luật Boyle",
+          "question": "Một ống thủy tinh tiết diện đều có chiều dài 60cm gồm một đầu kín, một đầu hở hướng lên, trong ống có cột không khí ngăn cách với bên ngoài bằng cột thủy ngân dài 40cm, cột thủy ngân bằng miệng ống. Khi ống thẳng đứng miệng ở dưới thì một phần thủy ngân chảy ra ngoài. Tìm cột thủy ngân còn lại trong ống. Biết áp suất khí quyển là 80cmHg.",
+          "options": [
+            "25 cm.",
+            "30 cm.",
+            "20 cm.",
+            "15,25 cm."
+          ]
+        },
+        {
+          "id": 14,
+          "level": "Vận dụng",
+          "topic": "Định luật Boyle",
+          "question": "Ống thủy tinh đặt thẳng đứng đầu hở ở trên, đầu kín ở dưới. Một cột không khí cao 30cm bị giam trong ống bởi một cột thủy ngân cao 40cm. Biết áp suất khí quyển là 80 cmHg, lật ngược ống lại để đầu kín ở trên, đầu hở ở dưới, coi nhiệt độ không đổi, nếu muốn lượng thủy ngân ban đầu không chảy ra ngoài thì chiều dài tối thiểu của ống phải là bao nhiêu ?",
+          "options": [
+            "130cm",
+            "80cm",
+            "75cm",
+            "150cm"
+          ],
+          "image": ""
+        },
+        {
+          "id": 15,
+          "level": "Vận dụng",
+          "topic": "Phương trình trạng thái KLT",
+          "question": "Khí cầu có dung tích 328 m$^{3}$ được bơm khí hidro. Khi bơm xong, hidro trong khí cầu có nhiệt độ 27 °C, áp suất 0,9 atm. Hỏi phải bơm bao nhiêu lâu nếu mỗi giây bơm được 2,5 g hidro vào khí cầu?",
+          "options": [
+            "2850 s.",
+            "2640 s.",
+            "9600 s.",
+            "1610 s."
+          ],
+          "image": ""
+        },
+        {
+          "id": 16,
+          "level": "Vận dụng",
+          "topic": "Định luật Boyle",
+          "question": "Một học sinh đi xe đạp bị hết hơi trong săm xe, học sinh đó mượn bơm để bơm xe. Sau 15 lần bơm thì diện tích tiếp xúc của lốp xe và mặt đất là S$_{1}$ = 30cm$^{2}$. Hỏi sau bao nhiêu lần bơm nữa thì diện tích tiếp xúc là S$_{2}$ = 10cm$^{2}$. Biết rằng trọng lực của xe cân bằng với áp lực của không khí trong vỏ xe, thể tích mỗi lần bơm là như nhau và nhiệt độ trong quá trình bơm là không đổi.",
+          "options": [
+            "8 lần.",
+            "10 lần.",
+            "30 lần.",
+            "15 lần."
+          ],
+          "image": ""
+        },
+        {
+          "id": 17,
+          "level": "Vận dụng",
+          "topic": "Định luật Boyle",
+          "question": "Một học sinh dùng bơm tay để bơm không khí vào một quả bóng cao su có thể tích là 3 lít, với áp suất không khí là 10$^{5}$N/m$^{2}$. Xi lanh của bơm có chiều cao là 45 cm, đường kính xy lanh là 4 cm. Hỏi học sinh đó phải bơm bao nhiêu lần để không khí trong bóng có áp suất 5.10$^{5}$N/m$^{2}$, biết trong quá trình bơm nhiệt độ không thay đổi. Trước khi bơm trong quả bóng không có không khí.",
+          "options": [
+            "27 lần.",
+            "30 lần.",
+            "14 lần.",
+            "7 lần."
+          ],
+          "image": ""
+        },
+        {
+          "id": 18,
+          "level": "Vận dụng",
+          "topic": "Quá trình đẳng tích",
+          "question": "Một lượng khí lí tưởng có thể tích $6\\text{ L}$ ở áp suất $1\\text{ atm}$ được nén đẳng nhiệt đến thể tích $2\\text{ L}$. Áp suất của khí khi đó là",
+          "options": [
+            "$3\\text{ atm}$.",
+            "$4\\text{ atm}$.",
+            "$0{,}33\\text{ atm}$.",
+            "$12\\text{ atm}$."
+          ],
+          "image": ""
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Định luật Boyle",
+          "question": "Một bọt khí có thể tích 1,5 cm$^{3}$ được tạo ra bởi một tàu ngầm đang lặn ở độ sâu 100 m dưới mực nước biển. Giả sử nhiệt độ của bọt khí là không đổi. Cho khối lượng riêng của nước biển là $\\rho$ = 1,00.10$^{3}$ kg/m$^{3}$. Áp suất khí quyển là $\\rho_{0}$ = 1,00.10$^{5}$ Pa, g = 10 m/s$^{2}$.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Vì nhiệt độ của bọt khí là không đổi nên có thể áp dụng định luật Boyle đối với trạng thái ở trên mặt nước và dưới mặt nước 100 m."
+            },
+            {
+              "id": "b",
+              "text": "Khi bọt khí nổi lên mặt nước, áp suất của bọt khí nhỏ hơn áp suất khí quyển p$_{0}$ = 1,00.10$^{5}$ Pa"
+            },
+            {
+              "id": "c",
+              "text": "Áp suất của bọt khí ở độ sâu 100m dưới mực nước biển là 11,0.10$^{5}$ Pa."
+            },
+            {
+              "id": "d",
+              "text": "Khi bọt khí nổi lên mặt nước thì sẽ có thể tích là $16{,}5\\text{ cm}^3$."
+            }
+          ],
+          "image": "assets/vatly12/v12c2_efa946_6dae7f127b.jpg"
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "topic": "Mô hình động học chất khí",
+          "question": "Cho khối lượng phân tử nước $H_{2}O$ và carbon $C_{12}$ có giá trị lần lượt là 18 g/mol và 12 g/mol.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Số phân tử H$_{2}$O trong 2 gam nước là 69,9.10$^{22}$ phân tử."
+            },
+            {
+              "id": "b",
+              "text": "Tỉ số khối lượng phân tử nước và nguyên tử carbon C$_{12}$ là 1,5."
+            },
+            {
+              "id": "c",
+              "text": "9 g nước tương ứng với 5 mol nước."
+            },
+            {
+              "id": "d",
+              "text": "Số phân tử C$_{12}$ trong 1 mol cacbon là 6,02.10$^{23}$ phân tử."
+            }
+          ],
+          "image": ""
+        },
+        {
+          "id": 3,
+          "level": "Hiểu",
+          "topic": "Quá trình đẳng tích",
+          "question": "Một bình kín chứa khí lý tưởng với thể tích không đổi V=10 lít. Ban đầu, nhiệt độ của khí trong bình là 300 K và áp suất là $2.10^{5}$  N/m2. Sau đó, nhiệt độ của khí trong bình được tăng lên đến 450 K. Dựa vào bài toán này, hãy nhận định xem các khẳng định sau đây là đúng hay sai:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Áp suất của khí trong bình sau khi nhiệt độ tăng là $3.10^{5}\\frac{N}{m^{2}}$ ."
+            },
+            {
+              "id": "b",
+              "text": "Khi nhiệt độ tăng, số mol khí trong bình tăng lên."
+            },
+            {
+              "id": "c",
+              "text": "Quá trình này là một quá trình đẳng tích."
+            },
+            {
+              "id": "d",
+              "text": "Áp suất của khí trong bình tăng lên 50% so với ban đầu sau khi nhiệt độ tăng đến 600K"
+            }
+          ],
+          "image": ""
+        },
+        {
+          "id": 4,
+          "level": "Vận dụng",
+          "topic": "Phương trình trạng thái KLT",
+          "question": "Một chiếc xe bán tải chạy trên đường cao tốc Bắc - Nam hướng đi từ Hà Nội đến Thành phố Hồ Chí Minh trong một ngày mùa hè. Xe đi vào sáng sớm với nhiệt độ ngoài trời là $27^{\\circ}C$ . Thể tích khí chứa trong mỗi lốp xe là 120 lít và áp suất trong các lốp xe là 240 kPa . Coi gần đúng nhiệt độ của không khí trong lốp xe bằng với nhiệt độ ngoài trời. Hằng số Boltzmann $k=1,38\\cdot 10^{-23} J/K$ và $R=8,31Jmol^{-1} K^{-1}$ .",
+          "items": [
+            {
+              "id": "a",
+              "text": "Khi xe chạy liên tục trong thời gian dài dưới trời nắng nóng có thể dẫn đến nguy cơ nổ lốp xe, gây ra tai nạn"
+            },
+            {
+              "id": "b",
+              "text": "Đến giữa trưa xe chạy đến Cam Lộ nhiệt độ trên mặt đường đo được khoảng $45^{\\circ}C$ . Biết rằng khí trong lốp không thoát ra ngoài và thể tích lốp không thay đổi. Độ thay đổi động năng tịnh tiến trung bình của một phân tử do sự gia tăng nhiệt độ này bằng $3,726.10^{-22} J$"
+            },
+            {
+              "id": "c",
+              "text": "Thực tế khi sử dụng nhiệt kế hồng ngoại đo nhiệt độ của lốp, người ta thấy nhiệt độ của lốp xe có thể đạt đến giá trị $65^{\\circ}C$ . Coi nhiệt độ khí trong lốp bằng nhiệt độ của lốp xe. Áp suất của khí trong lốp xe lúc này bằng $557,8kPa$"
+            },
+            {
+              "id": "d",
+              "text": "Số mol khí trong mỗi lốp xe là $11,55 mol$"
+            }
+          ],
+          "image": "assets/vatly12/v12c0_12ebed_a1d4864def.png"
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Quá trình đẳng tích",
+          "question": "Bên trong bóng đèn dây tóc có chứa khí trơ. Biết áp suất của khí trơ trong bóng đèn khi đèn sáng gấp 2 lần so với khi đèn tắt. Biết nhiệt độ đèn khi tắt là 27 °C. Hỏi nhiệt độ đèn khi sáng bình thường bằng bao nhiêu $^{o}$C?",
+          "image": ""
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "topic": "Phương trình trạng thái KLT",
+          "question": "Biết khối lượng riêng của không khí ở 0 $^{0}$C là 1,29 kg/m$^{3}$ và áp suất 1,01.10$^{5}$Pa. Hỏi khối lượng riêng của không khí ở nhiệt độ 80 $^{0}$C và có áp suất 2,5.10$^{5}$Pa là bao nhiêu kg/m$^{3}$? (kết quả lấy đến 2 chữ số sau dấu phẩy thập phân).",
+          "image": ""
+        },
+        {
+          "id": 3,
+          "level": "Hiểu",
+          "topic": "Quá trình đẳng tích",
+          "question": "Một xi lanh có pit-tông kín, bên trong có 30 cm$^{3}$ không khí ở 27 $^{o}$C, áp suất 1 Bar. Người ta ấn từ từ pit-tông để khối khí bị nén tới thể tích 20 cm$^{3}$; sau đó cố định pit-tông đến rồi hơ nóng khối khí tới nhiệt độ 47 $^{o}$C thì dừng lại. Áp suất cuối cùng của khối khí trong xi lanh bằng bao nhiêu Bar?",
+          "image": ""
+        },
+        {
+          "id": 104,
+          "level": "Hiểu",
+          "topic": "Bài tập đồ thị chất khí",
+          "question": "Trong hệ tọa độ $(V, T)$, đường đẳng áp của một khối khí đi qua điểm $V = 5$ lít, $T = 200\\text{ K}$. Trên đường này, tại $T = 600\\text{ K}$, thể tích khí bằng bao nhiêu lít?",
+          "image": ""
+        },
+        {
+          "id": 5,
+          "level": "Vận dụng",
+          "topic": "Bài tập khí lí tưởng",
+          "question": "Nhiệt độ của một khối khí là 4000 K thì động năng tịnh tiến trung bình của các phân tử khí đó bằng bao nhiêu eV? Biết 1 eV = 1.6. 10^-19 J.",
+          "image": ""
+        },
+        {
+          "id": 6,
+          "level": "Vận dụng",
+          "topic": "Bài tập khí lí tưởng",
+          "question": "Tính khối lượng riêng của không khí ở đỉnh núi cao 2000 m biết mỗi khi lên cao thêm 20 m, áp suất khí quyển giảm 0.5 mmHg và nhiệt độ trên đỉnh núi là 15°C. Khối lượng riêng của không khí chuẩn là 1.29 kg/m³. Biết hằng số khí lí tưởng dành cho khối lượng riêng: R=287.1 J/(kg.K)",
+          "image": ""
+        }
+      ]
+    },
+    "homework": {
+      "essay": [],
+      "exam": null
+    }
+  },
+  "media": {
+    "video_url": "assets/videos/vatly12/bai_27.mp4",
+    "video_title": "Video Tổng kết — Ôn tập kết thúc Chương II: Khí lí tưởng",
+    "duration_min": 7,
+    "is_ai_video": true,
+    "video_visible": true
+  },
+  "pass_score": 7.5
+}

@@ -1,0 +1,537 @@
+{
+  "id": 9,
+  "grade": "",
+  "source": "Tin học 5 - KNTT (Chủ đề F - Bài 13)",
+  "category": "Chương 3: Biến, Sự kiện & Dự án Game",
+  "title": "Biến số và tính điểm trò chơi",
+  "subtitle": "Tạo biến số, khởi tạo giá trị ban đầu, tăng giảm điểm và hiển thị bảng điểm",
+  "objectives": {
+    "knowledge": [
+      "Hiểu được biến số (Variable) là ô nhớ mang tên dùng để lưu trữ dữ liệu có thể thay đổi trong khi chương trình chạy.",
+      "Biết cách tạo một biến mới trong nhóm Các biến số (Variables - màu cam đậm).",
+      "Nắm rõ 2 thao tác cơ bản: \"đặt [biến] thành [giá trị]\" (khởi tạo) và \"thay đổi [biến] một lượng [n]\" (tăng/giảm)."
+    ],
+    "skills": [
+      "Tạo và quản lý biến \"Điểm số\" hoặc \"Thời gian\" cho trò chơi.",
+      "Lập trình tăng 1 điểm mỗi khi người chơi ăn được vật phẩm hoặc trả lời đúng.",
+      "Lập trình đồng hồ đếm ngược thời gian kết thúc trò chơi."
+    ],
+    "attitude": [
+      "Rèn luyện tư duy quản lý trạng thái và dữ liệu trong lập trình.",
+      "Tạo lập thói quen luôn khởi tạo lại giá trị ban đầu của biến khi bắt đầu ván chơi mới.",
+      "Phấn khởi khi thiết kế được bảng điểm số hấp dẫn cạnh tranh điểm cao."
+    ]
+  },
+  "theory_sections": [
+    {
+      "title": "1. Khái niệm Biến số và cách tạo biến mới",
+      "content": "Trong bất kỳ trò chơi nào (như hứng bóng, ăn quả, đua xe), ta đều cần ghi nhớ điểm số của người chơi. Biến số chính là chiếc hộp có dán nhãn tên để chứa con số điểm đó.\n- Để tạo biến mới: Vào nhóm lệnh Các biến số (màu cam đậm) -> Nhấp nút \"Tạo một biến\" -> Gõ tên biến (ví dụ: Diem_so) -> Nhấn OK.\n- Khi tích dấu chọn cạnh tên biến, điểm số sẽ xuất hiện trên góc sân khấu cho người xem theo dõi.",
+      "code_sample": "when green flag clicked\nset [Điểm v] to (0)"
+    },
+    {
+      "title": "2. Khởi tạo điểm và Tăng/Giảm điểm số",
+      "content": "Có hai khối lệnh quan trọng bậc nhất khi làm việc với biến:\n1. Khối \"đặt [Diem_so v] thành (0)\": Bắt buộc phải đặt ở đầu kịch bản để mỗi khi bắt đầu chơi lại, điểm số được reset về 0.\n2. Khối \"thay đổi [Diem_so v] một lượng (1)\": Dùng mỗi khi nhân vật làm được điều tốt (ăn táo, bắn trúng) để cộng thêm điểm.\n- Nếu muốn trừ điểm khi bị phạt: Nhập số âm, ví dụ: thay đổi điểm một lượng (-1).",
+      "code_sample": "when green flag clicked\nchange [Điểm v] by (1)"
+    }
+  ],
+  "practice": {
+    "code_samples": [
+      {
+        "title": "Mã nguồn minh họa 1: Khởi tạo và cộng điểm",
+        "description": "Khởi tạo biến Điểm bằng 0, hiện biến và cộng 1 điểm cho người chơi.",
+        "code": "when green flag clicked\nset [Điểm v] to (0)\nshow variable [Điểm v]\nchange [Điểm v] by (1)",
+        "output": "Biến Điểm xuất hiện trên sân khấu, ban đầu có giá trị 0 rồi tăng lên 1 điểm."
+      },
+      {
+        "title": "Mã nguồn minh họa 2: Đồng hồ đếm ngược 10 giây",
+        "description": "Đặt Thời gian bằng 10, mỗi giây giảm đi 1 cho đến khi về 0 thì báo Hết giờ.",
+        "code": "when green flag clicked\nset [Thời gian v] to (10)\nrepeat (10)\nwait (1) secs\nchange [Thời gian v] by (-1)\nend\nsay [Hết giờ!] for (2) secs",
+        "output": "Đồng hồ đếm lùi 10, 9, 8... 0 và chú mèo thông báo \"Hết giờ!\"."
+      }
+    ],
+    "exercises": [
+      {
+        "level": "Mức 1 (Dễ)",
+        "title": "Tạo biến Điểm và tăng điểm khi click chuột",
+        "task": "Tạo biến \"Điểm số\". Lập trình để khi bấm cờ xanh thì đặt Điểm số thành 0. Khi nhấp chuột vào chú mèo thì tăng Điểm số lên 1.",
+        "hint": "Dùng sự kiện \"khi bấm vào nhân vật này\" ghép với \"thay đổi [Điểm số v] một lượng (1)\"."
+      },
+      {
+        "level": "Mức 2 (Trung bình)",
+        "title": "Trò chơi Mèo ăn bánh donut tính điểm",
+        "task": "Thêm nhân vật Bánh Donut. Lập trình cho mèo di chuyển bằng phím mũi tên. Nếu mèo chạm Donut thì tăng 1 điểm và phát âm thanh Chomp.",
+        "hint": "Kết hợp vòng lặp liên tục, khối Nếu chạm Donut thì đổi điểm và phát âm thanh."
+      },
+      {
+        "level": "Mức 3 (Vận dụng)",
+        "title": "Xác định chiến thắng khi đạt 10 điểm",
+        "task": "Nâng cấp trò chơi ăn bánh: Liên tục kiểm tra, nếu biến Điểm số >= 10 thì chú mèo nói \"Chiến thắng! Bạn thật xuất sắc!\" và dừng lại tất cả kịch bản.",
+        "hint": "Dùng khối phép toán so sánh [Điểm số] > 9 ghép vào khối Nếu... thì."
+      }
+    ]
+  },
+  "exam": {
+    "title": "Kiểm tra kết thúc Biến số và tính điểm trò chơi",
+    "duration_minutes": 15,
+    "pass_score": 7.5,
+    "checkpoint_points": 10,
+    "questions": [
+      {
+        "id": 10,
+        "question": "Khi tạo một biến mới, tùy chọn 'Cho tất cả nhân vật' (For all sprites) có ý nghĩa gì?",
+        "options": [
+          "Là biến toàn cục (Global), tất cả mọi nhân vật và sân khấu đều có thể truy cập và thay đổi giá trị của biến này",
+          "Biến sẽ tự động nhân bản ra 10 bản sao",
+          "Chỉ nhân vật chú mèo mới dùng được",
+          "Biến chỉ dùng được trong 1 ngày"
+        ]
+      },
+      {
+        "id": 3,
+        "question": "Khối lệnh dưới đây thường được đặt ở đầu trò chơi để làm gì?",
+        "block_code": "when green flag clicked\nset [Điểm v] to (0)",
+        "options": [
+          "Xóa biến Điểm khỏi dự án",
+          "Lưu điểm vào thẻ nhớ",
+          "Khởi tạo điểm số ban đầu của người chơi bằng 0 khi bắt đầu một ván chơi mới",
+          "Tăng điểm lên 100"
+        ]
+      },
+      {
+        "id": 8,
+        "question": "Khối lệnh nào dưới đây dùng để ẩn ô hiển thị biến số trên sân khấu?",
+        "options": [
+          "Khối 'xóa tất cả'",
+          "Khối 'ẩn biến [Điểm]' (hide variable)",
+          "Khối 'ẩn'",
+          "Khối 'hiện biến [Điểm]'"
+        ]
+      },
+      {
+        "id": 13,
+        "question": "Sau khi thực hiện liên tiếp 2 lệnh dưới đây, giá trị cuối cùng của biến Điểm là bao nhiêu?",
+        "block_code": "set [Điểm v] to (10)\nset [Điểm v] to (20)",
+        "options": [
+          "30 (10 + 20)",
+          "0",
+          "10",
+          "20 (vì lệnh sau ghi đè giá trị của lệnh trước)"
+        ]
+      },
+      {
+        "id": 11,
+        "question": "Quan sát 4 kịch bản. Kịch bản nào kiểm tra nếu người chơi đạt đủ 50 điểm thì phát âm thanh Win và nói 'Thắng cuộc!'?",
+        "scripts_grid": [
+          "when green flag clicked\nforever\nif <(Điểm) > (49)> then\nplay sound [Win v] until done\nsay [Thắng cuộc!] for (2) secs\nstop [all]\nend\nend",
+          "when green flag clicked\nset [Điểm v] to (50)",
+          "when green flag clicked\nchange [Điểm v] by (50)",
+          "play sound [Win v] until done"
+        ],
+        "options": [
+          "Kịch bản 4",
+          "Kịch bản 2",
+          "Kịch bản 1",
+          "Kịch bản 3"
+        ],
+        "block_html": "<div class=\"grid grid-cols-1 sm:grid-cols-2 gap-3 my-1 w-full\"><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 1</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nif &lt;(Điểm) = (0)&gt; then\nsay [Thắng cuộc!] for (2) secs\nend</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 2</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nforever\nchange [Điểm v] by (-1)\nend</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 3</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nforever\nif &lt;(Điểm) &gt; (49)&gt; then\nstart sound [Win v]\nsay [Thắng cuộc!] for (2) secs\nstop [all v]\nend\nend</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 4</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nsay [Thua rồi!] for (2) secs\nstop [all v]</pre></div></div></div>"
+      },
+      {
+        "id": 20,
+        "question": "Quan sát 4 kịch bản. Kịch bản nào khởi tạo đầy đủ: Điểm = 0 và Thời gian = 60 giây khi bắt đầu game?",
+        "scripts_grid": [
+          "when green flag clicked\nset [Điểm v] to (0)\nset [Thời gian v] to (60)\nshow",
+          "when green flag clicked\nset [Điểm v] to (60)",
+          "when green flag clicked\nchange [Điểm v] by (1)",
+          "set [Thời gian v] to (60)"
+        ],
+        "options": [
+          "Kịch bản 3",
+          "Kịch bản 1",
+          "Kịch bản 4",
+          "Kịch bản 2"
+        ],
+        "block_html": "<div class=\"grid grid-cols-1 sm:grid-cols-2 gap-3 my-1 w-full\"><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 1</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nset [Điểm v] to (0)\nset [Thời gian v] to (60)</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 2</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nset [Điểm v] to (60)\nset [Thời gian v] to (0)</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 3</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nchange [Điểm v] by (1)\nchange [Thời gian v] by (1)</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 4</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nhide variable [Điểm v]\nhide variable [Thời gian v]</pre></div></div></div>"
+      },
+      {
+        "id": 7,
+        "question": "Quan sát 4 kịch bản. Kịch bản nào thực hiện đếm ngược thời gian từ 10 giây về 0 giây, mỗi giây trừ 1 đơn vị và nói 'Hết giờ!'?",
+        "scripts_grid": [
+          "when green flag clicked\nset [Thời gian v] to (10)\nrepeat (10) times\nwait (1) secs\nchange [Thời gian v] by (-1)\nend\nsay [Hết giờ!] for (2) secs",
+          "when green flag clicked\nset [Thời gian v] to (10)\nchange [Thời gian v] by (-1)",
+          "when green flag clicked\nrepeat (10) times\nchange [Thời gian v] by (1)\nend",
+          "when green flag clicked\nset [Thời gian v] to (0)\nwait (10) secs"
+        ],
+        "options": [
+          "Kịch bản 1",
+          "Kịch bản 4",
+          "Kịch bản 2",
+          "Kịch bản 3"
+        ],
+        "block_html": "<div class=\"grid grid-cols-1 sm:grid-cols-2 gap-3 my-1 w-full\"><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 1</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nset [Thời gian v] to (10)\nrepeat (10)\nchange [Thời gian v] by (1)\nend</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 2</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nset [Thời gian v] to (10)\nrepeat (10)\nwait (1) secs\nchange [Thời gian v] by (-1)\nend\nsay [Hết giờ!] for (2) secs</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 3</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nset [Thời gian v] to (0)\nsay [Hết giờ!] for (2) secs</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 4</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nforever\nchange [Thời gian v] by (-1)\nend</pre></div></div></div>"
+      },
+      {
+        "id": 5,
+        "question": "Khi người chơi bị trừ điểm hoặc mất một mạng, khối lệnh nào dưới đây được sử dụng?",
+        "block_code": "when green flag clicked\nchange [Điểm v] by (-1)",
+        "options": [
+          "hiện biến [Điểm]",
+          "thay đổi [Điểm] một lượng (1)",
+          "thay đổi [Điểm] một lượng (-1)",
+          "đặt [Điểm] thành 0"
+        ]
+      },
+      {
+        "id": 14,
+        "question": "Một biến số trong Scratch có thể lưu trữ những kiểu dữ liệu nào dưới đây?",
+        "options": [
+          "Có thể lưu trữ cả con số và các chuỗi văn bản ký tự",
+          "Chỉ lưu được số nguyên dương",
+          "Chỉ lưu được âm thanh",
+          "Chỉ lưu được hình ảnh"
+        ]
+      },
+      {
+        "id": 16,
+        "question": "Khối phép toán '() + ()' trong nhóm Các phép toán có hình dạng hình elip tròn dùng để làm gì?",
+        "options": [
+          "Đổi màu nhân vật",
+          "Vẽ hình tròn",
+          "Tạo nút bấm",
+          "Thực hiện phép tính cộng giữa hai giá trị và trả về kết quả để lắp vào ô tròn của khối lệnh khác"
+        ]
+      },
+      {
+        "id": 15,
+        "question": "Quan sát 4 kịch bản. Kịch bản nào tăng 5 điểm khi ăn táo đỏ và tăng 10 điểm khi ăn táo vàng?",
+        "scripts_grid": [
+          "when green flag clicked\nforever\nif <touching [RedApple v] ?> then\nchange [Điểm v] by (5)\nend\nif <touching [GoldApple v] ?> then\nchange [Điểm v] by (10)\nend\nend",
+          "when green flag clicked\nchange [Điểm v] by (5)",
+          "when green flag clicked\nset [Điểm v] to (15)",
+          "change [Điểm v] by (10)"
+        ],
+        "options": [
+          "Kịch bản 2",
+          "Kịch bản 4",
+          "Kịch bản 1",
+          "Kịch bản 3"
+        ],
+        "block_html": "<div class=\"grid grid-cols-1 sm:grid-cols-2 gap-3 my-1 w-full\"><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 1</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nforever\nif &lt;touching [Táo đỏ v] ?&gt; then\nchange [Điểm v] by (1)\nend\nend</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 2</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nset [Điểm v] to (5)\nset [Điểm v] to (10)</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 3</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nforever\nif &lt;touching [Táo vàng v] ?&gt; then\nchange [Điểm v] by (-5)\nend\nend</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 4</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nforever\nif &lt;touching [Táo đỏ v] ?&gt; then\nchange [Điểm v] by (5)\nend\nif &lt;touching [Táo vàng v] ?&gt; then\nchange [Điểm v] by (10)\nend\nend</pre></div></div></div>"
+      },
+      {
+        "id": 1,
+        "question": "Biến số (Variable) trong lập trình là gì?",
+        "options": [
+          "Là tên của máy tính",
+          "Là một bức ảnh nhân vật",
+          "Là nút bấm cờ xanh",
+          "Là một vùng nhớ được đặt tên dùng để lưu trữ dữ liệu (điểm số, thời gian, số mạng...) có thể thay đổi trong khi chương trình chạy"
+        ]
+      },
+      {
+        "id": 9,
+        "question": "Khối lệnh nào dưới đây làm bảng điểm hiển thị trở lại trên góc sân khấu?",
+        "options": [
+          "Khối 'hiện biến [Điểm]' (show variable)",
+          "Khối 'ẩn biến [Điểm]'",
+          "Khối 'hiện'",
+          "Khối 'đặt hướng bằng 90'"
+        ]
+      },
+      {
+        "id": 18,
+        "question": "Kịch bản dưới đây xử lý tình huống nào trong trò chơi?",
+        "block_code": "if <(Mạng) = (0)> then\nsay [Game Over!] for (2) secs\nstop [all]\nend",
+        "options": [
+          "Xử lý chiến thắng",
+          "Tăng thêm mạng cho người chơi",
+          "Khởi động lại máy tính",
+          "Xử lý thua cuộc: khi số mạng bằng 0 thì thông báo Game Over và dừng toàn bộ trò chơi"
+        ]
+      },
+      {
+        "id": 12,
+        "question": "Khối lệnh 'lấy số ngẫu nhiên từ (1) đến (10)' thuộc nhóm lệnh nào?",
+        "options": [
+          "Nhóm Các biến số",
+          "Nhóm Các phép toán (Operators)",
+          "Nhóm Điều khiển",
+          "Nhóm Cảm biến"
+        ]
+      },
+      {
+        "id": 4,
+        "question": "Khối lệnh dưới đây có tác dụng gì khi nhân vật ăn được một ngôi sao hoặc quả táo?",
+        "block_code": "when green flag clicked\nchange [Điểm v] by (1)",
+        "options": [
+          "Đặt điểm cố định bằng 1",
+          "Trừ bớt 1 điểm",
+          "Cộng thêm 1 điểm vào tổng điểm hiện tại của người chơi",
+          "Nhân điểm với 1"
+        ]
+      },
+      {
+        "id": 17,
+        "question": "Biến số lưu trữ số mạng sống (Lives) của nhân vật người chơi trong game hành động thường được khởi tạo bằng bao nhiêu?",
+        "options": [
+          "Khởi tạo bằng 1 triệu mạng",
+          "Thường khởi tạo bằng 3 mạng khi bắt đầu trò chơi mới",
+          "Khởi tạo bằng -1 mạng",
+          "Khởi tạo bằng 0 mạng"
+        ]
+      },
+      {
+        "id": 19,
+        "question": "Muốn đổi tên một biến đã tạo từ trước thành tên mới ý nghĩa hơn, em làm thế nào?",
+        "options": [
+          "Bấm cờ đỏ",
+          "Khởi động lại máy tính",
+          "Xóa biến đi tạo lại",
+          "Nhấp chuột phải vào khối biến đó trong Vùng chọn lệnh và chọn mục 'Đổi tên biến' (Rename variable)"
+        ]
+      },
+      {
+        "id": 2,
+        "question": "Nhóm lệnh Các biến số (Variables) trong Scratch có màu sắc đặc trưng nào?",
+        "options": [
+          "Màu xanh da trời",
+          "Màu cam đậm / đỏ cam (#FF8C1A)",
+          "Màu vàng tươi",
+          "Màu tím nhạt"
+        ]
+      },
+      {
+        "id": 6,
+        "question": "Ban đầu biến Điểm = 0. Sau khi chạy kịch bản dưới đây, giá trị cuối cùng của biến Điểm là bao nhiêu?",
+        "block_code": "when green flag clicked\nset [Điểm v] to (0)\nrepeat (5)\nchange [Điểm v] by (2)\nend",
+        "options": [
+          "7 điểm",
+          "10 điểm (0 + 5 x 2 = 10)",
+          "2 điểm",
+          "5 điểm"
+        ]
+      }
+    ]
+  },
+  "homework": {
+    "practice_homework": [
+      {
+        "level": "Cơ bản tại nhà",
+        "title": "Thu thập vật phẩm cộng điểm",
+        "task": "Tạo biến số \"Điểm số\". Khi bấm cờ xanh đặt Điểm số về 0. Lập trình khi người chơi nhấp chuột vào nhân vật quả táo thì tăng Điểm số thêm 1 và quả táo di chuyển đến vị trí ngẫu nhiên.",
+        "hint": "Dùng khối \"khi bấm vào nhân vật này\", \"thay đổi [Điểm số] một lượng 1\", \"đi tới vị trí ngẫu nhiên\"."
+      },
+      {
+        "level": "Nâng cao tại nhà",
+        "title": "Đồng hồ đếm ngược 30 giây",
+        "task": "Tạo biến số \"Thời gian\" với giá trị ban đầu là 30. Lập trình đồng hồ giảm dần 1 đơn vị sau mỗi giây. Khi Thời gian đếm về 0 thì dừng toàn bộ chương trình và thông báo \"HẾT GIỜ!\".",
+        "hint": "Dùng vòng lặp \"lặp lại 30 lần [đợi 1 giây, thay đổi Thời gian một lượng -1]\", sau đó \"dừng lại tất cả\"."
+      }
+    ],
+    "quiz_homework": [
+      {
+        "id": 11,
+        "question": "Khi tạo một biến mới, tùy chọn \"Cho tất cả nhân vật\" (For all sprites) có ý nghĩa gì?",
+        "options": [
+          "Tự động xóa biến sau 10 giây",
+          "Biến toàn cục dùng chung cho tất cả mọi nhân vật và sân khấu trong dự án",
+          "Chỉ 1 nhân vật hiện tại dùng được biến đó",
+          "Biến chỉ chứa được số âm"
+        ]
+      },
+      {
+        "id": 1,
+        "question": "Biến số (Variable) trong lập trình Scratch dùng để làm gì?",
+        "options": [
+          "Lưu trữ dữ liệu có thể thay đổi trong quá trình chạy chương trình (như điểm số, thời gian, máu)",
+          "Chỉnh sửa âm thanh",
+          "Đổi màu sân khấu",
+          "Tạo hình nền mới"
+        ]
+      },
+      {
+        "id": 6,
+        "question": "Sau khi thực hiện kịch bản dưới đây, giá trị cuối cùng của biến Điểm là bao nhiêu?",
+        "options": [
+          "3",
+          "0",
+          "9",
+          "6"
+        ],
+        "block_code": "when green flag clicked\nset [Điểm v] to (0)\nrepeat (3)\nchange [Điểm v] by (3)\nend"
+      },
+      {
+        "id": 8,
+        "question": "Sau khi chạy 2 lệnh liên tiếp dưới đây, giá trị của biến Điểm bằng bao nhiêu?",
+        "options": [
+          "35",
+          "25",
+          "10",
+          "15"
+        ],
+        "block_code": "set [Điểm v] to (10)\nset [Điểm v] to (25)"
+      },
+      {
+        "id": 2,
+        "question": "Khối lệnh nào dưới đây dùng để đặt lại điểm số về số 0 khi bắt đầu trò chơi?",
+        "options": [
+          "đặt [Điểm số] thành 0",
+          "hiện biến [Điểm số]",
+          "thay đổi [Điểm số] một lượng 0",
+          "xóa biến [Điểm số]"
+        ]
+      },
+      {
+        "id": 16,
+        "question": "Các khối phép toán cộng (+), trừ (-), nhân (*), chia (/) trong Scratch có hình dạng gì?",
+        "options": [
+          "Hình elip bo tròn hai đầu (Reporter)",
+          "Hình lục giác nhọn đầu",
+          "Hình mũ vòm",
+          "Hình chữ nhật góc vuông"
+        ]
+      },
+      {
+        "id": 10,
+        "question": "Khi muốn hiển thị lại bảng điểm trên sân khấu ở đầu màn chơi, ta sử dụng khối lệnh nào?",
+        "options": [
+          "ẩn biến [Điểm]",
+          "đổi trang phục",
+          "ẩn (hide)",
+          "hiện biến [Điểm] (show variable)"
+        ]
+      },
+      {
+        "id": 7,
+        "question": "Sự khác nhau cơ bản giữa \"đặt [Điểm] thành (5)\" và \"thay đổi [Điểm] một lượng (5)\" là gì?",
+        "options": [
+          "\"đặt\" chỉ dùng cho chữ, không dùng cho số",
+          "Hai khối có tác dụng giống hệt nhau",
+          "\"đặt\" gán thẳng biến bằng 5; \"thay đổi\" lấy giá trị cũ cộng thêm 5",
+          "\"thay đổi\" luôn đưa biến về 0"
+        ]
+      },
+      {
+        "id": 15,
+        "question": "Muốn thực hiện bộ đếm ngược Thời gian từ 30 về 0 (mỗi giây giảm 1), ta đặt khối nào bên trong vòng lặp lặp 30 lần?",
+        "options": [
+          "thay đổi [Thời gian] một lượng (1)",
+          "ẩn biến [Thời gian]",
+          "đợi 1 giây và đặt [Thời gian] thành 30",
+          "đợi 1 giây và thay đổi [Thời gian] một lượng (-1)"
+        ]
+      },
+      {
+        "id": 19,
+        "question": "Để lưu tên người chơi vừa nhập từ khối \"hỏi [Tên bạn là gì?] và đợi\" vào biến Tên, em ghép khối nào vào sau?",
+        "options": [
+          "đặt [Tên v] thành (0)",
+          "thay đổi [Tên v] một lượng (1)",
+          "đặt [Tên v] thành (trả lời)",
+          "ẩn biến [Tên v]"
+        ]
+      },
+      {
+        "id": 17,
+        "question": "Kịch bản dưới đây xử lý tình huống nào khi chơi game?",
+        "options": [
+          "Tăng thêm 3 mạng",
+          "Nếu hết mạng (Mạng = 0) thì thông báo Game Over và dừng trò chơi",
+          "Đổi nhân vật sang quả táo",
+          "Cộng thêm 10 điểm thưởng"
+        ],
+        "block_code": "if <(Mạng) = (0)> then\nsay [Game Over!] for (2) secs\nstop [all v]\nend"
+      },
+      {
+        "id": 14,
+        "question": "Muốn đổi tên biến \"a\" đã tạo thành tên rõ nghĩa \"Điểm\", em thao tác như thế nào?",
+        "options": [
+          "Tạo dự án mới từ đầu",
+          "Chuyển sang tab Âm thanh",
+          "Bấm nút Đỏ",
+          "Nhấp chuột phải vào biến \"a\" ở bảng khối lệnh bên trái và chọn \"Đổi tên biến\" (Rename variable)"
+        ]
+      },
+      {
+        "id": 18,
+        "question": "Nếu không đặt khối \"đặt [Điểm] thành (0)\" ở đầu kịch bản \"Khi bấm vào lá cờ xanh\", điều gì sẽ xảy ra ở lần chơi thứ 2?",
+        "options": [
+          "Chương trình không chạy",
+          "Biến bị tự động xóa",
+          "Điểm số của ván mới sẽ bị cộng dồn tiếp từ điểm cũ của ván trước",
+          "Điểm số tự động về 0"
+        ]
+      },
+      {
+        "id": 12,
+        "question": "Biến số trong Scratch có thể lưu được loại dữ liệu nào?",
+        "options": [
+          "Chỉ lưu được âm thanh",
+          "Lưu được cả số (nguyên, thập phân, âm) và chuỗi văn bản chữ cái",
+          "Chỉ lưu được hình ảnh",
+          "Chỉ lưu số nguyên dương"
+        ]
+      },
+      {
+        "id": 13,
+        "question": "Khối lệnh \"lấy số ngẫu nhiên từ (1) đến (6)\" dùng mô phỏng việc tung xúc xắc thuộc nhóm lệnh nào?",
+        "options": [
+          "Sự kiện (Events)",
+          "Hiển thị (Looks)",
+          "Các phép toán (Operators)",
+          "Biến số (Variables)"
+        ]
+      },
+      {
+        "id": 4,
+        "question": "Để trừ bớt 1 mạng chơi khi nhân vật rơi xuống bẫy, em chọn lệnh nào?",
+        "options": [
+          "thay đổi [Mạng] một lượng -1",
+          "thay đổi [Mạng] một lượng 1",
+          "đặt [Mạng] thành -1",
+          "dừng lại tất cả"
+        ]
+      },
+      {
+        "id": 20,
+        "question": "Kịch bản dưới đây cộng thêm bao nhiêu điểm khi người chơi nhặt được Đồng xu vàng?",
+        "options": [
+          "10 điểm",
+          "1 điểm",
+          "5 điểm",
+          "Trừ 10 điểm"
+        ],
+        "block_code": "if <touching [Coin v] ?> then\nchange [Điểm v] by (10)\nend"
+      },
+      {
+        "id": 5,
+        "question": "Nhóm lệnh Các biến số (Variables) trong Scratch 3.0 có màu sắc đặc trưng là gì?",
+        "options": [
+          "Màu xanh dương",
+          "Màu xanh lá",
+          "Màu cam đậm / đỏ cam (#FF8C1A)",
+          "Màu tím"
+        ]
+      },
+      {
+        "id": 3,
+        "question": "Khi ăn được 1 vật phẩm và muốn cộng thêm 5 điểm, em sử dụng khối lệnh nào?",
+        "options": [
+          "đặt kích thước thành 5",
+          "tăng điểm 5 lần",
+          "đặt [Điểm số] thành 5",
+          "thay đổi [Điểm số] một lượng 5"
+        ]
+      },
+      {
+        "id": 9,
+        "question": "Khối lệnh nào giúp ẩn khung hiển thị của biến Điểm trên góc sân khấu?",
+        "options": [
+          "dừng lại tất cả",
+          "xóa tất cả",
+          "hiện biến [Điểm]",
+          "ẩn biến [Điểm] (hide variable)"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "lesson_id": 5,
+  "title": "Tốc độ và vận tốc",
+  "voice": "VieNeu-TTS (Giọng Thầy Kiếm — Clone)",
+  "total_duration": 143.85,
+  "poster": "assets/videos/vatly10/bai_05_poster.png",
+  "vtt": "assets/videos/vatly10/bai_05.vtt",
+  "chapters": [
+    {
+      "index": 1,
+      "start": 0.0,
+      "duration": 5.5,
+      "label": "Intro TeenSchools",
+      "narration": "Chào mừng các em đến với TeenSchools, hệ thống luyện thi theo mục tiêu tám, chín, mười điểm."
+    },
+    {
+      "index": 2,
+      "start": 5.5,
+      "duration": 14.01,
+      "label": "Giới thiệu bài học",
+      "narration": "Trong bài giảng Vật Lý 10 hôm nay, thầy trò chúng ta cùng tìm hiểu Bài 5: Tốc độ và vận tốc. Nội dung chính gồm 3 phần: TỐC ĐỘ TRUNG BÌNH và TỐC ĐỘ TỨC THỜI; VẬN TỐC TRUNG BÌNH và VẬN TỐC TỨC THỜI (ĐẠI LƯỢNG véc-tơ); CÔNG THỨC CỘNG VẬN TỐC."
+    },
+    {
+      "index": 3,
+      "start": 19.51,
+      "duration": 31.6,
+      "label": "I. TỐC ĐỘ TRUNG BÌNH & TỐC ĐỘ TỨC THỜI",
+      "narration": "Phần 1: TỐC ĐỘ TRUNG BÌNH và TỐC ĐỘ TỨC THỜI. ⏱ 1. Tốc độ trung bình ( v trung bình ). Đặc trưng cho mức độ chuyển động nhanh hay chậm của vật trên suốt quãng đường đi được: v trung bình bằng s chia cho t bằng s 1 cộng s 2 cộng vân vân chia cho t 1 cộng t 2 cộng vân vân. Tốc độ là đại lượng vô hướng và luôn không âm ( v trung bình lớn hơn hoặc bằng 0 ). Tốc độ tức thời. Là tốc độ của vật tại một thời điểm hoặc tại một vị trí nhất định trên quỹ đạo. Giá trị hiển thị trên tốc kế của xe máy, ô tô chính là tốc độ tức thời."
+    },
+    {
+      "index": 4,
+      "start": 51.11,
+      "duration": 40.35,
+      "label": "II. VẬN TỐC TRUNG BÌNH & VẬN TỐC TỨC THỜI (ĐẠI LƯỢNG VECTƠ)",
+      "narration": "Phần 2: VẬN TỐC TRUNG BÌNH và VẬN TỐC TỨC THỜI (ĐẠI LƯỢNG véc-tơ). Vận tốc trung bình ( véc-tơ v trung bình ). Được xác định bằng thương số giữa véc-tơ độ dịch chuyển và khoảng thời gian thực hiện độ dịch chuyển đó: véc-tơ v trung bình bằng véc-tơ d chia cho đen-ta t suy ra v trung bình bằng đen-ta x chia cho đen-ta t. Vận tốc là đại lượng véc-tơ, có hướng trùng với hướng của độ dịch chuyển véc-tơ d. Có thể âm, dương hoặc bằng 0. Vectơ Vận tốc tức thời ( véc-tơ v ). Gốc: Đặt tại vật đang chuyển động. Phương và Chiều: Trùng với tiếp tuyến của quỹ đạo và hướng theo chiều chuyển động. Độ dài: Tỉ lệ với độ lớn của tốc độ tức thời theo một tỉ xích thích hợp."
+    },
+    {
+      "index": 5,
+      "start": 91.46,
+      "duration": 30.61,
+      "label": "III. CÔNG THỨC CỘNG VẬN TỐC",
+      "narration": "Phần 3: CÔNG THỨC CỘNG VẬN TỐC. Khi một vật (1) chuyển động trong hệ quy chiếu chuyển động (2), và hệ (2) chuyển động đối với hệ quy chiếu đứng yên (3): véc-tơ v 13 bằng véc-tơ v 12 cộng véc-tơ v 23. Xuôi dòng (Cùng chiều): v 13 bằng v 12 cộng v 23. Ngược dòng (Ngược chiều): v 13 bằng trị tuyệt đối của v 12 trừ v 23. Vuông góc dòng chảy: v 13 bằng căn bậc hai của v 12 bình phương cộng v 23 bình phương."
+    },
+    {
+      "index": 6,
+      "start": 122.07,
+      "duration": 13.68,
+      "label": "Tổng kết & Chặng tiếp theo",
+      "narration": "Như vậy chúng ta vừa hoàn thành phần lý thuyết trọng tâm của Bài 5: Tốc độ và vận tốc. Các em hãy bấm đánh dấu hoàn thành chặng Lý thuyết và chuyển sang Chặng 2: Phân dạng và Ví dụ mẫu để luyện giải bài tập cùng TeenSchools nhé!"
+    },
+    {
+      "index": 7,
+      "start": 135.75,
+      "duration": 8.1,
+      "label": "TeenSchools • Luyện thi mục tiêu 8, 9, 10 điểm",
+      "narration": "TeenSchools, hệ thống luyện thi theo mục tiêu tám, chín, mười điểm. Chúc các em học tập thật hiệu quả và chinh phục điểm cao nhất!"
+    }
+  ]
+}

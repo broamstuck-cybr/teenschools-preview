@@ -1,0 +1,59 @@
+{
+  "lesson_id": 4,
+  "title": "Độ dịch chuyển và quãng đường đi được",
+  "voice": "VieNeu-TTS (Giọng Thầy Kiếm — Clone)",
+  "total_duration": 156.69,
+  "poster": "assets/videos/vatly10/bai_04_poster.png",
+  "vtt": "assets/videos/vatly10/bai_04.vtt",
+  "chapters": [
+    {
+      "index": 1,
+      "start": 0.0,
+      "duration": 5.9,
+      "label": "Intro TeenSchools",
+      "narration": "Chào mừng các em đến với TeenSchools, hệ thống luyện thi theo mục tiêu tám, chín, mười điểm."
+    },
+    {
+      "index": 2,
+      "start": 5.9,
+      "duration": 15.05,
+      "label": "Giới thiệu bài học",
+      "narration": "Trong bài giảng Vật Lý 10 hôm nay, thầy trò chúng ta cùng tìm hiểu Bài 4: Độ dịch chuyển và quãng đường đi được. Nội dung chính gồm 3 phần: VỊ TRÍ, CHẤT ĐIỂM VÀ HỆ QUY CHIẾU; PHÂN BIỆT ĐỘ DỊCH CHUYỂN VÀ QUÃNG ĐƯỜNG ĐI ĐƯỢC; TỔNG HỢP véc-tơ ĐỘ DỊCH CHUYỂN."
+    },
+    {
+      "index": 3,
+      "start": 20.95,
+      "duration": 35.57,
+      "label": "I. VỊ TRÍ, CHẤT ĐIỂM VÀ HỆ QUY CHIẾU",
+      "narration": "Phần 1: VỊ TRÍ, CHẤT ĐIỂM VÀ HỆ QUY CHIẾU. Một vật chuyển động được coi là một chất điểm nếu kích thước của nó rất nhỏ so với độ dài quãng đường đi được hoặc khoảng cách đang xét. Hệ quy chiếu. Để xác định vị trí và chuyển động của một vật, ta cần chọn một hệ quy chiếu bao gồm: Một vật mốc và một hệ tọa độ gắn với vật mốc. Một gốc thời gian (thời điểm t bằng 0 ) và một đồng hồ để đo thời gian. Tọa độ của chất điểm. Vị trí của một chất điểm trên đường thẳng được xác định bằng tọa độ x trên trục Ox. Khoảng thời gian vật chuyển động từ thời điểm t 1 đến t 2 là đen-ta t bằng t 2 trừ t 1."
+    },
+    {
+      "index": 4,
+      "start": 56.52,
+      "duration": 55.32,
+      "label": "II. PHÂN BIỆT ĐỘ DỊCH CHUYỂN VÀ QUÃNG ĐƯỜNG ĐI ĐƯỢC",
+      "narration": "Phần 2: PHÂN BIỆT ĐỘ DỊCH CHUYỂN VÀ QUÃNG ĐƯỜNG ĐI ĐƯỢC. Quãng đường đi được ( s ). Là độ dài toàn bộ quỹ đạo mà vật đã vạch ra trong suốt quá trình chuyển động. Là đại lượng vô hướng và luôn không âm ( s lớn hơn hoặc bằng 0 ). Không cho biết hướng chuyển động của vật. Độ dịch chuyển ( véc-tơ d ). Là đại lượng véc-tơ nối vị trí đầu và vị trí cuối của vật: véc-tơ d bằng véc-tơ r 2 trừ véc-tơ r 1. Độ dịch chuyển trên trục thẳng: d bằng x 2 trừ x 1 bằng đen-ta x. Có thể nhận giá trị dương ( d lớn hơn 0 ), âm ( d nhỏ hơn 0 ) hoặc bằng không ( d bằng 0 ). Mối quan hệ giữa s và d : Khi vật chuyển động thẳng và không đổi chiều thì độ lớn độ dịch chuyển bằng quãng đường: trị tuyệt đối của d bằng s. Khi vật đổi chiều chuyển động hoặc đi theo đường cong thì s lớn hơn trị tuyệt đối của d. Khi vật quay trở lại vị trí xuất phát ban đầu thì s lớn hơn 0 nhưng độ dịch chuyển d bằng 0."
+    },
+    {
+      "index": 5,
+      "start": 111.84,
+      "duration": 22.64,
+      "label": "III. TỔNG HỢP VECTƠ ĐỘ DỊCH CHUYỂN",
+      "narration": "Phần 3: TỔNG HỢP véc-tơ ĐỘ DỊCH CHUYỂN. Nếu một vật thực hiện liên tiếp hai độ dịch chuyển véc-tơ d 1 và véc-tơ d 2 thì độ dịch chuyển tổng hợp là: véc-tơ d bằng véc-tơ d 1 cộng véc-tơ d 2. Cùng hướng: d bằng d 1 cộng d 2. Ngược hướng: d bằng trị tuyệt đối của d 1 trừ d 2. Vuông góc: d bằng căn bậc hai của d 1 bình phương cộng d 2 bình phương."
+    },
+    {
+      "index": 6,
+      "start": 134.48,
+      "duration": 14.04,
+      "label": "Tổng kết & Chặng tiếp theo",
+      "narration": "Như vậy chúng ta vừa hoàn thành phần lý thuyết trọng tâm của Bài 4: Độ dịch chuyển và quãng đường đi được. Các em hãy bấm đánh dấu hoàn thành chặng Lý thuyết và chuyển sang Chặng 2: Phân dạng và Ví dụ mẫu để luyện giải bài tập cùng TeenSchools nhé!"
+    },
+    {
+      "index": 7,
+      "start": 148.52,
+      "duration": 8.17,
+      "label": "TeenSchools • Luyện thi mục tiêu 8, 9, 10 điểm",
+      "narration": "TeenSchools, hệ thống luyện thi theo mục tiêu tám, chín, mười điểm. Chúc các em học tập thật hiệu quả và chinh phục điểm cao nhất!"
+    }
+  ]
+}

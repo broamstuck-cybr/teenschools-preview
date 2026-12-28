@@ -1,0 +1,314 @@
+{
+  "id": 4,
+  "code": "DSA04",
+  "category": "Chương 2: Mảng, Tìm kiếm & Sắp xếp",
+  "title": "Mảng cộng dồn (Prefix Sum) & Mảng hiệu",
+  "subtitle": "Trả lời Q truy vấn tổng đoạn [L, R] trong O(1) — nền tảng cực hay ra thi",
+  "difficulty": "Cơ bản",
+  "visualizer": "prefix_sum",
+  "big_o": {
+    "best": "Mỗi truy vấn [L, R]: O(1)",
+    "average": "Tiền xử lý mảng P: O(N)",
+    "worst": "Tổng N + Q truy vấn: O(N + Q)",
+    "space": "O(N)"
+  },
+  "objectives": [
+    "Hiểu và cài đặt chuẩn Mảng cộng dồn 1 chiều (chỉ số 1..N) với `P[0] = 0`, `P[i] = P[i-1] + a[i]`.",
+    "Tính tổng đoạn `[L, R]` trong O(1) bằng công thức `P[R] - P[L - 1]`.",
+    "Kết hợp Prefix Sum + Hash Map để đếm số đoạn con có tổng bằng K trong O(N)."
+  ],
+  "theory_sections": [
+    {
+      "heading": "1. Ý tưởng cốt lõi của Prefix Sum",
+      "content": "Nếu có `Q = 10⁵` câu hỏi tính tổng từ vị trí `L` đến `R` trên mảng `N = 10⁵` phần tử, tính trực tiếp tốn **O(N × Q) = 10¹⁰** -> chắc chắn TLE.\n\nTa xây trước mảng `P` độ dài `N + 1` với `P[0] = 0` và `P[i] = a[1] + a[2] + ... + a[i]`:\n- Tổng đoạn `[L, R]` = **`P[R] - P[L - 1]`** -> chỉ mất **1 phép trừ O(1)**!"
+    },
+    {
+      "heading": "2. Mở rộng: Đếm đoạn con có tổng bằng K (Prefix Sum + Dict)",
+      "content": "Đoạn `[L, R]` có tổng bằng `K` ⇔ `P[R] - P[L - 1] == K` ⇔ **`P[L - 1] == P[R] - K`**.\nDuyệt `R` từ 1 đến N, dùng `dict` lưu số lần xuất hiện của các `P[i]` trước đó (khởi tạo `cnt = {0: 1}`), ta đếm được mọi đoạn con tổng bằng K trong **O(N)** kể cả khi mảng có số âm!"
+    }
+  ],
+  "sample_code": "# Prefix Sum trả lời Q truy vấn tổng đoạn [L, R] trong O(1)\nn, q = map(int, input().split())\na = list(map(int, input().split()))\np = [0] * (n + 1)\nfor i in range(1, n + 1):\n    p[i] = p[i - 1] + a[i - 1]\nfor _ in range(q):\n    l, r = map(int, input().split())\n    print(p[r] - p[l - 1])",
+  "sample_stdin": "5 3\n2 4 1 7 3\n1 3\n2 5\n4 4",
+  "exercises": [
+    {
+      "title": "Bài 4.1: Truy vấn tổng đoạn [L, R]",
+      "level": "Cơ bản",
+      "statement": "Cho dãy N số nguyên và Q truy vấn. Mỗi truy vấn gồm 2 số L, R (1 ≤ L ≤ R ≤ N). Hãy in ra tổng các phần tử từ vị trí L đến R.",
+      "input_desc": "Dòng 1: N và Q. Dòng 2: N số nguyên. Q dòng tiếp theo: mỗi dòng 2 số L, R.",
+      "output_desc": "Gồm Q dòng, mỗi dòng là tổng đoạn tương ứng.",
+      "constraints": "1 ≤ N, Q ≤ 10⁵ • O(N + Q)",
+      "starter_code": "import sys\ndata = list(map(int, sys.stdin.read().split()))\nn, q = data[0], data[1]\na = data[2:2+n]\n",
+      "hints": [
+        "Tạo mảng `p = [0] * (n + 1)` với `p[i] = p[i-1] + a[i-1]`.",
+        "Với mỗi truy vấn `(l, r)`, đáp án là `p[r] - p[l - 1]`.",
+        "Thu kết quả vào list `out` và in bằng `\"\\n\".join(out)` để tăng tốc I/O."
+      ],
+      "test_cases": [
+        {
+          "input": "5 3\n2 4 1 7 3\n1 3\n2 5\n4 4",
+          "expected": "7\n15\n7",
+          "label": "Test mẫu 1",
+          "hidden": false
+        },
+        {
+          "input": "4 2\n-5 10 -3 8\n1 4\n1 2",
+          "expected": "10\n5",
+          "label": "Test số âm",
+          "hidden": false
+        },
+        {
+          "input": "3 3\n100 200 300\n1 1\n2 2\n3 3",
+          "expected": "100\n200\n300",
+          "label": "Test đoạn độ dài 1",
+          "hidden": true
+        },
+        {
+          "input": "5 2\n1 1 1 1 1\n1 5\n2 4",
+          "expected": "5\n3",
+          "label": "Test ẩn",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "title": "Bài 4.2: Đếm số đoạn con liên tiếp có tổng bằng K",
+      "level": "Tin học trẻ",
+      "statement": "Cho dãy N số nguyên (có thể âm, dương hoặc 0) và số nguyên K. Đếm số lượng đoạn con liên tiếp `[L, R]` có tổng đúng bằng K.",
+      "input_desc": "Dòng 1: N và K. Dòng 2: N số nguyên.",
+      "output_desc": "Một số nguyên là số đoạn con thỏa mãn.",
+      "constraints": "1 ≤ N ≤ 10⁵ • Yêu cầu O(N)",
+      "starter_code": "n, k = map(int, input().split())\na = list(map(int, input().split()))\n# Kết hợp Prefix Sum + Dictionary cnt = {0: 1}\n",
+      "hints": [
+        "Khởi tạo `cnt = {0: 1}`, `pref = 0`, `ans = 0`.",
+        "Với mỗi `x` trong `a`: `pref += x`, `ans += cnt.get(pref - k, 0)`, rồi `cnt[pref] = cnt.get(pref, 0) + 1`.",
+        "Nhớ khởi tạo `cnt[0] = 1` để tính cả các đoạn bắt đầu từ phần tử đầu tiên (L = 1)!"
+      ],
+      "test_cases": [
+        {
+          "input": "5 5\n1 2 2 3 2",
+          "expected": "3",
+          "label": "Test mẫu 1",
+          "hidden": false
+        },
+        {
+          "input": "4 0\n1 -1 1 -1",
+          "expected": "4",
+          "label": "Test có số âm",
+          "hidden": false
+        },
+        {
+          "input": "3 0\n0 0 0",
+          "expected": "6",
+          "label": "Test toàn 0",
+          "hidden": true
+        },
+        {
+          "input": "4 10\n1 2 3 4",
+          "expected": "1",
+          "label": "Test cả mảng",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "title": "Bài 4.3: Cập nhật đoạn bằng Mảng hiệu (Difference Array)",
+      "level": "Vận dụng",
+      "statement": "Cho mảng ban đầu gồm N số 0 và Q thao tác. Mỗi thao tác `(L, R, V)` cộng thêm `V` vào tất cả phần tử từ vị trí `L` đến `R`. In ra mảng sau khi thực hiện hết Q thao tác.",
+      "input_desc": "Dòng 1: N và Q. Q dòng sau: L, R, V.",
+      "output_desc": "N số nguyên sau Q thao tác.",
+      "constraints": "1 ≤ N, Q ≤ 10⁵ • O(N + Q)",
+      "starter_code": "import sys\ndata = list(map(int, sys.stdin.read().split()))\nn, q = data[0], data[1]\ndiff = [0] * (n + 2)\n",
+      "hints": [
+        "Mỗi thao tác cộng V vào [L, R] chỉ cần 2 phép gán O(1): `diff[L] += V` và `diff[R + 1] -= V`.",
+        "Sau khi xong Q thao tác, tính tổng cộng dồn của `diff` từ 1 đến N sẽ ra đúng mảng kết quả!"
+      ],
+      "test_cases": [
+        {
+          "input": "5 2\n1 3 2\n2 5 3",
+          "expected": "2 5 5 3 3",
+          "label": "Test mẫu 1",
+          "hidden": false
+        },
+        {
+          "input": "4 2\n1 4 10\n2 3 -4",
+          "expected": "10 6 6 10",
+          "label": "Test cộng số âm",
+          "hidden": false
+        },
+        {
+          "input": "3 1\n3 3 7",
+          "expected": "0 0 7",
+          "label": "Test biên R=N",
+          "hidden": true
+        },
+        {
+          "input": "5 3\n1 5 1\n1 5 2\n2 4 3",
+          "expected": "3 6 6 6 3",
+          "label": "Test chồng đoạn",
+          "hidden": true
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "mcq_points_per_question": 0.5,
+    "short_points_per_question": 1,
+    "mcq_questions": [
+      {
+        "id": 1,
+        "question": "Với mảng cộng dồn `P` đánh số từ 1 (`P[0]=0`), tổng đoạn `[L, R]` được tính bằng công thức nào?",
+        "options": [
+          "P[R] - P[L]",
+          "P[R] - P[L - 1]",
+          "P[R + 1] - P[L]",
+          "P[R] + P[L]"
+        ],
+        "level": "Biết"
+      },
+      {
+        "id": 2,
+        "question": "Độ phức tạp tổng thể để trả lời Q truy vấn tổng đoạn bằng Prefix Sum là:",
+        "options": [
+          "O(N × Q)",
+          "O(N + Q)",
+          "O(N log Q)",
+          "O(Q²)"
+        ],
+        "level": "Biết"
+      },
+      {
+        "id": 3,
+        "question": "Khi đếm số đoạn con tổng bằng K bằng Prefix Sum + Dict, tại sao phải khởi tạo `cnt = {0: 1}`?",
+        "options": [
+          "Để tránh chia 0",
+          "Để đếm được các đoạn con bắt đầu từ vị trí 1 (P[0] = 0)",
+          "Để giảm bộ nhớ",
+          "Không cần khởi tạo"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 4,
+        "question": "Để cộng giá trị V vào mọi phần tử trên đoạn `[L, R]` bằng Mảng hiệu `diff`, ta cập nhật:",
+        "options": [
+          "diff[L] += V; diff[R] -= V",
+          "diff[L] += V; diff[R + 1] -= V",
+          "diff[L - 1] += V; diff[R] -= V",
+          "diff[L] = V"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 5,
+        "question": "Cho mảng `a = [3, 1, 4, 2, 5]`. Giá trị `P[4]` bằng bao nhiêu?",
+        "options": [
+          "6",
+          "8",
+          "10",
+          "15"
+        ],
+        "level": "Biết"
+      },
+      {
+        "id": 6,
+        "question": "Prefix Sum có hoạt động đúng khi mảng chứa cả số nguyên âm không?",
+        "options": [
+          "Có, hoạt động bình thường",
+          "Không, chỉ dùng cho số dương",
+          "Chỉ dùng cho số chẵn",
+          "Phải sắp xếp trước"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 7,
+        "question": "Nếu bài toán vừa có truy vấn tổng đoạn vừa liên tục thay đổi giá trị phần tử xen kẽ, Prefix Sum tĩnh gặp hạn chế gì?",
+        "options": [
+          "Không tính được",
+          "Mỗi lần sửa 1 phần tử phải xây lại mảng P tốn O(N)",
+          "Tốn O(N²) bộ nhớ",
+          "Không dùng được Python"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 8,
+        "question": "Hàm có sẵn trong thư viện `itertools` tạo mảng cộng dồn là:",
+        "options": [
+          "itertools.accumulate",
+          "itertools.prefix",
+          "itertools.sumrange",
+          "itertools.chain"
+        ],
+        "level": "Biết"
+      }
+    ],
+    "true_false_questions": [
+      {
+        "id": 1,
+        "question": "Xét mảng `a = [2, 5, -1, 4]` và mảng cộng dồn `P = [0, 2, 7, 6, 10]`:",
+        "items": [
+          {
+            "id": "a",
+            "text": "Tổng đoạn `[2, 4]` bằng `P[4] - P[1] = 8`.",
+            "statement": "Tổng đoạn `[2, 4]` bằng `P[4] - P[1] = 8`."
+          },
+          {
+            "id": "b",
+            "text": "Tổng đoạn `[3, 3]` bằng `P[3] - P[2] = -1`.",
+            "statement": "Tổng đoạn `[3, 3]` bằng `P[3] - P[2] = -1`."
+          },
+          {
+            "id": "c",
+            "text": "Để tính tổng cả mảng ta lấy `P[4] - P[1]`.",
+            "statement": "Để tính tổng cả mảng ta lấy `P[4] - P[1]`."
+          },
+          {
+            "id": "d",
+            "text": "Bộ nhớ cần thêm cho mảng P là O(N).",
+            "statement": "Bộ nhớ cần thêm cho mảng P là O(N)."
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "question": "Về kỹ thuật Mảng hiệu (Difference Array):",
+        "items": [
+          {
+            "id": "a",
+            "text": "Mỗi thao tác tăng đoạn `[L, R]` lên V chỉ tốn O(1).",
+            "statement": "Mỗi thao tác tăng đoạn `[L, R]` lên V chỉ tốn O(1)."
+          },
+          {
+            "id": "b",
+            "text": "Mảng `diff` cần cấp phát tối thiểu `N + 2` phần tử để tránh lỗi tràn chỉ số tại `R + 1`.",
+            "statement": "Mảng `diff` cần cấp phát tối thiểu `N + 2` phần tử để tránh lỗi tràn chỉ số tại `R + 1`."
+          },
+          {
+            "id": "c",
+            "text": "Sau khi thực hiện xong tất cả cập nhật, ta cộng dồn `diff` để khôi phục mảng kết quả.",
+            "statement": "Sau khi thực hiện xong tất cả cập nhật, ta cộng dồn `diff` để khôi phục mảng kết quả."
+          },
+          {
+            "id": "d",
+            "text": "Mảng hiệu chỉ áp dụng được khi V > 0.",
+            "statement": "Mảng hiệu chỉ áp dụng được khi V > 0."
+          }
+        ]
+      }
+    ],
+    "short_answer_questions": [
+      {
+        "id": 1,
+        "question": "Cho `P = [0, 4, 9, 12, 20, 25]`. Tổng đoạn từ vị trí 2 đến vị trí 5 bằng bao nhiêu?",
+        "unit": ""
+      },
+      {
+        "id": 2,
+        "question": "Với mảng `[1, 1, 1]` và `K = 2`, có bao nhiêu đoạn con liên tiếp có tổng bằng 2?",
+        "unit": "đoạn"
+      }
+    ]
+  },
+  "homework": "Mở rộng Prefix Sum lên ma trận 2 chiều `M × N` để tính tổng hình chữ nhật con `(r1, c1) -> (r2, c2)` trong O(1)."
+}

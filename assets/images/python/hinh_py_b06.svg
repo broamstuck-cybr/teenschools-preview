@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 370" width="100%" height="100%" role="img" aria-label="LƯU ĐỒ VÒNG LẶP WHILE &amp; SO SÁNH KHI NÀO DÙNG FOR / WHILE">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1326"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="emGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#059669" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="ambGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="roseGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#e11d48" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="vioGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#334155" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#1e293b" stop-opacity="0.12"/>
+    </linearGradient>
+    <marker id="arrSky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrEm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34d399"/>
+    </marker>
+    <marker id="arrAmb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrRose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#fb7185"/>
+    </marker>
+    <marker id="arrSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+  <rect x="2" y="2" width="896" height="366" rx="18" fill="url(#bgGrad)" stroke="#1e293b" stroke-width="2"/>
+  <rect x="2" y="2" width="896" height="58" rx="18" fill="#111c33"/>
+  <rect x="2" y="42" width="896" height="18" fill="#111c33"/>
+  <line x1="2" y1="60" x2="898" y2="60" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="450" y="29" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="17.5" font-weight="800" fill="#f8fafc" letter-spacing="0.6">LƯU ĐỒ VÒNG LẶP WHILE &amp; SO SÁNH KHI NÀO DÙNG FOR / WHILE</text>
+  <text x="450" y="49" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="500" fill="#94a3b8">Vòng lặp while kiểm tra điều kiện TRƯỚC mỗi lượt; phải có lệnh cập nhật biến để tránh lặp vô hạn</text>
+  
+    <!-- Left: While Flowchart -->
+    <rect x="26" y="76" width="424" height="274" rx="14" fill="#0d162a" stroke="#334155" stroke-width="1.5"/>
+    <text x="238" y="102" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#38bdf8">LƯU ĐỒ HOẠT ĐỘNG VÒNG LẶP WHILE</text>
+
+    <rect x="148" y="114" width="180" height="32" rx="16" fill="#1e293b" stroke="#64748b" stroke-width="1.2"/>
+    <text x="238" y="135" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="12" font-weight="700" fill="#f8fafc">Khởi tạo biến (i = 1)</text>
+    <line x1="238" y1="146" x2="238" y2="168" stroke="#94a3b8" stroke-width="2.2" marker-end="url(#arrSlate)"/>
+
+    <polygon points="238,172 342,208 238,244 134,208" fill="url(#ambGrad)" stroke="#38bdf8" stroke-width="1.8"/>
+    <text x="238" y="212" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="800" fill="#f8fafc">Điều kiện Đúng?</text>
+
+    <!-- True branch -->
+    <line x1="238" y1="244" x2="238" y2="272" stroke="#34d399" stroke-width="2.2" marker-end="url(#arrEm)"/>
+    <text x="262" y="262" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="12.5" font-weight="800" fill="#34d399">True</text>
+    <rect x="126" y="276" width="224" height="56" rx="10" fill="url(#emGrad)" stroke="#10b981" stroke-width="1.4"/>
+    <text x="238" y="298" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff">Thực hiện khối lệnh lặp</text>
+    <text x="238" y="319" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="12" font-weight="700" fill="#7dd3fc">Cập nhật biến (i += 1)</text>
+
+    <!-- Loop back arrow -->
+    <path d="M 126 304 L 68 304 L 68 208 L 128 208" fill="none" stroke="#38bdf8" stroke-width="2.2" marker-end="url(#arrSky)"/>
+    <text x="94" y="258" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#7dd3fc">Quay lại</text>
+
+    <!-- False branch -->
+    <path d="M 342 208 L 410 208 L 410 294" fill="none" stroke="#fb7185" stroke-width="2.2" marker-end="url(#arrRose)"/>
+    <text x="382" y="198" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="12.5" font-weight="800" fill="#fb7185">False</text>
+    <rect x="366" y="300" width="74" height="34" rx="8" fill="url(#roseGrad)" stroke="#f43f5e" stroke-width="1.4"/>
+    <text x="403" y="321" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="800" fill="#f8fafc">Thoát!</text>
+
+    <!-- Right: Comparison & Controls -->
+    <rect x="470" y="76" width="404" height="178" rx="14" fill="#0d162a" stroke="#334155" stroke-width="1.5"/>
+    <text x="672" y="102" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#38bdf8">KHI NÀO CHỌN FOR HAY WHILE?</text>
+
+    <rect x="488" y="118" width="178" height="120" rx="10" fill="url(#skyGrad)" stroke="#38bdf8" stroke-width="1.4"/>
+    <text x="577" y="142" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#38bdf8">Dùng FOR khi:</text>
+    <text x="577" y="166" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#f8fafc">• Biết trước số lần lặp</text>
+    <text x="577" y="188" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="500" fill="#e2e8f0">• Duyệt dãy range()</text>
+    <text x="577" y="210" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="500" fill="#e2e8f0">• Duyệt list / xâu</text>
+
+    <rect x="678" y="118" width="178" height="120" rx="10" fill="url(#skyGrad)" stroke="#38bdf8" stroke-width="1.4"/>
+    <text x="767" y="142" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#38bdf8">Dùng WHILE khi:</text>
+    <text x="767" y="166" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#f8fafc">• Chưa biết số lần lặp</text>
+    <text x="767" y="188" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="500" fill="#e2e8f0">• Lặp đến khi thỏa ĐK</text>
+    <text x="767" y="210" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="500" fill="#e2e8f0">• Nhập lại đến khi đúng</text>
+
+    <rect x="470" y="268" width="404" height="82" rx="12" fill="#091326" stroke="#334155" stroke-width="1.4"/>
+    <text x="672" y="291" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="800" fill="#e2e8f0">HAI LỆNH ĐIỀU KHIỂN VÒNG LẶP</text>
+    <text x="672" y="314" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="12.5" font-weight="600" fill="#cbd5e1">break     → Dừng và thoát ngay khỏi vòng lặp hiện tại</text>
+    <text x="672" y="336" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="11.5" font-weight="600" fill="#7dd3fc">continue  → Bỏ qua lượt hiện tại, nhảy sang lượt tiếp theo</text>
+    
+</svg>

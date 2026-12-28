@@ -1,0 +1,262 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 72,
+    "number": 72,
+    "number_label": "Thái Phiên 3",
+    "lesson_type": "mock_exam",
+    "semester": 1,
+    "chapter_index": 0,
+    "category": "ÔN TẬP HỌC KỲ 1",
+    "title": "Đề minh họa 3 Thái Phiên 2026",
+    "subtitle": "Đề minh họa Cuối kỳ 1 — THPT Thái Phiên (12 TN × 0,5đ + 2 Đ/S × 1,0đ + 4 TLN × 0,5đ • 45 phút)",
+    "theory_sections": [],
+    "method_types": [],
+    "sample_exercises": [],
+    "practice_exercises": [],
+    "exam": {
+      "title": "Đề minh họa 3 Thái Phiên 2026",
+      "time_limit_minutes": 45,
+      "mcq_points_per_question": 0.5,
+      "tf_points_per_question": 1,
+      "short_points_per_question": 0.5,
+      "mcq_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Làm quen với Vật lí",
+          "question": "Chọn cụm từ thích hợp điền vào chỗ trống: Đối tượng nghiên cứu của Vật lí gồm các dạng vận động của vật chất và ……… .",
+          "options": [
+            "trường.",
+            "chất.",
+            "năng lượng.",
+            "vận động."
+          ]
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "topic": "An toàn phòng thực hành",
+          "question": "Quy tắc an toàn trong phòng thí nghiệm là",
+          "options": [
+            "đọc kỹ hướng dẫn sử dụng thiết bị, các kí hiệu trên thiết bị.",
+            "không cần tắt nguồn điện trước khi cắm hoặc tháo thiết bị.",
+            "khi nơi có các thiết bị điện xảy ra cháy thì cần lấy nước để dập tắt đám cháy.",
+            "khi thực hành cần để các thiết bị và hóa chất gần nhau để dễ lấy."
+          ]
+        },
+        {
+          "id": 3,
+          "level": "Nhận biết",
+          "topic": "Sai số phép đo",
+          "question": "Gọi $\\overline{A}$ là giá trị trung bình, $\\Delta A'$ là sai số dụng cụ, $\\overline{\\Delta A}$ là sai số ngẫu nhiên, $\\Delta A$ là sai số tuyệt đối. Sai số tỉ đối của phép đo là",
+          "options": [
+            "$\\delta A = \\dfrac{\\overline{\\Delta A}}{\\overline{A}}\\cdot 100\\%$.",
+            "$\\delta A = \\dfrac{\\Delta A'}{\\overline{A}}\\cdot 100\\%$.",
+            "$\\delta A = \\dfrac{\\overline{A}}{\\Delta A}\\cdot 100\\%$.",
+            "$\\delta A = \\dfrac{\\Delta A}{\\overline{A}}\\cdot 100\\%$."
+          ]
+        },
+        {
+          "id": 4,
+          "level": "Nhận biết",
+          "topic": "Độ dịch chuyển và quãng đường",
+          "question": "Chọn phát biểu đúng khi nói về độ dịch chuyển. Độ dịch chuyển là đại lượng",
+          "options": [
+            "vô hướng.",
+            "luôn âm.",
+            "vectơ.",
+            "luôn dương."
+          ]
+        },
+        {
+          "id": 5,
+          "level": "Nhận biết",
+          "topic": "Tốc độ và vận tốc",
+          "question": "Với $d$ là độ dịch chuyển, $s$ là quãng đường, $t$ là thời gian. Biểu thức nào sau đây xác định tốc độ trung bình của chuyển động?",
+          "options": [
+            "$v = \\dfrac{d}{t}$.",
+            "$v = \\dfrac{s}{t}$.",
+            "$v = dt$.",
+            "$v = st$."
+          ]
+        },
+        {
+          "id": 6,
+          "level": "Hiểu",
+          "topic": "Đồ thị d - t",
+          "question": "Cho đồ thị độ dịch chuyển – thời gian như hình vẽ. Đáp án nào sau đây là đúng?",
+          "options": [
+            "Xe A đi nhanh hơn xe B.",
+            "Xe A có tốc độ lớn hơn xe B.",
+            "Xe A đi ngược chiều với xe B.",
+            "Cả $2$ xe đều đi cùng chiều dương."
+          ],
+          "image": "assets/vatly10/cac_truong/tp3_p1_c6_dt.png"
+        },
+        {
+          "id": 7,
+          "level": "Nhận biết",
+          "topic": "Chuyển động biến đổi. Gia tốc",
+          "question": "Điều nào sau đây là đúng khi nói đến đơn vị gia tốc?",
+          "options": [
+            "$\\text{m}^2\\text{/s}$.",
+            "$\\text{cm/phút}$.",
+            "$\\text{km/h}^2$.",
+            "$\\text{m/s}$."
+          ]
+        },
+        {
+          "id": 8,
+          "level": "Nhận biết",
+          "topic": "Thực hành đo gia tốc rơi tự do",
+          "question": "Chọn phương án đúng những dụng cụ chính để đo gia tốc rơi tự do trong phòng thí nghiệm.",
+          "options": [
+            "Đồng hồ đo thời gian hiện số, cổng quang điện, công tắc kép, máng đứng có gắn dây dọi.",
+            "Đồng hồ đo thời gian hiện số, cổng quang điện, thước kẹp, máng đứng có gắn dây dọi.",
+            "Đồng hồ bấm giây, máng đứng có gắn dây dọi, thước đo, cân điện tử.",
+            "Đồng hồ đo thời gian hiện số, công tắc kép, máng đứng có gắn dây dọi, cân điện tử."
+          ]
+        },
+        {
+          "id": 9,
+          "level": "Hiểu",
+          "topic": "Chuyển động ném",
+          "question": "Để tăng tầm xa của vật ném theo phương ngang với sức cản không khí không đáng kể thì biện pháp nào sau đây đúng?",
+          "options": [
+            "Giảm khối lượng vật ném.",
+            "Tăng khối lượng vật ném.",
+            "Giảm độ cao điểm ném.",
+            "Tăng vận tốc ném."
+          ]
+        },
+        {
+          "id": 10,
+          "level": "Nhận biết",
+          "topic": "Định luật 1 Newton",
+          "question": "Khi một người ngồi trên xe ô tô và xe đột ngột dừng lại, cơ thể của người đó sẽ",
+          "options": [
+            "ngả về phía trước.",
+            "ngả về phía sau.",
+            "nghiêng sang trái.",
+            "nghiêng sang phải."
+          ],
+          "image": "assets/vatly10/cac_truong/tp3_p1_c10_carseat.png"
+        },
+        {
+          "id": 11,
+          "level": "Nhận biết",
+          "topic": "Trọng lực",
+          "question": "Chọn phát biểu đúng trong các phát biểu sau.",
+          "options": [
+            "Điểm đặt của trọng lực là trọng tâm của vật.",
+            "Điểm đặt của trọng lực là vị trí bất kỳ của vật.",
+            "Điểm đặt của trọng lực là trọng tâm của vật nên luôn luôn ở bên trong vật.",
+            "Điểm đặt của trọng lực là trọng tâm của vật nên luôn luôn ở bên ngoài vật."
+          ]
+        },
+        {
+          "id": 12,
+          "level": "Hiểu",
+          "topic": "Lực cản không khí",
+          "question": "Biết các xe chuyển động cùng tốc độ. Xe nào sau đây có lực cản không khí nhỏ nhất?",
+          "options": [
+            "Hình $1$.",
+            "Hình $2$.",
+            "Hình $3$.",
+            "Hình $4$."
+          ],
+          "image": "assets/vatly10/cac_truong/tp3_p1_c12_cars.png"
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "level": "Hiểu",
+          "topic": "Đồ thị d - t",
+          "question": "Đồ thị độ dịch chuyển – thời gian trong chuyển động thẳng của một vật được vẽ ở hình bên.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Trong $4\\text{ giây}$ đầu, độ dịch chuyển của vật là $8\\text{ m}$."
+            },
+            {
+              "id": "b",
+              "text": "Từ thời điểm $t = 2\\text{ s}$ đến thời điểm $t = 4\\text{ s}$ vật đứng yên."
+            },
+            {
+              "id": "c",
+              "text": "Từ thời điểm $t = 4\\text{ s}$ đến thời điểm $t = 8\\text{ s}$ vật chuyển động thẳng đều theo chiều âm."
+            },
+            {
+              "id": "d",
+              "text": "Từ giây thứ $4$ đến giây thứ $8$ tốc độ của vật bằng $2\\text{ m/s}$."
+            }
+          ],
+          "image": "assets/vatly10/cac_truong/tp3_p2_c1_dt.png"
+        },
+        {
+          "id": 2,
+          "level": "Hiểu",
+          "topic": "Cân bằng lực & Định luật 3 Newton",
+          "question": "Một đèn chùm có khối lượng $50\\text{ kg}$ được treo bởi một sợi dây xích trên trần nhà. Cho gia tốc rơi tự do là $10\\text{ m/s}^2$.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Đèn chịu tác dụng của $2$ lực là trọng lực và lực căng của dây xích."
+            },
+            {
+              "id": "b",
+              "text": "Trọng lực và lực căng của dây xích cùng giá, ngược chiều, cùng độ lớn."
+            },
+            {
+              "id": "c",
+              "text": "Độ lớn lực căng của dây xích nhỏ hơn $500\\text{ N}$."
+            },
+            {
+              "id": "d",
+              "text": "Vectơ lực trần nhà tác dụng lên dây xích cùng hướng với vectơ trọng lực tác dụng lên đèn."
+            }
+          ],
+          "image": "assets/vatly10/cac_truong/tp3_p2_c2_lamp.png"
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "level": "Vận dụng",
+          "topic": "Tổng hợp lực",
+          "question": "Hai tàu dùng dây kéo để kéo một con tàu bị chết máy vào cảng bằng hai lực có độ lớn $F_1 = 300\\text{ N}$ và $F_2 = 600\\text{ N}$, với góc giữa $2$ dây kéo là $\\alpha = 60^\\circ$. Giá trị của hợp lực $F$ có độ lớn bằng bao nhiêu Niu-tơn (Làm tròn đến chữ số hàng đơn vị)."
+        },
+        {
+          "id": 2,
+          "level": "Hiểu",
+          "topic": "Định luật 2 Newton",
+          "question": "Một vật có khối lượng $200\\text{ g}$, đang chuyển động thẳng đều, thì có một người tác dụng vào vật một lực theo hướng chuyển động của vật có độ lớn $F = 0{,}1\\text{ N}$. Gia tốc của vật có độ lớn bằng bao nhiêu $\\text{m/s}^2$?"
+        },
+        {
+          "id": 3,
+          "level": "Hiểu",
+          "topic": "Tổng hợp vận tốc",
+          "question": "Một người bơi trên một hồ nước yên lặng với tốc độ $2{,}5\\text{ m/s}$. Nếu người đó cũng bơi với tốc độ như vậy dọc theo một con sông, ngược chiều với dòng nước, biết nước chảy với tốc độ $1\\text{ m/s}$. Tốc độ của người đó so với bờ là bao nhiêu $\\text{m/s}$? (Lấy một chữ số hàng thập phân)."
+        },
+        {
+          "id": 4,
+          "level": "Vận dụng",
+          "topic": "Thực hành đo gia tốc rơi tự do",
+          "question": "Một học sinh thực hiện thí nghiệm đo gia tốc rơi tự do bằng cách thả rơi tự do một vật từ độ cao là $132\\text{ cm}$ xuống mặt đất. Biết thời gian rơi của vật là $0{,}52\\text{ s}$. Gia tốc rơi tự do của vật tại nơi làm thí nghiệm bằng bao nhiêu $\\text{m/s}^2$? (Làm tròn kết quả đến chữ số hàng phần trăm)."
+        }
+      ]
+    },
+    "homework": {
+      "essay": [],
+      "exam": {
+        "mcq_questions": [],
+        "true_false_questions": [],
+        "short_answer_questions": []
+      }
+    }
+  },
+  "media": null,
+  "pass_score": 7.5
+}

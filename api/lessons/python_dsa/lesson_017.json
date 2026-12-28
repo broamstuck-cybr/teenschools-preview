@@ -1,0 +1,154 @@
+{
+  "id": 17,
+  "code": "DSA17",
+  "category": "Chương 5: Quy hoạch động (DP)",
+  "title": "Quy hoạch động 2 chiều (2D DP): Cái túi & Lưới đường đi",
+  "subtitle": "Bài toán Cái túi 0/1 Knapsack, Lưới đường đi (tương tự Olympic 30/4) và Xâu con chung dài nhất (LCS)",
+  "difficulty": "Nâng cao",
+  "visualizer": "dp_2d",
+  "big_o": {
+    "best": "Knapsack: O(N × W)",
+    "average": "Grid DP: O(M × N)",
+    "worst": "Tối ưu 1D space: O(W)",
+    "space": "O(W) .. O(N×W)"
+  },
+  "objectives": [
+    "Hiểu rõ bản chất cấu trúc dữ liệu / thuật toán: Quy hoạch động 2 chiều (2D DP): Cái túi & Lưới đường đi.",
+    "Cài đặt chuẩn bằng Python 3, phân tích độ phức tạp và vận dụng giải bài tập thực chiến."
+  ],
+  "theory_sections": [
+    {
+      "heading": "1. Kiến thức trọng tâm & Cài đặt Python",
+      "content": "Khi trạng thái phụ thuộc vào **2 đại lượng** (VD: xét đến món đồ `i` với sức chứa `w`, hoặc tọa độ `(r, c)` trên lưới), ta dùng bảng 2 chiều `dp[i][w]`.\n- **0/1 Knapsack tối ưu 1 chiều:** Duyệt `w` **NGƯỢC** từ `W` về `wt[i]`: `dp[w] = max(dp[w], dp[w - wt] + val)`!"
+    }
+  ],
+  "sample_code": "# Bài toán Cái túi 0/1 Knapsack\nn, W = map(int, input().split())\ndp = [0] * (W + 1)\nfor _ in range(n):\n    wt, val = map(int, input().split())\n    for w in range(W, wt - 1, -1):\n        if dp[w - wt] + val > dp[w]:\n            dp[w] = dp[w - wt] + val\nprint(dp[W])",
+  "sample_stdin": "3 4\n1 15\n3 20\n4 30",
+  "exercises": [
+    {
+      "title": "Bài 17.1: Bài toán Cái túi 0/1 (Knapsack)",
+      "level": "Nâng cao",
+      "statement": "Có N món đồ, món thứ i nặng w[i] và có giá trị v[i]. Balô chịu được tối đa trọng lượng W. Chọn mỗi món tối đa 1 lần để tổng giá trị lớn nhất.",
+      "input_desc": "Dòng 1: N, W. N dòng sau: w[i] v[i].",
+      "output_desc": "Tổng giá trị lớn nhất.",
+      "constraints": "Chuẩn Python 3 • Giới hạn 2.5s",
+      "starter_code": "n, W = map(int, input().split())\ndp = [0] * (W + 1)\n",
+      "hints": [
+        "Dùng mảng 1 chiều `dp[0..W]` lưu giá trị lớn nhất với sức chứa `w`.",
+        "Với mỗi món `(wt, val)`, duyệt `w` GIẢM DẦN từ `W` về `wt` để mỗi món chỉ chọn tối đa 1 lần!"
+      ],
+      "test_cases": [
+        {
+          "input": "3 4\n1 15\n3 20\n4 30",
+          "expected": "35",
+          "label": "Test mẫu 1",
+          "hidden": false
+        },
+        {
+          "input": "3 50\n10 60\n20 100\n30 120",
+          "expected": "220",
+          "label": "Test mẫu 2",
+          "hidden": false
+        },
+        {
+          "input": "2 3\n4 10\n5 20",
+          "expected": "0",
+          "label": "Test ẩn 1",
+          "hidden": true
+        },
+        {
+          "input": "4 7\n1 1\n3 4\n4 5\n5 7",
+          "expected": "9",
+          "label": "Test ẩn 2",
+          "hidden": true
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "mcq_points_per_question": 0.5,
+    "short_points_per_question": 1,
+    "mcq_questions": [
+      {
+        "id": 1,
+        "question": "Trọng tâm kiến thức của bài \"Quy hoạch động 2 chiều (2D DP): Cái túi & Lưới đường đi\" gắn với độ phức tạp trung bình nào?",
+        "options": [
+          "Grid DP: O(M × N)",
+          "O(N!)",
+          "O(2^(N²))",
+          "O(N⁴)"
+        ],
+        "level": "Biết"
+      },
+      {
+        "id": 2,
+        "question": "Cấu trúc / kỹ thuật chính được nhấn mạnh trong bài \"Quy hoạch động 2 chiều (2D DP): Cái túi & Lưới đường đi\" là gì?",
+        "options": [
+          "Knapsack",
+          "Bubble Sort",
+          "In ấn thuần túy",
+          "Không liên quan thuật toán"
+        ],
+        "level": "Biết"
+      },
+      {
+        "id": 3,
+        "question": "Khi chạy mã Python trên bộ test lớn, yếu tố nào quyết định tránh lỗi TLE?",
+        "options": [
+          "Chọn đúng cấu trúc dữ liệu và thuật toán tối ưu độ phức tạp",
+          "Đặt tên biến ngắn",
+          "Xóa comment",
+          "Viết trên 1 dòng"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 4,
+        "question": "Phát biểu nào đúng nhất về bộ nhớ sử dụng của bài \"Quy hoạch động 2 chiều (2D DP): Cái túi & Lưới đường đi\"?",
+        "options": [
+          "O(W) .. O(N×W)",
+          "Luôn là O(2^N)",
+          "Không dùng RAM",
+          "Luôn lớn hơn 10GB"
+        ],
+        "level": "Hiểu"
+      }
+    ],
+    "true_false_questions": [
+      {
+        "id": 1,
+        "question": "Đánh giá đúng/sai về bài \"Quy hoạch động 2 chiều (2D DP): Cái túi & Lưới đường đi\":",
+        "items": [
+          {
+            "id": "a",
+            "text": "Có thể cài đặt hiệu quả trực tiếp bằng thư viện chuẩn Python 3.",
+            "statement": "Có thể cài đặt hiệu quả trực tiếp bằng thư viện chuẩn Python 3."
+          },
+          {
+            "id": "b",
+            "text": "Cần phân tích độ phức tạp trước khi code để đảm bảo vượt qua bộ test giới hạn thời gian.",
+            "statement": "Cần phân tích độ phức tạp trước khi code để đảm bảo vượt qua bộ test giới hạn thời gian."
+          },
+          {
+            "id": "c",
+            "text": "Chỉ cần chạy đúng với 1 test mẫu nhỏ là chắc chắn đúng với mọi test biên và test lớn.",
+            "statement": "Chỉ cần chạy đúng với 1 test mẫu nhỏ là chắc chắn đúng với mọi test biên và test lớn."
+          },
+          {
+            "id": "d",
+            "text": "Trực quan hóa từng bước chạy giúp phát hiện lỗi logic nhanh hơn.",
+            "statement": "Trực quan hóa từng bước chạy giúp phát hiện lỗi logic nhanh hơn."
+          }
+        ]
+      }
+    ],
+    "short_answer_questions": [
+      {
+        "id": 1,
+        "question": "Từ khóa tiếng Anh cốt lõi đại diện cho bài học này là gì? (Gợi ý: Knapsack)",
+        "unit": ""
+      }
+    ]
+  },
+  "homework": "Vận dụng kiến thức bài \"Quy hoạch động 2 chiều (2D DP): Cái túi & Lưới đường đi\" để giải thêm 2 bài luyện tập mở rộng trên lớp hoặc đề thi Tin học trẻ tương ứng."
+}

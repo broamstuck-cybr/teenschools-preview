@@ -1,0 +1,274 @@
+/* CodeFronts Compositor-Only Skeleton Loader (sk-11) + Cross-Fade (sk-07) + Boot Curtain
+ * Strict 60-30-10 Royal Cobalt (#1D4ED8) + Sky Cyan (#38BDF8), zero CLS, prefers-reduced-motion safe.
+ */
+
+@property --sk-angle {
+  syntax: '<angle>';
+  inherits: false;
+  initial-value: 0deg;
+}
+
+/* 0. Zero-FOUC Boot Curtain (visible only while html.ts-booting) */
+#tsBootCurtain {
+  position: fixed;
+  inset: 0;
+  z-index: 9998;
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(ellipse 56% 48% at 50% 42%, rgba(29, 78, 216, 0.22), transparent 68%),
+    #030712;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.42s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.42s ease;
+}
+
+html.ts-booting #tsBootCurtain {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.boot-core {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px;
+  width: min(280px, 80vw);
+}
+
+.boot-orbit {
+  position: relative;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(56, 189, 248, 0.28);
+  animation: bootSpin 2.4s linear infinite;
+}
+
+.boot-orbit::before {
+  content: "";
+  position: absolute;
+  inset: 16px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 32%, #e0f2fe 0%, #38bdf8 48%, #1d4ed8 100%);
+  box-shadow: 0 0 22px rgba(56, 189, 248, 0.65);
+}
+
+.boot-orbit span {
+  position: absolute;
+  top: -4.5px;
+  left: 50%;
+  width: 9px;
+  height: 9px;
+  margin-left: -4.5px;
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow: 0 0 12px rgba(125, 211, 252, 0.95);
+}
+
+@keyframes bootSpin {
+  to { transform: rotate(360deg); }
+}
+
+.boot-skel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+}
+
+.boot-bar {
+  position: relative;
+  display: block;
+  width: 82%;
+  height: 8px;
+  border-radius: 99px;
+  overflow: hidden;
+  background: rgba(148, 197, 255, 0.12);
+}
+
+.boot-bar.lg { width: 58%; height: 12px; }
+.boot-bar.sm { width: 42%; height: 7px; }
+
+.boot-bar::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(100deg, transparent 20%, rgba(125, 211, 252, 0.45) 50%, transparent 80%);
+  transform: translateX(-100%);
+  animation: skCompositor 1.25s linear infinite;
+}
+
+@keyframes skCompositor {
+  to { transform: translateX(100%); }
+}
+
+/* 1. Delicate Twinkling Christmas Fairy String Lights (only when data-season="christmas") */
+#xmasLights {
+  display: none;
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: var(--nav-height, 64px);
+  height: 40px;
+  z-index: 6;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+html[data-season="christmas"] #xmasLights {
+  display: block;
+}
+
+#xmasLights svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.xmas-bulb {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: xmasTwinkle 2.8s ease-in-out infinite;
+}
+
+.xmas-bulb.b2 { animation-delay: 0.7s; animation-duration: 3.2s; }
+.xmas-bulb.b3 { animation-delay: 1.4s; animation-duration: 2.5s; }
+.xmas-bulb.b4 { animation-delay: 2.1s; animation-duration: 3.5s; }
+
+@keyframes xmasTwinkle {
+  0%, 100% { opacity: 0.45; transform: scale(0.9); }
+  50% { opacity: 1; transform: scale(1.22); }
+}
+
+/* 2. CodeFronts sk-11 Compositor Shimmer Skeleton for loading images */
+.cf-img-wrap {
+  position: relative;
+  overflow: hidden;
+}
+
+.cf-img-wrap::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  background: linear-gradient(
+    100deg,
+    transparent 18%,
+    rgba(255, 255, 255, 0.5) 48%,
+    rgba(56, 189, 248, 0.24) 60%,
+    transparent 82%
+  );
+  transform: translateX(-100%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.cf-img-wrap.is-loading::before {
+  opacity: 1;
+  animation: skCompositor 1.35s linear infinite;
+}
+
+.cf-img-wrap img {
+  transition: filter 0.35s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.25s ease, transform 0.32s cubic-bezier(0.2, 0.7, 0.3, 1);
+}
+
+.cf-img-wrap.is-loading img {
+  filter: blur(10px) scale(1.03);
+  opacity: 0.6;
+}
+
+/* 3. CodeFronts Cobalt-Cyan Glow Skeleton overlay for 3D Folio Bookshop while Three.js boots */
+.folio-loader {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(ellipse 62% 52% at 50% 50%, rgba(37, 99, 235, 0.16), transparent 68%),
+    #030712;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+#folioBooksStage.is-loading .folio-loader {
+  opacity: 1;
+}
+
+.folio-loader-card {
+  position: relative;
+  width: min(360px, calc(100% - 40px));
+  padding: 22px;
+  border-radius: 22px;
+  background: rgba(10, 16, 34, 0.88);
+  border: 1px solid rgba(148, 197, 255, 0.18);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.folio-loader-card::before {
+  content: "";
+  position: absolute;
+  inset: -1.5px;
+  border-radius: inherit;
+  padding: 1.5px;
+  background: conic-gradient(from var(--sk-angle), transparent 0%, #38bdf8 24%, #1d4ed8 48%, #06b6d4 66%, transparent 80%);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  animation: skSpin 3s linear infinite;
+}
+
+@keyframes skSpin {
+  to { --sk-angle: 360deg; }
+}
+
+.folio-sk-bar {
+  position: relative;
+  overflow: hidden;
+  display: block;
+  height: 12px;
+  border-radius: 99px;
+  background: rgba(148, 197, 255, 0.12);
+}
+
+.folio-sk-bar::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(100deg, transparent 20%, rgba(125, 211, 252, 0.4) 50%, transparent 80%);
+  transform: translateX(-100%);
+  animation: skCompositor 1.35s linear infinite;
+}
+
+.folio-sk-bar.lg { height: 22px; width: 62%; }
+.folio-sk-bar.sm { width: 44%; }
+
+.folio-loader-label {
+  font-size: 12px;
+  font-weight: 660;
+  letter-spacing: 0.04em;
+  color: #bae6fd;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #tsBootCurtain,
+  .boot-orbit,
+  .boot-bar::after,
+  .xmas-bulb,
+  .cf-img-wrap.is-loading::before,
+  .folio-loader-card::before,
+  .folio-sk-bar::after {
+    animation: none !important;
+  }
+  .cf-img-wrap.is-loading img {
+    filter: none !important;
+  }
+}

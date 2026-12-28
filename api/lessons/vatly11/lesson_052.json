@@ -1,0 +1,255 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 52,
+    "number": 52,
+    "number_label": "Đề Thái Phiên 1",
+    "lesson_type": "mock_exam",
+    "semester": 1,
+    "chapter_index": 0,
+    "category": "ÔN TẬP HỌC KỲ 1",
+    "title": "Đề minh họa 1 Thái Phiên 2027",
+    "subtitle": "Trích từ Đề 1 đề cương CKI Vật lí 11 THPT Thái Phiên • 12 TN (6,0đ) + 2 Đ/S (2,0đ) + 4 TLN (2,0đ) • 45 phút",
+    "theory_sections": [],
+    "method_types": [],
+    "sample_exercises": [],
+    "practice_exercises": [],
+    "exam": {
+      "title": "Đề minh họa 1 Thái Phiên 2027",
+      "time_limit_minutes": 45,
+      "mcq_points_per_question": 0.5,
+      "tf_points_per_question": 1,
+      "short_points_per_question": 0.5,
+      "mcq_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Dao động điều hòa",
+          "question": "Cho phương trình dao động điều hòa $x = A\\cos(\\omega t + \\varphi)$. Với $\\omega, \\varphi > 0$. Giá trị lớn nhất của li độ là",
+          "options": [
+            "$A\\omega$.",
+            "$-A$.",
+            "$A$.",
+            "$\\omega t + \\varphi$."
+          ]
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "topic": "Năng lượng dao động điều hòa",
+          "question": "Một vật nhỏ khối lượng $m$ dao động điều hòa trên trục $Ox$ theo phương trình $x = A\\cos(\\omega t)$. Thế năng của vật tại thời điểm $t$ là",
+          "options": [
+            "$W_t = k\\cdot x^2$.",
+            "$W_t = \\frac{1}{2}m\\cdot \\omega^2\\cdot A^2$.",
+            "$W_t = \\frac{1}{2}k\\cdot x$.",
+            "$W_t = \\frac{1}{2}m\\cdot \\omega^2\\cdot x^2$."
+          ]
+        },
+        {
+          "id": 3,
+          "level": "Nhận biết",
+          "topic": "Dao động tắt dần",
+          "question": "Chọn câu trả lời đúng. Một người đang đưa võng. Sau lần kích thích bằng cách đạp chân xuống đất đầu tiên thì người đó nằm yên để cho võng tự chuyển động. Chuyển động của võng trong trường hợp đó là",
+          "options": [
+            "dao động cưỡng bức.",
+            "tự dao động.",
+            "cộng hưởng dao động.",
+            "dao động tắt dần."
+          ]
+        },
+        {
+          "id": 4,
+          "level": "Hiểu",
+          "topic": "Con lắc lò xo",
+          "question": "Một con lắc lò xo gồm một lò xo có độ cứng không đổi. Khi khối lượng quả nặng là $m$ thì tần số dao động là $1\\text{ Hz}$. Khi khối lượng quả nặng là $2m$ thì tần số dao động của con lắc là",
+          "options": [
+            "$2\\text{ Hz}$.",
+            "$\\sqrt{2}\\text{ Hz}$.",
+            "$\\frac{1}{\\sqrt{2}}\\text{ Hz}$.",
+            "$0{,}5\\text{ Hz}$."
+          ]
+        },
+        {
+          "id": 5,
+          "level": "Nhận biết",
+          "topic": "Cộng hưởng cơ",
+          "question": "Trong trường hợp nào sau đây sự cộng hưởng là có lợi?",
+          "options": [
+            "Chiếc cầu rung lắc mạnh khi có cơn bão đi qua.",
+            "Tòa nhà cao tầng gặp một trận động đất.",
+            "Chiếc ly thủy tinh đặt gần một loa phát ra âm thanh có công suất lớn.",
+            "Dây đàn ghi ta dao động, nhờ có hộp cộng hưởng mà ta có thể nghe được âm thanh to, rõ hơn."
+          ]
+        },
+        {
+          "id": 6,
+          "level": "Nhận biết",
+          "topic": "Đại lượng đặc trưng của sóng",
+          "question": "Phát biểu nào sau đây về các đại lượng đặc trưng của sóng cơ học là đúng?",
+          "options": [
+            "Tốc độ của sóng chính bằng vận tốc dao động của các phần tử dao động",
+            "Chu kỳ của sóng chính bằng chu kỳ dao động của các phần tử dao động",
+            "Bước sóng là quãng đường sóng truyền đi được trong nửa chu kỳ dao động của sóng",
+            "Tần số của sóng gấp hai lần tần số dao động của các phần tử dao động"
+          ]
+        },
+        {
+          "id": 7,
+          "level": "Nhận biết",
+          "topic": "Bước sóng",
+          "question": "Chọn phát biểu đúng. Bước sóng là",
+          "options": [
+            "khoảng cách giữa hai phần tử sóng gần nhất trên phương truyền sóng dao động cùng pha.",
+            "khoảng cách giữa hai vị trí trên cùng phương truyền sóng dao động cùng pha.",
+            "khoảng cách giữa hai phần tử sóng gần nhất dao động cùng pha.",
+            "quãng đường mà mỗi phần tử của môi trường đi được trong $1\\text{ s}$."
+          ]
+        },
+        {
+          "id": 8,
+          "level": "Nhận biết",
+          "topic": "Tốc độ truyền sóng",
+          "question": "Tốc độ truyền sóng là tốc độ",
+          "options": [
+            "dao động của các phần tử vật chất.",
+            "dao động của nguồn sóng.",
+            "lan truyền dao động trong không gian.",
+            "dao động cực đại của các phần tử vật chất."
+          ]
+        },
+        {
+          "id": 9,
+          "level": "Nhận biết",
+          "topic": "Công thức bước sóng",
+          "question": "Một sóng cơ có tần số $f$, truyền trên sợi dây đàn hồi với tốc độ truyền sóng $v$. Bước sóng trên dây được xác định bởi",
+          "options": [
+            "$\\lambda = v\\cdot f$.",
+            "$\\lambda = \\frac{v}{f}$.",
+            "$\\lambda = \\frac{f}{v}$.",
+            "$\\lambda = 2\\pi f\\cdot v$."
+          ]
+        },
+        {
+          "id": 10,
+          "level": "Nhận biết",
+          "topic": "Sóng ngang và sóng dọc",
+          "question": "Để phân loại sóng ngang và sóng dọc người ta dựa vào",
+          "options": [
+            "tốc độ truyền sóng và bước sóng.",
+            "phương truyền sóng và tần số sóng.",
+            "phương dao động và phương truyền sóng.",
+            "phương dao động và tốc độ truyền sóng."
+          ]
+        },
+        {
+          "id": 11,
+          "level": "Nhận biết",
+          "topic": "Sóng điện từ",
+          "question": "Khi nói về sóng điện từ, phát biểu nào sau đây là sai? Sóng điện từ:",
+          "options": [
+            "là điện từ trường lan truyền trong không gian.",
+            "chỉ truyền được trong môi trường vật chất đàn hồi.",
+            "là sóng ngang.",
+            "lan truyền trong chân không với vận tốc $c = 3\\cdot 10^8\\text{ m/s}$."
+          ]
+        },
+        {
+          "id": 112,
+          "level": "Nhận biết",
+          "topic": "Sóng dừng",
+          "question": "Trên dây có sóng dừng với bước sóng $70\\text{ cm}$. Khoảng cách giữa hai nút sóng liên tiếp bằng",
+          "options": [
+            "$70\\text{ cm}$.",
+            "$35\\text{ cm}$.",
+            "$17{,}5\\text{ cm}$.",
+            "$140\\text{ cm}$."
+          ]
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "level": "Vận dụng",
+          "topic": "Đồ thị dao động điều hòa",
+          "question": "Một chất điểm dao động điều hòa theo trục $Ox$, với $O$ trùng với vị trí cân bằng của chất điểm. Đường biểu diễn sự phụ thuộc li độ chất điểm theo thời gian $t$ cho ở hình vẽ.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Biên độ dao động của vật là $12\\text{ cm}$."
+            },
+            {
+              "id": "b",
+              "text": "Khoảng thời gian ngắn nhất giữa $2$ lần chất điểm đổi chiều chuyển động là $0{,}1\\text{ s}$."
+            },
+            {
+              "id": "c",
+              "text": "Tại thời điểm $t = 0{,}1\\text{ s}$ li độ của chất điểm là $3\\text{ cm}$ và đang chuyển động theo chiều dương."
+            },
+            {
+              "id": "d",
+              "text": "Quãng đường vật đi được sau khoảng thời gian $\\Delta t = \\frac{2}{15}\\text{ s}$, kể từ thời điểm ban đầu là $18\\text{ cm}$."
+            }
+          ],
+          "image": "assets/vatly11/thaiphien/de1_p2_c1_dothi_xt.png"
+        },
+        {
+          "id": 2,
+          "level": "Hiểu",
+          "topic": "Đồ thị sóng hình sin",
+          "question": "Một sóng hình sin được mô tả như hình vẽ:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Chu kì của sóng bằng hai lần chu kì dao động của phân tử sóng."
+            },
+            {
+              "id": "b",
+              "text": "Bước sóng là quãng đường sóng truyền được trong nửa chu kì."
+            },
+            {
+              "id": "c",
+              "text": "Nếu tần số của sóng là $1\\text{ Hz}$ thì tốc độ truyền sóng bằng $50\\text{ m/s}$."
+            },
+            {
+              "id": "d",
+              "text": "Nếu tần số tăng lên $5\\text{ Hz}$ và tốc độ truyền sóng không đổi thì bước sóng sẽ bằng $10\\text{ cm}$."
+            }
+          ],
+          "image": "assets/vatly11/thaiphien/de1_p2_c2_song_sin.jpg"
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "level": "Hiểu",
+          "topic": "Vận tốc cực đại DĐĐH",
+          "question": "Một vật dao động điều hòa có phương trình $x = 4\\cos(10t)\\text{ (cm)}$. Xác định vận tốc cực đại của vật (Kết quả tính theo đơn vị $\\text{cm/s}$)."
+        },
+        {
+          "id": 2,
+          "level": "Vận dụng",
+          "topic": "Động năng DĐĐH",
+          "question": "Một vật có khối lượng $m = 200\\text{ g}$ đang dao động điều hòa với tần số góc $20\\text{ rad/s}$ với biên độ $A = 10\\text{ cm}$. Lấy $\\pi^2 = 10$. Xác định động năng của con lắc tại li độ $x = 8\\text{ cm}$ (Kết quả tính theo đơn vị $\\text{J}$ và lấy sau dấu phẩy hai chữ số)."
+        },
+        {
+          "id": 3,
+          "level": "Hiểu",
+          "topic": "Giao thoa ánh sáng Y-âng",
+          "question": "Trong một thí nghiệm Young về giao thoa ánh sáng, khi nguồn sáng là ánh sáng đơn sắc có bước sóng $\\lambda$, người ta đo khoảng cách giữa $9$ vân sáng liên tiếp là $24\\text{ mm}$. Cho biết khoảng cách giữa hai khe là $0{,}200\\text{ mm}$ và khoảng cách từ hai khe đến màn là $1\\text{ m}$. Tính bước sóng $\\lambda$ (Bước sóng tính theo đơn vị $\\mu\\text{m}$)."
+        },
+        {
+          "id": 4,
+          "level": "Vận dụng",
+          "topic": "Sóng dừng trên dây",
+          "question": "Một sợi dây đàn hồi với hai đầu cố định có sóng dừng ổn định. Lúc đầu trên dây có $6$ nút sóng (kể cả nút ở $2$ đầu). Nếu tăng tần số thêm $\\Delta f$ thì số bụng sóng trên dây bằng $7$. Nếu giảm tần số đi $0{,}5\\Delta f$ thì số bụng sóng trên dây bằng bao nhiêu?"
+        }
+      ]
+    },
+    "homework": {
+      "essay": [],
+      "exam": null
+    }
+  },
+  "media": null,
+  "pass_score": 7.5
+}

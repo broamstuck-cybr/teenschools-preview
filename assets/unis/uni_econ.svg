@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <linearGradient id="econGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <circle cx="50" cy="50" r="46" fill="url(#econGrad)"/>
+  <circle cx="50" cy="50" r="42" fill="none" stroke="#ffffff" stroke-width="2" stroke-dasharray="3 2" opacity="0.6"/>
+  <!-- Growth Chart & Building -->
+  <rect x="28" y="46" width="10" height="20" rx="2" fill="#ffffff" opacity="0.8"/>
+  <rect x="42" y="38" width="10" height="28" rx="2" fill="#ffffff" opacity="0.9"/>
+  <rect x="56" y="28" width="10" height="38" rx="2" fill="#fef08a"/>
+  <path d="M25 44 L44 32 L58 24 L72 16" stroke="#facc15" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <polygon points="74,15 67,17 71,22" fill="#facc15"/>
+  <text x="50" y="85" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="9" fill="#ffffff" letter-spacing="0.5">KINH TẾ</text>
+</svg>

@@ -1,0 +1,211 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="100%" height="100%">
+  <defs>
+    <!-- Background Glow -->
+    <radialGradient id="trophyGlow" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#f59e0b" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#d97706" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Gold Gradients -->
+    <linearGradient id="goldCupGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fffbeb"/>
+      <stop offset="20%" stop-color="#fde047"/>
+      <stop offset="50%" stop-color="#eab308"/>
+      <stop offset="80%" stop-color="#ca8a04"/>
+      <stop offset="100%" stop-color="#854d0e"/>
+    </linearGradient>
+
+    <linearGradient id="goldRimGrad" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#ca8a04"/>
+      <stop offset="30%" stop-color="#fef08a"/>
+      <stop offset="70%" stop-color="#eab308"/>
+      <stop offset="100%" stop-color="#a16207"/>
+    </linearGradient>
+
+    <linearGradient id="goldHandleGradL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="50%" stop-color="#eab308"/>
+      <stop offset="100%" stop-color="#713f12"/>
+    </linearGradient>
+
+    <linearGradient id="goldHandleGradR" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="50%" stop-color="#eab308"/>
+      <stop offset="100%" stop-color="#713f12"/>
+    </linearGradient>
+
+    <linearGradient id="goldStemGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a16207"/>
+      <stop offset="40%" stop-color="#fef08a"/>
+      <stop offset="80%" stop-color="#eab308"/>
+      <stop offset="100%" stop-color="#713f12"/>
+    </linearGradient>
+
+    <linearGradient id="baseGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </linearGradient>
+
+    <linearGradient id="plaqueGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="50%" stop-color="#eab308"/>
+      <stop offset="100%" stop-color="#a16207"/>
+    </linearGradient>
+
+    <linearGradient id="ribbonBlueGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#0369a1"/>
+    </linearGradient>
+
+    <linearGradient id="ribbonRedGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f43f5e"/>
+      <stop offset="50%" stop-color="#e11d48"/>
+      <stop offset="100%" stop-color="#be123c"/>
+    </linearGradient>
+
+    <!-- Drop Shadows -->
+    <filter id="cupShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000000" flood-opacity="0.45"/>
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#f59e0b" flood-opacity="0.3"/>
+    </filter>
+
+    <filter id="glowSparkle" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Ambient Glow Behind -->
+  <circle cx="160" cy="140" r="130" fill="url(#trophyGlow)"/>
+
+  <!-- Laurel Wreath (Vòng nguyệt quế vàng) -->
+  <g opacity="0.85" filter="drop-shadow(0 2px 4px rgba(0,0,0,0.3))">
+    <!-- Left Wreath Leaves -->
+    <path d="M 105 180 C 85 155 85 110 110 80 C 105 92 108 115 118 135 Z" fill="#eab308" opacity="0.8"/>
+    <path d="M 88 150 C 72 135 76 105 95 90 C 90 102 96 120 102 130 Z" fill="#facc15"/>
+    <path d="M 80 120 C 70 105 78 80 100 70 C 92 82 98 100 98 108 Z" fill="#fde047"/>
+    <path d="M 85 90 C 82 75 95 58 115 55 C 105 65 108 80 102 85 Z" fill="#fef08a"/>
+    <path d="M 100 65 C 102 50 120 38 138 42 C 125 50 125 65 118 68 Z" fill="#fde047"/>
+
+    <!-- Right Wreath Leaves -->
+    <path d="M 215 180 C 235 155 235 110 210 80 C 215 92 212 115 202 135 Z" fill="#ca8a04" opacity="0.8"/>
+    <path d="M 232 150 C 248 135 244 105 225 90 C 230 102 224 120 218 130 Z" fill="#eab308"/>
+    <path d="M 240 120 C 250 105 242 80 220 70 C 228 82 222 100 222 108 Z" fill="#facc15"/>
+    <path d="M 235 90 C 238 75 225 58 205 55 C 215 65 212 80 218 85 Z" fill="#fde047"/>
+    <path d="M 220 65 C 218 50 200 38 182 42 C 195 50 195 65 202 68 Z" fill="#fef08a"/>
+  </g>
+
+  <!-- Trophy Graphic Group -->
+  <g filter="url(#cupShadow)">
+
+    <!-- Handles (Quai cúp 2 bên) -->
+    <!-- Left Handle -->
+    <path d="M 115 88 C 70 88 55 125 70 155 C 80 175 105 182 122 178 C 112 170 98 165 92 152 C 82 132 90 105 118 102 Z" fill="url(#goldHandleGradL)" stroke="#ca8a04" stroke-width="1.5"/>
+    <!-- Right Handle -->
+    <path d="M 205 88 C 250 88 265 125 250 155 C 240 175 215 182 198 178 C 208 170 222 165 228 152 C 238 132 230 105 202 102 Z" fill="url(#goldHandleGradR)" stroke="#ca8a04" stroke-width="1.5"/>
+
+    <!-- Pedestal Base (Chân đế cúp 3 tầng sang trọng) -->
+    <!-- Base Lower Step -->
+    <rect x="110" y="246" width="100" height="18" rx="4" fill="url(#baseGrad)" stroke="#334155" stroke-width="1.5"/>
+    <path d="M 111 247 L 209 247" stroke="#64748b" stroke-width="1" stroke-opacity="0.6"/>
+
+    <!-- Base Middle Step -->
+    <rect x="122" y="222" width="76" height="26" rx="3" fill="url(#baseGrad)" stroke="#475569" stroke-width="1"/>
+    
+    <!-- Gold Plaque on Base (Bảng vinh danh vàng) -->
+    <rect x="130" y="227" width="60" height="16" rx="2" fill="url(#plaqueGrad)" stroke="#78350f" stroke-width="0.75"/>
+    <text x="160" y="239" font-family="'Segoe UI', Roboto, sans-serif" font-size="8.5" font-weight="900" fill="#451a03" text-anchor="middle" letter-spacing="0.5">TEENSCHOOLS</text>
+
+    <!-- Stem & Neck (Cổ chân cúp) -->
+    <!-- Lower Ring -->
+    <ellipse cx="160" cy="221" rx="24" ry="5" fill="url(#goldRimGrad)" stroke="#ca8a04" stroke-width="1"/>
+    <!-- Central Node -->
+    <path d="M 150 200 C 150 216 146 220 144 221 L 176 221 C 174 220 170 216 170 200 Z" fill="url(#goldStemGrad)"/>
+    <ellipse cx="160" cy="201" rx="16" ry="4.5" fill="url(#goldRimGrad)"/>
+    <!-- Stem Upper Flare -->
+    <path d="M 152 190 L 148 200 L 172 200 L 168 190 Z" fill="url(#goldStemGrad)"/>
+    <ellipse cx="160" cy="189" rx="20" ry="5" fill="url(#goldRimGrad)" stroke="#b45309" stroke-width="0.8"/>
+
+    <!-- Main Cup Body (Thân cúp chính) -->
+    <path d="M 112 80 C 112 145 132 188 160 188 C 188 188 208 145 208 80 Z" fill="url(#goldCupGrad)" stroke="#ca8a04" stroke-width="1.5"/>
+
+    <!-- Inside Top Rim Depth -->
+    <ellipse cx="160" cy="80" rx="48" ry="12" fill="#854d0e"/>
+    <ellipse cx="160" cy="81" rx="46" ry="10" fill="#713f12"/>
+    <ellipse cx="160" cy="82" rx="43" ry="8" fill="#451a03"/>
+
+    <!-- Outer Top Rim Gold Ring -->
+    <ellipse cx="160" cy="78" rx="49" ry="11" fill="none" stroke="url(#goldRimGrad)" stroke-width="4.5"/>
+    <ellipse cx="160" cy="78" rx="49" ry="11" fill="none" stroke="#fffbeb" stroke-width="1" stroke-opacity="0.8"/>
+
+    <!-- Highlight Reflection on Cup Left -->
+    <path d="M 124 90 C 121 115 130 155 145 174 C 137 158 132 125 133 90 Z" fill="#ffffff" opacity="0.32"/>
+
+    <!-- Center Star on Cup (Ngôi sao vàng nổi 3D) -->
+    <g transform="translate(160, 126)">
+      <!-- Star Back Drop -->
+      <polygon points="0,-22 6,-7 22,-6 10,6 14,21 0,12 -14,21 -10,6 -22,-6 -6,-7" fill="#f59e0b" stroke="#b45309" stroke-width="1.5"/>
+      <!-- Star Facets -->
+      <polygon points="0,-22 0,0 6,-7" fill="#fef08a"/>
+      <polygon points="22,-6 0,0 6,-7" fill="#fde047"/>
+      <polygon points="22,-6 0,0 10,6" fill="#eab308"/>
+      <polygon points="14,21 0,0 10,6" fill="#ca8a04"/>
+      <polygon points="14,21 0,0 0,12" fill="#a16207"/>
+      <polygon points="-14,21 0,0 0,12" fill="#78350f"/>
+      <polygon points="-14,21 0,0 -10,6" fill="#b45309"/>
+      <polygon points="-22,-6 0,0 -10,6" fill="#ca8a04"/>
+      <polygon points="-22,-6 0,0 -6,-7" fill="#fde047"/>
+      <polygon points="0,-22 0,0 -6,-7" fill="#fef9c3"/>
+      <!-- Star Center Specular Dot -->
+      <circle cx="0" cy="0" r="2.5" fill="#ffffff"/>
+    </g>
+
+    <!-- Hanging Gold Medal with Ribbon (Huy chương vàng danh giá đính kèm) -->
+    <g transform="translate(195, 168)">
+      <!-- Ribbons -->
+      <path d="M 0 0 L -12 32 L -2 30 L 10 32 Z" fill="url(#ribbonBlueGrad)" stroke="#0369a1" stroke-width="0.8"/>
+      <path d="M 5 0 L 18 32 L 8 30 L -3 32 Z" fill="url(#ribbonRedGrad)" stroke="#9f1239" stroke-width="0.8"/>
+      <!-- Medal Round Body -->
+      <circle cx="4" cy="40" r="21" fill="url(#goldCupGrad)" stroke="#ca8a04" stroke-width="2" filter="drop-shadow(0 4px 6px rgba(0,0,0,0.4))"/>
+      <circle cx="4" cy="40" r="17.5" fill="none" stroke="#fef08a" stroke-width="1.2" stroke-dasharray="2,1"/>
+      <circle cx="4" cy="40" r="15" fill="url(#plaqueGrad)"/>
+      <!-- Number 1 on Medal -->
+      <text x="4" y="47" font-family="'Arial Black', Impact, sans-serif" font-size="19" font-weight="900" fill="#78350f" text-anchor="middle">1</text>
+      <text x="3.5" y="46.5" font-family="'Arial Black', Impact, sans-serif" font-size="19" font-weight="900" fill="#fef08a" text-anchor="middle">1</text>
+      <!-- Small Specular on Medal -->
+      <path d="M -7 31 A 14 14 0 0 1 14 30" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" opacity="0.75"/>
+    </g>
+  </g>
+
+  <!-- Sparkles & Stars (Ánh sao lấp lánh xung quanh) -->
+  <g filter="url(#glowSparkle)">
+    <!-- Top-Right Big Sparkle -->
+    <g transform="translate(245, 50)">
+      <path d="M 0 -14 Q 0 0 14 0 Q 0 0 0 14 Q 0 0 -14 0 Q 0 0 0 -14 Z" fill="#ffffff"/>
+      <circle cx="0" cy="0" r="3" fill="#fef08a"/>
+    </g>
+
+    <!-- Top-Left Sparkle -->
+    <g transform="translate(75, 65) scale(0.75)">
+      <path d="M 0 -12 Q 0 0 12 0 Q 0 0 0 12 Q 0 0 -12 0 Q 0 0 0 -12 Z" fill="#fef08a"/>
+      <circle cx="0" cy="0" r="2.5" fill="#ffffff"/>
+    </g>
+
+    <!-- Bottom-Left Small Sparkle -->
+    <g transform="translate(85, 205) scale(0.6)">
+      <path d="M 0 -10 Q 0 0 10 0 Q 0 0 0 10 Q 0 0 -10 0 Q 0 0 0 -10 Z" fill="#ffffff"/>
+    </g>
+
+    <!-- Star Dots -->
+    <circle cx="265" cy="110" r="2" fill="#fef08a"/>
+    <circle cx="60" cy="130" r="1.8" fill="#fef08a"/>
+    <circle cx="240" cy="190" r="2.2" fill="#ffffff"/>
+  </g>
+</svg>
+

@@ -1,0 +1,269 @@
+{
+  "id": 7,
+  "code": "DSA07",
+  "category": "Chương 2: Mảng, Tìm kiếm & Sắp xếp",
+  "title": "Tìm kiếm nhị phân trên đáp án (Binary Search on Answer)",
+  "subtitle": "Kỹ thuật \"ăn điểm\" hàng đầu trong đề Tin học trẻ & HSG: Chặt nhị phân kết quả tối ưu",
+  "difficulty": "Trung bình",
+  "visualizer": "bs_answer",
+  "big_o": {
+    "best": "O(N log(MaxVal))",
+    "average": "O(N log(MaxVal))",
+    "worst": "O(N log(MaxVal))",
+    "space": "O(N)"
+  },
+  "objectives": [
+    "Nhận diện bài toán có tính đơn điệu trên đáp án (\"Tìm giá trị LỚN NHẤT / NHỎ NHẤT sao cho thỏa điều kiện...\").",
+    "Xây dựng hàm kiểm tra `check(mid)` trong O(N) và chặt nhị phân trên miền đáp án `[low, high]`."
+  ],
+  "theory_sections": [
+    {
+      "heading": "1. Tư duy \"Hỏi ngược\" bằng hàm `check(mid)`",
+      "content": "Thay vì trực tiếp tìm chiều cao lưỡi cưa gỗ lớn nhất `H` để thu được ít nhất `M` mét gỗ, ta đặt câu hỏi dễ hơn nhiều:\n> *Nếu đặt lưỡi cưa ở độ cao `mid`, tổng lượng gỗ thu được có ≥ `M` không?* (`check(mid)` chỉ mất **O(N)**!)\n\nNhận thấy: Nếu `mid` đạt thì mọi độ cao nhỏ hơn `mid` đều đạt (`True, True, ..., True, False, False`) -> **Chặt nhị phân tìm vị trí `True` cuối cùng!**"
+    }
+  ],
+  "sample_code": "# Bài toán kinh điển EKO (Chặt gỗ): tìm H lớn nhất thu được >= M mét gỗ\nn, m = map(int, input().split())\nh = list(map(int, input().split()))\nlo, hi, ans = 0, max(h), 0\nwhile lo <= hi:\n    mid = (lo + hi) // 2\n    wood = sum(x - mid for x in h if x > mid)\n    if wood >= m:\n        ans = mid\n        lo = mid + 1\n    else:\n        hi = mid - 1\nprint(ans)",
+  "sample_stdin": "4 7\n20 15 10 17",
+  "exercises": [
+    {
+      "title": "Bài 7.1: Chặt gỗ (EKO)",
+      "level": "Tin học trẻ",
+      "statement": "Có N cây gỗ với chiều cao h[1..N]. Máy cưa đặt ở độ cao H sẽ cắt phần ngọn cao hơn H của mỗi cây. Tìm số nguyên H LỚN NHẤT sao cho tổng lượng gỗ thu được ≥ M.",
+      "input_desc": "Dòng 1: N và M. Dòng 2: N chiều cao cây.",
+      "output_desc": "Độ cao H lớn nhất.",
+      "constraints": "1 ≤ N ≤ 10⁵; 1 ≤ M ≤ 2×10⁹ • O(N log(max H))",
+      "starter_code": "n, m = map(int, input().split())\nh = list(map(int, input().split()))\n",
+      "hints": [
+        "Miền tìm kiếm `lo = 0`, `hi = max(h)`.",
+        "Với mỗi `mid`, tính `wood = sum(x - mid for x in h if x > mid)`.",
+        "Nếu `wood >= m`: lưu `ans = mid` và thử cao hơn `lo = mid + 1`; ngược lại `hi = mid - 1`."
+      ],
+      "test_cases": [
+        {
+          "input": "4 7\n20 15 10 17",
+          "expected": "15",
+          "label": "Test mẫu 1",
+          "hidden": false
+        },
+        {
+          "input": "5 20\n4 42 40 26 46",
+          "expected": "36",
+          "label": "Test mẫu 2",
+          "hidden": false
+        },
+        {
+          "input": "3 10\n5 5 5",
+          "expected": "1",
+          "label": "Test H nhỏ",
+          "hidden": true
+        },
+        {
+          "input": "1 5\n10",
+          "expected": "5",
+          "label": "Test 1 cây",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "title": "Bài 7.2: Chia dây cáp thành K đoạn bằng nhau",
+      "level": "Vận dụng",
+      "statement": "Có N sợi dây cáp độ dài nguyên dương a[1..N]. Cần cắt thành ít nhất K đoạn có độ dài nguyên dương L bằng nhau (không nối dây). Tìm độ dài L LỚN NHẤT (nếu không thể cắt được K đoạn độ dài ≥ 1, in 0).",
+      "input_desc": "Dòng 1: N và K. Dòng 2: N độ dài dây.",
+      "output_desc": "Độ dài L lớn nhất.",
+      "constraints": "1 ≤ N ≤ 10⁵; 1 ≤ K ≤ 10⁹ • O(N log(max A))",
+      "starter_code": "n, k = map(int, input().split())\na = list(map(int, input().split()))\n",
+      "hints": [
+        "Với độ dài `mid ≥ 1`, số đoạn cắt được là `sum(x // mid for x in a)`.",
+        "Đặt `lo = 1, hi = max(a), ans = 0`. Nếu cắt được ≥ K đoạn -> `ans = mid; lo = mid + 1`."
+      ],
+      "test_cases": [
+        {
+          "input": "4 11\n802 743 457 539",
+          "expected": "200",
+          "label": "Test mẫu 1",
+          "hidden": false
+        },
+        {
+          "input": "2 10\n3 4",
+          "expected": "0",
+          "label": "Test không đủ dây",
+          "hidden": false
+        },
+        {
+          "input": "3 3\n10 10 10",
+          "expected": "10",
+          "label": "Test nguyên sợi",
+          "hidden": true
+        },
+        {
+          "input": "1 5\n27",
+          "expected": "5",
+          "label": "Test 1 sợi",
+          "hidden": true
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "mcq_points_per_question": 0.5,
+    "short_points_per_question": 1,
+    "mcq_questions": [
+      {
+        "id": 1,
+        "question": "Dấu hiệu nhận biết bài toán dùng Tìm kiếm nhị phân trên đáp án là:",
+        "options": [
+          "Hàm kiểm tra `check(mid)` có tính đơn điệu (True..True..False..False)",
+          "Mảng đầu vào phải có số chẵn",
+          "Cần in ra tất cả hoán vị",
+          "N phải ≤ 20"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 2,
+        "question": "Trong bài Chặt gỗ EKO, khi tăng độ cao lưỡi cưa `H` thì lượng gỗ thu được thay đổi thế nào?",
+        "options": [
+          "Tăng lên",
+          "Giảm dần (không tăng)",
+          "Không đổi",
+          "Dao động ngẫu nhiên"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 3,
+        "question": "Nếu `check(mid)` tốn O(N) và miền đáp án là `[0, 10⁹]`, tổng độ phức tạp là:",
+        "options": [
+          "O(N)",
+          "O(N log 10⁹) ≈ 30N",
+          "O(N²)",
+          "O(10⁹)"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 4,
+        "question": "Khi tìm giá trị NHỎ NHẤT thỏa mãn `check(mid) == True` (dạng `False..False..True..True`), nếu `check(mid)` đúng ta cập nhật:",
+        "options": [
+          "ans = mid; hi = mid - 1",
+          "ans = mid; lo = mid + 1",
+          "lo = mid",
+          "Dừng ngay lập tức"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 5,
+        "question": "Với bài Chia dây cáp, nếu đặt `lo = 0` thay vì `lo = 1` có nguy cơ gặp lỗi gì?",
+        "options": [
+          "TLE",
+          "ZeroDivisionError khi mid = 0 tính `x // mid`",
+          "MLE",
+          "Không có lỗi"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 6,
+        "question": "Với 4 cây gỗ `[20, 15, 10, 17]`, nếu đặt `H = 15` thì thu được bao nhiêu mét gỗ?",
+        "options": [
+          "5",
+          "7",
+          "10",
+          "12"
+        ],
+        "level": "Biết"
+      },
+      {
+        "id": 7,
+        "question": "Miền chặt nhị phân có `lo = 1, hi = 10¹⁸` cần tối đa khoảng bao nhiêu vòng lặp `while`?",
+        "options": [
+          "18",
+          "30",
+          "60",
+          "1000"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 8,
+        "question": "Tại sao Tìm kiếm nhị phân trên đáp án rất hợp với Python?",
+        "options": [
+          "Vì Python không có mảng",
+          "Vì số nguyên Python không bị tràn số (arbitrary precision) và số vòng chặt rất nhỏ (~30-60)",
+          "Vì Python chỉ có while",
+          "Vì không cần input"
+        ],
+        "level": "Biết"
+      }
+    ],
+    "true_false_questions": [
+      {
+        "id": 1,
+        "question": "Xét kỹ thuật Tìm kiếm nhị phân trên đáp án:",
+        "items": [
+          {
+            "id": "a",
+            "text": "Mảng dữ liệu đầu vào KHÔNG nhất thiết phải sắp xếp trước (VD: bài Chặt gỗ).",
+            "statement": "Mảng dữ liệu đầu vào KHÔNG nhất thiết phải sắp xếp trước (VD: bài Chặt gỗ)."
+          },
+          {
+            "id": "b",
+            "text": "Hàm `check(mid)` bắt buộc phải có tính đơn điệu.",
+            "statement": "Hàm `check(mid)` bắt buộc phải có tính đơn điệu."
+          },
+          {
+            "id": "c",
+            "text": "Biên trên `hi` cần đủ lớn để bao phủ đáp án tối ưu có thể xảy ra.",
+            "statement": "Biên trên `hi` cần đủ lớn để bao phủ đáp án tối ưu có thể xảy ra."
+          },
+          {
+            "id": "d",
+            "text": "Luôn dừng ngay khi lần đầu gặp `check(mid) == True`.",
+            "statement": "Luôn dừng ngay khi lần đầu gặp `check(mid) == True`."
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "question": "Trong bài Chia dây cáp `[802, 743, 457, 539]` với `K = 11`:",
+        "items": [
+          {
+            "id": "a",
+            "text": "Nếu `mid = 200`, số đoạn cắt được là `4 + 3 + 2 + 2 = 11`.",
+            "statement": "Nếu `mid = 200`, số đoạn cắt được là `4 + 3 + 2 + 2 = 11`."
+          },
+          {
+            "id": "b",
+            "text": "Nếu `mid = 201`, số đoạn cắt được nhỏ hơn 11.",
+            "statement": "Nếu `mid = 201`, số đoạn cắt được nhỏ hơn 11."
+          },
+          {
+            "id": "c",
+            "text": "Đáp án tối ưu là 200.",
+            "statement": "Đáp án tối ưu là 200."
+          },
+          {
+            "id": "d",
+            "text": "Nếu K = 1 thì đáp án là 457.",
+            "statement": "Nếu K = 1 thì đáp án là 457."
+          }
+        ]
+      }
+    ],
+    "short_answer_questions": [
+      {
+        "id": 1,
+        "question": "Có 3 dây cáp dài `10, 14, 18`. Cần cắt thành 5 đoạn bằng nhau, độ dài nguyên lớn nhất mỗi đoạn là bao nhiêu?",
+        "unit": ""
+      },
+      {
+        "id": 2,
+        "question": "Với cây `[10, 12, 15]` và cần ít nhất `M = 6` mét gỗ, chiều cao lưỡi cưa H lớn nhất là bao nhiêu?",
+        "unit": ""
+      }
+    ]
+  },
+  "homework": "Giải bài toán Aggressive Cows (Xếp K con bò vào N chuồng sao cho khoảng cách nhỏ nhất giữa 2 con bò là lớn nhất) bằng Chặt nhị phân trên đáp án."
+}

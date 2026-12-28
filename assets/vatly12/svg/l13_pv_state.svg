@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 240" width="380" height="240" font-family="Arial, sans-serif">
+  <rect width="380" height="240" fill="#ffffff" rx="8"/>
+  <defs>
+    <marker id="a12" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/>
+    </marker>
+  </defs>
+  <line x1="65" y1="195" x2="345" y2="195" stroke="#0f172a" stroke-width="2" marker-end="url(#a12)"/>
+  <line x1="65" y1="200" x2="65" y2="25" stroke="#0f172a" stroke-width="2" marker-end="url(#a12)"/>
+  <text x="348" y="199" font-size="13" font-weight="bold" fill="#0f172a">V</text>
+  <text x="48" y="24" font-size="13" font-weight="bold" fill="#0f172a">p</text>
+  <!-- Grid dashed lines -->
+  <g stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4,4">
+    <line x1="65" y1="125" x2="155" y2="125"/>
+    <line x1="155" y1="125" x2="155" y2="195"/>
+    <line x1="65" y1="90" x2="245" y2="90"/>
+    <line x1="245" y1="90" x2="245" y2="195"/>
+  </g>
+  <text x="36" y="129" font-size="12" fill="#334155">p₁</text>
+  <text x="20" y="94" font-size="12" fill="#334155">1,5p₁</text>
+  <text x="148" y="212" font-size="12" fill="#334155">V₁</text>
+  <text x="235" y="212" font-size="12" fill="#334155">2V₁</text>
+  <text x="48" y="210" font-size="12" fill="#334155">O</text>
+  <line x1="155" y1="125" x2="245" y2="90" stroke="#2563eb" stroke-width="2.5" marker-end="url(#a12)"/>
+  <circle cx="155" cy="125" r="4.5" fill="#dc2626"/>
+  <circle cx="245" cy="90" r="4.5" fill="#dc2626"/>
+  <text x="150" y="113" font-size="13" font-weight="bold" fill="#dc2626">(1)</text>
+  <text x="248" y="84" font-size="13" font-weight="bold" fill="#dc2626">(2)</text>
+</svg>

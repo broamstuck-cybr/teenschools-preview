@@ -1,0 +1,46 @@
+# TeenSchools Academy
+
+> Nền tảng học trực tuyến Toán, Vật lý, Hóa học, lập trình (Python, Scratch 3.0), phòng thí nghiệm ảo 3D và hướng nghiệp EduFit AI theo chuẩn GDPT 2018 do Thầy Nguyễn Văn Kiểm sáng lập tại Đà Nẵng, Việt Nam.
+
+## Thông tin chính
+- Trang chủ: https://teenschools.edu.vn/
+- Người sáng lập: Nguyễn Văn Kiểm (https://teenschools.edu.vn/founder.php)
+- Liên hệ: contact@teenschools.edu.vn · 0905 89 39 59
+- Facebook: https://www.facebook.com/teenschoolsvn/
+
+## Bài học trực tuyến miễn phí
+- [Vật lý 10 Online](https://teenschools.edu.vn/hoc_vatly10_online.php): 32 bài học miễn phí & đề minh họa CKI.
+- [Vật lý 11 Online](https://teenschools.edu.vn/hoc_vatly11_online.php): 34 bài học miễn phí về Dao động & Sóng.
+- [Vật lý 12 Online](https://teenschools.edu.vn/hoc_vatly12_online.php): 37 bài học miễn phí về Vật lí nhiệt & Khí lí tưởng.
+- [Toán 10 Online](https://teenschools.edu.vn/hoc_toan10_online.php): Hệ thống lý thuyết & bài tập Toán 10.
+- [Hóa học Online](https://teenschools.edu.vn/hoc_hoahoc_online.php): Lý thuyết và bài tập Hóa học THPT.
+- [Python cơ bản](https://teenschools.edu.vn/hoc_python.php): 17 bài lập trình Python từ gốc.
+- [Python DSA](https://teenschools.edu.vn/hoc_python_dsa.php): Cấu trúc dữ liệu & giải thuật.
+- [Scratch 3.0](https://teenschools.edu.vn/hoc_scratch.php): Lập trình kéo thả sáng tạo.
+- [Gõ phím 10 ngón](https://teenschools.edu.vn/hoc_gophim.php): Luyện tốc độ và độ chính xác gõ phím.
+- [Vật lý & Đời sống](https://teenschools.edu.vn/vatly_doisong.php): Giải thích hiện tượng Vật lý quanh ta.
+
+## Luyện thi & Tài liệu
+- [Luyện thi theo mục tiêu](https://teenschools.edu.vn/luyen_thi.php)
+- [Luyện Toán](https://teenschools.edu.vn/luyentoan.php)
+- [Đăng ký luyện thi Đại học](https://teenschools.edu.vn/dangkyltdh.php)
+- [Kho tài liệu THPT](https://teenschools.edu.vn/tai_lieu.php)
+- [Tải tài liệu](https://teenschools.edu.vn/download_document.php)
+
+## Phòng thí nghiệm & Sandbox
+- [Hệ Mặt Trời 3D](https://teenschools.edu.vn/he_mat_troi.php): Mô phỏng WebGL2 tương tác 8 hành tinh.
+- [Mô phỏng Vật lý ảo](https://teenschools.edu.vn/mophong_vatly.php): 28 thí nghiệm ảo tương tác.
+- [Lab Vật lý 3D](https://teenschools.edu.vn/lab_vatly_3d.php)
+- [Sandbox Python](https://teenschools.edu.vn/python.php)
+- [Sandbox Scratch 3.0](https://teenschools.edu.vn/scratch.php)
+
+## Hướng nghiệp EduFit AI
+- [Lộ trình 4 chặng](https://teenschools.edu.vn/roadmap.php)
+- [Khảo sát ngành học RIASEC](https://teenschools.edu.vn/edufit_assessment.php)
+- [Dự phóng theo trường ĐH](https://teenschools.edu.vn/edufit_by_school.php)
+- [Cơ sở khoa học O*NET](https://teenschools.edu.vn/edufit_methodology.php)
+
+## Trò chơi học tập
+- [Vật Lý Vương](https://teenschools.edu.vn/dau_truong_vat_ly.php)
+- [Nữ Hoàng Toán Học](https://teenschools.edu.vn/nu_hoang_toan_hoc.php)
+- [Vua Bàn Phím](https://teenschools.edu.vn/vua_ban_phim.php)

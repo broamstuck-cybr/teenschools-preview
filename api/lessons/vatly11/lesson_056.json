@@ -1,0 +1,256 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 56,
+    "number": 56,
+    "number_label": "Đề Nguyễn Khuyến 2",
+    "lesson_type": "mock_exam",
+    "semester": 1,
+    "chapter_index": 0,
+    "category": "ÔN TẬP HỌC KỲ 1",
+    "title": "Đề minh họa 2 Nguyễn Khuyến 2027",
+    "subtitle": "Trích từ Đề ôn tập số 2 đề cương CKI Vật lí 11 THCS & THPT Nguyễn Khuyến • 12 TN (6,0đ) + 2 Đ/S (2,0đ) + 4 TLN (2,0đ) • 45 phút",
+    "theory_sections": [],
+    "method_types": [],
+    "sample_exercises": [],
+    "practice_exercises": [],
+    "exam": {
+      "title": "Đề minh họa 2 Nguyễn Khuyến 2027",
+      "time_limit_minutes": 45,
+      "mcq_points_per_question": 0.5,
+      "tf_points_per_question": 1,
+      "short_points_per_question": 0.5,
+      "mcq_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Chu kì con lắc lò xo",
+          "question": "Một con lắc lò xo gồm lò xo có độ cứng $k$, vật nặng khối lượng $m$. Chu kì dao động của vật được xác định bởi biểu thức",
+          "options": [
+            "$T = 2\\pi\\sqrt{\\dfrac{k}{m}}$.",
+            "$T = \\dfrac{1}{2\\pi}\\sqrt{\\dfrac{k}{m}}$.",
+            "$T = 2\\pi\\sqrt{\\dfrac{m}{k}}$.",
+            "$T = \\dfrac{1}{2\\pi}\\sqrt{\\dfrac{m}{k}}$."
+          ]
+        },
+        {
+          "id": 102,
+          "level": "Nhận biết",
+          "topic": "Các đại lượng đặc trưng của sóng",
+          "question": "Một sóng cơ có tần số $25\\text{ Hz}$ truyền trên dây với bước sóng $0{,}6\\text{ m}$. Tốc độ truyền sóng trên dây bằng",
+          "options": [
+            "$41{,}67\\text{ m/s}$.",
+            "$7{,}5\\text{ m/s}$.",
+            "$30\\text{ m/s}$.",
+            "$15\\text{ m/s}$."
+          ]
+        },
+        {
+          "id": 3,
+          "level": "Hiểu",
+          "topic": "Đặc điểm vận tốc, gia tốc ở vị trí biên",
+          "question": "Một vật dao động điều hòa quanh vị trí cân bằng $O$, khi vật đến vị trí biên thì",
+          "options": [
+            "vận tốc của vật bằng $0$.",
+            "li độ của vật là cực đại.",
+            "gia tốc của vật là cực đại.",
+            "lực kéo về tác dụng lên vật là cực đại."
+          ]
+        },
+        {
+          "id": 4,
+          "level": "Hiểu",
+          "topic": "Sóng dừng trên dây",
+          "question": "Trên một sợi dây đàn hồi dài $1{,}2\\text{ m}$, hai đầu cố định, đang có sóng dừng. Biết sóng truyền trên dây có tần số $100\\text{ Hz}$ và tốc độ $80\\text{ m/s}$. Số bụng sóng trên dây là",
+          "options": [
+            "$5$.",
+            "$2$.",
+            "$3$.",
+            "$4$."
+          ]
+        },
+        {
+          "id": 5,
+          "level": "Hiểu",
+          "topic": "Giao thoa ánh sáng Y-âng",
+          "question": "Trong thí nghiệm Y-âng về giao thoa với ánh sáng đơn sắc, khoảng cách giữa hai khe là $1\\text{ mm}$, khoảng cách từ mặt phẳng chứa hai khe đến màn quan sát là $2\\text{ m}$ và khoảng vân là $0{,}8\\text{ mm}$. Tần số ánh sáng đơn sắc dùng trong thí nghiệm là",
+          "options": [
+            "$6{,}5\\cdot 10^{14}\\text{ Hz}$.",
+            "$7{,}5\\cdot 10^{14}\\text{ Hz}$.",
+            "$5{,}5\\cdot 10^{14}\\text{ Hz}$.",
+            "$4{,}5\\cdot 10^{14}\\text{ Hz}$."
+          ]
+        },
+        {
+          "id": 6,
+          "level": "Nhận biết",
+          "topic": "Sóng ngang trên mặt nước",
+          "question": "Trên mặt nước đủ rộng có một nguồn điểm $O$ dao động điều hòa theo phương thẳng đứng tạo ra một hệ sóng tròn đồng tâm $O$ lan tỏa ra xung quanh. Thả một nút chai nhỏ nổi trên mặt nước nơi có sóng truyền qua thì nút chai",
+          "options": [
+            "sẽ bị sóng cuốn ra xa nguồn $O$.",
+            "sẽ dịch chuyển lại gần nguồn $O$.",
+            "sẽ dao động tại chỗ theo phương thẳng đứng.",
+            "sẽ dao động theo phương nằm ngang."
+          ]
+        },
+        {
+          "id": 7,
+          "level": "Hiểu",
+          "topic": "Độ lệch pha của sóng",
+          "question": "Một sóng có tần số $500\\text{ Hz}$ truyền đi với vận tốc $340\\text{ m/s}$. Độ lệch pha giữa hai điểm trên phương truyền sóng có vị trí cân bằng cách nhau một khoảng $0{,}17\\text{ m}$ bằng",
+          "options": [
+            "$\\dfrac{\\pi}{4}\\text{ rad}$.",
+            "$\\dfrac{\\pi}{2}\\text{ rad}$.",
+            "$\\dfrac{3\\pi}{4}\\text{ rad}$.",
+            "$\\pi\\text{ rad}$."
+          ]
+        },
+        {
+          "id": 8,
+          "level": "Nhận biết",
+          "topic": "Sóng điện từ",
+          "question": "Sóng điện từ có chu kì $T$ truyền đi trong chân không với bước sóng",
+          "options": [
+            "$\\dfrac{T}{c}$.",
+            "$cT$.",
+            "$c^2 T$.",
+            "$cT^2$."
+          ]
+        },
+        {
+          "id": 9,
+          "level": "Vận dụng",
+          "topic": "Tốc độ truyền âm",
+          "question": "Một người dùng búa gõ vào đầu một thanh nhôm. Người thứ hai ở đầu kia áp tai vào thanh nhôm và nghe được âm của tiếng gõ hai lần (một lần qua không khí và một lần qua nhôm), khoảng thời gian giữa hai lần nghe được là $0{,}12\\text{ s}$. Biết rằng tốc độ truyền âm trong nhôm và trong không khí lần lượt là $6260\\text{ m/s}$ và $331\\text{ m/s}$. Độ dài của thanh nhôm gần nhất với giá trị nào sau đây?",
+          "options": [
+            "$43\\text{ m}$.",
+            "$55\\text{ m}$.",
+            "$80\\text{ m}$.",
+            "$25\\text{ m}$."
+          ]
+        },
+        {
+          "id": 10,
+          "level": "Hiểu",
+          "topic": "Giao thoa ánh sáng laser",
+          "question": "Vân giao thoa được tạo bởi ánh sáng laze đỏ, hai khe hẹp và màn chắn. Biết màn chắn cách hai khe hẹp một khoảng $3{,}5\\text{ m}$. Ánh sáng laze có bước sóng $640\\text{ nm}$. Hệ vân giao thoa được biểu diễn như hình vẽ. Khoảng cách giữa hai khe bằng",
+          "options": [
+            "$1{,}2\\cdot 10^{-4}\\text{ m}$.",
+            "$1{,}6\\cdot 10^{-4}\\text{ m}$.",
+            "$3{,}1\\cdot 10^{-5}\\text{ m}$.",
+            "$3{,}3\\cdot 10^{-9}\\text{ m}$."
+          ],
+          "image": "assets/vatly11/nguyenkhuyen/nk2_p1_c10_giaothoa.svg?v=1798279507"
+        },
+        {
+          "id": 11,
+          "level": "Nhận biết",
+          "topic": "Sóng ngang",
+          "question": "Sóng ngang truyền được trong các môi trường",
+          "options": [
+            "rắn, lỏng, khí.",
+            "rắn, lỏng, chân không.",
+            "rắn, lỏng.",
+            "chỉ lan truyền được trong chân không."
+          ]
+        },
+        {
+          "id": 12,
+          "level": "Nhận biết",
+          "topic": "Ứng dụng tia tử ngoại",
+          "question": "Tia tử ngoại được dùng",
+          "options": [
+            "để chụp ảnh bề mặt Trái Đất từ vệ tinh.",
+            "để tìm khuyết tật bên trong các sản phẩm bằng kim loại.",
+            "trong y tế dùng để chụp điện, chiếu điện.",
+            "dùng để tìm vết nứt trên bề mặt sản phẩm bằng kim loại."
+          ]
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "level": "Vận dụng",
+          "topic": "Sóng hình sin trên mặt nước",
+          "question": "Một sóng hình sin trên mặt nước có tần số $20\\text{ Hz}$ và tốc độ truyền sóng trong môi trường là $60\\text{ cm/s}$. Xét tính đúng, sai của các phát biểu sau:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Cho biên độ sóng là $15\\text{ mm}$. Chọn $t = 0$ là lúc phần tử trong môi trường tại $M$ đang đi qua vị trí cân bằng. Quãng đường mà phần tử sóng tại $M$ đi được trong $0{,}35\\text{ s}$ là $12\\text{ cm}$."
+            },
+            {
+              "id": "b",
+              "text": "Quãng đường sóng truyền được trong $0{,}2\\text{ s}$ là $20\\text{ cm}$."
+            },
+            {
+              "id": "c",
+              "text": "Sóng nước mang năng lượng."
+            },
+            {
+              "id": "d",
+              "text": "Bước sóng bằng $3\\text{ cm}$."
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "level": "Hiểu",
+          "topic": "Sóng dừng hai đầu cố định",
+          "question": "Hình bên mô tả sóng dừng trên một sợi dây có chiều dài $0{,}9\\text{ m}$ hai đầu cố định, tần số sóng là $f$. Xét tính đúng, sai của các phát biểu sau:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Hình ảnh quan sát được trên sợi dây là kết quả giao thoa giữa sóng tới và sóng phản xạ trên sợi dây."
+            },
+            {
+              "id": "b",
+              "text": "Bước sóng của sóng trên dây là $\\lambda = 0{,}6\\text{ m}$."
+            },
+            {
+              "id": "c",
+              "text": "Nếu tần số của sóng trên dây là $f = 180\\text{ Hz}$ thì tốc độ của sóng trên dây là $108\\text{ m/s}$."
+            },
+            {
+              "id": "d",
+              "text": "Thay đổi tần số đến $f = f_1 = 360\\text{ Hz}$ để trên dây vẫn có sóng dừng thì bước sóng trên dây bây giờ bằng $1{,}2\\text{ m}$."
+            }
+          ],
+          "image": "assets/vatly11/nguyenkhuyen/nk2_p2_c2_songdung.svg?v=1798279507"
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "level": "Hiểu",
+          "topic": "Đồ thị li độ - thời gian",
+          "question": "Dựa vào đồ thị li độ – thời gian của vật dao động điều hòa dưới đây, hãy xác định tần số dao động của vật theo đơn vị $\\text{Hz}$.",
+          "image": "assets/vatly11/nguyenkhuyen/nk2_p3_c1_dothi_xt.svg?v=1798279507"
+        },
+        {
+          "id": 2,
+          "level": "Vận dụng",
+          "topic": "Con lắc lò xo trong thực tế (BMMD)",
+          "question": "Khi phi hành gia ở trong không gian, họ sử dụng một thiết bị đo khối lượng cơ thể (BMMD) để xác định khối lượng của mình. BMMD bao gồm một khung, trong đó phi hành gia tự buộc mình bằng một chiếc thắt lưng. Khung này có khối lượng $22\\text{ kg}$, không có ma sát trên thanh ray và được gắn với một lò xo có độ cứng $160\\text{ N/m}$. Biết chu kì dao động của hệ là $4{,}69\\text{ s}$, lấy $\\pi^2 = 10$. Hãy tính khối lượng của phi hành gia theo đơn vị $\\text{kg}$ (làm tròn đến hàng đơn vị)."
+        },
+        {
+          "id": 3,
+          "level": "Hiểu",
+          "topic": "Tốc độ truyền sóng và bước sóng",
+          "question": "Trong một thí nghiệm quan sát sóng truyền trên một dây $AB$ rất dài căng ngang (coi khối lượng dây là không đáng kể). Người ta làm cho đầu $A$ dao động điều hòa thẳng đứng với tần số $5\\text{ Hz}$. Sau $10\\text{ s}$ kể từ khi $A$ dao động, điểm $M$ trên dây cách $A$ một đoạn $20\\text{ cm}$ cũng bắt đầu dao động. Bước sóng trên dây có giá trị bằng bao nhiêu $\\text{cm}$?"
+        },
+        {
+          "id": 4,
+          "level": "Vận dụng",
+          "topic": "Sóng dừng một đầu cố định, một đầu tự do",
+          "question": "Một sợi dây có chiều dài $1{,}5\\text{ m}$ một đầu cố định, một đầu tự do. Kích thích cho sợi dây dao động với tần số $100\\text{ Hz}$ thì trên dây xuất hiện sóng dừng. Tốc độ truyền sóng trên dây nằm trong khoảng từ $150\\text{ m/s}$ đến $400\\text{ m/s}$. Bước sóng của sóng trên dây là bao nhiêu mét? (kết quả làm tròn đến hàng đơn vị)."
+        }
+      ]
+    },
+    "homework": {
+      "essay": [],
+      "exam": null
+    }
+  },
+  "media": null,
+  "pass_score": 7.5
+}

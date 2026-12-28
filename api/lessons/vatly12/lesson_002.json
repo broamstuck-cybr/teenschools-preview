@@ -1,0 +1,885 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 2,
+    "number": 2,
+    "number_label": "Bài 2",
+    "lesson_type": "lesson",
+    "chapter_index": 1,
+    "slug": "bai-2-vatly12",
+    "category": "CHƯƠNG I: VẬT LÍ NHIỆT",
+    "title": "Nội năng. Định luật I của nhiệt động lực học",
+    "subtitle": "Khái niệm nội năng, hai cách làm biến đổi nội năng và hệ thức Định luật I NĐLH (SGK KNTT — Bài 2)",
+    "theory_sections": [
+      {
+        "heading": "1. Khái niệm Nội năng ($U$) và hai cách làm biến đổi nội năng",
+        "content": "<div class=\"p-4 rounded-xl bg-slate-950/75 border border-slate-800 space-y-2.5\">\n<p><strong class=\"text-sky-300\">Nội năng</strong> của một vật là tổng <strong>động năng</strong> và <strong>thế năng tương tác</strong> của các phân tử cấu tạo nên vật. Đơn vị của nội năng là Jun ($\\text{J}$).</p>\n<ul class=\"list-disc pl-5 space-y-1.5\">\n<li>Nội năng phụ thuộc vào <strong>nhiệt độ $T$</strong> (ảnh hưởng động năng phân tử) và <strong>thể tích $V$</strong> (ảnh hưởng khoảng cách và thế năng tương tác).</li>\n<li>Với <strong>khí lí tưởng</strong> (bỏ qua tương tác ngoài va chạm), nội năng chỉ gồm tổng động năng phân tử nên <strong>chỉ phụ thuộc nhiệt độ $T$</strong>.</li>\n<li>Có hai cách làm biến đổi nội năng: <strong>Thực hiện công</strong> (có sự chuyển hóa cơ năng sang nội năng, làm thay đổi hình dạng/thể tích) và <strong>Truyền nhiệt</strong> (truyền trực tiếp nội năng từ vật nóng sang vật lạnh, phần nhiệt truyền gọi là nhiệt lượng $Q$).</li>\n</ul></div>"
+      },
+      {
+        "heading": "2. Định luật I của nhiệt động lực học (SGK KNTT)",
+        "content": "<div class=\"p-4 rounded-xl bg-slate-950/75 border border-slate-800 space-y-2.5\">\n<p>Độ biến thiên nội năng của hệ bằng tổng công và nhiệt lượng mà hệ nhận được:</p><div class=\"p-3 rounded-lg bg-sky-950/35 border border-sky-700/40 text-center my-2\">$$\\Delta U = A + Q$$</div>\n<div class=\"grid sm:grid-cols-2 gap-2.5 text-xs sm:text-sm\">\n<div class=\"p-2.5 rounded-lg bg-emerald-950/35 border border-emerald-700/40\"><strong class=\"text-emerald-300\">Quy ước dấu dương (+):</strong><br>• $Q > 0$: Hệ <strong>nhận nhiệt lượng</strong><br>• $A > 0$: Hệ <strong>nhận công</strong> (bị nén, tác động lực ngoài)</div>\n<div class=\"p-2.5 rounded-lg bg-rose-950/35 border border-rose-700/40\"><strong class=\"text-rose-300\">Quy ước dấu âm (-):</strong><br>• $Q < 0$: Hệ <strong>truyền nhiệt ra ngoài</strong><br>• $A < 0$: Hệ <strong>thực hiện công</strong> (giãn nở đẩy pit-tông)</div>\n</div></div>"
+      },
+      {
+        "heading": "3. Áp dụng cho các quá trình đặc biệt",
+        "content": "<div class=\"p-4 rounded-xl bg-slate-950/75 border border-slate-800 space-y-2.5\">\n<ul class=\"list-disc pl-5 space-y-1\">\n<li>Quá trình đẳng tích ($V = \\text{const}$): Hệ không sinh công hay nhận công ($A = 0$) $\\Rightarrow \\Delta U = Q$.</li>\n<li>Quá trình đoạn nhiệt ($Q = 0$): Hệ không trao đổi nhiệt $\\Rightarrow \\Delta U = A$.</li>\n<li>Quá trình đẳng nhiệt của khí lí tưởng ($T = \\text{const}$): $\\Delta U = 0 \\Rightarrow Q = -A$.</li>\n</ul></div>"
+      }
+    ],
+    "method_types": [
+      {
+        "id": 1,
+        "type_number": 1,
+        "type_title": "Dạng 1: Xác định dấu và tính độ biến thiên nội năng $\\Delta U = A + Q$",
+        "method_html": "<ul class='list-disc pl-5 space-y-1'><li>Xác định đúng dấu của $Q$ và $A$ theo ngữ cảnh (nhận vào $\\to +$, truyền/sinh ra $\\to -$).</li><li>Quy đổi đồng nhất về Jun ($\\text{J}$ hoặc $\\text{kJ}$), sau đó thay vào $\\Delta U = A + Q$.</li></ul>",
+        "example": {
+          "title": "Ví dụ 1",
+          "badge": "Nhận biết",
+          "question": "Người ta thực hiện công $200\\text{ J}$ để nén một khối khí trong xilanh, đồng thời khối khí truyền ra môi trường xung quanh nhiệt lượng $40\\text{ J}$. Tính độ biến thiên nội năng của khối khí và cho biết nội năng tăng hay giảm?",
+          "solution": "<p>Khí bị nén (nhận công) $\\Rightarrow A = +200\\text{ J}$. Khí truyền nhiệt ra ngoài $\\Rightarrow Q = -40\\text{ J}$.<br>Theo Định luật I NĐLH: $\\Delta U = A + Q = 200 + (-40) = +160\\text{ J}$.<br>Vì $\\Delta U > 0$ nên nội năng của khối khí <strong>tăng thêm $160\\text{ J}$</strong>.</p>"
+        }
+      },
+      {
+        "id": 2,
+        "type_number": 2,
+        "type_title": "Dạng 2: Chuyển hóa cơ năng thành nội năng ($\\Delta U = |W_2 - W_1|$)",
+        "method_html": "<ul class='list-disc pl-5 space-y-1'><li>Tính phần cơ năng bị hao hụt do va chạm, ma sát hoặc hãm phanh: $\\Delta W = W_{\\text{đầu}} - W_{\\text{sau}}$.</li><li>Nhân thêm hiệu suất chuyển hóa (nếu đề cho tỉ lệ % giữ lại ở vật) để tìm $\\Delta U$.</li></ul>",
+        "example": {
+          "title": "Ví dụ 2",
+          "badge": "Vận dụng",
+          "question": "Một quả bóng khối lượng $200\\text{ g}$ rơi tự do từ độ cao $15\\text{ m}$ xuống sân cứng và nảy lên đạt độ cao cực đại $10\\text{ m}$. Lấy $g = 10\\text{ m/s}^2$. Tính độ tăng nội năng tổng cộng của quả bóng và mặt sân?",
+          "solution": "<p>Cơ năng bị chuyển hóa hoàn toàn thành nội năng của bóng và sân:<br>$\\Delta U = W_1 - W_2 = m g (h_1 - h_2) = 0{,}2 \\cdot 10 \\cdot (15 - 10) = 10\\text{ J}$.</p>"
+        }
+      }
+    ],
+    "sample_exercises": [
+      {
+        "title": "Ví dụ 1",
+        "badge": "Nhận biết",
+        "question": "Người ta thực hiện công $200\\text{ J}$ để nén một khối khí trong xilanh, đồng thời khối khí truyền ra môi trường xung quanh nhiệt lượng $40\\text{ J}$. Tính độ biến thiên nội năng của khối khí và cho biết nội năng tăng hay giảm?",
+        "solution": "<p>Khí bị nén (nhận công) $\\Rightarrow A = +200\\text{ J}$. Khí truyền nhiệt ra ngoài $\\Rightarrow Q = -40\\text{ J}$.<br>Theo Định luật I NĐLH: $\\Delta U = A + Q = 200 + (-40) = +160\\text{ J}$.<br>Vì $\\Delta U > 0$ nên nội năng của khối khí <strong>tăng thêm $160\\text{ J}$</strong>.</p>"
+      },
+      {
+        "title": "Ví dụ 2",
+        "badge": "Vận dụng",
+        "question": "Một quả bóng khối lượng $200\\text{ g}$ rơi tự do từ độ cao $15\\text{ m}$ xuống sân cứng và nảy lên đạt độ cao cực đại $10\\text{ m}$. Lấy $g = 10\\text{ m/s}^2$. Tính độ tăng nội năng tổng cộng của quả bóng và mặt sân?",
+        "solution": "<p>Cơ năng bị chuyển hóa hoàn toàn thành nội năng của bóng và sân:<br>$\\Delta U = W_1 - W_2 = m g (h_1 - h_2) = 0{,}2 \\cdot 10 \\cdot (15 - 10) = 10\\text{ J}$.</p>"
+      }
+    ],
+    "practice_exercises": [
+      {
+        "id": 1,
+        "type_number": 1,
+        "level": "Nhận biết",
+        "title": "Bài 1: Đun khí trong bình và thực hiện công",
+        "description": "Truyền cho khối khí trong xilanh một nhiệt lượng $150\\text{ J}$, khối khí nở ra thực hiện công $90\\text{ J}$ đẩy pit-tông đi lên. Tính độ biến thiên nội năng của khí.",
+        "hint": "Nhận nhiệt nên Q = +150 J; thực hiện công (nở ra) nên A = -90 J."
+      },
+      {
+        "id": 2,
+        "type_number": 2,
+        "level": "Vận dụng",
+        "title": "Bài 2: Va chạm làm nóng đầu đạn chì",
+        "description": "Một viên đạn bằng chì khối lượng $10\\text{ g}$ bay với vận tốc $360\\text{ km/h}$ xuyên vào tấm gỗ và nằm lại trong đó. Biết $60\\%$ động năng ban đầu biến thành nội năng làm nóng viên đạn. Tính độ tăng nội năng của viên đạn.",
+        "hint": "Đổi v = 100 m/s, m = 0,01 kg rồi tính 60% của 1/2 m v^2."
+      }
+    ],
+    "exam": {
+      "title": "Bài kiểm tra kết thúc Bài 2: Nội năng. Định luật I của nhiệt động lực học (28 câu — 50 phút)",
+      "time_limit_minutes": 50,
+      "mcq_points_per_question": 0.25,
+      "tf_points_per_question": 1,
+      "short_points_per_question": 0.25,
+      "mcq_questions": [
+        {
+          "id": 1,
+          "level": "Hiểu",
+          "topic": "Nội năng. Định luật I của nhiệt động lực học",
+          "question": "Người ta truyền cho một hệ nhiệt lượng $Q = 300$ J đồng thời hệ thực hiện công $A' = 200$ J (tức hệ nhận công $A = -200$ J). Độ biến thiên nội năng $\\Delta U$ của hệ bằng:",
+          "options": [
+            "-100 J.",
+            "300 J.",
+            "100 J.",
+            "500 J."
+          ],
+          "image": ""
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "topic": "Nội năng & Định luật I NĐLH",
+          "question": "Khi nói về nội năng, phát biểu nào sau đây sai?",
+          "options": [
+            "Nội năng của vật là tổng động năng và thế năng của các phân tử cấu tạo nên vật.",
+            "Nội năng của vật chỉ phụ thuộc vào số phân tử cấu tạo nên vật.",
+            "Nhiệt lượng là số đo nhiệt năng được truyền từ vật này sang vật khác trong quá trình truyền nhiệt.",
+            "Nội năng của vật phụ thuộc vào nhiệt độ và thể tích của vật."
+          ],
+          "image": ""
+        },
+        {
+          "id": 3,
+          "level": "Nhận biết",
+          "topic": "Nội năng & Định luật I NĐLH",
+          "question": "Nội năng của một vật được đo bằng đơn vị",
+          "options": [
+            "kenvin (K).",
+            "oát (W).",
+            "paxcan (Pa).",
+            "jun (J)."
+          ],
+          "image": ""
+        },
+        {
+          "id": 4,
+          "level": "Nhận biết",
+          "topic": "Nội năng & Định luật I NĐLH",
+          "question": "Phát biểu nào sau đây về nội năng là không đúng?",
+          "options": [
+            "Nội năng là một dạng năng lượng.",
+            "Nội năng là nhiệt lượng.",
+            "Nội năng của một vật có thể tăng hoặc giảm.",
+            "Nội năng có thể chuyển hoá thành các dạng năng lượng khác."
+          ],
+          "image": ""
+        },
+        {
+          "id": 5,
+          "level": "Nhận biết",
+          "topic": "Nội năng & Định luật I NĐLH",
+          "question": "Chọn câu đúng? Cách làm thay đổi nội năng bằng hình thức thực hiện công cơ học là:",
+          "options": [
+            "Bỏ miếng kim loại vào nước nóng.",
+            "Ma sát một miếng kim loại trên mặt bàn.",
+            "Bỏ miếng kim loại vào nước đá.",
+            "Hơ nóng miếng kim loại trên ngọn lửa đèn cồn"
+          ],
+          "image": ""
+        },
+        {
+          "id": 6,
+          "level": "Hiểu",
+          "topic": "Nội năng. Định luật I của nhiệt động lực học",
+          "question": "Người ta truyền cho một hệ nhiệt lượng $Q = 400$ J đồng thời hệ thực hiện công $A' = 120$ J (tức hệ nhận công $A = -120$ J). Độ biến thiên nội năng $\\Delta U$ của hệ bằng:",
+          "options": [
+            "520 J.",
+            "-280 J.",
+            "400 J.",
+            "280 J."
+          ],
+          "image": ""
+        },
+        {
+          "id": 7,
+          "level": "Hiểu",
+          "topic": "Nội năng. Định luật I của nhiệt động lực học",
+          "question": "Người ta truyền cho một hệ nhiệt lượng $Q = 500$ J đồng thời hệ thực hiện công $A' = 240$ J (tức hệ nhận công $A = -240$ J). Độ biến thiên nội năng $\\Delta U$ của hệ bằng:",
+          "options": [
+            "260 J.",
+            "740 J.",
+            "-260 J.",
+            "500 J."
+          ],
+          "image": ""
+        },
+        {
+          "id": 8,
+          "level": "Hiểu",
+          "topic": "Nội năng & Định luật I NĐLH",
+          "question": "Trường hợp nào dưới đây làm biến đổi nội năng của vật không do thực hiện công?",
+          "options": [
+            "Nung sắt trong lò.",
+            "Khuấy nước.",
+            "Mài dao.",
+            "Đóng đinh."
+          ],
+          "image": ""
+        },
+        {
+          "id": 9,
+          "level": "Hiểu",
+          "topic": "Nội năng. Định luật I của nhiệt động lực học",
+          "question": "Người ta truyền cho một hệ nhiệt lượng $Q = 600$ J đồng thời hệ thực hiện công $A' = 160$ J (tức hệ nhận công $A = -160$ J). Độ biến thiên nội năng $\\Delta U$ của hệ bằng:",
+          "options": [
+            "600 J.",
+            "440 J.",
+            "760 J.",
+            "-440 J."
+          ],
+          "image": ""
+        },
+        {
+          "id": 10,
+          "level": "Hiểu",
+          "topic": "Nội năng & Định luật I NĐLH",
+          "question": "Người ta nén khí cho khí trong xi lanh một công 20 kJ, biết khí truyền nhiệt ra môi trường bên ngoài 12 kJ. Tính độ biến thiên nội năng của khối khí.",
+          "options": [
+            "-32 kJ.",
+            "32 kJ.",
+            "8 kJ.",
+            "- 8 kJ."
+          ],
+          "image": ""
+        },
+        {
+          "id": 11,
+          "level": "Hiểu",
+          "topic": "Nội năng & Định luật I NĐLH",
+          "question": "Một lượng khí được truyền nhiệt lượng 10 kJ để nóng lên đồng thời bị nén bởi một công có độ lớn 100 kJ. Độ biến thiên nội năng của lượng khí này là",
+          "options": [
+            "10 kJ.",
+            "110 kJ.",
+            "90 kJ.",
+            "100 J."
+          ],
+          "image": ""
+        },
+        {
+          "id": 12,
+          "level": "Hiểu",
+          "topic": "Nội năng & Định luật I NĐLH",
+          "question": "Biểu thức mô tả đúng quá trình chất khí vừa nhận nhiệt, vừa thực hiện công là",
+          "options": [
+            "$\\Delta U=A+Q\\left(A>0,Q<0\\right)$",
+            "$\\Delta U=A+Q\\left(A<0, Q>0\\right)$",
+            "$\\Delta U=A+Q\\left(A>0,Q>0\\right)$",
+            "$\\Delta U=Q\\left(Q>0\\right)$"
+          ],
+          "image": ""
+        },
+        {
+          "id": 13,
+          "level": "Hiểu",
+          "topic": "Nội năng & Định luật I NĐLH",
+          "question": "Trong quá trình chất khí nhận nhiệt lượng Q và sinh công A, nội năng của một lượng khí biến thiên một lượng $\\Delta$ U = A + Q. Khi đó, A và Q phải thỏa mãn điều kiện nào dưới đây?",
+          "options": [
+            "Q < 0 và A > 0.",
+            "Q < 0 và A < 0.",
+            "Q > 0 và A < 0.",
+            "Q > 0 và A > 0."
+          ],
+          "image": ""
+        },
+        {
+          "id": 14,
+          "level": "Vận dụng",
+          "topic": "Nội năng & Định luật I NĐLH",
+          "question": "Trường hợp nào sau đây nội năng của một vật bị thay đổi nhờ quá trình truyền nhiệt?",
+          "options": [
+            "Lưỡi cưa nóng lên khi cắt gỗ.",
+            "Ô tô phanh gấp làm lốp nóng lên.",
+            "Lưỡi dao nóng lên khi mài.",
+            "Đun nóng nước trên bếp."
+          ],
+          "image": ""
+        },
+        {
+          "id": 15,
+          "level": "Vận dụng",
+          "topic": "Nội năng & Định luật I NĐLH",
+          "question": "Trường hợp làm biến đổi nội năng không do thực hiện công là?",
+          "options": [
+            "Đun nóng nước bằng bếp.",
+            "Một viên bi bằng thép rơi xuống đất mềm.",
+            "Nén khí trong xilanh.",
+            "Cọ xát hai vật vào nhau."
+          ]
+        },
+        {
+          "id": 16,
+          "level": "Vận dụng",
+          "topic": "Nội năng & Định luật I NĐLH",
+          "question": "Cách nào sau đây không làm thay đổi nội năng của vật?",
+          "options": [
+            "Cọ xát vật lên mặt bàn.",
+            "Đốt nóng vật.",
+            "Làm lạnh vật.",
+            "Đưa vật lên cao."
+          ],
+          "image": ""
+        },
+        {
+          "id": 17,
+          "level": "Vận dụng",
+          "topic": "Nội năng & Định luật I NĐLH",
+          "question": "Câu nào sau đây nói về nội năng là không đúng?",
+          "options": [
+            "Nội năng của một hệ có thể tăng lên hoặc giảm xuống.",
+            "Nội năng là một dạng năng lượng.",
+            "Nội năng có thể chuyển hóa thành các dạng năng lượng khác.",
+            "Nội năng là nhiệt lượng."
+          ],
+          "image": ""
+        },
+        {
+          "id": 18,
+          "level": "Vận dụng",
+          "topic": "Nội năng & Định luật I NĐLH",
+          "question": "Người ta cung cấp nhiệt lượng $2,5 J$ cho chất khí đựng trong một xilanh đặt nằm ngang. Chất khí nở ra, đẩy pit-tông dịch chuyển đều một đoạn 6 cm . Biết lực ma sát giữa pit-tông và xilanh có độ lớn là 20 N . Bỏ qua áp suất khí quyển. Độ biến thiên nội năng của chất khí là",
+          "options": [
+            "1,3 J",
+            "$2,5 J$",
+            "$0,5 J$",
+            "$4,0 J$"
+          ],
+          "image": ""
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "level": "Hiểu",
+          "topic": "Nội năng. Định luật I của nhiệt động lực học",
+          "question": "Thực hiện công $150$ J để nén khí trong một xi lanh đồng thời khối khí truyền ra môi trường nhiệt lượng $40$ J:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Nội năng của một vật phụ thuộc vào nhiệt độ và thể tích của vật."
+            },
+            {
+              "id": "b",
+              "text": "Vì hệ nhận công nên $A = +150$ J; hệ tỏa nhiệt nên $Q = -40$ J."
+            },
+            {
+              "id": "c",
+              "text": "Nội năng của khối khí giảm đi một lượng $110$ J."
+            },
+            {
+              "id": "d",
+              "text": "Độ biến thiên nội năng của khối khí bằng $+110$ J."
+            }
+          ],
+          "image": ""
+        },
+        {
+          "id": 2,
+          "level": "Hiểu",
+          "topic": "Nội năng & Định luật I NĐLH",
+          "question": "Truyền nhiệt lượng $Q = 200\\text{ J}$ cho một lượng khí đựng trong xi lanh, khí dãn nở đẩy pit-tông dịch chuyển và thực hiện công có độ lớn $80\\text{ J}$:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Khí nhận nhiệt lượng nên theo quy ước dấu $Q = +200\\text{ J}$."
+            },
+            {
+              "id": "b",
+              "text": "Khí thực hiện công lên môi trường ngoài nên $A = +80\\text{ J}$."
+            },
+            {
+              "id": "c",
+              "text": "Độ biến thiên nội năng của khối khí là $\\Delta U = +120\\text{ J}$."
+            },
+            {
+              "id": "d",
+              "text": "Nội năng của khối khí tăng thêm so với trạng thái ban đầu."
+            }
+          ],
+          "image": ""
+        },
+        {
+          "id": 3,
+          "level": "Hiểu",
+          "topic": "Nội năng & Định luật I NĐLH",
+          "question": "Xét nội năng của một lượng khí lí tưởng xác định và các cách làm thay đổi nội năng:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Có hai cách làm thay đổi nội năng của vật là thực hiện công và truyền nhiệt."
+            },
+            {
+              "id": "b",
+              "text": "Trong quá trình đẳng tích ($A = 0$), nếu khí nhận nhiệt thì nội năng của khí tăng."
+            },
+            {
+              "id": "c",
+              "text": "Nhiệt lượng là phần nội năng mà vật luôn sở hữu sẵn trong mọi trạng thái."
+            },
+            {
+              "id": "d",
+              "text": "Khi cọ xát hai miếng kim loại vào nhau làm chúng nóng lên, nội năng tăng chủ yếu do thực hiện công."
+            }
+          ],
+          "image": ""
+        },
+        {
+          "id": 4,
+          "level": "Vận dụng",
+          "topic": "Nội năng & Định luật I NĐLH",
+          "question": "Một viên đạn có khối lượng 50 g đang bay ngang với vận tốc $v_{0}=360 km/h$ thì xuyên qua một vách tường bằng gỗ được cố định thẳng đứng. Ngay sau khi xuyên qua gỗ, vận tốc viên đạn còn $72 km/h$ . Quá trình va chạm diễn ra trong thời gian rất ngắn nên coi như hệ đạn và gỗ không trao đổi nhiệt với môi trường. Trong quá trình va chạm, biết rằng $60\\%$ độ tăng nội năng của hệ biến thành nhiệt làm nóng viên đạn.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Ngay sau khi đạn xuyên qua vách tường thì động năng của đạn tăng."
+            },
+            {
+              "id": "b",
+              "text": "Độ biến thiên động năng của đạn trước và ngay sau va chạm là 240 J."
+            },
+            {
+              "id": "c",
+              "text": "Độ tăng nội năng của hệ đạn và gỗ trong thời gian đạn xuyên qua gỗ là 240 J."
+            },
+            {
+              "id": "d",
+              "text": "Nhiệt lượng mà viên đạn nhận được do nó xuyên qua gỗ là 144 J."
+            }
+          ],
+          "image": ""
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "level": "Hiểu",
+          "topic": "Nội năng. Định luật I của nhiệt động lực học",
+          "question": "Truyền nhiệt lượng $300$ J cho khí trong xi lanh và khí thực hiện công $120$ J đẩy pit-tông. Độ biến thiên nội năng của khí là bao nhiêu J?",
+          "image": ""
+        },
+        {
+          "id": 2,
+          "level": "Hiểu",
+          "topic": "Nội năng. Định luật I của nhiệt động lực học",
+          "question": "Truyền nhiệt lượng $400$ J cho khí trong xi lanh và khí thực hiện công $120$ J đẩy pit-tông. Độ biến thiên nội năng của khí là bao nhiêu J?",
+          "image": ""
+        },
+        {
+          "id": 3,
+          "level": "Hiểu",
+          "topic": "Nội năng & Định luật I NĐLH",
+          "question": "Một lượng khí nhận nhiệt lượng 250kJ do được đun nóng; đồng thời nhận công 500kJ do bị nén. Độ tăng nội năng của lượng khí là bao nhiêu kJ ?",
+          "image": "assets/vatly12/v12c1_3404eb_56fbd1b119.png"
+        },
+        {
+          "id": 4,
+          "level": "Hiểu",
+          "topic": "Nội năng. Định luật I của nhiệt động lực học",
+          "question": "Truyền nhiệt lượng $500$ J cho khí trong xi lanh và khí thực hiện công $120$ J đẩy pit-tông. Độ biến thiên nội năng của khí là bao nhiêu J?",
+          "image": ""
+        },
+        {
+          "id": 5,
+          "level": "Hiểu",
+          "topic": "Nội năng. Định luật I của nhiệt động lực học",
+          "question": "Truyền nhiệt lượng $600$ J cho khí trong xi lanh và khí thực hiện công $120$ J đẩy pit-tông. Độ biến thiên nội năng của khí là bao nhiêu J?",
+          "image": ""
+        },
+        {
+          "id": 6,
+          "level": "Vận dụng",
+          "topic": "Nội năng & Định luật I NĐLH",
+          "question": "Người ta cung cấp nhiệt lượng cho chất khí đựng trong một xilanh đặt nằm ngang. Chất khí nở ra, đẩy pit-tông đi một đoạn 5 cm và nội năng của chất khí tăng 0,5 J. Biết lực ma sát giữa pit-tông và xilanh là 20 N. Nhiệt lượng đã cung cấp cho chất khí là bao nhiêu Jun?",
+          "image": "assets/vatly12/v12c1_3404eb_bb3386aa8b.jpg"
+        }
+      ]
+    },
+    "homework": {
+      "essay": [
+        {
+          "title": "Bài tập về nhà 1",
+          "description": "Trong một chu trình khép kín của động cơ nhiệt, chất khí nhận nhiệt lượng $4200\\text{ J}$ từ nguồn nóng và nhả nhiệt lượng $2800\\text{ J}$ cho nguồn lạnh. Vì trạng thái đầu và cuối trùng nhau ($\\Delta U = 0$), tính công mà động cơ sinh ra trong một chu trình.",
+          "hint": "Áp dụng ΔU = A + Q_nhận + Q_nhả = 0."
+        },
+        {
+          "title": "Bài tập về nhà 2",
+          "description": "Bơm xe đạp nhanh liên tục khoảng 30 lần, sờ vào thân bơm thấy nóng lên rõ rệt. Hãy giải thích hiện tượng trên dưới góc độ Định luật I nhiệt động lực học.",
+          "hint": "Không khí trong ống bơm bị nén nhanh (coi gần như đoạn nhiệt hoặc nhận công lớn hơn nhiệt tỏa ra)."
+        }
+      ],
+      "exam": {
+        "title": "BTVN Trắc nghiệm mở rộng — Bài 2: Nội năng. Định luật I của nhiệt động lực học (28 câu — 50 phút)",
+        "time_limit_minutes": 50,
+        "mcq_points_per_question": 0.25,
+        "tf_points_per_question": 1,
+        "short_points_per_question": 0.25,
+        "mcq_questions": [
+          {
+            "id": 1,
+            "level": "Nhận biết",
+            "topic": "Nội năng & Định luật I NĐLH",
+            "question": "Hệ thức nội năng của thìa inox nào dưới đây là phù hợp với quá trình nhúng một chiếc thìa inox đang nguội lạnh vào một cốc nước nóng?",
+            "options": [
+              "$\\Delta U=A; A>0$ .",
+              "$\\Delta U=Q; Q>0$ .",
+              "$\\Delta U=A; A<0$ .",
+              "$\\Delta U=Q; Q<0$ ."
+            ],
+            "image": ""
+          },
+          {
+            "id": 2,
+            "level": "Nhận biết",
+            "topic": "Nội năng & Định luật I NĐLH",
+            "question": "Tính độ biến thiên nội năng của vật khi vật hấp thụ nhiệt lượng 25 kJ và thực hiện công 10 kJ.",
+            "options": [
+              "10 kJ.",
+              "15 kJ.",
+              "-10 kJ.",
+              "-40 kJ."
+            ],
+            "image": ""
+          },
+          {
+            "id": 3,
+            "level": "Nhận biết",
+            "topic": "Nội năng & Định luật I NĐLH",
+            "question": "Trong trường hợp nào dưới đây, sự biến đổi nội năng của vật không phải do thực hiện công?",
+            "options": [
+              "Mài dao.",
+              "Đóng đinh.",
+              "Khuấy nước.",
+              "Nung sắt trong lò"
+            ],
+            "image": ""
+          },
+          {
+            "id": 4,
+            "level": "Nhận biết",
+            "topic": "Nội năng & Định luật I NĐLH",
+            "question": "Một vật đang được nung nóng sao cho thể tích của vật không thay đổi. Nội năng của vật",
+            "options": [
+              "tăng lên.",
+              "giảm đi.",
+              "không thay đổi.",
+              "tăng lên rồi giảm đi."
+            ],
+            "image": ""
+          },
+          {
+            "id": 5,
+            "level": "Nhận biết",
+            "topic": "Nội năng & Định luật I NĐLH",
+            "question": "Nội năng của một vật phụ thuộc vào",
+            "options": [
+              "Nhiệt độ, áp suất và khối lượng.",
+              "Nhiệt độ và áp suất.",
+              "Nhiệt độ và thể tích.",
+              "Nhiệt độ, áp suất và thể tích."
+            ],
+            "image": ""
+          },
+          {
+            "id": 6,
+            "level": "Nhận biết",
+            "topic": "Nội năng & Định luật I NĐLH",
+            "question": "Nội năng của vật phụ thuộc vào",
+            "options": [
+              "nhiệt độ và thể tích của vật.",
+              "khối lượng và nhiệt độ của vật.",
+              "khối lượng và thể tích của vật.",
+              "khối lượng của vật."
+            ],
+            "image": ""
+          },
+          {
+            "id": 7,
+            "level": "Hiểu",
+            "topic": "Nội năng. Định luật I của nhiệt động lực học",
+            "question": "Người ta truyền cho một hệ nhiệt lượng $Q = 700$ J đồng thời hệ thực hiện công $A' = 80$ J (tức hệ nhận công $A = -80$ J). Độ biến thiên nội năng $\\Delta U$ của hệ bằng:",
+            "options": [
+              "-620 J.",
+              "700 J.",
+              "620 J.",
+              "780 J."
+            ],
+            "image": ""
+          },
+          {
+            "id": 8,
+            "level": "Hiểu",
+            "topic": "Nội năng & Định luật I NĐLH",
+            "question": "Quá trình làm thay đổi nội năng của vật bằng cách cho nó tiếp xúc với vật khác khi",
+            "options": [
+              "nhiệt độ của chúng bằng nhau gọi là sự trao đổi công.",
+              "có sự chênh lệch nhiệt độ giữa chúng gọi là sự nhận công.",
+              "có sự chênh lệch nhiệt độ giữa chúng gọi là sự truyền nhiệt.",
+              "nhiệt độ của chúng bằng nhau gọi là sự truyền nhiệt."
+            ],
+            "image": ""
+          },
+          {
+            "id": 9,
+            "level": "Hiểu",
+            "topic": "Nội năng & Định luật I NĐLH",
+            "question": "Độ biến thiên nội năng của vật khi vật hấp thụ nhiệt lượng 25 kJ và thực hiện công 15 kJ là",
+            "options": [
+              "10 kJ .",
+              "40 kJ .",
+              "-10 kJ .",
+              "-40 kJ ."
+            ],
+            "image": ""
+          },
+          {
+            "id": 10,
+            "level": "Hiểu",
+            "topic": "Nội năng & Định luật I NĐLH",
+            "question": "Thực hiện công 100 J để nén khí trong một xilanh. Trong quá trình nén, khí truyền ra môi trường có nhiệt lượng 20 J . Trong quá trình nén đó, nội năng của khí tăng hay giảm bao nhiêu?",
+            "options": [
+              "Giảm 80 J .",
+              "Tăng 80 J .",
+              "Giảm 120 J.",
+              "Tăng 120 J ."
+            ],
+            "image": ""
+          },
+          {
+            "id": 11,
+            "level": "Hiểu",
+            "topic": "Nội năng & Định luật I NĐLH",
+            "question": "Khi cung cấp nhiệt lượng 120 J cho chất khí trong một xi lanh thì thấy chất khí nở ra, đẩy pit - tông lên và thực hiện một công 90 J. Độ biến thiên nội năng của khối khí là",
+            "options": [
+              "40 J.",
+              "210 J.",
+              "30 J.",
+              "133 J."
+            ],
+            "image": ""
+          },
+          {
+            "id": 12,
+            "level": "Hiểu",
+            "topic": "Nội năng & Định luật I NĐLH",
+            "question": "Người ta nén khối khí bằng một công cơ học 25J. Khối khí nóng lên và truyền nhiệt lượng 17J ra môi trường xung quanh. Trong quá trình này, nội năng khối khí",
+            "options": [
+              "tăng lên một lượng 8 J.",
+              "giảm đi một lượng 8 J.",
+              "tăng lên một lượng 42 J.",
+              "giảm đi một lượng 42 J."
+            ],
+            "image": ""
+          },
+          {
+            "id": 13,
+            "level": "Hiểu",
+            "topic": "Nội năng & Định luật I NĐLH",
+            "question": "Người ta thực hiện công 1000 J để nén khí trong một xilanh, khí truyền ra môi trường xung quanh nhiệt lượng 600 J . Độ biến thiên nội năng của khí là",
+            "options": [
+              "-400 J .",
+              "400 J .",
+              "-1600 J .",
+              "1600 J ."
+            ],
+            "image": ""
+          },
+          {
+            "id": 14,
+            "level": "Vận dụng",
+            "topic": "Nội năng & Định luật I NĐLH",
+            "question": "Khi nung nóng một lượng không khí chứa trong một xi lanh, khối khí nhận một nhiệt lượng 1,75 kJ làm nội năng của khí tăng thêm 720 J. Khí giãn nở và sinh công làm pít – tông dịch chuyển. Khối khí đã thực hiện một công là",
+            "options": [
+              "2,56 kJ.",
+              "1,03 kJ.",
+              "1,25 kJ.",
+              "2,47 kJ."
+            ],
+            "image": ""
+          },
+          {
+            "id": 15,
+            "level": "Vận dụng",
+            "topic": "Nội năng & Định luật I NĐLH",
+            "question": "Hiện tượng quả bóng bàn bị móp (nhưng chưa bị thủng) khi thả vào cốc nước nóng sẽ phồng trở lại là do nội năng của chất khí bên trong quả bóng",
+            "options": [
+              "Tăng lên.",
+              "Giảm xuống.",
+              "Không thay đổi.",
+              "Giảm đi hai lần."
+            ],
+            "image": "assets/vatly12/v12c0_3bd9b2_025250d3f6.jpg"
+          },
+          {
+            "id": 16,
+            "level": "Vận dụng",
+            "topic": "Nội năng & Định luật I NĐLH",
+            "question": "Trường hợp nào sau đây làm biến đổi nội năng do truyền nhiệt?",
+            "options": [
+              "Một viên bi bằng thép rơi xuống đất mềm.",
+              "Cọ xát hai vật vào nhau.",
+              "Đun nóng nước bằng bếp.",
+              "Nén khí trong xilanh."
+            ],
+            "image": ""
+          },
+          {
+            "id": 17,
+            "level": "Vận dụng",
+            "topic": "Nội năng & Định luật I NĐLH",
+            "question": "Câu nào sau đây nói về truyền nhiệt giữa hai vật là đúng?",
+            "options": [
+              "Nhiệt chi có thể truyền từ vật có nhiệt năng lớn hơn sang vật có nhiệt năng nhỏ hơn.",
+              "Nhiệt không thể tự truyền được từ vật có nhiệt độ thấp sang vật có nhiệt độ cao hơn.",
+              "Nhiệt không thể truyền từ vật có nhiệt năng nhỏ sang vật có nhiệt năng lớn hơn.",
+              "Nhiệt không thể truyền giữa hai vật có nhiệt năng bằng nhau."
+            ],
+            "image": ""
+          },
+          {
+            "id": 18,
+            "level": "Vận dụng",
+            "topic": "Nội năng & Định luật I NĐLH",
+            "question": "Khi đun nóng một khối khí, khí giãn nở làm thể tích tăng thêm 7 lít. Biết trong quá trình này nội năng của khí giảm 1,1 kJ nhưng áp suất không đổi và bằng 3.10$^{5}$Pa.Nhiệt lượng mà khối khí nhận được trong quá trình này là",
+            "options": [
+              "3,2 kJ.",
+              "1,0 kJ.",
+              "1,5 kJ.",
+              "2,7 kJ."
+            ],
+            "image": ""
+          }
+        ],
+        "true_false_questions": [
+          {
+            "id": 101,
+            "level": "Hiểu",
+            "topic": "Nội năng. Định luật I của nhiệt động lực học",
+            "question": "Một khối khí trong xilanh nhận nhiệt lượng $500\\text{ J}$ và dãn nở đẳng áp ở áp suất $10^5\\text{ Pa}$, thể tích tăng từ $1$ lít đến $4$ lít.",
+            "items": [
+              {
+                "id": "a",
+                "text": "Khí thực hiện công $300\\text{ J}$ lên môi trường."
+              },
+              {
+                "id": "b",
+                "text": "Nội năng của khí tăng $800\\text{ J}$."
+              },
+              {
+                "id": "c",
+                "text": "Theo quy ước $\\Delta U = A+Q$ thì $A > 0$."
+              },
+              {
+                "id": "d",
+                "text": "Nhiệt độ của khí tăng trong quá trình này."
+              }
+            ],
+            "image": ""
+          },
+          {
+            "id": 2,
+            "level": "Nhận biết",
+            "topic": "Nội năng & Định luật I NĐLH",
+            "question": "Người ta truyền cho khí trong xi lanh một nhiệt lượng 300 J . Khí nở ra và thực hiện công 240 J . đẩy pit-tông lên.",
+            "items": [
+              {
+                "id": "a",
+                "text": "Khối khí trong xi lanh nhận nhiệt lượng là một lượng bằng 300 J ."
+              },
+              {
+                "id": "b",
+                "text": "Khối khí thực hiện công nên $A<0$ và có giá trị là -240 J ."
+              },
+              {
+                "id": "c",
+                "text": "Biểu thức nguyên lí I nhiệt động lực học trong trường hợp này là $Q=A-\\Delta U$ ."
+              },
+              {
+                "id": "d",
+                "text": "Độ biến thiên nội năng của khí có giá trị là 60 J ."
+              }
+            ],
+            "image": ""
+          },
+          {
+            "id": 103,
+            "level": "Hiểu",
+            "topic": "Nội năng. Định luật I của nhiệt động lực học",
+            "question": "Một khối khí nhận nhiệt lượng 200 J, dãn nở và thực hiện công 120 J lên môi trường. Áp dụng định luật I dạng $\\Delta U=A+Q$.",
+            "items": [
+              {
+                "id": "a",
+                "text": "Nội năng của khối khí tăng 80 J."
+              },
+              {
+                "id": "b",
+                "text": "Toàn bộ nhiệt lượng nhận được đã chuyển thành công."
+              },
+              {
+                "id": "c",
+                "text": "Theo quy ước dấu, Q = +200 J."
+              },
+              {
+                "id": "d",
+                "text": "Theo quy ước dấu, A = +120 J."
+              }
+            ],
+            "image": ""
+          },
+          {
+            "id": 4,
+            "level": "Vận dụng",
+            "topic": "Nội năng & Định luật I NĐLH",
+            "question": "Khi truyền nhiệt lượng $Q$ cho khối khí trong một xilanh hình trụ thì khí dãn nở đẩy pit-tông làm thể tích của khối khí tăng thêm 7 lít. Biết áp suất của khối khí là $5.10^{5} Pa$ và không đổi trong quá trình khí dãn nở. Biết rằng trong quá trình này, nội năng của khối khí giảm 1200 J .",
+            "items": [
+              {
+                "id": "a",
+                "text": "Độ biến thiên nội năng của khối khí được xác định bằng công thức: $\\Delta U=A+Q$"
+              },
+              {
+                "id": "b",
+                "text": "Theo nguyên lý thứ nhất về nhiệt động lực học thì: $A>0$ và $Q>$ 0 ."
+              },
+              {
+                "id": "c",
+                "text": "Công của khối khí đã thực hiện là 3500 J"
+              },
+              {
+                "id": "d",
+                "text": "Nhiệt lượng cung cấp cho khối khí 4700 J ."
+              }
+            ],
+            "image": "assets/vatly12/v12c0_2f3576_94fdc5b561.png"
+          }
+        ],
+        "short_answer_questions": [
+          {
+            "id": 1,
+            "level": "Hiểu",
+            "topic": "Nội năng. Định luật I của nhiệt động lực học",
+            "question": "Truyền nhiệt lượng $200$ J cho khí trong xi lanh và khí thực hiện công $120$ J đẩy pit-tông. Độ biến thiên nội năng của khí là bao nhiêu J?",
+            "image": ""
+          },
+          {
+            "id": 102,
+            "level": "Hiểu",
+            "topic": "Nội năng. Định luật I của nhiệt động lực học",
+            "question": "Người ta thực hiện công $250\\text{ J}$ để nén khí trong xilanh, khí tỏa ra môi trường nhiệt lượng $70\\text{ J}$. Nội năng của khí tăng thêm bằng bao nhiêu $\\text{J}$?",
+            "image": ""
+          },
+          {
+            "id": 103,
+            "level": "Hiểu",
+            "topic": "Nội năng. Định luật I của nhiệt động lực học",
+            "question": "Một khối khí nhận nhiệt lượng $150\\text{ J}$ và thực hiện công $110\\text{ J}$ lên môi trường. Độ biến thiên nội năng của khối khí bằng bao nhiêu $\\text{J}$?",
+            "image": ""
+          },
+          {
+            "id": 104,
+            "level": "Hiểu",
+            "topic": "Nội năng. Định luật I của nhiệt động lực học",
+            "question": "Khí trong xilanh dãn nở đẩy pit-tông đi $5\\text{ cm}$ với lực không đổi $50\\text{ N}$. Biết khí nhận nhiệt lượng $12\\text{ J}$. Độ tăng nội năng của khí bằng bao nhiêu $\\text{J}$?",
+            "image": ""
+          },
+          {
+            "id": 105,
+            "level": "Hiểu",
+            "topic": "Nội năng. Định luật I của nhiệt động lực học",
+            "question": "Nội năng của một khối khí tăng thêm $200\\text{ J}$ trong khi khí sinh công $120\\text{ J}$. Nhiệt lượng khí đã nhận bằng bao nhiêu $\\text{J}$?",
+            "image": ""
+          },
+          {
+            "id": 106,
+            "level": "Hiểu",
+            "topic": "Nội năng. Định luật I của nhiệt động lực học",
+            "question": "Người ta thực hiện công 300 J để nén khí trong xilanh, khí truyền ra môi trường nhiệt lượng 180 J. Nội năng của khí tăng thêm bao nhiêu J?",
+            "image": ""
+          }
+        ]
+      }
+    }
+  },
+  "media": {
+    "video_url": "assets/videos/vatly12/bai_02.mp4",
+    "video_title": "Video Bài giảng Lý thuyết — Bài 2: Nội năng. Định luật I của nhiệt động lực học",
+    "duration_min": 2,
+    "is_ai_video": true,
+    "video_visible": true
+  },
+  "pass_score": 7.5
+}

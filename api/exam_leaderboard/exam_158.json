@@ -1,0 +1,36 @@
+{
+  "success": true,
+  "exam": {
+    "id": 158,
+    "title": "ĐỀ ÔN TẬP 5 KIỂM TRA GIỮA KÌ I NĂM HỌC 2026 – 2027 (Khối 11)",
+    "class_name": "K11_Vật lý_Thầy Kiểm-415",
+    "duration": 30,
+    "target_score": "7.0",
+    "start_time_text": "Mở tự do",
+    "end_time_text": "Không giới hạn"
+  },
+  "stats": {
+    "total_candidates": 1,
+    "achieved_count": 1,
+    "top_score": "5.5/7",
+    "avg_score": "7.9"
+  },
+  "current_user_rank": null,
+  "leaderboard": [
+    {
+      "rank": 1,
+      "student_id": 1659,
+      "student_name": "A. Thảo",
+      "student_code": "THAO",
+      "student_avatar": "",
+      "score": "5.50",
+      "max": 7,
+      "score_text": "5.5/7",
+      "duration_seconds": 1243,
+      "duration_text": "20 phút 43 giây",
+      "submitted_at_text": "21:15 - 28/10/2026",
+      "target_achieved": true,
+      "is_current_user": false
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "lesson_id": 11,
+  "title": "Quá trình đẳng tích",
+  "voice": "VieNeu-TTS (Giọng Thầy Kiếm — Clone)",
+  "total_duration": 94.74,
+  "poster": "assets/videos/vatly12/bai_11_poster.png",
+  "vtt": "assets/videos/vatly12/bai_11.vtt",
+  "chapters": [
+    {
+      "index": 1,
+      "start": 0.0,
+      "duration": 5.72,
+      "label": "Intro TeenSchools",
+      "narration": "Chào mừng các em đến với TeenSchools, hệ thống luyện thi theo mục tiêu tám, chín, mười điểm."
+    },
+    {
+      "index": 2,
+      "start": 5.72,
+      "duration": 16.41,
+      "label": "Giới thiệu bài học",
+      "narration": "Trong bài giảng Vật Lý 12 hôm nay, thầy trò chúng ta cùng tìm hiểu Bài 11: Quá trình đẳng tích. Nội dung chính gồm 2 phần: 1. Quá trình đẳng tích và hệ thức liên hệ p trừ T; 2. Đường đẳng tích trên các đồ thị (p trừ T), (p trừ V), (V trừ T)."
+    },
+    {
+      "index": 3,
+      "start": 22.13,
+      "duration": 32.71,
+      "label": "1. Quá trình đẳng tích và hệ thức liên hệ $p - T$",
+      "narration": "Phần 1: Quá trình đẳng tích và hệ thức liên hệ p trừ T. Quá trình đẳng tích là quá trình biến đổi trạng thái của một lượng khí xác định khi thể tích được giữ không đổi ( V bằng không đổi ). Trong quá trình đẳng tích của một lượng khí nhất định, áp suất tỉ lệ thuận với nhiệt độ tuyệt đối:. p 1 chia cho T 1 bằng p 2 chia cho T 2, hay, p chia cho T bằng hằng số. Khi hơ nóng bình kín có van/vỏ cứng, áp suất khí tăng tỉ lệ thuận với nhiệt độ tuyệt đối; đây là nguyên lí của nhiệt kế khí thể tích không đổi và là lý do không vứt bình xịt nén khí vào lửa."
+    },
+    {
+      "index": 4,
+      "start": 54.84,
+      "duration": 18.47,
+      "label": "2. Đường đẳng tích trên các đồ thị $(p-T)$, $(p-V)$, $(V-T)$",
+      "narration": "Phần 2: Đường đẳng tích trên các đồ thị (p trừ T), (p trừ V), (V trừ T). Trên (p trừ T) : đường thẳng kéo dài qua gốc tọa độ O; đường có độ dốc lớn hơn tương ứng thể tích V nhỏ hơn. Trên (p trừ V) : đoạn thẳng đứng ( V bằng không đổi ). Trên (V trừ T) : đoạn thẳng nằm ngang."
+    },
+    {
+      "index": 5,
+      "start": 73.31,
+      "duration": 13.19,
+      "label": "Tổng kết & Chặng tiếp theo",
+      "narration": "Như vậy chúng ta vừa hoàn thành phần lý thuyết trọng tâm của Bài 11: Quá trình đẳng tích. Các em hãy bấm đánh dấu hoàn thành chặng Lý thuyết và chuyển sang Chặng 2: Phân dạng và Ví dụ mẫu để luyện giải bài tập cùng TeenSchools nhé!"
+    },
+    {
+      "index": 6,
+      "start": 86.5,
+      "duration": 8.24,
+      "label": "TeenSchools • Luyện thi mục tiêu 8, 9, 10 điểm",
+      "narration": "TeenSchools, hệ thống luyện thi theo mục tiêu tám, chín, mười điểm. Chúc các em học tập thật hiệu quả và chinh phục điểm cao nhất!"
+    }
+  ]
+}

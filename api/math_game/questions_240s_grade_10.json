@@ -1,0 +1,544 @@
+{
+  "status": "success",
+  "game": "NỮ HOÀNG TOÁN HỌC",
+  "mode": 15,
+  "grade": "10",
+  "questions": [
+    {
+      "id": 106,
+      "grade": 10,
+      "level": 1,
+      "topic": "Hệ thức lượng trong tam giác",
+      "question": "Trong tam giác ABC với các cạnh a, b, c, theo định lý cosin ta có hệ thức nào sau đây đúng?",
+      "options": {
+        "A": "a² = b² + c² - 2bc·sin A",
+        "B": "a² = b² + c² + 2bc·cos A",
+        "C": "a² = b² + c² - 2bc·cos A",
+        "D": "a² = b² + c² - bc·cos A"
+      },
+      "answer": "C",
+      "explanation": "Định lý cosin mở rộng từ định lý Pythagoras: a² = b² + c² - 2bc·cos A.",
+      "queen_hint": "Khi góc A bằng 90 độ, cos A = 0 và hệ thức này biến đổi thành định lý Pythagoras kinh điển!"
+    },
+    {
+      "id": 104,
+      "grade": 10,
+      "level": 1,
+      "topic": "Hàm số bậc hai",
+      "question": "Tọa độ đỉnh I của parabol (P): y = x² - 4x + 3 là:",
+      "options": {
+        "A": "I(2; 1)",
+        "B": "I(2; -1)",
+        "C": "I(4; 3)",
+        "D": "I(-2; 15)"
+      },
+      "answer": "B",
+      "explanation": "Hoành độ đỉnh x_I = -b/(2a) = -(-4)/(2·1) = 2. Tung độ đỉnh y_I = 2² - 4·2 + 3 = 4 - 8 + 3 = -1. Vậy đỉnh I(2; -1).",
+      "queen_hint": "Hoành độ đỉnh parabol tính bằng công thức x = -b / (2a). Sau đó thay x vào hàm số để tìm y."
+    },
+    {
+      "id": 105,
+      "grade": 10,
+      "level": 1,
+      "topic": "Hàm số bậc hai",
+      "question": "Trục đối xứng của đồ thị hàm số y = ax² + bx + c (a ≠ 0) là đường thẳng có phương trình:",
+      "options": {
+        "A": "x = b / (2a)",
+        "B": "x = -b / (2a)",
+        "C": "y = -Δ / (4a)",
+        "D": "x = -b / a"
+      },
+      "answer": "B",
+      "explanation": "Trục đối xứng của parabol luôn đi qua đỉnh và vuông góc với trục Ox, có phương trình x = -b / (2a).",
+      "queen_hint": "Đường thẳng này chia đôi parabol thành hai nhánh đối xứng hoàn hảo qua hoành độ của đỉnh."
+    },
+    {
+      "id": 109,
+      "grade": 10,
+      "level": 1,
+      "topic": "Véctơ trong mặt phẳng",
+      "question": "Cho hai vectơ a = (2; -3) và b = (4; m). Hai vectơ này cùng phương khi giá trị của m bằng:",
+      "options": {
+        "A": "m = -3",
+        "B": "m = -6",
+        "C": "m = 6",
+        "D": "m = 8"
+      },
+      "answer": "B",
+      "explanation": "Hai vectơ cùng phương khi tỉ lệ tọa độ bằng nhau: 4 / 2 = m / (-3) ⇔ 2 = m / (-3) ⇔ m = -6.",
+      "queen_hint": "Tọa độ vectơ thứ hai gấp đôi tọa độ vectơ thứ nhất: 4 = 2·2, do đó m phải bằng 2·(-3)."
+    },
+    {
+      "id": 110,
+      "grade": 10,
+      "level": 1,
+      "topic": "Véctơ trong mặt phẳng",
+      "question": "Tích vô hướng của hai vectơ a và b được xác định theo công thức nào sau đây?",
+      "options": {
+        "A": "a · b = |a| · |b| · sin(a, b)",
+        "B": "a · b = |a| · |b| · tan(a, b)",
+        "C": "a · b = |a| · |b| · cos(a, b)",
+        "D": "a · b = |a| + |b|"
+      },
+      "answer": "C",
+      "explanation": "Tích vô hướng của hai vectơ bằng tích độ dài của chúng nhân với cosin của góc xen giữa: a · b = |a| · |b| · cos(a, b).",
+      "queen_hint": "Hệ số góc lượng giác xuất hiện trong tích vô hướng luôn là hàm cosin."
+    },
+    {
+      "id": 116,
+      "grade": 10,
+      "level": 2,
+      "topic": "Đại số tổ hợp",
+      "question": "Có bao nhiêu cách xếp 5 bạn học sinh ngồi vào một hàng ghế gồm 5 chỗ?",
+      "options": {
+        "A": "720 cách",
+        "B": "120 cách",
+        "C": "24 cách",
+        "D": "25 cách"
+      },
+      "answer": "B",
+      "explanation": "Số cách xếp 5 bạn vào 5 chỗ là số hoán vị của 5 phần tử: P₅ = 5! = 5 × 4 × 3 × 2 × 1 = 120 cách.",
+      "queen_hint": "Một bài toán hoán vị 5 giai thừa (5!) cơ bản nhưng rất thú vị."
+    },
+    {
+      "id": 117,
+      "grade": 10,
+      "level": 2,
+      "topic": "Đại số tổ hợp",
+      "question": "Từ một nhóm gồm 10 bạn học sinh, có bao nhiêu cách chọn ra một ban cán sự gồm 3 bạn?",
+      "options": {
+        "A": "30 cách",
+        "B": "1000 cách",
+        "C": "120 cách",
+        "D": "720 cách"
+      },
+      "answer": "C",
+      "explanation": "Chọn 3 bạn trong 10 bạn không phân biệt thứ tự là một tổ hợp chập 3 của 10: C₁₀³ = 10! / (3! · 7!) = (10 · 9 · 8) / (3 · 2 · 1) = 120 cách.",
+      "queen_hint": "Khi việc chọn lựa không phân biệt vị trí chức vụ, đó là phép toán tổ hợp C(10, 3)."
+    },
+    {
+      "id": 113,
+      "grade": 10,
+      "level": 2,
+      "topic": "Hình học tọa độ Oxy",
+      "question": "Phương trình tổng quát của đường thẳng đi qua điểm M(1; 2) và có VTPT n = (3; -2) là:",
+      "options": {
+        "A": "2x + 3y - 8 = 0",
+        "B": "3x - 2y - 1 = 0",
+        "C": "3x + 2y - 7 = 0",
+        "D": "3x - 2y + 1 = 0"
+      },
+      "answer": "D",
+      "explanation": "Phương trình có dạng 3(x - 1) - 2(y - 2) = 0 ⇔ 3x - 3 - 2y + 4 = 0 ⇔ 3x - 2y + 1 = 0.",
+      "queen_hint": "Dùng công thức a(x - x₀) + b(y - y₀) = 0 với a = 3, b = -2 và điểm (1; 2)."
+    },
+    {
+      "id": 115,
+      "grade": 10,
+      "level": 2,
+      "topic": "Hình học tọa độ Oxy",
+      "question": "Đường tròn (C): (x - 2)² + (y + 3)² = 16 có tọa độ tâm I và bán kính R lần lượt là:",
+      "options": {
+        "A": "I(-2; 3) và R = 16",
+        "B": "I(2; -3) và R = 16",
+        "C": "I(2; -3) và R = 4",
+        "D": "I(-2; 3) và R = 4"
+      },
+      "answer": "C",
+      "explanation": "Phương trình chuẩn (x - a)² + (y - b)² = R² cho tâm I(a; b) = (2; -3) và bán kính R = √16 = 4.",
+      "queen_hint": "Hãy chú ý dấu trong ngoặc: (x - 2) cho hoành độ 2, (y + 3) cho tung độ -3, và R = √16."
+    },
+    {
+      "id": 119,
+      "grade": 10,
+      "level": 2,
+      "topic": "Xác suất cổ điển",
+      "question": "Gieo đồng thời hai con xúc xắc cân đối. Xác suất để tổng số chấm xuất hiện bằng 7 là:",
+      "options": {
+        "A": "1/6",
+        "B": "1/36",
+        "C": "7/36",
+        "D": "1/12"
+      },
+      "answer": "A",
+      "explanation": "Không gian mẫu có 6 × 6 = 36 phần tử. Các cặp có tổng bằng 7 là: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1) gồm 6 biến cố thuận lợi. P = 6/36 = 1/6.",
+      "queen_hint": "Tổng bằng 7 là tổng có nhiều khả năng xuất hiện nhất trong trò gieo xúc xắc (chính xác có 6 trường hợp)."
+    },
+    {
+      "id": 131,
+      "grade": 10,
+      "level": 3,
+      "topic": "Hình học lượng giác",
+      "question": "Nếu tan α = 2 thì giá trị của biểu thức P = (2 sin α + 3 cos α) / (sin α - 2 cos α) bằng:",
+      "options": {
+        "A": "5",
+        "B": "7",
+        "C": "-1",
+        "D": "Biểu thức không xác định (mẫu bằng 0)"
+      },
+      "answer": "D",
+      "explanation": "Chia cả tử và mẫu cho cos α (vì tan α = 2 nên cos α ≠ 0): P = (2 tan α + 3) / (tan α - 2) = (2·2 + 3) / (2 - 2) = 7 / 0 (mẫu bằng 0 không xác định).",
+      "queen_hint": "Hãy chú ý kỹ mẫu số sau khi chia cho cos α: tan α - 2 = 2 - 2 = 0!"
+    },
+    {
+      "id": 130,
+      "grade": 10,
+      "level": 3,
+      "topic": "Xác suất nâng cao",
+      "question": "Một hộp có 5 viên bi xanh và 4 viên bi đỏ. Lấy ngẫu nhiên 3 viên bi. Xác suất để lấy được ít nhất 1 viên bi đỏ là:",
+      "options": {
+        "A": "37/42",
+        "B": "25/42",
+        "C": "5/42",
+        "D": "1/2"
+      },
+      "answer": "A",
+      "explanation": "Số cách chọn 3 bi tùy ý: C₉³ = 84. Biến cố đối 'không có bi đỏ nào' (cả 3 bi đều xanh): C₅³ = 10 cách. Xác suất biến cố đối: P(đối) = 10/84 = 5/42. Vậy xác suất cần tìm là 1 - 5/42 = 37/42.",
+      "queen_hint": "Phương pháp biến cố đối '1 trừ đi trường hợp toàn màu xanh' là lối đi thông minh nhất."
+    },
+    {
+      "id": 124,
+      "grade": 10,
+      "level": 3,
+      "topic": "Bất đẳng thức & Cực trị",
+      "question": "Cho hai số dương x, y thỏa mãn x + y = 6. Giá trị lớn nhất của tích P = x · y là:",
+      "options": {
+        "A": "9",
+        "B": "36",
+        "C": "8",
+        "D": "12"
+      },
+      "answer": "A",
+      "explanation": "Áp dụng bất đẳng thức AM-GM (Cauchy): x · y ≤ ((x + y)/2)² = (6/2)² = 3² = 9. Dấu bằng xảy ra khi x = y = 3.",
+      "queen_hint": "Hình chữ nhật có chu vi không đổi sẽ đạt diện tích lớn nhất khi nó trở thành hình vuông!"
+    },
+    {
+      "id": 133,
+      "grade": 10,
+      "level": 3,
+      "topic": "Vận dụng cao tổ hợp",
+      "question": "Có bao nhiêu số tự nhiên có 3 chữ số mà các chữ số đều là số chẵn?",
+      "options": {
+        "A": "60 số",
+        "B": "80 số",
+        "C": "100 số",
+        "D": "125 số"
+      },
+      "answer": "C",
+      "explanation": "Tập các chữ số chẵn là {0, 2, 4, 6, 8} (5 chữ số). Số cần tìm dạng abc: chữ số a có 4 cách chọn (khác 0); chữ số b có 5 cách chọn; chữ số c có 5 cách chọn. Tổng: 4 × 5 × 5 = 100 số.",
+      "queen_hint": "Chữ số hàng trăm không thể là số 0, nên chỉ có 4 lựa chọn {2, 4, 6, 8}."
+    },
+    {
+      "id": 132,
+      "grade": 10,
+      "level": 3,
+      "topic": "Phương pháp tọa độ",
+      "question": "Góc giữa hai đường thẳng d₁: x + 2y - 3 = 0 và d₂: 2x - y + 5 = 0 bằng:",
+      "options": {
+        "A": "45°",
+        "B": "90°",
+        "C": "60°",
+        "D": "30°"
+      },
+      "answer": "B",
+      "explanation": "VTPT của d₁ là n₁ = (1; 2) và của d₂ là n₂ = (2; -1). Tích vô hướng n₁ · n₂ = 1·2 + 2·(-1) = 2 - 2 = 0. Vậy hai đường thẳng vuông góc với nhau (góc 90°).",
+      "queen_hint": "Tích vô hướng của hai vectơ pháp tuyến bằng 0 là dấu hiệu chắc chắn của hai đường thẳng vuông góc."
+    }
+  ],
+  "backup_pool": {
+    "easy": [
+      {
+        "id": 103,
+        "grade": 10,
+        "level": 1,
+        "topic": "Bất phương trình bậc nhất 2 ẩn",
+        "question": "Điểm nào sau đây thuộc miền nghiệm của bất phương trình: 2x - y + 3 > 0?",
+        "options": {
+          "A": "(-3; -1)",
+          "B": "(1; 1)",
+          "C": "(-2; 0)",
+          "D": "(0; 5)"
+        },
+        "answer": "B",
+        "explanation": "Thay tọa độ (1; 1) vào vế trái: 2(1) - 1 + 3 = 4 > 0 (thỏa mãn). Các điểm khác đều cho giá trị ≤ 0.",
+        "queen_hint": "Hãy thay trực tiếp tọa độ (x, y) của từng phương án vào biểu thức và xem phương án nào cho kết quả dương."
+      },
+      {
+        "id": 108,
+        "grade": 10,
+        "level": 1,
+        "topic": "Hệ thức lượng trong tam giác",
+        "question": "Công thức Heron tính diện tích tam giác có nửa chu vi p = (a + b + c) / 2 là:",
+        "options": {
+          "A": "S = p(p - a)(p - b)(p - c)",
+          "B": "S = ½ p(p - a)(p - b)(p - c)",
+          "C": "S = √(p(p - a)(p - b)(p - c))",
+          "D": "S = √(p(a + b)(b + c)(c + a))"
+        },
+        "answer": "C",
+        "explanation": "Công thức Heron lừng danh thời cổ đại cho phép tính diện tích tam giác chỉ dựa vào độ dài ba cạnh: S = √(p(p - a)(p - b)(p - c)).",
+        "queen_hint": "Một tuyệt tác toán học từ nhà thông thái Heron thành Alexandria, chứa căn bậc hai của tích 4 đại lượng."
+      },
+      {
+        "id": 101,
+        "grade": 10,
+        "level": 1,
+        "topic": "Văn hóa & Tập hợp",
+        "question": "Số phần tử của tập hợp A = {x ∈ ℝ | x² - 4 = 0} là bao nhiêu?",
+        "options": {
+          "A": "2",
+          "B": "0",
+          "C": "4",
+          "D": "1"
+        },
+        "answer": "A",
+        "explanation": "Phương trình x² - 4 = 0 tương đương x² = 4 ⇔ x = 2 hoặc x = -2. Cả hai nghiệm đều là số thực, vậy tập A có đúng 2 phần tử.",
+        "queen_hint": "Một phương trình bậc hai đơn giản có thể có tối đa hai nghiệm thực phân biệt đối xứng nhau qua gốc tọa độ."
+      },
+      {
+        "id": 111,
+        "grade": 10,
+        "level": 1,
+        "topic": "Thống kê mô tả",
+        "question": "Trung vị (Median) của mẫu số liệu sắp xếp theo thứ tự: 3, 5, 7, 9, 11 là giá trị nào?",
+        "options": {
+          "A": "9",
+          "B": "5",
+          "C": "35",
+          "D": "7"
+        },
+        "answer": "D",
+        "explanation": "Mẫu số liệu có n = 5 phần tử (lẻ), trung vị chính là số đứng ở vị trí chính giữa (vị trí thứ 3), đó là số 7.",
+        "queen_hint": "Số đứng chính giữa chia đôi mẫu số liệu thành hai nửa có số lượng phần tử bằng nhau."
+      },
+      {
+        "id": 102,
+        "grade": 10,
+        "level": 1,
+        "topic": "Mệnh đề toán học",
+        "question": "Mệnh đề phủ định của mệnh đề: '∀x ∈ ℝ, x² + 1 > 0' là mệnh đề nào sau đây?",
+        "options": {
+          "A": "∃x ∈ ℝ, x² + 1 < 0",
+          "B": "∃x ∈ ℝ, x² + 1 ≤ 0",
+          "C": "∀x ∈ ℝ, x² + 1 < 0",
+          "D": "∀x ∈ ℝ, x² + 1 ≤ 0"
+        },
+        "answer": "B",
+        "explanation": "Phủ định của lượng từ 'với mọi' (∀) là 'tồn tại' (∃), và phủ định của bất đẳng thức '>' là '≤'. Vậy mệnh đề phủ định là: ∃x ∈ ℝ, x² + 1 ≤ 0.",
+        "queen_hint": "Để phủ định khẳng định 'tất cả đều đúng', ta chỉ cần chỉ ra 'tồn tại ít nhất một trường hợp không đúng'."
+      },
+      {
+        "id": 107,
+        "grade": 10,
+        "level": 1,
+        "topic": "Hệ thức lượng trong tam giác",
+        "question": "Trong tam giác ABC có bán kính đường tròn ngoại tiếp là R. Định lý sin khẳng định tỉ số a / sin A bằng:",
+        "options": {
+          "A": "4R",
+          "B": "R",
+          "C": "R / 2",
+          "D": "2R"
+        },
+        "answer": "D",
+        "explanation": "Định lý sin phát biểu: a/sin A = b/sin B = c/sin C = 2R, trong đó R là bán kính đường tròn ngoại tiếp tam giác.",
+        "queen_hint": "Tỉ số giữa độ dài một cạnh và sin góc đối diện bằng đúng đường kính của đường tròn ngoại tiếp tam giác đó."
+      }
+    ],
+    "medium": [
+      {
+        "id": 122,
+        "grade": 10,
+        "level": 2,
+        "topic": "Tập hợp & Mệnh đề",
+        "question": "Cho tập hợp X có 4 phần tử. Số tập hợp con của X là bao nhiêu?",
+        "options": {
+          "A": "8",
+          "B": "4",
+          "C": "12",
+          "D": "16"
+        },
+        "answer": "D",
+        "explanation": "Số tập hợp con của một tập hợp gồm n phần tử được tính theo công thức 2ⁿ. Với n = 4, số tập con là 2⁴ = 16.",
+        "queen_hint": "Mỗi phần tử có 2 lựa chọn: hoặc thuộc tập con hoặc không thuộc tập con (2 × 2 × 2 × 2)."
+      },
+      {
+        "id": 118,
+        "grade": 10,
+        "level": 2,
+        "topic": "Đại số tổ hợp",
+        "question": "Hệ số của x³ trong khai triển nhị thức Newton (x + 2)⁴ là:",
+        "options": {
+          "A": "16",
+          "B": "24",
+          "C": "8",
+          "D": "4"
+        },
+        "answer": "C",
+        "explanation": "Số hạng chứa x³ trong khai triển (x + 2)⁴ là: C₄¹ · x³ · 2¹ = 4 · 2 · x³ = 8x³. Vậy hệ số là 8.",
+        "queen_hint": "Hệ số gồm tổ hợp C(4, 1) nhân với lũy thừa bậc 1 của 2: 4 × 2 = 8."
+      },
+      {
+        "id": 120,
+        "grade": 10,
+        "level": 2,
+        "topic": "Hàm số bậc hai",
+        "question": "Tập nghiệm của bất phương trình bậc hai: x² - 5x + 6 < 0 là khoảng nào sau đây?",
+        "options": {
+          "A": "[2; 3]",
+          "B": "(-∞; 2) ∪ (3; +∞)",
+          "C": "(2; 3)",
+          "D": "(-3; -2)"
+        },
+        "answer": "C",
+        "explanation": "Phương trình x² - 5x + 6 = 0 có hai nghiệm phân biệt x = 2 và x = 3. Hệ số a = 1 > 0, tam thức mang dấu âm ở 'trong khoảng hai nghiệm', tức là x ∈ (2; 3).",
+        "queen_hint": "Quy tắc xét dấu tam thức bậc hai: 'Trong trái - ngoài cùng'."
+      },
+      {
+        "id": 121,
+        "grade": 10,
+        "level": 2,
+        "topic": "Hình học tọa độ Oxy",
+        "question": "Trong mặt phẳng Oxy, phương trình chính tắc của elip (E) có độ dài trục lớn bằng 10 và độ dài trục bé bằng 6 là:",
+        "options": {
+          "A": "x² / 9 + y² / 25 = 1",
+          "B": "x² / 25 + y² / 16 = 1",
+          "C": "x² / 25 + y² / 9 = 1",
+          "D": "x² / 100 + y² / 36 = 1"
+        },
+        "answer": "C",
+        "explanation": "Ta có 2a = 10 ⇔ a = 5 ⇒ a² = 25. Trục bé 2b = 6 ⇔ b = 3 ⇒ b² = 9. Phương trình elip chính tắc: x²/25 + y²/9 = 1.",
+        "queen_hint": "Nửa trục lớn a = 5, nửa trục bé b = 3. Mẫu số chính là a² và b²."
+      },
+      {
+        "id": 114,
+        "grade": 10,
+        "level": 2,
+        "topic": "Hình học tọa độ Oxy",
+        "question": "Khoảng cách từ điểm M(3; 4) đến đường thẳng Δ: 3x - 4y + 12 = 0 bằng:",
+        "options": {
+          "A": "2",
+          "B": "0.5",
+          "C": "1",
+          "D": "5"
+        },
+        "answer": "C",
+        "explanation": "Áp dụng công thức d(M, Δ) = |3·3 - 4·4 + 12| / √(3² + (-4)²) = |9 - 16 + 12| / √25 = |5| / 5 = 1.",
+        "queen_hint": "Thay tọa độ vào tử số lấy trị tuyệt đối: |9 - 16 + 12| = 5. Mẫu số là √(3² + 4²) = 5."
+      },
+      {
+        "id": 112,
+        "grade": 10,
+        "level": 2,
+        "topic": "Thống kê mô tả",
+        "question": "Mối quan hệ giữa phương sai s² và độ lệch chuẩn s của một mẫu số liệu là:",
+        "options": {
+          "A": "s = (s²)²",
+          "B": "s = 2·s²",
+          "C": "s = √(s²)",
+          "D": "s = s² / 2"
+        },
+        "answer": "C",
+        "explanation": "Độ lệch chuẩn s được định nghĩa là căn bậc hai số học của phương sai: s = √(s²).",
+        "queen_hint": "Độ lệch chuẩn có cùng đơn vị đo với số liệu gốc, thu được bằng cách khai căn phương sai."
+      }
+    ],
+    "hard": [
+      {
+        "id": 129,
+        "grade": 10,
+        "level": 3,
+        "topic": "Hệ phương trình & Tọa độ",
+        "question": "Số giao điểm của đường thẳng d: y = 2x - 1 và parabol (P): y = x² là:",
+        "options": {
+          "A": "1",
+          "B": "2",
+          "C": "Vô số",
+          "D": "0"
+        },
+        "answer": "A",
+        "explanation": "Phương trình hoành độ giao điểm: x² = 2x - 1 ⇔ x² - 2x + 1 = 0 ⇔ (x - 1)² = 0 ⇔ x = 1. Phương trình có nghiệm kép, do đó đường thẳng tiếp xúc với parabol tại đúng 1 điểm duy nhất (1; 1).",
+        "queen_hint": "Phương trình bậc hai có biệt thức Δ = (-2)² - 4·1·1 = 0, một tiếp tuyến hoàn hảo!"
+      },
+      {
+        "id": 127,
+        "grade": 10,
+        "level": 3,
+        "topic": "Đại số tổ hợp",
+        "question": "Từ các chữ số 0, 1, 2, 3, 4, 5 có thể lập được bao nhiêu số tự nhiên có 4 chữ số đôi một khác nhau?",
+        "options": {
+          "A": "360 số",
+          "B": "120 số",
+          "C": "240 số",
+          "D": "300 số"
+        },
+        "answer": "D",
+        "explanation": "Gọi số cần tìm là abcd. Chữ số a có 5 cách chọn (khác 0). Ba chữ số còn lại b, c, d là chỉnh hợp chập 3 của 5 chữ số còn lại: A₅³ = 5 × 4 × 3 = 60. Tổng số cách: 5 × 60 = 300 số.",
+        "queen_hint": "Chữ số đầu tiên không được phép là số 0, sau đó chọn 3 chữ số còn lại từ 5 chữ số chưa dùng."
+      },
+      {
+        "id": 123,
+        "grade": 10,
+        "level": 3,
+        "topic": "Hệ thức lượng trong tam giác",
+        "question": "Tam giác ABC có a = 6, b = 8 và c = 10. Bán kính đường tròn nội tiếp r của tam giác này bằng:",
+        "options": {
+          "A": "3",
+          "B": "4",
+          "C": "1.5",
+          "D": "2"
+        },
+        "answer": "D",
+        "explanation": "Nhận thấy 6² + 8² = 36 + 64 = 100 = 10², tam giác ABC vuông tại A. Diện tích S = ½ · 6 · 8 = 24. Nửa chu vi p = (6 + 8 + 10)/2 = 12. Bán kính nội tiếp r = S / p = 24 / 12 = 2.",
+        "queen_hint": "Đây là tam giác vuông bộ số Pythagoras kinh điển (3-4-5 phóng to gấp 2). Bán kính r = (a + b - c)/2 = (6 + 8 - 10)/2 = 2."
+      },
+      {
+        "id": 126,
+        "grade": 10,
+        "level": 3,
+        "topic": "Hình học tọa độ Oxy",
+        "question": "Phương trình đường tròn tiếp xúc với trục Ox tại điểm A(3; 0) và đi qua điểm B(0; 1) có tâm nằm ở góc phần tư thứ nhất là:",
+        "options": {
+          "A": "(x - 3)² + (y - 4)² = 16",
+          "B": "(x - 5)² + (y - 3)² = 9",
+          "C": "(x - 3)² + (y - 5)² = 25",
+          "D": "(x - 3)² + (y - 3)² = 9"
+        },
+        "answer": "C",
+        "explanation": "Vì tiếp xúc Ox tại (3; 0) nên tâm có dạng I(3; R). Bán kính R = IB ⇔ R² = (3 - 0)² + (R - 1)² = 9 + R² - 2R + 1 ⇒ 2R = 10 ⇔ R = 5. Vậy (x - 3)² + (y - 5)² = 25.",
+        "queen_hint": "Tâm đường tròn phải nằm trên đường vuông góc x = 3, sau đó dùng khoảng cách từ tâm tới điểm (0; 1) bằng bán kính R."
+      },
+      {
+        "id": 128,
+        "grade": 10,
+        "level": 3,
+        "topic": "Hàm số & Tập xác định",
+        "question": "Tập xác định của hàm số y = √(4 - x²) / (x - 1) là:",
+        "options": {
+          "A": "[-2; 2] \\ {1}",
+          "B": "(-2; 2) \\ {1}",
+          "C": "[-2; 2]",
+          "D": "[2; +∞)"
+        },
+        "answer": "A",
+        "explanation": "Điều kiện xác định: 4 - x² ≥ 0 ⇔ -2 ≤ x ≤ 2 và mẫu số x - 1 ≠ 0 ⇔ x ≠ 1. Vậy D = [-2; 2] \\ {1}.",
+        "queen_hint": "Căn thức ở tử số yêu cầu biểu thức ≥ 0, đồng thời mẫu số phải khác 0."
+      },
+      {
+        "id": 125,
+        "grade": 10,
+        "level": 3,
+        "topic": "Véctơ & Hình học phẳng",
+        "question": "Cho tam giác đều ABC cạnh bằng a. Độ dài của vectơ tổng (AB + AC) bằng:",
+        "options": {
+          "A": "a√3 / 2",
+          "B": "a",
+          "C": "2a",
+          "D": "a√3"
+        },
+        "answer": "D",
+        "explanation": "Gọi M là trung điểm của BC. Theo quy tắc trung điểm: AB + AC = 2AM. Vì tam giác đều cạnh a, đường trung tuyến AM = a√3/2. Do đó |AB + AC| = 2 · (a√3/2) = a√3.",
+        "queen_hint": "Vectơ tổng AB + AC bằng hai lần vectơ trung tuyến AM xuất phát từ đỉnh A."
+      }
+    ]
+  }
+}

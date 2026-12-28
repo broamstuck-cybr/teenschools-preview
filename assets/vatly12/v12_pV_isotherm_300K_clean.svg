@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" width="420" height="300" font-family="Arial, Helvetica, sans-serif">
+  <rect width="420" height="300" fill="#ffffff" rx="8"/>
+  <defs>
+    <marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto">
+      <polygon points="0 0, 8 3.5, 0 7" fill="#0f172a"/>
+    </marker>
+    <marker id="arrBlue" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto">
+      <polygon points="0 0, 8 3.5, 0 7" fill="#0284c7"/>
+    </marker>
+  </defs>
+  <!-- Axes: Origin O=(80, 250) -->
+  <line x1="80" y1="260" x2="80" y2="28" stroke="#0f172a" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="70" y1="250" x2="375" y2="250" stroke="#0f172a" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="60" y="38" font-size="17" font-style="italic" font-weight="bold" fill="#0f172a">p</text>
+  <text x="368" y="272" font-size="17" font-style="italic" font-weight="bold" fill="#0f172a">V</text>
+  <text x="60" y="268" font-size="15" font-style="italic" fill="#0f172a">O</text>
+  <!-- p-axis ticks: p0=(80,195), 2p0=(80,140), 3p0=(80,85) -->
+  <line x1="75" y1="195" x2="85" y2="195" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="68" y="200" text-anchor="end" font-size="14" font-style="italic" fill="#0f172a">p₀</text>
+  <line x1="75" y1="140" x2="85" y2="140" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="68" y="145" text-anchor="end" font-size="14" font-style="italic" fill="#0f172a">2p₀</text>
+  <line x1="75" y1="85" x2="85" y2="85" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="68" y="90" text-anchor="end" font-size="14" font-style="italic" fill="#0f172a">3p₀</text>
+  <!-- Dashed projection lines: State 1=(150, 85), State 2=(290, 195), State 3=(290, 85) -->
+  <line x1="80" y1="85" x2="290" y2="85" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="5,4"/>
+  <line x1="80" y1="195" x2="290" y2="195" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="5,4"/>
+  <line x1="150" y1="85" x2="150" y2="250" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="5,4"/>
+  <line x1="290" y1="195" x2="290" y2="250" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="5,4"/>
+  <text x="150" y="270" text-anchor="middle" font-size="14" font-style="italic" fill="#0f172a">V₁</text>
+  <text x="290" y="270" text-anchor="middle" font-size="14" font-style="italic" fill="#0f172a">V₂</text>
+  <!-- Isotherm (1)->(2): hyperbola from (150,85) to (290,195) -->
+  <path d="M 150,85 Q 190,175 290,195" fill="none" stroke="#0284c7" stroke-width="2.8" marker-end="url(#arrBlue)"/>
+  <!-- Isochore (2)->(3): vertical line from (290,195) to (290,85) -->
+  <line x1="290" y1="195" x2="290" y2="91" stroke="#0284c7" stroke-width="2.8" marker-end="url(#arrBlue)"/>
+  <!-- Points -->
+  <circle cx="150" cy="85" r="4.5" fill="#dc2626"/>
+  <circle cx="290" cy="195" r="4.5" fill="#dc2626"/>
+  <circle cx="290" cy="85" r="4.5" fill="#dc2626"/>
+  <!-- Labels -->
+  <text x="154" y="75" font-size="14" font-weight="bold" fill="#dc2626">(1)</text>
+  <text x="298" y="202" font-size="14" font-weight="bold" fill="#dc2626">(2)</text>
+  <text x="298" y="82" font-size="14" font-weight="bold" fill="#dc2626">(3)</text>
+  <text x="180" y="180" font-size="14" font-weight="bold" fill="#0284c7">T = 300 K</text>
+</svg>

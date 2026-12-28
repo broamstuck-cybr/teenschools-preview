@@ -1,0 +1,66 @@
+{
+  "success": true,
+  "exam": {
+    "id": 142,
+    "title": "ĐỀ 3 - LUYỆN ĐỀ 8 ĐIỂM - VẬT LÝ 10 - TRẮC NGHIỆM",
+    "class_name": "VẬT LÝ 10 (FPT)",
+    "duration": 20,
+    "target_score": "8.0",
+    "start_time_text": "Mở tự do",
+    "end_time_text": "Không giới hạn"
+  },
+  "stats": {
+    "total_candidates": 3,
+    "achieved_count": 3,
+    "top_score": "10",
+    "avg_score": "9.3"
+  },
+  "current_user_rank": null,
+  "leaderboard": [
+    {
+      "rank": 1,
+      "student_id": 1638,
+      "student_name": "PHIUC",
+      "student_code": "PHUC",
+      "student_avatar": "",
+      "score": "10.00",
+      "max": 10,
+      "score_text": "10.00",
+      "duration_seconds": 335,
+      "duration_text": "05 phút 35 giây",
+      "submitted_at_text": "20:18 - 28/10/2026",
+      "target_achieved": true,
+      "is_current_user": false
+    },
+    {
+      "rank": 2,
+      "student_id": 1637,
+      "student_name": "N. H. MY",
+      "student_code": "HOANGMY",
+      "student_avatar": "",
+      "score": "9.00",
+      "max": 10,
+      "score_text": "9.00",
+      "duration_seconds": 668,
+      "duration_text": "11 phút 08 giây",
+      "submitted_at_text": "17:36 - 26/10/2026",
+      "target_achieved": true,
+      "is_current_user": false
+    },
+    {
+      "rank": 3,
+      "student_id": 1635,
+      "student_name": "N. B. BÌNH",
+      "student_code": "BINH",
+      "student_avatar": "assets/avatars/mascot_star.svg",
+      "score": "9.00",
+      "max": 10,
+      "score_text": "9.00",
+      "duration_seconds": 1201,
+      "duration_text": "20 phút 01 giây",
+      "submitted_at_text": "17:36 - 26/10/2026",
+      "target_achieved": true,
+      "is_current_user": false
+    }
+  ]
+}

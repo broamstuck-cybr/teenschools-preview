@@ -1,0 +1,73 @@
+{
+  "lesson_id": 26,
+  "title": "Ôn tập kết thúc Chương I: Vật lí nhiệt",
+  "voice": "VieNeu-TTS (Giọng Thầy Kiếm — Clone)",
+  "total_duration": 345.6,
+  "poster": "assets/videos/vatly12/bai_26_poster.png",
+  "vtt": "assets/videos/vatly12/bai_26.vtt",
+  "chapters": [
+    {
+      "index": 1,
+      "start": 0.0,
+      "duration": 5.74,
+      "label": "Intro TeenSchools",
+      "narration": "Chào mừng các em đến với TeenSchools, hệ thống luyện thi theo mục tiêu tám, chín, mười điểm."
+    },
+    {
+      "index": 2,
+      "start": 5.74,
+      "duration": 19.13,
+      "label": "Giới thiệu tổng kết chương",
+      "narration": "Trong bài giảng tổng kết Vật Lý 12 hôm nay, thầy trò chúng ta cùng hệ thống hóa toàn bộ kiến thức Ôn tập kết thúc Chương I: Vật lí nhiệt. Nội dung gồm ba trụ cột: Sổ tay công thức & kiến thức trọng tâm Chương I; Chiến thuật & lưu ý quan trọng khi giải bài tập Chương I; 5 bẫy thường gặp cần tránh trong bài toán Chương I."
+    },
+    {
+      "index": 3,
+      "start": 24.87,
+      "duration": 58.68,
+      "label": "Công thức trọng tâm (Phần 1/2)",
+      "narration": "Phần một A: Thang Kelvin – Celsius & Điểm ba của nước. T( K ) bằng t( độ C ) cộng 273 phẩy 15 xấp xỉ t( độ C ) cộng 273. đen-ta T( K ) bằng đen-ta t( độ C ), ( 1 độ chia K bằng 1 độ chia độ C ). t bằng X t trừ X không chia cho X 100 trừ X không nhân 100 độ C. Rắn (trật tự gần & xa, dao động quanh vị trí cân bằng) dẫn tới Lỏng (trật tự gần, trượt lên nhau) dẫn tới Khí (hỗn loạn, lực tương tác rất yếu). Khi chuyển thể ở áp suất không đổi, nhiệt độ không đổi dù vẫn nhận nhiệt. Hệ thức & Quy ước dấu Kết nối tri thức. đen-ta U bằng A cộng Q. Q lớn hơn 0: nhận nhiệt Q nhỏ hơn 0: truyền nhiệt. A lớn hơn 0: nhận công (bị nén) A nhỏ hơn 0: thực hiện công (giãn nở). Nội năng U là tổng động năng phân tử (phụ thuộc T ) và thế năng tương tác phân tử (phụ thuộc V, khoảng cách phân tử). Với khí lí tưởng: thế năng bằng 0 dẫn tới U chỉ phụ thuộc T."
+    },
+    {
+      "index": 4,
+      "start": 83.55,
+      "duration": 50.23,
+      "label": "Công thức trọng tâm (Phần 2/2)",
+      "narration": "Phần một B: Thu nhiệt, tỏa nhiệt & Định luật bảo toàn. Q bằng m nhân c nhân đen-ta T bằng m nhân c nhân (T 2 trừ T 1 ). Q thu bằng Q tỏa, ( hoặc m i c i (T cb trừ T i ) bằng 0). Q cung cấp bằng P nhân t nhân H, ( với hiệu suất H). Đơn vị SI: Q ( J ), m ( kg ), c ( J/(kg nhân K) ). Công suất thực tế làm nóng vật là P có ích bằng H nhân P. Nhiệt nóng chảy riêng & Nhiệt hóa hơi riêng. Q nc bằng lam-đa nhân m, ( lam-đa : J/kg ). Q hh bằng L nhân m, (L: J/kg ). Đo lam-đa, L bằng oát kế: lam-đa bằng P nhân đen-ta t chia cho m. Trong suốt giai đoạn nóng chảy hoặc sôi (cùng áp suất), toàn bộ nhiệt lượng cung cấp dùng để phá vỡ liên kết phân tử (tăng thế năng), động năng trung bình phân tử không đổi nên nhiệt độ đứng yên."
+    },
+    {
+      "index": 5,
+      "start": 133.78,
+      "duration": 81.7,
+      "label": "Chiến thuật & lưu ý quan trọng khi giải bài tập Chương I",
+      "narration": "Phần hai: Những chú ý và chiến thuật giải nhanh bài tập. Chiến thuật 1: Đọc kỹ từ khóa dấu của A và Q trong Định luật I nhiệt động lực học. Luôn xác định hệ đang xét là khối khí hay vật : \"nhận nhiệt / đun nóng\" dẫn tới Q lớn hơn 0; \"truyền nhiệt / tỏa ra\" dẫn tới Q nhỏ hơn 0; \"bị nén / thực hiện công lên khí\" dẫn tới A lớn hơn 0; \"giãn nở / đẩy pit-tông đi lên\" dẫn tới A nhỏ hơn 0. Chiến thuật 2: Kiểm tra điều kiện chuyển thể trong cân bằng nhiệt. Khi thả nước đá vào nước nóng, không giả sử đá tan hết ngay. Tính Q tỏa max của nước nóng khi hạ xuống 0 độ C rồi so sánh với Q đá tăng lên 0 độ C cộng lam-đa m đá để biết cân bằng dừng ở 0 độ C (tan một phần) hay t lớn hơn 0 độ C. Chiến thuật 3: Đọc đồ thị T(t) hoặc Q(T) khi đun nóng qua nhiều giai đoạn. Đoạn nằm ngang ứng với quá trình chuyển thể ( Q bằng lam-đa m hoặc Q bằng L m ). Đoạn nghiêng ứng với quá trình tăng nhiệt độ ( Q bằng m c đen-ta T ), độ dốc càng nhỏ thì nhiệt dung m c càng lớn (lưu ý c đá khác c nước ). Chiến thuật 4: Quy đổi chuẩn đơn vị và hiệu suất nhiệt lượng kế. Đổi khối lượng về kg, công suất P ( W ), thời gian t ( s ), nếu đề cho kJ hoặc kW nhân h ( 1 kWh bằng 3 phẩy 6 nhân 10 mũ 6 J ) cần quy đổi thống nhất. Nếu có hao phí môi trường, nhân thêm hệ số hiệu suất H vào nhiệt có ích."
+    },
+    {
+      "index": 6,
+      "start": 215.48,
+      "duration": 66.49,
+      "label": "Tránh bẫy thường gặp (1/2)",
+      "narration": "BẪY 01. NHẦM DẤU CÔNG A GIỮA SÁCH MỚI (Kết nối tri thức) VÀ SÁCH CŨ. Dễ nhầm là Ghi hệ thức đen-ta U bằng Q trừ A và thay A lớn hơn 0 khi khí giãn nở.. Bản chất đúng là Chuẩn giáo dục phổ thông 2018: đen-ta U bằng A cộng Q. Hệ nhận thì dương ( A lớn hơn 0, Q lớn hơn 0 ), hệ sinh/truyền ra ngoài thì âm ( A nhỏ hơn 0, Q nhỏ hơn 0 ). BẪY 02. ĐỔI NHẦM ĐỘ BIẾN THIÊN NHIỆT ĐỘ đen-ta T SANG KELVIN. Dễ nhầm là Khi nước tăng từ 20 độ C lên 50 độ C, lại cộng thêm 273 : đen-ta T bằng 30 cộng 273 bằng 303 K.. Bản chất đúng là Khoảng biến thiên bằng nhau trên hai thang: đen-ta T( K ) bằng (t 2 cộng 273) trừ (t 1 cộng 273) bằng t 2 trừ t 1 bằng 30 K. BẪY 03. QUÊN NHIỆT LƯỢNG ĐUN ẤM / NHIỆT LƯỢNG KẾ. Dễ nhầm là Chỉ tính Q bằng m nước c nước đen-ta t dù đề cho rõ khối lượng ấm nhôm và c nhôm.. Bản chất đúng là Tổng nhiệt thu gồm cả vật chứa: Q bằng (m 1 c 1 cộng m 2 c 2 ) đen-ta t."
+    },
+    {
+      "index": 7,
+      "start": 281.97,
+      "duration": 37.78,
+      "label": "Tránh bẫy thường gặp (2/2)",
+      "narration": "BẪY 04. NHẦM 0 độ C LÀ NHIỆT ĐỘ KHÔNG ĐỔI TẤT YẾU KHÔNG CÓ NỘI NĂNG. Dễ nhầm là Cho rằng ở 0 độ C các phân tử đứng yên, nội năng bằng 0.. Bản chất đúng là 0 độ C bằng 273 K lớn hơn 0 K, phân tử vẫn chuyển động nhiệt hỗn loạn không ngừng; ngoài ra còn thế năng tương tác. BẪY 05. BỎ SÓT NHIỆT HÓA HƠI KHI TÍNH NƯỚC SÔI BAY HƠI MỘT PHẦN. Dễ nhầm là Sau khi nước đạt 100 độ C, dùng L nhân m ban đầu dù chỉ có 20 % lượng nước hóa hơi.. Bản chất đúng là Q hh bằng L nhân đen-ta m với đen-ta m chỉ là khối lượng phần đã hóa hơi (ví dụ 0 phẩy 2 m không )."
+    },
+    {
+      "index": 8,
+      "start": 319.75,
+      "duration": 17.71,
+      "label": "Tổng kết & Chặng tiếp theo",
+      "narration": "Như vậy chúng ta vừa hệ thống lại toàn bộ công thức, lưu ý giải bài tập và các bẫy thường gặp trong Ôn tập kết thúc Chương I: Vật lí nhiệt. Các em hãy chuyển sang Chặng 2 để luyện tập bộ 50 câu trắc nghiệm, 10 câu đúng sai, 20 câu trả lời ngắn và chinh phục Bài kiểm tra kết thúc chương đạt điểm cao nhất nhé!"
+    },
+    {
+      "index": 9,
+      "start": 337.46,
+      "duration": 8.14,
+      "label": "TeenSchools • Luyện thi mục tiêu 8, 9, 10 điểm",
+      "narration": "TeenSchools, hệ thống luyện thi theo mục tiêu tám, chín, mười điểm. Chúc các em học tập thật hiệu quả và chinh phục điểm cao nhất!"
+    }
+  ]
+}

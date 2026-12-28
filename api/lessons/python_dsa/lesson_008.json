@@ -1,0 +1,272 @@
+{
+  "id": 8,
+  "code": "DSA08",
+  "category": "Chương 2: Mảng, Tìm kiếm & Sắp xếp",
+  "title": "Thuật toán Sắp xếp & Tùy biến `sort(key=...)`",
+  "subtitle": "Từ Bubble/Insertion O(N²) đến Merge/Quick/Timsort O(N log N) và sắp xếp đa tiêu chí",
+  "difficulty": "Cơ bản",
+  "visualizer": "sorting_bars",
+  "big_o": {
+    "best": "Timsort / Insertion (đã sắp): O(N)",
+    "average": "Merge / Quick / Timsort: O(N log N)",
+    "worst": "Bubble / Selection / Insertion: O(N²)",
+    "space": "O(1) .. O(N)"
+  },
+  "objectives": [
+    "Hiểu bản chất và so sánh trực quan 4 thuật toán sắp xếp: Bubble Sort, Insertion Sort, Merge Sort, Quick Sort.",
+    "Sử dụng thành thạo `sort(key=lambda ...)` sắp xếp đa tiêu chí (như xếp hạng điểm giảm dần, thời gian tăng dần, tên A-Z)."
+  ],
+  "theory_sections": [
+    {
+      "heading": "1. Nhóm O(N²) vs Nhóm O(N log N)",
+      "content": "- **Bubble / Selection / Insertion Sort — O(N²):** Dễ cài đặt, trực quan, tốt khi `N ≤ 1000` hoặc mảng gần như đã sắp xếp.\n- **Merge Sort — O(N log N) luôn ổn định (Stable):** Chia đôi mảng, sắp xếp từng nửa rồi trộn lại trong O(N).\n- **Timsort (thuật toán mặc định của `list.sort()` & `sorted()` trong Python):** Kết hợp Merge Sort + Insertion Sort, **ổn định (stable)** và đạt **O(N log N)** cực nhanh!"
+    },
+    {
+      "heading": "2. Sắp xếp nhiều tiêu chí trong 1 dòng Python",
+      "content": "Ví dụ xếp hạng học sinh theo: **(1) Điểm giảm dần**, **(2) Số lỗi tăng dần**, **(3) Tên tăng dần**:\n```python\nstudents.sort(key=lambda s: (-s['score'], s['errors'], s['name']))\n```"
+    }
+  ],
+  "sample_code": "# Sắp xếp danh sách thí sinh theo điểm giảm dần, tên tăng dần\nn = int(input())\narr = []\nfor _ in range(n):\n    name, score = input().split()\n    arr.append((name, float(score)))\narr.sort(key=lambda x: (-x[1], x[0]))\nfor name, score in arr:\n    print(f'{name} {score:g}')",
+  "sample_stdin": "4\nAn 8.5\nBinh 9.0\nChi 8.5\nDung 9.0",
+  "exercises": [
+    {
+      "title": "Bài 8.1: Xếp hạng thí sinh đa tiêu chí",
+      "level": "Cơ bản",
+      "statement": "Cho N thí sinh gồm Tên (1 từ) và Điểm (số nguyên). Sắp xếp theo Điểm GIẢM DẦN; nếu điểm bằng nhau thì Tên theo thứ tự từ điển TĂNG DẦN.",
+      "input_desc": "Dòng 1: N. N dòng sau: `<Tên> <Điểm>`.",
+      "output_desc": "N dòng sau khi sắp xếp.",
+      "constraints": "1 ≤ N ≤ 10⁵ • O(N log N)",
+      "starter_code": "n = int(input())\narr = []\nfor _ in range(n):\n    name, sc = input().split()\n    arr.append((name, int(sc)))\n",
+      "hints": [
+        "Dùng `arr.sort(key=lambda x: (-x[1], x[0]))`.",
+        "Dấu trừ `-x[1]` giúp sắp xếp điểm giảm dần trong khi `x[0]` vẫn tăng dần."
+      ],
+      "test_cases": [
+        {
+          "input": "4\nAn 85\nBinh 90\nChi 85\nDung 90",
+          "expected": "Binh 90\nDung 90\nAn 85\nChi 85",
+          "label": "Test mẫu 1",
+          "hidden": false
+        },
+        {
+          "input": "3\nZed 50\nAn 50\nMinh 50",
+          "expected": "An 50\nMinh 50\nZed 50",
+          "label": "Test bằng điểm",
+          "hidden": false
+        },
+        {
+          "input": "2\nLan 100\nHoa 99",
+          "expected": "Lan 100\nHoa 99",
+          "label": "Test ẩn",
+          "hidden": true
+        },
+        {
+          "input": "1\nNam 70",
+          "expected": "Nam 70",
+          "label": "Test biên N=1",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "title": "Bài 8.2: Ghép các đoạn giao nhau (Merge Intervals)",
+      "level": "Tin học trẻ",
+      "statement": "Cho N đoạn thẳng `[l, r]` trên trục số. Hãy gộp tất cả các đoạn giao nhau hoặc chạm đầu mút thành các đoạn rời nhau tối giản và in ra theo thứ tự tăng dần.",
+      "input_desc": "Dòng 1: N. N dòng sau: hai số nguyên l, r.",
+      "output_desc": "Mỗi dòng in 1 đoạn `l r` sau khi gộp.",
+      "constraints": "1 ≤ N ≤ 10⁵ • O(N log N)",
+      "starter_code": "n = int(input())\nseg = [tuple(map(int, input().split())) for _ in range(n)]\n# Sắp xếp theo điểm đầu l tăng dần rồi gộp\n",
+      "hints": [
+        "Sắp xếp `seg.sort()` theo đầu mút trái tăng dần.",
+        "Duyệt từng đoạn `(l, r)`: nếu `merged` rỗng hoặc `l > merged[-1][1]` thì thêm mới; ngược lại cập nhật `merged[-1][1] = max(merged[-1][1], r)`."
+      ],
+      "test_cases": [
+        {
+          "input": "4\n1 3\n2 6\n8 10\n15 18",
+          "expected": "1 6\n8 10\n15 18",
+          "label": "Test mẫu 1",
+          "hidden": false
+        },
+        {
+          "input": "2\n1 4\n4 5",
+          "expected": "1 5",
+          "label": "Test chạm mút",
+          "hidden": false
+        },
+        {
+          "input": "3\n5 10\n1 12\n3 4",
+          "expected": "1 12",
+          "label": "Test bao trùm",
+          "hidden": true
+        },
+        {
+          "input": "2\n10 20\n1 5",
+          "expected": "1 5\n10 20",
+          "label": "Test rời nhau",
+          "hidden": true
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "mcq_points_per_question": 0.5,
+    "short_points_per_question": 1,
+    "mcq_questions": [
+      {
+        "id": 1,
+        "question": "Thuật toán sắp xếp mặc định trong hàm `sorted()` của Python là:",
+        "options": [
+          "Quick Sort",
+          "Bubble Sort",
+          "Timsort",
+          "Heap Sort"
+        ],
+        "level": "Biết"
+      },
+      {
+        "id": 2,
+        "question": "Độ phức tạp xấu nhất của Merge Sort là:",
+        "options": [
+          "O(N²)",
+          "O(N log N)",
+          "O(N)",
+          "O(log N)"
+        ],
+        "level": "Biết"
+      },
+      {
+        "id": 3,
+        "question": "Thuật toán sắp xếp nào thuộc nhóm O(N²)?",
+        "options": [
+          "Merge Sort",
+          "Timsort",
+          "Bubble Sort",
+          "Heap Sort"
+        ],
+        "level": "Biết"
+      },
+      {
+        "id": 4,
+        "question": "Tính \"ổn định\" (Stable) của thuật toán sắp xếp nghĩa là gì?",
+        "options": [
+          "Không bao giờ bị lỗi",
+          "Giữ nguyên thứ tự tương đối ban đầu giữa các phần tử có khóa bằng nhau",
+          "Luôn dùng O(1) bộ nhớ",
+          "Chỉ sắp xếp số nguyên"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 5,
+        "question": "Để sắp xếp list `a` theo độ dài xâu tăng dần, ta viết:",
+        "options": [
+          "a.sort(key=len)",
+          "a.sort(len)",
+          "a.sort(reverse=len)",
+          "len(a.sort())"
+        ],
+        "level": "Biết"
+      },
+      {
+        "id": 6,
+        "question": "Sự khác biệt giữa `a.sort()` và `sorted(a)` là:",
+        "options": [
+          "a.sort() sửa trực tiếp trên a (trả None); sorted(a) tạo list mới",
+          "a.sort() chậm hơn",
+          "sorted(a) chỉ dùng cho số",
+          "Không có khác biệt"
+        ],
+        "level": "Biết"
+      },
+      {
+        "id": 7,
+        "question": "Với N = 10⁵, thuật toán nào sau đây chắc chắn gây TLE?",
+        "options": [
+          "Merge Sort",
+          "Timsort",
+          "Bubble Sort",
+          "sorted()"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 8,
+        "question": "Trong bài Merge Intervals, bước ĐẦU TIÊN quan trọng nhất là:",
+        "options": [
+          "Sắp xếp các đoạn theo điểm đầu `l` tăng dần",
+          "Tính tổng độ dài các đoạn",
+          "Đảo ngược mảng",
+          "Dùng bảng băm"
+        ],
+        "level": "Hiểu"
+      }
+    ],
+    "true_false_questions": [
+      {
+        "id": 1,
+        "question": "So sánh các thuật toán sắp xếp:",
+        "items": [
+          {
+            "id": "a",
+            "text": "Merge Sort đảm bảo O(N log N) ngay cả trong trường hợp xấu nhất.",
+            "statement": "Merge Sort đảm bảo O(N log N) ngay cả trong trường hợp xấu nhất."
+          },
+          {
+            "id": "b",
+            "text": "Insertion Sort chạy trong O(N) nếu mảng ban đầu đã gần như sắp xếp.",
+            "statement": "Insertion Sort chạy trong O(N) nếu mảng ban đầu đã gần như sắp xếp."
+          },
+          {
+            "id": "c",
+            "text": "`a.sort(key=lambda x: (-x[1], x[0]))` sắp xếp x[1] giảm dần, hòa thì x[0] tăng dần.",
+            "statement": "`a.sort(key=lambda x: (-x[1], x[0]))` sắp xếp x[1] giảm dần, hòa thì x[0] tăng dần."
+          },
+          {
+            "id": "d",
+            "text": "Quick Sort luôn tốn O(N log N) trong mọi trường hợp (kể cả chọn pivot xấu).",
+            "statement": "Quick Sort luôn tốn O(N log N) trong mọi trường hợp (kể cả chọn pivot xấu)."
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "question": "Khi dùng `sorted(a, reverse=True)`:",
+        "items": [
+          {
+            "id": "a",
+            "text": "Mảng gốc `a` không bị thay đổi.",
+            "statement": "Mảng gốc `a` không bị thay đổi."
+          },
+          {
+            "id": "b",
+            "text": "Độ phức tạp vẫn là O(N log N).",
+            "statement": "Độ phức tạp vẫn là O(N log N)."
+          },
+          {
+            "id": "c",
+            "text": "Chỉ áp dụng được cho kiểu `list`.",
+            "statement": "Chỉ áp dụng được cho kiểu `list`."
+          },
+          {
+            "id": "d",
+            "text": "Kết quả trả về luôn là một `list`.",
+            "statement": "Kết quả trả về luôn là một `list`."
+          }
+        ]
+      }
+    ],
+    "short_answer_questions": [
+      {
+        "id": 1,
+        "question": "Khi gộp 3 đoạn `[1, 5]`, `[2, 3]`, `[5, 8]`, ta thu được bao nhiêu đoạn rời nhau cuối cùng?",
+        "unit": "đoạn"
+      },
+      {
+        "id": 2,
+        "question": "Nếu dùng Bubble Sort trên mảng 5 phần tử giảm dần `[5, 4, 3, 2, 1]`, cần bao nhiêu phép hoán đổi (swap)?",
+        "unit": "phép"
+      }
+    ]
+  },
+  "homework": "Tự cài đặt hàm `merge_sort(a)` bằng Python và đếm số cặp nghịch thế (Inversion Count) của mảng trong O(N log N)."
+}

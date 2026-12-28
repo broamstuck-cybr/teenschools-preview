@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "progress": [],
+  "total_checkpoint": 0,
+  "unlocked_lessons": [
+    1,
+    2
+  ],
+  "trial_lesson_ids": [
+    1,
+    2
+  ],
+  "is_guest": true,
+  "is_trial_ch1_only": true,
+  "pass_scores": {
+    "1": 6
+  }
+}

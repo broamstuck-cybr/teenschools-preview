@@ -1,0 +1,64 @@
+.pet-dock {
+  --pet-width: 68px;
+  position: fixed;
+  z-index: 45;
+  left: 24px;
+  bottom: 18px;
+  width: var(--pet-width);
+  pointer-events: auto;
+  user-select: none;
+  isolation: isolate;
+}
+html[data-pet="off"] .pet-dock,
+.pet-dock [hidden] { display: none }
+.pet-dock .pet-toggle {
+  display: block;
+  position: relative;
+  width: var(--pet-width);
+  height: calc(var(--pet-width) * 1.08);
+  padding: 0;
+  margin: 0;
+  border: 0;
+  background: transparent;
+  cursor: grab;
+  touch-action: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.pet-dock.pet-grabbed .pet-toggle { cursor: grabbing }
+.pet-dock .pet-toggle:focus-visible { outline: 2px solid #154dce; outline-offset: 4px; border-radius: 12px }
+.pet-toggle::before {
+  content: '';
+  position: absolute;
+  inset: auto 8% 2%;
+  height: 11%;
+  border-radius: 50%;
+  background: rgb(6 18 40 / 38%);
+  filter: blur(4px);
+}
+.pet-stage {
+  position: absolute;
+  inset: auto 0 -6%;
+  pointer-events: none;
+  transition: transform .18s cubic-bezier(.22,1,.36,1);
+}
+.pet-dock.pet-flip .pet-stage { transform: scaleX(-1) }
+.pet-stage canvas {
+  image-rendering: pixelated;
+  display: block;
+  filter: drop-shadow(0 2px 3px rgb(2 10 22 / .28));
+}
+.pet-stage .pet-dog { width: 100%; height: auto; transform-origin: 50% 92% }
+.pet-prop {
+  width: 31%;
+  height: auto;
+  position: absolute;
+  left: 0;
+  top: 2%;
+}
+@media (max-width: 600px) {
+  .pet-dock { --pet-width: 54px }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pet-stage { transition: none }
+}
+html[data-motion="off"] .pet-stage { transition: none }

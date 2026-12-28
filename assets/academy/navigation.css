@@ -1,0 +1,98 @@
+/* MIT · CodeFronts Mega Menu Dropdown · Pin UI Liquid Tabs */
+#top {--royal:#154dce;--wash:#e9f1ff;position:fixed;inset:0 0 auto;z-index:50;color:#0b1b39;background:#fff;border-bottom:0;backdrop-filter:none;box-shadow:0 1px #18336015;transition:box-shadow .3s}
+#top :is(a,button,summary):focus-visible {outline:2px solid var(--royal);outline-offset:2px;box-shadow:none}
+#top.compact {box-shadow:0 1px #16356d12,0 6px 22px #0b245914}
+#top:has(details[open])::before {content:"";position:absolute;inset:100% 0 auto;height:100vh;background:#02133355;pointer-events:none;animation:veil .26s both}
+@keyframes veil {from {opacity:0}}
+.bar,.brand,.tools,nav,.login,nav>a,nav summary {display:flex;align-items:center}
+.bar {height:var(--nav-height);gap:12px;justify-content:space-between;position:relative}
+.brand {gap:9px;font-size:clamp(19px,1.6vw,26px);line-height:1;font-weight:800;letter-spacing:-.06em}
+.brand b {color:var(--royal);font-weight:inherit}
+.logo-mark {width:42px;height:46px;position:relative;display:inline-block}
+.logo-mark>img {width:100%;height:auto;object-fit:contain}
+.tools {gap:10px}
+.tools .round {color:#284265;border-radius:12px;transition:background .25s}
+.tools .round:hover {color:var(--royal);background:var(--wash)}
+.login {gap:12px;min-height:44px;padding:0 19px;white-space:nowrap;color:white;border:0;backdrop-filter:none;border-radius:12px;background:linear-gradient(#225de1,#154ac2);box-shadow:inset 0 1px #ffffff40,inset 0 -2px #09266544,0 4px 10px #09318d25;font-size:14px;font-weight:660}
+.login:hover {background:#0d41b2;transform:translateY(-2px)}
+.login svg,.choices svg,.spotlight b svg {width:19px;height:19px}
+#hamburger {display:none}
+nav {height:100%;position:relative;isolation:isolate;color:#0b1b39;font-weight:620;font-size:clamp(13px,1vw,16px);letter-spacing:-.02em}
+nav details {position:static;height:auto}
+nav summary,nav>a {height:44px;padding:0 clamp(9px,1vw,19px);gap:6px;white-space:nowrap;border-radius:11px;color:#0b1b39}
+nav summary i {transition:transform .35s var(--out)}
+nav summary i svg {width:14px;height:14px}
+nav details[open] summary i {transform:rotate(180deg)}
+nav summary:hover,nav>a:hover,nav details[open] summary,nav [aria-current] {color:#1043b4}
+nav .track {position:absolute;top:calc(50% - 22px);bottom:auto;left:0;height:44px;border-radius:11px;width:var(--span);background:var(--wash);transition:transform .38s cubic-bezier(.33,1,.68,1),width .35s var(--out);transform:translateX(var(--start));pointer-events:none;z-index:-1}
+nav .track::before,nav .track::after {content:none;display:none}
+nav details:not([open]) .fly {display:none}
+nav details:last-of-type .fly {left:50%;right:auto;translate:-50% 0}
+.fly {position:absolute;top:calc(100% + 10px);left:50%;translate:-50% 0;display:grid;grid-template-columns:232px 1fr;width:min(calc(340px + var(--columns)*236px),92vw);max-width:960px;padding:12px;border:1px solid rgba(19,46,96,.08);background:white;color:#0b1b39;box-shadow:0 24px 64px #03133747,0 0 0 1px #132e600f;border-radius:22px;animation:unfold .35s cubic-bezier(.22,1,.36,1);max-height:calc(100dvh - var(--nav-height) - 28px);overflow:auto}
+@media(min-width:1024px){.fly .choices a{white-space:nowrap}}
+.fly a {white-space:normal}
+@keyframes unfold {from {opacity:0;transform:translateY(-10px) scale(.98)}}
+.spotlight,.fly a.spotlight {position:relative;display:flex;flex-direction:column;align-items:flex-start;isolation:isolate;overflow:hidden;gap:8px;padding:24px 20px;min-height:225px;color:white;background:linear-gradient(145deg,#2262e4,#0e388f 70%,#092458);border-radius:13px;letter-spacing:0}
+.fly a.spotlight:hover {background:linear-gradient(145deg,#296cf0,#103ea0 70%,#0b2a66);color:white}
+.spotlight:before {content:"";position:absolute;z-index:-1;inset:0;background:repeating-radial-gradient(ellipse 94% 68% at 109% -14%,transparent 0 14%,#a9deff4d 14.2%,transparent 14.9% 22%);mask-image:linear-gradient(210deg,black 10%,transparent 50%);transition:transform .65s var(--out)}
+.spotlight:hover:before {transform:scale(1.25)}
+.spotlight>i {margin-bottom:10px;color:#bae6fd}
+.spotlight>i svg {width:36px;height:36px;stroke-width:1.5}
+.spotlight strong {font-size:19px;letter-spacing:-.025em;line-height:1.3}
+.spotlight span {font-size:13px;color:#ecf5ff;font-weight:470;line-height:1.65}
+.spotlight b {display:flex;gap:10px;align-items:center;color:#ffdc84;margin-top:auto;padding-top:14px;font-size:14px}
+.spotlight b i,.login i,.choices a i:last-child {transition:transform .32s var(--out),opacity .25s}
+:is(.spotlight,.login):hover i:last-child {transform:translateX(4px)}
+.choices {display:grid;grid-template-columns:repeat(var(--columns),1fr);align-content:center;gap:14px;padding:12px 8px 12px 22px;font-size:14px;line-height:1.4}
+.cluster>strong {display:block;color:#546886;font-weight:660;font-size:12px;letter-spacing:.05em;text-transform:uppercase;margin:4px 10px 10px}
+.choices a {display:flex;align-items:center;gap:10px;min-height:46px;padding:7px 10px;border-radius:9px;color:#0b1b39;transition:background .22s,color .22s}
+.choices a i {color:var(--royal)}
+.choices a i:last-child {opacity:0;margin-left:auto;transform:translateX(-6px)}
+.choices a i:last-child svg {width:16px;height:16px}
+.choices a:is(:hover,:focus-visible) {color:#113ead;background:var(--wash)}
+.choices a:is(:hover,:focus-visible) i:last-child {opacity:1;transform:none}
+.resource {grid-column:1/-1;display:flex;border-top:1px solid #dde5f2;padding-top:10px;gap:16px}
+@media(max-width:1260px){
+  .tools {gap:4px}
+  .login {padding:0 14px;gap:8px;font-size:13px}
+  .brand {gap:6px}
+  .logo-mark {width:36px;height:40px}
+  nav summary,nav>a {padding-inline:8px;gap:4px}
+}
+@media(min-width:1024px) and (max-width:1139px) {
+  .bar {width:96%;gap:6px}
+  .brand {font-size:18px}
+  .login {padding:0 12px}
+  nav summary,nav>a {padding-inline:7px}
+  nav summary i svg {width:12px}
+}
+@media(max-width:1023px) {
+  #hamburger {display:grid}
+  nav {display:none;height:auto;position:absolute;top:100%;width:100%;left:0;max-height:calc(100dvh - var(--nav-height) - 14px);overflow:auto;overscroll-behavior:contain;border-radius:0 0 18px 18px;border-top:1px solid #dce5f4;background:white;box-shadow:0 18px 44px #01132e44;font-size:16px;padding:12px}
+  .menu-open nav {display:block;animation:unfold .28s var(--out)}
+  nav summary,nav>a {padding-inline:12px;justify-content:space-between;min-height:50px}
+  nav .track {display:none}
+  .fly {position:static;translate:none;width:100%;box-shadow:none;max-height:none;overflow:visible;padding:0;background:#f4f7fc;grid-template-columns:1fr;border-radius:14px}
+  .spotlight {min-height:auto;display:grid;grid-template-columns:auto 1fr auto;align-items:center;padding:16px;gap:12px}
+  .spotlight span,.spotlight b {display:none}
+  .spotlight strong {font-size:16px}
+  .spotlight>i {margin:0}
+  .spotlight>i svg {width:24px;height:24px}
+  .spotlight::after {content:"";width:10px;height:10px;border:solid white;border-width:2px 2px 0 0;transform:rotate(45deg)}
+  .choices {padding:16px 10px;gap:8px;grid-template-columns:repeat(auto-fit,minmax(186px,1fr))}
+  .choices a i:last-child {opacity:1;transform:none}
+  .resource {flex-wrap:wrap;gap:0}
+}
+@media(max-width:700px){
+  .bar,.tools {gap:2px}
+  .brand {font-size:17px;gap:5px}
+  .logo-mark {width:32px;height:34px}
+  .bar .round {width:40px}
+  .login {min-height:40px;font-size:12px;padding:0 14px}
+  .login i {display:none}
+}
+@media(max-width:380px){
+  .brand {font-size:14px}
+  .bar .round {width:34px}
+  .login {padding:0 9px;font-size:11px}
+}

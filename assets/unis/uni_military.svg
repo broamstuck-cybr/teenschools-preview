@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <linearGradient id="milGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#b91c1c"/>
+      <stop offset="100%" stop-color="#7f1d1d"/>
+    </linearGradient>
+  </defs>
+  <circle cx="50" cy="50" r="46" fill="url(#milGrad)"/>
+  <circle cx="50" cy="50" r="42" fill="none" stroke="#eab308" stroke-width="2.5" opacity="0.8"/>
+  <!-- Gold Star in center -->
+  <polygon points="50,22 55,36 70,36 58,45 62,60 50,51 38,60 42,45 30,36 45,36" fill="#facc15" stroke="#ca8a04" stroke-width="1.5"/>
+  <circle cx="50" cy="42" r="24" fill="none" stroke="#facc15" stroke-width="2" opacity="0.4"/>
+  <text x="50" y="85" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="9" fill="#facc15" letter-spacing="0.5">QUÂN ĐỘI</text>
+</svg>

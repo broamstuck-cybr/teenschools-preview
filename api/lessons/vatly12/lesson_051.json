@@ -1,0 +1,406 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 51,
+    "number": 12,
+    "number_label": "Đề số 12",
+    "lesson_type": "mock_exam",
+    "chapter_index": 0,
+    "category": "BỘ ĐỀ ÔN TẬP CUỐI KỲ 1",
+    "title": "Đề ôn tập Cuối kỳ 1 - Vật lý 12 - Đề số 12",
+    "subtitle": "28 câu chuẩn Bộ GD&ĐT (50% Chương I • 50% Chương II) — 50 phút",
+    "theory_sections": [],
+    "method_types": [],
+    "sample_exercises": [],
+    "practice_exercises": [],
+    "homework": {
+      "essay_exercises": [],
+      "exam": null
+    },
+    "exam": {
+      "title": "Đề ôn tập Cuối kỳ 1 - Vật lý 12 - Đề số 12",
+      "time_limit_minutes": 50,
+      "mcq_points_per_question": 0.25,
+      "short_points_per_question": 0.25,
+      "mcq_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Cấu trúc của chất & Sự chuyển thể",
+          "question": "Đơn vị của áp suất Pa được biểu diễn theo các đơn vị cơ bản là $kg^{a}\\cdot m^{b}$ . $s^{c}$ . Giá trị của $a,b$ và c lần lượt là",
+          "options": [
+            "$a=1, b=-1,c=2$ .",
+            "$a=1, b=-3,c=-2$ .",
+            "$a=2, b=3,c=-2$ .",
+            "$a=1, b=-1,c=-2$ ."
+          ],
+          "image": ""
+        },
+        {
+          "id": 102,
+          "level": "Hiểu",
+          "topic": "Cấu trúc của chất. Sự chuyển thể",
+          "question": "Một chất rắn kết tinh được cung cấp nhiệt với công suất không đổi $500\\text{ W}$. Quá trình nóng chảy kéo dài $8$ phút. Nhiệt lượng chất nhận trong quá trình nóng chảy bằng",
+          "options": [
+            "$4\\text{ kJ}$.",
+            "$120\\text{ kJ}$.",
+            "$240\\text{ kJ}$.",
+            "$480\\text{ kJ}$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 103,
+          "level": "Nhận biết",
+          "topic": "Nội năng & Định luật I NĐLH",
+          "question": "Người ta thực hiện công $400\\text{ J}$ để nén khí trong xilanh, khí tỏa ra môi trường nhiệt lượng $40\\text{ J}$. Nội năng của khí tăng thêm bằng",
+          "options": [
+            "$440\\text{ J}$.",
+            "$40\\text{ J}$.",
+            "$400\\text{ J}$.",
+            "$360\\text{ J}$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 104,
+          "level": "Nhận biết",
+          "topic": "Nhiệt độ. Thang nhiệt độ – Nhiệt kế",
+          "question": "Nhiệt độ của một vật là $52\\,^\\circ\\text{C}$. Lấy $T(\\text{K}) = t(^\\circ\\text{C})+273$. Nhiệt độ của vật theo thang Kelvin bằng",
+          "options": [
+            "$325\\text{ K}$.",
+            "$221\\text{ K}$.",
+            "$425\\text{ K}$.",
+            "$650\\text{ K}$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 105,
+          "level": "Vận dụng",
+          "topic": "Nhiệt dung riêng",
+          "question": "Trộn $2\\text{ kg}$ nước ở $80\\,^\\circ\\text{C}$ với $2\\text{ kg}$ nước ở $20\\,^\\circ\\text{C}$, bỏ qua mất mát nhiệt. Nhiệt độ khi cân bằng nhiệt bằng",
+          "options": [
+            "$51\\,^\\circ\\text{C}$.",
+            "$50\\,^\\circ\\text{C}$.",
+            "$60\\,^\\circ\\text{C}$.",
+            "$100\\,^\\circ\\text{C}$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 106,
+          "level": "Hiểu",
+          "topic": "Nhiệt nóng chảy riêng",
+          "question": "Nhiệt nóng chảy riêng của nước đá là $3{,}34\\cdot 10^5\\text{ J/kg}$. Nhiệt lượng cần để làm nóng chảy hoàn toàn $0{,}2\\text{ kg}$ nước đá ở $0\\,^\\circ\\text{C}$ bằng",
+          "options": [
+            "$6{,}68\\text{ kJ}$.",
+            "$1671\\text{ kJ}$.",
+            "$66{,}8\\text{ kJ}$.",
+            "$134\\text{ kJ}$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 107,
+          "level": "Nhận biết",
+          "topic": "Cấu trúc của chất & Sự chuyển thể",
+          "question": "Một khối khí nhận nhiệt lượng $320\\text{ J}$ và thực hiện công $60\\text{ J}$ lên môi trường. Độ biến thiên nội năng của khối khí bằng",
+          "options": [
+            "$380\\text{ J}$.",
+            "$60\\text{ J}$.",
+            "$320\\text{ J}$.",
+            "$260\\text{ J}$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 108,
+          "level": "Vận dụng",
+          "topic": "Nhiệt độ & Thang nhiệt độ",
+          "question": "Bọt khí từ đáy hồ sâu $4\\text{ m}$ nổi lên mặt nước, nhiệt độ không đổi. Lấy áp suất khí quyển $10^5\\text{ Pa}$, $\\rho g = 10^4\\text{ N/m}^3$. Tỉ số giữa thể tích bọt khí ở mặt nước và ở đáy hồ bằng",
+          "options": [
+            "$1{,}4$.",
+            "$0{,}4$.",
+            "$4$.",
+            "$2{,}4$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 109,
+          "level": "Vận dụng",
+          "topic": "Mô hình động học chất khí",
+          "question": "Một bình dung tích $5$ lít chứa $2\\text{ mol}$ khí, lấy $N_A = 6{,}02\\cdot 10^{23}\\text{ mol}^{-1}$. Mật độ phân tử khí trong bình viết dưới dạng $X\\cdot 10^{25}\\text{ phân tử/m}^3$. Giá trị của $X$ bằng",
+          "options": [
+            "$2{,}41$.",
+            "$24{,}08$.",
+            "$15{,}05$.",
+            "$12{,}04$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 110,
+          "level": "Hiểu",
+          "topic": "Định luật Boyle",
+          "question": "Nén đẳng nhiệt một khối khí ở áp suất $3\\text{ atm}$ sao cho thể tích giảm từ $8$ lít đi $4$ lít. Áp suất của khí sau khi nén bằng",
+          "options": [
+            "$1{,}5\\text{ atm}$.",
+            "$4{,}5\\text{ atm}$.",
+            "$6\\text{ atm}$.",
+            "$12\\text{ atm}$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 111,
+          "level": "Nhận biết",
+          "topic": "Bài tập khí lí tưởng",
+          "question": "Trong chu trình biến đổi, trạng thái cuối của khí",
+          "options": [
+            "có áp suất gấp đôi trạng thái đầu.",
+            "có thể tích bằng 0.",
+            "có nhiệt độ thấp hơn trạng thái đầu.",
+            "trùng với trạng thái đầu."
+          ],
+          "image": ""
+        },
+        {
+          "id": 112,
+          "level": "Nhận biết",
+          "topic": "Phương trình trạng thái KLT",
+          "question": "Giá trị hằng số khí lí tưởng trong hệ SI là",
+          "options": [
+            "$8{,}31\\text{ J/(mol}\\cdot\\text{K)}$.",
+            "$1{,}38\\cdot 10^{-23}\\text{ J/K}$.",
+            "$6{,}02\\cdot 10^{23}\\text{ mol}^{-1}$.",
+            "$9{,}81\\text{ m/s}^2$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 13,
+          "level": "Vận dụng",
+          "topic": "Phương trình trạng thái KLT",
+          "question": "Trước khi nén, hỗn hợp khí trong xi lanh của một động cơ có áp suất 0,8 at, nhiệt độ 50 °C. Sau khi nén, thể tích giảm 80%, áp suất bằng 8 at. Nhiệt độ khí sau khi nén bằng",
+          "options": [
+            "373 °C.",
+            "392 °C.",
+            "350 °C.",
+            "353 °C."
+          ],
+          "image": ""
+        },
+        {
+          "id": 114,
+          "level": "Nhận biết",
+          "topic": "Định luật Boyle",
+          "question": "Hệ thức giữa áp suất $p$, mật độ phân tử $\\mu$ và động năng tịnh tiến trung bình của phân tử là",
+          "options": [
+            "$p = \\dfrac{3}{2}\\mu\\overline{E_đ}$.",
+            "$p = \\dfrac{2}{3}\\mu\\overline{E_đ}$.",
+            "$p = \\mu\\overline{E_đ}$.",
+            "$p = \\dfrac{1}{3}\\mu\\overline{E_đ}$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 115,
+          "level": "Hiểu",
+          "topic": "Định luật Boyle",
+          "question": "Khí lí tưởng dãn nở đẳng áp ở áp suất $3\\cdot 10^5\\text{ Pa}$ từ thể tích $4$ lít đến $8$ lít. Công khí thực hiện bằng",
+          "options": [
+            "$2400\\text{ J}$.",
+            "$3600\\text{ J}$.",
+            "$1200\\text{ J}$.",
+            "$120\\text{ J}$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 116,
+          "level": "Nhận biết",
+          "topic": "Bài tập khí lí tưởng",
+          "question": "Không khí bị giam trong ống nghiệm úp ngược được nhấn chìm từ từ xuống nước thì áp suất khí",
+          "options": [
+            "giảm.",
+            "không đổi.",
+            "bằng 0.",
+            "tăng."
+          ],
+          "image": ""
+        },
+        {
+          "id": 17,
+          "level": "Vận dụng",
+          "topic": "Cấu trúc của chất & Sự chuyển thể",
+          "question": "Biết nhiệt hoá hơi riêng của nước là $2{,}3\\cdot 10^6\\text{ J/kg}$. Nhiệt lượng cần để hoá hơi hoàn toàn $200\\text{ g}$ nước ở $100\\ ^\\circ\\text{C}$ là",
+          "options": [
+            "$4600\\text{ kJ}$.",
+            "$46\\text{ kJ}$.",
+            "$230\\text{ kJ}$.",
+            "$460\\text{ kJ}$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 18,
+          "level": "Vận dụng",
+          "topic": "Cấu trúc của chất & Sự chuyển thể",
+          "question": "Một bọt khí nổi từ đáy hồ, nơi có áp suất $2\\text{ atm}$, lên mặt hồ có áp suất $1\\text{ atm}$. Coi nhiệt độ không đổi, thể tích bọt khí",
+          "options": [
+            "tăng 4 lần.",
+            "tăng 2 lần.",
+            "không đổi.",
+            "giảm 2 lần."
+          ],
+          "image": ""
+        }
+      ],
+      "true_false_questions": [
+        {
+          "level": "Hiểu",
+          "question": "Một học sinh bố trí thí nghiệm đo nhiệt dung riêng của nước như hình vẽ với $m = 0{,}25\\text{ kg}$ nước, dây điện trở công suất ổn định $P = 20\\text{ W}$ (bỏ qua hao phí nhiệt ra bình nhiệt lượng kế và môi trường). Sau $210\\text{ s}$ đun, nhiệt độ nước tăng từ $25^{\\circ}\\text{C}$ lên $29^{\\circ}\\text{C}$. Xét các kết luận sau:",
+          "image": "assets/vatly12/ck1/svg_vl12_03_specific_heat_exp.svg?v=1798279507",
+          "items": [
+            {
+              "id": "a",
+              "text": "Oát kế dùng để đo công suất tiêu thụ của dây điện trở đốt nóng."
+            },
+            {
+              "id": "b",
+              "text": "Nhiệt lượng nước nhận được trong $210\\text{ s}$ là $2100\\text{ J}$."
+            },
+            {
+              "id": "c",
+              "text": "Giá trị nhiệt dung riêng của nước tính từ số liệu thí nghiệm là $4200\\text{ J/(kg.K)}$."
+            },
+            {
+              "id": "d",
+              "text": "Trong thực tế nếu có nhiệt tỏa ra môi trường ngoài thì giá trị $c$ tính theo $P t / (m\\Delta T)$ sẽ lớn hơn giá trị chuẩn."
+            }
+          ],
+          "id": 1
+        },
+        {
+          "id": 102,
+          "level": "Vận dụng",
+          "topic": "Nhiệt hóa hơi riêng",
+          "question": "Đun $2\\text{ kg}$ nước từ $25\\,^\\circ\\text{C}$ đến khi hóa hơi hoàn toàn ở $100\\,^\\circ\\text{C}$. Lấy $c = 4{,}2\\text{ kJ/(kg}\\cdot\\text{K)}$, $L = 2260\\text{ kJ/kg}$.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Nhiệt lượng để đưa nước đến $100\\,^\\circ\\text{C}$ là $630\\text{ kJ}$."
+            },
+            {
+              "id": "b",
+              "text": "Nhiệt lượng để hóa hơi hoàn toàn nước ở $100\\,^\\circ\\text{C}$ nhỏ hơn nhiệt lượng làm nóng nước đến sôi."
+            },
+            {
+              "id": "c",
+              "text": "Tổng nhiệt lượng cần cung cấp là $5150\\text{ kJ}$."
+            },
+            {
+              "id": "d",
+              "text": "Trong khi sôi ở áp suất không đổi, nhiệt độ của nước tiếp tục tăng."
+            }
+          ],
+          "image": ""
+        },
+        {
+          "level": "Hiểu",
+          "question": "Một lốp xe ô tô có thể tích không đổi chứa không khí ở nhiệt độ $27^{\\circ}\\text{C}$ ($300\\text{ K}$) và áp suất $2{,}4\\cdot 10^5\\text{ Pa}$. Sau khi xe chạy đường dài trên cao tốc, nhiệt độ không khí trong lốp tăng lên đến $57^{\\circ}\\text{C}$ ($330\\text{ K}$). Coi không khí là khí lí tưởng và thể tích lốp không đổi. Xét các nhận định sau:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Nhiệt độ tuyệt đối ban đầu của khí trong lốp là $300\\text{ K}$."
+            },
+            {
+              "id": "b",
+              "text": "Khi nhiệt độ lốp tăng lên $57^{\\circ}\\text{C}$, áp suất trong lốp giảm xuống còn $2{,}18\\cdot 10^5\\text{ Pa}$."
+            },
+            {
+              "id": "c",
+              "text": "Áp suất khí trong lốp ở $57^{\\circ}\\text{C}$ bằng $2{,}64\\cdot 10^5\\text{ Pa}$."
+            },
+            {
+              "id": "d",
+              "text": "Nếu bơm lốp quá căng trước khi đi xa trời nắng nóng, áp suất tăng cao có nguy cơ gây nổ lốp."
+            }
+          ],
+          "id": 3
+        },
+        {
+          "id": 104,
+          "level": "Nhận biết",
+          "topic": "Áp suất khí theo MĐHPT",
+          "question": "Một bình kín chứa khí lí tưởng ở nhiệt độ $250\\text{ K}$. Tăng nhiệt độ của khí lên $4$ lần. Lấy hằng số Boltzmann $1{,}38\\cdot 10^{-23}\\text{ J/K}$.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Động năng tịnh tiến trung bình của phân tử lúc đầu là $3{,}45\\cdot 10^{-21}\\text{ J}$."
+            },
+            {
+              "id": "b",
+              "text": "Động năng tịnh tiến trung bình của phân tử tăng $4$ lần."
+            },
+            {
+              "id": "c",
+              "text": "Áp suất của khí tăng $4$ lần."
+            },
+            {
+              "id": "d",
+              "text": "Mật độ phân tử khí trong bình tăng $4$ lần."
+            }
+          ],
+          "image": ""
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 101,
+          "level": "Nhận biết",
+          "topic": "Nhiệt độ & Thang nhiệt độ",
+          "question": "Một chất khí có nhiệt độ $400\\text{ K}$. Lấy $T(\\text{K}) = t(^\\circ\\text{C})+273$. Nhiệt độ này theo thang Celsius bằng bao nhiêu $^\\circ\\text{C}$?",
+          "image": ""
+        },
+        {
+          "id": 102,
+          "level": "Vận dụng",
+          "topic": "Nhiệt nóng chảy riêng",
+          "question": "Một lò điện công suất có ích $668\\text{ W}$ làm nóng chảy nước đá ở $0\\,^\\circ\\text{C}$, nhiệt nóng chảy riêng $334\\text{ kJ/kg}$. Khối lượng nước đá tan trong $200\\text{ s}$ bằng bao nhiêu $\\text{g}$?",
+          "image": ""
+        },
+        {
+          "id": 3,
+          "level": "Vận dụng",
+          "topic": "Nhiệt nóng chảy riêng",
+          "question": "Thả $150\\text{ g}$ nước đá ở $0^\\circ\\text{C}$ vào $300\\text{ g}$ nước ở $50^\\circ\\text{C}$. Cho $c = 4200\\text{ J/(kg}\\cdot\\text{K)}$ và nhiệt nóng chảy riêng $\\lambda = 3{,}36\\times 10^5\\text{ J/kg}$. Nhiệt độ khi cân bằng nhiệt của hỗn hợp bằng bao nhiêu °C (làm tròn 1 chữ số thập phân)?",
+          "image": ""
+        },
+        {
+          "id": 104,
+          "level": "Hiểu",
+          "topic": "Mô hình động học chất khí",
+          "question": "Khí oxygen có khối lượng mol $32\\text{ g/mol}$. Số mol của $16\\text{ g}$ khí oxygen bằng bao nhiêu $\\text{mol}$?",
+          "image": ""
+        },
+        {
+          "level": "Nhận biết",
+          "question": "Một khối khí lí tưởng có thể tích $6\\text{ lít}$ ở áp suất $2\\text{ atm}$. Nén đẳng nhiệt khối khí đó đến thể tích $1{,}5\\text{ lít}$ thì áp suất khí bằng bao nhiêu atm?",
+          "id": 5
+        },
+        {
+          "id": 106,
+          "level": "Hiểu",
+          "topic": "Quá trình đẳng tích",
+          "question": "Lốp xe chứa khí ở $27\\,^\\circ\\text{C}$, áp suất $3\\text{ atm}$. Khi xe chạy, khí trong lốp nóng lên đến $42\\,^\\circ\\text{C}$, thể tích lốp không đổi. Áp suất khí trong lốp bằng bao nhiêu $\\text{atm}$?",
+          "image": ""
+        }
+      ]
+    }
+  },
+  "media": null,
+  "pass_score": 7.5
+}

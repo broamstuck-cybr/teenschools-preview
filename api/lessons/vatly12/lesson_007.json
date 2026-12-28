@@ -1,0 +1,882 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 7,
+    "number": 7,
+    "number_label": "Bài 7",
+    "lesson_type": "lesson",
+    "chapter_index": 1,
+    "slug": "bai-7-vatly12",
+    "category": "CHƯƠNG I: VẬT LÍ NHIỆT",
+    "title": "Bài tập về Vật lí nhiệt",
+    "subtitle": "Tổng hợp vận dụng Định luật I NĐLH, cân bằng nhiệt nhiều pha, đồ thị chuyển thể và hiệu suất nhiệt (SGK KNTT — Bài 7)",
+    "theory_sections": [
+      {
+        "heading": "1. Sơ đồ giải bài toán nhiệt học tổng hợp nhiều quá trình",
+        "content": "<div class=\"p-4 rounded-xl bg-slate-950/75 border border-slate-800 space-y-2.5\">\n<p>Một quá trình biến đổi nhiệt độ và chuyển thể tổng quát luôn tuân theo trình tự chuẩn:</p><div class=\"p-3 rounded-lg bg-sky-950/35 border border-sky-700/40 text-center my-2\">$$\\text{Rắn }(t_1) \\xrightarrow{c_r} \\text{Rắn }(t_{\\text{nc}}) \\xrightarrow{\\lambda} \\text{Lỏng }(t_{\\text{nc}}) \\xrightarrow{c_l} \\text{Lỏng }(t_{\\text{s}}) \\xrightarrow{L} \\text{Hơi }(t_{\\text{s}})$$</div>\n<ul class=\"list-disc pl-5 space-y-1\">\n<li>Nếu dùng nguồn điện / nhiên liệu: $Q_{\\text{ích}} = H \\cdot P \\cdot t = H \\cdot q \\cdot m_{\\text{nhiên liệu}}$.</li>\n<li>Nếu có va chạm cơ học: $\\Delta U = A + Q$ hoặc $Q_{\\text{ích}} = H \\cdot (W_{\\text{đầu}} - W_{\\text{sau}})$.</li>\n</ul></div>"
+      },
+      {
+        "heading": "2. Phân tích đồ thị nhiệt độ – nhiệt lượng hoặc nhiệt độ – thời gian",
+        "content": "<div class=\"p-4 rounded-xl bg-slate-950/75 border border-slate-800 space-y-2.5\">\n<p>Khi nguồn nhiệt cung cấp công suất $P$ không đổi: $Q = P \\cdot \\tau$. Trên đồ thị $T(\\tau)$, hệ số góc của mỗi đoạn nghiêng tỉ lệ nghịch với nhiệt dung $m c$:</p><div class=\"p-3 rounded-lg bg-sky-950/35 border border-sky-700/40 text-center my-2\">$$\\frac{\\Delta T_1}{\\Delta \\tau_1} = \\frac{P}{m c_1} \\;;\\quad \\frac{\\lambda}{c_1} = \\frac{\\Delta \\tau_{\\text{ngang}}}{\\Delta \\tau_{\\text{nghiêng}}/\\Delta T}$$</div></div>"
+      }
+    ],
+    "method_types": [
+      {
+        "id": 1,
+        "type_number": 1,
+        "type_title": "Dạng 1: Bài toán cân bằng nhiệt tổng hợp 3 thể (Đá – Nước – Hơi)",
+        "method_html": "<ul class='list-disc pl-5 space-y-1'><li>Tính lần lượt các ngưỡng nhiệt chuyển pha: $Q_{\\text{đá}\\to 0^\\circ\\text{C}}$, $Q_{\\text{tan hết}}$, $Q_{\\text{hơi ngưng tụ}}$.</li><li>So sánh $Q_{\\text{thu}}$ và $Q_{\\text{tỏa}}$ tại các điểm nút $0^\\circ\\text{C}$ và $100^\\circ\\text{C}$ để xác định đúng trạng thái cuối cùng.</li></ul>",
+        "example": {
+          "title": "Ví dụ 1",
+          "badge": "Vận dụng",
+          "question": "Cho $200\\text{ g}$ nước đá ở $-10^\\circ\\text{C}$ vào một bình cách nhiệt rồi dẫn từ từ $50\\text{ g}$ hơi nước ở $100^\\circ\\text{C}$ vào. Cho $c_{\\text{đá}} = 2100$, $c_{\\text{nước}} = 4200\\text{ J/(kg}\\cdot\\text{K)}$, $\\lambda = 3{,}36\\times 10^5$, $L = 2{,}26\\times 10^6\\text{ J/kg}$. Tính nhiệt độ cân bằng cuối cùng.",
+          "solution": "<p>• Nhiệt lượng đá cần để lên $0^\\circ\\text{C}$ và tan hết: $Q_{\\text{đá}} = 0{,}2\\cdot 2100\\cdot 10 + 0{,}2\\cdot 3{,}36\\times 10^5 = 4200 + 67200 = 71\\,400\\text{ J}$.<br>• Nhiệt lượng hơi nước tỏa ra khi ngưng tụ hết ở $100^\\circ\\text{C}$: $Q_{\\text{hơi}} = 0{,}05\\cdot 2{,}26\\times 10^6 = 113\\,000\\text{ J} > 71\\,400\\text{ J}$ (nên đá tan hết).<br>• Mặt khác nhiệt cần để $0{,}2\\text{ kg}$ nước tan từ $0^\\circ\\text{C}$ lên $100^\\circ\\text{C}$ là $0{,}2\\cdot 4200\\cdot 100 = 84\\,000\\text{ J} \\Rightarrow 71400 + 84000 = 155\\,400 > 113\\,000$, nên toàn bộ hơi ngưng tụ hết thành nước!<br>Phương trình cân bằng: $71\\,400 + 0{,}2\\cdot 4200\\, t = 113\\,000 + 0{,}05\\cdot 4200(100 - t) \\Leftrightarrow 840t + 210t = 113000 + 21000 - 71400 \\Leftrightarrow 1050t = 62600 \\Rightarrow t \\approx 59{,}62^\\circ\\text{C}$.</p>"
+        }
+      },
+      {
+        "id": 2,
+        "type_number": 2,
+        "type_title": "Dạng 2: Đọc tỉ số $\\lambda / c$ hoặc công suất từ đồ thị $T(\\tau)$",
+        "method_html": "<ul class='list-disc pl-5 space-y-1'><li>Vì công suất $P$ không đổi nên $Q = P \\cdot \\tau$, mọi tỉ số nhiệt lượng ở hai đoạn đồ thị bằng đúng tỉ số khoảng thời gian $\\Delta \\tau$ tương ứng!</li></ul>",
+        "example": {
+          "title": "Ví dụ 2",
+          "badge": "Vận dụng",
+          "question": "Một mẫu chất rắn được nung nóng bằng nguồn công suất không đổi $P$. Từ phút $0$ đến phút $4$ nhiệt độ tăng đều từ $20^\\circ\\text{C}$ lên $60^\\circ\\text{C}$; từ phút $4$ đến phút $10$ nhiệt độ không đổi ở $60^\\circ\\text{C}$ cho đến khi nóng chảy hoàn toàn. Biết nhiệt dung riêng ở thể rắn $c = 400\\text{ J/(kg}\\cdot\\text{K)}$, tính nhiệt nóng chảy riêng $\\lambda$.",
+          "solution": "<p>Ta có $\\frac{Q_{\\text{nc}}}{Q_{\\text{tăng}}} = \\frac{\\Delta \\tau_{\\text{nc}}}{\\Delta \\tau_{\\text{tăng}}} \\Rightarrow \\frac{\\lambda m}{m c \\Delta T} = \\frac{10 - 4}{4 - 0} = 1{,}5$.<br>Suy ra $\\lambda = 1{,}5 \\cdot c \\cdot \\Delta T = 1{,}5 \\cdot 400 \\cdot (60 - 20) = 24\\,000\\text{ J/kg}$.</p>"
+        }
+      }
+    ],
+    "sample_exercises": [
+      {
+        "title": "Ví dụ 1",
+        "badge": "Vận dụng",
+        "question": "Cho $200\\text{ g}$ nước đá ở $-10^\\circ\\text{C}$ vào một bình cách nhiệt rồi dẫn từ từ $50\\text{ g}$ hơi nước ở $100^\\circ\\text{C}$ vào. Cho $c_{\\text{đá}} = 2100$, $c_{\\text{nước}} = 4200\\text{ J/(kg}\\cdot\\text{K)}$, $\\lambda = 3{,}36\\times 10^5$, $L = 2{,}26\\times 10^6\\text{ J/kg}$. Tính nhiệt độ cân bằng cuối cùng.",
+        "solution": "<p>• Nhiệt lượng đá cần để lên $0^\\circ\\text{C}$ và tan hết: $Q_{\\text{đá}} = 0{,}2\\cdot 2100\\cdot 10 + 0{,}2\\cdot 3{,}36\\times 10^5 = 4200 + 67200 = 71\\,400\\text{ J}$.<br>• Nhiệt lượng hơi nước tỏa ra khi ngưng tụ hết ở $100^\\circ\\text{C}$: $Q_{\\text{hơi}} = 0{,}05\\cdot 2{,}26\\times 10^6 = 113\\,000\\text{ J} > 71\\,400\\text{ J}$ (nên đá tan hết).<br>• Mặt khác nhiệt cần để $0{,}2\\text{ kg}$ nước tan từ $0^\\circ\\text{C}$ lên $100^\\circ\\text{C}$ là $0{,}2\\cdot 4200\\cdot 100 = 84\\,000\\text{ J} \\Rightarrow 71400 + 84000 = 155\\,400 > 113\\,000$, nên toàn bộ hơi ngưng tụ hết thành nước!<br>Phương trình cân bằng: $71\\,400 + 0{,}2\\cdot 4200\\, t = 113\\,000 + 0{,}05\\cdot 4200(100 - t) \\Leftrightarrow 840t + 210t = 113000 + 21000 - 71400 \\Leftrightarrow 1050t = 62600 \\Rightarrow t \\approx 59{,}62^\\circ\\text{C}$.</p>"
+      },
+      {
+        "title": "Ví dụ 2",
+        "badge": "Vận dụng",
+        "question": "Một mẫu chất rắn được nung nóng bằng nguồn công suất không đổi $P$. Từ phút $0$ đến phút $4$ nhiệt độ tăng đều từ $20^\\circ\\text{C}$ lên $60^\\circ\\text{C}$; từ phút $4$ đến phút $10$ nhiệt độ không đổi ở $60^\\circ\\text{C}$ cho đến khi nóng chảy hoàn toàn. Biết nhiệt dung riêng ở thể rắn $c = 400\\text{ J/(kg}\\cdot\\text{K)}$, tính nhiệt nóng chảy riêng $\\lambda$.",
+        "solution": "<p>Ta có $\\frac{Q_{\\text{nc}}}{Q_{\\text{tăng}}} = \\frac{\\Delta \\tau_{\\text{nc}}}{\\Delta \\tau_{\\text{tăng}}} \\Rightarrow \\frac{\\lambda m}{m c \\Delta T} = \\frac{10 - 4}{4 - 0} = 1{,}5$.<br>Suy ra $\\lambda = 1{,}5 \\cdot c \\cdot \\Delta T = 1{,}5 \\cdot 400 \\cdot (60 - 20) = 24\\,000\\text{ J/kg}$.</p>"
+      }
+    ],
+    "practice_exercises": [
+      {
+        "id": 1,
+        "type_number": 1,
+        "level": "Hiểu",
+        "title": "Bài 1: Cân bằng nhiệt giữa hai chất lỏng và nhiệt lượng kế",
+        "description": "Đổ $250\\text{ g}$ nước ở $15^\\circ\\text{C}$ vào $500\\text{ g}$ nước ở $75^\\circ\\text{C}$ đựng trong nhiệt lượng kế nhôm nặng $200\\text{ g}$ (ban đầu cũng ở $75^\\circ\\text{C}$). Cho $c_{\\text{nước}} = 4200$, $c_{\\text{Al}} = 880\\text{ J/(kg}\\cdot\\text{K)}$. Tính nhiệt độ cân bằng.",
+        "hint": "Nước 15°C thu nhiệt; nước 75°C và nhiệt lượng kế 75°C cùng tỏa nhiệt."
+      },
+      {
+        "id": 2,
+        "type_number": 2,
+        "level": "Vận dụng",
+        "title": "Bài 2: Hiệu suất bếp cồn đun nóng chảy băng",
+        "description": "Đốt hết $10\\text{ g}$ cồn có năng suất tỏa nhiệt $q = 2{,}7\\times 10^7\\text{ J/kg}$ để đun một khối băng $300\\text{ g}$ ở $0^\\circ\\text{C}$ ($\\lambda = 3{,}36\\times 10^5\\text{ J/kg}$). Kết quả làm băng tan hết và nước lên tới $30^\\circ\\text{C}$ ($c = 4200\\text{ J/(kg}\\cdot\\text{K)}$). Tính hiệu suất của bếp.",
+        "hint": "H = Q_ích / (q.m_cồn)."
+      }
+    ],
+    "exam": {
+      "title": "Bài kiểm tra kết thúc Bài 7: Bài tập về Vật lí nhiệt (28 câu — 50 phút)",
+      "time_limit_minutes": 50,
+      "mcq_points_per_question": 0.25,
+      "tf_points_per_question": 1,
+      "short_points_per_question": 0.25,
+      "mcq_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Cấu trúc của chất & Sự chuyển thể",
+          "question": "Tính chất nào sau đây không phải là của phân tử ở thể khí?",
+          "options": [
+            "Giữa các phân tử có khoảng cách.",
+            "Chuyển động không ngừng.",
+            "Có lúc đứng yên, có lúc chuyển động.",
+            "Chuyển động càng nhanh thì nhiệt độ của vật càng cao."
+          ],
+          "image": ""
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "topic": "Cấu trúc của chất & Sự chuyển thể",
+          "question": "Quá trình một chất chuyển từ thể rắn sang thể lỏng được gọi là quá trình",
+          "options": [
+            "nóng chảy.",
+            "hóa hơi.",
+            "đông đặc.",
+            "ngưng tụ."
+          ],
+          "image": ""
+        },
+        {
+          "id": 3,
+          "level": "Nhận biết",
+          "topic": "Cấu trúc của chất & Sự chuyển thể",
+          "question": "Quá trình một chất chuyển từ thể khí (hơi) sang thể lỏng được gọi là quá trình",
+          "options": [
+            "hóa hơi.",
+            "ngưng tụ.",
+            "đông đặc.",
+            "nóng chảy."
+          ],
+          "image": ""
+        },
+        {
+          "id": 4,
+          "level": "Nhận biết",
+          "topic": "Cấu trúc của chất & Sự chuyển thể",
+          "question": "Quá trình một chất chuyển từ thể rắn sang thể khí được gọi là quá trình",
+          "options": [
+            "thăng hoa.",
+            "ngưng kết.",
+            "nóng chảy.",
+            "hóa hơi."
+          ],
+          "image": ""
+        },
+        {
+          "id": 105,
+          "level": "Nhận biết",
+          "topic": "Cấu trúc của chất & Sự chuyển thể",
+          "question": "Đặc điểm nào sau đây là của chất lỏng?",
+          "options": [
+            "Có hình dạng và thể tích riêng xác định.",
+            "Có thể tích xác định nhưng không có hình dạng riêng.",
+            "Không có thể tích riêng, dễ nén.",
+            "Các phân tử đứng yên hoàn toàn."
+          ],
+          "image": ""
+        },
+        {
+          "id": 6,
+          "level": "Hiểu",
+          "topic": "Bài tập về Vật lí nhiệt",
+          "question": "Cần cung cấp nhiệt lượng bằng bao nhiêu kJ để đun nóng $1$ kg nước ($c = 4200\\text{ J/(kg}\\cdot\\text{K)}$) tăng thêm $3$ K (khi chưa tới nhiệt độ sôi)?",
+          "options": [
+            "12600 kJ.",
+            "6 kJ.",
+            "6,3 kJ.",
+            "12,6 kJ."
+          ],
+          "image": ""
+        },
+        {
+          "id": 7,
+          "level": "Hiểu",
+          "topic": "Bài tập về Vật lí nhiệt",
+          "question": "Cần cung cấp nhiệt lượng bằng bao nhiêu kJ để đun nóng $1$ kg nước ($c = 4200\\text{ J/(kg}\\cdot\\text{K)}$) tăng thêm $4$ K (khi chưa tới nhiệt độ sôi)?",
+          "options": [
+            "16,8 kJ.",
+            "16800 kJ.",
+            "8 kJ.",
+            "8,4 kJ."
+          ],
+          "image": ""
+        },
+        {
+          "id": 8,
+          "level": "Hiểu",
+          "topic": "Cấu trúc của chất & Sự chuyển thể",
+          "question": "Cồn y tế chuyển từ thể lỏng sang thể khí rất nhanh ở điều kiện chuẩn. Khi xoa cồn vào da, ta cảm thấy lạnh ở vùng da đó vì cồn",
+          "options": [
+            "thu nhiệt lượng từ cơ thể qua chỗ da đó để bay hơi.",
+            "khi bay hơi toả hơi mát vào chỗ da đó.",
+            "khi bay hơi kéo theo lượng nước chỗ da đó ra khỏi cơ thể.",
+            "khi bay hơi tạo ra dòng nước mát tại chỗ da đó."
+          ],
+          "image": ""
+        },
+        {
+          "id": 9,
+          "level": "Hiểu",
+          "topic": "Bài tập về Vật lí nhiệt",
+          "question": "Cần cung cấp nhiệt lượng bằng bao nhiêu kJ để đun nóng $1$ kg nước ($c = 4200\\text{ J/(kg}\\cdot\\text{K)}$) tăng thêm $5$ K (khi chưa tới nhiệt độ sôi)?",
+          "options": [
+            "10,5 kJ.",
+            "21 kJ.",
+            "21000 kJ.",
+            "10 kJ."
+          ],
+          "image": ""
+        },
+        {
+          "id": 10,
+          "level": "Hiểu",
+          "topic": "Bài tập về Vật lí nhiệt",
+          "question": "Cần cung cấp nhiệt lượng bằng bao nhiêu kJ để đun nóng $1$ kg nước ($c = 4200\\text{ J/(kg}\\cdot\\text{K)}$) tăng thêm $6$ K (khi chưa tới nhiệt độ sôi)?",
+          "options": [
+            "12 kJ.",
+            "12,6 kJ.",
+            "25,2 kJ.",
+            "25200 kJ."
+          ],
+          "image": ""
+        },
+        {
+          "id": 11,
+          "level": "Vận dụng",
+          "topic": "Nhiệt độ & Thang nhiệt độ",
+          "question": "Hình bên dưới biểu diễn sự thay đổi nhiệt độ theo thời gian của chất X. Nhận xét nào sau đây không đúng?",
+          "options": [
+            "Nhiệt độ nóng chảy của chất X là 40 °C.",
+            "Nhiệt độ sôi của chất X là 160 °C.",
+            "Ở nhiệt độ 120 °C, chất X tồn tại ở thể lỏng và khí (hơi).",
+            "Nhiệt độ sôi của chất X là 120 °C."
+          ],
+          "image": "assets/vatly12/v12c0_4bf690_34b01f7fb7.png"
+        },
+        {
+          "id": 12,
+          "level": "Vận dụng",
+          "topic": "Nhiệt độ & Thang nhiệt độ",
+          "question": "Cho các bước như sau\n(1) Thực hiện phép đo nhiệt độ; (2) Ước lượng nhiệt độ của vật; (3) Hiệu chỉnh nhiệt kế;\n(4) Lựa chọn nhiệt kế phù hợp; (5) Đọc và ghi kết quả đo.\nKhi đo nhiệt độ của một vật thì các bước cần thực hiện theo trình tự là",
+          "options": [
+            "(2), (4), (3), (1), (5).",
+            "(1), (4), (2), (3), (5).",
+            "(1), (2), (3), (4), (5).",
+            "(3), (2), (4), (1), (5)."
+          ],
+          "image": ""
+        },
+        {
+          "id": 13,
+          "level": "Vận dụng",
+          "topic": "Cấu trúc của chất & Sự chuyển thể",
+          "question": "Nhiệt lượng cần để đun $2\\text{ kg}$ nước từ $20\\ ^\\circ\\text{C}$ lên $70\\ ^\\circ\\text{C}$ là bao nhiêu? Biết nhiệt dung riêng của nước là $4200\\text{ J/(kg·K)}$.",
+          "options": [
+            "$168\\text{ kJ}$.",
+            "$588\\text{ kJ}$.",
+            "$210\\text{ kJ}$.",
+            "$420\\text{ kJ}$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 14,
+          "level": "Vận dụng",
+          "topic": "Cấu trúc của chất & Sự chuyển thể",
+          "question": "Trộn $1\\text{ kg}$ nước ở $80\\ ^\\circ\\text{C}$ với $3\\text{ kg}$ nước ở $20\\ ^\\circ\\text{C}$, bỏ qua trao đổi nhiệt với bình và môi trường. Nhiệt độ khi cân bằng là",
+          "options": [
+            "$65\\ ^\\circ\\text{C}$.",
+            "$35\\ ^\\circ\\text{C}$.",
+            "$50\\ ^\\circ\\text{C}$.",
+            "$40\\ ^\\circ\\text{C}$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 15,
+          "level": "Vận dụng",
+          "topic": "Cấu trúc của chất & Sự chuyển thể",
+          "question": "Biết nhiệt nóng chảy riêng của nước đá là $3{,}34\\cdot 10^5\\text{ J/kg}$. Nhiệt lượng cần để làm tan hoàn toàn $200\\text{ g}$ nước đá ở $0\\ ^\\circ\\text{C}$ là",
+          "options": [
+            "$334\\text{ kJ}$.",
+            "$167\\text{ kJ}$.",
+            "$668\\text{ kJ}$.",
+            "$66{,}8\\text{ kJ}$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 16,
+          "level": "Vận dụng",
+          "topic": "Cấu trúc của chất & Sự chuyển thể",
+          "question": "Một ấm điện công suất $1000\\text{ W}$, hiệu suất $80\\%$, đun $1\\text{ kg}$ nước từ $20\\ ^\\circ\\text{C}$ đến $100\\ ^\\circ\\text{C}$. Biết $c = 4200\\text{ J/(kg·K)}$. Thời gian đun là",
+          "options": [
+            "$336\\text{ s}$.",
+            "$525\\text{ s}$.",
+            "$269\\text{ s}$.",
+            "$420\\text{ s}$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 17,
+          "level": "Hiểu",
+          "topic": "Cấu trúc của chất & Sự chuyển thể",
+          "question": "Một lượng khí nhận nhiệt lượng $200\\text{ J}$ và sinh công $80\\text{ J}$. Nội năng của lượng khí",
+          "options": [
+            "tăng $120\\text{ J}$.",
+            "tăng $280\\text{ J}$.",
+            "giảm $120\\text{ J}$.",
+            "giảm $280\\text{ J}$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 18,
+          "level": "Hiểu",
+          "topic": "Cấu trúc của chất & Sự chuyển thể",
+          "question": "Đun hai chất rắn kết tinh cùng khối lượng bằng hai bếp giống nhau, hao phí không đáng kể. Đoạn nằm ngang ứng với quá trình nóng chảy trên đồ thị nhiệt độ – thời gian của chất X dài hơn của chất Y. Kết luận đúng là",
+          "options": [
+            "chất X có nhiệt dung riêng lớn hơn chất Y.",
+            "chất X có nhiệt nóng chảy riêng lớn hơn chất Y.",
+            "chất X có nhiệt độ nóng chảy cao hơn chất Y.",
+            "chất X có nhiệt nóng chảy riêng nhỏ hơn chất Y."
+          ],
+          "image": ""
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Cấu trúc của chất & Sự chuyển thể",
+          "question": "Hiện tượng nào sau đây không phải là sự ngưng tụ?",
+          "items": [
+            {
+              "id": "a",
+              "text": "Hơi nước trong các đám mây sau một thời gian sẽ tạo thành mưa."
+            },
+            {
+              "id": "b",
+              "text": "Khi hà hơi vào mặt kính cửa sổ sẽ xuất hiện những hạt nước nhỏ làm mờ kính."
+            },
+            {
+              "id": "c",
+              "text": "Sự tạo thành giọt nước đọng trên lá cây vào ban đêm."
+            },
+            {
+              "id": "d",
+              "text": "Nước mưa trên đường nhựa biến mất khi Mặt Trời lại xuất hiện sau cơn mưa."
+            }
+          ],
+          "image": ""
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "topic": "Nhiệt nóng chảy riêng",
+          "question": "Nhiệt nóng chảy riêng của đồng là 1,8.10$^{5}$ J/kg.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Khối đồng sẽ tỏa ra nhiệt lượng 1,8.10$^{5}$ J khi nóng chảy hoàn toàn."
+            },
+            {
+              "id": "b",
+              "text": "Mỗi kilogam đồng cần thu nhiệt lượng 1,8.10$^{5}$ J để hóa lỏng hoàn toàn ở nhiệt độ nóng chảy."
+            },
+            {
+              "id": "c",
+              "text": "Nhiệt lượng cần cung cấp để làm nóng chảy hoàn toàn 2kg đồng ở nhiệt độ nóng chảy của nó là 3,6.10$^{5}$ J."
+            },
+            {
+              "id": "d",
+              "text": "Dùng lò nung có công suất 2000 W hiệu suất 75% thì mất 240s để làm nóng chảy hoàn toàn 2kg đồng ở nhiệt độ nóng chảy của nó."
+            }
+          ],
+          "image": ""
+        },
+        {
+          "id": 3,
+          "level": "Hiểu",
+          "topic": "Bài tập về Vật lí nhiệt",
+          "question": "Cung cấp nhiệt lượng bằng bếp điện công suất có ích $P = 1000$ W để đun $2$ kg nước từ $20^\\circ$C lên $100^\\circ$C ($c = 4200\\text{ J/(kg}\\cdot\\text{K)}$):",
+          "items": [
+            {
+              "id": "a",
+              "text": "Độ tăng nhiệt độ của nước là $\\Delta T = 80$ K."
+            },
+            {
+              "id": "b",
+              "text": "Nhiệt lượng nước thu vào để tăng từ $20^\\circ$C đến $100^\\circ$C là $672$ kJ."
+            },
+            {
+              "id": "c",
+              "text": "Thời gian đun sôi lượng nước trên bằng $100$ giây."
+            },
+            {
+              "id": "d",
+              "text": "Nội năng của nước tăng lên khi nhận nhiệt lượng từ bếp."
+            }
+          ],
+          "image": ""
+        },
+        {
+          "id": 4,
+          "level": "Vận dụng",
+          "topic": "Bài tập về Vật lí nhiệt",
+          "question": "Thả một miếng đồng khối lượng $0{,}5\\text{ kg}$ ở nhiệt độ $100^\\circ\\text{C}$ vào $0{,}5\\text{ kg}$ nước ở $20^\\circ\\text{C}$. Biết nhiệt dung riêng của đồng và nước lần lượt là $380\\text{ J/(kg}\\cdot\\text{K)}$ và $4200\\text{ J/(kg}\\cdot\\text{K)}$, bỏ qua trao đổi nhiệt với môi trường:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Miếng đồng tỏa nhiệt lượng còn nước thu nhiệt lượng."
+            },
+            {
+              "id": "b",
+              "text": "Nhiệt độ khi cân bằng nhiệt của hệ xấp xỉ $26{,}6^\\circ\\text{C}$."
+            },
+            {
+              "id": "c",
+              "text": "Nội năng của nước giảm đi trong quá trình trao đổi nhiệt."
+            },
+            {
+              "id": "d",
+              "text": "Nhiệt lượng nước thu vào khi cân bằng nhiệt xấp xỉ $13{,}9\\text{ kJ}$."
+            }
+          ],
+          "image": ""
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Bài tập Vật lí nhiệt",
+          "question": "Một ấm đun nước có công suất $500 W$ chứa $300g$ nước ở $20^{\\circ}C.$ Cho nhiệt dung riêng và nhiệt hoá hơi riêng của nước lần lượt là 4 180 J/kg.K và 2,0.10$^{6}$ J/kg. Tính thời gian cần thiết để đun nước trong ấm đạt đến nhiệt độ sôi theo đơn vị phút (làm tròn 2 số thập phân)?",
+          "image": "assets/vatly12/v12c1_b3f42f_406d6374fd.png"
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "topic": "Bài tập Vật lí nhiệt",
+          "question": "Người ta thực hiện thí nghiệm xác định nhiệt dung riêng của đồng với một miếng đồng kim loại có khối lượng $850 g$ . Lúc đầu, nhiệt độ của miếng đồng là $12^{0}C.$ Ghi lại thời gian từ khi bật bộ phận đốt nóng đến khi nhiệt độ miếng đồng tăng tới $30^{0}C.$ Sau đó, miếng đồng được làm nguội về nhiệt độ ban đầu và thí nghiệm được lặp lại nhưng thay đổi công suất đốt nóng. Kết quả đo được như sau:\nTheo kết quả của thí nghiệm này, nhiệt dung riêng của đồng là bao nhiêu ( $10^{2} \\frac{J}{kg.K}$ ) (làm tròn 2 số thập phân)?\n<div class=\"overflow-x-auto my-2\"><table class=\"w-full text-xs sm:text-sm border-collapse border border-slate-500/40\"><tr><th class=\"px-2.5 py-1.5 border border-slate-500/40 font-bold bg-sky-500/10 text-center\">Công suất bộ phận đốt nóng (W)</th><th class=\"px-2.5 py-1.5 border border-slate-500/40 font-bold bg-sky-500/10 text-center\">Thời gian đốt nóng (s)</th></tr><tr><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">40</td><td class=\"px-2.5 py-1.5 border border-slate-500/40 text-center\">146</td></tr></table></div>",
+          "image": ""
+        },
+        {
+          "id": 3,
+          "level": "Hiểu",
+          "topic": "Bài tập Vật lí nhiệt",
+          "question": "Một bình nhôm khối lượng 0,5kg ở nhiệt độ 20°C. Nhiệt lượng cần cung cấp là bao nhiêu (10$^{4}$ J ) để nó tăng lên 50°C. Biết nhiệt dung riêng của nhôm là 0,92.10$^{3}$ J/kg. K.",
+          "image": "assets/vatly12/v12c1_b3f42f_406d6374fd.png"
+        },
+        {
+          "id": 4,
+          "level": "Hiểu",
+          "topic": "Bài tập Vật lí nhiệt",
+          "question": "Người ta thực hiện công 120 J để nén khí trong một xilanh. Tính độ biến thiên của khí theo đơn vị Jun, biết khí truyền ra môi trường xung quanh nhiệt lượng 80 J?",
+          "image": "assets/vatly12/v12c1_b3f42f_583101d269.png"
+        },
+        {
+          "id": 5,
+          "level": "Vận dụng",
+          "topic": "Bài tập Vật lí nhiệt",
+          "question": "Để xác định nhiệt độ của một lò nung, người ta đưa vào lò một miếng sắt có khối lượng 22,3 g. Khi miếng sắt có nhiệt độ bằng nhiệt độ của lò, người ta lấy ra và thả ngay vào một nhiệt lượng kế có khối lượng 200 g có chứa 450 g nước ở nhiệt độ 15$^{0}$C thì nhiệt độ của nước trong nhiệt lượng kế tăng lên đến 22,5$^{0}$C. Cho nhiệt dung riêng của sắt là 478 J/kg.K; của chất làm nhiệt lượng kế là 418 J/kg.K; của nước là 4,18.10$^{3}$ J/kg.K. Nhiệt độ của lò là bao nhiêu $^{0}$C?",
+          "image": "assets/vatly12/v12c1_b3f42f_406d6374fd.png"
+        },
+        {
+          "id": 6,
+          "level": "Vận dụng",
+          "topic": "Bài tập Vật lí nhiệt",
+          "question": "Một ấm điện công suất 1 000 W. Tính thời gian cần thiết để đun 300 g nước có nhiệt độ ban đầu là 20 °C đến khi sôi ở áp suất tiêu chuẩn theo đơn vị phút. Bỏ qua nhiệt lượng toả ra môi trường xung quanh. Biết nhiệt dung riêng của nước là $4200 \\frac{J}{kg.K}.$",
+          "image": "assets/vatly12/v12c1_b3f42f_5ac9ecbfda.jpg"
+        }
+      ]
+    },
+    "homework": {
+      "essay": [
+        {
+          "title": "Bài tập về nhà 1",
+          "description": "Một viên bi sắt khối lượng $1\\text{ kg}$ trượt không ma sát trên máng nghiêng cao $5\\text{ m}$ ($g=10\\text{ m/s}^2$) va chạm không đàn hồi vào tường đứng yên rồi dừng hẳn. Nếu $50\\%$ cơ năng chuyển thành nội năng làm nóng viên bi ($c_{\\text{Fe}} = 460\\text{ J/(kg}\\cdot\\text{K)}$), tính độ tăng nhiệt độ viên bi.",
+          "hint": "m c Δt = 0,5 . m g h."
+        },
+        {
+          "title": "Bài tập về nhà 2",
+          "description": "Tại sao khi đổ một lượng nước lạnh $10^\\circ\\text{C}$ vào phích nước nóng $90^\\circ\\text{C}$ và đậy kín, sau một lúc áp suất trong phích lại thay đổi?",
+          "hint": "Không khí trên mặt nước giảm nhiệt độ đồng thời hơi nước bão hòa ngưng tụ làm thay đổi áp suất trong không gian kín."
+        }
+      ],
+      "exam": {
+        "title": "BTVN Trắc nghiệm mở rộng — Bài 7: Bài tập về Vật lí nhiệt (28 câu — 50 phút)",
+        "time_limit_minutes": 50,
+        "mcq_points_per_question": 0.25,
+        "tf_points_per_question": 1,
+        "short_points_per_question": 0.25,
+        "mcq_questions": [
+          {
+            "id": 1,
+            "level": "Nhận biết",
+            "topic": "Cấu trúc của chất & Sự chuyển thể",
+            "question": "Giá trị của $\\varphi _{e}$ bằng",
+            "options": [
+              "$-\\frac{\\pi}{3}$ .",
+              "$\\frac{\\pi}{3}$ .",
+              "$\\frac{\\pi}{2}$ .",
+              "$\\frac{2\\pi}{3}$ ."
+            ],
+            "image": ""
+          },
+          {
+            "id": 2,
+            "level": "Nhận biết",
+            "topic": "Cấu trúc của chất & Sự chuyển thể",
+            "question": "Cặp số liệu ghi trên vỏ tụ điện cho biết",
+            "options": [
+              "giá trị nhỏ nhất của điện dung và hiệu điện thế đặt vào hai cực của tụ.",
+              "giá trị lớn nhất của điện dung và điện tích lớn nhất tụ tích được.",
+              "điện dung của tụ và giới hạn của hiệu điện thế đặt vào hai cực của tụ.",
+              "giới hạn của hiệu điện thế đặt vào hai cực tụ và điện tích tụ tích được."
+            ],
+            "image": "assets/vatly12/v12c0_dc8b39_c6aca7a85f.png"
+          },
+          {
+            "id": 3,
+            "level": "Nhận biết",
+            "topic": "Cấu trúc của chất & Sự chuyển thể",
+            "question": "Một vật đang chuyển động với vận tốc 3 m/s. Nếu bỗng nhiên các lực tác dụng lên nó mất đi thì:",
+            "options": [
+              "vật dừng lại ngay.",
+              "vật tiếp tục chuyển động theo hướng cũ với vận tốc 3 m/s.",
+              "vật đổi hướng chuyển động.",
+              "vật chuyển động chậm dần rồi dừng lại."
+            ],
+            "image": ""
+          },
+          {
+            "id": 4,
+            "level": "Nhận biết",
+            "topic": "Cấu trúc của chất & Sự chuyển thể",
+            "question": "Khi sóng âm truyền từ môi trường không khí vào môi trường nước thì",
+            "options": [
+              "chu kì tăng.",
+              "tần số không thay đổi.",
+              "bước sóng giảm.",
+              "bước sóng không thay đổi."
+            ],
+            "image": ""
+          },
+          {
+            "id": 5,
+            "level": "Nhận biết",
+            "topic": "Cấu trúc của chất & Sự chuyển thể",
+            "question": "Một người mẹ đang mang thai đi siêu âm để theo dõi tình trạng sức khoẻ của thai nhi. Bác sĩ sẽ sử dụng máy phát",
+            "options": [
+              "tia X.",
+              "sóng siêu âm.",
+              "sóng ánh sáng.",
+              "tia gamma."
+            ],
+            "image": ""
+          },
+          {
+            "id": 6,
+            "level": "Nhận biết",
+            "topic": "Cấu trúc của chất & Sự chuyển thể",
+            "question": "Phát biểu nào sau đây là đúng khi nói về ion $_{17}^{35}Cl^{-}$ ?",
+            "options": [
+              "Có 17 proton, 18 electron và 18 neutron.",
+              "Có 18 proton, 19 electron và 17 neutron.",
+              "Có 17 proton, 18 electron và 35 neutron.",
+              "Có 35 proton, 36 electron và 17 neutron."
+            ],
+            "image": ""
+          },
+          {
+            "id": 7,
+            "level": "Nhận biết",
+            "topic": "Cấu trúc của chất & Sự chuyển thể",
+            "question": "Vào mùa đông, một số mặt hồ trên Thế giới có kết cấu địa chất đặc biệt đã đóng băng, tạo nên những khung cảnh kỳ diệu của thiên nhiên. Đây là hiện tượng",
+            "options": [
+              "nóng chảy.",
+              "ngưng kết.",
+              "ngưng tụ.",
+              "đông đặc."
+            ],
+            "image": ""
+          },
+          {
+            "id": 8,
+            "level": "Hiểu",
+            "topic": "Cấu trúc của chất & Sự chuyển thể",
+            "question": "(B) Công thức liên hệ giữa cường độ điện trường và hiệu điện thế là",
+            "options": [
+              "U = Ed",
+              "U = A/q",
+              "E = A/(qd)",
+              "E = F/q"
+            ],
+            "image": ""
+          },
+          {
+            "id": 9,
+            "level": "Hiểu",
+            "topic": "Cấu trúc của chất & Sự chuyển thể",
+            "question": "Cường độ dòng điện cực đại qua điện trở R là",
+            "options": [
+              "$I_{0}=\\frac{\\omega NBS}{R}\\left(A\\right)$ .",
+              "$I_{0}=\\frac{\\omega BS}{R}\\left(A\\right)$ .",
+              "$I_{0}=\\frac{\\omega NB}{RS}\\left(A\\right)$ .",
+              "$I_{0}=\\frac{NBS}{R}\\left(A\\right)$ ."
+            ],
+            "image": ""
+          },
+          {
+            "id": 10,
+            "level": "Hiểu",
+            "topic": "Cấu trúc của chất & Sự chuyển thể",
+            "question": "Độ không tuyệt đối bằng bao nhiêu $^{\\circ}C$ ?",
+            "options": [
+              "$137^{\\circ}C$ .",
+              "$-137^{\\circ}C$ .",
+              "$-273^{\\circ}C$ .",
+              "$273^{\\circ}C$ ."
+            ],
+            "image": ""
+          },
+          {
+            "id": 11,
+            "level": "Hiểu",
+            "topic": "Cấu trúc của chất & Sự chuyển thể",
+            "question": "Các đường sức trong điện trường đều là những đường",
+            "options": [
+              "cong cách đều nhau.",
+              "thẳng song song cách đều nhau.",
+              "cong.",
+              "thẳng vuông góc với nhau."
+            ],
+            "image": ""
+          },
+          {
+            "id": 12,
+            "level": "Hiểu",
+            "topic": "Cấu trúc của chất & Sự chuyển thể",
+            "question": "Lực liên kết giữa các phân tử",
+            "options": [
+              "là lực hút.",
+              "là lực đẩy.",
+              "tùy thuộc vào thể của nó, ở thể rắn là lực hút còn ở thể khí là lực đẩy.",
+              "gồm cả lực hút và lực đẩy."
+            ],
+            "image": ""
+          },
+          {
+            "id": 13,
+            "level": "Hiểu",
+            "topic": "Bài tập về Vật lí nhiệt",
+            "question": "Cần cung cấp nhiệt lượng bằng bao nhiêu kJ để đun nóng $1$ kg nước ($c = 4200\\text{ J/(kg}\\cdot\\text{K)}$) tăng thêm $7$ K (khi chưa tới nhiệt độ sôi)?",
+            "options": [
+              "29400 kJ.",
+              "14 kJ.",
+              "14,7 kJ.",
+              "29,4 kJ."
+            ],
+            "image": ""
+          },
+          {
+            "id": 14,
+            "level": "Vận dụng",
+            "topic": "Cấu trúc của chất & Sự chuyển thể",
+            "question": "Những nội dung nào sau đây không chính xác?",
+            "options": [
+              "Khi hơi nước trong không khí ngưng tụ, năng lượng nhiệt được giải phóng ra môi trường xung quanh.",
+              "Những giọt nước bám ngoài thành cốc nước đá là vì không khí ẩm ở gần thành cốc bị làm lạnh đột ngột, khiến hơi nước trong không khí ngưng tụ lại.",
+              "Sương mù xuất hiện vì có quá nhiều hơi nước trong không khí nhưng chúng không thể ngưng tụ hoặc ngưng kết được, do những điều kiện nhất định.",
+              "Vào những ngày rét dưới $0^{\\circ}C$ , hơi nước trong không khí sẽ ngưng kết thành thể rắn, xốp, có màu trắng gọi là sương muối."
+            ],
+            "image": ""
+          },
+          {
+            "id": 15,
+            "level": "Hiểu",
+            "topic": "Bài tập về Vật lí nhiệt",
+            "question": "Cần cung cấp nhiệt lượng bằng bao nhiêu kJ để đun nóng $1$ kg nước ($c = 4200\\text{ J/(kg}\\cdot\\text{K)}$) tăng thêm $8$ K (khi chưa tới nhiệt độ sôi)?",
+            "options": [
+              "33,6 kJ.",
+              "33600 kJ.",
+              "16 kJ.",
+              "16,8 kJ."
+            ],
+            "image": ""
+          },
+          {
+            "id": 16,
+            "level": "Vận dụng",
+            "topic": "Cấu trúc của chất & Sự chuyển thể",
+            "question": "Khi trời lạnh, ô tô có bật điều hòa và đóng kín cửa, hành khách ngồi trên ô tô thấy hiện tượng gì?",
+            "options": [
+              "Hơi nước ngưng tụ tạo thành giọt nước phía trong kính xe.",
+              "Không có hiện tượng gì",
+              "Hơi nước ngưng tụ tạo thành giọt nước phía ngoài kính xe.",
+              "Nước bốc hơi trên xe."
+            ],
+            "image": "assets/vatly12/v12c0_bbcf36_dfeed95884.jpg"
+          },
+          {
+            "id": 17,
+            "level": "Hiểu",
+            "topic": "Bài tập về Vật lí nhiệt",
+            "question": "Cần cung cấp nhiệt lượng bằng bao nhiêu kJ để đun nóng $1$ kg nước ($c = 4200\\text{ J/(kg}\\cdot\\text{K)}$) tăng thêm $2$ K (khi chưa tới nhiệt độ sôi)?",
+            "options": [
+              "4,2 kJ.",
+              "8,4 kJ.",
+              "8400 kJ.",
+              "4 kJ."
+            ],
+            "image": ""
+          },
+          {
+            "id": 18,
+            "level": "Vận dụng",
+            "topic": "Cấu trúc của chất & Sự chuyển thể",
+            "question": "Bộ phận giảm xóc trong ôtô là ứng dụng của",
+            "options": [
+              "dao động cưỡng bức.",
+              "dao động duy trì.",
+              "dao động tự do.",
+              "dao động tắt dần."
+            ],
+            "image": "assets/vatly12/v12c0_dc8b39_326d107da2.png"
+          }
+        ],
+        "true_false_questions": [
+          {
+            "id": 101,
+            "level": "Hiểu",
+            "topic": "Bài tập về Vật lí nhiệt",
+            "question": "Ấm điện công suất $1000\\text{ W}$ đun $1\\text{ kg}$ nước từ $25\\,^\\circ\\text{C}$ đến $100\\,^\\circ\\text{C}$ trong $500\\text{ s}$. Lấy $c = 4200\\text{ J/(kg}\\cdot\\text{K)}$.",
+            "items": [
+              {
+                "id": "a",
+                "text": "Nhiệt lượng nước nhận được là $315\\text{ kJ}$."
+              },
+              {
+                "id": "b",
+                "text": "Điện năng ấm tiêu thụ bằng $315\\text{ kJ}$."
+              },
+              {
+                "id": "c",
+                "text": "Hiệu suất của ấm là $63\\%$."
+              },
+              {
+                "id": "d",
+                "text": "Một phần điện năng làm nóng vỏ ấm và môi trường."
+              }
+            ],
+            "image": ""
+          },
+          {
+            "id": 2,
+            "level": "Nhận biết",
+            "topic": "Cấu trúc của chất & Sự chuyển thể",
+            "question": "Khi lặn xuống biển để sửa chữa tàu biển, người nhái phải mang theo một bình không khí có thể tích không đổi tới áp suất $P_{0}$ để thở. Khi lặn xuống nuớc quan sát thân tàu và sau 8 phút thì người nhái tìm được chỗ hỏng ở độ sâu 5 m so với mặt biển, lúc ấy áp suất khí nén trong bình đã giảm bớt $20\\%$ (coi rằng áp suất khí nén trong bình giảm đều theo thời gian). Nguời nhái tiến hành sửa chữa và từ lúc ấy người nhái tiêu thụ không khí gấp 1,5 lần so với lúc quan sát (tức áp suất khí nén giảm với tốc độ gấp 1,5 lần so với tốc độ giảm lúc quan sát).",
+            "items": [
+              {
+                "id": "a",
+                "text": "Người nhái lặn xuống càng sâu thì áp lực mà nước đè lên người càng lớn."
+              },
+              {
+                "id": "b",
+                "text": "Nếu áp suất khí quyển là 10,08 mét nước biển thì tại vị trí thân tàu bị hỏng áp suất là 15,08 mét nước biển."
+              },
+              {
+                "id": "c",
+                "text": "Khi thở, người nhái thải ra các bọt khí có dạng hình cầu. Giả sử khi đang sửa thân tàu một bọt khí thở ra có bán kính $r_{0}$ (coi nhiệt độ của bọt khí không đổi), lúc nổi lên sát mặt thoáng thì bọt khí có bán kính $1,5r_{0}$ ."
+              },
+              {
+                "id": "d",
+                "text": "Để an toàn cho người nhái thì áp suất không khí trong bình không thấp hơn $20\\%$ áp suất ban đầu $P_{0}$ . Coi nhiệt độ không khí trong bình không đổi thì người nhái có thể sửa chữa thân tàu trong thời gian tối đa là 16 phút."
+              }
+            ],
+            "image": ""
+          },
+          {
+            "id": 103,
+            "level": "Hiểu",
+            "topic": "Bài tập về Vật lí nhiệt",
+            "question": "Dùng ấm điện công suất 1000 W, hiệu suất 80% để đun 0,5 kg nước từ 20 °C đến 100 °C ở áp suất tiêu chuẩn. Nhiệt dung riêng của nước là 4200 J/(kg.K).",
+            "items": [
+              {
+                "id": "a",
+                "text": "Khi nước đã sôi, nếu tiếp tục đun thì nhiệt độ của nước tăng quá 100 °C."
+              },
+              {
+                "id": "b",
+                "text": "Thời gian đun nước là 210 s."
+              },
+              {
+                "id": "c",
+                "text": "Điện năng ấm tiêu thụ là 168 kJ."
+              },
+              {
+                "id": "d",
+                "text": "Nhiệt lượng nước thu vào là 168 kJ."
+              }
+            ],
+            "image": ""
+          },
+          {
+            "id": 4,
+            "level": "Vận dụng",
+            "topic": "Nhiệt hóa hơi riêng",
+            "question": "Dùng một ấm điện có công suất 1000 W , hiệu suất $90\\%$ để đun 1 kg nước ở nhiệt độ $25^{\\circ}C.$ Biết nhiệt dung riêng của nước $c=4200 J/(kg.K)$ , nhiệt hóa hơi của nước $L=2,26.10^{6} J/K$ , nhiệt độ sôi của nước là $100^{\\circ}C$ .",
+            "items": [
+              {
+                "id": "a",
+                "text": "Nhiệt lượng cần cung cấp để làm nhiệt độ nước trong ấm tăng thêm $1^{\\circ}C$ là 4200 J."
+              },
+              {
+                "id": "b",
+                "text": "Thời gian cần thiết để đun nước trong ấm đạt đến nhiệt độ sôi là 350 s."
+              },
+              {
+                "id": "c",
+                "text": "Nhiệt lượng cần cung cấp để làm 300 g nước hóa hơi hoàn toàn ở $100^{\\circ}C$ là 678000 kJ."
+              },
+              {
+                "id": "d",
+                "text": "Sau khi nhiệt độ của nước tăng đến nhiệt độ sôi, người ta để ấm tiếp tục đun nước sôi trong 5 phút, khối lượng nước còn lại trong ấm là 820 g."
+              }
+            ],
+            "image": ""
+          }
+        ],
+        "short_answer_questions": [
+          {
+            "id": 101,
+            "level": "Nhận biết",
+            "topic": "Nhiệt độ & Thang nhiệt độ",
+            "question": "Nhiệt độ của một vật là $87\\,^\\circ\\text{C}$. Lấy $T(\\text{K}) = t(^\\circ\\text{C})+273$. Nhiệt độ của vật theo thang Kelvin bằng bao nhiêu $\\text{K}$?",
+            "image": ""
+          },
+          {
+            "id": 102,
+            "level": "Nhận biết",
+            "topic": "Nhiệt hóa hơi riêng",
+            "question": "Nhiệt hóa hơi riêng của nước ở $100\\,^\\circ\\text{C}$ là $2{,}26\\cdot 10^6\\text{ J/kg}$. Nhiệt lượng cần để hóa hơi hoàn toàn $50\\text{ g}$ nước ở $100\\,^\\circ\\text{C}$ bằng bao nhiêu $\\text{kJ}$?",
+            "image": ""
+          },
+          {
+            "id": 3,
+            "level": "Hiểu",
+            "topic": "Bài tập Vật lí nhiệt",
+            "question": "Người ta cung cấp một nhiệt lượng 2 J cho chất khí đựng trong một xilanh đặt nằm ngang. Khí nở ra đẩy pittông đi một đoạn 4 cm. Biết lực ma sát giữa pittông và xilanh có độ lớn 10 N. Tính độ biến thiên nội năng của khí?",
+            "image": "assets/vatly12/v12c1_b3f42f_406d6374fd.png"
+          },
+          {
+            "id": 104,
+            "level": "Hiểu",
+            "topic": "Nhiệt dung riêng",
+            "question": "Nhiệt dung riêng của nước là $4200\\text{ J/(kg}\\cdot\\text{K)}$. Nhiệt lượng cần để đun $2\\text{ kg}$ nước từ $20\\,^\\circ\\text{C}$ lên $70\\,^\\circ\\text{C}$ bằng bao nhiêu $\\text{kJ}$?",
+            "image": ""
+          },
+          {
+            "id": 5,
+            "level": "Vận dụng",
+            "topic": "Bài tập Vật lí nhiệt",
+            "question": "Lấy 0,01 kg hơi nước ở 100$^{0}$C cho ngưng tụ trong bình nhiệt lượng kế chứa 0,2 kg nước ở 9,5$^{0}$C; nhiệt độ cuối cùng là 40$^{0}$C, cho nhiệt dung riêng của nước là c = 4180 J/kg.K. Nhiệt hóa hơi riêng của nước bằng bao nhiêu (10$^{6}$ J/kg)?",
+            "image": "assets/vatly12/v12c1_b3f42f_406d6374fd.png"
+          },
+          {
+            "id": 6,
+            "level": "Vận dụng",
+            "topic": "Bài tập Vật lí nhiệt",
+            "question": "Để xác định nhiệt dung riêng của một chất lỏng, người ta đổ chất lỏng đó vào 20g nước ở $100^{0}C.$ Khi có sự cân bằng nhiệt, nhiệt độ của hỗn hợp nước là $37,5^{0}C,m_{hh}=140 g.$ Biết nhiệt độ ban đầu của nó là $20^{0}C,$ nhiệt dung riêng của nước là $4200 \\frac{J}{kg.K}.$ Nhiệt dung riêng của chất lỏng trên là bao nhiêu $(10^{3} \\frac{J}{kg.K})$ ?",
+            "image": "assets/vatly12/v12c1_b3f42f_583101d269.png"
+          }
+        ]
+      }
+    }
+  },
+  "media": {
+    "video_url": "assets/videos/vatly12/bai_07.mp4",
+    "video_title": "Video Bài giảng Lý thuyết — Bài 7: Bài tập về Vật lí nhiệt",
+    "duration_min": 2,
+    "is_ai_video": true,
+    "video_visible": true
+  },
+  "pass_score": 7.5
+}

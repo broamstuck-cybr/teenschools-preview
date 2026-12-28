@@ -1,0 +1,159 @@
+/* The camera HUD sits on a dark WebGL scene in both themes. */
+:root[data-ts-page="lab_vatly_3d"] {
+  --hud-bg: rgb(10 22 41 / 92%);
+  --hud-key: #203452;
+  --hud-ink: #edf6ff;
+  --hud-line: #425574;
+  --hud-lip: #020918;
+}
+.lab-workspace { grid-template-columns: minmax(0,1fr); }
+.camera-tools, .camera-hint {
+  position: absolute;
+  inset: 12px 12px auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  pointer-events: none;
+}
+.camera-hint {
+  top: 60px;
+  font: 500 12px var(--os-font-sans);
+  color: #b8cbe2 !important;
+}
+.camera-tools > div { display: flex; gap: 6px; pointer-events: auto; }
+#labCatalogDrawer { max-height: min(570px, 65dvh); overflow: auto; overscroll-behavior: contain; }
+#labCatalogList { padding-block: 4px; }
+#labCatalogList button { margin-block: 5px; }
+#labCatalogList button span { white-space: normal; }
+#dynamicControlsGrid { grid-template-columns: repeat(auto-fit, minmax(min(145px,100%), 1fr)); }
+#liveReadoutCard { width: 216px; font-variant-numeric: tabular-nums; }
+#teacherSpeechBubble :is(#bubbleSpeechText, #bubbleStepTag) { white-space: normal; line-height: 1.35; }
+#teacherSpeechBubble { height: auto; min-height: 72px; }
+#btnLabCatalogToggle svg, #btnVoiceToggle svg { width: 18px; height: 18px; }
+@media(min-width:1000px) {
+  .lab-workspace { grid-template-columns: minmax(0, 2fr) minmax(356px, 1fr); }
+  #stageContainer { height: clamp(382px, calc(100dvh - 370px), 536px); }
+}
+@media(max-width:1150px) {
+  .camera-hint { display: none; }
+}
+@layer academy-controls {
+  html.ts-swiss-sub .lab-workspace > aside, .lab-workspace > section {
+    border: none !important;
+    background: transparent !important;
+    box-shadow: none !important;
+  }
+  #panelFormulaBox .ts-sym-row { display: flex; gap: 8px; flex-wrap: wrap; margin: 10px 0 12px; }
+  #panelFormulaBox .ts-sym-def { line-height: 1.5; }
+  .lab-workspace button .ts-ico { color: inherit !important; }
+  #dynamicControlsGrid { grid-template-columns: repeat(auto-fit,minmax(min(145px,100%),1fr)) !important; }
+  :root[data-ts-page="lab_vatly_3d"] main {
+    max-width: 1480px !important;
+    overflow: visible;
+  }
+  :root[data-ts-page="lab_vatly_3d"] :is(.lab-glass, #labCatalogDrawer, #stageContainer) {
+    border: 1px solid var(--os-border-strong) !important;
+    box-shadow: var(--os-shadow-sm) !important;
+  }
+  :root[data-ts-page="lab_vatly_3d"] :is(.lab-glass, #labCatalogDrawer) {
+    background: var(--os-surface) !important;
+  }
+  :root[data-ts-page="lab_vatly_3d"] main :where(button, #btnBack2dCatalog) {
+    min-height: 36px;
+    min-width: 36px;
+    color: var(--os-ink) !important;
+    background: var(--os-surface-2) !important;
+    border: 1px solid var(--os-border-strong) !important;
+    border-radius: 10px !important;
+    line-height: 1.35;
+    transition-property: transform !important;
+  }
+  :root[data-ts-page="lab_vatly_3d"] main :where(button, #btnBack2dCatalog):hover { border-color: var(--os-accent) !important; }
+  :root[data-ts-page="lab_vatly_3d"] main :where(button[aria-label], #btnBack2dCatalog) {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+  }
+  :root[data-ts-page="lab_vatly_3d"] main :is(#btnLabCatalogToggle, #btnTogglePower, #btnAskAi,
+    .step-pill-active, .ts-sym-chip.is-active, [onclick*="nextStep"], .lab-grade-btn.border-sky-400, #labCatalogList .border-sky-400) {
+    background: var(--os-accent-bg) !important;
+    color: var(--os-accent-ink) !important;
+    --key-lip: var(--os-lip-accent);
+  }
+  #btnLabCatalogToggle span, #labCatalogList .border-sky-400 span { color: inherit !important; }
+  #activeLabHeaderTitle { white-space: normal !important; line-height: 1.25; }
+  #btnBack2dCatalog + div > div > span {
+    border: none !important;
+    background: transparent !important;
+    padding: 0;
+    font: 700 11px var(--os-font-mono) !important;
+    color: var(--os-accent) !important;
+  }
+  :root[data-ts-page="lab_vatly_3d"] main .camera-tools button {
+    --key-lip: var(--hud-lip);
+    color: var(--hud-ink) !important;
+    background: var(--hud-key) !important;
+    border-color: var(--hud-line) !important;
+    width: auto;
+    height: auto;
+  }
+  :root[data-ts-page="lab_vatly_3d"] main .camera-tools button:hover {
+    background: var(--hud-line) !important;
+  }
+  #stageBottomHud :is(#liveReadoutCard, #teacherSpeechBubble) {
+    background: var(--hud-bg) !important;
+    border: 1px solid var(--hud-line) !important;
+    box-shadow: none !important;
+  }
+  #stageBottomHud #liveReadoutCard > div {
+    background: none !important;
+    border: none !important;
+    font-size: 12px !important;
+  }
+  #liveReadoutCard :is(span,strong), #bubbleSpeechText { color: var(--hud-ink) !important; }
+  #bubbleStepTag, #liveRunLed, #bubbleAutoNextStatus { color: #8fdfef !important; font-size: 11px !important; }
+  #aiChatLog { max-height: 260px; }
+  #aiChatLog > div { background: var(--os-surface-2) !important; color: var(--os-ink) !important; }
+  #aiChatLog strong, #panelStepHeading { color: var(--os-accent) !important; }
+  #panelFormulaBox { overflow: auto; }
+  #panelFormulaBox mjx-container:not([display="true"]) { display: inline-block !important; }
+  #panelFormulaBox mjx-container svg { max-width: none; }
+  @media (min-width: 801px) and (max-width: 1050px) {
+    #cameraNavPad button { min-width: 32px; padding: 4px; }
+    .camera-presets button { padding: 5px; }
+  }
+  @media (max-width:800px) {
+    :root[data-ts-page="lab_vatly_3d"] main :is(button, #btnBack2dCatalog, input:not([type="checkbox"]), select) {
+      min-height: 44px !important;
+      min-width: 44px !important;
+    }
+    #btnBack2dCatalog { font-size: 11px; padding: 8px; }
+    #stageContainer { height: 458px !important; }
+    .camera-tools { inset: 10px 6px 12px !important; align-items: center !important; flex-direction: column !important; }
+    #cameraNavPad button { width: 44px !important; padding: 0 !important; }
+    .camera-presets, #cameraNavPad { justify-content: center; width: 100%; }
+    #cameraNavPad { gap: 4px !important; flex-wrap: wrap; }
+    #stageBottomHud { bottom: 68px !important; }
+    #stageContainer #thayKiemAvatarFrame { width: 52px !important; height: 62px !important; }
+  }
+  @media (max-width:639px) {
+    :root[data-ts-page="lab_vatly_3d"] main > section { padding: 12px !important; }
+    :root[data-ts-page="lab_vatly_3d"] main > section > div:last-child { display: grid !important; grid-template-columns: 44px 1fr 44px; }
+    #btnLabCatalogToggle { justify-content: center; }
+    #activeLabHeaderTitle { font-size: 16px; }
+    #labCatalogDrawer { width: 100%; }
+    #stageBottomHud { align-items: end; }
+    #liveReadoutCard { display: flex !important; height: auto !important; min-height: 0 !important; gap: 3px !important; padding: 8px 12px !important; }
+    #liveReadoutCard > div:first-child { display: none !important; }
+    #btnTogglePower { flex: 1; }
+    #stageContainer + .lab-glass > div:first-child > div { width: 100%; }
+    .lab-workspace .lab-glass { padding: 12px !important; }
+    .lab-workspace .step-btn { font-size: 11px !important; }
+    #btnBack2dCatalog { height: auto !important; }
+  }
+  @media (max-width:374px) {
+    #stageContainer { height: 500px !important; }
+    #stageBottomHud { bottom: 118px !important; }
+    .camera-presets button { padding: 4px; }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "lesson_id": 6,
+  "title": "Nhiệt hóa hơi riêng",
+  "voice": "VieNeu-TTS (Giọng Thầy Kiếm — Clone)",
+  "total_duration": 106.75,
+  "poster": "assets/videos/vatly12/bai_06_poster.png",
+  "vtt": "assets/videos/vatly12/bai_06.vtt",
+  "chapters": [
+    {
+      "index": 1,
+      "start": 0.0,
+      "duration": 5.6,
+      "label": "Intro TeenSchools",
+      "narration": "Chào mừng các em đến với TeenSchools, hệ thống luyện thi theo mục tiêu tám, chín, mười điểm."
+    },
+    {
+      "index": 2,
+      "start": 5.6,
+      "duration": 13.0,
+      "label": "Giới thiệu bài học",
+      "narration": "Trong bài giảng Vật Lý 12 hôm nay, thầy trò chúng ta cùng tìm hiểu Bài 6: Nhiệt hóa hơi riêng. Nội dung chính gồm 2 phần: 1. Khái niệm và công thức Nhiệt hóa hơi riêng ( L ); 2. Thí nghiệm đo nhiệt hóa hơi riêng của nước."
+    },
+    {
+      "index": 3,
+      "start": 18.6,
+      "duration": 32.23,
+      "label": "1. Khái niệm và công thức Nhiệt hóa hơi riêng ($L$)",
+      "narration": "Phần 1: Khái niệm và công thức Nhiệt hóa hơi riêng ( L ). Nhiệt hóa hơi riêng L của một chất lỏng là nhiệt lượng cần truyền cho 1 kg chất lỏng đó chuyển hoàn toàn thành thể hơi ở nhiệt độ sôi (hoặc nhiệt độ xác định). Đơn vị: J/kg. Q hh bằng L nhân m. Ví dụ: Nước ở 100 độ C và 1 atm có L xấp xỉ 2 phẩy 26 nhân 10 mũ 6 J/kg (gấp gần 7 lần nhiệt nóng chảy riêng của nước đá!). Do L rất lớn, hơi nước ở 100 độ C ngưng tụ trên da gây bỏng nặng hơn nhiều so với nước sôi 100 độ C."
+    },
+    {
+      "index": 4,
+      "start": 50.83,
+      "duration": 33.74,
+      "label": "2. Thí nghiệm đo nhiệt hóa hơi riêng của nước",
+      "narration": "Phần 2: Thí nghiệm đo nhiệt hóa hơi riêng của nước. Đặt ấm đun siêu tốc (đã mở nắp, công suất P ) trên cân điện tử. Khi nước đang sôi ổn định ở 100 độ C, ghi số chỉ khối lượng m 1 tại thời điểm tô 1 và m 2 tại thời điểm tô 2. Độ giảm khối lượng trên cân chính là lượng hơi thoát ra đen-ta m bằng m 1 trừ m 2 :. L bằng P nhân ( tô 2 trừ tô 1 ) chia cho m 1 trừ m 2. 💡 Lưu ý thực nghiệm: Chỉ bắt đầu bấm giờ đo L sau khi nước đã sôi ổn định (nhiệt độ giữ ở 100 độ C ) để nhiệt lượng cung cấp hoàn toàn chuyển hóa thành hơi."
+    },
+    {
+      "index": 5,
+      "start": 84.57,
+      "duration": 14.2,
+      "label": "Tổng kết & Chặng tiếp theo",
+      "narration": "Như vậy chúng ta vừa hoàn thành phần lý thuyết trọng tâm của Bài 6: Nhiệt hóa hơi riêng. Các em hãy bấm đánh dấu hoàn thành chặng Lý thuyết và chuyển sang Chặng 2: Phân dạng và Ví dụ mẫu để luyện giải bài tập cùng TeenSchools nhé!"
+    },
+    {
+      "index": 6,
+      "start": 98.77,
+      "duration": 7.98,
+      "label": "TeenSchools • Luyện thi mục tiêu 8, 9, 10 điểm",
+      "narration": "TeenSchools, hệ thống luyện thi theo mục tiêu tám, chín, mười điểm. Chúc các em học tập thật hiệu quả và chinh phục điểm cao nhất!"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "status": "success",
+  "category": "all",
+  "passages": [
+    {
+      "id": "stem_2",
+      "title": "Bảo Toàn Năng Lượng",
+      "category": "stem",
+      "text": "Năng lượng không tự nhiên sinh ra và cũng không tự nhiên mất đi, nó chỉ chuyển hóa từ dạng này sang dạng khác hoặc truyền từ vật này sang vật khác trong một hệ kín."
+    },
+    {
+      "id": "vn_2",
+      "title": "Khát Vọng Tuổi Trẻ",
+      "category": "vietnamese",
+      "text": "Tuổi trẻ là mùa xuân của cuộc đời, là khoảng thời gian rực rỡ nhất để nuôi dưỡng ước mơ và dấn thân vượt qua giới hạn. Đừng ngại thử thách, bởi mỗi vấp ngã hôm nay là bệ phóng cho thành công ngày mai."
+    },
+    {
+      "id": "vn_1",
+      "title": "Sức Mạnh Của Tri Thức",
+      "category": "vietnamese",
+      "text": "Tri thức là sức mạnh lớn nhất mà con người sở hữu. Học tập không chỉ để vượt qua các kỳ thi, mà là hành trình bồi đắp tư duy, mở rộng tầm nhìn và chuẩn bị hành trang vững vàng bước vào kỷ nguyên số."
+    },
+    {
+      "id": "tech_3",
+      "title": "Bảo Mật & An Toàn Số",
+      "category": "tech",
+      "text": "Trong không gian mạng kết nối toàn cầu, an toàn thông tin và bảo mật dữ liệu là ưu tiên hàng đầu. Một lập trình viên giỏi luôn đặt sự tin cậy và quyền riêng tư của người dùng lên trên hết."
+    },
+    {
+      "id": "tech_2",
+      "title": "Nghệ Thuật Lập Trình",
+      "category": "tech",
+      "text": "Lập trình không chỉ là việc gõ các dòng mã lệnh, mà là nghệ thuật biến những ý tưởng trừu tượng thành sản phẩm hữu ích giải quyết bài toán thực tế của hàng triệu người dùng."
+    }
+  ]
+}

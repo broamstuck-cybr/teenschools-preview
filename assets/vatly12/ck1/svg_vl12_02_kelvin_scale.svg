@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 270" width="560" height="270" style="background:#ffffff;font-family:Segoe UI,Arial,sans-serif;">
+<text x="45" y="34" font-size="14" font-weight="bold" fill="#0f172a">So sánh thang nhiệt độ Celsius (°C) và thang Kelvin (K)</text>
+<rect x="130" y="65" width="75" height="175" rx="8" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+<rect x="330" y="65" width="75" height="175" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="167.5" y="88" text-anchor="middle" font-size="13" font-weight="bold" fill="#0284c7">Celsius</text>
+<text x="367.5" y="88" text-anchor="middle" font-size="13" font-weight="bold" fill="#b45309">Kelvin</text>
+<text x="167.5" y="115" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#0f172a">100 °C</text>
+<text x="367.5" y="115" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#0f172a">373 K</text>
+<line x1="205" y1="111" x2="330" y2="111" stroke="#64748b" stroke-dasharray="4,3"/>
+<text x="267.5" y="107" text-anchor="middle" font-size="10.5" fill="#334155">Nước sôi (1 atm)</text>
+<text x="167.5" y="175" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#0f172a">0 °C</text>
+<text x="367.5" y="175" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#0f172a">273 K</text>
+<line x1="205" y1="171" x2="330" y2="171" stroke="#64748b" stroke-dasharray="4,3"/>
+<text x="267.5" y="167" text-anchor="middle" font-size="10.5" fill="#334155">Nước đá tan</text>
+<text x="167.5" y="225" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#0f172a">-273 °C</text>
+<text x="367.5" y="225" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#0f172a">0 K</text>
+<line x1="205" y1="221" x2="330" y2="221" stroke="#64748b" stroke-dasharray="4,3"/>
+<text x="267.5" y="217" text-anchor="middle" font-size="10.5" fill="#334155">Không độ tuyệt đối</text>
+</svg>

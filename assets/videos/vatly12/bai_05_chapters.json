@@ -1,0 +1,59 @@
+{
+  "lesson_id": 5,
+  "title": "Nhiệt nóng chảy riêng",
+  "voice": "VieNeu-TTS (Giọng Thầy Kiếm — Clone)",
+  "total_duration": 119.76,
+  "poster": "assets/videos/vatly12/bai_05_poster.png",
+  "vtt": "assets/videos/vatly12/bai_05.vtt",
+  "chapters": [
+    {
+      "index": 1,
+      "start": 0.0,
+      "duration": 5.72,
+      "label": "Intro TeenSchools",
+      "narration": "Chào mừng các em đến với TeenSchools, hệ thống luyện thi theo mục tiêu tám, chín, mười điểm."
+    },
+    {
+      "index": 2,
+      "start": 5.72,
+      "duration": 17.48,
+      "label": "Giới thiệu bài học",
+      "narration": "Trong bài giảng Vật Lý 12 hôm nay, thầy trò chúng ta cùng tìm hiểu Bài 5: Nhiệt nóng chảy riêng. Nội dung chính gồm 3 phần: 1. Khái niệm và công thức Nhiệt nóng chảy riêng ( lam-đa ); 2. Thí nghiệm đo nhiệt nóng chảy riêng của nước đá; 3. Bài toán nâng nhiệt và làm nóng chảy hoàn toàn / một phần."
+    },
+    {
+      "index": 3,
+      "start": 23.2,
+      "duration": 28.45,
+      "label": "1. Khái niệm và công thức Nhiệt nóng chảy riêng ($\\lambda$)",
+      "narration": "Phần 1: Khái niệm và công thức Nhiệt nóng chảy riêng ( lam-đa ). Nhiệt nóng chảy riêng lam-đa của một chất là nhiệt lượng cần truyền cho 1 kg chất đó chuyển hoàn toàn từ thể rắn sang thể lỏng tại nhiệt độ nóng chảy xác định. Đơn vị: J/kg. Q nc bằng lam-đa nhân m. Ví dụ: Nước đá ở 0 độ C có lam-đa xấp xỉ 3 phẩy 34 nhân 10 mũ 5 J/kg; chì có lam-đa xấp xỉ 0 phẩy 25 nhân 10 mũ 5 J/kg."
+    },
+    {
+      "index": 4,
+      "start": 51.65,
+      "duration": 27.31,
+      "label": "2. Thí nghiệm đo nhiệt nóng chảy riêng của nước đá",
+      "narration": "Phần 2: Thí nghiệm đo nhiệt nóng chảy riêng của nước đá. Cho m ( kg ) nước đá đang tan ở 0 độ C vào nhiệt lượng kế có dây nung công suất P, đọc thời gian tô M để toàn bộ đá tan hết trên đồ thị t( tô ) (giai đoạn nằm ngang t bằng 0 độ C ):. lam-đa bằng P nhân tô M chia cho m. Chú ý thí nghiệm thực tế: Cần trừ đi phần nước đá tự tan do nhiệt môi trường (đo với hai mẫu hoặc xác định đoạn nằm ngang chính xác khi cấp công suất P )."
+    },
+    {
+      "index": 5,
+      "start": 78.96,
+      "duration": 19.76,
+      "label": "3. Bài toán nâng nhiệt và làm nóng chảy hoàn toàn / một phần",
+      "narration": "Phần 3: Bài toán nâng nhiệt và làm nóng chảy hoàn toàn / một phần. Để làm nóng chảy hoàn toàn m ( kg ) vật rắn từ nhiệt độ t 1 nhỏ hơn t nc : Q bằng m c rắn (t nc trừ t 1 ) cộng lam-đa m. Trong bài toán thả đá vào nước, cần kiểm tra xem đá tan hết hay chỉ tan một phần ở 0 độ C."
+    },
+    {
+      "index": 6,
+      "start": 98.72,
+      "duration": 13.51,
+      "label": "Tổng kết & Chặng tiếp theo",
+      "narration": "Như vậy chúng ta vừa hoàn thành phần lý thuyết trọng tâm của Bài 5: Nhiệt nóng chảy riêng. Các em hãy bấm đánh dấu hoàn thành chặng Lý thuyết và chuyển sang Chặng 2: Phân dạng và Ví dụ mẫu để luyện giải bài tập cùng TeenSchools nhé!"
+    },
+    {
+      "index": 7,
+      "start": 112.23,
+      "duration": 7.53,
+      "label": "TeenSchools • Luyện thi mục tiêu 8, 9, 10 điểm",
+      "narration": "TeenSchools, hệ thống luyện thi theo mục tiêu tám, chín, mười điểm. Chúc các em học tập thật hiệu quả và chinh phục điểm cao nhất!"
+    }
+  ]
+}

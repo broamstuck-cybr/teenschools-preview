@@ -1,0 +1,260 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 71,
+    "number": 71,
+    "number_label": "Thái Phiên 2",
+    "lesson_type": "mock_exam",
+    "semester": 1,
+    "chapter_index": 0,
+    "category": "ÔN TẬP HỌC KỲ 1",
+    "title": "Đề minh họa 2 Thái Phiên 2026",
+    "subtitle": "Đề minh họa Cuối kỳ 1 — THPT Thái Phiên (12 TN × 0,5đ + 2 Đ/S × 1,0đ + 4 TLN × 0,5đ • 45 phút)",
+    "theory_sections": [],
+    "method_types": [],
+    "sample_exercises": [],
+    "practice_exercises": [],
+    "exam": {
+      "title": "Đề minh họa 2 Thái Phiên 2026",
+      "time_limit_minutes": 45,
+      "mcq_points_per_question": 0.5,
+      "tf_points_per_question": 1,
+      "short_points_per_question": 0.5,
+      "mcq_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Làm quen với Vật lí",
+          "question": "Vật lí là môn \"khoa học tự nhiên\" có đối tượng nghiên cứu tập trung vào",
+          "options": [
+            "các dạng vận động của vật chất (chất, trường), năng lượng.",
+            "các chất và sự biến đổi của chúng.",
+            "các vật sống.",
+            "cấu tạo của Trái Đất và bầu khí quyển bao quanh nó."
+          ]
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "topic": "An toàn phòng thực hành",
+          "question": "Hoạt động nào trong phòng thực hành, thí nghiệm là <strong>không</strong> an toàn?",
+          "options": [
+            "Để chất dễ cháy cách xa thí nghiệm mạch điện.",
+            "Thổi trực tiếp để tắt ngọn lửa đèn cồn.",
+            "Đeo găng tay bảo hộ khi làm thí nghiệm với nhiệt độ cao.",
+            "Để nước, các dung dịch dễ cháy cách xa các thiết bị điện."
+          ]
+        },
+        {
+          "id": 3,
+          "level": "Nhận biết",
+          "topic": "Độ dịch chuyển và quãng đường",
+          "question": "Độ dịch chuyển là một đại lượng vectơ cho biết",
+          "options": [
+            "toạ độ và hướng chuyển động của vật.",
+            "độ dài và hướng của sự thay đổi vị trí của vật.",
+            "quãng đường vật đi được.",
+            "tốc độ trung bình của vật."
+          ]
+        },
+        {
+          "id": 4,
+          "level": "Nhận biết",
+          "topic": "Tốc độ và vận tốc",
+          "question": "Tính chất nào sau đây là của vận tốc, <strong>không phải</strong> của tốc độ của một chuyển động?",
+          "options": [
+            "Đặc trưng cho sự nhanh chậm của chuyển động.",
+            "Có đơn vị là $\\text{km/h}$.",
+            "Không thể có độ lớn bằng $0$.",
+            "Có phương xác định."
+          ]
+        },
+        {
+          "id": 5,
+          "level": "Nhận biết",
+          "topic": "Chuyển động biến đổi. Gia tốc",
+          "question": "Đơn vị của gia tốc là",
+          "options": [
+            "$\\text{m/s}^2$.",
+            "$\\text{m}^2\\text{/s}$.",
+            "$\\text{m}\\cdot\\text{s}^2$.",
+            "$\\text{m/s}$."
+          ]
+        },
+        {
+          "id": 6,
+          "level": "Nhận biết",
+          "topic": "Chuyển động biến đổi đều",
+          "question": "Xét một chuyển động biến đổi đều trên một đoạn đường thẳng và chất điểm chưa đổi chiều chuyển động. Gọi $v_0$ là vận tốc ở điểm đầu đoạn đường, $a$ là gia tốc của chất điểm và $t$ là thời gian chuyển động của chất điểm. Công thức tính độ lớn của độ dịch chuyển trong chuyển động trên là",
+          "options": [
+            "$d = v_0^2\\cdot t + \\dfrac{1}{2}a\\cdot t^2$.",
+            "$d = v_0\\cdot t + \\dfrac{1}{2}a^2\\cdot t$.",
+            "$d = v_0\\cdot t + \\dfrac{1}{2}a\\cdot t^2$.",
+            "$d = v_0\\cdot t^2 + \\dfrac{1}{2}a\\cdot t$."
+          ]
+        },
+        {
+          "id": 7,
+          "level": "Nhận biết",
+          "topic": "Tổng hợp và phân tích lực",
+          "question": "Phân tích lực là thay thế",
+          "options": [
+            "các lực bằng một lực duy nhất có tác dụng giống hệt như các lực đó.",
+            "nhiều lực tác dụng bằng một lực có tác dụng giống hệt như lực đó.",
+            "một lực bằng hai hay nhiều lực có tác dụng giống hệt như lực đó.",
+            "một lực bằng vectơ gia tốc có tác dụng giống hệt như lực đó."
+          ]
+        },
+        {
+          "id": 8,
+          "level": "Nhận biết",
+          "topic": "Định luật 1 Newton",
+          "question": "Nếu một vật đang chuyển động mà tất cả các lực tác dụng vào nó bỗng nhiên ngừng tác dụng thì",
+          "options": [
+            "vật lập tức dừng lại.",
+            "vật chuyển động chậm dần rồi dừng lại.",
+            "vật chuyển động chậm dần trong một thời gian, sau đó sẽ chuyển động thẳng đều.",
+            "vật chuyển động thẳng đều."
+          ]
+        },
+        {
+          "id": 9,
+          "level": "Nhận biết",
+          "topic": "Trọng lực",
+          "question": "Một vật có khối lượng $m$ đặt ở nơi có gia tốc trọng trường $g$. Phát biểu nào sau đây <strong>sai</strong>?",
+          "options": [
+            "Độ lớn trọng lực được xác định bởi biểu thức $P = mg$.",
+            "Điểm đặt của trọng lực là trọng tâm của vật.",
+            "Trọng lực tỉ lệ nghịch với khối lượng của vật.",
+            "Trọng lực là lực hút của Trái Đất tác dụng lên vật."
+          ]
+        },
+        {
+          "id": 10,
+          "level": "Nhận biết",
+          "topic": "Định luật 3 Newton",
+          "question": "Chọn phát biểu đúng về định luật 3 Newton?",
+          "options": [
+            "Khi vật $A$ tác dụng lên vật $B$ một lực, thì vật $B$ cũng tác dụng trở lại vật $A$ một lực. Hai lực này là hai lực trực đối $\\vec{F}_{AB} = \\vec{F}_{BA}$.",
+            "Khi vật $A$ tác dụng lên vật $B$ một lực, thì vật $B$ không tác dụng trở lại vật $A$ một lực.",
+            "Khi vật $A$ tác dụng lên vật $B$ một lực, thì vật $B$ cũng tác dụng trở lại vật $A$ một lực. Hai lực này là hai lực cân bằng nhau $\\vec{F}_{AB} = \\vec{F}_{BA}$.",
+            "Khi vật $A$ tác dụng lên vật $B$ một lực, thì vật $B$ cũng tác dụng trở lại vật $A$ một lực. Hai lực này là hai lực trực đối $\\vec{F}_{AB} + \\vec{F}_{BA} = \\vec{0}$."
+          ]
+        },
+        {
+          "id": 11,
+          "level": "Nhận biết",
+          "topic": "Định luật 2 Newton",
+          "question": "Đại lượng đặc trưng cho mức quán tính của một vật là",
+          "options": [
+            "trọng lượng.",
+            "khối lượng.",
+            "vận tốc.",
+            "lực."
+          ]
+        },
+        {
+          "id": 12,
+          "level": "Hiểu",
+          "topic": "Các lực cơ học",
+          "question": "Hình vẽ bên biểu diễn các vectơ lực tác dụng lên máy bay khi cất cánh. Cách gọi tên của lực nào sau đây là <strong>sai</strong>?",
+          "options": [
+            "$\\vec{F}_1$ là lực nâng của không khí.",
+            "$\\vec{F}_2$ là lực nâng của không khí.",
+            "$\\vec{F}_3$ là trọng lực.",
+            "$\\vec{F}_4$ là lực cản của không khí."
+          ],
+          "image": "assets/vatly10/cac_truong/tp2_p1_c12_plane.png"
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "level": "Hiểu",
+          "topic": "Đồ thị d - t",
+          "question": "Đồ thị ở hình bên mô tả chuyển động của hai xe (xe (I) và xe (II)). Nhận định sau đây là đúng hay sai?",
+          "items": [
+            {
+              "id": "a",
+              "text": "Hai xe chuyển động thẳng theo chiều dương, không đổi chiều nên độ dịch chuyển và quãng đường đi được của mỗi xe có độ lớn bằng nhau $d = s$."
+            },
+            {
+              "id": "b",
+              "text": "Tốc độ trung bình của hai xe có thể xác định bằng công thức $v = \\dfrac{s}{t}$."
+            },
+            {
+              "id": "c",
+              "text": "Tốc độ trung bình của xe (I) nhỏ hơn xe (II) do độ dốc của đồ thị (I) lớn hơn đồ thị (II)."
+            },
+            {
+              "id": "d",
+              "text": "Tốc độ trung bình của xe (I) và xe (II) lần lượt là $60\\text{ km/h}$ và $20\\text{ km/h}$."
+            }
+          ],
+          "image": "assets/vatly10/cac_truong/tp2_p2_c1_dt.png"
+        },
+        {
+          "id": 2,
+          "level": "Hiểu",
+          "topic": "Định luật 2 Newton",
+          "question": "Hình bên vẽ các lực tác dụng lên một chiếc xe đang chuyển động với vận tốc $\\vec{v}$ trên đường ngang. Nhận định sau đây là đúng hay sai?",
+          "items": [
+            {
+              "id": "a",
+              "text": "$\\vec{P}$ là trọng lực."
+            },
+            {
+              "id": "b",
+              "text": "$\\vec{N}$ và $\\vec{P}$ là hai lực không cân bằng."
+            },
+            {
+              "id": "c",
+              "text": "Chỉ có lực $\\vec{F}$ gây ra gia tốc cho xe."
+            },
+            {
+              "id": "d",
+              "text": "Cho $F = 1000\\text{ N}$, xe có khối lượng $1\\text{ tấn}$. Gia tốc của xe là $a = -1\\text{ m/s}^2$."
+            }
+          ],
+          "image": "assets/vatly10/cac_truong/tp2_p2_c2_car.png"
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "level": "Hiểu",
+          "topic": "Tổng hợp vận tốc",
+          "question": "Một canô chuyển động thẳng đều với vận tốc $10\\text{ km/h}$ so với dòng nước. Vận tốc chảy của dòng nước là $2\\text{ km/h}$. Chọn chiều dương là chiều chuyển động của canô. Tính vận tốc của canô so với bờ (đơn vị $\\text{km/h}$) trong trường hợp canô đi ngược dòng nước."
+        },
+        {
+          "id": 2,
+          "level": "Hiểu",
+          "topic": "Chuyển động biến đổi đều",
+          "question": "Một xe đang chạy với vận tốc $36\\text{ km/h}$ thì hãm phanh xe chuyển động thẳng chậm dần đều, sau $2\\text{ s}$ thì dừng hẳn. Quãng đường mà xe đi được từ lúc bắt đầu hãm phanh đến lúc dừng lại là bao nhiêu mét ($\\text{m}$)?"
+        },
+        {
+          "id": 3,
+          "level": "Vận dụng",
+          "topic": "Định luật 2 Newton & Ma sát",
+          "question": "Một vật có khối lượng $m = 6\\text{ kg}$ đang nằm yên trên mặt sàn nằm ngang thì được kéo với một lực có độ lớn $40\\text{ N}$ theo phương tạo với mặt phẳng ngang một góc $30^\\circ$ hướng lên. Lấy $g = 10\\text{ m/s}^2$. Tính gia tốc của vật theo đơn vị $\\text{m/s}^2$, biết rằng hệ số ma sát của vật với mặt sàn là $\\mu = 0{,}2$. Kết quả làm tròn hai chữ số thập phân sau dấu phẩy."
+        },
+        {
+          "id": 4,
+          "level": "Nhận biết",
+          "topic": "Định luật 3 Newton",
+          "question": "Một người có khối lượng $m$ đứng trên mặt đất. Lực mà mặt đất tác dụng lên người đó có độ lớn bằng $600\\text{ N}$, lấy $g = 10\\text{ m/s}^2$. Tính $m$ theo đơn vị $\\text{kg}$?"
+        }
+      ]
+    },
+    "homework": {
+      "essay": [],
+      "exam": {
+        "mcq_questions": [],
+        "true_false_questions": [],
+        "short_answer_questions": []
+      }
+    }
+  },
+  "media": null,
+  "pass_score": 7.5
+}

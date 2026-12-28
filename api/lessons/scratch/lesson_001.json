@@ -1,0 +1,515 @@
+{
+  "id": 1,
+  "grade": "",
+  "source": "Tin học 3 - KNTT (Chủ đề F - Bài 14)",
+  "category": "Chương 1: Khởi đầu với Scratch 3.0",
+  "title": "Làm quen với phần mềm Scratch 3.0",
+  "subtitle": "Khám phá giao diện Scratch, Vùng chọn lệnh, Vùng lập trình, Sân khấu và Nhân vật chú mèo",
+  "objectives": {
+    "knowledge": [
+      "Nhận biết được biểu tượng phần mềm Scratch 3.0 và mục đích sử dụng để học lập trình trực quan.",
+      "Nêu được tên và chức năng chính của 4 khu vực trên màn hình làm việc: Vùng chọn lệnh, Vùng lập trình, Sân khấu, Vùng quản lý nhân vật.",
+      "Hiểu được ý nghĩa của nút Cờ xanh (bắt đầu chạy) và nút Đỏ (dừng lại)."
+    ],
+    "skills": [
+      "Biết cách khởi động phần mềm Scratch 3.0 và chuyển đổi giao diện sang ngôn ngữ Tiếng Việt.",
+      "Thực hiện thành thạo thao tác kéo một khối lệnh từ Vùng chọn lệnh sang Vùng lập trình.",
+      "Biết nhấp chuột vào Cờ xanh để kích hoạt kịch bản và nhấp nút Đỏ để dừng chương trình."
+    ],
+    "attitude": [
+      "Hào hứng, say mê khám phá thế giới lập trình trực quan đầy màu sắc và sáng tạo.",
+      "Hình thành tính cẩn thận, ngăn nắp khi sắp xếp các khối lệnh trên vùng lập trình.",
+      "Rèn luyện tư duy logic bước đầu về nguyên lý máy tính thực hiện lệnh tuần tự."
+    ]
+  },
+  "theory_sections": [
+    {
+      "title": "1. Giao diện phần mềm Scratch 3.0 và các khu vực chính",
+      "content": "Màn hình làm việc của Scratch 3.0 gồm 4 khu vực chính:\n1. Vùng chọn lệnh (bên trái): Chứa các nhóm lệnh được tô màu riêng biệt (Chuyển động, Hiển thị, Âm thanh, Sự kiện...).\n2. Vùng lập trình (ở giữa): Là nơi em kéo thả và ghép nối các khối lệnh để điều khiển nhân vật.\n3. Sân khấu (góc trên bên phải): Nơi diễn ra các hoạt động của nhân vật theo kịch bản.\n4. Vùng quản lý nhân vật và phông nền (góc dưới bên phải): Giúp thêm mới, chọn và chỉnh sửa nhân vật, sân khấu.",
+      "code_sample": "when green flag clicked\nmove (10) steps"
+    },
+    {
+      "title": "2. Nút Cờ xanh (Bắt đầu) và Nút Đỏ (Dừng lại)",
+      "content": "Ở góc trên bên phải sân khấu có hai nút điều khiển rất quan trọng:\n- Nút Cờ xanh (Green Flag): Dùng để bắt đầu thực thi toàn bộ kịch bản có gắn khối lệnh \"Khi bấm vào lá cờ xanh\".\n- Nút Đỏ (Stop): Dùng để dừng ngay lập tức mọi hoạt động của nhân vật và âm thanh trên sân khấu.\nKhi ghép khối lệnh, khấc lõm của khối này sẽ ăn khớp hoàn toàn với khấc lồi của khối khác để tạo thành chuỗi lệnh tuần tự.",
+      "code_sample": "when green flag clicked\ngo to x: (0) y: (0)\nmove (20) steps"
+    }
+  ],
+  "practice": {
+    "code_samples": [
+      {
+        "title": "Mã nguồn minh họa 1: Chú mèo bước đi đầu tiên",
+        "description": "Kịch bản cơ bản giúp chú mèo tiến thêm 10 bước mỗi khi nhấp vào lá cờ xanh trên sân khấu.",
+        "code": "when green flag clicked\nmove (10) steps",
+        "output": "Chú mèo Sprite 1 dịch chuyển sang bên phải sân khấu 10 bước một cách dứt khoát."
+      },
+      {
+        "title": "Mã nguồn minh họa 2: Khởi động và dừng chương trình",
+        "description": "Minh họa cách sử dụng nút Cờ xanh để bắt đầu và khối lệnh Dừng lại để kết thúc kịch bản.",
+        "code": "when green flag clicked\ngo to x: (0) y: (0)\nmove (30) steps\nstop [all v]",
+        "output": "Chú mèo trở về chính giữa sân khấu, bước lên 30 bước rồi kết thúc kịch bản."
+      }
+    ],
+    "exercises": [
+      {
+        "level": "Mức 1 (Dễ)",
+        "title": "Tạo chuyển động 10 bước cho chú mèo",
+        "task": "Em hãy kéo khối lệnh \"Khi bấm vào [lá cờ xanh]\" từ nhóm Sự kiện và ghép với khối lệnh \"di chuyển (10) bước\" từ nhóm Chuyển động. Sau đó bấm vào Cờ xanh để quan sát chú mèo di chuyển.",
+        "hint": "Khối lệnh Sự kiện màu vàng có vòm cung ở trên, khối Chuyển động màu xanh dương có khấc lồi ở dưới."
+      },
+      {
+        "level": "Mức 2 (Trung bình)",
+        "title": "Điều chỉnh khoảng cách bước đi của chú mèo",
+        "task": "Thay đổi con số trong ô tròn màu trắng của khối lệnh di chuyển từ 10 thành 50 bước. Bấm Cờ xanh và giải thích sự khác biệt so với khi di chuyển 10 bước.",
+        "hint": "Nhấp đúp chuột vào ô số 10, gõ số 50 rồi bấm Enter hoặc nhấp ra ngoài."
+      },
+      {
+        "level": "Mức 3 (Vận dụng)",
+        "title": "Đưa chú mèo về tâm sân khấu rồi bước đi",
+        "task": "Ghép 3 khối lệnh tuần tự: Khi bấm cờ xanh -> đi tới điểm x: 0 y: 0 -> di chuyển 40 bước. Giúp nhân vật luôn bắt đầu từ giữa màn hình.",
+        "hint": "Khối lệnh \"đi tới điểm x: () y: ()\" nằm trong nhóm lệnh Chuyển động (màu xanh dương)."
+      }
+    ]
+  },
+  "exam": {
+    "title": "Kiểm tra kết thúc Làm quen với phần mềm Scratch 3.0",
+    "duration_minutes": 15,
+    "pass_score": 7.5,
+    "checkpoint_points": 10,
+    "questions": [
+      {
+        "id": 17,
+        "question": "Quan sát 4 kịch bản (1, 2, 3, 4) dưới đây. Kịch bản nào khi bấm cờ xanh sẽ làm chú mèo bước đúng 20 bước rồi dừng lại tất cả?",
+        "scripts_grid": [
+          "when green flag clicked\nmove (20) steps\nstop [all]",
+          "when green flag clicked\nmove (10) steps",
+          "when green flag clicked\nmove (50) steps\nstop [all]",
+          "move (20) steps"
+        ],
+        "options": [
+          "Kịch bản 4",
+          "Kịch bản 3",
+          "Kịch bản 2",
+          "Kịch bản 1"
+        ],
+        "block_html": "<div class=\"grid grid-cols-1 sm:grid-cols-2 gap-3 my-1 w-full\"><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 1</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nmove (20) steps\nstop [all v]</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 2</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nmove (10) steps\nstop [all v]</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 3</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when [space v] key pressed\nmove (20) steps</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 4</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nmove (20) steps\nmove (20) steps</pre></div></div></div>"
+      },
+      {
+        "id": 16,
+        "question": "Trong Scratch, khối lệnh có hình dạng nào dưới đây KHÔNG THỂ ghép thêm khối lệnh phía trên nó?",
+        "block_code": "when green flag clicked",
+        "options": [
+          "Khối Sự kiện có đầu vòm cung tròn (Hat block)",
+          "Khối lệnh Hiển thị",
+          "Khối lệnh Bút vẽ",
+          "Khối lệnh Chuyển động (Stack block)"
+        ]
+      },
+      {
+        "id": 7,
+        "question": "Để dừng ngay lập tức mọi hoạt động của chương trình đang chạy, em bấm vào nút nào?",
+        "options": [
+          "Nút tròn màu đỏ bên cạnh lá cờ xanh trên sân khấu",
+          "Nút Space trên bàn phím",
+          "Nút biểu tượng quả địa cầu",
+          "Nút lá cờ màu xanh"
+        ]
+      },
+      {
+        "id": 9,
+        "question": "Để chuyển ngôn ngữ giao diện Scratch sang Tiếng Việt, em nhấp chuột vào biểu tượng nào?",
+        "options": [
+          "Biểu tượng Chú mèo Scratch",
+          "Biểu tượng Thùng rác",
+          "Biểu tượng Quả địa cầu ở góc trên bên trái thanh bảng chọn",
+          "Biểu tượng Kính lúp"
+        ]
+      },
+      {
+        "id": 3,
+        "question": "Màn hình làm việc của Scratch 3.0 gồm bao nhiêu khu vực chính?",
+        "options": [
+          "4 khu vực: Vùng chọn lệnh, Vùng lập trình, Sân khấu, Vùng quản lý nhân vật & phông nền",
+          "5 khu vực: Soạn thảo, In ấn, Cắt dán, Lưu trữ và Vẽ hình",
+          "3 khu vực: Màn hình, Thùng rác và Bảng chọn",
+          "2 khu vực: Bàn phím và Chuột"
+        ]
+      },
+      {
+        "id": 20,
+        "question": "Hình ảnh dưới đây là khối lệnh có đáy phẳng (Cap block), nó có đặc điểm gì?",
+        "block_code": "stop [all v]",
+        "options": [
+          "Là khối thay đổi màu sắc nhân vật",
+          "Là khối bắt đầu kịch bản",
+          "Là khối kết thúc kịch bản, phần đáy phẳng nên không thể ghép thêm bất kỳ khối lệnh nào phía dưới nó",
+          "Là khối lưu tệp lên đám mây"
+        ]
+      },
+      {
+        "id": 4,
+        "question": "Khu vực hiển thị kết quả chuyển động và hoạt động của nhân vật được gọi là gì?",
+        "options": [
+          "Thanh bảng chọn",
+          "Vùng chọn lệnh",
+          "Vùng quản lý nhân vật",
+          "Sân khấu (Stage)"
+        ]
+      },
+      {
+        "id": 8,
+        "question": "Các nhóm lệnh trong Scratch được phân biệt với nhau nhờ yếu tố trực quan nào?",
+        "options": [
+          "Mỗi nhóm lệnh mang một màu sắc đặc trưng riêng (Vàng, Xanh, Tím, Cam...)",
+          "Được đánh số thứ tự từ 1 đến 100",
+          "Được hiển thị bằng các thứ tiếng khác nhau",
+          "Kích thước khối lệnh to nhỏ khác nhau hoàn toàn"
+        ]
+      },
+      {
+        "id": 10,
+        "question": "Khi bấm vào lá cờ xanh, kịch bản dưới đây làm chú mèo thực hiện hành động gì?",
+        "block_code": "when green flag clicked\nmove (10) steps",
+        "options": [
+          "Chú mèo đổi màu sắc liên tục",
+          "Chú mèo xoay một vòng tròn 360 độ",
+          "Chú mèo tiến về phía trước 10 bước",
+          "Chú mèo phát ra tiếng kêu Meow"
+        ]
+      },
+      {
+        "id": 5,
+        "question": "Vùng lập trình (Scripts Area) ở giữa màn hình có nhiệm vụ chính là gì?",
+        "options": [
+          "Là nơi em kéo thả các khối lệnh từ danh mục vào và ghép nối chúng thành kịch bản hoàn chỉnh",
+          "Là nơi chọn màu vẽ cho nhân vật",
+          "Là nơi gõ văn bản bài tập làm văn",
+          "Là nơi xuất video ra tệp MP4"
+        ]
+      },
+      {
+        "id": 19,
+        "question": "Tệp dự án của phần mềm Scratch 3.0 khi lưu về máy tính có phần đuôi mở rộng là gì?",
+        "options": [
+          ".docx",
+          ".pptx",
+          ".sb3",
+          ".mp3"
+        ]
+      },
+      {
+        "id": 13,
+        "question": "Khi ghép hai khối lệnh với nhau trong vùng lập trình, dấu hiệu nào chứng tỏ hai khối đã ăn khớp?",
+        "options": [
+          "Khấc lồi của khối trên ăn khớp hoàn toàn vào khấc lõm của khối dưới",
+          "Hai khối lệnh tự đổi sang màu trắng",
+          "Phát ra tiếng chuông báo động",
+          "Màn hình nhấp nháy đèn đỏ"
+        ]
+      },
+      {
+        "id": 2,
+        "question": "Biểu tượng nhân vật chính mặc định của phần mềm Scratch là con vật nào?",
+        "options": [
+          "Chú robot biết nói",
+          "Chú mèo Scratch Cat màu vàng cam",
+          "Chú gấu trúc Panda",
+          "Chú chim cánh cụt"
+        ]
+      },
+      {
+        "id": 6,
+        "question": "Hình ảnh dưới đây biểu thị khối lệnh nào trong nhóm Sự kiện (Events)?",
+        "block_code": "when green flag clicked",
+        "options": [
+          "Khối phát âm thanh",
+          "Khối mở đầu kịch bản: Khi bấm vào lá cờ xanh",
+          "Khối đổi phông nền sân khấu",
+          "Khối kết thúc kịch bản"
+        ]
+      },
+      {
+        "id": 12,
+        "question": "Ô tròn màu trắng chứa số 10 trong khối lệnh 'di chuyển (10) bước' có ý nghĩa gì?",
+        "block_code": "move (10) steps",
+        "options": [
+          "Là số thứ tự của khối lệnh",
+          "Là ô cố định không thể chỉnh sửa",
+          "Là ô nhập tham số, người dùng có thể nhấp chuột vào để thay đổi số bước di chuyển tùy ý",
+          "Là số lần lặp lại kịch bản"
+        ]
+      },
+      {
+        "id": 11,
+        "question": "Khối lệnh dưới đây thuộc nhóm chức năng nào trong Scratch 3.0?",
+        "block_code": "move (10) steps",
+        "options": [
+          "Nhóm Sự kiện (Events) - màu vàng",
+          "Nhóm Âm thanh (Sound) - màu hồng tím",
+          "Nhóm Hiển thị (Looks) - màu tím",
+          "Nhóm Chuyển động (Motion) - màu xanh dương"
+        ]
+      },
+      {
+        "id": 14,
+        "question": "Khối lệnh nào dưới đây dùng để đưa chú mèo về vị trí chính giữa sân khấu (gốc tọa độ)?",
+        "block_code": "go to x: (0) y: (0)",
+        "options": [
+          "di chuyển (100) bước",
+          "bật lại nếu chạm cạnh",
+          "đi tới điểm x: (0) y: (0)",
+          "đặt hướng bằng 90"
+        ]
+      },
+      {
+        "id": 15,
+        "question": "Sau khi chạy kịch bản dưới đây, chú mèo đã di chuyển được tổng cộng bao nhiêu bước?",
+        "block_code": "when green flag clicked\nmove (20) steps\nmove (30) steps",
+        "options": [
+          "10 bước",
+          "30 bước",
+          "20 bước",
+          "50 bước (20 + 30 = 50)"
+        ]
+      },
+      {
+        "id": 1,
+        "question": "Phần mềm Scratch 3.0 là công cụ dùng để làm gì?",
+        "options": [
+          "Học lập trình trực quan bằng cách kéo thả các khối lệnh màu sắc để tạo hoạt ảnh và trò chơi",
+          "Vẽ tranh chân dung nâng cao chuyên nghiệp như Photoshop",
+          "Soạn thảo văn bản và in ấn tài liệu như Microsoft Word",
+          "Lướt web và gửi thư điện tử"
+        ]
+      },
+      {
+        "id": 18,
+        "question": "Muốn xóa một khối lệnh không dùng đến trong vùng lập trình, em thao tác như thế nào?",
+        "options": [
+          "Bấm vào nút cờ xanh liên tục 3 lần",
+          "Nhấn nút nguồn tắt máy tính",
+          "Kéo khối lệnh thả ngược lại vào Vùng chọn lệnh hoặc nhấp chuột phải chọn Xóa khối",
+          "Nhấp đúp chuột vào lá cờ đỏ"
+        ]
+      }
+    ]
+  },
+  "homework": {
+    "practice_homework": [
+      {
+        "level": "Cơ bản tại nhà",
+        "title": "Khởi động và đổi tên nhân vật",
+        "task": "Mở phần mềm Scratch 3.0, thực hiện đổi tên nhân vật mặc định từ Sprite1 thành \"Mèo Tom\", đổi kích thước nhân vật thành 120% và lập trình khi bấm cờ xanh thì đặt nhân vật tại vị trí tâm sân khấu (x: 0, y: 0).",
+        "hint": "Chọn ô Tên nhân vật ở khung quản lý Sprite để gõ tên mới, dùng khối \"khi bấm vào cờ xanh\" và \"đi tới điểm x: 0 y: 0\"."
+      },
+      {
+        "level": "Nâng cao tại nhà",
+        "title": "Sân khấu chào mừng",
+        "task": "Thêm một hình nền phòng học (School) từ thư viện hình nền. Sau đó lập trình cho chú mèo xuất hiện ở giữa phòng và nói \"Chào mừng bạn đến với Teenschools!\" trong 3 giây, kèm theo âm thanh Meow.",
+        "hint": "Bấm biểu tượng Chọn phông nền ở góc phải dưới, dùng khối \"nói [Lời chào] trong 3 giây\" và khối \"phát âm thanh Meow cho đến hết\"."
+      }
+    ],
+    "quiz_homework": [
+      {
+        "id": 2,
+        "question": "Tệp dự án lưu trên máy tính tạo bởi phần mềm Scratch 3.0 có phần mở rộng (đuôi tệp) là gì?",
+        "options": [
+          ".docx",
+          ".sb2",
+          ".exe",
+          ".sb3"
+        ]
+      },
+      {
+        "id": 4,
+        "question": "Nút tròn màu đỏ nằm cạnh Lá cờ xanh trên sân khấu có chức năng gì?",
+        "options": [
+          "Dừng lại tất cả các hoạt động của chương trình",
+          "Lưu bài tập",
+          "Đổi màu sân khấu",
+          "Bật chế độ toàn màn hình"
+        ]
+      },
+      {
+        "id": 8,
+        "question": "Khung kịch bản (Scripts Area) trong giao diện Scratch là nơi dùng để làm gì?",
+        "options": [
+          "Xem điểm số học sinh",
+          "Hiển thị nhân vật biểu diễn",
+          "Kéo thả và lắp ghép các khối lệnh tạo kịch bản",
+          "Chụp ảnh màn hình"
+        ]
+      },
+      {
+        "id": 9,
+        "question": "Nhân vật mặc định xuất hiện khi em mở một dự án Scratch mới là nhân vật gì?",
+        "options": [
+          "Chú mèo vàng Sprite1",
+          "Chú gấu",
+          "Khủng long",
+          "Quả bóng"
+        ]
+      },
+      {
+        "id": 10,
+        "question": "Để thêm một nhân vật mới từ thư viện có sẵn của Scratch, em bấm vào nút nào?",
+        "options": [
+          "Biểu tượng Tệp tin",
+          "Biểu tượng Âm thanh",
+          "Biểu tượng Chọn nhân vật (Khuôn mặt mèo có dấu +)",
+          "Biểu tượng Chọn phông nền"
+        ]
+      },
+      {
+        "id": 6,
+        "question": "Ngôn ngữ lập trình Scratch thuộc dạng ngôn ngữ lập trình nào?",
+        "options": [
+          "Lập trình hợp ngữ",
+          "Lập trình văn bản gõ code",
+          "Lập trình trực quan kéo thả khối lệnh",
+          "Lập trình nhị phân"
+        ]
+      },
+      {
+        "id": 5,
+        "question": "Muốn đổi tên cho nhân vật Sprite1 thành tên khác, em thực hiện ở khu vực nào?",
+        "options": [
+          "Ô Tên nhân vật (Sprite) trong bảng danh sách nhân vật",
+          "Không thể đổi được tên",
+          "Vào phần cài đặt tài khoản",
+          "Vào bảng chọn khối lệnh"
+        ]
+      },
+      {
+        "id": 20,
+        "question": "Tại sao các khối lệnh trong Scratch lại có rãnh khuyết lồi và lõm?",
+        "options": [
+          "Để trang trí cho đẹp mắt",
+          "Để ghép nối ăn khớp với nhau theo logic thứ tự thực hiện",
+          "Để giảm dung lượng tệp",
+          "Để phân biệt khối lệnh to nhỏ"
+        ]
+      },
+      {
+        "id": 13,
+        "question": "Muốn sao chép (nhân bản) nhanh một đoạn khối lệnh, em thao tác chuột như thế nào?",
+        "options": [
+          "Kéo khối lệnh ra sân khấu",
+          "Nhấp chuột phải vào khối lệnh và chọn 'Nhân bản' (Duplicate)",
+          "Nhấp chuột trái 3 lần",
+          "Bấm Ctrl + Z"
+        ]
+      },
+      {
+        "id": 11,
+        "question": "Các nhóm khối lệnh trong Scratch được phân biệt rõ ràng bằng đặc điểm nào?",
+        "options": [
+          "Font chữ khác nhau",
+          "Kích thước to nhỏ khác nhau",
+          "Độ dài kịch bản",
+          "Màu sắc đặc trưng cho từng nhóm"
+        ]
+      },
+      {
+        "id": 12,
+        "question": "Muốn xóa một khối lệnh không dùng ra khỏi khu vực kịch bản, em làm thế nào?",
+        "options": [
+          "Tắt trình duyệt",
+          "Bấm phím Enter",
+          "Kéo thả khối lệnh đó quay trở lại bảng chọn khối lệnh ở bên trái",
+          "Nhấp đúp chuột lên khối lệnh"
+        ]
+      },
+      {
+        "id": 1,
+        "question": "Trong Scratch 3.0, khu vực nào là nơi hiển thị kết quả hoạt động của các nhân vật và kịch bản lập trình?",
+        "options": [
+          "Bảng chọn khối lệnh (Blocks Palette)",
+          "Khu vực lập trình (Scripts Area)",
+          "Sân khấu (Stage)",
+          "Danh sách nhân vật (Sprites Pane)"
+        ]
+      },
+      {
+        "id": 16,
+        "question": "Khi muốn tải dự án Scratch đã lưu từ máy tính lên trang web, em chọn mục nào trong menu Tập tin?",
+        "options": [
+          "Tạo mới dự án",
+          "Khôi phục",
+          "Tải từ máy tính của bạn (Load from your computer)",
+          "Lưu về máy tính của bạn"
+        ]
+      },
+      {
+        "id": 18,
+        "question": "Tab 'Trang phục' (Costumes) nằm ở góc trên bên trái dùng để làm gì?",
+        "options": [
+          "Viết mã lập trình",
+          "Chấm điểm bài học",
+          "Xem, chỉnh sửa hoặc vẽ thêm các hình dạng khác nhau của nhân vật",
+          "Soạn nhạc nền"
+        ]
+      },
+      {
+        "id": 14,
+        "question": "Độ lớn mặc định (Size) của một nhân vật khi mới thêm vào sân khấu là bao nhiêu %?",
+        "options": [
+          "200%",
+          "0%",
+          "50%",
+          "100%"
+        ]
+      },
+      {
+        "id": 15,
+        "question": "Muốn làm cho nhân vật ẩn đi khỏi sân khấu mà không xóa nhân vật, em bấm vào đâu?",
+        "options": [
+          "Kéo nhân vật ra ngoài",
+          "Xóa nhân vật",
+          "Đặt kích thước bằng 0",
+          "Biểu tượng Con mắt có dấu gạch chéo ở mục Hiển thị (Show)"
+        ]
+      },
+      {
+        "id": 7,
+        "question": "Biểu tượng nào dưới đây dùng để chuyển đổi giao diện Scratch sang Tiếng Việt?",
+        "options": [
+          "Biểu tượng Bánh răng cài đặt",
+          "Biểu tượng Quả địa cầu ở góc trái thanh tiêu đề",
+          "Biểu tượng Kính lúp",
+          "Biểu tượng Thư mục tệp"
+        ]
+      },
+      {
+        "id": 19,
+        "question": "Tab 'Âm thanh' (Sounds) trong giao diện Scratch có công dụng gì?",
+        "options": [
+          "Lưu trữ điểm số",
+          "Quản lý, nghe thử, chỉnh sửa hoặc ghi âm âm thanh cho nhân vật",
+          "Đổi màu khối lệnh",
+          "Điều khiển góc quay"
+        ]
+      },
+      {
+        "id": 17,
+        "question": "Khi muốn lưu dự án Scratch đang làm về máy tính cá nhân, em chọn mục nào?",
+        "options": [
+          "Lưu về máy tính của bạn (Save to your computer)",
+          "Tải từ máy tính",
+          "Đóng cửa sổ",
+          "Xóa dự án"
+        ]
+      },
+      {
+        "id": 3,
+        "question": "Nút biểu tượng Lá cờ màu xanh trên thanh điều khiển sân khấu có tác dụng gì?",
+        "options": [
+          "Xóa toàn bộ nhân vật",
+          "Tạm dừng chương trình",
+          "Lưu dự án lên đám mây",
+          "Bắt đầu chạy chương trình"
+        ],
+        "block_svg": "<svg width=\"210\" height=\"78\" viewBox=\"0 0 210 78\" class=\"scratch-block-svg\" style=\"display:inline-block; filter:drop-shadow(0 3px 6px rgba(0,0,0,0.35));\"><g><path d=\"M 0,16 C 15,-5 55,-5 70,16 L 175,16 A 4,4 0 0,1 179,20 L 179,42 A 4,4 0 0,1 175,46 L 52,46 L 48,50 L 36,50 L 32,46 L 4,46 A 4,4 0 0,1 0,42 Z\" fill=\"#FFBF00\" stroke=\"#CF8B17\" stroke-width=\"1.2\"/><text x=\"16\" y=\"34\" fill=\"#FFFFFF\" font-family=\"sans-serif\" font-weight=\"bold\" font-size=\"12\">Khi bấm vào</text><path d=\"M 104,33 L 104,22 Q 110,20 116,23 Q 122,26 128,23 L 128,30 Q 122,33 116,30 Q 110,27 104,30 Z\" fill=\"#47D147\"/><line x1=\"104\" y1=\"21\" x2=\"104\" y2=\"37\" stroke=\"#38B538\" stroke-width=\"2\" stroke-linecap=\"round\"/></g><g transform=\"translate(0, 46)\"><path d=\"M 0,4 A 4,4 0 0,1 4,0 L 32,0 L 36,4 L 48,4 L 52,0 L 175,0 A 4,4 0 0,1 179,4 L 179,28 A 4,4 0 0,1 175,32 L 4,32 A 4,4 0 0,1 0,28 Z\" fill=\"#4C97FF\" stroke=\"#3373CC\" stroke-width=\"1.2\"/><text x=\"14\" y=\"21\" fill=\"#FFFFFF\" font-family=\"sans-serif\" font-weight=\"bold\" font-size=\"12\">di chuyển 10 bước</text></g></svg>"
+      }
+    ]
+  }
+}

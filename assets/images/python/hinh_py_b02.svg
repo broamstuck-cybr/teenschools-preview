@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 370" width="100%" height="100%" role="img" aria-label="MÔ HÌNH BIẾN, LỆNH GÁN VÀ CÁC PHÉP TOÁN SỐ HỌC TRONG PYTHON">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1326"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="emGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#059669" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="ambGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="roseGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#e11d48" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="vioGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#334155" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#1e293b" stop-opacity="0.12"/>
+    </linearGradient>
+    <marker id="arrSky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrEm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34d399"/>
+    </marker>
+    <marker id="arrAmb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrRose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#fb7185"/>
+    </marker>
+    <marker id="arrSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+  <rect x="2" y="2" width="896" height="366" rx="18" fill="url(#bgGrad)" stroke="#1e293b" stroke-width="2"/>
+  <rect x="2" y="2" width="896" height="58" rx="18" fill="#111c33"/>
+  <rect x="2" y="42" width="896" height="18" fill="#111c33"/>
+  <line x1="2" y1="60" x2="898" y2="60" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="450" y="29" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="17.5" font-weight="800" fill="#f8fafc" letter-spacing="0.6">MÔ HÌNH BIẾN, LỆNH GÁN VÀ CÁC PHÉP TOÁN SỐ HỌC TRONG PYTHON</text>
+  <text x="450" y="49" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="500" fill="#94a3b8">Biến là tên gọi gắn với giá trị trong bộ nhớ; Python tạo biến ngay khi thực hiện lệnh gán =</text>
+  
+    <!-- Left: Variable Assignment & Memory -->
+    <rect x="28" y="78" width="420" height="268" rx="14" fill="#0d162a" stroke="#334155" stroke-width="1.5"/>
+    <text x="238" y="105" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="800" fill="#38bdf8">CƠ CHẾ LỆNH GÁN TRONG BỘ NHỚ</text>
+
+    <rect x="48" y="122" width="160" height="48" rx="8" fill="#060b16" stroke="#334155" stroke-width="1.2"/>
+    <text x="128" y="151" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="14" font-weight="700" fill="#e2e8f0">diem = 8.5</text>
+    <line x1="208" y1="146" x2="272" y2="146" stroke="#e2e8f0" stroke-width="2.2" marker-end="url(#arrAmb)"/>
+    <rect x="278" y="118" width="148" height="56" rx="10" fill="url(#ambGrad)" stroke="#475569" stroke-width="1.6"/>
+    <text x="352" y="140" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#cbd5e1">Ô nhớ: diem</text>
+    <text x="352" y="162" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="14" font-weight="800" fill="#ffffff">8.5  (float)</text>
+
+    <rect x="48" y="192" width="160" height="48" rx="8" fill="#060b16" stroke="#334155" stroke-width="1.2"/>
+    <text x="128" y="221" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="13" font-weight="700" fill="#34d399">diem = diem + 1</text>
+    <line x1="208" y1="216" x2="272" y2="216" stroke="#38bdf8" stroke-width="2.2" marker-end="url(#arrSky)"/>
+    <rect x="278" y="188" width="148" height="56" rx="10" fill="url(#skyGrad)" stroke="#38bdf8" stroke-width="1.6"/>
+    <text x="352" y="210" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#7dd3fc">Cập nhật giá trị mới</text>
+    <text x="352" y="232" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="14" font-weight="800" fill="#ffffff">9.5  (float)</text>
+
+    <rect x="48" y="264" width="378" height="66" rx="10" fill="#091326" stroke="#475569" stroke-width="1.2" stroke-dasharray="4,3"/>
+    <text x="237" y="286" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="800" fill="#38bdf8">QUY TẮC ĐẶT TÊN BIẾN HỢP LỆ</text>
+    <text x="237" y="306" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#34d399">✓ Hợp lệ: ho_ten, diem10, _tong   •   Phân biệt HOA / thường</text>
+    <text x="237" y="323" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#fb7185">✗ Sai: 2so (đầu là số), ho-ten (dấu -), for / if (từ khóa)</text>
+
+    <!-- Right: Operators table -->
+    <rect x="468" y="78" width="404" height="268" rx="14" fill="#0d162a" stroke="#334155" stroke-width="1.5"/>
+    <text x="670" y="105" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="800" fill="#38bdf8">7 PHÉP TOÁN SỐ HỌC CƠ BẢN</text>
+
+    <rect x="486" y="120" width="368" height="30" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+    <text x="525" y="139" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="800" fill="#38bdf8">Toán tử</text>
+    <text x="635" y="139" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="800" fill="#38bdf8">Ý nghĩa</text>
+    <text x="785" y="139" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="800" fill="#38bdf8">Ví dụ → Kết quả</text>
+
+    <text x="525" y="170" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="12.5" font-weight="700" fill="#e2e8f0">+  -  *</text>
+    <text x="635" y="170" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="500" fill="#e2e8f0">Cộng, trừ, nhân</text>
+    <text x="785" y="170" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="12" font-weight="700" fill="#34d399">7 * 3 → 21</text>
+
+    <text x="525" y="200" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="13" font-weight="700" fill="#e2e8f0">/</text>
+    <text x="635" y="200" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="500" fill="#e2e8f0">Chia thực (ra float)</text>
+    <text x="785" y="200" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="12" font-weight="700" fill="#34d399">10 / 4 → 2.5</text>
+
+    <text x="525" y="230" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="13" font-weight="700" fill="#e2e8f0">//</text>
+    <text x="635" y="230" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="500" fill="#e2e8f0">Chia lấy phần nguyên</text>
+    <text x="785" y="230" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="12" font-weight="700" fill="#34d399">10 // 3 → 3</text>
+
+    <text x="525" y="260" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="13" font-weight="700" fill="#e2e8f0">%</text>
+    <text x="635" y="260" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="500" fill="#e2e8f0">Chia lấy phần dư</text>
+    <text x="785" y="260" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="12" font-weight="700" fill="#34d399">10 % 3 → 1</text>
+
+    <text x="525" y="290" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="13" font-weight="700" fill="#e2e8f0">**</text>
+    <text x="635" y="290" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="500" fill="#e2e8f0">Lũy thừa</text>
+    <text x="785" y="290" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="12" font-weight="700" fill="#34d399">2 ** 3 → 8</text>
+
+    <rect x="486" y="306" width="368" height="28" rx="6" fill="url(#vioGrad)" stroke="#334155" stroke-width="1.2"/>
+    <text x="670" y="324" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="12" font-weight="700" fill="#e2e8f0">Ưu tiên:  ( )  →  **  →  *  /  //  %  →  +  -</text>
+    
+</svg>

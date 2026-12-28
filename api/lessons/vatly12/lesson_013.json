@@ -1,0 +1,882 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 13,
+    "number": 13,
+    "number_label": "Bài 13",
+    "lesson_type": "lesson",
+    "chapter_index": 2,
+    "slug": "bai-13-vatly12",
+    "category": "CHƯƠNG II: KHÍ LÍ TƯỞNG",
+    "title": "Áp suất khí theo mô hình động học phân tử",
+    "subtitle": "Công thức áp suất động học, mối liên hệ giữa động năng trung bình và nhiệt độ Kelvin, tốc độ rms (SGK KNTT — Bài 12)",
+    "theory_sections": [
+      {
+        "heading": "1. Biểu thức áp suất chất khí theo mô hình động học phân tử",
+        "content": "<div class=\"p-4 rounded-xl bg-slate-950/75 border border-slate-800 space-y-2.5\">\n<p>Gọi $\\mu = \\frac{N}{V}$ là mật độ phân tử, $m_0$ là khối lượng một phân tử, $\\overline{v^2}$ là trung bình của bình phương tốc độ chuyển động nhiệt, $\\overline{E_đ} = \\frac{1}{2} m_0 \\overline{v^2}$ là động năng tịnh tiến trung bình của một phân tử:</p><div class=\"p-3 rounded-lg bg-sky-950/35 border border-sky-700/40 text-center my-2\">$$p = \\frac{1}{3} \\mu m_0 \\overline{v^2} = \\frac{2}{3} \\mu \\overline{E_đ} = \\frac{1}{3} \\rho \\overline{v^2}$$</div>\n<p class=\"text-xs sm:text-sm text-slate-300\">Suy ra tốc độ căn quân phương (rms): $v_{\\text{rms}} = \\sqrt{\\overline{v^2}} = \\sqrt{\\frac{3p}{\\rho}}$.</p></div>"
+      },
+      {
+        "heading": "2. Động năng tịnh tiến trung bình và Hằng số Boltzmann ($k$)",
+        "content": "<div class=\"p-4 rounded-xl bg-slate-950/75 border border-slate-800 space-y-2.5\">\n<p>Kết hợp phương trình Clapeyron $pV = NkT$ với $p = \\frac{2}{3}\\mu \\overline{E_đ}$:</p><div class=\"p-3 rounded-lg bg-sky-950/35 border border-sky-700/40 text-center my-2\">$$\\overline{E_đ} = \\frac{3}{2} k T \\quad \\text{với } k = \\frac{R}{N_A} = 1{,}38\\times 10^{-23}\\text{ J/K}$$</div><div class=\"p-3 rounded-lg bg-sky-950/35 border border-sky-700/40 text-center my-2\">$$v_{\\text{rms}} = \\sqrt{\\frac{3kT}{m_0}} = \\sqrt{\\frac{3RT}{M}} \\;;\\quad p = \\mu k T$$</div><div class=\"p-3 rounded-lg bg-amber-950/35 border border-amber-700/40 text-xs sm:text-sm text-amber-200\">💡 Kết luận sâu sắc: Nhiệt độ tuyệt đối $T$ là <strong>thước đo trực tiếp động năng tịnh tiến trung bình</strong> của các phân tử khí ($\\overline{E_đ} \\propto T$). Khí nhẹ ($M$ nhỏ) có $v_{\\text{rms}}$ lớn hơn khí nặng ở cùng nhiệt độ.</div></div>"
+      }
+    ],
+    "method_types": [
+      {
+        "id": 1,
+        "type_number": 1,
+        "type_title": "Dạng 1: Tính động năng trung bình $\\overline{E_đ}$ và tốc độ $v_{\\text{rms}}$",
+        "method_html": "<ul class='list-disc pl-5 space-y-1'><li>Đổi $T = t + 273$ rồi tính $\\overline{E_đ} = \\frac{3}{2} k T$.</li><li>Đổi khối lượng mol $M$ từ $\\text{g/mol}$ sang $\\text{kg/mol}$ trước khi bấm $v_{\\text{rms}} = \\sqrt{\\frac{3RT}{M}}$.</li></ul>",
+        "example": {
+          "title": "Ví dụ 1",
+          "badge": "Nhận biết",
+          "question": "Tính động năng tịnh tiến trung bình của phân tử khí và tốc độ căn quân phương của phân tử khí Nitơ ($\\text{N}_2$, $M = 28\\text{ g/mol}$) ở $27^\\circ\\text{C}$.",
+          "solution": "<p>$T = 300\\text{ K}$; $k = 1{,}38\\times 10^{-23}\\text{ J/K}$.<br>• $\\overline{E_đ} = \\frac{3}{2} \\cdot 1{,}38\\times 10^{-23} \\cdot 300 = 6{,}21\\times 10^{-21}\\text{ J}$.<br>• $v_{\\text{rms}} = \\sqrt{\\frac{3 \\cdot 8{,}31 \\cdot 300}{28\\times 10^{-3}}} = \\sqrt{267\\,107} \\approx 516{,}8\\text{ m/s}$.</p>"
+        }
+      },
+      {
+        "id": 2,
+        "type_number": 2,
+        "type_title": "Dạng 2: Tính mật độ phân tử từ $p = \\mu k T$ hoặc $p = \\frac{1}{3}\\rho \\overline{v^2}$",
+        "method_html": "<ul class='list-disc pl-5 space-y-1'><li>Nếu đề cho $(p, T)$ tìm mật độ $\\mu$: dùng trực tiếp $\\mu = \\frac{p}{k T}$.</li><li>Nếu đề cho $(p, \\rho)$ tìm $v_{\\text{rms}}$: dùng $v_{\\text{rms}} = \\sqrt{\\frac{3p}{\\rho}}$.</li></ul>",
+        "example": {
+          "title": "Ví dụ 2",
+          "badge": "Hiểu",
+          "question": "Một khối khí có khối lượng riêng $\\rho = 1{,}25\\text{ kg/m}^3$ ở áp suất $10^5\\text{ Pa}$. Tính tốc độ căn quân phương của các phân tử khí và mật độ phân tử nếu nhiệt độ là $27^\\circ\\text{C}$.",
+          "solution": "<p>• $v_{\\text{rms}} = \\sqrt{\\frac{3 \\cdot 10^5}{1{,}25}} = \\sqrt{240\\,000} \\approx 489{,}9\\text{ m/s}$.<br>• Mật độ: $\\mu = \\frac{10^5}{1{,}38\\times 10^{-23} \\cdot 300} \\approx 2{,}42\\times 10^{25}\\text{ phân tử/m}^3$.</p>"
+        }
+      }
+    ],
+    "sample_exercises": [
+      {
+        "title": "Ví dụ 1",
+        "badge": "Nhận biết",
+        "question": "Tính động năng tịnh tiến trung bình của phân tử khí và tốc độ căn quân phương của phân tử khí Nitơ ($\\text{N}_2$, $M = 28\\text{ g/mol}$) ở $27^\\circ\\text{C}$.",
+        "solution": "<p>$T = 300\\text{ K}$; $k = 1{,}38\\times 10^{-23}\\text{ J/K}$.<br>• $\\overline{E_đ} = \\frac{3}{2} \\cdot 1{,}38\\times 10^{-23} \\cdot 300 = 6{,}21\\times 10^{-21}\\text{ J}$.<br>• $v_{\\text{rms}} = \\sqrt{\\frac{3 \\cdot 8{,}31 \\cdot 300}{28\\times 10^{-3}}} = \\sqrt{267\\,107} \\approx 516{,}8\\text{ m/s}$.</p>"
+      },
+      {
+        "title": "Ví dụ 2",
+        "badge": "Hiểu",
+        "question": "Một khối khí có khối lượng riêng $\\rho = 1{,}25\\text{ kg/m}^3$ ở áp suất $10^5\\text{ Pa}$. Tính tốc độ căn quân phương của các phân tử khí và mật độ phân tử nếu nhiệt độ là $27^\\circ\\text{C}$.",
+        "solution": "<p>• $v_{\\text{rms}} = \\sqrt{\\frac{3 \\cdot 10^5}{1{,}25}} = \\sqrt{240\\,000} \\approx 489{,}9\\text{ m/s}$.<br>• Mật độ: $\\mu = \\frac{10^5}{1{,}38\\times 10^{-23} \\cdot 300} \\approx 2{,}42\\times 10^{25}\\text{ phân tử/m}^3$.</p>"
+      }
+    ],
+    "practice_exercises": [
+      {
+        "id": 1,
+        "type_number": 1,
+        "level": "Hiểu",
+        "title": "Bài 1: Khi nào động năng trung bình tăng gấp đôi?",
+        "description": "Động năng tịnh tiến trung bình của phân tử khí ở $27^\\circ\\text{C}$ sẽ tăng gấp đôi khi đưa khí lên nhiệt độ bao nhiêu độ C?",
+        "hint": "E_đ tỉ lệ thuận T => T2 = 2 T1."
+      },
+      {
+        "id": 2,
+        "type_number": 2,
+        "level": "Vận dụng",
+        "title": "Bài 2: Tỉ lệ tốc độ phân tử H2 và O2",
+        "description": "Trong một bình chứa hỗn hợp khí Hiđrô ($M_1 = 2\\text{ g/mol}$) và khí Oxi ($M_2 = 32\\text{ g/mol}$) ở trạng thái cân bằng nhiệt. Tính tỉ số $v_{\\text{rms}(\\text{H}_2)} / v_{\\text{rms}(\\text{O}_2)}$ và tỉ số động năng trung bình của hai loại phân tử.",
+        "hint": "Cùng T nên động năng trung bình bằng nhau; v_rms tỉ lệ nghịch căn bậc hai của M."
+      }
+    ],
+    "exam": {
+      "title": "Bài kiểm tra kết thúc Bài 13: Áp suất khí theo mô hình động học phân tử (28 câu — 50 phút)",
+      "time_limit_minutes": 50,
+      "mcq_points_per_question": 0.25,
+      "tf_points_per_question": 1,
+      "short_points_per_question": 0.25,
+      "mcq_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Định luật Boyle",
+          "question": "Đặc điểm nào sau đây không phải đặc điểm của quá trình đẳng nhiệt ?",
+          "options": [
+            "Khi thể tích khối khí tăng thì áp suất giảm.",
+            "Nhiệt độ của khối khí không đổi.",
+            "Khi áp suất tăng thì thể tích khối khí giảm.",
+            "Nhiệt độ khối khí tăng thì áp suất tăng."
+          ],
+          "image": ""
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "topic": "Định luật Boyle",
+          "question": "Gọi $p,V$ và T lần lượt là áp suất, thể tích, nhiệt độ tuyệt đối của một khối khí lí tưởng xác định. Công thức nào sau đây mô tả đúng định luật Boyle?",
+          "options": [
+            "$\\frac{V}{T}=$ hằng số.",
+            "$pV=$ hằng số.",
+            "$pT=$ hằng số.",
+            "$\\frac{p}{T}=$ hằng số."
+          ],
+          "image": ""
+        },
+        {
+          "id": 3,
+          "level": "Nhận biết",
+          "topic": "Áp suất khí theo MĐHPT",
+          "question": "Một bình kín có thể tích không đổi chứa một lượng khí nhất định. Chất khí trong bình được làm lạnh. Điều gì xảy ra với áp suất chất khí và động năng trung bình của các phân tử khí trong bình?",
+          "options": [
+            "Áp suất chất khí giảm, động năng trung bình của các phân tử khí giảm.",
+            "Áp suất chất khí giảm, động năng trung bình của các phân tử khí tăng.",
+            "Áp suất chất khí tăng, động năng trung bình của các phân tử khí giảm.",
+            "Áp suất chất khí tăng, động năng trung bình của các phân tử khí tăng."
+          ],
+          "image": ""
+        },
+        {
+          "id": 4,
+          "level": "Nhận biết",
+          "topic": "Áp suất khí theo MĐHPT",
+          "question": "Một bình kín chứa khí lí tưởng ở nhiệt độ $100^{0}C.$ Nếu nhiệt độ tăng lên đến $200^{0}C$ thì áp suất khí trong bình sẽ",
+          "options": [
+            "không đổi.",
+            "tăng gấp đôi.",
+            "tăng gấp bốn lần.",
+            "tăng lên 1,27 lần."
+          ],
+          "image": ""
+        },
+        {
+          "id": 5,
+          "level": "Nhận biết",
+          "topic": "Áp suất khí theo MĐHPT",
+          "question": "Độ biến thiên động lượng của phân tử do va chạm với thành bình có độ lớn là",
+          "options": [
+            "$-$ 3mv.",
+            "mv.",
+            "2mv.",
+            "0."
+          ],
+          "image": ""
+        },
+        {
+          "id": 6,
+          "level": "Hiểu",
+          "topic": "Áp suất khí theo MĐHPT",
+          "question": "Áp suất khí tác dụng lên thành bình không được xác định bằng biểu thức nào?",
+          "options": [
+            "$p=\\frac{2}{3}\\frac{Nm}{V}\\overline{v^{2}}$ .",
+            "$p=\\frac{1}{3}\\frac{Nm}{V}\\overline{v^{2}}$ .",
+            "$p=\\frac{1}{3}\\rho \\cdot\\overline{v^{2}}$ .",
+            "$p=\\frac{2}{3}\\mu\\overline{E_{đ}}$ ."
+          ],
+          "image": ""
+        },
+        {
+          "id": 7,
+          "level": "Hiểu",
+          "topic": "Áp suất khí theo MĐHPT",
+          "question": "Phương trình trạng thái của khí lí tưởng cho biết mối liên hệ giữa",
+          "options": [
+            "nhiệt độ và áp suất.",
+            "nhiệt độ và thể tích.",
+            "thể tích và áp suất.",
+            "nhiệt độ, áp suất và thể tích."
+          ],
+          "image": ""
+        },
+        {
+          "id": 8,
+          "level": "Hiểu",
+          "topic": "Áp suất khí theo MĐHPT",
+          "question": "Với hằng số Boltzmann $k=1,38\\cdot 10^{-23} J/K$ . Công thức liên hệ giữa động năng tịnh tiến trung bình của phân tử $E_{d}$ và nhiệt độ tuyệt đối T là",
+          "options": [
+            "$E_{d}=\\frac{2}{3}kT$",
+            "$E_{d}=\\frac{1}{2}kT$",
+            "$E_{d}=2kT$",
+            "$E_{d}=\\frac{3}{2}kT$"
+          ],
+          "image": ""
+        },
+        {
+          "id": 9,
+          "level": "Hiểu",
+          "topic": "Áp suất khí theo MĐHPT",
+          "question": "Động năng trung bình của phân tử khí lí tưởng ở 37$^{∘}$C có giá trị là",
+          "options": [
+            "5,21.10$^{−22}$ J.",
+            "6,42. 10$^{−21}$ J.",
+            "6, 24.10$^{23}$ J.",
+            "5,12.10$^{23}$ J."
+          ],
+          "image": ""
+        },
+        {
+          "id": 10,
+          "level": "Hiểu",
+          "topic": "Áp suất khí theo MĐHPT",
+          "question": "Cho hằng số Boltzmann $k=1,38\\cdot 10^{-23} J/K$ . Động năng trung bình của phân tử khí lí tưởng ở $40^{\\circ}C$ có giá trị là",
+          "options": [
+            "$8,3\\cdot 10^{-22} J$ .",
+            "$8,3\\cdot 10^{22} J$ .",
+            "$6,5.10^{21} J$ .",
+            "$6,5\\cdot 10^{-21} J$ ."
+          ],
+          "image": ""
+        },
+        {
+          "id": 11,
+          "level": "Hiểu",
+          "topic": "Áp suất khí theo MĐHPT",
+          "question": "Khi nhiệt độ của một lượng khí lí tưởng tăng từ $20^{\\circ}C$ lên nhiệt độ $30^{\\circ}C$ thì động năng trung bình của các phân tử khí tăng thêm bao nhiêu phần trăm so với lúc đầu?",
+          "options": [
+            "$67,7\\%$ .",
+            "$50\\%$ .",
+            "$3,41\\%$ .",
+            "$6,83\\%$ ."
+          ],
+          "image": ""
+        },
+        {
+          "id": 12,
+          "level": "Vận dụng",
+          "topic": "Áp suất khí theo MĐHPT",
+          "question": "Cho ba bình kín chứa ba khối khí có thể tích và áp suất khác nhau. Bình thứ nhất có chứa khí hydro, bình thứ hai chứa khí oxy và bình thứ ba có chứa khí heli. Các bình được nung nóng ở cùng một nhiệt độ. Hỏi động năng tịnh tiến trung bình của các phân tử khí trong các bình này của bình nào lớn nhất?",
+          "options": [
+            "Bình chứa khí hydro.",
+            "Bình chứa khí oxy.",
+            "Cả ba bình khí như nhau.",
+            "Bình chứa khí heli."
+          ],
+          "image": ""
+        },
+        {
+          "id": 13,
+          "level": "Vận dụng",
+          "topic": "Áp suất khí theo MĐHPT",
+          "question": "Đồ thị nào sau đây không biểu diễn đúng quá trình biến đổi của một khối khí lí tưởng:",
+          "options": [
+            "Hình 2",
+            "Hình 1",
+            "Hình 4",
+            "Hình 3."
+          ],
+          "image": "assets/vatly12/v12c2_9674fe_e48fc7b1e4.png"
+        },
+        {
+          "id": 14,
+          "level": "Vận dụng",
+          "topic": "Áp suất khí theo MĐHPT",
+          "question": "Nhiệt độ khí trơ trong bóng đèn sợi đốt khi đèn không sáng là 25 °C, khi sáng là 323 °C. Áp suất khí trơ trong bóng đèn này khi đèn sáng so với khi đèn không sáng gấp",
+          "options": [
+            "2,5 lần .",
+            "3 lần .",
+            "4 lần",
+            "2 lần."
+          ],
+          "image": "assets/vatly12/v12c2_9674fe_f8ec752a34.png"
+        },
+        {
+          "id": 15,
+          "level": "Vận dụng",
+          "topic": "Áp suất khí theo MĐHPT",
+          "question": "Cho 4 bình có dung tích như nhau và cùng nhiệt độ, đựng các khí khác nhau, bình 1 đựng 4g hydrogen, bình 2 đựng 22g khí carbon dioxide, bình 3 đựng 7g khí nitrogen, bình 4 đựng 4g oxygen. Bình khí có áp suất lớn nhất là:",
+          "options": [
+            "bình 4.",
+            "bình 3.",
+            "bình 1.",
+            "bình 2."
+          ],
+          "image": ""
+        },
+        {
+          "id": 16,
+          "level": "Vận dụng",
+          "topic": "Áp suất khí theo MĐHPT",
+          "question": "Đường biểu diễn nào sau đây không phải của đẳng quá trình?",
+          "options": [
+            "Hình 2",
+            "Hình 3",
+            "Hình 4",
+            "Hình 1"
+          ],
+          "image": "assets/vatly12/v12c2_9674fe_5291f99013.png"
+        },
+        {
+          "id": 17,
+          "level": "Vận dụng",
+          "topic": "Định luật Boyle",
+          "question": "Biết hằng số Boltzmann $k = 1{,}38\\cdot 10^{-23}\\text{ J/K}$. Động năng tịnh tiến trung bình của phân tử khí lí tưởng ở $27\\ ^\\circ\\text{C}$ là",
+          "options": [
+            "$1{,}24\\cdot 10^{-20}\\text{ J}$.",
+            "$5{,}59\\cdot 10^{-22}\\text{ J}$.",
+            "$6{,}21\\cdot 10^{-21}\\text{ J}$.",
+            "$4{,}14\\cdot 10^{-21}\\text{ J}$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 18,
+          "level": "Hiểu",
+          "topic": "Định luật Boyle",
+          "question": "Khi nhiệt độ tuyệt đối của một lượng khí lí tưởng tăng 4 lần thì căn bậc hai của trung bình bình phương tốc độ phân tử",
+          "options": [
+            "tăng 16 lần.",
+            "tăng 4 lần.",
+            "không đổi.",
+            "tăng 2 lần."
+          ],
+          "image": ""
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Áp suất khí theo MĐHPT",
+          "question": "Một chiếc ghế của thợ cắt tóc nâng hạ bằng khí thông qua chuyển động lên xuống của xilanh nối với mặt ghế, thanh nén khí cố định trên đế bịt kín một lượng khí lí tưởng trong xilanh. Bỏ qua ma sát giữa thanh nén và xilanh. Tổng khối lượng của mặt ghế và xilanh là 5 kg , tiết diện của thanh nén là $50 cm^{2}$ . Một học sinh nặng 55 kg ngồi lên ghế (hai chân để lơ lửng không chạm mặt sàn) thì ghế hạ xuống 8 cm khi ổn định. Coi nhiệt độ của khí trong xilanh không đổi, áp suất khí quyển là $10^{5} Pa$ và $g=10 m/s^{2}$ .",
+          "items": [
+            {
+              "id": "a",
+              "text": "Khi ghế để trống, áp suất của khí trong xilanh bằng áp suất khí quyển."
+            },
+            {
+              "id": "b",
+              "text": "Khi học sinh ngồi trên ghế, áp suất của khí trong xilanh là $2,2\\cdot 10^{5} Pa$ ."
+            },
+            {
+              "id": "c",
+              "text": "Quá trình ghế hạ xuống, khí trong xilanh thực hiện công."
+            },
+            {
+              "id": "d",
+              "text": "Khi ghế để trống, cột khí trong xilanh dài là 16 cm ."
+            }
+          ],
+          "image": "assets/vatly12/v12c0_ca5ba3_d38b21382b.png"
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "topic": "Áp suất khí theo MĐHPT",
+          "question": "Cho đồ thị sau biểu diễn chu trình biến đổi trạng thái của khối khí lý tưởng:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Trong chu trình, có hai quá trình biến đổi đẳng áp."
+            },
+            {
+              "id": "b",
+              "text": "Từ 1 đến 2 có quá trình biến đổi đẳng tích."
+            },
+            {
+              "id": "c",
+              "text": "Từ 3 đến 4 là quá trình đẳng tích, T giảm, p tăng."
+            },
+            {
+              "id": "d",
+              "text": "Vẽ đồ thị các quá trình liên tục từ 1-2-3-4-1 trong hệ trục p,V thì đồ thị mới sẽ có dạng một hình chữ nhật."
+            }
+          ],
+          "image": "assets/vatly12/v12c2_9674fe_ad5a083bc1.png"
+        },
+        {
+          "id": 3,
+          "level": "Hiểu",
+          "topic": "Quá trình đẳng tích",
+          "question": "Một chiếc lốp xe ô tô chứa đầy không khí. Ban đầu, lốp xe được bơm căng tại nhiệt độ 25°C và áp suất bên trong là 2.5 atm. Khi xe chạy trên đường, nhiệt độ bên trong lốp xe tăng lên đến 65°C. Hãy nhận định đúng sai cho các khẳng định sau đây liên quan đến quá trình đẳng tích này:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Quá trình này có thể được coi là một quá trình đẳng tích."
+            },
+            {
+              "id": "b",
+              "text": "Áp suất trong lốp xe sẽ giảm khi nhiệt độ tăng."
+            },
+            {
+              "id": "c",
+              "text": "Áp suất của lốp xe khi chạy trên đường là 5,2atm"
+            },
+            {
+              "id": "d",
+              "text": "Độ tăng áp suất của lốp xe từ khi được bơm căng đến khi chạy trên đường là gần 0,34 atm"
+            }
+          ],
+          "image": ""
+        },
+        {
+          "id": 4,
+          "level": "Vận dụng",
+          "topic": "Áp suất khí theo MĐHPT",
+          "question": "Một bong bóng chứa khí Carbon dioxide $\\left(CO_{2}\\right)$ có thể tích $1 cm^{3}$ được giải phóng bởi một con cá chép bơi ở độ sâu $2,5 m$ . Biết khí trong bong bóng là khí lí tưởng và xem nhiệt độ khí không đổi và bằng $17^{\\circ}C$ , khối lượng mol của khí Carbon dioxide là $44 g/mol$ . Áp suất khí quyển bằng $P_{o}=10^{5} Pa$ , khối lượng riêng của nước là $\\rho =1000 kg/m^{3}$ . Hằng số khí $R=8,31 J/mol$ . K . Áp suất trong lòng chất lỏng phụ thuộc độ sâu $h$ theo công thức $P=P_{o}+\\rho gh$ . Gia tốc trọng trường $g=10 m/s^{2}$ .",
+          "items": [
+            {
+              "id": "a",
+              "text": "Độ chênh lệch áp suất ở độ sâu $2,5 m$ so với mặt nước bằng 25 kPa ."
+            },
+            {
+              "id": "b",
+              "text": "Áp suất của bong bóng ngay thời điểm cá giải phóng bằng $125.10^{4} Pa$ ."
+            },
+            {
+              "id": "c",
+              "text": "Khối lượng khí Carbon dioxide có trong bong bóng đó bằng $2,8mg$ ."
+            },
+            {
+              "id": "d",
+              "text": "Thể tích của bong bóng khí khi đến mặt nước bằng $1,25 cm^{3}$ ."
+            }
+          ],
+          "image": ""
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Áp suất khí theo MĐHPT",
+          "question": "Khi nhiệt độ của chất khí lí tưởng tăng lên 9 lần thì tốc độ căn quân phương của phân tử khí tăng lên bao nhiêu lần?",
+          "image": ""
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "topic": "Áp suất khí theo MĐHPT",
+          "question": "Một bình kín có thể tích 0,10 m$^{3}$ chứa khí hydrogen ở nhiệt độ 25 °C và áp suất\n6,0.10$^{5}$Pa. Biết khối lượng của phân tử khí hydrogen là m = 0,33.10$^{-26}$ kg.\nMột trong các giá trị trung bình đặc trưng cho tốc độ của các phân tử khí thường dùng là căn bậc hai của trung bình bình phương tốc độ phân tử $\\sqrt{\\overline{v^{2}}}$ . Giá trị này của các phân tử hydrogen trong bình là X.10$^{3}$ m/s. Tìm X (viết kết quả chỉ gồm hai chữ số).",
+          "image": ""
+        },
+        {
+          "id": 3,
+          "level": "Hiểu",
+          "topic": "Áp suất khí theo MĐHPT",
+          "question": "Một lượng khí lí tưởng ở trạng thái (1) có áp suất 2,10 atm và thể tích 4 lít. Khí dãn đẳng nhiệt đến trạng thái (2) có thể tích 8 lít, sau đó được nung nóng đẳng tích đến trạng thái (3). Áp suất thấp nhất trong quá trình biến đổi là bao nhiêu atm? (Kết quả làm tròn đến 2 chữ số sau dấu phẩy thập phân)",
+          "image": ""
+        },
+        {
+          "id": 4,
+          "level": "Hiểu",
+          "topic": "Mô hình động học chất khí",
+          "question": "1 mol khí Helium ở điều kiện tiêu chuẩn là $0^{0}C$ và áp suất $1 atm$ có , thể tích là 22,4 lít thì có khối lượng là bao nhiêu gam?",
+          "image": ""
+        },
+        {
+          "id": 5,
+          "level": "Vận dụng",
+          "topic": "Áp suất khí theo MĐHPT",
+          "question": "Một khối khí khi đặt ở điều kiện nhiệt độ không đổi thì có sự\nbiến thiên của thể tích theo áp suất như hình vẽ. Khi áp suất có giá trị 0,5kN/m$^{2}$ thì thể tích của khối khí bằng bao nhiêu m$^{3}$?\n(kết quả làm tròn đến 1 chữ số sau dấu phẩy thập phân)",
+          "image": "assets/vatly12/v12c2_9674fe_ec4da26dcb.png"
+        },
+        {
+          "id": 6,
+          "level": "Vận dụng",
+          "topic": "Áp suất khí theo MĐHPT",
+          "question": "Động năng trung bình của phân tử khí Hydrogen ở nhiệt độ $10^{0}C$ có giá trị là bao nhiêu 10$^{-21}$J? (Kết quả làm tròn đến 2 chữ số thập phân).",
+          "image": ""
+        }
+      ]
+    },
+    "homework": {
+      "essay": [
+        {
+          "title": "Bài tập về nhà 1",
+          "description": "Tính nội năng của $2\\text{ mol}$ khí Heli (khí đơn nguyên tử) ở nhiệt độ $27^\\circ\\text{C}$.",
+          "hint": "U = N . E_đ = (3/2) n R T."
+        },
+        {
+          "title": "Bài tập về nhà 2",
+          "description": "Vì sao trong khí quyển Trái Đất hầu như không còn khí Hiđrô và Heli tự do ở tầng thấp?",
+          "hint": "Do khối lượng phân tử nhẹ nên v_rms rất lớn (gần $2\\text{ km/s}$), một bộ phận phân tử ở đuôi phân bố Maxwell vượt tốc độ vũ trụ cấp 1/cấp 2 thoát khỏi lực hấp dẫn Trái Đất."
+        }
+      ],
+      "exam": {
+        "title": "BTVN Trắc nghiệm mở rộng — Bài 13: Áp suất khí theo mô hình động học phân tử (28 câu — 50 phút)",
+        "time_limit_minutes": 50,
+        "mcq_points_per_question": 0.25,
+        "tf_points_per_question": 1,
+        "short_points_per_question": 0.25,
+        "mcq_questions": [
+          {
+            "id": 1,
+            "level": "Nhận biết",
+            "topic": "Áp suất khí theo MĐHPT",
+            "question": "Đun nóng khối khí trong một bình kín. Các phân tử khí",
+            "options": [
+              "nở ra lớn hơn.",
+              "xích lại gần nhau hơn.",
+              "có tốc độ trung bình lớn hơn.",
+              "liên kết lại với nhau."
+            ],
+            "image": ""
+          },
+          {
+            "id": 2,
+            "level": "Nhận biết",
+            "topic": "Áp suất khí theo MĐHPT",
+            "question": "Ở nhiệt độ nào căn bậc hai của trung bình bình phương tốc độ các phân tử khí oxygen (O$_{2}$) đạt tốc độ vũ trụ cấp I (7,9 km/s)?",
+            "options": [
+              "8,0.10$^{4}$K.",
+              "7,5.10$^{4}$K.",
+              "1,8.10$^{4}$K.",
+              "5,2.10$^{4}$K."
+            ],
+            "image": ""
+          },
+          {
+            "id": 3,
+            "level": "Nhận biết",
+            "topic": "Áp suất khí theo MĐHPT",
+            "question": "Hai bình kín có thể tích bằng nhau đều chứa khí lí tưởng ở cùng một nhiệt độ. Khối lượng khí trong hai bình bằng nhau nhưng khối lượng một phân tử khí của bình 1 lớn gấp hai lần khối lượng một phân tử khí ở bình 2. Áp suất khí ở bình 1",
+            "options": [
+              "bằng một nửa áp suất khí ở bình 2.",
+              "gấp bốn lần áp suất khí ở bình 2.",
+              "gấp hai lần áp suất khí ở bình 2.",
+              "bằng áp suất khí ở bình 2"
+            ],
+            "image": ""
+          },
+          {
+            "id": 4,
+            "level": "Nhận biết",
+            "topic": "Áp suất khí theo MĐHPT",
+            "question": "Áp suất khí không phụ thuộc vào đại lượng nào sau đây?",
+            "options": [
+              "Khối lượng phân tử.",
+              "Tốc độ chuyển động của phân tử.",
+              "Kích thước phân tử.",
+              "Lực liên kết phân tử."
+            ],
+            "image": ""
+          },
+          {
+            "id": 5,
+            "level": "Nhận biết",
+            "topic": "Áp suất khí theo MĐHPT",
+            "question": "Động năng trung bình của phân tử được xác định bằng hệ thức:",
+            "options": [
+              "$\\overline{E_{đ}}=\\frac{1}{2}kT$ .",
+              "$\\overline{E_{đ}}=\\frac{2}{3}kT$ .",
+              "$\\overline{E_{đ}}=\\frac{3}{2}kT$ .",
+              "$\\overline{E_{đ}}=2kT$ ."
+            ],
+            "image": ""
+          },
+          {
+            "id": 6,
+            "level": "Nhận biết",
+            "topic": "Áp suất khí theo MĐHPT",
+            "question": "Không khí là hỗn hợp của một vài loại khí chính như nitrogen, oxygen, carbon dioxide. Sắp xếp giá trị $\\overline{v^{2}}$ của phân tử các chất khí này trong không khí theo thứ tự tăng dần là:",
+            "options": [
+              "CO$_{2}$; N$_{2}$; O$_{2}$.",
+              "O$_{2}$; CO$_{2}$; N$_{2}$.",
+              "N$_{2}$; O$_{2}$; CO$_{2}$.",
+              "CO$_{2}$; O$_{2}$; N$_{2}$."
+            ],
+            "image": ""
+          },
+          {
+            "id": 7,
+            "level": "Nhận biết",
+            "topic": "Áp suất khí theo MĐHPT",
+            "question": "Một bình kín chứa khí Heli ở nhiệt độ $37^{\\circ}C$ . Động năng tịnh tiến trung bình của mỗi phân tử khí xấp xì",
+            "options": [
+              "$4,28\\cdot 10^{-21} J$",
+              "$6,42\\cdot 10^{-21} J$",
+              "$7,66\\cdot 10^{-22} J$",
+              "$2,7\\cdot 10^{-23} J$"
+            ],
+            "image": ""
+          },
+          {
+            "id": 8,
+            "level": "Hiểu",
+            "topic": "Áp suất khí theo MĐHPT",
+            "question": "Một lượng khí lí tưởng xác định có nhiệt độ tuyệt đối là T. Hằng số Boltzmann là k. Động năng tịnh tiến trung bình của phân tử được xác định bằng hệ thức:",
+            "options": [
+              "$\\overline{E_{d}}=\\frac{3}{2}kT$ .",
+              "$\\overline{E_{d}}=2kT$ .",
+              "$\\overline{E_{d}}=\\frac{1}{2}kT$ .",
+              "$\\overline{E_{d}}=\\frac{2}{3}kT$ ."
+            ],
+            "image": ""
+          },
+          {
+            "id": 9,
+            "level": "Hiểu",
+            "topic": "Áp suất khí theo MĐHPT",
+            "question": "Động năng trung bình của phân tử khí lí tưởng ở 25$^{0}$C có giá trị là:",
+            "options": [
+              "4,7.10$^{-22}$ J.",
+              "8,3.10$^{23}$ J.",
+              "6,2.10$^{-21}$ J.",
+              "5,8.10$^{23}$ J."
+            ],
+            "image": ""
+          },
+          {
+            "id": 10,
+            "level": "Hiểu",
+            "topic": "Áp suất khí theo MĐHPT",
+            "question": "Hệ thức đúng của áp suất chất khí theo mô hình động học phân tử là",
+            "options": [
+              "$p=\\frac{2}{3}\\mu m\\overline{v^{2}}$ .",
+              "$p=\\frac{3}{2}\\mu m\\overline{v^{2}}$ .",
+              "$p=\\mu m\\overline{v^{2}}$ .",
+              "$p=\\frac{1}{3}\\mu m\\overline{v^{2}}$ ."
+            ],
+            "image": ""
+          },
+          {
+            "id": 11,
+            "level": "Hiểu",
+            "topic": "Áp suất khí theo MĐHPT",
+            "question": "Hằng số Boltzmann có giá trị bằng",
+            "options": [
+              "1,38.10$^{-23}$ J/K",
+              "1,38.10$^{22}$ J/K",
+              "1,38.10$^{-22}$ J/K",
+              "1,38.10$^{23}$ J/K"
+            ],
+            "image": ""
+          },
+          {
+            "id": 12,
+            "level": "Hiểu",
+            "topic": "Áp suất khí theo MĐHPT",
+            "question": "Có 14g chất khí nào đó đựng trong bình kín có thể tích 1 lít. Đun nóng đến 127°C áp suất khí trong bình là 16,6.10$^{5}$N/m$^{2}$. Khí đó là khí gì?",
+            "options": [
+              "Oxygen.",
+              "Nitrogen.",
+              "Helium.",
+              "Hydrogen."
+            ],
+            "image": ""
+          },
+          {
+            "id": 13,
+            "level": "Hiểu",
+            "topic": "Áp suất khí theo MĐHPT",
+            "question": "Cả 3 thông số trạng thái của 1 lượng khí xác định đều thay đổi ở trong hiện tượng",
+            "options": [
+              "không khí trong 1 quả bóng bàn bị 1 học sinh dùng tay bóp bẹp",
+              "không khí bị nung nóng trong 1 bình đậy kín",
+              "không khí trong xi lanh được nung nóng, dãn nở và đầy pitong chuyển động",
+              "không khí trong 1 quả bóng da khi bị đập xuống đất ."
+            ],
+            "image": ""
+          },
+          {
+            "id": 14,
+            "level": "Vận dụng",
+            "topic": "Áp suất khí theo MĐHPT",
+            "question": "Cho đồ thị biến đổi trạng thái của một lượng khí lí tưởng từ 1 đến 2. Hỏi nhiệt độ T$_{2}$ bằng bao nhiêu lần nhiệt độ T$_{1}$ ?",
+            "options": [
+              "2,5",
+              "3",
+              "0,5",
+              "0,75"
+            ],
+            "image": "assets/vatly12/svg/l13_pv_state.svg?v=1798279507"
+          },
+          {
+            "id": 15,
+            "level": "Vận dụng",
+            "topic": "Áp suất khí theo MĐHPT",
+            "question": "Một lượng khí lí tưởng xác định biến đổi theo chu trình như hình vẽ bên. Nếu chuyển đồ thị trên sang hệ trục tọa độ (p,T) thì mô tả tương đương sẽ có ở hình",
+            "options": [
+              "Hình 1",
+              "Hình 2",
+              "Hình 3",
+              "Không có hình nào ở trên ."
+            ],
+            "image": "assets/vatly12/v12c2_9674fe_c16118c78f.png"
+          },
+          {
+            "id": 16,
+            "level": "Vận dụng",
+            "topic": "Áp suất khí theo MĐHPT",
+            "question": "Một lượng khí lí tưởng được nhốt trong một bình kín có mật độ phân tử là $\\mu$ , động năng trung bình phân tử là $\\overline{E}_{d}$ . Áp suất chất khí tác dụng lên thành bình theo mô hình động học phân tử là",
+            "options": [
+              "$p=\\frac{1}{3}\\frac{\\overline{E}_{d}}{\\mu}$ .",
+              "$p=\\frac{2}{3}\\mu \\overline{E}_{d}$ .",
+              "$p=\\frac{1}{3}\\mu \\overline{E}_{d}$ .",
+              "$p=\\frac{3}{2}\\mu \\overline{E}_{d}$ ."
+            ],
+            "image": ""
+          },
+          {
+            "id": 17,
+            "level": "Vận dụng",
+            "topic": "Áp suất khí theo MĐHPT",
+            "question": "Gọi $\\mu$ là mật độ phân tử khí, m là khối lượng mỗi phân tử khí, k là hằng số Boltzmann, T là nhiệt độ tuyệt đối, $\\overline{v^{2}}$ và $\\overline{W_{d}}$ lần lượt là vận tốc trung bình bình phương và động năng trung bình tịnh tiến của mỗi phân tử khí. Công thức nào sau đây về áp suất chất khí p là không đúng?",
+            "options": [
+              "$p=\\mu kT$ .",
+              "$p=\\frac{2}{3}\\mu \\overline{W_{d}}$ .",
+              "$p=\\frac{1}{3}\\mu m\\overline{v^{2}}$ .",
+              "$p=\\frac{3}{2}kT$ ."
+            ],
+            "image": ""
+          },
+          {
+            "id": 18,
+            "level": "Vận dụng",
+            "topic": "Áp suất khí theo MĐHPT",
+            "question": "Công thức nào sau đây về áp suất chất khí $p$ là không đúng? Trong đó, $\\mu$ là mật độ phân tử khí, $m$ là khối lượng mỗi phân tử khí, k là hằng số Boltzmann, $T$ là nhiệt độ tuyệt đối, $\\overline{v^{2}}$ và $\\overline{W_{d}}$ lần lượt là vận tốc trung bình bình phương và động năng trung bình tịnh tiến của mỗi phân tử khí.",
+            "options": [
+              "$p=\\mu kT$ .",
+              "$p=\\frac{2}{3}\\mu \\overline{W_{d}}$ .",
+              "$p=\\frac{1}{3}\\mu m\\overline{v^{2}}$ .",
+              "$p=\\frac{3}{2}kT$ ."
+            ],
+            "image": ""
+          }
+        ],
+        "true_false_questions": [
+          {
+            "id": 1,
+            "level": "Nhận biết",
+            "topic": "Áp suất khí theo MĐHPT",
+            "question": "Hình dưới là đồ thị biểu diễn sự biến đổi trạng thái của một lượng khí lí tưởng trong hệ tọa độ (V,T ). Cho biết các quá trình biến đổi sau là đúng hay sai ?",
+            "items": [
+              {
+                "id": "a",
+                "text": "(1) đến (2) là quá trình đẳng tích, T giảm, p giảm"
+              },
+              {
+                "id": "b",
+                "text": "(2) đến (3) là quá trình đẳng áp, T tăng, V giảm"
+              },
+              {
+                "id": "c",
+                "text": "(3) đến (1) là quá trình đẳng nhiệt, V giảm, p tăng"
+              },
+              {
+                "id": "d",
+                "text": "Các quá trình được biểu diễn trên tọa độ pOT, pOV"
+              }
+            ],
+            "image": "assets/vatly12/v12c2_9674fe_dd374bec78.png"
+          },
+          {
+            "id": 2,
+            "level": "Nhận biết",
+            "topic": "Áp suất khí theo MĐHPT",
+            "question": "Một mol khí lí tưởng thực hiện chu trình 1-2-3-4 cho trên đồ thị.Biết p$_{1}$= 1atm, T$_{1}$ = 300K, T$_{2}$ = 600K, T$_{3}$ = 1200K.",
+            "items": [
+              {
+                "id": "a",
+                "text": "Thể tích chất khí ở trạng thái 1 là V$_{1}$ = 25,8 lít"
+              },
+              {
+                "id": "b",
+                "text": "Áp suất và thể tích chất khí ở trạng thái 2 là : p$_{2}$ = 1 atm, V$_{2}$ = 49,2 lít"
+              },
+              {
+                "id": "c",
+                "text": "Áp suất của chất khí ở trạng thái 3 là p$_{3}$ = 2,5atm"
+              },
+              {
+                "id": "d",
+                "text": "Thể tích và nhiệt độ của chất khí ở trạng thái 4 là : V$_{4}$ = 49,2 lít, T$_{4}$ = 500K"
+              }
+            ],
+            "image": "assets/vatly12/v12c2_9674fe_601817cb42.png"
+          },
+          {
+            "id": 3,
+            "level": "Hiểu",
+            "topic": "Áp suất khí theo MĐHPT",
+            "question": "Một lốp ô tô được bơm căng không khí ở $27{,}0^\\circ\\text{C}$. Áp suất ban đầu của khí là áp suất khí quyển $1{,}013\\cdot 10^5\\text{ Pa}$. Trong quá trình bơm, không khí vào trong lốp bị nén lại và giảm $80{,}0\\%$ thể tích ban đầu (khi không khí còn ở bên ngoài lốp), nhiệt độ khí trong lốp tăng lên đến $40{,}0^\\circ\\text{C}$.",
+            "items": [
+              {
+                "id": "a",
+                "text": "Tỉ số giữa thể tích khí sau khi đưa vào trong lốp và thể tích khí khi ở ngoài lốp là 0,3."
+              },
+              {
+                "id": "b",
+                "text": "Áp suất khí trong lốp là 4,25.10$^{5}$ Pa."
+              },
+              {
+                "id": "c",
+                "text": "Sau khi ô tô chạy ở tốc độ cao, nhiệt độ không khí trong lốp tăng đến 75,0 °C và thể tích khí bên trong lốp tăng bằng 102% thể tích khi lốp ở 40,0 °C. Áp suất mới của khí trong lốp là 4,76.10$^{5}$ Pa."
+              },
+              {
+                "id": "d",
+                "text": "Biết phần lốp tiếp xúc với mặt đường có dạng hình chữ nhật, diện tích $205\\text{ cm}^2$. Áp lực lốp xe lên mặt đường cỡ $2000\\text{ N}$."
+              }
+            ],
+            "image": "assets/vatly12/v12c2_9674fe_403853b407.png"
+          },
+          {
+            "id": 4,
+            "level": "Vận dụng",
+            "topic": "Áp suất khí theo MĐHPT",
+            "question": "Áp suất của khí lí tưởng là 2,00 MPa, số phân tử khí trong 1,00 cm$^{3}$ là 4,84.10$^{20}$",
+            "items": [
+              {
+                "id": "a",
+                "text": "Mật độ phân tử của khí lí tưởng là 4,7.10$^{26}$phân tử/ m$^{3}$"
+              },
+              {
+                "id": "b",
+                "text": "Động năng trung bình của phân tử khí là 6,20.10$^{-21}$J."
+              },
+              {
+                "id": "c",
+                "text": "Nhiệt độ của khí là 305K."
+              },
+              {
+                "id": "d",
+                "text": "Nếu nhiệt độ tăng gấp đôi thì tốc độ của các phân tử khí tăng $\\sqrt{2}$ ."
+              }
+            ],
+            "image": ""
+          }
+        ],
+        "short_answer_questions": [
+          {
+            "id": 101,
+            "level": "Nhận biết",
+            "topic": "Mô hình động học chất khí",
+            "question": "Khí oxygen có khối lượng mol $32\\text{ g/mol}$. Số mol của $8\\text{ g}$ khí oxygen bằng bao nhiêu $\\text{mol}$?",
+            "image": ""
+          },
+          {
+            "id": 2,
+            "level": "Nhận biết",
+            "topic": "Bài tập khí lí tưởng",
+            "question": "Nhiệt độ của một khối khí là 3865K thì động năng tịnh tiến trung bình của các phân tử khí đó bằng bao nhiêu eV? Biết 1 eV = 1,6.10$^{-19}$ J.",
+            "image": ""
+          },
+          {
+            "id": 103,
+            "level": "Hiểu",
+            "topic": "Mô hình động học chất khí",
+            "question": "Số phân tử có trong $20\\text{ g}$ khí helium (khối lượng mol $4\\text{ g/mol}$) được viết là $X\\cdot 10^{23}$, lấy $N_A = 6{,}02\\cdot 10^{23}\\text{ mol}^{-1}$. Giá trị của $X$ bằng bao nhiêu?",
+            "image": ""
+          },
+          {
+            "id": 104,
+            "level": "Hiểu",
+            "topic": "Quá trình đẳng tích",
+            "question": "Một bình kín chứa khí ở $250\\text{ K}$, áp suất $120\\text{ kPa}$. Khi nhiệt độ là $350\\text{ K}$ thì áp suất của khí bằng bao nhiêu $\\text{kPa}$?",
+            "image": ""
+          },
+          {
+            "id": 5,
+            "level": "Vận dụng",
+            "topic": "Áp suất khí theo MĐHPT",
+            "question": "Tính tốc độ căn quân phương ( đơn vị m/s) trong chuyển động nhiệt của phân tử khí Helium có khối lượng mol là 4g/mol ở nhiệt độ 320K. Coi các phân tử khí là giống nhau. (Kết quả làm tròn đến hàng đơn vị).",
+            "image": ""
+          },
+          {
+            "id": 6,
+            "level": "Vận dụng",
+            "topic": "Áp suất khí theo MĐHPT",
+            "question": "Cho đồ thị biến đổi trạng thái của một lượng khí lí tưởng từ 1 đến 2.\nNhiệt độ $T_{2}$ gấp bao nhiêu lần nhiệt độ $T_{1}$ ?",
+            "image": "assets/vatly12/v12c2_9674fe_1bec42a886.png"
+          }
+        ]
+      }
+    }
+  },
+  "media": {
+    "video_url": "assets/videos/vatly12/bai_13.mp4",
+    "video_title": "Video Bài giảng Lý thuyết — Bài 13: Áp suất khí theo mô hình động học phân tử",
+    "duration_min": 2,
+    "is_ai_video": true,
+    "video_visible": true
+  },
+  "pass_score": 7.5
+}

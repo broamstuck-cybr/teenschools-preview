@@ -1,0 +1,155 @@
+{
+  "id": 14,
+  "code": "DSA14",
+  "category": "Chương 4: Đệ quy, Quay lui & Tham lam",
+  "title": "Quay lui (Backtracking) — Sinh cấu hình & N-Hậu",
+  "subtitle": "Thử mọi nhánh khả dĩ, cắt tỉa nhánh sai và quay lui trạng thái (như bài toán N-Queens)",
+  "difficulty": "Trung bình",
+  "visualizer": "backtracking_queens",
+  "big_o": {
+    "best": "Tổ hợp/Nhị phân: O(2^N)",
+    "average": "Hoán vị: O(N!)",
+    "worst": "Cắt tỉa tốt",
+    "space": "O(N)"
+  },
+  "objectives": [
+    "Hiểu rõ bản chất cấu trúc dữ liệu / thuật toán: Quay lui (Backtracking) — Sinh cấu hình & N-Hậu.",
+    "Cài đặt chuẩn bằng Python 3, phân tích độ phức tạp và vận dụng giải bài tập thực chiến."
+  ],
+  "theory_sections": [
+    {
+      "heading": "1. Kiến thức trọng tâm & Cài đặt Python",
+      "content": "Quay lui xây dựng lời giải từng bước: **Chọn (Choose) -> Đệ quy (Explore) -> Hoàn tác (Unchoose)**.\nKỹ thuật cốt lõi cho các bài giới hạn nhỏ (`N ≤ 20`): Sinh xâu nhị phân, Sinh hoán vị, Tập con tổng bằng K, Xếp N quân hậu không ăn nhau."
+    }
+  ],
+  "sample_code": "# Đếm số cách xếp N quân hậu trên bàn cờ N x N\nn = int(input())\ncols, d1, d2 = set(), set(), set()\nans = 0\ndef bt(r):\n    global ans\n    if r == n: ans += 1; return\n    for c in range(n):\n        if c in cols or (r-c) in d1 or (r+c) in d2: continue\n        cols.add(c); d1.add(r-c); d2.add(r+c)\n        bt(r + 1)\n        cols.remove(c); d1.remove(r-c); d2.remove(r+c)\nbt(0)\nprint(ans)",
+  "sample_stdin": "8",
+  "exercises": [
+    {
+      "title": "Bài 14.1: Đếm số cách xếp N quân hậu (N-Queens)",
+      "level": "Trung bình",
+      "statement": "Cho số nguyên dương N (1 ≤ N ≤ 10). Đếm số cách đặt N quân hậu lên bàn cờ N×N sao cho không có 2 quân hậu nào ăn nhau (cùng hàng, cột hoặc đường chéo).",
+      "input_desc": "Một số nguyên N.",
+      "output_desc": "Số cách xếp hợp lệ.",
+      "constraints": "Chuẩn Python 3 • Giới hạn 2.5s",
+      "starter_code": "n = int(input())\n# Dùng 3 tập cols, d1 (r-c), d2 (r+c)\n",
+      "hints": [
+        "Đặt mỗi hàng đúng 1 quân hậu từ hàng 0 đến N-1.",
+        "Đánh dấu cột `c`, đường chéo chính `r - c`, đường chéo phụ `r + c` bằng 3 tập `set`.",
+        "Sau khi gọi `bt(r + 1)`, nhớ gỡ bỏ (backtrack) khỏi 3 tập!"
+      ],
+      "test_cases": [
+        {
+          "input": "4",
+          "expected": "2",
+          "label": "Test mẫu 1",
+          "hidden": false
+        },
+        {
+          "input": "8",
+          "expected": "92",
+          "label": "Test mẫu 2",
+          "hidden": false
+        },
+        {
+          "input": "1",
+          "expected": "1",
+          "label": "Test ẩn 1",
+          "hidden": true
+        },
+        {
+          "input": "3",
+          "expected": "0",
+          "label": "Test ẩn 2",
+          "hidden": true
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "mcq_points_per_question": 0.5,
+    "short_points_per_question": 1,
+    "mcq_questions": [
+      {
+        "id": 1,
+        "question": "Trọng tâm kiến thức của bài \"Quay lui (Backtracking) — Sinh cấu hình & N-Hậu\" gắn với độ phức tạp trung bình nào?",
+        "options": [
+          "Hoán vị: O(N!)",
+          "O(N!)",
+          "O(2^(N²))",
+          "O(N⁴)"
+        ],
+        "level": "Biết"
+      },
+      {
+        "id": 2,
+        "question": "Cấu trúc / kỹ thuật chính được nhấn mạnh trong bài \"Quay lui (Backtracking) — Sinh cấu hình & N-Hậu\" là gì?",
+        "options": [
+          "Backtracking",
+          "Bubble Sort",
+          "In ấn thuần túy",
+          "Không liên quan thuật toán"
+        ],
+        "level": "Biết"
+      },
+      {
+        "id": 3,
+        "question": "Khi chạy mã Python trên bộ test lớn, yếu tố nào quyết định tránh lỗi TLE?",
+        "options": [
+          "Chọn đúng cấu trúc dữ liệu và thuật toán tối ưu độ phức tạp",
+          "Đặt tên biến ngắn",
+          "Xóa comment",
+          "Viết trên 1 dòng"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 4,
+        "question": "Phát biểu nào đúng nhất về bộ nhớ sử dụng của bài \"Quay lui (Backtracking) — Sinh cấu hình & N-Hậu\"?",
+        "options": [
+          "O(N)",
+          "Luôn là O(2^N)",
+          "Không dùng RAM",
+          "Luôn lớn hơn 10GB"
+        ],
+        "level": "Hiểu"
+      }
+    ],
+    "true_false_questions": [
+      {
+        "id": 1,
+        "question": "Đánh giá đúng/sai về bài \"Quay lui (Backtracking) — Sinh cấu hình & N-Hậu\":",
+        "items": [
+          {
+            "id": "a",
+            "text": "Có thể cài đặt hiệu quả trực tiếp bằng thư viện chuẩn Python 3.",
+            "statement": "Có thể cài đặt hiệu quả trực tiếp bằng thư viện chuẩn Python 3."
+          },
+          {
+            "id": "b",
+            "text": "Cần phân tích độ phức tạp trước khi code để đảm bảo vượt qua bộ test giới hạn thời gian.",
+            "statement": "Cần phân tích độ phức tạp trước khi code để đảm bảo vượt qua bộ test giới hạn thời gian."
+          },
+          {
+            "id": "c",
+            "text": "Chỉ cần chạy đúng với 1 test mẫu nhỏ là chắc chắn đúng với mọi test biên và test lớn.",
+            "statement": "Chỉ cần chạy đúng với 1 test mẫu nhỏ là chắc chắn đúng với mọi test biên và test lớn."
+          },
+          {
+            "id": "d",
+            "text": "Trực quan hóa từng bước chạy giúp phát hiện lỗi logic nhanh hơn.",
+            "statement": "Trực quan hóa từng bước chạy giúp phát hiện lỗi logic nhanh hơn."
+          }
+        ]
+      }
+    ],
+    "short_answer_questions": [
+      {
+        "id": 1,
+        "question": "Từ khóa tiếng Anh cốt lõi đại diện cho bài học này là gì? (Gợi ý: Backtracking)",
+        "unit": ""
+      }
+    ]
+  },
+  "homework": "Vận dụng kiến thức bài \"Quay lui (Backtracking) — Sinh cấu hình & N-Hậu\" để giải thêm 2 bài luyện tập mở rộng trên lớp hoặc đề thi Tin học trẻ tương ứng."
+}

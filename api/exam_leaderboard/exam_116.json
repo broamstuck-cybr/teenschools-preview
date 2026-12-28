@@ -1,0 +1,36 @@
+{
+  "success": true,
+  "exam": {
+    "id": 116,
+    "title": "ĐỀ MINH HỌA GIỮA KỲ 1 - VẬT LÝ 12, 2026-2027",
+    "class_name": "KIỂM THỬ",
+    "duration": 45,
+    "target_score": "8.0",
+    "start_time_text": "Mở tự do",
+    "end_time_text": "Không giới hạn"
+  },
+  "stats": {
+    "total_candidates": 1,
+    "achieved_count": 0,
+    "top_score": "1.06",
+    "avg_score": "1.1"
+  },
+  "current_user_rank": null,
+  "leaderboard": [
+    {
+      "rank": 1,
+      "student_id": 83,
+      "student_name": "K. thử",
+      "student_code": "TEST",
+      "student_avatar": "",
+      "score": "1.06",
+      "max": 10,
+      "score_text": "1.06",
+      "duration_seconds": 93,
+      "duration_text": "01 phút 33 giây",
+      "submitted_at_text": "23:41 - 19/10/2026",
+      "target_achieved": false,
+      "is_current_user": false
+    }
+  ]
+}

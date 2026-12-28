@@ -1,0 +1,258 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 77,
+    "number": 77,
+    "number_label": "Nguyễn Khuyến 2",
+    "lesson_type": "mock_exam",
+    "semester": 1,
+    "chapter_index": 0,
+    "category": "ÔN TẬP HỌC KỲ 1",
+    "title": "Đề minh họa 2 Nguyễn Khuyến 2026",
+    "subtitle": "Đề minh họa Cuối kỳ 1 — THCS & THPT Nguyễn Khuyến (12 TN × 0,5đ + 2 Đ/S × 1,0đ + 4 TLN × 0,5đ • 45 phút)",
+    "theory_sections": [],
+    "method_types": [],
+    "sample_exercises": [],
+    "practice_exercises": [],
+    "exam": {
+      "title": "Đề minh họa 2 Nguyễn Khuyến 2026",
+      "time_limit_minutes": 45,
+      "mcq_points_per_question": 0.5,
+      "tf_points_per_question": 1,
+      "short_points_per_question": 0.5,
+      "mcq_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Làm quen với Vật lí",
+          "question": "Nêu các phương pháp nghiên cứu thường được sử dụng trong Vật lí?",
+          "options": [
+            "Phương pháp thực nghiệm, phương pháp quan sát và suy luận.",
+            "Phương pháp thực nghiệm và phương pháp mô hình.",
+            "Phương pháp mô hình, phương pháp quan sát và suy luận.",
+            "Phương pháp thực nghiệm, phương pháp mô hình, phương pháp quan sát và suy luận."
+          ]
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "topic": "Sai số phép đo",
+          "question": "Sai số hệ thống là",
+          "options": [
+            "sai số có giá trị không đổi trong các lần đo, được tiến hành bằng cùng dụng cụ và phương pháp đo.",
+            "tỉ số tính ra phần trăm của sai số tuyệt đối và giá trị trung bình của đại lượng cần đo.",
+            "sai số do con người tính toán sai.",
+            "kết quả của những thay đổi trong các lần đo do các điều kiện thay đổi ngẫu nhiên (thời tiết, độ ẩm, thiết bị…) gây ra."
+          ]
+        },
+        {
+          "id": 3,
+          "level": "Nhận biết",
+          "topic": "Đồ thị d - t",
+          "question": "Chọn câu đúng",
+          "options": [
+            "Đường biểu diễn độ dịch chuyển – thời gian của chuyển động thẳng là một đường thẳng song song với trục $Ox$.",
+            "Đường biểu diễn độ dịch chuyển – thời gian của chuyển động thẳng đều là một đường thẳng xiên góc.",
+            "Đường biểu diễn độ dịch chuyển – thời gian của chuyển động thẳng luôn là một đường thẳng nằm ngang.",
+            "Đường biểu diễn độ dịch chuyển – thời gian của chuyển động thẳng bao giờ cũng là một đường thẳng."
+          ]
+        },
+        {
+          "id": 4,
+          "level": "Hiểu",
+          "topic": "Độ dịch chuyển và quãng đường",
+          "question": "Một người lái ô tô đi thẳng $6\\text{ km}$ theo hướng tây, sau đó rẽ trái đi thẳng theo hướng nam $4\\text{ km}$ rồi quay sang hướng đông $3\\text{ km}$. Xác định quãng đường đi được và độ lớn độ dịch chuyển tổng hợp của ô tô.",
+          "options": [
+            "$s = 9\\text{ km}, d = 3\\text{ km}$.",
+            "$s = 10\\text{ km}, d = 13\\text{ km}$.",
+            "$s = 13\\text{ km}, d = 5\\text{ km}$.",
+            "$s = 13\\text{ km}, d = 9\\text{ km}$."
+          ]
+        },
+        {
+          "id": 5,
+          "level": "Nhận biết",
+          "topic": "Sự rơi tự do",
+          "question": "Gia tốc rơi tự do $g$ phụ thuộc vào yếu tố nào?",
+          "options": [
+            "Quãng đường vật đi được.",
+            "Vĩ độ địa lí và độ cao.",
+            "Vĩ độ địa lí.",
+            "Độ cao."
+          ]
+        },
+        {
+          "id": 6,
+          "level": "Hiểu",
+          "topic": "Sự rơi tự do",
+          "question": "Thả một hòn sỏi từ độ cao $h$ xuống đất. Hòn sỏi rơi trong $2\\text{ s}$. Nếu thả hòn sỏi từ độ cao $2h$ xuống đất thì hòn sỏi sẽ rơi trong bao lâu?",
+          "options": [
+            "$2\\text{ s}$.",
+            "$2\\sqrt{2}\\text{ s}$.",
+            "$4\\text{ s}$.",
+            "$4\\sqrt{2}\\text{ s}$."
+          ]
+        },
+        {
+          "id": 7,
+          "level": "Nhận biết",
+          "topic": "Chuyển động ném",
+          "question": "Một vật có khối lượng $M$, được ném ngang với vận tốc ban đầu $v_0$ ở độ cao $h$. Bỏ qua sức cản của không khí. Thời gian rơi",
+          "options": [
+            "chỉ phụ thuộc vào $h$.",
+            "phụ thuộc vào $v_0$ và $h$.",
+            "phụ thuộc vào $M, v_0$ và $h$.",
+            "chỉ phụ thuộc vào $M$."
+          ]
+        },
+        {
+          "id": 8,
+          "level": "Hiểu",
+          "topic": "Chuyển động biến đổi đều",
+          "question": "Một đoàn tàu rời ga chuyển động thẳng nhanh dần đều, sau $1\\text{ phút}$ đạt vận tốc $40\\text{ km/h}$. Gia tốc của đoàn tàu gần giá trị nào sau đây nhất?",
+          "options": [
+            "$0{,}188\\text{ m/s}^2$.",
+            "$0{,}288\\text{ m/s}^2$.",
+            "$0{,}285\\text{ m/s}^2$.",
+            "$0{,}185\\text{ m/s}^2$."
+          ]
+        },
+        {
+          "id": 9,
+          "level": "Vận dụng",
+          "topic": "Chuyển động biến đổi đều",
+          "question": "Một vật chuyển động nhanh dần đều với vận tốc đầu $v_0 = 0$. Trong giây thứ nhất vật đi được đoạn đường $s_1 = 3\\text{ m}$, trong giây thứ hai vật đi được quãng đường $s_2$ bằng",
+          "options": [
+            "$6\\text{ m}$.",
+            "$3\\text{ m}$.",
+            "$9\\text{ m}$.",
+            "$12\\text{ m}$."
+          ]
+        },
+        {
+          "id": 10,
+          "level": "Hiểu",
+          "topic": "Tổng hợp và phân tích lực",
+          "question": "Có hai lực đồng qui có độ lớn bằng $9\\text{ N}$ và $12\\text{ N}$. Trong số các giá trị sau đây, giá trị nào <strong>có thể</strong> là độ lớn của hợp lực?",
+          "options": [
+            "$15\\text{ N}$.",
+            "$25\\text{ N}$.",
+            "$2\\text{ N}$.",
+            "$1\\text{ N}$."
+          ]
+        },
+        {
+          "id": 11,
+          "level": "Hiểu",
+          "topic": "Định luật 2 Newton",
+          "question": "Lần lượt tác dụng lực có độ lớn $F_1$ và $F_2$ lên một vật khối lượng $m$, vật thu được gia tốc có độ lớn lần lượt là $a_1$ và $a_2$. Biết $1{,}5F_1 = F_2$. Bỏ qua mọi ma sát. Tỉ số $\\dfrac{a_2}{a_1}$ là",
+          "options": [
+            "$\\dfrac{3}{2}$.",
+            "$\\dfrac{2}{3}$.",
+            "$3$.",
+            "$\\dfrac{1}{3}$."
+          ]
+        },
+        {
+          "id": 12,
+          "level": "Nhận biết",
+          "topic": "Định luật 1 Newton",
+          "question": "Một vật đang chuyển động thẳng với tốc độ $3\\text{ m/s}$. Nếu bỗng nhiên các lực tác dụng lên nó mất đi thì",
+          "options": [
+            "Vật dừng lại ngay.",
+            "Vật tiếp tục chuyển động thẳng đều theo hướng cũ với tốc độ $3\\text{ m/s}$.",
+            "Vật đổi hướng chuyển động.",
+            "Vật chuyển động một lúc sau đó dừng."
+          ]
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "level": "Vận dụng",
+          "topic": "Chuyển động biến đổi đều",
+          "question": "Vận tốc của một chất điểm chuyển động thẳng theo một chiều cho bởi hệ thức: $v = (15 - 3t)\\text{ m/s}$.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Vận tốc ban đầu của chất điểm là $15\\text{ m/s}$."
+            },
+            {
+              "id": "b",
+              "text": "Sau $5\\text{ s}$ thì vật dừng lại."
+            },
+            {
+              "id": "c",
+              "text": "Quãng đường vật đi được cho đến lúc dừng lại là $40\\text{ m}$."
+            },
+            {
+              "id": "d",
+              "text": "Quãng đường vật đi được trong giây cuối cùng là $1{,}5\\text{ m}$."
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "level": "Hiểu",
+          "topic": "Định luật 2 và 3 Newton",
+          "question": "Một vật khối lượng $m = 1{,}5\\text{ kg}$ bắt đầu chuyển động nhanh dần đều trên mặt phẳng ngang dưới tác dụng của lực kéo theo phương ngang, độ lớn $F_k = 7{,}5\\text{ N}$. Độ lớn lực cản tác dụng vào vật là $3\\text{ N}$. Lấy $g = 10\\text{ m/s}^2$.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Áp lực do vật tác dụng lên mặt phẳng và lực nâng do mặt phẳng tác dụng lên vật là hai lực trực đối."
+            },
+            {
+              "id": "b",
+              "text": "Gia tốc của vật là $3\\text{ m/s}^2$."
+            },
+            {
+              "id": "c",
+              "text": "Sau $5\\text{ s}$ thì vận tốc của vật đạt $15\\text{ m/s}$."
+            },
+            {
+              "id": "d",
+              "text": "Sau $5\\text{ s}$, ngừng tác dụng lực kéo, vật tiếp tục chuyển động thẳng đều với vận tốc $15\\text{ m/s}$."
+            }
+          ]
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "level": "Hiểu",
+          "topic": "Tốc độ và vận tốc",
+          "question": "Một con kiến bò quanh miệng của một cái chén được $1$ vòng hết $3\\text{ giây}$. Bán kính của miệng chén là $3\\text{ cm}$. Vận tốc trung bình của con kiến là bao nhiêu $\\text{cm/s}$?"
+        },
+        {
+          "id": 2,
+          "level": "Vận dụng",
+          "topic": "Chuyển động ném",
+          "question": "Từ độ cao $15\\text{ m}$ so với mặt đất, một vật được ném chếch lên với vectơ vận tốc đầu $20\\text{ m/s}$ hợp với phương nằm ngang một góc $30^\\circ$. Lấy $g = 10\\text{ m/s}^2$. Tầm bay xa của vật là bao nhiêu mét (làm tròn đến hai chữ số thập phân)?"
+        },
+        {
+          "id": 3,
+          "level": "Vận dụng",
+          "topic": "Tổng hợp và phân tích lực",
+          "question": "Một cái đèn có khối lượng $3\\text{ kg}$, treo vào điểm chính giữa của sợi $AB$ dài $8\\text{ m}$. Biết độ dài đoạn $CD = 3\\text{ m}$. Lực kéo của mỗi nửa sợi dây là bao nhiêu $\\text{N}$? Lấy $g = 10\\text{ m/s}^2$. Kết quả làm tròn đến chữ số thập phân thứ hai.",
+          "image": "assets/vatly10/cac_truong/nk2_p3_c3_lamp.png"
+        },
+        {
+          "id": 4,
+          "level": "Vận dụng",
+          "topic": "Định luật 2 Newton",
+          "question": "Một xe ô tô có khối lượng $m = 1000\\text{ kg}$ đang chuyển động trên đường thì hãm phanh và dừng lại sau khi đi thêm quãng đường là $13{,}5\\text{ m}$ trong $3\\text{ s}$. Tính độ lớn lực hãm theo đơn vị Niu-tơn. Lấy $g = 10\\text{ m/s}^2$."
+        }
+      ]
+    },
+    "homework": {
+      "essay": [],
+      "exam": {
+        "mcq_questions": [],
+        "true_false_questions": [],
+        "short_answer_questions": []
+      }
+    }
+  },
+  "media": null,
+  "pass_score": 7.5
+}

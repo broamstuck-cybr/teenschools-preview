@@ -1,0 +1,362 @@
+/* Adapted directly from shadcn-labs/Pin-UI SearchCard (dark tokens, chips, sleek panel) */
+dialog#library {
+  --psearch-card: #161619;
+  --psearch-card-ring: rgb(255 255 255 / 0.08);
+  --psearch-card-shadow: 0 32px 80px -24px rgb(0 0 0 / 0.85), 0 4px 12px rgb(0 0 0 / 0.45);
+  --psearch-panel: #1d1d21;
+  --psearch-panel-border: rgb(255 255 255 / 0.06);
+  --psearch-text: #f2f2f4;
+  --psearch-muted: #a1a1aa;
+  --psearch-faint: #74747c;
+  --psearch-placeholder: #6b6b73;
+  --psearch-divider: rgb(255 255 255 / 0.065);
+  --psearch-sheet: #29292e;
+  --psearch-btn: #26262b;
+  --psearch-btn-hover: #34343b;
+  --psearch-btn-fg: #c8c8cf;
+  --psearch-accent: #4ea6ff;
+  --psearch-kbd-bg: rgb(255 255 255 / 0.06);
+  --psearch-kbd-border: rgb(255 255 255 / 0.1);
+
+  width: min(580px, 94vw);
+  max-height: 86svh;
+  padding: 0;
+  border: 0;
+  border-radius: 24px;
+  background: var(--psearch-card);
+  color: var(--psearch-text);
+  box-shadow: var(--psearch-card-shadow), 0 0 0 1px var(--psearch-card-ring);
+  overflow: hidden;
+}
+
+dialog#library > .close {
+  display: none;
+}
+
+dialog#library::backdrop {
+  background: rgba(4, 8, 18, 0.72);
+  backdrop-filter: blur(8px);
+}
+
+.psearch__bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 60px;
+  padding: 0 14px 0 20px;
+  border-bottom: 1px solid var(--psearch-divider);
+}
+
+.psearch__glass {
+  display: inline-grid;
+  place-items: center;
+  color: var(--psearch-text);
+  flex: none;
+}
+
+.psearch__glass svg {
+  width: 19px;
+  height: 19px;
+}
+
+#library .psearch__input {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  border: 0;
+  background: transparent;
+  color: var(--psearch-text);
+  caret-color: var(--psearch-accent);
+  font: 500 16px/1.4 Montserrat, system-ui, sans-serif;
+  outline: none;
+  padding: 0;
+}
+
+#library .psearch__input:focus,
+#library .psearch__input:focus-visible {
+  outline: none;
+  box-shadow: none;
+}
+
+#library .psearch__input::placeholder {
+  color: var(--psearch-placeholder);
+  opacity: 1;
+}
+
+#library .psearch__input::-webkit-search-cancel-button {
+  display: none;
+}
+
+.psearch__kbd {
+  display: inline-flex;
+  align-items: center;
+  height: 24px;
+  padding: 0 7px;
+  border-radius: 6px;
+  background: var(--psearch-kbd-bg);
+  border: 1px solid var(--psearch-kbd-border);
+  color: var(--psearch-muted);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  flex: none;
+}
+
+.psearch__close {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  background: var(--psearch-btn);
+  color: var(--psearch-btn-fg);
+  flex: none;
+  transition: background-color 0.2s ease, transform 0.2s var(--out);
+}
+
+.psearch__close:hover {
+  background: var(--psearch-btn-hover);
+  color: #fff;
+}
+
+.psearch__close svg {
+  width: 15px;
+  height: 15px;
+}
+
+/* Pin-UI category chips */
+.psearch__chips {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 16px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  border-bottom: 1px solid var(--psearch-divider);
+}
+
+.psearch__chips::-webkit-scrollbar {
+  display: none;
+}
+
+.psearch__chip {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 7px;
+  height: 34px;
+  padding: 0 13px;
+  border-radius: 999px;
+  background: #242429;
+  border: 1px solid rgb(255 255 255 / 0.07);
+  color: #d4d4d8;
+  font-size: 12.5px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: background-color 0.2s ease, color 0.2s ease, filter 0.2s ease;
+}
+
+.psearch__chip:hover {
+  background: #303037;
+  color: #fff;
+}
+
+.psearch__chip[aria-pressed="true"] {
+  background: linear-gradient(135deg, #1d4ed8 0%, #0369a1 100%);
+  border-color: transparent;
+  color: #ffffff;
+  box-shadow: inset 0 1px 1px rgb(255 255 255 / 0.35), 0 4px 12px -4px rgba(29, 78, 216, 0.45);
+}
+
+.psearch__chip .psearch__count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 20px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: rgb(255 255 255 / 0.14);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.psearch__chip[aria-pressed="true"] .psearch__count {
+  background: rgb(255 255 255 / 0.24);
+  color: #ffffff;
+}
+
+/* Inner results panel with sleek dark scrollbar */
+.psearch__panel {
+  background: var(--psearch-panel);
+  padding: 6px;
+}
+
+#library #results {
+  margin-top: 0;
+  height: min(50svh, 420px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #3f3f46 transparent;
+}
+
+#library #results::-webkit-scrollbar {
+  width: 6px;
+}
+
+#library #results::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+#library #results::-webkit-scrollbar-thumb {
+  background: #3f3f46;
+  border-radius: 999px;
+}
+
+#library #results::-webkit-scrollbar-thumb:hover {
+  background: #52525b;
+}
+
+#library #results a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border-bottom: 0;
+  color: var(--psearch-text);
+  font-size: 14px;
+  font-weight: 560;
+  transition: background-color 0.18s ease;
+}
+
+#library #results a + a {
+  margin-top: 2px;
+}
+
+#library #results a:hover,
+#library #results a:focus-visible {
+  background: var(--psearch-sheet);
+  outline: none;
+}
+
+#library #results a .res-main {
+  min-width: 0;
+}
+
+#library #results span {
+  display: block;
+  color: var(--psearch-accent);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-bottom: 2px;
+}
+
+#library #results a::after {
+  content: "→";
+  color: var(--psearch-faint);
+  font-size: 14px;
+  flex: none;
+  transition: transform 0.2s var(--out), color 0.2s;
+}
+
+#library #results a:hover::after {
+  color: var(--psearch-text);
+  transform: translateX(3px);
+}
+
+/* Adaptive Light Mode & Void Dark Mode SearchCard Tokens */
+html:not([data-theme="dark"]) dialog#library {
+  --psearch-card: #ffffff;
+  --psearch-card-ring: rgba(15, 23, 42, 0.1);
+  --psearch-card-shadow: 0 28px 70px -24px rgba(15, 23, 42, 0.28), 0 4px 12px rgba(15, 23, 42, 0.08);
+  --psearch-panel: #f8fafc;
+  --psearch-panel-border: rgba(15, 23, 42, 0.06);
+  --psearch-text: #0f172a;
+  --psearch-muted: #475569;
+  --psearch-faint: #475569;
+  --psearch-placeholder: #64748b;
+  --psearch-divider: rgba(15, 23, 42, 0.08);
+  --psearch-sheet: #e2e8f0;
+  --psearch-btn: #e2e8f0;
+  --psearch-btn-hover: #cbd5e1;
+  --psearch-btn-fg: #0f172a;
+  --psearch-accent: #1d4ed8;
+  --psearch-kbd-bg: rgba(15, 23, 42, 0.06);
+  --psearch-kbd-border: rgba(15, 23, 42, 0.14);
+}
+
+html:not([data-theme="dark"]) dialog#library .psearch__chip:not([aria-pressed="true"]) {
+  background: #f1f5f9;
+  border-color: rgba(15, 23, 42, 0.1);
+  color: #1e293b;
+}
+
+html:not([data-theme="dark"]) dialog#library .psearch__chip:not([aria-pressed="true"]):hover {
+  background: #e2e8f0;
+  color: #0f172a;
+}
+
+html:not([data-theme="dark"]) dialog#library .psearch__chip:not([aria-pressed="true"]) .psearch__count {
+  background: rgba(15, 23, 42, 0.08);
+  color: #334155;
+}
+
+html:not([data-theme="dark"]) dialog#library .psearch__close:hover {
+  color: #0f172a;
+}
+
+html:not([data-theme="dark"]) #library #results::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+}
+
+html[data-theme="dark"] dialog#library {
+  --psearch-card: #091024;
+  --psearch-card-ring: rgba(56, 189, 248, 0.28);
+  --psearch-panel: #0d1630;
+  --psearch-panel-border: rgba(148, 197, 255, 0.14);
+  --psearch-text: #f8fafc;
+  --psearch-muted: #cbd5e1;
+  --psearch-faint: #94a3b8;
+  --psearch-placeholder: #94a3b8;
+  --psearch-divider: rgba(148, 197, 255, 0.16);
+  --psearch-sheet: rgba(56, 189, 248, 0.14);
+  --psearch-btn: rgba(255, 255, 255, 0.1);
+  --psearch-btn-hover: rgba(255, 255, 255, 0.18);
+  --psearch-btn-fg: #f8fafc;
+  --psearch-accent: #7dd3fc;
+  --psearch-kbd-bg: rgba(255, 255, 255, 0.08);
+  --psearch-kbd-border: rgba(148, 197, 255, 0.22);
+}
+
+html[data-theme="dark"] dialog#library .psearch__chip:not([aria-pressed="true"]) {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(148, 197, 255, 0.16);
+  color: #e2e8f0;
+}
+
+html[data-theme="dark"] dialog#library .psearch__chip:not([aria-pressed="true"]) .psearch__count {
+  background: rgba(255, 255, 255, 0.14);
+  color: #f1f5f9;
+}
+
+.psearch__empty {
+  padding: 36px 16px;
+  text-align: center;
+  color: var(--psearch-faint);
+  font-size: 13.5px;
+}
+
+@media (max-width: 600px) {
+  dialog#library {
+    width: 96vw;
+    border-radius: 20px;
+  }
+  .psearch__kbd {
+    display: none;
+  }
+}

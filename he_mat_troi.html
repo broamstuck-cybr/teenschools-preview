@@ -1,0 +1,1091 @@
+<!DOCTYPE html>
+<html lang="vi" class="dark">
+<head>
+  <script>window.__TS_GH_PAGES__=true;window.__TS_BASE__="/teenschools-preview";</script><script src="/teenschools-preview/assets/academy/gh-pages-shim.js"></script>
+
+  <script src="/teenschools-preview/assets/academy/world-boot.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hệ Mặt Trời 3D &amp; Vệ Tinh Hệ Sinh Thái | TeenSchools</title>
+    <meta name="description" content="Khám phá mô phỏng 3D Hệ Mặt Trời WebGL2 tương tác: Mặt Trời, 8 hành tinh, Mặt Trăng và hệ sinh thái các vệ tinh học tập TeenSchools.">
+
+    <link rel="stylesheet" href="/teenschools-preview/assets/fonts/fonts.css?v=2">
+    <script>window.tailwind=window.tailwind||{};</script>    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Be Vietnam Pro"', 'system-ui', 'sans-serif'],
+                        mono: ['"JetBrains Mono"', 'monospace'],
+                    }
+                }
+            }
+        };
+    </script>
+    <style>
+        html, body {
+            background: #040814;
+            color: #f8fafc;
+            min-height: 100%;
+        }
+    </style>
+<link rel="stylesheet" href="/teenschools-preview/assets/tw/tw-f8c0ab29f7.css"><meta data-osh-rid="01MASDYTBXXSR6FVZ3S5E1P7TM" data-osh-rid-cap="84dda4890954b5a42d1de8bf7b4ada66eba2ae36e517740d11f103a19615c1e8">
+  <link rel="stylesheet" href="/teenschools-preview/assets/academy/arcade-labs.css">
+  <link rel="stylesheet" href="/teenschools-preview/assets/academy/fonts.css">
+  <link rel="stylesheet" href="/teenschools-preview/assets/academy/search-card.css">
+  <link rel="stylesheet" href="/teenschools-preview/assets/academy/pinui-theme-switch.css">
+  <link rel="stylesheet" href="/teenschools-preview/assets/academy/swiss-os.css">
+  <link id="tsSubpageArchetypesCss" rel="stylesheet" href="/teenschools-preview/assets/academy/subpage-archetypes.css">
+  <link rel="stylesheet" href="/teenschools-preview/assets/academy/v2-worlds.css">
+  <link rel="stylesheet" href="/teenschools-preview/assets/academy/seasonal-theme.css">
+  <script type="module" src="/teenschools-preview/assets/academy/swiss-shell.js"></script>
+</head>
+<body class="ts-bg-own bg-slate-950 text-slate-100 antialiased min-h-screen flex flex-col">
+        <!-- ================= NAVBAR (1 TẦNG TỐI GIẢN · 6 MỤC CHỮ TRẦN + DROPDOWN) ================= -->
+    <style id="ts-nav-panel-style">
+        #mainNavbar {
+            z-index: 900 !important;
+        }
+        .swal2-container {
+            z-index: 20000 !important;
+        }
+        body.swal2-shown #mainNavbar .ts-nav-panel,
+        #mainNavbar.ts-nav-force-close .ts-nav-panel {
+            display: none !important;
+            visibility: hidden !important;
+            pointer-events: none !important;
+        }
+        .ts-nav-clean-link {
+            position: relative;
+            display: inline-flex;
+            align-items: center;
+            padding: 8px 0;
+            color: #E2E8F0;
+            font-weight: 500;
+            letter-spacing: 0.005em;
+            background: transparent !important;
+            border: 0 !important;
+            border-radius: 0 !important;
+            box-shadow: none !important;
+            transition: color 0.18s ease;
+        }
+        .ts-nav-clean-link::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: 2px;
+            height: 1.5px;
+            background: #FFFFFF;
+            transform: scaleX(0);
+            transform-origin: center;
+            transition: transform 0.2s ease, opacity 0.2s ease;
+            opacity: 0;
+        }
+        .ts-nav-clean-link:hover,
+        .ts-nav-clean-link:focus-visible,
+        .ts-nav-clean-link.is-active {
+            color: #FFFFFF;
+        }
+        .ts-nav-clean-link:hover::after,
+        .ts-nav-clean-link:focus-visible::after,
+        .ts-nav-clean-link.is-active::after {
+            transform: scaleX(1);
+            opacity: 1;
+        }
+        .ts-nav-panel {
+            background-color: #091124 !important;
+            background-image: none !important;
+            opacity: 1 !important;
+            box-shadow: 0 24px 64px rgba(2, 6, 23, 0.94), 0 0 0 1px rgba(56, 189, 248, 0.18) !important;
+        }
+        /* Cầu nối hover vô hình phía trên Mega-menu để rê chuột từ nút xuống panel không bị gián đoạn */
+        .ts-nav-panel::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            right: 0;
+            top: -14px;
+            height: 14px;
+        }
+        .ts-nav-panel a,
+        .ts-nav-panel button {
+            opacity: 1 !important;
+        }
+        html.theme-light .ts-nav-panel {
+            background-color: #ffffff !important;
+            border-color: #cbd5e1 !important;
+            box-shadow: 0 22px 54px rgba(15, 23, 42, 0.18), 0 0 0 1px rgba(15, 23, 42, 0.08) !important;
+        }
+        html.theme-light .ts-nav-panel .text-slate-400 {
+            color: #475569 !important;
+        }
+        html.theme-light .ts-nav-panel .text-slate-100,
+        html.theme-light .ts-nav-panel .text-slate-200 {
+            color: #0f172a !important;
+        }
+    </style>
+
+        <style>/* Có thêm mục Giải trí: thu khoảng cách để nút tài khoản không tràn ở màn hình 1024px */
+        @media (min-width: 1024px) and (max-width: 1120px) { #mainNavbar nav { column-gap: 12px; } }
+        /* Nút Đăng nhập của khách rộng hơn nút tài khoản */
+        @media (min-width: 1024px) and (max-width: 1080px) { #mainNavbar > div { column-gap: 14px; } #mainNavbar nav, #mainNavbar nav .ts-nav-clean-link { font-size: 13px; } }
+            </style>
+        <header id="mainNavbar" class="sticky top-0 z-50 bg-[#060d1f]/95 backdrop-blur-md border-b border-blue-500/20 transition-all w-full max-w-full">
+        <div class="w-full max-w-[1440px] mx-auto px-3 sm:px-5 xl:px-7 h-16 flex items-center justify-between gap-3 sm:gap-5">
+            <!-- Brand & Logo -->
+            <a href="/teenschools-preview/index.html" class="flex items-center gap-2.5 group min-w-0 flex-1 sm:flex-initial sm:flex-shrink-0" title="Trang chủ TeenSchools">
+                <img src="/teenschools-preview/assets/logo_emblem.png?v=1" alt="TeenSchools Logo" class="h-9 sm:h-10 w-auto object-contain flex-shrink-0">
+                <div class="flex flex-col justify-center min-w-0">
+                    <span class="ts-brand-title text-sm sm:text-base xl:text-lg font-black text-white tracking-tight font-heading leading-tight truncate">TEENSCHOOLS</span>
+                    <span class="ts-brand-tagline ts-brand-slogan hidden sm:block lg:hidden 2xl:block text-[10px] font-bold text-amber-300 tracking-wider font-sans truncate">The Future begins here!</span>
+                </div>
+            </a>
+
+                        <!-- Desktop Nav Menu: Tối giản 6 liên kết chữ trần chuẩn Sentence case -->
+            <nav class="hidden lg:flex items-center lg:gap-5 xl:gap-6 2xl:gap-7 font-medium text-[14px] xl:text-[15px] text-[#E2E8F0] flex-shrink-0" aria-label="Điều hướng chính">
+
+                                <!-- 1. Chương trình học -->
+                <div class="relative group" id="navCurriculumContainer">
+                    <button type="button" onclick="toggleTopNavMenu('curriculum', event)" class="ts-nav-clean-link whitespace-nowrap flex-shrink-0 cursor-pointer select-none ">
+                        <span>Chương trình học</span>
+                    </button>
+                    <div id="navCurriculumDropdown" class="ts-nav-panel hidden group-hover:block absolute left-0 top-full mt-2 w-[880px] max-w-[95vw] rounded-2xl border border-sky-500/35 p-4 z-50">
+                        <div class="grid grid-cols-3 gap-4">
+                                                        <div class="space-y-2 border-r border-slate-800/90 pr-3">
+                                <div class="flex items-center justify-between gap-2 px-2 pb-1.5 border-b border-amber-500/25">
+                                    <span class="text-[11px] font-extrabold uppercase tracking-wider text-amber-300 flex items-center gap-1.5 min-w-0 truncate">
+                                        <svg class="w-3.5 h-3.5 flex-shrink-0 text-amber-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></svg>                                        <span class="truncate">Vật lý THPT</span>
+                                    </span>
+                                    <span class="text-[10px] font-mono text-slate-400 whitespace-nowrap flex-shrink-0">3 khối</span>
+                                </div>
+                                                                <a href="/teenschools-preview/hoc_vatly10_online.html" onclick="return handleTeenschoolsAuthClick(event, 'hoc_vatly10_online.php', 'vatly10', 'Vật lý 10 Online')" class="flex items-center justify-between gap-2 p-2.5 rounded-xl border transition border-transparent hover:bg-sky-500/15 hover:border-sky-400/40">
+                                                                        <div class="min-w-0">
+                                        <div class="text-xs font-bold text-slate-100 leading-tight whitespace-nowrap truncate">Vật lý 10 Online</div>
+                                        <div class="text-[10px] text-slate-400 font-normal leading-snug whitespace-nowrap truncate">Lộ trình chuẩn KNTT</div>
+                                    </div>
+                                                                                                            <span class="text-[10px] px-2 py-0.5 rounded font-mono whitespace-nowrap flex-shrink-0 bg-sky-500/25 text-sky-200">Lớp 10</span>
+                                                                    </a>
+                                                                <a href="/teenschools-preview/hoc_vatly11_online.html" onclick="return handleTeenschoolsAuthClick(event, 'hoc_vatly11_online.php', 'vatly11', 'Vật lý 11 Online')" class="flex items-center justify-between gap-2 p-2.5 rounded-xl border transition border-transparent hover:bg-sky-500/15 hover:border-sky-400/40">
+                                                                        <div class="min-w-0">
+                                        <div class="text-xs font-bold text-slate-100 leading-tight whitespace-nowrap truncate">Vật lý 11 Online</div>
+                                        <div class="text-[10px] text-slate-400 font-normal leading-snug whitespace-nowrap truncate">Chuyên đề GDPT 2018</div>
+                                    </div>
+                                                                                                            <span class="text-[10px] px-2 py-0.5 rounded font-mono whitespace-nowrap flex-shrink-0 bg-sky-500/25 text-sky-200">Lớp 11</span>
+                                                                    </a>
+                                                                <a href="/teenschools-preview/hoc_vatly12_online.html" onclick="return handleTeenschoolsAuthClick(event, 'hoc_vatly12_online.php', 'vatly12', 'Vật lý 12 Online')" class="flex items-center justify-between gap-2 p-2.5 rounded-xl border transition border-transparent hover:bg-sky-500/15 hover:border-sky-400/40">
+                                                                        <div class="min-w-0">
+                                        <div class="text-xs font-bold text-slate-100 leading-tight whitespace-nowrap truncate">Vật lý 12 Online</div>
+                                        <div class="text-[10px] text-slate-400 font-normal leading-snug whitespace-nowrap truncate">Ôn thi Tốt nghiệp THPT</div>
+                                    </div>
+                                                                                                            <span class="text-[10px] px-2 py-0.5 rounded font-mono whitespace-nowrap flex-shrink-0 bg-amber-500/25 text-amber-200">THPT</span>
+                                                                    </a>
+                                
+                                                            </div>
+                                                        <div class="space-y-2 border-r border-slate-800/90 pr-3">
+                                <div class="flex items-center justify-between gap-2 px-2 pb-1.5 border-b border-cyan-500/20">
+                                    <span class="text-[11px] font-extrabold uppercase tracking-wider text-cyan-300 flex items-center gap-1.5 min-w-0 truncate">
+                                        <svg class="w-3.5 h-3.5 flex-shrink-0 text-cyan-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg>                                        <span class="truncate">Tin học &amp; Lập trình</span>
+                                    </span>
+                                    <span class="text-[10px] font-mono text-slate-400 whitespace-nowrap flex-shrink-0">Lộ trình</span>
+                                </div>
+                                                                <a href="hoc_python" onclick="return handleCodingNavClick(event, 'hoc_python', 'python', 'Lý thuyết Python')" class="flex items-center justify-between gap-2 p-2.5 rounded-xl border transition border-transparent hover:bg-sky-500/15 hover:border-sky-400/40">
+                                                                        <div class="min-w-0">
+                                        <div class="text-xs font-bold text-slate-100 leading-tight whitespace-nowrap truncate">Lập trình Python Cơ bản</div>
+                                        <div class="text-[10px] text-slate-400 font-normal leading-snug whitespace-nowrap truncate">Lộ trình cơ bản 2 tháng</div>
+                                    </div>
+                                                                                                            <span class="text-[10px] px-2 py-0.5 rounded font-mono whitespace-nowrap flex-shrink-0 bg-sky-500/25 text-sky-200">THPT</span>
+                                                                    </a>
+                                                                <a href="hoc_scratch" onclick="return handleCodingNavClick(event, 'hoc_scratch', 'scratch', 'Lý thuyết Scratch')" class="flex items-center justify-between gap-2 p-2.5 rounded-xl border transition border-transparent hover:bg-sky-500/15 hover:border-sky-400/40">
+                                                                        <div class="min-w-0">
+                                        <div class="text-xs font-bold text-slate-100 leading-tight whitespace-nowrap truncate">Lập trình Scratch 3.0</div>
+                                        <div class="text-[10px] text-slate-400 font-normal leading-snug whitespace-nowrap truncate">Tư duy khối lệnh trực quan</div>
+                                    </div>
+                                                                                                            <span class="text-[10px] px-2 py-0.5 rounded font-mono whitespace-nowrap flex-shrink-0 bg-amber-500/25 text-amber-200">K-8</span>
+                                                                    </a>
+                                                                <a href="/teenschools-preview/hoc_python_dsa.html" onclick="return handleCodingNavClick(event, 'hoc_python_dsa.php', 'python_dsa', 'CTDL &amp; Thuật toán Python')" class="flex items-center justify-between gap-2 p-2.5 rounded-xl border transition border-transparent hover:bg-sky-500/15 hover:border-sky-400/40">
+                                                                        <div class="min-w-0">
+                                        <div class="text-xs font-bold text-slate-100 leading-tight whitespace-nowrap truncate">CTDL &amp; Thuật toán</div>
+                                        <div class="text-[10px] text-slate-400 font-normal leading-snug whitespace-nowrap truncate">Giải thuật &amp; Auto-Judge</div>
+                                    </div>
+                                                                                                            <span class="text-[10px] px-2 py-0.5 rounded font-mono whitespace-nowrap flex-shrink-0 bg-blue-500/25 text-blue-200">Nâng cao</span>
+                                                                    </a>
+                                
+                                                            </div>
+                                                        <div class="space-y-2 ">
+                                <div class="flex items-center justify-between gap-2 px-2 pb-1.5 border-b border-blue-500/20">
+                                    <span class="text-[11px] font-extrabold uppercase tracking-wider text-sky-300 flex items-center gap-1.5 min-w-0 truncate">
+                                        <svg class="w-3.5 h-3.5 flex-shrink-0 text-sky-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 7V4H6l6 8-6 8h12v-3"/></svg>                                        <span class="truncate">Toán học THPT</span>
+                                    </span>
+                                    <span class="text-[10px] font-mono text-slate-400 whitespace-nowrap flex-shrink-0">3 khối</span>
+                                </div>
+                                                                <a href="/teenschools-preview/hoc_toan10_online.html" onclick="return handleTeenschoolsAuthClick(event, 'hoc_toan10_online.php', 'toan10', 'Toán 10 Online')" class="flex items-center justify-between gap-2 p-2.5 rounded-xl border transition border-transparent hover:bg-blue-500/15 hover:border-sky-400/40">
+                                                                        <div class="min-w-0">
+                                        <div class="text-xs font-bold text-slate-100 leading-tight whitespace-nowrap truncate">Toán 10 Online</div>
+                                        <div class="text-[10px] text-slate-400 font-normal leading-snug whitespace-nowrap truncate">Lộ trình chuẩn KNTT</div>
+                                    </div>
+                                                                                                            <span class="text-[10px] px-2 py-0.5 rounded font-mono whitespace-nowrap flex-shrink-0 bg-blue-500/25 text-sky-200">Lớp 10</span>
+                                                                    </a>
+                                                                <a href="/teenschools-preview/luyentoan.html?grade=11" onclick="return handleTeenschoolsAuthClick(event, 'luyentoan.php?grade=11', 'toan11', 'Toán 11')" class="flex items-center justify-between gap-2 p-2.5 rounded-xl border transition border-transparent hover:bg-blue-500/15 hover:border-sky-400/40">
+                                                                        <div class="min-w-0">
+                                        <div class="text-xs font-bold text-slate-100 leading-tight whitespace-nowrap truncate">Toán 11</div>
+                                        <div class="text-[10px] text-slate-400 font-normal leading-snug whitespace-nowrap truncate">Chuyên đề GDPT 2018</div>
+                                    </div>
+                                                                                                            <span class="text-[10px] px-2 py-0.5 rounded font-mono whitespace-nowrap flex-shrink-0 bg-blue-500/25 text-sky-200">Lớp 11</span>
+                                                                    </a>
+                                                                <a href="/teenschools-preview/luyentoan.html?grade=12" onclick="return handleTeenschoolsAuthClick(event, 'luyentoan.php?grade=12', 'toan12', 'Toán 12')" class="flex items-center justify-between gap-2 p-2.5 rounded-xl border transition border-transparent hover:bg-blue-500/15 hover:border-sky-400/40">
+                                                                        <div class="min-w-0">
+                                        <div class="text-xs font-bold text-slate-100 leading-tight whitespace-nowrap truncate">Toán 12</div>
+                                        <div class="text-[10px] text-slate-400 font-normal leading-snug whitespace-nowrap truncate">Ôn thi Tốt nghiệp THPT</div>
+                                    </div>
+                                                                                                            <span class="text-[10px] px-2 py-0.5 rounded font-mono whitespace-nowrap flex-shrink-0 bg-amber-500/25 text-amber-200">THPT</span>
+                                                                    </a>
+                                
+                                                            </div>
+                                                    </div>
+                    </div>
+                </div>
+
+                <!-- 2. PHÒNG LUYỆN THI (3 Phòng mục tiêu Vật lý 10, 11, 12) -->
+                                <!-- 2. Phòng luyện thi -->
+                <div class="relative group" id="navExamContainer">
+                    <button type="button" onclick="toggleTopNavMenu('exam', event)" class="ts-nav-clean-link whitespace-nowrap flex-shrink-0 cursor-pointer select-none ">
+                        <span>Phòng luyện thi</span>
+                    </button>
+                    <div id="navExamDropdown" class="ts-nav-panel hidden group-hover:block absolute left-0 top-full mt-2 w-[425px] max-w-[94vw] rounded-2xl border border-sky-500/35 p-4 z-50">
+                        <div class="grid grid-cols-1 gap-3">
+                                                        <div class="space-y-2 min-w-0 ">
+                                <div class="flex items-center justify-between gap-2 px-2 pb-1.5 border-b border-sky-500/20">
+                                    <span class="text-[11px] font-extrabold uppercase tracking-wider text-sky-300 flex items-center gap-1.5 min-w-0 truncate">
+                                        <svg class="w-3.5 h-3.5 flex-shrink-0 text-sky-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>                                        <span class="truncate">Phòng Thi Mục Tiêu Điểm Số</span>
+                                    </span>
+                                    <span class="text-[10px] font-mono text-slate-400 whitespace-nowrap flex-shrink-0">3 phòng mục tiêu</span>
+                                </div>
+                                                                <a href="/teenschools-preview/hoc_vatly10_online.html" onclick="return handleTeenschoolsAuthClick(event, 'hoc_vatly10_online.php', 'vatly10', 'Vật lý 10 - Mục tiêu 8, 9, 10')" class="flex items-center justify-between gap-2.5 p-2.5 rounded-xl border border-transparent hover:bg-sky-500/15 hover:border-sky-400/45 transition">
+                                    <div class="flex items-center gap-2.5 min-w-0 flex-1">
+                                        <div class="w-8 h-8 rounded-lg flex items-center justify-center border flex-shrink-0 bg-sky-500/20 text-sky-300 border-sky-500/30">
+                                            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>                                        </div>
+                                        <div class="min-w-0 flex-1">
+                                            <div class="text-xs font-bold text-slate-100 whitespace-nowrap overflow-hidden text-ellipsis">Vật lý 10 - Mục tiêu 8, 9, 10</div>
+                                            <div class="text-[10px] text-slate-400 font-normal whitespace-nowrap overflow-hidden text-ellipsis">Luyện đề chuẩn KNTT • Phân tầng 8+, 9+, 10</div>
+                                        </div>
+                                    </div>
+                                    <span class="text-[10px] px-2 py-0.5 rounded font-mono whitespace-nowrap flex-shrink-0 bg-sky-500/20 text-sky-200 border border-sky-400/35">Lớp 10</span>
+                                </a>
+                                                                <a href="/teenschools-preview/hoc_vatly11_online.html" onclick="return handleTeenschoolsAuthClick(event, 'hoc_vatly11_online.php', 'vatly11', 'Vật lý 11 - Mục tiêu 8, 9, 10')" class="flex items-center justify-between gap-2.5 p-2.5 rounded-xl border border-transparent hover:bg-blue-500/15 hover:border-blue-400/45 transition">
+                                    <div class="flex items-center gap-2.5 min-w-0 flex-1">
+                                        <div class="w-8 h-8 rounded-lg flex items-center justify-center border flex-shrink-0 bg-blue-500/20 text-blue-300 border-blue-500/30">
+                                            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></svg>                                        </div>
+                                        <div class="min-w-0 flex-1">
+                                            <div class="text-xs font-bold text-slate-100 whitespace-nowrap overflow-hidden text-ellipsis">Vật lý 11 - Mục tiêu 8, 9, 10</div>
+                                            <div class="text-[10px] text-slate-400 font-normal whitespace-nowrap overflow-hidden text-ellipsis">Chuyên đề GDPT 2018 • Phân tầng 8+, 9+, 10</div>
+                                        </div>
+                                    </div>
+                                    <span class="text-[10px] px-2 py-0.5 rounded font-mono whitespace-nowrap flex-shrink-0 bg-blue-500/20 text-blue-200 border border-blue-400/35">Lớp 11</span>
+                                </a>
+                                                                <a href="/teenschools-preview/hoc_vatly12_online.html" onclick="return handleTeenschoolsAuthClick(event, 'hoc_vatly12_online.php', 'vatly12', 'Vật lý 12 - Mục tiêu 8, 9, 10')" class="flex items-center justify-between gap-2.5 p-2.5 rounded-xl border border-transparent hover:bg-amber-500/15 hover:border-amber-400/45 transition">
+                                    <div class="flex items-center gap-2.5 min-w-0 flex-1">
+                                        <div class="w-8 h-8 rounded-lg flex items-center justify-center border flex-shrink-0 bg-amber-500/20 text-amber-300 border-amber-500/30">
+                                            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>                                        </div>
+                                        <div class="min-w-0 flex-1">
+                                            <div class="text-xs font-bold text-slate-100 whitespace-nowrap overflow-hidden text-ellipsis">Vật lý 12 - Mục tiêu 8, 9, 10</div>
+                                            <div class="text-[10px] text-slate-400 font-normal whitespace-nowrap overflow-hidden text-ellipsis">Ôn thi Tốt nghiệp THPT • Chinh phục điểm 10</div>
+                                        </div>
+                                    </div>
+                                    <span class="text-[10px] px-2 py-0.5 rounded font-mono whitespace-nowrap flex-shrink-0 bg-amber-500/20 text-amber-200 border border-amber-400/35">Lớp 12</span>
+                                </a>
+                                                            </div>
+                                                    </div>
+                    </div>
+                </div>
+
+                <!-- 3. Lab thực hành -->
+                <div class="relative group" id="navLabContainer">
+                    <button type="button" onclick="toggleTopNavMenu('lab', event)" class="ts-nav-clean-link whitespace-nowrap flex-shrink-0 cursor-pointer select-none is-active">
+                        <span>Lab thực hành</span>
+                    </button>
+                    <div id="navLabDropdown" class="ts-nav-panel hidden group-hover:block absolute left-0 top-full mt-2 w-[570px] rounded-2xl border border-cyan-500/35 p-4 z-50">
+                        <div class="grid grid-cols-2 gap-4">
+                            <!-- Nhóm 1: Lab Vật lý & Video -->
+                            <div class="space-y-2 border-r border-slate-800/90 pr-3">
+                                <div class="px-2 pb-1.5 border-b border-cyan-500/20 text-[11px] font-extrabold uppercase tracking-wider text-cyan-300 flex items-center gap-1.5">
+                                    <svg class="w-3.5 h-3.5 text-cyan-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="1"/><path d="M20.2 20.2c2.04-2.03.02-7.36-4.5-11.9-4.54-4.52-9.87-6.54-11.9-4.5-2.04 2.03-.02 7.36 4.5 11.9 4.54 4.52 9.87 6.54 11.9 4.5Z"/><path d="M15.7 15.7c4.52-4.54 6.54-9.87 4.5-11.9-2.03-2.04-7.36-.02-11.9 4.5-4.52 4.54-6.54 9.87-4.5 11.9 2.03 2.04 7.36.02 11.9-4.5Z"/></svg>                                    <span>Phòng Thí Nghiệm Vật Lý</span>
+                                </div>
+                                <a href="/teenschools-preview/mophong_vatly.html" class="flex items-center gap-3 p-2.5 rounded-xl hover:bg-cyan-500/15 border border-transparent hover:border-cyan-400/45 transition ">
+                                    <div class="w-9 h-9 rounded-xl bg-cyan-500/20 text-cyan-300 flex items-center justify-center border border-cyan-500/30 flex-shrink-0">
+                                        <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="1"/><path d="M20.2 20.2c2.04-2.03.02-7.36-4.5-11.9-4.54-4.52-9.87-6.54-11.9-4.5-2.04 2.03-.02 7.36 4.5 11.9 4.54 4.52 9.87 6.54 11.9 4.5Z"/><path d="M15.7 15.7c4.52-4.54 6.54-9.87 4.5-11.9-2.03-2.04-7.36-.02-11.9 4.5-4.52 4.54-6.54 9.87-4.5 11.9 2.03 2.04 7.36.02 11.9-4.5Z"/></svg>                                    </div>
+                                    <div class="min-w-0">
+                                        <div class="text-xs font-bold text-slate-100 flex items-center gap-1.5">
+                                            <span>Mô Phỏng Vật Lý</span>
+                                            <span class="text-[9px] px-1.5 py-0.5 rounded bg-cyan-500/25 text-cyan-200 font-mono">28 TN</span>
+                                        </div>
+                                        <div class="text-[10px] text-slate-400 font-normal">Thí nghiệm ảo tương tác 10–12</div>
+                                    </div>
+                                </a>
+                                <a href="/teenschools-preview/vatly_doisong.html" class="flex items-center gap-3 p-2.5 rounded-xl hover:bg-blue-500/15 border border-transparent hover:border-blue-400/45 transition ">
+                                    <div class="w-9 h-9 rounded-xl bg-blue-500/20 text-blue-300 flex items-center justify-center border border-blue-500/30 flex-shrink-0">
+                                        <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 7.75a.75.75 0 0 1 1.142-.638l3.664 2.249a.75.75 0 0 1 0 1.278l-3.664 2.25a.75.75 0 0 1-1.142-.64z"/><path d="M12 17v4"/><path d="M8 21h8"/><rect x="2" y="3" width="20" height="14" rx="2"/></svg>                                    </div>
+                                    <div class="min-w-0">
+                                        <div class="text-xs font-bold text-slate-100">Video Vật Lý &amp; Đời Sống</div>
+                                        <div class="text-[10px] text-slate-400 font-normal">Kho thí nghiệm thực tiễn trực quan</div>
+                                    </div>
+                                </a>
+                                <a href="/teenschools-preview/he_mat_troi.html" class="flex items-center gap-3 p-2.5 rounded-xl hover:bg-amber-500/15 border border-transparent hover:border-amber-400/45 transition bg-amber-500/20 border-amber-400/50">
+                                    <div class="w-9 h-9 rounded-xl bg-amber-500/20 text-amber-300 flex items-center justify-center border border-amber-500/30 flex-shrink-0">
+                                        <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><circle cx="19" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><path d="M10.4 21.9a10 10 0 0 0 9.941-15.416"/><path d="M13.5 2.1a10 10 0 0 0-9.841 15.416"/></svg>                                    </div>
+                                    <div class="min-w-0">
+                                        <div class="text-xs font-bold text-slate-100 flex items-center gap-1.5">
+                                            <span>Hệ Mặt Trời</span>
+                                            <span class="text-[9px] px-1.5 py-0.5 rounded bg-amber-500/25 text-amber-200 font-mono">3D</span>
+                                        </div>
+                                        <div class="text-[10px] text-slate-400 font-normal">Mô phỏng 3D hành tinh &amp; vệ tinh</div>
+                                    </div>
+                                </a>
+                            </div>
+
+                            <!-- Nhóm 2: Lab Code & Kỹ năng -->
+                            <div class="space-y-2">
+                                <div class="px-2 pb-1.5 border-b border-sky-500/20 text-[11px] font-extrabold uppercase tracking-wider text-sky-300 flex items-center gap-1.5">
+                                    <svg class="w-3.5 h-3.5 text-sky-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 17 10 11 4 5"/><line x1="12" x2="20" y1="19" y2="19"/></svg>                                    <span>Phòng Lab Code &amp; Kỹ Năng</span>
+                                </div>
+                                <a href="/teenschools-preview/python.html" onclick="return handleCodingNavClick(event, 'python.php', 'python', 'Thực hành Python 3')" class="flex items-center gap-3 p-2.5 rounded-xl hover:bg-sky-500/15 border border-transparent hover:border-sky-400/45 transition ">
+                                    <div class="w-9 h-9 rounded-xl bg-sky-500/20 text-sky-300 flex items-center justify-center border border-sky-500/30 flex-shrink-0">
+                                        <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 17 10 11 4 5"/><line x1="12" x2="20" y1="19" y2="19"/></svg>                                    </div>
+                                    <div class="min-w-0">
+                                        <div class="text-xs font-bold text-slate-100">Lab Thực Hành Python 3</div>
+                                        <div class="text-[10px] text-slate-400 font-normal">IDE Pyodide chạy &amp; chấm tự động</div>
+                                    </div>
+                                </a>
+                                <a href="/teenschools-preview/scratch.html" onclick="return handleCodingNavClick(event, 'scratch.php', 'scratch', 'Thực hành Scratch 3.0')" class="flex items-center gap-3 p-2.5 rounded-xl hover:bg-amber-500/15 border border-transparent hover:border-amber-400/45 transition ">
+                                    <div class="w-9 h-9 rounded-xl bg-amber-500/20 text-amber-300 flex items-center justify-center border border-amber-500/30 flex-shrink-0">
+                                        <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15.39 4.39a1 1 0 0 0 1.68-.474 2.5 2.5 0 1 1 3.014 3.015 1 1 0 0 0-.474 1.68l1.683 1.682a2.414 2.414 0 0 1 0 3.414L19.61 15.39a1 1 0 0 1-1.68-.474 2.5 2.5 0 1 0-3.014 3.015 1 1 0 0 1 .474 1.68l-1.683 1.682a2.414 2.414 0 0 1-3.414 0L8.61 19.61a1 1 0 0 0-1.68.474 2.5 2.5 0 1 1-3.014-3.015 1 1 0 0 0 .474-1.68l-1.683-1.682a2.414 2.414 0 0 1 0-3.414L4.39 8.61a1 1 0 0 1 1.68.474 2.5 2.5 0 1 0 3.014-3.015 1 1 0 0 1-.474-1.68l1.683-1.682a2.414 2.414 0 0 1 3.414 0z"/></svg>                                    </div>
+                                    <div class="min-w-0">
+                                        <div class="text-xs font-bold text-slate-100">Lab Scratch 3.0 Kéo Thả</div>
+                                        <div class="text-[10px] text-slate-400 font-normal">Lập trình khối lệnh &amp; hoạt hình</div>
+                                    </div>
+                                </a>
+                                <a href="hoc_gophim" onclick="return handleTeenschoolsAuthClick(event, 'hoc_gophim', 'gophim', 'Gõ phím nhanh')" class="flex items-center gap-3 p-2.5 rounded-xl hover:bg-blue-500/15 border border-transparent hover:border-blue-400/45 transition ">
+                                    <div class="w-9 h-9 rounded-xl bg-blue-500/20 text-blue-300 flex items-center justify-center border border-blue-500/30 flex-shrink-0">
+                                        <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 8h.01"/><path d="M12 12h.01"/><path d="M14 8h.01"/><path d="M16 12h.01"/><path d="M18 8h.01"/><path d="M6 8h.01"/><path d="M7 16h10"/><path d="M8 12h.01"/><rect width="20" height="16" x="2" y="4" rx="2"/></svg>                                    </div>
+                                    <div class="min-w-0">
+                                        <div class="text-xs font-bold text-slate-100">Lab Gõ Phím 10 Ngón</div>
+                                        <div class="text-[10px] text-slate-400 font-normal">Luyện tốc độ WPM &amp; độ chính xác</div>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4. Học qua Game -->
+                <div class="relative group" id="navGameContainer">
+                    <button type="button" onclick="toggleTopNavMenu('game', event)" class="ts-nav-clean-link whitespace-nowrap flex-shrink-0 cursor-pointer select-none " title="Trò chơi học tập tương tác &amp; Bảng vàng vinh danh">
+                        <span>Học qua Game</span>
+                    </button>
+                    <div id="navGameDropdown" class="ts-nav-panel hidden group-hover:block absolute left-0 top-full mt-2 w-[340px] rounded-2xl border border-amber-500/35 p-3.5 z-50 space-y-2">
+                        <div class="px-2 pb-1.5 border-b border-amber-500/20 text-[11px] font-extrabold uppercase tracking-wider text-amber-300 flex items-center justify-between">
+                            <span class="flex items-center gap-1.5">
+                                <svg class="w-3.5 h-3.5 text-amber-300 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="6" x2="10" y1="11" y2="11"/><line x1="8" x2="8" y1="9" y2="13"/><line x1="15" x2="15.01" y1="12" y2="12"/><line x1="18" x2="18.01" y1="10" y2="10"/><path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z"/></svg>                                <span>Trò Chơi Học Tập Tương Tác</span>
+                            </span>
+                            <span class="text-[10px] font-mono text-slate-400">4 trò chơi</span>
+                        </div>
+                        <a href="/teenschools-preview/dau_truong_vat_ly.html" class="flex items-center justify-between gap-2.5 p-2.5 rounded-xl hover:bg-amber-500/15 border border-transparent hover:border-amber-400/45 transition ">
+                            <div class="flex items-center gap-3 min-w-0">
+                                <div class="w-9 h-9 rounded-xl bg-amber-500/20 text-amber-300 flex items-center justify-center border border-amber-500/30 flex-shrink-0">
+                                    <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></svg>                                </div>
+                                <div class="min-w-0">
+                                    <div class="text-xs font-bold text-slate-100">Vật Lý Vương</div>
+                                    <div class="text-[10px] text-slate-400 font-normal">Ai Là Triệu Phú Vật Lý THPT</div>
+                                </div>
+                            </div>
+                            <span class="text-[10px] px-2 py-0.5 rounded font-mono bg-amber-500/20 text-amber-200 border border-amber-400/30 whitespace-nowrap flex-shrink-0">Vật lý</span>
+                        </a>
+                        <a href="/teenschools-preview/nu_hoang_toan_hoc.html" class="flex items-center justify-between gap-2.5 p-2.5 rounded-xl hover:bg-pink-500/15 border border-transparent hover:border-pink-400/45 transition ">
+                            <div class="flex items-center gap-3 min-w-0">
+                                <div class="w-9 h-9 rounded-xl bg-pink-500/20 text-pink-300 flex items-center justify-center border border-pink-500/30 flex-shrink-0">
+                                    <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.562 3.266a.5.5 0 0 1 .876 0L15.39 8.87a1 1 0 0 0 1.516.294L21.183 5.5a.5.5 0 0 1 .798.519l-2.834 10.246a1 1 0 0 1-.956.734H5.81a1 1 0 0 1-.957-.734L2.02 6.02a.5.5 0 0 1 .798-.519l4.276 3.664a1 1 0 0 0 1.516-.294z"/><path d="M5 21h14"/></svg>                                </div>
+                                <div class="min-w-0">
+                                    <div class="text-xs font-bold text-slate-100">Nữ Hoàng Toán Học</div>
+                                    <div class="text-[10px] text-slate-400 font-normal">Đấu trường Toán học THPT</div>
+                                </div>
+                            </div>
+                            <span class="text-[10px] px-2 py-0.5 rounded font-mono bg-pink-500/20 text-pink-200 border border-pink-400/30 whitespace-nowrap flex-shrink-0">Toán học</span>
+                        </a>
+                        <a href="/teenschools-preview/vua_ban_phim.html" class="flex items-center justify-between gap-2.5 p-2.5 rounded-xl hover:bg-cyan-500/15 border border-transparent hover:border-cyan-400/45 transition ">
+                            <div class="flex items-center gap-3 min-w-0">
+                                <div class="w-9 h-9 rounded-xl bg-cyan-500/20 text-cyan-300 flex items-center justify-center border border-cyan-500/30 flex-shrink-0">
+                                    <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 8h.01"/><path d="M12 12h.01"/><path d="M14 8h.01"/><path d="M16 12h.01"/><path d="M18 8h.01"/><path d="M6 8h.01"/><path d="M7 16h10"/><path d="M8 12h.01"/><rect width="20" height="16" x="2" y="4" rx="2"/></svg>                                </div>
+                                <div class="min-w-0">
+                                    <div class="text-xs font-bold text-slate-100">Vua Bàn Phím</div>
+                                    <div class="text-[10px] text-slate-400 font-normal">Luyện gõ phím 10 ngón siêu tốc</div>
+                                </div>
+                            </div>
+                            <span class="text-[10px] px-2 py-0.5 rounded font-mono bg-cyan-500/20 text-cyan-200 border border-cyan-400/30 whitespace-nowrap flex-shrink-0">Tin học</span>
+                        </a>
+                        <a href="/teenschools-preview/co_vua.html" class="flex items-center justify-between gap-2.5 p-2.5 rounded-xl hover:bg-indigo-500/15 border border-transparent hover:border-indigo-400/45 transition ">
+                            <div class="flex items-center gap-3 min-w-0">
+                                <div class="w-9 h-9 rounded-xl bg-indigo-500/20 text-indigo-300 flex items-center justify-center border border-indigo-500/30 flex-shrink-0">
+                                    <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>                                </div>
+                                <div class="min-w-0">
+                                    <div class="text-xs font-bold text-slate-100">Cờ Vua Trí Tuệ</div>
+                                    <div class="text-[10px] text-slate-400 font-normal">Tháp 10 cấp TeenSchools &amp; Solo 1-1</div>
+                                </div>
+                            </div>
+                            <span class="text-[10px] px-2 py-0.5 rounded font-mono bg-indigo-500/20 text-indigo-200 border border-indigo-400/30 whitespace-nowrap flex-shrink-0">Tư duy</span>
+                        </a>
+                        <a href="/teenschools-preview/bang_vang.html" class="flex items-center justify-center gap-2 p-2.5 rounded-xl text-xs font-bold border border-amber-400/45 text-amber-200 hover:bg-amber-500/15 transition ">
+                            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"/><circle cx="12" cy="8" r="6"/></svg><span>Bảng vàng tất cả trò chơi</span>
+                        </a>
+                    </div>
+                </div>
+
+                                <!-- 4b. Giải trí -->
+                <a href="/teenschools-preview/giai_tri.html" class="ts-nav-clean-link whitespace-nowrap flex-shrink-0 ">
+                    <span>Giải trí</span>
+                </a>
+                
+                <!-- 5. EduFit AI -->
+                <div class="relative group" id="navEdufitContainer">
+                    <button type="button" onclick="toggleTopNavMenu('edufit', event)" class="ts-nav-clean-link whitespace-nowrap flex-shrink-0 cursor-pointer select-none ">
+                        <span>EduFit AI</span>
+                    </button>
+                    <div id="navEdufitDropdown" class="ts-nav-panel hidden group-hover:block absolute left-0 top-full mt-2 w-[360px] rounded-2xl border border-indigo-500/35 p-3.5 z-50 space-y-2">
+                        <div class="px-2 pb-1.5 border-b border-indigo-500/20 text-[11px] font-extrabold uppercase tracking-wider text-indigo-300 flex items-center justify-between">
+                            <span>Hướng Nghiệp &amp; Tuyển Sinh AI</span>
+                            <span class="text-[10px] font-mono text-amber-300">O*NET 29.0</span>
+                        </div>
+                        <a href="/teenschools-preview/edufit_by_school.html" class="flex items-center gap-3 p-2.5 rounded-xl hover:bg-indigo-500/15 border border-transparent hover:border-indigo-400/45 transition ">
+                            <div class="w-9 h-9 rounded-xl bg-indigo-500/20 text-indigo-300 flex items-center justify-center border border-indigo-500/30 flex-shrink-0">
+                                <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/><path d="M10 6h4"/><path d="M10 10h4"/><path d="M10 14h4"/><path d="M10 18h4"/></svg>                            </div>
+                            <div class="min-w-0">
+                                <div class="text-xs font-bold text-slate-100">Dự Phóng Theo Trường</div>
+                                <div class="text-[10px] text-slate-400 font-normal">Phân tầng 3 vùng theo trường ĐH mục tiêu</div>
+                            </div>
+                        </a>
+                        <a href="/teenschools-preview/edufit_assessment.html" class="flex items-center gap-3 p-2.5 rounded-xl hover:bg-sky-500/15 border border-transparent hover:border-sky-400/45 transition ">
+                            <div class="w-9 h-9 rounded-xl bg-sky-500/20 text-sky-300 flex items-center justify-center border border-sky-500/30 flex-shrink-0">
+                                <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>                            </div>
+                            <div class="min-w-0">
+                                <div class="text-xs font-bold text-slate-100">Khảo Sát Ngành RIASEC</div>
+                                <div class="text-[10px] text-slate-400 font-normal">Định hướng ngành &amp; tra cứu toàn quốc</div>
+                            </div>
+                        </a>
+                        <a href="/teenschools-preview/edufit_methodology.html" class="flex items-center gap-3 p-2.5 rounded-xl hover:bg-amber-500/15 border border-transparent hover:border-amber-400/45 transition ">
+                            <div class="w-9 h-9 rounded-xl bg-amber-500/20 text-amber-300 flex items-center justify-center border border-amber-500/30 flex-shrink-0">
+                                <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg>                            </div>
+                            <div class="min-w-0">
+                                <div class="text-xs font-bold text-slate-100">Cơ Sở Khoa Học AI</div>
+                                <div class="text-[10px] text-slate-400 font-normal">Khung năng lực &amp; Trách nhiệm sư phạm</div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 6. Về Thầy Kiểm -->
+                <a href="/teenschools-preview/founder.html" class="ts-nav-clean-link whitespace-nowrap flex-shrink-0 " title="Giới thiệu Nhà sáng lập &amp; Trưởng dự án TeenSchools — Thầy Nguyễn Văn Kiểm">
+                    <span>Về Thầy Kiểm</span>
+                </a>
+            </nav>
+            
+            <!-- Actions: Avatar tròn tối giản / Đăng nhập -->
+                        <div class="flex items-center gap-2 sm:gap-2.5 flex-shrink-0">
+
+                                    <a href="/teenschools-preview/login.html" class="ts-login-btn group relative overflow-hidden whitespace-nowrap flex-shrink-0 inline-flex items-center justify-center gap-1.5 px-3.5 sm:px-4 py-1.5 rounded-full bg-sky-500/15 hover:bg-sky-500/25 active:scale-[0.98] text-sky-100 hover:text-white font-medium text-xs sm:text-sm transition-all duration-200 border border-sky-400/45 hover:border-sky-300/75">
+                        <span class="relative z-10 whitespace-nowrap">Đăng nhập</span>
+                    </a>
+                
+                                <!-- Mobile & Tablet Menu Toggle Button -->
+                <button id="mobileMenuBtn" type="button" onclick="toggleMobileNav(event)" class="lg:hidden w-9 h-9 sm:w-10 sm:h-10 flex items-center justify-center rounded-xl text-slate-200 hover:text-white bg-slate-900/90 hover:bg-slate-800 border border-slate-700 focus:outline-none cursor-pointer transition select-none flex-shrink-0" aria-label="Mở menu điều hướng" aria-expanded="false">
+                    <svg class="w-5 h-5 sm:w-6 sm:h-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>                </button>
+                            </div>
+        </div>
+    </header>
+
+        <!-- Backdrop làm tối nền khi mở Mobile Slide-Over Drawer -->
+    <div id="mobileMenuBackdrop" onclick="closeMobileNav()" aria-hidden="true" class="hidden lg:hidden fixed inset-0 bg-slate-950/75 backdrop-blur-sm z-[9998] transition-opacity"></div>
+
+    <!-- Mobile Slide-Over Navigation Drawer (Đồng bộ đúng 6 mục lớn + SVG nét mảnh) -->
+    <aside id="mobileMenuDropdown" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Menu điều hướng" class="hidden lg:hidden fixed inset-y-0 right-0 h-[100dvh] w-[86vw] max-w-[360px] bg-[#080f21] border-l border-slate-700/90 shadow-[-12px_0_40px_rgba(0,0,0,0.85)] z-[9999] flex flex-col">
+        <div class="flex items-center justify-between px-4 py-3.5 border-b border-slate-800 bg-slate-950/90 flex-shrink-0">
+            <div class="flex items-center gap-2.5 min-w-0">
+                <img src="/teenschools-preview/assets/logo_emblem.png?v=1" alt="TeenSchools" class="h-7 w-auto object-contain flex-shrink-0">
+                <div class="min-w-0">
+                    <div class="text-sm font-black text-white tracking-tight leading-none truncate">TEENSCHOOLS</div>
+                    <div class="text-[10px] font-semibold text-amber-300 truncate mt-0.5">Điều hướng học tập</div>
+                </div>
+            </div>
+            <button id="mobileMenuCloseBtn" type="button" onclick="closeMobileNav()" class="w-9 h-9 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-300 hover:text-white flex items-center justify-center cursor-pointer transition flex-shrink-0" aria-label="Đóng menu">
+                <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>            </button>
+        </div>
+
+        <nav aria-label="Điều hướng di động" class="flex-1 overflow-y-auto overscroll-contain p-3.5 space-y-3">
+                            <a href="/teenschools-preview/login.html" class="flex items-center justify-center gap-2 w-full py-2.5 rounded-xl bg-gradient-to-r from-blue-600 to-sky-600 hover:from-blue-500 hover:to-sky-500 text-white font-bold text-sm shadow-lg transition">
+                    <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z"/><circle cx="16.5" cy="7.5" r=".5" fill="currentColor"/></svg>                    <span>Đăng nhập / Đăng ký</span>
+                    <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>                </a>
+            
+            <!-- Mobile 1: Chương trình học (Data-driven) -->
+            <div class="rounded-2xl border border-blue-500/35 bg-slate-900/75 p-3 space-y-2.5">
+                <div class="text-xs font-semibold text-sky-300 flex items-center gap-2">
+                    <svg class="w-4 h-4 text-sky-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg>                    <span>Chương trình học</span>
+                </div>
+                                <div class="grid grid-cols-3 gap-1.5">
+                                        <a href="/teenschools-preview/hoc_vatly10_online.html" onclick="return handleTeenschoolsAuthClick(event, 'hoc_vatly10_online.php', 'vatly10', 'Vật lý 10 Online')" class="py-2 px-2 text-center rounded-xl bg-slate-950/90 border border-amber-500/35 text-amber-200 hover:bg-amber-600 hover:text-white text-xs font-bold transition">Lý 10</a>
+                                        <a href="/teenschools-preview/hoc_vatly11_online.html" onclick="return handleTeenschoolsAuthClick(event, 'hoc_vatly11_online.php', 'vatly11', 'Vật lý 11 Online')" class="py-2 px-2 text-center rounded-xl bg-slate-950/90 border border-amber-500/35 text-amber-200 hover:bg-amber-600 hover:text-white text-xs font-bold transition">Lý 11</a>
+                                        <a href="/teenschools-preview/hoc_vatly12_online.html" onclick="return handleTeenschoolsAuthClick(event, 'hoc_vatly12_online.php', 'vatly12', 'Vật lý 12 Online')" class="py-2 px-2 text-center rounded-xl bg-slate-950/90 border border-amber-500/35 text-amber-200 hover:bg-amber-600 hover:text-white text-xs font-bold transition">Lý 12</a>
+                                    </div>
+                                                <div class="grid grid-cols-3 gap-1.5">
+                                        <a href="hoc_python" onclick="return handleCodingNavClick(event, 'hoc_python', 'python', 'Lý thuyết Python')" class="py-2 px-2 text-center rounded-xl bg-slate-950/90 border border-cyan-500/35 text-cyan-200 hover:bg-cyan-600 hover:text-white text-xs font-bold transition">Python Cơ bản</a>
+                                        <a href="hoc_scratch" onclick="return handleCodingNavClick(event, 'hoc_scratch', 'scratch', 'Lý thuyết Scratch')" class="py-2 px-2 text-center rounded-xl bg-slate-950/90 border border-cyan-500/35 text-cyan-200 hover:bg-cyan-600 hover:text-white text-xs font-bold transition">Scratch 3.0</a>
+                                        <a href="/teenschools-preview/hoc_python_dsa.html" onclick="return handleCodingNavClick(event, 'hoc_python_dsa.php', 'python_dsa', 'CTDL &amp; Thuật toán Python')" class="py-2 px-2 text-center rounded-xl bg-slate-950/90 border border-cyan-500/35 text-cyan-200 hover:bg-cyan-600 hover:text-white text-xs font-bold transition">CTDL &amp; TT</a>
+                                    </div>
+                                                <div class="grid grid-cols-3 gap-1.5">
+                                        <a href="/teenschools-preview/hoc_toan10_online.html" onclick="return handleTeenschoolsAuthClick(event, 'hoc_toan10_online.php', 'toan10', 'Toán 10 Online')" class="py-2 px-2 text-center rounded-xl bg-slate-950/90 border border-blue-500/35 text-sky-200 hover:bg-blue-600 hover:text-white text-xs font-bold transition">Toán 10</a>
+                                        <a href="/teenschools-preview/luyentoan.html?grade=11" onclick="return handleTeenschoolsAuthClick(event, 'luyentoan.php?grade=11', 'toan11', 'Toán 11')" class="py-2 px-2 text-center rounded-xl bg-slate-950/90 border border-blue-500/35 text-sky-200 hover:bg-blue-600 hover:text-white text-xs font-bold transition">Toán 11</a>
+                                        <a href="/teenschools-preview/luyentoan.html?grade=12" onclick="return handleTeenschoolsAuthClick(event, 'luyentoan.php?grade=12', 'toan12', 'Toán 12')" class="py-2 px-2 text-center rounded-xl bg-slate-950/90 border border-blue-500/35 text-sky-200 hover:bg-blue-600 hover:text-white text-xs font-bold transition">Toán 12</a>
+                                    </div>
+                                            </div>
+
+            <!-- Mobile 2: Phòng luyện thi -->
+            <div class="rounded-2xl border border-sky-500/35 bg-slate-900/75 p-3 space-y-2">
+                <div class="text-xs font-semibold text-sky-300 flex items-center gap-2">
+                    <svg class="w-4 h-4 text-sky-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>                    <span>Phòng luyện thi</span>
+                </div>
+                <div class="space-y-1.5">
+                                        <a href="/teenschools-preview/hoc_vatly10_online.html" onclick="return handleTeenschoolsAuthClick(event, 'hoc_vatly10_online.php', 'vatly10', 'Vật lý 10 - Mục tiêu 8, 9, 10')" class="flex items-center justify-between gap-2 px-3 py-2 rounded-xl bg-sky-500/10 hover:bg-sky-500/20 border border-sky-500/30 text-xs font-bold text-sky-100 transition">
+                        <span class="flex items-center gap-2 min-w-0 truncate">
+                            <svg class="w-4 h-4 text-sky-300 flex-shrink-0 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>                            <span class="truncate">Vật lý 10 - Mục tiêu 8, 9, 10</span>
+                        </span>
+                        <span class="text-[10px] px-1.5 py-0.5 rounded font-mono flex-shrink-0 bg-sky-500/20 text-sky-200 border border-sky-400/35">Lớp 10</span>
+                    </a>
+                                        <a href="/teenschools-preview/hoc_vatly11_online.html" onclick="return handleTeenschoolsAuthClick(event, 'hoc_vatly11_online.php', 'vatly11', 'Vật lý 11 - Mục tiêu 8, 9, 10')" class="flex items-center justify-between gap-2 px-3 py-2 rounded-xl bg-sky-500/10 hover:bg-sky-500/20 border border-sky-500/30 text-xs font-bold text-sky-100 transition">
+                        <span class="flex items-center gap-2 min-w-0 truncate">
+                            <svg class="w-4 h-4 text-sky-300 flex-shrink-0 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></svg>                            <span class="truncate">Vật lý 11 - Mục tiêu 8, 9, 10</span>
+                        </span>
+                        <span class="text-[10px] px-1.5 py-0.5 rounded font-mono flex-shrink-0 bg-blue-500/20 text-blue-200 border border-blue-400/35">Lớp 11</span>
+                    </a>
+                                        <a href="/teenschools-preview/hoc_vatly12_online.html" onclick="return handleTeenschoolsAuthClick(event, 'hoc_vatly12_online.php', 'vatly12', 'Vật lý 12 - Mục tiêu 8, 9, 10')" class="flex items-center justify-between gap-2 px-3 py-2 rounded-xl bg-sky-500/10 hover:bg-sky-500/20 border border-sky-500/30 text-xs font-bold text-sky-100 transition">
+                        <span class="flex items-center gap-2 min-w-0 truncate">
+                            <svg class="w-4 h-4 text-sky-300 flex-shrink-0 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>                            <span class="truncate">Vật lý 12 - Mục tiêu 8, 9, 10</span>
+                        </span>
+                        <span class="text-[10px] px-1.5 py-0.5 rounded font-mono flex-shrink-0 bg-amber-500/20 text-amber-200 border border-amber-400/35">Lớp 12</span>
+                    </a>
+                                    </div>
+            </div>
+
+            <!-- Mobile 3: Lab thực hành -->
+            <div class="rounded-2xl border border-cyan-500/35 bg-slate-900/75 p-3 space-y-2">
+                <div class="text-xs font-semibold text-cyan-300 flex items-center gap-2">
+                    <svg class="w-4 h-4 text-cyan-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2v7.527a2 2 0 0 1-.211.896L4.72 20.55a1 1 0 0 0 .9 1.45h12.76a1 1 0 0 0 .9-1.45l-5.069-10.127A2 2 0 0 1 14 9.527V2"/><path d="M8.5 2h7"/><path d="M7 16h10"/></svg>                    <span>Lab thực hành</span>
+                </div>
+                <div class="space-y-1.5">
+                    <a href="/teenschools-preview/mophong_vatly.html" class="flex items-center justify-between px-3 py-2 rounded-xl bg-slate-950/80 border border-cyan-500/30 text-xs font-bold text-cyan-200">
+                        <span class="flex items-center gap-2"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="1"/><path d="M20.2 20.2c2.04-2.03.02-7.36-4.5-11.9-4.54-4.52-9.87-6.54-11.9-4.5-2.04 2.03-.02 7.36 4.5 11.9 4.54 4.52 9.87 6.54 11.9 4.5Z"/><path d="M15.7 15.7c4.52-4.54 6.54-9.87 4.5-11.9-2.03-2.04-7.36-.02-11.9 4.5-4.52 4.54-6.54 9.87-4.5 11.9 2.03 2.04 7.36.02 11.9-4.5Z"/></svg><span>Mô Phỏng Vật Lý</span></span>
+                        <span class="text-[10px] font-mono text-cyan-300">28 TN</span>
+                    </a>
+                    <a href="/teenschools-preview/vatly_doisong.html" class="flex items-center gap-2 px-3 py-2 rounded-xl bg-slate-950/80 border border-blue-500/30 text-xs font-bold text-blue-200">
+                        <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 7.75a.75.75 0 0 1 1.142-.638l3.664 2.249a.75.75 0 0 1 0 1.278l-3.664 2.25a.75.75 0 0 1-1.142-.64z"/><path d="M12 17v4"/><path d="M8 21h8"/><rect x="2" y="3" width="20" height="14" rx="2"/></svg><span>Video Vật Lý &amp; Đời Sống</span>
+                    </a>
+                    <a href="/teenschools-preview/he_mat_troi.html" class="flex items-center justify-between px-3 py-2 rounded-xl bg-slate-950/80 border border-amber-500/30 text-xs font-bold text-amber-200">
+                        <span class="flex items-center gap-2"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><circle cx="19" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><path d="M10.4 21.9a10 10 0 0 0 9.941-15.416"/><path d="M13.5 2.1a10 10 0 0 0-9.841 15.416"/></svg><span>Hệ Mặt Trời</span></span>
+                        <span class="text-[10px] font-mono text-amber-300">3D</span>
+                    </a>
+                    <div class="grid grid-cols-3 gap-1.5">
+                        <a href="/teenschools-preview/python.html" onclick="return handleCodingNavClick(event, 'python.php', 'python', 'Thực hành Python 3')" class="py-2 text-center rounded-xl bg-slate-950/90 border border-sky-500/30 text-[11px] font-bold text-sky-200">Python IDE</a>
+                        <a href="/teenschools-preview/scratch.html" onclick="return handleCodingNavClick(event, 'scratch.php', 'scratch', 'Thực hành Scratch 3.0')" class="py-2 text-center rounded-xl bg-slate-950/90 border border-amber-500/30 text-[11px] font-bold text-amber-200">Scratch 3.0</a>
+                        <a href="hoc_gophim" onclick="return handleTeenschoolsAuthClick(event, 'hoc_gophim', 'gophim', 'Gõ phím nhanh')" class="py-2 text-center rounded-xl bg-slate-950/90 border border-blue-500/30 text-[11px] font-bold text-blue-200">Gõ phím</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mobile 4: Học qua Game -->
+            <div class="rounded-2xl border border-amber-500/35 bg-slate-900/75 p-3 space-y-1.5">
+                <div class="text-xs font-semibold text-amber-300 flex items-center justify-between">
+                    <span class="flex items-center gap-2">
+                        <svg class="w-4 h-4 text-amber-300 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="6" x2="10" y1="11" y2="11"/><line x1="8" x2="8" y1="9" y2="13"/><line x1="15" x2="15.01" y1="12" y2="12"/><line x1="18" x2="18.01" y1="10" y2="10"/><path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z"/></svg>                        <span>Học qua Game</span>
+                    </span>
+                    <span class="text-[10px] font-mono text-amber-400">4 trò chơi</span>
+                </div>
+                <a href="/teenschools-preview/dau_truong_vat_ly.html" class="flex items-center justify-between gap-2 px-3 py-2 rounded-xl border text-xs font-bold transition bg-slate-950/80 border-amber-500/30 text-amber-200">
+                    <span class="flex items-center gap-2"><svg class="w-4 h-4 text-amber-300 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></svg><span>Vật Lý Vương</span></span>
+                    <span class="text-[10px] font-mono text-amber-300">Vật lý</span>
+                </a>
+                <a href="/teenschools-preview/nu_hoang_toan_hoc.html" class="flex items-center justify-between gap-2 px-3 py-2 rounded-xl border text-xs font-bold transition bg-slate-950/80 border-pink-500/30 text-pink-200">
+                    <span class="flex items-center gap-2"><svg class="w-4 h-4 text-pink-300 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.562 3.266a.5.5 0 0 1 .876 0L15.39 8.87a1 1 0 0 0 1.516.294L21.183 5.5a.5.5 0 0 1 .798.519l-2.834 10.246a1 1 0 0 1-.956.734H5.81a1 1 0 0 1-.957-.734L2.02 6.02a.5.5 0 0 1 .798-.519l4.276 3.664a1 1 0 0 0 1.516-.294z"/><path d="M5 21h14"/></svg><span>Nữ Hoàng Toán Học</span></span>
+                    <span class="text-[10px] font-mono text-pink-300">Toán học</span>
+                </a>
+                <a href="/teenschools-preview/vua_ban_phim.html" class="flex items-center justify-between gap-2 px-3 py-2 rounded-xl border text-xs font-bold transition bg-slate-950/80 border-cyan-500/30 text-cyan-200">
+                    <span class="flex items-center gap-2"><svg class="w-4 h-4 text-cyan-300 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 8h.01"/><path d="M12 12h.01"/><path d="M14 8h.01"/><path d="M16 12h.01"/><path d="M18 8h.01"/><path d="M6 8h.01"/><path d="M7 16h10"/><path d="M8 12h.01"/><rect width="20" height="16" x="2" y="4" rx="2"/></svg><span>Vua Bàn Phím</span></span>
+                    <span class="text-[10px] font-mono text-cyan-300">Tin học</span>
+                </a>
+                <a href="/teenschools-preview/co_vua.html" class="flex items-center justify-between gap-2 px-3 py-2 rounded-xl border text-xs font-bold transition bg-slate-950/80 border-indigo-500/30 text-indigo-200">
+                    <span class="flex items-center gap-2"><svg class="w-4 h-4 text-indigo-300 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg><span>Cờ Vua Trí Tuệ</span></span>
+                    <span class="text-[10px] font-mono text-indigo-300">Tư duy</span>
+                </a>
+                <a href="/teenschools-preview/bang_vang.html" class="flex items-center justify-center gap-2 px-3 py-2 rounded-xl border text-xs font-bold transition bg-slate-950/80 border-amber-400/45 text-amber-200">
+                    <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"/><circle cx="12" cy="8" r="6"/></svg><span>Bảng vàng tất cả trò chơi</span>
+                </a>
+            </div>
+
+                        <!-- Mobile 4b: Giải trí -->
+            <a href="/teenschools-preview/giai_tri.html" class="flex items-center gap-2.5 px-3.5 py-3 rounded-xl border font-semibold text-xs transition bg-slate-950/80 border-amber-500/30 text-amber-200">
+                <svg class="w-4 h-4 text-amber-300 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15.39 4.39a1 1 0 0 0 1.68-.474 2.5 2.5 0 1 1 3.014 3.015 1 1 0 0 0-.474 1.68l1.683 1.682a2.414 2.414 0 0 1 0 3.414L19.61 15.39a1 1 0 0 1-1.68-.474 2.5 2.5 0 1 0-3.014 3.015 1 1 0 0 1 .474 1.68l-1.683 1.682a2.414 2.414 0 0 1-3.414 0L8.61 19.61a1 1 0 0 0-1.68.474 2.5 2.5 0 1 1-3.014-3.015 1 1 0 0 0 .474-1.68l-1.683-1.682a2.414 2.414 0 0 1 0-3.414L4.39 8.61a1 1 0 0 1 1.68.474 2.5 2.5 0 1 0 3.014-3.015 1 1 0 0 1-.474-1.68l1.683-1.682a2.414 2.414 0 0 1 3.414 0z"/></svg><span>Giải trí</span>
+            </a>
+            
+            <!-- Mobile 5: EduFit AI -->
+            <div class="rounded-2xl border border-indigo-500/35 bg-slate-900/75 p-3 space-y-1.5">
+                <div class="text-xs font-semibold text-indigo-300 flex items-center gap-2">
+                    <svg class="w-4 h-4 text-amber-300 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/><path d="M20 3v4"/><path d="M22 5h-4"/><path d="M4 17v2"/><path d="M5 18H3"/></svg>                    <span>EduFit AI</span>
+                </div>
+                <a href="/teenschools-preview/edufit_by_school.html" class="flex items-center gap-2 px-3 py-2 rounded-xl bg-slate-950/80 border border-indigo-500/30 text-xs font-bold text-indigo-200">
+                    <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/><path d="M10 6h4"/><path d="M10 10h4"/><path d="M10 14h4"/><path d="M10 18h4"/></svg><span>Dự Phóng Theo Trường</span>
+                </a>
+                <a href="/teenschools-preview/edufit_assessment.html" class="flex items-center gap-2 px-3 py-2 rounded-xl bg-slate-950/80 border border-sky-500/30 text-xs font-bold text-sky-200">
+                    <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg><span>Khảo Sát Ngành RIASEC</span>
+                </a>
+                <a href="/teenschools-preview/edufit_methodology.html" class="flex items-center gap-2 px-3 py-2 rounded-xl bg-slate-950/80 border border-amber-500/30 text-xs font-bold text-amber-200">
+                    <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg><span>Cơ Sở Khoa Học AI</span>
+                </a>
+            </div>
+
+            <!-- Mobile 6: Về Thầy Kiểm -->
+            <a href="/teenschools-preview/founder.html" class="flex items-center gap-2.5 px-3.5 py-3 rounded-xl text-amber-100 hover:text-white bg-amber-500/15 border-amber-500/35 border font-semibold text-xs transition">
+                <svg class="w-4 h-4 text-amber-300 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"/><circle cx="12" cy="8" r="6"/></svg><span>Về Thầy Kiểm</span>
+            </a>
+
+            <!-- Mobile shortcut: Săn thưởng -->
+            <a href="/teenschools-preview/index.html#rewardShowcaseSection" onclick="closeMobileNav()" class="flex items-center justify-between gap-2.5 px-3.5 py-3 rounded-xl bg-amber-500/15 hover:bg-amber-500/25 border border-amber-400/40 text-amber-200 font-semibold text-xs transition">
+                <span class="flex items-center gap-2"><span><svg class="ts-ico shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"/><circle cx="12" cy="8" r="6"/></svg></span><span>Săn thưởng TeenCoin</span></span>
+                <span>→</span>
+            </a>
+        </nav>
+    </aside>
+    
+    <script>
+        function closeMobileNav() {
+            var d = document.getElementById('mobileMenuDropdown');
+            var bd = document.getElementById('mobileMenuBackdrop');
+            var btn = document.getElementById('mobileMenuBtn');
+            if (d) {
+                d.classList.add('hidden');
+                d.setAttribute('aria-hidden', 'true');
+            }
+            if (bd) {
+                bd.classList.add('hidden');
+                bd.setAttribute('aria-hidden', 'true');
+            }
+            if (btn) btn.setAttribute('aria-expanded', 'false');
+            document.body.style.removeProperty('overflow');
+        }
+
+        function openMobileNav() {
+            var d = document.getElementById('mobileMenuDropdown');
+            var bd = document.getElementById('mobileMenuBackdrop');
+            var btn = document.getElementById('mobileMenuBtn');
+            if (!d) return;
+            d.classList.remove('hidden');
+            d.setAttribute('aria-hidden', 'false');
+            if (bd) {
+                bd.classList.remove('hidden');
+                bd.setAttribute('aria-hidden', 'false');
+            }
+            if (btn) btn.setAttribute('aria-expanded', 'true');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function toggleMobileNav(e) {
+            if (e) {
+                if (typeof e.preventDefault === 'function') e.preventDefault();
+                if (typeof e.stopPropagation === 'function') e.stopPropagation();
+            }
+            var d = document.getElementById('mobileMenuDropdown');
+            if (d) {
+                if (d.classList.contains('hidden')) openMobileNav();
+                else closeMobileNav();
+            }
+        }
+
+        var topNavDropdownMap = {
+            curriculum: { container: 'navCurriculumContainer', dropdown: 'navCurriculumDropdown' },
+            exam:       { container: 'navExamContainer',       dropdown: 'navExamDropdown' },
+            lab:        { container: 'navLabContainer',        dropdown: 'navLabDropdown' },
+            game:       { container: 'navGameContainer',       dropdown: 'navGameDropdown' },
+            edufit:     { container: 'navEdufitContainer',     dropdown: 'navEdufitDropdown' },
+            account:    { container: 'navAccountContainer',    dropdown: 'navAccountDropdown', alignRight: true }
+        };
+        var topNavCloseTimers = {};
+
+        function closeTopNavMenu(key) {
+            if (topNavCloseTimers[key]) {
+                clearTimeout(topNavCloseTimers[key]);
+                delete topNavCloseTimers[key];
+            }
+            var cfg = topNavDropdownMap[key];
+            if (!cfg) return;
+            var dd = document.getElementById(cfg.dropdown);
+            if (dd) dd.classList.add('hidden');
+        }
+
+        function closeOtherTopNavMenus(exceptKey) {
+            Object.keys(topNavDropdownMap).forEach(function(k) {
+                if (k !== exceptKey) closeTopNavMenu(k);
+            });
+        }
+
+        function openTopNavMenu(key) {
+            if (topNavCloseTimers[key]) {
+                clearTimeout(topNavCloseTimers[key]);
+                delete topNavCloseTimers[key];
+            }
+            closeOtherTopNavMenus(key);
+            var cfg = topNavDropdownMap[key];
+            if (!cfg) return;
+            var dd = document.getElementById(cfg.dropdown);
+            if (dd) {
+                dd.classList.remove('hidden');
+                if (cfg.alignRight) {
+                    dd.style.left = 'auto';
+                    dd.style.right = '0';
+                } else {
+                    // Đảm bảo panel Mega-menu không bị tràn mép phải trên laptop hẹp
+                    dd.style.left = '0';
+                    dd.style.right = 'auto';
+                    var r = dd.getBoundingClientRect();
+                    if (r.right > window.innerWidth - 12) {
+                        var shift = Math.max(-r.left + 12, (window.innerWidth - 12) - r.right);
+                        dd.style.left = shift + 'px';
+                    }
+                }
+            }
+        }
+
+        function scheduleCloseTopNavMenu(key) {
+            if (topNavCloseTimers[key]) clearTimeout(topNavCloseTimers[key]);
+            topNavCloseTimers[key] = setTimeout(function() {
+                closeTopNavMenu(key);
+            }, 180);
+        }
+
+        function toggleTopNavMenu(key, e) {
+            if (e) e.stopPropagation();
+            var cfg = topNavDropdownMap[key];
+            if (!cfg) return;
+            var dd = document.getElementById(cfg.dropdown);
+            if (!dd) return;
+            var isHidden = dd.classList.contains('hidden');
+            closeOtherTopNavMenus(key);
+            if (isHidden) openTopNavMenu(key);
+            else closeTopNavMenu(key);
+        }
+
+        function closeAllNavDropdowns() {
+            Object.keys(topNavDropdownMap).forEach(closeTopNavMenu);
+            if (typeof closeMobileNav === 'function') closeMobileNav();
+            var navHeader = document.getElementById('mainNavbar');
+            if (navHeader) {
+                navHeader.classList.add('ts-nav-force-close');
+                setTimeout(function() { navHeader.classList.remove('ts-nav-force-close'); }, 450);
+            }
+        }
+
+        var tsHasFineHover = window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+        Object.keys(topNavDropdownMap).forEach(function(key) {
+            var c = document.getElementById(topNavDropdownMap[key].container);
+            if (!c) return;
+            c.addEventListener('mouseenter', function() {
+                if (tsHasFineHover) openTopNavMenu(key);
+            });
+            c.addEventListener('mouseleave', function() {
+                scheduleCloseTopNavMenu(key);
+            });
+        });
+
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                Object.keys(topNavDropdownMap).forEach(closeTopNavMenu);
+                var d = document.getElementById('mobileMenuDropdown');
+                if (d && !d.classList.contains('hidden')) closeMobileNav();
+            }
+        });
+
+        document.addEventListener('click', function(e) {
+            Object.keys(topNavDropdownMap).forEach(function(key) {
+                var c = document.getElementById(topNavDropdownMap[key].container);
+                if (c && !c.contains(e.target)) closeTopNavMenu(key);
+            });
+            var d = document.getElementById('mobileMenuDropdown');
+            var btn = document.getElementById('mobileMenuBtn');
+            if (d && !d.classList.contains('hidden')) {
+                if (!d.contains(e.target) && (!btn || !btn.contains(e.target))) closeMobileNav();
+            }
+        });
+
+        // CSS Popup xác thực thành viên
+        var swalCodingStyle = document.getElementById('swal-coding-custom-style');
+        if (!swalCodingStyle) {
+            swalCodingStyle = document.createElement('style');
+            swalCodingStyle.id = 'swal-coding-custom-style';
+            swalCodingStyle.textContent =
+                '.swal-coding-login-popup{box-shadow:0 25px 70px -10px rgba(0,0,0,0.95),0 0 35px rgba(14,165,233,0.28)!important;border:1.5px solid rgba(56,189,248,0.45)!important;border-radius:22px!important;padding:24px 20px!important;background:rgba(9,15,29,0.96)!important;backdrop-filter:blur(16px)!important;}' +
+                '.swal-coding-login-popup .swal2-actions{margin-top:20px!important;gap:10px!important;display:flex!important;flex-wrap:wrap!important;justify-content:center!important;}' +
+                '.swal-btn-glass-confirm{background:rgba(14,165,233,0.18)!important;border:1.5px solid rgba(56,189,248,0.75)!important;color:#bae6fd!important;padding:9px 18px!important;border-radius:12px!important;font-weight:700!important;font-size:13px!important;cursor:pointer!important;}' +
+                '.swal-btn-glass-deny{background:rgba(99,102,241,0.18)!important;border:1.5px solid rgba(129,140,248,0.75)!important;color:#c7d2fe!important;padding:9px 18px!important;border-radius:12px!important;font-weight:700!important;font-size:13px!important;cursor:pointer!important;}' +
+                '.swal-btn-glass-cancel{background:rgba(148,163,184,0.12)!important;border:1.5px solid rgba(148,163,184,0.45)!important;color:#cbd5e1!important;padding:9px 18px!important;border-radius:12px!important;font-weight:600!important;font-size:13px!important;cursor:pointer!important;}';
+            document.head.appendChild(swalCodingStyle);
+        }
+
+        function handleTeenschoolsAuthClick(e, targetUrl, targetType, targetName) {
+                        if (e) { e.preventDefault(); e.stopPropagation(); }
+            if (typeof closeAllNavDropdowns === 'function') closeAllNavDropdowns();
+
+            if (window.location.pathname.indexOf('login') !== -1) {
+                var redirInput = document.querySelector('#pane-login input[name="redirect"]');
+                var cleanRedir = (targetUrl && targetUrl !== 'edufit' && targetUrl !== 'javascript:void(0)') ? targetUrl : '';
+                if (cleanRedir && redirInput) redirInput.value = cleanRedir;
+                if (typeof switchAuthTab === 'function') switchAuthTab('login');
+                var emailInp = document.querySelector('#pane-login input[name="email"]');
+                if (emailInp) emailInp.focus();
+                return false;
+            }
+
+            var loginFrom = 'luyen_thi';
+            var iconColor = '#0ea5e9';
+            var boxBg = 'rgba(12, 35, 64, 0.75)';
+            var boxBorder = 'rgba(56, 189, 248, 0.5)';
+            var boxColor = '#bae6fd';
+            var headline = '<strong>Chỉ có thành viên TeenSchools</strong> mới có thể vào các phòng học và luyện thi trực tuyến.';
+            var bullet1 = '• <strong>Nếu bạn là giáo viên:</strong> Hãy đăng nhập để cấu hình phòng học, giao bài và theo dõi kết quả.';
+            var bullet2 = '• <strong>Nếu bạn là học sinh:</strong> Hãy đăng nhập để vào phòng học, làm bài tập và lưu bài trực tuyến.';
+            var bullet3 = '• <strong>Nếu bạn chưa phải thành viên:</strong> Hãy đăng ký để được BQT phê duyệt tài khoản.';
+
+            if (targetType === 'python' || targetType === 'python_dsa' || targetType === 'scratch') {
+                loginFrom = 'laptrinh';
+                headline = '<strong>Chỉ có thành viên TeenSchools</strong> mới có thể vào các phòng học Lập trình &amp; Thuật toán.';
+            } else if (targetType && targetType.indexOf('toan') === 0) {
+                loginFrom = 'toan';
+                headline = '<strong>Chỉ có thành viên TeenSchools</strong> mới có thể vào phòng Luyện thi Toán học GDPT 2018.';
+            } else if (targetType && targetType.indexOf('vatly') === 0) {
+                loginFrom = 'vatly';
+                iconColor = '#f59e0b';
+                boxBg = 'rgba(45, 26, 6, 0.75)';
+                boxBorder = 'rgba(245, 158, 11, 0.5)';
+                boxColor = '#fde68a';
+                headline = '<strong>Chỉ có thành viên TeenSchools</strong> mới có thể vào phòng Luyện thi &amp; Học tập môn Vật lý.';
+            } else if (targetType === 'edufit') {
+                loginFrom = 'edufit';
+                iconColor = '#6366f1';
+                headline = '<strong>Chỉ có thành viên TeenSchools</strong> mới có thể lưu hồ sơ năng lực EduFit AI.';
+            }
+
+            var redirectParam = (targetUrl && targetUrl !== 'edufit' && targetUrl !== 'javascript:void(0)') ? targetUrl : 'index.php';
+            var loginUrl = 'login.php?from=' + loginFrom + '&redirect=' + encodeURIComponent(redirectParam);
+            var registerUrl = 'login.php?tab=register&from=' + loginFrom + '&redirect=' + encodeURIComponent(redirectParam);
+
+            function showNoticeModal() {
+                if (typeof Swal !== 'undefined') {
+                    Swal.fire({
+                        icon: 'info',
+                        iconColor: iconColor,
+                        title: '<span style="font-size:15px;font-weight:800;letter-spacing:0.04em;text-transform:uppercase;color:#f8fafc;">YÊU CẦU ĐĂNG NHẬP THÀNH VIÊN</span>',
+                        html: '<div style="text-align:left;font-size:13px;color:#cbd5e1;line-height:1.65;">' +
+                              '<div style="padding:10px 14px;border-radius:12px;background:' + boxBg + ';border:1px solid ' + boxBorder + ';color:' + boxColor + ';margin-bottom:12px;">' + headline + '</div>' +
+                              '<p style="margin-bottom:8px;">' + bullet1 + '</p>' +
+                              '<p style="margin-bottom:8px;">' + bullet2 + '</p>' +
+                              '<p style="margin-bottom:0;">' + bullet3 + '</p></div>',
+                        showConfirmButton: true,
+                        confirmButtonText: 'Đăng nhập',
+                        showDenyButton: true,
+                        denyButtonText: 'Đăng ký',
+                        showCancelButton: true,
+                        cancelButtonText: 'Thoát',
+                        showCloseButton: true,
+                        buttonsStyling: false,
+                        background: '#090f1d',
+                        color: '#f8fafc',
+                        customClass: {
+                            popup: 'swal-coding-login-popup',
+                            confirmButton: 'swal-btn-glass-confirm',
+                            denyButton: 'swal-btn-glass-deny',
+                            cancelButton: 'swal-btn-glass-cancel'
+                        }
+                    }).then(function(res) {
+                        if (res.isConfirmed) window.location.href = loginUrl;
+                        else if (res.isDenied) window.location.href = registerUrl;
+                    });
+                } else {
+                    window.location.href = loginUrl;
+                }
+            }
+
+            if (typeof Swal === 'undefined') {
+                var swalScript = document.createElement('script');
+                swalScript.src = '/vendor/sweetalert2/sweetalert2.all.min.js';
+                swalScript.onload = showNoticeModal;
+                swalScript.onerror = function() { window.location.href = loginUrl; };
+                document.head.appendChild(swalScript);
+            } else {
+                showNoticeModal();
+            }
+            return false;
+                    }
+
+        function handleCodingNavClick(e, targetUrl, targetType, targetName) {
+            return handleTeenschoolsAuthClick(e, targetUrl, targetType, targetName);
+        }
+        function handleSliderNavClick(e, targetUrl, targetType, targetName) {
+            return handleTeenschoolsAuthClick(e, targetUrl, targetType, targetName);
+        }
+
+        function getSavedTheme() { return 'dark'; }
+        function applyThemeMode() {
+            document.documentElement.classList.remove('theme-light', 'light');
+            document.documentElement.classList.add('theme-dark', 'dark');
+            document.documentElement.setAttribute('data-theme', 'dark');
+            if (document.body) {
+                document.body.classList.remove('bg-slate-50', 'text-slate-900');
+                document.body.classList.add('text-slate-100');
+            }
+            try { localStorage.setItem('teenschools_theme', 'dark'); } catch (e) {}
+        }
+        function toggleThemeMode() { applyThemeMode('dark'); }
+
+        (function() {
+            try {
+                var pre = "";
+                if (!document.querySelector('link[href*="assets/theme.css"]')) {
+                    var l = document.createElement('link');
+                    l.rel = 'stylesheet';
+                    l.href = pre + 'assets/theme.css?v=8.2';
+                    document.head.appendChild(l);
+                }
+                if (!window.__tsGuard && !document.querySelector('script[src*="theme-guard.js"]')) {
+                    var s = document.createElement('script');
+                    s.src = pre + 'assets/theme-guard.js?v=7.3_hason';
+                    s.defer = true;
+                    document.head.appendChild(s);
+                }
+            } catch (e) {}
+        })();
+
+        (function() {
+            applyThemeMode();
+            if (document.readyState === 'loading') {
+                document.addEventListener('DOMContentLoaded', applyThemeMode);
+            }
+        })();
+    </script>
+
+    <main id="tsHeroSection" class="flex-1">
+        <!-- Lớp WebGL2 3D Hệ Mặt Trời -->
+        <div id="tsSolar3DMount" data-centered="1" data-framing="centered" data-hero-scale="0.84" data-default-mode="astronomy"></div>
+
+        <!-- Lớp nhãn gắn trực tiếp lên 8 hành tinh / vệ tinh & Mặt Trăng -->
+        <div id="tsSolar3DLabels"></div>
+
+        <!-- Fallback 2D nếu thiết bị không có WebGL -->
+        <div id="tsSolarCssFallback" style="display:none;" class="absolute inset-0 z-10 flex items-center justify-center p-6 text-center">
+            <div class="max-w-md rounded-2xl bg-slate-900/90 border border-sky-500/35 p-6 space-y-2">
+                <svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" width="18" height="18" aria-hidden="true"><path d="M16 16l5 5M3 10a7 7 0 1 0 14 0 7 7 0 0 0-14 0M7 10h6m-3-3v6"/></svg>
+                <h2 class="text-lg font-extrabold text-white">Trình duyệt chưa bật WebGL 3D</h2>
+                <p class="text-xs text-slate-300">Vui lòng bật tăng tốc phần cứng (Hardware Acceleration) trên Chrome/Edge để trải nghiệm mô phỏng Hệ Mặt Trời 3D.</p>
+            </div>
+        </div>
+
+        <div class="solar-toolbar">
+            <div>
+                <h1>Hệ Mặt Trời 3D</h1>
+                <p>Kéo để xoay · Cuộn để thu phóng</p>
+            </div>
+            <div class="solar-actions">
+                <div class="solar-modes">
+                    <button type="button" id="tsTabBtnOrbit" onclick="window.tsSolar3DSetMode && window.tsSolar3DSetMode('ecosystem')" class="ts-solar-ctrl-btn" title="Hiển thị nhãn các vệ tinh Hệ sinh thái TeenSchools">
+                        <span><svg class="ts-ico shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><circle cx="19" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><path d="M10.4 21.9a10 10 0 0 0 9.941-15.416"/><path d="M13.5 2.1a10 10 0 0 0-9.841 15.416"/></svg></span><span>Vệ tinh</span>
+                    </button>
+                    <button type="button" id="tsTabBtnSolar" onclick="window.tsSolar3DSetMode && window.tsSolar3DSetMode('astronomy')" class="ts-solar-ctrl-btn is-active" title="Hiển thị tên 8 hành tinh &amp; thông số Thiên văn">
+                        <span><svg class="ts-ico shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1"/></svg></span><span>Thiên văn</span>
+                    </button>
+                </div>
+
+                <button type="button" id="tsSolar3DHorizonBtn" aria-label="Cận cảnh Trái Đất" onclick="window.tsSolar3DFocus && window.tsSolar3DFocus('horizon')" class="ts-solar-ctrl-btn" title="Phóng cận cảnh Trái Đất &amp; Mặt Trăng">
+                    <svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" width="18" height="18" aria-hidden="true"><path d="M16 16l5 5M3 10a7 7 0 1 0 14 0 7 7 0 0 0-14 0M7 10h6m-3-3v6"/></svg>
+                </button>
+                <button type="button" id="tsSolar3DResetBtn" aria-label="Toàn cảnh" onclick="window.tsSolar3DFocus && window.tsSolar3DFocus('all')" class="ts-solar-ctrl-btn hidden" title="Trở về góc nhìn toàn cảnh Hệ Mặt Trời">
+                    <span><svg class="ts-ico shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg></span><span>Toàn cảnh</span>
+                </button>
+                <button type="button" id="tsSolar3DPauseBtn" aria-label="Dừng hoặc tiếp tục" onclick="window.tsSolar3DTogglePause && window.tsSolar3DTogglePause()" class="ts-solar-ctrl-btn" title="Tạm dừng / Tiếp tục chuyển động quỹ đạo">
+                    <svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" width="18" height="18" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg>
+                </button>
+                <button type="button" id="tsSolar3DFsBtn" aria-label="Bật hoặc tắt toàn màn hình" onclick="window.tsSolar3DToggleFullscreen && window.tsSolar3DToggleFullscreen()" class="ts-solar-ctrl-btn" title="Mở toàn màn hình">
+                    <svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" width="18" height="18" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Thẻ thông tin chi tiết khi bấm vào hành tinh / vệ tinh -->
+        <div id="tsSolarTopicCard" class="hidden z-20 w-[320px] rounded-2xl p-4 sm:p-5 space-y-2.5">
+            <div class="flex items-center justify-between gap-2">
+                <span id="tsTopicCardBadge" class="inline-flex items-center gap-1.5 text-[11px] font-mono font-bold text-sky-300 uppercase"></span>
+                <button type="button" onclick="window.tsSolar3DFocus && window.tsSolar3DFocus('all')" class="text-slate-400 hover:text-white text-xs px-2 py-0.5 rounded-lg hover:bg-slate-800 cursor-pointer" title="Đóng thẻ" aria-label="Đóng thẻ"><svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" width="18" height="18" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button>
+            </div>
+            <h2 id="tsTopicCardTitle" class="text-lg font-black text-white leading-snug"></h2>
+            <p id="tsTopicCardDesc" class="text-xs sm:text-sm text-slate-300 leading-relaxed"></p>
+            <div class="pt-1 flex items-center gap-2">
+                <button type="button" id="tsTopicCardCta" class="bg-blue-600 hover:bg-blue-700 px-4 py-2 rounded-xl text-white text-xs font-extrabold cursor-pointer transition shadow-md">
+                    Khám phá ngay →
+                </button>
+            </div>
+        </div>
+
+        <!-- Thanh HUD thông số thiên văn + Dock chọn nhanh 8 hành tinh/vệ tinh -->
+        <div class="solar-tray">
+            <div id="tsSolarHudBar">
+                <span id="tsSolarHudText">8 hành tinh · Chọn một thiên thể để xem cận cảnh</span>
+            </div>
+            <div id="tsSolar3DFullDock">
+                <button type="button" data-body-id="all" onclick="window.tsSolar3DFocus && window.tsSolar3DFocus('all')" class="is-active">Toàn cảnh</button>
+                <button type="button" data-body-id="sun" onclick="window.tsSolar3DFocus && window.tsSolar3DFocus('sun')"><svg class="ts-ico shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg> Mặt Trời</button>
+                <button type="button" data-body-id="mercury" onclick="window.tsSolar3DFocus && window.tsSolar3DFocus('mercury')">Sao Thủy</button>
+                <button type="button" data-body-id="venus" onclick="window.tsSolar3DFocus && window.tsSolar3DFocus('venus')">Sao Kim</button>
+                <button type="button" data-body-id="earth" onclick="window.tsSolar3DFocus && window.tsSolar3DFocus('earth')">Trái Đất</button>
+                <button type="button" data-body-id="mars" onclick="window.tsSolar3DFocus && window.tsSolar3DFocus('mars')">Sao Hỏa</button>
+                <button type="button" data-body-id="jupiter" onclick="window.tsSolar3DFocus && window.tsSolar3DFocus('jupiter')">Sao Mộc</button>
+                <button type="button" data-body-id="saturn" onclick="window.tsSolar3DFocus && window.tsSolar3DFocus('saturn')">Sao Thổ</button>
+                <button type="button" data-body-id="uranus" onclick="window.tsSolar3DFocus && window.tsSolar3DFocus('uranus')">Sao Thiên Vương</button>
+                <button type="button" data-body-id="neptune" onclick="window.tsSolar3DFocus && window.tsSolar3DFocus('neptune')">Sao Hải Vương</button>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        const DEFAULT_SOLAR_HUD = document.getElementById('tsSolarHudText').textContent;
+        const solarMount = document.getElementById('tsSolar3DMount');
+        if (matchMedia('(max-width: 959px)').matches) solarMount.dataset.heroScale = '0.96';
+        if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            solarMount.dataset.reducedMotion = '1';
+        }
+        window.setSolarHud = function (txt) {
+            const el = document.getElementById('tsSolarHudText');
+            if (el && txt) el.textContent = txt;
+        };
+        window.resetSolarHud = function () {
+            const el = document.getElementById('tsSolarHudText');
+            if (el) el.textContent = DEFAULT_SOLAR_HUD;
+        };
+        window.openEdufitChoiceModal = function () {
+            window.location.href = "\/edufit_assessment.php";
+        };
+        window.handleSliderNavClick = function (ev, url, navType, title) {
+            if (url === '#chuong-trinh') {
+                window.location.href = "\/index.php#chuong-trinh";
+                return false;
+            }
+            if (typeof window.handleTeenschoolsAuthClick === 'function' && ['vatly', 'vatly10', 'vatly11', 'vatly12', 'python', 'python_dsa', 'scratch', 'toan'].includes(navType)) {
+                const fullUrl = "\/" + String(url || '').replace(/^\/+/, '');
+                return window.handleTeenschoolsAuthClick(ev, fullUrl, navType, title || 'TeenSchools');
+            }
+            return true;
+        };
+    </script>
+    <script type="module" src="/teenschools-preview/assets/js/solar_system_3d.js?v=29"></script>
+</body>
+</html>

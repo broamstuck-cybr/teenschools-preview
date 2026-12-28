@@ -1,0 +1,884 @@
+{
+  "id": 14,
+  "slug": "nhan-biet-cac-loai-loi-chuong-trinh",
+  "number": "14",
+  "title": "Nhận biết các loại lỗi trong chương trình",
+  "subtitle": "Phân biệt 3 nhóm lỗi (Cú pháp, Ngoại lệ thực thi, Lôgic), đọc Traceback và phòng tránh bằng try-except",
+  "category": "CHƯƠNG 5: GỠ LỖI, KIỂM THỬ & TỔNG HỢP",
+  "sgk_ref": "SGK Tin học 10 KNTT – Bài 29",
+  "xp": 85,
+  "summary": "Nhận diện chuẩn xác 3 nhóm lỗi chương trình trong Python, thuộc lòng 5 mã lỗi ngoại lệ phổ biến nhất (ZeroDivisionError, IndexError, NameError, TypeError, ValueError), biết đọc Traceback và viết mã an toàn.",
+  "objectives": {
+    "knowledge": [
+      "Phân biệt rõ 3 nhóm lỗi: Lỗi cú pháp (`SyntaxError`/`IndentationError`), Lỗi ngoại lệ khi chạy (Runtime Exception) và Lỗi lôgic (Logic Error).",
+      "Nhận biết nhanh các mã ngoại lệ thường gặp: `ZeroDivisionError`, `IndexError`, `NameError`, `TypeError`, `ValueError`."
+    ],
+    "skills": [
+      "Đọc thông báo Traceback để xác định dòng lỗi, tìm và sửa lỗi cú pháp/ngoại lệ/lôgic trong chương trình có sẵn.",
+      "Biết dùng kiểm tra điều kiện và khối `try ... except` để xử lí dữ liệu đầu vào an toàn."
+    ],
+    "attitude": [
+      "Bình tĩnh, chủ động phân tích thông báo lỗi thay vì sửa mò."
+    ]
+  },
+  "theory_sections": [
+    {
+      "heading": "1. Ba nhóm lỗi cơ bản trong lập trình Python",
+      "content": "<p class=\"leading-relaxed\">Khi viết chương trình, mọi lỗi phát sinh đều thuộc một trong <strong>3 nhóm lỗi</strong> sau:</p><figure class=\"my-4 p-3 rounded-2xl bg-slate-950/90 border border-slate-800/90 text-center\"><img src=\"assets/images/python/hinh_py_b14.svg\" alt=\"Hình 14.1: Phân loại 3 nhóm lỗi chương trình và 5 mã lỗi ngoại lệ phổ biến nhất\" class=\"mx-auto rounded-xl max-w-full shadow-lg\" loading=\"lazy\"><figcaption class=\"caption-text italic text-slate-400 mt-2\">Hình 14.1: Phân loại 3 nhóm lỗi chương trình và 5 mã lỗi ngoại lệ phổ biến nhất</figcaption></figure>"
+    },
+    {
+      "heading": "2. Cách đọc thông báo lỗi (Traceback) và xử lí an toàn với try...except",
+      "content": "<ul class=\"list-disc pl-5 space-y-1.5 text-slate-200\"><li><strong>Đọc Traceback từ dưới lên:</strong> Dòng cuối cùng cho biết <em>tên mã lỗi & nguyên nhân</em>; dòng ngay phía trên chỉ rõ <em>số dòng mã nguồn</em> bị lỗi.</li><li><strong>Phòng ngừa chủ động:</strong> Kiểm tra <code>b != 0</code> trước khi chia, kiểm tra <code>0 &lt;= i &lt; len(a)</code> trước khi truy cập mảng, kiểm tra <code>x in a</code> trước khi gọi <code>a.remove(x)</code>.</li><li><strong>Bắt ngoại lệ an toàn:</strong> Dùng khối <code>try ... except</code> để chương trình không dừng đột ngột khi gặp dữ liệu xấu.</li></ul>",
+      "code_sample": "# Xử lí chia hai số an toàn với try...except (tránh ValueError và ZeroDivisionError)\ntry:\n    a = float(input())\n    b = float(input())\n    print(f\"Ket qua: {a / b:.2f}\")\nexcept ValueError:\n    print(\"Loi: Du lieu nhap vao khong phai la so!\")\nexcept ZeroDivisionError:\n    print(\"Loi: Khong the chia cho 0!\")",
+      "sample_stdin": "15\n0\n",
+      "sample_output": "Loi: Khong the chia cho 0!"
+    }
+  ],
+  "practice": {
+    "code_samples": [
+      {
+        "title": "Code mẫu 1: Truy cập phần tử danh sách an toàn tránh IndexError",
+        "description": "Kiểm tra biên chỉ số trước khi đọc phần tử a[k].",
+        "code": "a = [10, 20, 30, 40, 50]\nk = int(input())\nif -len(a) <= k < len(a):\n    print(\"Gia tri:\", a[k])\nelse:\n    print(\"Chi so vuot ngoai pham vi!\")",
+        "sample_stdin": "7\n",
+        "output": "Chi so vuot ngoai pham vi!"
+      },
+      {
+        "title": "Code mẫu 2: Sửa lỗi lôgic tính tổng 1..N (off-by-one)",
+        "description": "So sánh lỗi thiếu n+1 trong range(1, n) với bản đúng range(1, n+1).",
+        "code": "n = int(input())\n# Bản đúng: dùng range(1, n + 1) để không bỏ sót n\ns = 0\nfor i in range(1, n + 1):\n    s += i\nprint(\"Tong dung:\", s)",
+        "sample_stdin": "10\n",
+        "output": "Tong dung: 55"
+      }
+    ],
+    "exercises": [
+      {
+        "id": 1,
+        "level": "Mức 1 (Nhận biết)",
+        "title": "Bài 1: Chia hai số an toàn tránh ZeroDivisionError",
+        "description": "Nhập 2 số thực `a` và `b` trên 2 dòng. Nếu `b == 0` in `LOI CHIA 0`, ngược lại in thương `a / b` làm tròn 2 chữ số thập phân.",
+        "sample_input": "10\n0",
+        "sample_output": "LOI CHIA 0",
+        "starter_code": "a = float(input())\nb = float(input())\n# Kiểm tra b == 0 trước khi chia:\n",
+        "hint": "Nếu b == 0 in \"LOI CHIA 0\", ngược lại print(f\"{a / b:.2f}\").",
+        "test_cases": [
+          {
+            "input": "10\n0\n",
+            "expected": "LOI CHIA 0"
+          },
+          {
+            "input": "15\n4\n",
+            "expected": "3.75"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "level": "Mức 2 (Thông hiểu)",
+        "title": "Bài 2: Đọc số nguyên an toàn bắt lỗi ValueError",
+        "description": "Nhập một xâu bất kỳ từ bàn phím. Dùng `try ... except ValueError:` để chuyển sang số nguyên: nếu hợp lệ in bình phương của số đó, nếu không phải số nguyên in `KHONG HOP LE`.",
+        "sample_input": "abc12",
+        "sample_output": "KHONG HOP LE",
+        "starter_code": "s = input().strip()\n# Dùng try...except ValueError:\n",
+        "hint": "Trong try: n = int(s); print(n * n); trong except ValueError: print('KHONG HOP LE').",
+        "test_cases": [
+          {
+            "input": "abc12\n",
+            "expected": "KHONG HOP LE"
+          },
+          {
+            "input": "12\n",
+            "expected": "144"
+          },
+          {
+            "input": "3.14\n",
+            "expected": "KHONG HOP LE"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "level": "Mức 3 (Vận dụng thấp)",
+        "title": "Bài 3: Truy xuất danh sách an toàn tránh IndexError",
+        "description": "Dòng 1 nhập danh sách số nguyên; dòng 2 nhập chỉ số nguyên dương `k`. Nếu `0 <= k < len(a)` in `a[k]`, ngược lại in `VUOT BIEN`.",
+        "sample_input": "10 20 30 40\n5",
+        "sample_output": "VUOT BIEN",
+        "starter_code": "a = list(map(int, input().split()))\nk = int(input())\n# Kiểm tra 0 <= k < len(a):\n",
+        "hint": "if 0 <= k < len(a): print(a[k]) else: print(\"VUOT BIEN\")",
+        "test_cases": [
+          {
+            "input": "10 20 30 40\n5\n",
+            "expected": "VUOT BIEN"
+          },
+          {
+            "input": "10 20 30 40\n2\n",
+            "expected": "30"
+          },
+          {
+            "input": "10 20 30 40\n-1\n",
+            "expected": "VUOT BIEN"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "level": "Mức 4 (Vận dụng)",
+        "title": "Bài 4: Sửa lỗi lôgic cho chương trình tính trung bình cộng các số dương",
+        "description": "Đoạn mã gốc có 2 lỗi (lỗi chia cho 0 khi không có số dương nào, và chia cho `len(a)` thay vì số lượng số dương). Nhập 1 dòng số nguyên, hãy viết chương trình ĐÚNG tính trung bình cộng các số dương (`> 0`) làm tròn 2 chữ số; nếu không có số dương nào in `KHONG CO SO DUONG`.",
+        "sample_input": "-5 4 -2 8 0 6",
+        "sample_output": "6.00",
+        "starter_code": "a = list(map(int, input().split()))\n# Lọc các số > 0, kiểm tra rỗng trước khi chia:\n",
+        "hint": "duong = [x for x in a if x > 0]; nếu rỗng in KHONG CO SO DUONG, ngược lại sum(duong)/len(duong).",
+        "test_cases": [
+          {
+            "input": "-5 4 -2 8 0 6\n",
+            "expected": "6.00"
+          },
+          {
+            "input": "-3 -7 0\n",
+            "expected": "KHONG CO SO DUONG"
+          },
+          {
+            "input": "5 10\n",
+            "expected": "7.50"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "level": "Mức 5 (Vận dụng cao)",
+        "title": "Bài 5: Lọc và tính tổng các số nguyên hợp lệ từ chuỗi dữ liệu bẩn",
+        "description": "Nhập 1 dòng gồm nhiều từ cách nhau bởi dấu cách, trong đó lẫn cả số nguyên hợp lệ (như `12`, `-5`) và chữ/kí tự rác (như `abc`, `3.5`). Dùng `try ... except ValueError` để lọc ra các số nguyên hợp lệ, in dòng 1 là số lượng số hợp lệ, dòng 2 là tổng của chúng.",
+        "sample_input": "10 abc -4 3.14 25 hello 9",
+        "sample_output": "4\n40",
+        "starter_code": "tokens = input().split()\n# Duyệt từng token, dùng try int(t) except ValueError để cộng dồn:\n",
+        "hint": "Khởi tạo dem = 0, tong = 0; với mỗi token thử ép int(t).",
+        "test_cases": [
+          {
+            "input": "10 abc -4 3.14 25 hello 9\n",
+            "expected": "4\n40"
+          },
+          {
+            "input": "a b c\n",
+            "expected": "0\n0"
+          }
+        ]
+      }
+    ]
+  },
+  "exam": {
+    "mcq_questions": [
+      {
+        "id": 1,
+        "question": "Chương trình Python thường gặp ba nhóm lỗi chính nào sau đây?",
+        "options": [
+          "Lỗi phần cứng, lỗi màn hình và lỗi mạng",
+          "Lỗi phông chữ, lỗi màu nền và lỗi âm thanh",
+          "Chỉ có duy nhất lỗi cú pháp",
+          "Lỗi cú pháp (Syntax Error), lỗi ngoại lệ khi thực thi (Runtime Error / Exception) và lỗi lôgic (Logic Error)"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 2,
+        "question": "Lỗi nào được trình thông dịch Python phát hiện NGAY TRƯỚC KHI chương trình bắt đầu chạy?",
+        "options": [
+          "Lỗi vượt chỉ số (IndexError)",
+          "Lỗi lôgic",
+          "Lỗi cú pháp (SyntaxError / IndentationError)",
+          "Lỗi chia cho 0 (ZeroDivisionError)"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 3,
+        "question": "Câu lệnh `if x > 5` (quên dấu hai chấm `:`) gây ra loại lỗi nào?",
+        "options": [
+          "SyntaxError (lỗi cú pháp)",
+          "NameError",
+          "ValueError",
+          "TypeError"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 4,
+        "question": "Thụt lề không đồng đều trong cùng một khối lệnh `if` hoặc `for` gây ra mã lỗi cụ thể nào?",
+        "options": [
+          "IndentationError",
+          "KeyError",
+          "IndexError",
+          "ZeroDivisionError"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 5,
+        "question": "Phép tính `10 / 0` hoặc `10 // 0` khi thực thi sẽ phát sinh mã lỗi ngoại lệ nào?",
+        "options": [
+          "SyntaxError",
+          "ValueError",
+          "TypeError",
+          "ZeroDivisionError"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 6,
+        "question": "Cho danh sách `a = [1, 2, 3]`. Truy cập `a[5]` gây ra mã lỗi ngoại lệ nào?",
+        "options": [
+          "NameError",
+          "ZeroDivisionError",
+          "TypeError",
+          "IndexError"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 7,
+        "question": "Khi dùng một biến chưa từng được gán giá trị (ví dụ `print(tong)` khi chưa tạo `tong`), Python báo mã lỗi nào?",
+        "options": [
+          "ValueError",
+          "TypeError",
+          "IndexError",
+          "NameError"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 8,
+        "question": "Thực hiện phép cộng `\"Tuổi: \" + 16` (cộng `str` với `int`) phát sinh mã lỗi nào?",
+        "options": [
+          "NameError",
+          "TypeError",
+          "ValueError",
+          "SyntaxError"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 9,
+        "question": "Thực hiện lệnh `int(\"abc\")` hoặc `int(\"3.14\")` phát sinh mã lỗi ngoại lệ nào?",
+        "options": [
+          "ValueError",
+          "TypeError",
+          "IndexError",
+          "NameError"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 10,
+        "question": "Loại lỗi nào mà chương trình VẪN CHẠY ĐẾN CUỐI, KHÔNG BÁO LỖI ĐỎ, nhưng cho KẾT QUẢ SAI so với yêu cầu bài toán?",
+        "options": [
+          "Lỗi ngoại lệ (IndexError)",
+          "Lỗi lôgic (Logic Error)",
+          "Lỗi thụt lề",
+          "Lỗi cú pháp (SyntaxError)"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 11,
+        "question": "Tính trung bình cộng hai số `a` và `b` bằng công thức `tb = a + b / 2` (quên ngoặc `(a + b)`) thuộc loại lỗi nào?",
+        "options": [
+          "Lỗi lôgic (Logic Error)",
+          "SyntaxError",
+          "TypeError",
+          "ZeroDivisionError"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 12,
+        "question": "Khi chạy đoạn mã:\n```python\ns = \"Python\"\ns[0] = \"J\"\n```Python phát sinh mã lỗi nào?",
+        "options": [
+          "IndexError",
+          "TypeError ('str' object does not support item assignment)",
+          "SyntaxError",
+          "ValueError"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 13,
+        "question": "Viết nhầm `Print(\"Xin chao\")` (chữ P viết hoa) gây ra mã lỗi nào khi chạy?",
+        "options": [
+          "NameError: name 'Print' is not defined",
+          "ValueError",
+          "IndexError",
+          "SyntaxError"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 14,
+        "question": "Viết `for i in range(1, 5)` thiếu dấu hai chấm ở cuối thuộc nhóm lỗi nào?",
+        "options": [
+          "Lỗi lôgic",
+          "Không có lỗi",
+          "Lỗi cú pháp (SyntaxError)",
+          "Lỗi ngoại lệ thực thi"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 15,
+        "question": "Cho hàm `def cong(a, b): return a + b`. Gọi `cong(5)` gây ra mã lỗi nào?",
+        "options": [
+          "ValueError",
+          "NameError",
+          "TypeError",
+          "IndexError"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 16,
+        "question": "Đoạn mã sau mắc lỗi gì?\n```python\ns = 0\nfor i in range(1, 5):\n    s = 0\n    s += i\nprint(s)\n```",
+        "options": [
+          "ZeroDivisionError",
+          "SyntaxError",
+          "Lỗi lôgic: đặt `s = 0` trong vòng lặp khiến tổng bị xóa mỗi lượt (in 4 thay vì 10)",
+          "IndexError"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 17,
+        "question": "Thông báo `Traceback (most recent call last):` khi chương trình gặp ngoại lệ giúp lập trình viên biết thông tin quý giá nào?",
+        "options": [
+          "Tên tệp, số dòng lệnh gây lỗi, thứ tự hàm đã gọi và mã lỗi + mô tả chi tiết",
+          "Mật khẩu đăng nhập máy tính",
+          "Tốc độ mạng Internet",
+          "Tự động sửa xong lỗi"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 18,
+        "question": "Đoạn mã:\n```python\na = [10, 20]\nfor i in range(3):\n    print(a[i])\n```dừng đột ngột ở lượt nào và báo lỗi gì?",
+        "options": [
+          "Không báo lỗi",
+          "Ở lượt i = 0 và báo SyntaxError",
+          "Ở lượt i = 1 và báo ValueError",
+          "Ở lượt i = 2 và báo IndexError"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 19,
+        "question": "Cấu trúc nào trong Python cho phép BẮT và XỬ LÍ ngoại lệ an toàn để chương trình không bị dừng đột ngột?",
+        "options": [
+          "for ... in",
+          "def ... return",
+          "try ... except",
+          "if ... else"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 20,
+        "question": "Trong đoạn mã:\n```python\na = int(input())\nb = int(input())\nprint(a / b)\n```nếu người dùng nhập `a = 10`, `b = 0` thì xảy ra lỗi nào?",
+        "options": [
+          "TypeError",
+          "ValueError",
+          "ZeroDivisionError",
+          "NameError"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 21,
+        "question": "Cũng trong đoạn mã trên, nếu người dùng nhập `a = \"mười\"` thì xảy ra lỗi nào?",
+        "options": [
+          "SyntaxError",
+          "ValueError",
+          "ZeroDivisionError",
+          "IndexError"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 22,
+        "question": "Lệnh `print(\"Hello)` (thiếu dấu nháy kép đóng chuỗi) phát sinh lỗi nào?",
+        "options": [
+          "TypeError",
+          "NameError",
+          "ValueError",
+          "SyntaxError (unterminated string literal)"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 23,
+        "question": "Đoạn mã tính giai thừa `p = 0; for i in range(1, n + 1): p *= i` mắc lỗi gì?",
+        "options": [
+          "TypeError",
+          "Lỗi lôgic: khởi tạo p = 0 nên tích luôn bằng 0 (phải khởi tạo p = 1)",
+          "SyntaxError",
+          "ZeroDivisionError"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 24,
+        "question": "Phân biệt nhanh `TypeError` và `ValueError`:",
+        "options": [
+          "ValueError chỉ xảy ra với danh sách",
+          "TypeError là sai KIỂU dữ liệu (như '5' + 2); ValueError là đúng kiểu nhưng sai GIÁ TRỊ (như int('abc'))",
+          "TypeError chỉ xảy ra khi gõ bàn phím chậm",
+          "Hai lỗi hoàn toàn giống nhau"
+        ],
+        "level": "Hiểu"
+      }
+    ],
+    "true_false_questions": [
+      {
+        "id": 1,
+        "question": "Xét 3 nhóm lỗi chương trình trong Python:",
+        "context": "Xét 3 nhóm lỗi chương trình trong Python:",
+        "items": [
+          {
+            "id": "a",
+            "text": "Lỗi cú pháp (`SyntaxError`) được phát hiện trước khi chương trình thực thi.",
+            "statement": "Lỗi cú pháp (`SyntaxError`) được phát hiện trước khi chương trình thực thi."
+          },
+          {
+            "id": "b",
+            "text": "Lỗi ngoại lệ (`ZeroDivisionError`, `IndexError`, `NameError`...) chỉ xuất hiện trong quá trình chạy chương trình.",
+            "statement": "Lỗi ngoại lệ (`ZeroDivisionError`, `IndexError`, `NameError`...) chỉ xuất hiện trong quá trình chạy chương trình."
+          },
+          {
+            "id": "c",
+            "text": "Lỗi lôgic luôn làm Python dừng ngay và in ra thông báo lỗi màu đỏ `LogicError`.",
+            "statement": "Lỗi lôgic luôn làm Python dừng ngay và in ra thông báo lỗi màu đỏ `LogicError`."
+          },
+          {
+            "id": "d",
+            "text": "`int(\"12a\")` gây ra lỗi `ValueError`.",
+            "statement": "`int(\"12a\")` gây ra lỗi `ValueError`."
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "question": "Xét các đoạn lệnh và mã lỗi tương ứng khi chạy trong Python 3:",
+        "context": "Xét các đoạn lệnh và mã lỗi tương ứng khi chạy trong Python 3:",
+        "items": [
+          {
+            "id": "a",
+            "text": "`a = [1, 2]; print(a[2])` → phát sinh `IndexError`.",
+            "statement": "`a = [1, 2]; print(a[2])` → phát sinh `IndexError`."
+          },
+          {
+            "id": "b",
+            "text": "`print(\"Điểm: \" + 9.5)` → phát sinh `TypeError`.",
+            "statement": "`print(\"Điểm: \" + 9.5)` → phát sinh `TypeError`."
+          },
+          {
+            "id": "c",
+            "text": "`x = 5 / (3 - 3)` → phát sinh `ZeroDivisionError`.",
+            "statement": "`x = 5 / (3 - 3)` → phát sinh `ZeroDivisionError`."
+          },
+          {
+            "id": "d",
+            "text": "`print(bien_chua_tao)` → phát sinh `SyntaxError`.",
+            "statement": "`print(bien_chua_tao)` → phát sinh `SyntaxError`."
+          }
+        ]
+      }
+    ],
+    "short_answer_questions": [
+      {
+        "id": 1,
+        "question": "Có tất cả bao nhiêu nhóm lỗi chương trình cơ bản trong Python (Cú pháp, Ngoại lệ thực thi, Lôgic)?"
+      },
+      {
+        "id": 2,
+        "question": "Đoạn mã sau có lỗi lôgic: `a = 6; b = 4; tb = a + b / 2`. Giá trị SAI mà chương trình tính ra là bao nhiêu?"
+      },
+      {
+        "id": 3,
+        "question": "Cho `a = [10, 20, 30, 40]`. Chỉ số dương NHỎ NHẤT gây ra lỗi `IndexError` khi truy cập `a[i]` là số mấy?"
+      },
+      {
+        "id": 4,
+        "question": "Trong 5 câu lệnh: (1) `5/0`, (2) `int('a')`, (3) `'a'+1`, (4) `[1][5]`, (5) `if x>0` — có bao nhiêu câu lệnh thuộc nhóm LỖI NGOẠI LỆ KHI THỰC THI (Runtime)?"
+      }
+    ]
+  },
+  "homework": {
+    "essay": [
+      {
+        "id": 1,
+        "title": "Bài 1: Xóa phần tử an toàn không gây ValueError",
+        "description": "Dòng 1 nhập danh sách số nguyên; dòng 2 nhập `x`. Nếu `x` có trong danh sách thì xóa lần xuất hiện đầu và in danh sách mới; nếu không có in `KHONG TON TAI`.",
+        "question": "Dòng 1 nhập danh sách số nguyên; dòng 2 nhập `x`. Nếu `x` có trong danh sách thì xóa lần xuất hiện đầu và in danh sách mới; nếu không có in `KHONG TON TAI`.",
+        "sample_input": "4 8 2 9\n5\n",
+        "sample_output": "KHONG TON TAI",
+        "hint": "Kiểm tra `if x in a:` trước khi gọi `a.remove(x)`."
+      },
+      {
+        "id": 2,
+        "title": "Bài 2: Máy tính 4 phép tính an toàn",
+        "description": "Nhập 3 dòng: số thực `a`, phép toán `op` (`+`, `-`, `*`, `/`), số thực `b`. Xử lí an toàn cả chia cho 0 (`LOI CHIA 0`) lẫn phép toán không hợp lệ (`PHEP TOAN SAI`).",
+        "question": "Nhập 3 dòng: số thực `a`, phép toán `op` (`+`, `-`, `*`, `/`), số thực `b`. Xử lí an toàn cả chia cho 0 (`LOI CHIA 0`) lẫn phép toán không hợp lệ (`PHEP TOAN SAI`).",
+        "sample_input": "12\n/\n0\n",
+        "sample_output": "LOI CHIA 0",
+        "hint": "Kiểm tra op bằng if-elif-else; với `/` kiểm tra b == 0."
+      },
+      {
+        "id": 3,
+        "title": "Bài 3: Phân loại mã lỗi trong dữ liệu đầu vào",
+        "description": "Cho `a = [10, 20, 30]`. Nhập xâu `k_str`. Nếu không chuyển được sang `int` in `ValueError`; nếu chuyển được nhưng vượt biên `0 <= k < len(a)` in `IndexError`; ngược lại in `a[k]`.",
+        "question": "Cho `a = [10, 20, 30]`. Nhập xâu `k_str`. Nếu không chuyển được sang `int` in `ValueError`; nếu chuyển được nhưng vượt biên `0 <= k < len(a)` in `IndexError`; ngược lại in `a[k]`.",
+        "sample_input": "abc\n",
+        "sample_output": "ValueError",
+        "hint": "Lồng try chuyển int rồi kiểm tra biên hoặc dùng 2 nhánh except."
+      }
+    ],
+    "exam": {
+      "mcq_questions": [
+        {
+          "id": 1,
+          "question": "Lỗi nào xảy ra khi viết `2a = 10` (tên biến bắt đầu bằng chữ số)?",
+          "options": [
+            "SyntaxError",
+            "ValueError",
+            "NameError",
+            "TypeError"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 2,
+          "question": "Lỗi nào xảy ra khi viết `10 % 0`?",
+          "options": [
+            "ValueError",
+            "ZeroDivisionError",
+            "TypeError",
+            "IndexError"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 3,
+          "question": "Lỗi nào xảy ra khi chạy `s = \"Hi\"; print(s[2])`?",
+          "options": [
+            "TypeError",
+            "ValueError",
+            "IndexError",
+            "NameError"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 4,
+          "question": "Lỗi nào xảy ra khi chạy `len(12345)` (gọi len() lên số nguyên)?",
+          "options": [
+            "ValueError",
+            "IndexError",
+            "NameError",
+            "TypeError: object of type 'int' has no len()"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 5,
+          "question": "Lỗi nào xảy ra khi chạy `float(\"3,14\")` (dùng dấu phẩy thay dấu chấm thập phân)?",
+          "options": [
+            "SyntaxError",
+            "ValueError",
+            "NameError",
+            "TypeError"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 6,
+          "question": "Lỗi nào xảy ra khi chạy `[1, 2, 3].remove(9)`?",
+          "options": [
+            "NameError",
+            "ValueError: list.remove(x): x not in list",
+            "IndexError",
+            "TypeError"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 7,
+          "question": "Lỗi nào xảy ra khi viết:\n```python\nif True:\nprint(\"OK\")\n```(không thụt lề dòng print)?",
+          "options": [
+            "ValueError",
+            "IndentationError",
+            "NameError",
+            "TypeError"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 8,
+          "question": "Đoạn mã tính diện tích tam giác `dt = a * h` (quên chia 2) là loại lỗi gì?",
+          "options": [
+            "Lỗi cú pháp",
+            "Lỗi lôgic",
+            "Lỗi TypeError",
+            "Lỗi ZeroDivisionError"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 9,
+          "question": "Trong câu lệnh `while i <= 5: print(i)` (quên tăng `i`), lỗi lặp vô hạn thuộc nhóm lỗi nào?",
+          "options": [
+            "SyntaxError",
+            "IndexError",
+            "Lỗi lôgic (Logic Error)",
+            "NameError"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 10,
+          "question": "Khi chạy `a = [1, 2]; a.append(3); print(b)` (in biến `b` chưa tạo), mã lỗi nào xuất hiện?",
+          "options": [
+            "NameError",
+            "IndexError",
+            "SyntaxError",
+            "TypeError"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 11,
+          "question": "Để tránh lỗi `ZeroDivisionError` khi tính `a / b`, cách phòng ngừa tốt nhất là gì?",
+          "options": [
+            "Dùng phép // thay cho /",
+            "Bỏ qua phép chia",
+            "Ép b sang str",
+            "Kiểm tra điều kiện `if b != 0:` trước khi thực hiện phép chia"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 12,
+          "question": "Để tránh lỗi `IndexError` khi truy cập `a[k]`, điều kiện kiểm tra chỉ số dương an toàn là gì?",
+          "options": [
+            "0 <= k < len(a)",
+            "0 <= k <= len(a)",
+            "k > 0",
+            "k <= len(a)"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 13,
+          "question": "Để tránh lỗi `ValueError` khi gọi `a.remove(x)`, ta nên kiểm tra gì trước?",
+          "options": [
+            "if x in a: a.remove(x)",
+            "Không cần kiểm tra",
+            "if len(a) > 0: a.remove(x)",
+            "if x > 0: a.remove(x)"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 14,
+          "question": "Trong đoạn mã:\n```python\nx = 10\ndef f():\n    x += 1\nf()\n```mã lỗi nào phát sinh?",
+          "options": [
+            "ZeroDivisionError",
+            "IndexError",
+            "UnboundLocalError",
+            "SyntaxError"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 15,
+          "question": "Viết nhầm `if x = 10:` thay vì `if x == 10:` phát sinh lỗi nào?",
+          "options": [
+            "TypeError",
+            "Lỗi lôgic",
+            "SyntaxError",
+            "ValueError"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 16,
+          "question": "Khối `try ... except ZeroDivisionError:` hoạt động như thế nào khi xảy ra chia cho 0 trong khối `try`?",
+          "options": [
+            "Chương trình chuyển ngay sang thực thi khối `except` thay vì bị dừng đột ngột",
+            "Tự động đổi 0 thành 1",
+            "Chương trình vẫn bị sập ngay lập tức",
+            "Bỏ qua cả khối except"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 17,
+          "question": "Đoạn mã tính tổng từ 1 đến `n`: `for i in range(1, n): s += i` (quên `n + 1`) là lỗi gì?",
+          "options": [
+            "IndexError",
+            "SyntaxError",
+            "Lỗi lôgic (lỗi lệch 1 đơn vị / off-by-one error)",
+            "TypeError"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 18,
+          "question": "Khi chạy `\"abc\" * \"3\"`, Python báo mã lỗi gì?",
+          "options": [
+            "ValueError",
+            "SyntaxError",
+            "In ra abcabcabc",
+            "TypeError (chỉ nhân xâu với số nguyên int, không nhân 2 xâu với nhau)"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 19,
+          "question": "Lỗi nào xảy ra khi viết `def 1ham(): pass`?",
+          "options": [
+            "TypeError",
+            "NameError",
+            "ValueError",
+            "SyntaxError"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 20,
+          "question": "Khi đọc thông báo Traceback của Python, DÒNG CUỐI CÙNG cho biết điều gì?",
+          "options": [
+            "Tên mã lỗi (ví dụ ValueError, IndexError) và thông điệp giải thích ngắn gọn nguyên nhân",
+            "Tên tác giả Python",
+            "Ngày giờ hiện tại",
+            "Danh sách tất cả biến trong máy"
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 21,
+          "question": "Lỗi `AttributeError` (ví dụ `(123).append(4)`) có nghĩa là gì?",
+          "options": [
+            "Thiếu dấu hai chấm",
+            "Đối tượng (kiểu int) không có phương thức hoặc thuộc tính `.append` đó",
+            "Vượt chỉ số mảng",
+            "Chia cho 0"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 22,
+          "question": "Đoạn mã:\n```python\ntry:\n    x = int(\"abc\")\nexcept ValueError:\n    x = 0\nprint(x)\n```in ra kết quả nào?",
+          "options": [
+            "None",
+            "abc",
+            "Báo lỗi đỏ và dừng",
+            "0"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 23,
+          "question": "Đoạn mã kiểm tra chẵn/lẻ nhưng viết `if n % 2 == 1: print(\"Chan\")` thuộc loại lỗi nào?",
+          "options": [
+            "Lỗi lôgic",
+            "NameError",
+            "SyntaxError",
+            "TypeError"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 24,
+          "question": "Nhận định nào ĐÚNG về việc gặp lỗi trong khi học lập trình?",
+          "options": [
+            "Không cần đọc thông báo lỗi của Python",
+            "Gặp lỗi nghĩa là máy tính bị hỏng phần mềm Python",
+            "Gặp lỗi là chuyện rất bình thường; đọc kỹ thông báo lỗi để hiểu bản chất giúp tiến bộ rất nhanh",
+            "Nên xóa hết toàn bộ chương trình viết lại mỗi khi thấy 1 dòng lỗi"
+          ],
+          "level": "Nhận biết"
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "question": "Xét 4 câu lệnh Python độc lập sau:",
+          "context": "Xét 4 câu lệnh Python độc lập sau:",
+          "items": [
+            {
+              "id": "a",
+              "text": "`print(10 // 0)` gây ra `ZeroDivisionError`.",
+              "statement": "`print(10 // 0)` gây ra `ZeroDivisionError`."
+            },
+            {
+              "id": "b",
+              "text": "`int(\"25.5\")` gây ra `ValueError`.",
+              "statement": "`int(\"25.5\")` gây ra `ValueError`."
+            },
+            {
+              "id": "c",
+              "text": "`\"10\" - 5` gây ra `TypeError`.",
+              "statement": "`\"10\" - 5` gây ra `TypeError`."
+            },
+            {
+              "id": "d",
+              "text": "`[10, 20, 30][-4]` chạy bình thường và trả về `10`.",
+              "statement": "`[10, 20, 30][-4]` chạy bình thường và trả về `10`."
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "question": "Xét cấu trúc bắt lỗi `try ... except`:",
+          "context": "Xét cấu trúc bắt lỗi `try ... except`:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Khối `try` chứa đoạn mã có khả năng phát sinh ngoại lệ (như nhập liệu hoặc chia).",
+              "statement": "Khối `try` chứa đoạn mã có khả năng phát sinh ngoại lệ (như nhập liệu hoặc chia)."
+            },
+            {
+              "id": "b",
+              "text": "Nếu khối `try` chạy thành công không lỗi thì khối `except` được bỏ qua.",
+              "statement": "Nếu khối `try` chạy thành công không lỗi thì khối `except` được bỏ qua."
+            },
+            {
+              "id": "c",
+              "text": "Có thể chỉ định rõ mã lỗi cần bắt như `except ZeroDivisionError:` hoặc `except ValueError:`.",
+              "statement": "Có thể chỉ định rõ mã lỗi cần bắt như `except ZeroDivisionError:` hoặc `except ValueError:`."
+            },
+            {
+              "id": "d",
+              "text": "Khối `try ... except` có thể tự động sửa mọi lỗi cú pháp `SyntaxError` trong cùng tệp.",
+              "statement": "Khối `try ... except` có thể tự động sửa mọi lỗi cú pháp `SyntaxError` trong cùng tệp."
+            }
+          ]
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "question": "Cho `s = \"Python\"`. Chỉ số dương NHỎ NHẤT làm `s[i]` phát sinh `IndexError` là số mấy?"
+        },
+        {
+          "id": 2,
+          "question": "Đoạn mã:\n```python\ntry:\n    k = 20 // 0\nexcept ZeroDivisionError:\n    k = -1\nprint(k + 10)\n```in ra bao nhiêu?"
+        },
+        {
+          "id": 3,
+          "question": "Đoạn mã có lỗi off-by-one: `s = 0; for i in range(1, 5): s += i` (muốn tính 1+2+3+4+5). Kết quả sai bị thiếu bao nhiêu đơn vị so với 15?"
+        },
+        {
+          "id": 4,
+          "question": "Trong 4 câu lệnh: `x = 1/0`, `x = a + 1` (a chưa tạo), `x = [1][2]`, `x = 'a' + 2`, có bao nhiêu câu lệnh phát sinh `NameError`?"
+        }
+      ]
+    }
+  }
+}

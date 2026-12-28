@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "exam": {
+    "id": 171,
+    "title": "ÔN TẬP GIỮA HỌC KỲ 1 - TOÁN HỌC 10 (ĐỀ 1)",
+    "class_name": "TOÁN 10 (FPT)",
+    "duration": 30,
+    "target_score": "6.5",
+    "start_time_text": "Mở tự do",
+    "end_time_text": "Không giới hạn"
+  },
+  "stats": {
+    "total_candidates": 2,
+    "achieved_count": 2,
+    "top_score": "6.25/7",
+    "avg_score": "8.0"
+  },
+  "current_user_rank": null,
+  "leaderboard": [
+    {
+      "rank": 1,
+      "student_id": 1637,
+      "student_name": "N. H. MY",
+      "student_code": "HOANGMY",
+      "student_avatar": "",
+      "score": "6.25",
+      "max": 7,
+      "score_text": "6.25/7",
+      "duration_seconds": 489,
+      "duration_text": "08 phút 09 giây",
+      "submitted_at_text": "17:37 - 05/11/2026",
+      "target_achieved": true,
+      "is_current_user": false
+    },
+    {
+      "rank": 2,
+      "student_id": 1635,
+      "student_name": "N. B. BÌNH",
+      "student_code": "BINH",
+      "student_avatar": "assets/avatars/mascot_star.svg",
+      "score": "5.00",
+      "max": 7,
+      "score_text": "5/7",
+      "duration_seconds": 1141,
+      "duration_text": "19 phút 01 giây",
+      "submitted_at_text": "17:36 - 05/11/2026",
+      "target_achieved": true,
+      "is_current_user": false
+    }
+  ]
+}

@@ -1,0 +1,358 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 65,
+    "number": 16,
+    "number_label": "Đề số 16",
+    "lesson_type": "mock_exam",
+    "chapter_index": 0,
+    "category": "ÔN TẬP HỌC KỲ 1",
+    "title": "Đề ôn tập Cuối kỳ 1 - Vật lý 10 - Đề số 16",
+    "subtitle": "28 câu chuẩn Bộ GD&ĐT (40% Biết • 30% Hiểu • 30% Vận dụng) — 50 phút",
+    "theory_sections": [],
+    "method_types": [],
+    "sample_exercises": [],
+    "practice_exercises": [],
+    "homework": {
+      "essay_exercises": [],
+      "exam": null
+    },
+    "exam": {
+      "title": "Đề ôn tập Cuối kỳ 1 - Vật lý 10 - Đề số 16",
+      "time_limit_minutes": 50,
+      "mcq_points_per_question": 0.25,
+      "short_points_per_question": 0.25,
+      "mcq_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "question": "Tại sao không được phép vừa ăn uống vừa làm thí nghiệm trong phòng thực hành khoa học?",
+          "options": [
+            "Vì thức ăn làm hỏng dụng cụ đo.",
+            "Vì phòng thí nghiệm không có bàn ăn.",
+            "Vì đồ ăn làm tăng khối lượng của học sinh.",
+            "Vì thức ăn có thể bị nhiễm bụi hóa chất độc hại từ bàn hoặc dụng cụ thí nghiệm dẫn đến ngộ độc."
+          ]
+        },
+        {
+          "id": 102,
+          "question": "Ánh sáng truyền trong chân không với tốc độ $3\\cdot 10^8\\text{ m/s}$. Quãng đường ánh sáng đi được trong $5\\ \\mu\\text{s}$ bằng",
+          "options": [
+            "$150\\text{ m}$.",
+            "$15\\,000\\text{ m}$.",
+            "$1500\\text{ m}$.",
+            "$15\\text{ m}$."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 3,
+          "level": "Nhận biết",
+          "question": "Sai số tuyệt đối của phép đo được xác định bằng công thức nào?",
+          "options": [
+            "$\\Delta A = \\bar{A} - \\Delta A_{dc}$.",
+            "$\\Delta A = \\overline{\\Delta A} + \\Delta A_{dc}$.",
+            "$\\Delta A = \\overline{\\Delta A} \\times \\Delta A_{dc}$.",
+            "$\\Delta A = \\frac{\\overline{\\Delta A}}{\\Delta A_{dc}}$."
+          ]
+        },
+        {
+          "id": 4,
+          "level": "Hiểu",
+          "question": "Khi ghi chữ số 0 ở cuối số thập phân, ví dụ $4,50\\text{ m}$ khác với $4,5\\text{ m}$ ở điểm nào?",
+          "options": [
+            "$4,5\\text{ m}$ chính xác hơn $4,50\\text{ m}$.",
+            "$4,50\\text{ m}$ là sai quy tắc toán học.",
+            "$4,50\\text{ m}$ thể hiện phép đo có độ chính xác đến hàng phần trăm mét ($1\\text{ cm}$), chính xác hơn $4,5\\text{ m}$.",
+            "Hai cách viết hoàn toàn không có gì khác nhau trong khoa học."
+          ]
+        },
+        {
+          "level": "Hiểu",
+          "question": "Một vật bắt đầu chuyển động từ điểm $O$ đến điểm $A$, sau đó quay trở về điểm $B$ trên trục tọa độ $Ox$ (hình vẽ). Quãng đường đi được và độ dịch chuyển của vật tương ứng bằng",
+          "image": "assets/vatly10/ck1/ck1_truc_o_a_b.png",
+          "options": [
+            "2 m; -2 m.",
+            "2 m; 2 m.",
+            "8 m; -8 m.",
+            "8 m; -2 m."
+          ],
+          "id": 5
+        },
+        {
+          "id": 6,
+          "level": "Nhận biết",
+          "question": "Tốc độ trung bình của một vật chuyển động được tính bằng công thức nào sau đây?",
+          "options": [
+            "$v_{tb} = \\frac{s}{t}$ với $s$ là quãng đường, $t$ là thời gian chuyển động.",
+            "$v_{tb} = \\frac{d}{t}$ với $d$ là độ dịch chuyển.",
+            "$v_{tb} = s \\cdot t$.",
+            "$v_{tb} = \\frac{t}{s}$."
+          ]
+        },
+        {
+          "id": 7,
+          "question": "Một người chạy bộ đúng $1$ vòng quanh một sân vận động hình tròn bán kính $50\\text{ m}$ mất $62{,}8\\text{ s}$. Tốc độ trung bình của người đó là (lấy $\\pi \\approx 3{,}14$):",
+          "options": [
+            "$10\\text{ m/s}$.",
+            "$5\\text{ m/s}$.",
+            "$0\\text{ m/s}$.",
+            "$2{,}5\\text{ m/s}$."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 108,
+          "question": "Trong chuyển động thẳng đều, đại lượng nào không đổi theo thời gian?",
+          "options": [
+            "Toạ độ.",
+            "Vận tốc.",
+            "Quãng đường.",
+            "Độ dịch chuyển."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 109,
+          "question": "Từ độ cao $3{,}2\\text{ m}$, một vật được ném ngang với tốc độ $5\\text{ m/s}$. Bỏ qua sức cản không khí, lấy $g = 10\\text{ m/s}^2$. Tầm xa của vật bằng",
+          "options": [
+            "$16\\text{ m}$.",
+            "$4\\text{ m}$.",
+            "$2{,}83\\text{ m}$.",
+            "$8\\text{ m}$."
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 110,
+          "question": "Một xe máy tăng tốc đều từ $2\\text{ m/s}$ lên $12\\text{ m/s}$ trong $5\\text{ s}$. Gia tốc của xe bằng",
+          "options": [
+            "$2{,}5\\text{ m/s}^2$.",
+            "$10\\text{ m/s}^2$.",
+            "$3{,}1\\text{ m/s}^2$.",
+            "$2\\text{ m/s}^2$."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 111,
+          "question": "Một quả bóng được ném ngang với tốc độ $30\\text{ m/s}$. Bỏ qua sức cản không khí, lấy $g = 10\\text{ m/s}^2$. Tốc độ của bóng sau $4\\text{ s}$ bằng",
+          "options": [
+            "$30\\text{ m/s}$.",
+            "$70\\text{ m/s}$.",
+            "$40\\text{ m/s}$.",
+            "$50\\text{ m/s}$."
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 112,
+          "question": "Một người đi thẳng $200\\text{ m}$ về phía Đông rồi quay lại đi $60\\text{ m}$ về phía Tây. Độ lớn độ dịch chuyển của người đó bằng",
+          "options": [
+            "$140\\text{ m}$.",
+            "$60\\text{ m}$.",
+            "$260\\text{ m}$.",
+            "$200\\text{ m}$."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 113,
+          "question": "Một ô tô đang chạy với tốc độ $12\\text{ m/s}$ thì hãm phanh, chuyển động chậm dần đều với gia tốc có độ lớn $3\\text{ m/s}^2$. Quãng đường ô tô đi thêm đến khi dừng bằng",
+          "options": [
+            "$24\\text{ m}$.",
+            "$4\\text{ m}$.",
+            "$36\\text{ m}$.",
+            "$48\\text{ m}$."
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 114,
+          "question": "Một vật khối lượng $5\\text{ kg}$ tăng tốc đều từ $2\\text{ m/s}$ đến $8\\text{ m/s}$ trong $3\\text{ s}$. Hợp lực tác dụng lên vật có độ lớn bằng",
+          "options": [
+            "$17{,}67\\text{ N}$.",
+            "$30\\text{ N}$.",
+            "$13{,}83\\text{ N}$.",
+            "$10\\text{ N}$."
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 115,
+          "question": "Một lực $60\\text{ N}$ tác dụng lên vật có trục quay cố định, cánh tay đòn của lực dài $15\\text{ cm}$. Moment của lực đối với trục quay bằng",
+          "options": [
+            "$900\\text{ N·m}$.",
+            "$9\\text{ N·m}$.",
+            "$400\\text{ N·m}$.",
+            "$90\\text{ N·m}$."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 116,
+          "question": "Một ngẫu lực gồm hai lực có cùng độ lớn $8\\text{ N}$, khoảng cách giữa hai giá là $30\\text{ cm}$. Moment của ngẫu lực bằng",
+          "options": [
+            "$240\\text{ N·m}$.",
+            "$4{,}8\\text{ N·m}$.",
+            "$2{,}4\\text{ N·m}$.",
+            "$1{,}2\\text{ N·m}$."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "level": "Vận dụng",
+          "question": "Một chiếc xe có khối lượng $1200\\text{ kg}$ tăng tốc thẳng từ trạng thái nghỉ nhờ một lực kéo không đổi $2400\\text{ N}$ (bỏ qua mọi ma sát). Tốc độ của xe sau $8\\text{ s}$ là",
+          "options": [
+            "8 m/s.",
+            "0,4 m/s.",
+            "1,6 m/s.",
+            "16 m/s."
+          ],
+          "id": 17
+        },
+        {
+          "level": "Nhận biết",
+          "question": "Chọn phát biểu đúng về định luật III Newton?",
+          "options": [
+            "Khi vật A tác dụng lên vật B một lực, vật B tác dụng lại vật A một lực trực đối thỏa mãn $\\vec{F}_{AB} + \\vec{F}_{BA} = \\vec{0}$.",
+            "Khi vật A tác dụng lên vật B một lực, vật B cũng tác dụng lại vật A một lực; hai lực này trực đối: $\\vec{F}_{AB} = \\vec{F}_{BA}$.",
+            "Khi vật A tác dụng lên vật B một lực thì vật B không tác dụng lực nào lại vật A.",
+            "Khi vật A tác dụng lên vật B một lực, vật B cũng tác dụng lại vật A một lực; hai lực này là hai lực cân bằng."
+          ],
+          "id": 18
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 101,
+          "level": "Nhận biết",
+          "question": "Khi sử dụng thiết bị điện trong phòng thực hành:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Phải kiểm tra điện áp định mức của thiết bị trước khi cắm nguồn."
+            },
+            {
+              "id": "b",
+              "text": "Có thể thay đổi dây nối khi mạch đang có điện áp cao."
+            },
+            {
+              "id": "c",
+              "text": "Tay phải khô khi thao tác với ổ cắm và công tắc."
+            },
+            {
+              "id": "d",
+              "text": "Dây điện bị hở lõi cần được báo giáo viên và không sử dụng."
+            }
+          ]
+        },
+        {
+          "id": 102,
+          "level": "Vận dụng",
+          "question": "Một ô tô bắt đầu chuyển động thẳng nhanh dần đều từ trạng thái nghỉ, sau $8\\text{ s}$ đạt vận tốc $20\\text{ m/s}$:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Gia tốc của ô tô là $2{,}5\\text{ m/s}^2$."
+            },
+            {
+              "id": "b",
+              "text": "Quãng đường đi được trong thời gian đó là $160\\text{ m}$."
+            },
+            {
+              "id": "c",
+              "text": "Ở nửa thời gian đầu, ô tô đi được $20\\text{ m}$."
+            },
+            {
+              "id": "d",
+              "text": "Tốc độ trung bình trong thời gian đó là $10\\text{ m/s}$."
+            }
+          ]
+        },
+        {
+          "id": 103,
+          "level": "Vận dụng",
+          "question": "Một viên bi được ném ngang từ độ cao $1{,}8\\text{ m}$ với tốc độ $4\\text{ m/s}$. Bỏ qua sức cản không khí, lấy $g = 10\\text{ m/s}^2$:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Nếu ném nhanh gấp đôi thì thời gian rơi là $1{,}2\\text{ s}$."
+            },
+            {
+              "id": "b",
+              "text": "Tầm xa của viên bi là $2{,}4\\text{ m}$."
+            },
+            {
+              "id": "c",
+              "text": "Khi chạm đất, thành phần vận tốc theo phương ngang bằng 0."
+            },
+            {
+              "id": "d",
+              "text": "Tốc độ khi chạm đất là $10\\text{ m/s}$."
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "level": "Vận dụng",
+          "question": "Một ô tô đang chuyển động thẳng đều với vận tốc $36\\text{ km/h}$ thì tăng tốc nhanh dần đều. Trong giây thứ $3$ kể từ lúc tăng tốc, ô tô đi được quãng đường $15\\text{ m}$.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Vận tốc của ô tô lúc bắt đầu tăng tốc là $10\\text{ m/s}$."
+            },
+            {
+              "id": "b",
+              "text": "Gia tốc của ô tô trong giai đoạn tăng tốc bằng $2\\text{ m/s}^2$."
+            },
+            {
+              "id": "c",
+              "text": "Sau $5\\text{ s}$ kể từ lúc tăng tốc, vận tốc của ô tô đạt $20\\text{ m/s}$."
+            },
+            {
+              "id": "d",
+              "text": "Quãng đường ô tô đi được trong $3\\text{ s}$ đầu tiên kể từ lúc tăng tốc là $42\\text{ m}$."
+            }
+          ]
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 101,
+          "question": "Kết quả đo chiều dài một vật là $l = 50 \\pm 0{,}2\\text{ cm}$. Sai số tỉ đối của phép đo bằng bao nhiêu phần trăm?",
+          "level": "Hiểu"
+        },
+        {
+          "id": 2,
+          "question": "Hai ô tô chuyển động thẳng đều trên cùng một đường thẳng hướng về nhau với tốc độ lần lượt là 60 km/h và 40 km/h. Ban đầu hai xe cách nhau 150 km. Sau bao nhiêu giờ thì hai xe gặp nhau?",
+          "unit": "giờ",
+          "level": "Nhận biết"
+        },
+        {
+          "id": 103,
+          "question": "Một xe đạp đi $900\\text{ m}$ về phía Bắc rồi rẽ đi $1200\\text{ m}$ về phía Đông. Độ lớn độ dịch chuyển của xe bằng bao nhiêu $\\text{m}$?",
+          "level": "Vận dụng"
+        },
+        {
+          "id": 104,
+          "question": "Đồ thị độ dịch chuyển – thời gian của một vật là đoạn thẳng nối điểm $(0\\text{ s};\\ 4\\text{ m})$ với điểm $(4\\text{ s};\\ 18\\text{ m})$. Vận tốc của vật bằng bao nhiêu $\\text{m/s}$?",
+          "level": "Hiểu"
+        },
+        {
+          "level": "Nhận biết",
+          "question": "Hai lực đồng quy $\\vec{F}_1$ và $\\vec{F}_2$ vuông góc với nhau tác dụng tại điểm $O$ như hình vẽ, với $F_1 = 9\\text{ N}$ và $F_2 = 12\\text{ N}$. Độ lớn của hợp lực bằng bao nhiêu niutơn?",
+          "image": "assets/vatly10/ck1/ck1_svg_sa_force_9_12.svg?v=1798279507",
+          "id": 5
+        },
+        {
+          "level": "Vận dụng",
+          "question": "Một ô tô khối lượng $1000\\text{ kg}$ tăng tốc đều từ trạng thái nghỉ lên tốc độ $20\\text{ m/s}$ trong thời gian $10\\text{ s}$ (bỏ qua mọi lực cản). Độ lớn lực kéo tác dụng lên ô tô là bao nhiêu niutơn?",
+          "id": 6
+        }
+      ]
+    }
+  },
+  "media": null,
+  "pass_score": 7.5
+}

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Cá Mập Đu Đu Đu</title>
+    <link rel="stylesheet" href="/assets/fonts/fonts.css">
+    <link rel="stylesheet" href="assets/game.css">
+    <link rel="stylesheet" href="/assets/academy/arcade-games.css">
+<meta data-osh-rid="01MASJRZPG30NMV7PD1MHKVZF7" data-osh-rid-cap="7a6551043dabef98e667ec2c7b636a366b053ebfd76a4dc5cfee182419bc776e"></head>
+<body class="typing-game">
+<main class="tg-main">
+    <header class="tg-top">
+        <h1>Cá Mập Đu Đu Đu</h1>
+        <div class="tg-controls">
+            <div class="tg-segment" role="group" aria-label="Ngôn ngữ">
+                <button class="selected" data-game-lang="vi" type="button" aria-pressed="true">Tiếng Việt</button>
+                <button data-game-lang="en" type="button" aria-pressed="false">English</button>
+            </div>
+            <button id="imeButton" class="tg-chip camap-ime" type="button" aria-pressed="false">E</button>
+            <button id="soundButton" class="tg-chip" type="button" aria-pressed="false" aria-label="Âm thanh" title="Âm thanh"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h4l5-5v16l-5-5H3zM16 8a6 6 0 0 1 0 8M19 5a10 10 0 0 1 0 14"/></svg></button>
+        </div>
+    </header>
+    <div id="notice" class="tg-notice" role="status" aria-live="polite" hidden></div>
+
+    <section id="playArea" class="cm-play" aria-label="Biển cá mập">
+        <dl class="cm-hud">
+            <div><dt>Điểm</dt><dd id="scoreLabel">0</dd></div>
+            <div><dt>Đợt</dt><dd id="waveLabel">1</dd></div>
+            <div><dt>Mạng</dt><dd id="livesLabel" class="cm-lives">3</dd></div>
+            <div><dt>Combo</dt><dd id="comboLabel">0</dd></div>
+            <div><dt>WPM</dt><dd id="wpmLabel">0</dd></div>
+        </dl>
+        <div id="stage" class="cm-stage">
+            <canvas id="sea" aria-label="Biển: cá mập mang chữ bơi về phía thuyền. Gõ chữ trên lưng cá mập để hạ nó.">Trình duyệt cần hỗ trợ Canvas để chơi.</canvas>
+            <div id="overlay" class="cm-overlay">
+                <div class="cm-overlay-card">
+                    <button id="overlayClose" class="cm-overlay-close" type="button" aria-label="Đóng" title="Đóng (Esc)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M6 18L18 6"/></svg></button>
+                    <h2 id="overlayTitle">Sẵn sàng?</h2>
+                    <p id="overlayText"></p>
+                    <dl id="overlayStats" class="cm-stats" hidden>
+                        <div><dt>Điểm</dt><dd id="statScore">0</dd></div>
+                        <div><dt>Đợt</dt><dd id="statWave">1</dd></div>
+                        <div><dt>Cá mập</dt><dd id="statKills">0</dd></div>
+                        <div><dt>WPM</dt><dd id="statWpm">0</dd></div>
+                        <div><dt>Chính xác</dt><dd id="statAccuracy">0%</dd></div>
+                    </dl>
+                    <p id="saveStatus" class="cm-save" role="status" aria-live="polite"></p>
+                    <button id="startButton" class="tg-primary" type="button">Bắt đầu</button>
+                </div>
+            </div>
+            <div id="banner" class="cm-banner" aria-hidden="true" hidden></div>
+        </div>
+        <div class="cm-input-row">
+            <label class="tg-visually-hidden" for="typeInput">Gõ chữ trên lưng cá mập</label>
+            <input id="typeInput" class="tg-input" type="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="send" placeholder="Gõ chữ trên lưng cá mập">
+            <span id="targetLabel" class="cm-target">Chưa ngắm</span>
+            <button id="resignButton" class="tg-chip cm-resign" type="button" hidden>Nhận thua</button>
+            <button id="fullButton" class="tg-chip cm-full" type="button" aria-pressed="false" title="Toàn màn hình" aria-label="Toàn màn hình"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg></button>
+        </div>
+    </section>
+</main>
+<script type="module" src="assets/app.js"></script>
+</body>
+</html>

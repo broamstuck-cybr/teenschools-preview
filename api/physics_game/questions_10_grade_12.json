@@ -1,0 +1,486 @@
+{
+  "status": "success",
+  "game": "VẬT LÝ VƯƠNG",
+  "mode": 10,
+  "grade": "12",
+  "questions": [
+    {
+      "id": 306,
+      "grade": 12,
+      "level": 1,
+      "topic": "Vật lý 12 - Định luật Boyle",
+      "question": "Trong quá trình đẳng nhiệt của một lượng khí lí tưởng xác định, áp suất p và thể tích V liên hệ theo hệ thức:",
+      "options": {
+        "A": "p / V = hằng số",
+        "B": "p · V = hằng số",
+        "C": "p + V = hằng số",
+        "D": "p · V² = hằng số"
+      },
+      "answer": "B",
+      "explanation": "Định luật Boyle: Ở nhiệt độ không đổi, áp suất của một lượng khí xác định tỉ lệ nghịch với thể tích (p₁V₁ = p₂V₂).",
+      "newton_hint": "Nén pít-tông giảm thể tích đi một nửa thì áp suất khí bên trong tăng gấp đôi."
+    },
+    {
+      "id": 309,
+      "grade": 12,
+      "level": 1,
+      "topic": "Vật lý 12 - Hạt nhân nguyên tử",
+      "question": "Hạt nhân nguyên tử cấu tạo từ các hạt nào?",
+      "options": {
+        "A": "Proton và neutron (gọi chung là nucleon)",
+        "B": "Neutron và electron",
+        "C": "Proton và electron",
+        "D": "Chỉ có proton"
+      },
+      "answer": "A",
+      "explanation": "Hạt nhân gồm Z proton mang điện dương và (A - Z) neutron trung hòa điện, gọi chung là các nucleon.",
+      "newton_hint": "Proton mang điện dương cùng với neutron trung hòa tạo nên khối nhân trung tâm."
+    },
+    {
+      "id": 308,
+      "grade": 12,
+      "level": 1,
+      "topic": "Vật lý 12 - Cảm ứng từ",
+      "question": "Trong hệ SI, đơn vị đo cảm ứng từ B là:",
+      "options": {
+        "A": "Vôn (V)",
+        "B": "Vê-be (Wb)",
+        "C": "Tesla (T)",
+        "D": "Ampe (A)"
+      },
+      "answer": "C",
+      "explanation": "Cảm ứng từ B đặc trưng cho từ trường về phương diện tác dụng lực từ, có đơn vị là Tesla (T).",
+      "newton_hint": "Đơn vị đặt theo tên nhà phát minh vĩ đại Nikola Tesla."
+    },
+    {
+      "id": 302,
+      "grade": 12,
+      "level": 1,
+      "topic": "Vật lý 12 - Định luật I nhiệt động lực học",
+      "question": "Biểu thức của Định luật I nhiệt động lực học (ΔU = A + Q) trong trường hợp vật nhận nhiệt lượng và sinh công có quy ước dấu nào sau đây?",
+      "options": {
+        "A": "Q < 0 và A < 0",
+        "B": "Q < 0 và A > 0",
+        "C": "Q > 0 và A > 0",
+        "D": "Q > 0 và A < 0"
+      },
+      "answer": "D",
+      "explanation": "Theo quy ước dấu: vật nhận nhiệt thì Q > 0, vật thực hiện (sinh) công thì A < 0.",
+      "newton_hint": "Nhận vào thì dương (+), phát ra hoặc tiêu hao đi (sinh công) thì âm (-)."
+    },
+    {
+      "id": 319,
+      "grade": 12,
+      "level": 2,
+      "topic": "Vật lý 12 - Quy tắc bàn tay trái",
+      "question": "Để xác định chiều của lực từ tác dụng lên đoạn dây dẫn thẳng mang dòng điện đặt trong từ trường đều, ta sử dụng:",
+      "options": {
+        "A": "Quy tắc vặn đinh ốc",
+        "B": "Quy tắc bàn tay trái",
+        "C": "Quy tắc nắm tay phải",
+        "D": "Định luật Coulomb"
+      },
+      "answer": "B",
+      "explanation": "Quy tắc bàn tay trái: Đặt bàn tay trái sao cho các đường sức từ hướng vào lòng bàn tay, chiều từ cổ tay đến ngón giữa chỉ chiều dòng điện, ngón cái choãi 90° chỉ chiều lực từ.",
+      "newton_hint": "Lòng bàn tay trái hứng các đường sức từ, ngón cái choãi ra chỉ chiều lực từ."
+    },
+    {
+      "id": 313,
+      "grade": 12,
+      "level": 2,
+      "topic": "Vật lý 12 - Lực từ lên dây dẫn",
+      "question": "Độ lớn lực từ F tác dụng lên đoạn dây dẫn thẳng chiều dài l mang dòng điện I đặt trong từ trường đều B hợp với vectơ cảm ứng từ góc θ là:",
+      "options": {
+        "A": "F = B·l·sinθ / I",
+        "B": "F = B·I·l·sinθ",
+        "C": "F = B·I / (l·sinθ)",
+        "D": "F = B·I·l·cosθ"
+      },
+      "answer": "B",
+      "explanation": "Lực từ tác dụng lên đoạn dây mang dòng điện: F = B·I·l·sinθ (cực đại khi θ = 90° và bằng 0 khi dây song song từ trường).",
+      "newton_hint": "Mẹo nhớ 'BỊ LỬA SIN': F = B·I·l·sinθ."
+    },
+    {
+      "id": 316,
+      "grade": 12,
+      "level": 2,
+      "topic": "Vật lý 12 - Độ hụt khối",
+      "question": "Độ hụt khối Δm của hạt nhân nguyên tử Z_A_X cấu tạo từ Z proton và (A - Z) neutron là:",
+      "options": {
+        "A": "Δm = Z·mp + A·mn",
+        "B": "Δm = mhn - Z·mp",
+        "C": "Δm = (A + Z)·mp - mhn",
+        "D": "Δm = Z·mp + (A - Z)·mn - mhn"
+      },
+      "answer": "D",
+      "explanation": "Độ hụt khối: Δm = [Z·mp + (A - Z)·mn] - mhn > 0, chuyển hóa thành năng lượng liên kết hạt nhân.",
+      "newton_hint": "Tổng khối lượng các hạt tự do trừ đi khối lượng thực tế khi chúng dính thành hạt nhân."
+    },
+    {
+      "id": 322,
+      "grade": 12,
+      "level": 2,
+      "topic": "Vật lý 12 - Áp suất chất khí",
+      "question": "Theo mô hình động học phân tử chất khí, áp suất khí tác dụng lên thành bình (với mật độ phân tử μ, khối lượng phân tử m và trung bình bình phương tốc độ v̄²) là:",
+      "options": {
+        "A": "p = (1/2)·μ·m·v̄²",
+        "B": "p = μ·m·v̄²",
+        "C": "p = (2/3)·μ·m·v̄²",
+        "D": "p = (1/3)·μ·m·v̄²"
+      },
+      "answer": "D",
+      "explanation": "Áp suất chất khí theo mô hình động học phân tử: p = (1/3)·μ·m·v̄² = (2/3)·μ·Eđ.",
+      "newton_hint": "Các phân tử chuyển động hỗn loạn theo 3 phương không gian Ox, Oy, Oz nên có hệ số 1/3."
+    },
+    {
+      "id": 324,
+      "grade": 12,
+      "level": 3,
+      "topic": "Vật lý 12 - Định luật I nhiệt động lực học",
+      "question": "Một khối khí nhận nhiệt lượng Q = 100 J và giãn nở thực hiện công 60 J đẩy pit-tông. Độ biến thiên nội năng ΔU của khối khí là:",
+      "options": {
+        "A": "+40 J",
+        "B": "+160 J",
+        "C": "-40 J",
+        "D": "+60 J"
+      },
+      "answer": "A",
+      "explanation": "Theo Định luật I NĐLH: ΔU = Q + A = 100 + (-60) = +40 J (khí nhận nhiệt Q > 0, thực hiện công A = -60 J < 0).",
+      "newton_hint": "Khí nhận 100 J nhưng đã dùng 60 J để thực hiện công đẩy pit-tông nên nội năng tăng thêm 40 J."
+    },
+    {
+      "id": 329,
+      "grade": 12,
+      "level": 3,
+      "topic": "Vật lý 12 - Nhiệt nóng chảy & đun nước",
+      "question": "Cần cung cấp nhiệt lượng bao nhiêu để làm nóng chảy hoàn toàn 200 g nước đá ở 0 °C (biết nhiệt nóng chảy riêng của nước đá λ = 3,34·10⁵ J/kg)?",
+      "options": {
+        "A": "33,4 kJ",
+        "B": "66,8 kJ",
+        "C": "16,7 kJ",
+        "D": "668 kJ"
+      },
+      "answer": "B",
+      "explanation": "Đổi m = 200 g = 0,2 kg. Nhiệt lượng Q = λ·m = 3,34·10⁵ · 0,2 = 66 800 J = 66,8 kJ.",
+      "newton_hint": "Đổi 200 g = 0,2 kg rồi nhân với 334 kJ/kg."
+    }
+  ],
+  "backup_pool": {
+    "easy": [
+      {
+        "id": 301,
+        "grade": 12,
+        "level": 1,
+        "topic": "Vật lý 12 - Thang nhiệt độ Kelvin",
+        "question": "Hệ thức liên hệ giữa nhiệt độ theo thang Kelvin (T) và nhiệt độ theo thang Celsius (t) (làm tròn) là:",
+        "options": {
+          "A": "T (K) = t (°C) / 273",
+          "B": "T (K) = t (°C) - 273",
+          "C": "T (K) = 273 · t (°C)",
+          "D": "T (K) = t (°C) + 273"
+        },
+        "answer": "D",
+        "explanation": "Ở điều kiện chuẩn, 0 °C ứng với 273 K (chính xác 273,15 K), nên T (K) = t (°C) + 273.",
+        "newton_hint": "Nhiệt độ không tuyệt đối 0 K ứng với -273 °C, nên luôn cộng thêm 273 khi đổi từ độ C sang Kelvin."
+      },
+      {
+        "id": 303,
+        "grade": 12,
+        "level": 1,
+        "topic": "Vật lý 12 - Nhiệt dung riêng",
+        "question": "Đơn vị đo nhiệt dung riêng c của một chất trong hệ SI là:",
+        "options": {
+          "A": "J/(kg·K)",
+          "B": "J/kg",
+          "C": "J/K",
+          "D": "J·kg/K"
+        },
+        "answer": "A",
+        "explanation": "Từ công thức Q = m·c·ΔT => c = Q / (m·ΔT), nên đơn vị SI của nhiệt dung riêng là J/(kg·K).",
+        "newton_hint": "Nhiệt dung riêng là nhiệt lượng (J) cần để 1 kg chất tăng thêm 1 K."
+      },
+      {
+        "id": 310,
+        "grade": 12,
+        "level": 1,
+        "topic": "Vật lý 12 - Cảm ứng điện từ",
+        "question": "Dòng điện cảm ứng xuất hiện trong một mạch dây dẫn kín khi nào?",
+        "options": {
+          "A": "Từ thông qua diện tích giới hạn bởi mạch biến thiên theo thời gian",
+          "B": "Mạch nối với tụ điện đã tích đầy điện",
+          "C": "Mạch đặt song song với các đường sức từ không đổi",
+          "D": "Mạch đứng yên trong từ trường đều không đổi"
+        },
+        "answer": "A",
+        "explanation": "Hiện tượng cảm ứng điện từ: Dòng điện cảm ứng xuất hiện trong mạch kín bất cứ khi nào từ thông qua mạch biến thiên.",
+        "newton_hint": "Từ khóa quyết định là sự biến thiên (tăng hoặc giảm) của từ thông qua khung dây."
+      },
+      {
+        "id": 311,
+        "grade": 12,
+        "level": 1,
+        "topic": "Vật lý 12 - Định luật Charles",
+        "question": "Trong quá trình đẳng áp của một lượng khí lí tưởng xác định, thể tích V và nhiệt độ tuyệt đối T (K) liên hệ theo:",
+        "options": {
+          "A": "V tỉ lệ nghịch với T (V · T = hằng số)",
+          "B": "V không phụ thuộc vào T",
+          "C": "V tỉ lệ thuận với T²",
+          "D": "V tỉ lệ thuận với T (V / T = hằng số)"
+        },
+        "answer": "D",
+        "explanation": "Định luật Charles: Ở áp suất không đổi, thể tích của một khối lượng khí xác định tỉ lệ thuận với nhiệt độ tuyệt đối T (V₁/T₁ = V₂/T₂).",
+        "newton_hint": "Khi đun nóng đẳng áp thì khối khí giãn nở tăng thể tích tỉ lệ thuận với nhiệt độ Kelvin."
+      },
+      {
+        "id": 305,
+        "grade": 12,
+        "level": 1,
+        "topic": "Vật lý 12 - Tia phóng xạ",
+        "question": "Tia phóng xạ nào sau đây có bản chất là chùm hạt mang điện tích dương (+2e)?",
+        "options": {
+          "A": "Tia gamma",
+          "B": "Tia beta trừ",
+          "C": "Tia X",
+          "D": "Tia alpha (⁴₂He)"
+        },
+        "answer": "D",
+        "explanation": "Tia alpha (α) là dòng hạt nhân Heli ⁴₂He mang điện tích dương +2e.",
+        "newton_hint": "Chính là hạt nhân Heli gồm 2 proton và 2 neutron."
+      },
+      {
+        "id": 312,
+        "grade": 12,
+        "level": 1,
+        "topic": "Vật lý 12 - Nhiệt nóng chảy riêng",
+        "question": "Nhiệt lượng Q cần cung cấp để làm nóng chảy hoàn toàn một vật rắn kết tinh có khối lượng m ở nhiệt độ nóng chảy (với nhiệt nóng chảy riêng λ) là:",
+        "options": {
+          "A": "Q = m / λ",
+          "B": "Q = λ · m",
+          "C": "Q = λ / m",
+          "D": "Q = λ · m²"
+        },
+        "answer": "B",
+        "explanation": "Nhiệt lượng làm nóng chảy hoàn toàn chất rắn ở nhiệt độ nóng chảy: Q = λ · m (đơn vị J).",
+        "newton_hint": "Khối lượng càng lớn thì cần cung cấp nhiệt lượng để làm tan chảy càng tỉ lệ thuận."
+      },
+      {
+        "id": 307,
+        "grade": 12,
+        "level": 1,
+        "topic": "Vật lý 12 - Sóng điện từ",
+        "question": "Sóng điện từ có tốc độ lan truyền trong chân không bằng:",
+        "options": {
+          "A": "1.5·10⁸ m/s",
+          "B": "3·10⁸ m/s",
+          "C": "Vô hạn",
+          "D": "340 m/s"
+        },
+        "answer": "B",
+        "explanation": "Sóng điện từ lan truyền trong chân không với tốc độ ánh sáng c ≈ 3·10⁸ m/s.",
+        "newton_hint": "Tốc độ tối thượng trong vũ trụ, bằng tốc độ ánh sáng 300.000 km mỗi giây."
+      }
+    ],
+    "medium": [
+      {
+        "id": 323,
+        "grade": 12,
+        "level": 2,
+        "topic": "Vật lý 12 - Máy biến áp",
+        "question": "Một máy biến áp lí tưởng có số vòng dây cuộn sơ cấp N1 = 1000 và thứ cấp N2 = 2000. Nếu đặt vào sơ cấp U1 = 110 V thì điện áp thứ cấp U2 là:",
+        "options": {
+          "A": "55 V",
+          "B": "110 V",
+          "C": "220 V",
+          "D": "440 V"
+        },
+        "answer": "C",
+        "explanation": "Công thức máy biến áp lí tưởng: U2 / U1 = N2 / N1 => U2 = 110 · (2000 / 1000) = 220 V.",
+        "newton_hint": "Số vòng dây tăng gấp đôi thì điện áp sinh ra ở cuộn thứ cấp cũng tăng gấp đôi lên 220 V."
+      },
+      {
+        "id": 318,
+        "grade": 12,
+        "level": 2,
+        "topic": "Vật lý 12 - Phương trình Clapeyron",
+        "question": "Phương trình Clapeyron cho n mol khí lí tưởng ở áp suất p, thể tích V và nhiệt độ tuyệt đối T (với hằng số khí lí tưởng R) là:",
+        "options": {
+          "A": "p · V · T = n · R",
+          "B": "p · T = n · R · V",
+          "C": "p / V = n · R · T",
+          "D": "p · V = n · R · T"
+        },
+        "answer": "D",
+        "explanation": "Phương trình Clapeyron (phương trình trạng thái khí lí tưởng): p·V = n·R·T (với R ≈ 8,31 J/(mol·K)).",
+        "newton_hint": "Công thức kinh điển của khí lí tưởng: p·V = n·R·T."
+      },
+      {
+        "id": 320,
+        "grade": 12,
+        "level": 2,
+        "topic": "Vật lý 12 - Định luật Faraday cảm ứng điện từ",
+        "question": "Độ lớn suất điện động cảm ứng xuất hiện trong một khung dây gồm N vòng khi từ thông qua mỗi vòng biến thiên một lượng ΔΦ trong khoảng thời gian Δt là:",
+        "options": {
+          "A": "|e_c| = N · |ΔΦ · Δt|",
+          "B": "|e_c| = N · Δt / |ΔΦ|",
+          "C": "|e_c| = N · |ΔΦ / Δt|",
+          "D": "|e_c| = |ΔΦ / Δt| / N"
+        },
+        "answer": "C",
+        "explanation": "Định luật Faraday: Độ lớn suất điện động cảm ứng tỉ lệ với tốc độ biến thiên từ thông qua mạch: |e_c| = N·|ΔΦ / Δt|.",
+        "newton_hint": "Từ thông biến thiên càng nhanh (Δt càng nhỏ) và càng nhiều vòng dây (N lớn) thì suất điện động càng lớn."
+      },
+      {
+        "id": 314,
+        "grade": 12,
+        "level": 2,
+        "topic": "Vật lý 12 - Định luật Lenz",
+        "question": "Theo định luật Lenz, dòng điện cảm ứng xuất hiện trong mạch kín có chiều sao cho từ trường do nó sinh ra có tác dụng:",
+        "options": {
+          "A": "Làm tăng gấp đôi từ thông ban đầu",
+          "B": "Chống lại sự biến thiên của từ thông ban đầu qua mạch",
+          "C": "Luôn vuông góc với mặt phẳng khung dây theo chiều kim đồng hồ",
+          "D": "Luôn cùng chiều với từ trường ban đầu"
+        },
+        "answer": "B",
+        "explanation": "Định luật Lenz khẳng định từ trường cảm ứng luôn chống lại nguyên nhân (sự tăng hay giảm từ thông) đã sinh ra nó.",
+        "newton_hint": "Từ thông tăng thì từ trường cảm ứng chống lại (ngược chiều); từ thông giảm thì chống sự giảm (cùng chiều)."
+      },
+      {
+        "id": 317,
+        "grade": 12,
+        "level": 2,
+        "topic": "Vật lý 12 - Từ thông",
+        "question": "Đơn vị đo từ thông Φ trong hệ SI là gì?",
+        "options": {
+          "A": "Henry (H)",
+          "B": "Tesla (T)",
+          "C": "Ampe (A)",
+          "D": "Vê-be (Wb)"
+        },
+        "answer": "D",
+        "explanation": "Từ thông Φ = B·S·cosα có đơn vị là Vê-be (Wb), với 1 Wb = 1 T·m².",
+        "newton_hint": "Đơn vị viết tắt là Wb, đặt theo tên nhà vật lý người Đức Wilhelm Weber."
+      },
+      {
+        "id": 315,
+        "grade": 12,
+        "level": 2,
+        "topic": "Vật lý 12 - Động năng phân tử khí",
+        "question": "Động năng tịnh tiến trung bình của một phân tử khí lí tưởng ở nhiệt độ tuyệt đối T (với hằng số Boltzmann k) được tính bằng:",
+        "options": {
+          "A": "Eđ = (3/2)·k·T",
+          "B": "Eđ = (3/2)·R·T",
+          "C": "Eđ = 3·k·T",
+          "D": "Eđ = (1/2)·k·T"
+        },
+        "answer": "A",
+        "explanation": "Theo thuyết động học phân tử chất khí: động năng tịnh tiến trung bình của mỗi phân tử khí chỉ phụ thuộc nhiệt độ tuyệt đối T theo công thức Eđ = (3/2)·k·T.",
+        "newton_hint": "Hệ số là 3/2 nhân hằng số Boltzmann k và nhiệt độ Kelvin T."
+      }
+    ],
+    "hard": [
+      {
+        "id": 330,
+        "grade": 12,
+        "level": 3,
+        "topic": "Vật lý 12 - Truyền tải điện năng",
+        "question": "Để giảm hao phí do tỏa nhiệt trên đường dây truyền tải điện đi 100 lần, ta cần tăng điện áp ở đầu đường dây truyền tải lên:",
+        "options": {
+          "A": "1000 lần",
+          "B": "100 lần",
+          "C": "10 lần",
+          "D": "50 lần"
+        },
+        "answer": "C",
+        "explanation": "Công suất hao phí ΔP = P²·R / (U²·cos²φ) tỉ lệ nghịch với bình phương điện áp U². Muốn giảm ΔP đi 100 lần thì tăng U lên √100 = 10 lần.",
+        "newton_hint": "Vì hiệu điện thế nằm ở mẫu số có bình phương nên chỉ cần tăng 10 lần điện áp là hao phí giảm 100 lần!"
+      },
+      {
+        "id": 334,
+        "grade": 12,
+        "level": 3,
+        "topic": "Vật lý 12 - Phản ứng nhiệt hạch",
+        "question": "Phản ứng nhiệt hạch là quá trình tổng hợp hai hạt nhân nhẹ thành hạt nhân nặng hơn, phản ứng này có đặc điểm:",
+        "options": {
+          "A": "Tỏa ra năng lượng rất lớn trên một đơn vị khối lượng",
+          "B": "Hấp thụ năng lượng rất lớn",
+          "C": "Chỉ xảy ra ở nhiệt độ 0 Kelvin",
+          "D": "Sinh ra nhiều chất thải phóng xạ nguy hại hơn phân hạch"
+        },
+        "answer": "A",
+        "explanation": "Nhiệt hạch tỏa năng lượng khổng lồ trên một đơn vị khối lượng (lớn hơn nhiều so với phân hạch), là nguồn năng lượng của các ngôi sao và Mặt Trời.",
+        "newton_hint": "Nguồn năng lượng bất tận chiếu sáng các vì sao và Mặt Trời hàng tỉ năm qua."
+      },
+      {
+        "id": 328,
+        "grade": 12,
+        "level": 3,
+        "topic": "Vật lý 12 - Năng lượng liên kết riêng",
+        "question": "Đại lượng nào sau đây đặc trưng cho mức độ bền vững của một hạt nhân nguyên tử?",
+        "options": {
+          "A": "Số khối A",
+          "B": "Độ hụt khối Δm",
+          "C": "Năng lượng liên kết toàn phần",
+          "D": "Năng lượng liên kết riêng (trên mỗi nucleon)"
+        },
+        "answer": "D",
+        "explanation": "Năng lượng liên kết riêng ε = Wlk / A (năng lượng liên kết tính trên một nucleon) đặc trưng cho độ bền vững của hạt nhân.",
+        "newton_hint": "Hạt nhân có năng lượng liên kết riêng càng lớn thì càng bền vững, bền nhất là các hạt nhân ở giữa bảng tuần hoàn."
+      },
+      {
+        "id": 327,
+        "grade": 12,
+        "level": 3,
+        "topic": "Vật lý 12 - Lực từ tác dụng lên dây dẫn",
+        "question": "Một đoạn dây dẫn thẳng dài l = 0,5 m mang dòng điện I = 4 A đặt trong từ trường đều có cảm ứng từ B = 0,2 T sao cho dây hợp với đường sức từ một góc 30°. Độ lớn lực từ tác dụng lên đoạn dây là:",
+        "options": {
+          "A": "0,1 N",
+          "B": "0,2 N",
+          "C": "0,35 N",
+          "D": "0,4 N"
+        },
+        "answer": "B",
+        "explanation": "Độ lớn lực từ F = B·I·l·sin30° = 0,2 · 4 · 0,5 · 0,5 = 0,2 N.",
+        "newton_hint": "Thay số vào F = B·I·l·sin30° với sin30° = 0,5."
+      },
+      {
+        "id": 325,
+        "grade": 12,
+        "level": 3,
+        "topic": "Vật lý 12 - Chu kì bán rã",
+        "question": "Chất phóng xạ có chu kì bán rã T = 4 ngày. Sau 12 ngày, tỉ lệ phần trăm số hạt nhân chưa bị phân rã là:",
+        "options": {
+          "A": "25%",
+          "B": "6.25%",
+          "C": "12.5%",
+          "D": "50%"
+        },
+        "answer": "C",
+        "explanation": "Số chu kì t/T = 12/4 = 3 chu kì. Còn lại N = N₀ / 2³ = N₀ / 8 = 12.5%.",
+        "newton_hint": "Cứ 4 ngày giảm một nửa: 100% -> 50% -> 25% -> 12.5%."
+      },
+      {
+        "id": 331,
+        "grade": 12,
+        "level": 3,
+        "topic": "Vật lý 12 - Suất điện động cảm ứng",
+        "question": "Một khung dây dẫn phẳng gồm 100 vòng, diện tích mỗi vòng 20 cm² đặt vuông góc với từ trường đều. Trong thời gian 0,05 s, cảm ứng từ giảm đều từ 0,5 T về 0. Độ lớn suất điện động cảm ứng xuất hiện trong khung dây là:",
+        "options": {
+          "A": "1,0 V",
+          "B": "0,2 V",
+          "C": "2,0 V",
+          "D": "4,0 V"
+        },
+        "answer": "C",
+        "explanation": "Đổi S = 20 cm² = 20·10⁻⁴ m². Suất điện động |e_c| = N·S·|ΔB/Δt| = 100 · 20·10⁻⁴ · (0,5 / 0,05) = 0,2 · 10 = 2,0 V.",
+        "newton_hint": "Đổi 20 cm² = 2·10⁻³ m², nhân 100 vòng thành 0,2 m², rồi nhân tốc độ biến thiên từ trường 0,5 / 0,05 = 10 T/s."
+      }
+    ]
+  },
+  "guest_trial": {
+    "is_logged_in": false,
+    "plays_used": 1,
+    "max_plays": 1,
+    "limit_reached": true
+  }
+}

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" shape-rendering="geometricPrecision">
+  <!-- Symmetrical handles -->
+  <path d="M18 16H12.5C9.46 16 7 18.46 7 21.5C7 26.8 11.4 30.8 17.6 31.4" stroke="#B45309" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M46 16H51.5C54.54 16 57 18.46 57 21.5C57 26.8 52.6 30.8 46.4 31.4" stroke="#D9820B" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Cup base silhouette -->
+  <path d="M17 11C17 9.9 17.9 9 19 9H45C46.1 9 47 9.9 47 11V24C47 33.4 40.3 40.5 32 40.5C23.7 40.5 17 33.4 17 24V11Z" fill="#D9820B"/>
+  <!-- Illuminated right facet -->
+  <path d="M32 9H45C46.1 9 47 9.9 47 11V24C47 33.4 40.3 40.5 32 40.5V9Z" fill="#F6C149"/>
+  <!-- Crisp top lip band -->
+  <rect x="15" y="9" width="34" height="4.4" rx="2.2" fill="#FDE68A"/>
+  <!-- Tapered stem -->
+  <path d="M27.6 39.2H36.4L34.6 47.5H29.4L27.6 39.2Z" fill="#B45309"/>
+  <path d="M32 39.2H36.4L34.6 47.5H32V39.2Z" fill="#D9820B"/>
+  <!-- Stepped architectural pedestal -->
+  <rect x="23" y="47.2" width="18" height="4.6" rx="1.8" fill="#D9820B"/>
+  <rect x="32" y="47.2" width="9" height="4.6" rx="1.8" fill="#F6C149"/>
+  <rect x="18" y="51.6" width="28" height="5" rx="2.2" fill="#B45309"/>
+  <rect x="32" y="51.6" width="14" height="5" rx="2.2" fill="#D9820B"/>
+  <!-- Centered 4-point star negative-space highlight -->
+  <path d="M32 18.2L33.75 23.15L38.7 24.9L33.75 26.65L32 31.6L30.25 26.65L25.3 24.9L30.25 23.15L32 18.2Z" fill="#FEF3C7"/>
+</svg>

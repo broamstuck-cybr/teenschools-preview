@@ -1,0 +1,32 @@
+{
+  "success": true,
+  "progress": [],
+  "total_checkpoint": 0,
+  "max_checkpoint": 170,
+  "total_lessons": 17,
+  "unlocked_lessons": [
+    1,
+    2
+  ],
+  "trial_lesson_ids": [
+    1,
+    2
+  ],
+  "is_guest": true,
+  "chapter_start_lessons": [
+    1,
+    2
+  ],
+  "is_trial_ch1_only": true,
+  "pass_scores": {
+    "3": 8
+  },
+  "default_pass_score": 7.5,
+  "hw_pass_scores": {
+    "3": 7.5
+  },
+  "default_hw_pass_score": 7.5,
+  "hw_sample_allowed": {
+    "3": false
+  }
+}

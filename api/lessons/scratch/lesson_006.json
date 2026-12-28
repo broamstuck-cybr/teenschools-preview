@@ -1,0 +1,538 @@
+{
+  "id": 6,
+  "grade": "",
+  "source": "Tin học 4 - KNTT (Chủ đề F - Bài 14)",
+  "category": "Chương 2: Vòng lặp & Điều khiển",
+  "title": "Điều khiển nhân vật bằng bàn phím và chuột",
+  "subtitle": "Sự kiện khi bấm phím mũi tên, tương tác chuột và cảm biến định hướng",
+  "objectives": {
+    "knowledge": [
+      "Nắm được khối lệnh sự kiện \"khi bấm phím [...]\" trong nhóm Sự kiện.",
+      "Hiểu nguyên tắc điều khiển 4 hướng: Mũi tên lên (y tăng), Mũi tên xuống (y giảm), Mũi tên phải (x tăng), Mũi tên trái (x giảm).",
+      "Biết cách cho nhân vật hướng về phía con trỏ chuột."
+    ],
+    "skills": [
+      "Lập trình thành thạo kịch bản điều khiển nhân vật di chuyển 4 hướng bằng bàn phím.",
+      "Thiết lập kiểu xoay trái - phải để nhân vật không bị lộn ngược đầu khi quay sang trái.",
+      "Tạo trò chơi tương tác người chơi điều khiển nhân vật né chướng ngại vật."
+    ],
+    "attitude": [
+      "Thích thú khi biến chương trình thành một trò chơi điện tử tương tác thực thụ.",
+      "Rèn luyện phản xạ nhanh nhạy và tư duy phân tích sự kiện đầu vào (Input) từ người dùng.",
+      "Ý thức được trải nghiệm người dùng (UX) khi thiết kế phím bấm thuận tiện."
+    ]
+  },
+  "theory_sections": [
+    {
+      "title": "1. Sự kiện bấm phím điều khiển (Mũi tên)",
+      "content": "Để biến câu chuyện hoạt hình thành trò chơi tương tác, ta cần nhận lệnh từ bàn phím:\n- Khối lệnh \"khi bấm phím [mũi tên lên v]\": Mỗi khi người dùng ấn phím mũi tên lên, kịch bản gắn dưới khối này sẽ lập tức chạy.\n- Kết hợp với khối lệnh \"thay đổi y một lượng (10)\" để nhân vật đi lên trên, hoặc \"thay đổi y một lượng (-10)\" để đi xuống dưới.",
+      "code_sample": "when [up arrow v] key pressed\nchange y by (10)"
+    },
+    {
+      "title": "2. Điều khiển sang trái - phải và Kiểu xoay nhân vật",
+      "content": "- Khi bấm phím mũi tên phải: Đặt hướng bằng 90, thay đổi x một lượng 10.\n- Khi bấm phím mũi tên trái: Đặt hướng bằng -90, thay đổi x một lượng -10.\nLưu ý quan trọng: Cần chọn \"kiểu xoay trái - phải\" trong bảng thông số nhân vật để khi quay sang trái, nhân vật không bị úp ngược bụng lên trời.",
+      "code_sample": "when [right arrow v] key pressed\nchange x by (10)"
+    }
+  ],
+  "practice": {
+    "code_samples": [
+      {
+        "title": "Mã nguồn minh họa 1: Đi lên khi bấm phím mũi tên lên",
+        "description": "Đặt hướng 0 độ (lên trên) rồi tiến 15 bước mỗi lần bấm phím.",
+        "code": "when [up arrow v] key pressed\npoint in direction (0)\nmove (15) steps",
+        "output": "Mỗi lần ấn phím Mũi tên lên trên bàn phím, chú mèo quay đầu lên và bước 15 bước."
+      },
+      {
+        "title": "Mã nguồn minh họa 2: Đi sang phải khi bấm mũi tên phải",
+        "description": "Đặt hướng 90 độ (sang phải) rồi tiến 15 bước.",
+        "code": "when [right arrow v] key pressed\npoint in direction (90)\nmove (15) steps",
+        "output": "Mỗi lần ấn phím Mũi tên phải, chú mèo hướng sang phải và bước 15 bước."
+      }
+    ],
+    "exercises": [
+      {
+        "level": "Mức 1 (Dễ)",
+        "title": "Lập trình phím di chuyển sang phải",
+        "task": "Tạo kịch bản khi bấm phím mũi tên phải thì chú mèo thay đổi x một lượng 10 bước.",
+        "hint": "Dùng khối \"khi bấm phím [mũi tên phải v]\" ghép với khối \"thay đổi x một lượng (10)\"."
+      },
+      {
+        "level": "Mức 2 (Trung bình)",
+        "title": "Hoàn thiện điều khiển 4 hướng: Lên, Xuống, Trái, Phải",
+        "task": "Tạo đủ 4 kịch bản bấm phím độc lập để người chơi có thể điều khiển chú mèo đi khắp sân khấu bằng 4 phím mũi tên.",
+        "hint": "Lên: y + 10; Xuống: y - 10; Phải: x + 10; Trái: x - 10."
+      },
+      {
+        "level": "Mức 3 (Vận dụng)",
+        "title": "Nhân vật bơi theo con trỏ chuột",
+        "task": "Chọn nhân vật Chú cá (Fish). Lập trình để khi bấm cờ xanh, chú cá liên tục hướng về phía con trỏ chuột và di chuyển 3 bước.",
+        "hint": "Dùng vòng lặp liên tục chứa khối \"hướng về phía [con trỏ chuột v]\" và \"di chuyển (3) bước\"."
+      }
+    ]
+  },
+  "exam": {
+    "title": "Kiểm tra kết thúc Điều khiển nhân vật bằng bàn phím và chuột",
+    "duration_minutes": 15,
+    "pass_score": 7.5,
+    "checkpoint_points": 10,
+    "questions": [
+      {
+        "id": 19,
+        "question": "Khi người chơi không nhấn bất kỳ phím nào, khối '<phím [khoảng trắng v] được nhấn ?>' sẽ trả về giá trị gì?",
+        "options": [
+          "Sai (False)",
+          "Số 0",
+          "Đúng (True)",
+          "Chữ rỗng"
+        ]
+      },
+      {
+        "id": 15,
+        "question": "Quan sát 4 kịch bản. Kịch bản nào làm nhân vật phi thuyền vừa bám theo chuột vừa xoay mặt theo chuột?",
+        "scripts_grid": [
+          "when green flag clicked\nforever\npoint towards [mouse-pointer v]\ngo to [mouse-pointer v]",
+          "when green flag clicked\nmove (10) steps",
+          "when green flag clicked\nhide",
+          "point towards [mouse-pointer v]"
+        ],
+        "options": [
+          "Kịch bản 1",
+          "Kịch bản 3",
+          "Kịch bản 2",
+          "Kịch bản 4"
+        ],
+        "block_html": "<div class=\"grid grid-cols-1 sm:grid-cols-2 gap-3 my-1 w-full\"><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 1</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\npoint in direction (90)\nmove (10) steps</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 2</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nforever\nturn right (15) degrees\nend</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 3</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when [space v] key pressed\ngo to x: (0) y: (0)</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 4</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nforever\npoint towards [mouse-pointer v]\ngo to [mouse-pointer v]\nend</pre></div></div></div>"
+      },
+      {
+        "id": 12,
+        "question": "Khối lệnh 'khoảng cách tới [con trỏ chuột v]' cho biết thông tin gì?",
+        "options": [
+          "Số phút chơi game",
+          "Kích thước của con chuột máy tính",
+          "Thời gian bật máy tính",
+          "Độ dài khoảng cách tính bằng số bước từ nhân vật đến vị trí con trỏ chuột"
+        ]
+      },
+      {
+        "id": 11,
+        "question": "Quan sát 4 kịch bản. Kịch bản nào điều khiển thanh hứng bóng chỉ di chuyển ngang theo chuột ở cạnh đáy màn hình (y cố định ở -140)?",
+        "scripts_grid": [
+          "when green flag clicked\ngo to x: (0) y: (-140)\nforever\nset x to (mouse x)",
+          "when green flag clicked\nforever\ngo to [mouse-pointer v]",
+          "when green flag clicked\nforever\nmove (10) steps",
+          "when green flag clicked\nset y to (mouse y)"
+        ],
+        "options": [
+          "Kịch bản 2",
+          "Kịch bản 3",
+          "Kịch bản 4",
+          "Kịch bản 1"
+        ],
+        "block_html": "<div class=\"grid grid-cols-1 sm:grid-cols-2 gap-3 my-1 w-full\"><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 1</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nforever\nset y to (mouse y)\nend</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 2</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nforever\ngo to [mouse-pointer v]\nend</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 3</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nset y to (-140)\nforever\nset x to (mouse x)\nend</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 4</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nset x to (0)\nset y to (140)</pre></div></div></div>"
+      },
+      {
+        "id": 9,
+        "question": "Khối lệnh cảm biến '<phím [khoảng trắng v] được nhấn ?>' có thể trả về những kết quả nào?",
+        "options": [
+          "Trả về Đúng (True) nếu người dùng đang đè phím, ngược lại trả về Sai (False)",
+          "Trả về tên chú mèo",
+          "Trả về số 100",
+          "Trả về bức tranh phông nền"
+        ]
+      },
+      {
+        "id": 10,
+        "question": "Hai khối cảm biến 'tọa độ x của chuột' và 'tọa độ y của chuột' dùng để làm gì?",
+        "options": [
+          "Tăng tốc độ chuột của máy tính",
+          "Ẩn con trỏ chuột đi",
+          "Lấy giá trị vị trí hoành độ x và tung độ y hiện tại của con trỏ chuột trên sân khấu",
+          "Đổi màu con trỏ chuột"
+        ]
+      },
+      {
+        "id": 2,
+        "question": "Kịch bản dưới đây điều khiển nhân vật di chuyển như thế nào khi nhấn phím Mũi tên lên?",
+        "block_code": "when [up arrow v] key pressed\npoint in direction (0)\nmove (10) steps",
+        "options": [
+          "Nhân vật quay mặt lên phía trên (hướng 0 độ) và bước lên 10 bước",
+          "Nhân vật đi lùi xuống dưới",
+          "Nhân vật đứng yên",
+          "Nhân vật sang bên phải"
+        ]
+      },
+      {
+        "id": 8,
+        "question": "Nhóm lệnh Cảm biến (Sensing) trong Scratch có màu sắc đặc trưng nào?",
+        "options": [
+          "Màu tím đậm",
+          "Màu vàng cam",
+          "Màu đỏ thắm",
+          "Màu xanh lơ (#5CB1D6)"
+        ]
+      },
+      {
+        "id": 5,
+        "question": "Kịch bản dưới đây điều khiển nhân vật khi người chơi nhấn phím Mũi tên trái?",
+        "block_code": "when [left arrow v] key pressed\npoint in direction (-90)\nmove (10) steps",
+        "options": [
+          "Nhân vật đi lên",
+          "Nhân vật quay mặt sang trái (hướng -90 độ) và bước sang trái 10 bước",
+          "Nhân vật sang phải",
+          "Nhân vật kêu Meow"
+        ]
+      },
+      {
+        "id": 16,
+        "question": "Sự khác nhau cơ bản giữa khối Sự kiện 'khi bấm phím [...]' và khối Cảm biến '<phím [...] được nhấn ?>' là gì?",
+        "options": [
+          "Khối Sự kiện chỉ nhận phím cách",
+          "Khối Cảm biến chỉ chạy khi tắt máy tính",
+          "Hai khối này hoàn toàn giống nhau không khác gì",
+          "Khối Sự kiện là khối Hat mở đầu kịch bản; khối Cảm biến là khối điều kiện hình lục giác lồng trong lệnh nếu/lặp"
+        ]
+      },
+      {
+        "id": 1,
+        "question": "Khối lệnh dưới đây được kích hoạt khi người chơi thực hiện thao tác nào?",
+        "block_code": "when [space v] key pressed\nsay [Nhảy lên!] for (1) secs",
+        "options": [
+          "Khi người dùng nhấp chuột trái vào màn hình",
+          "Khi người dùng rút phích cắm điện",
+          "Khi người dùng bấm vào lá cờ xanh",
+          "Khi người dùng nhấn phím Khoảng trắng (Space) trên bàn phím"
+        ]
+      },
+      {
+        "id": 20,
+        "question": "Quan sát 4 kịch bản. Kịch bản nào phát âm thanh Pop khi người chơi nhấn phím Space?",
+        "scripts_grid": [
+          "when [space v] key pressed\nstart sound [pop v]",
+          "when green flag clicked\nstart sound [pop v]",
+          "when this sprite clicked\nstart sound [pop v]",
+          "start sound [pop v]"
+        ],
+        "options": [
+          "Kịch bản 3",
+          "Kịch bản 4",
+          "Kịch bản 1",
+          "Kịch bản 2"
+        ],
+        "block_html": "<div class=\"grid grid-cols-1 sm:grid-cols-2 gap-3 my-1 w-full\"><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 1</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when [up arrow v] key pressed\nmove (10) steps</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 2</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when [space v] key pressed\nplay sound [Pop v] until done</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 3</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when this sprite clicked\nsay [Xin chào!] for (1) secs</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 4</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nstop all sounds</pre></div></div></div>"
+      },
+      {
+        "id": 6,
+        "question": "Quan sát 4 kịch bản. Kịch bản nào điều khiển nhân vật di chuyển liên tục bám theo vị trí của con trỏ chuột?",
+        "scripts_grid": [
+          "when green flag clicked\nforever\ngo to [mouse-pointer v]",
+          "when green flag clicked\ngo to x: (0) y: (0)",
+          "when green flag clicked\nmove (10) steps",
+          "when [space v] key pressed\ngo to [mouse-pointer v]"
+        ],
+        "options": [
+          "Kịch bản 2",
+          "Kịch bản 4",
+          "Kịch bản 3",
+          "Kịch bản 1"
+        ],
+        "block_html": "<div class=\"grid grid-cols-1 sm:grid-cols-2 gap-3 my-1 w-full\"><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 1</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\ngo to [mouse-pointer v]</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 2</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nforever\ngo to [mouse-pointer v]\nend</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 3</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nforever\ngo to x: (0) y: (0)\nend</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 4</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when this sprite clicked\nmove (10) steps</pre></div></div></div>"
+      },
+      {
+        "id": 4,
+        "question": "Kịch bản dưới đây điều khiển nhân vật khi người chơi nhấn phím Mũi tên phải?",
+        "block_code": "when [right arrow v] key pressed\npoint in direction (90)\nmove (10) steps",
+        "options": [
+          "Nhân vật quay mặt sang phải (hướng 90 độ) và bước sang phải 10 bước",
+          "Nhân vật sang trái",
+          "Nhân vật nhảy lên",
+          "Nhân vật tàng hình"
+        ]
+      },
+      {
+        "id": 14,
+        "question": "Khối lệnh nào dưới đây làm nhân vật luôn luôn quay mặt hướng về phía con trỏ chuột?",
+        "options": [
+          "Khối 'hướng về phía [con trỏ chuột]' (point towards mouse-pointer)",
+          "Khối 'bật lại nếu chạm cạnh'",
+          "Khối 'đặt hướng bằng 90'",
+          "Khối 'đi tới [con trỏ chuột]'"
+        ]
+      },
+      {
+        "id": 3,
+        "question": "Kịch bản dưới đây điều khiển nhân vật khi người chơi nhấn phím Mũi tên xuống?",
+        "block_code": "when [down arrow v] key pressed\npoint in direction (180)\nmove (10) steps",
+        "options": [
+          "Nhân vật quay mặt xuống dưới (hướng 180 độ) và bước xuống 10 bước",
+          "Nhân vật quay sang trái",
+          "Nhân vật dừng lại tất cả",
+          "Nhân vật bay lên trời"
+        ]
+      },
+      {
+        "id": 18,
+        "question": "Tại sao trong các kịch bản game di chuyển 4 hướng người ta thường đặt 'kiểu xoay [trái - phải]' ngay đầu?",
+        "options": [
+          "Để nhân vật chạy nhanh hơn",
+          "Để đổi màu trang phục",
+          "Để khi đi sang trái nhân vật không bị chúc đầu xuống đất lộn ngược",
+          "Để tăng điểm số cho người chơi"
+        ]
+      },
+      {
+        "id": 13,
+        "question": "Em có thể dùng các phím W, A, S, D trên bàn phím để điều khiển nhân vật di chuyển như các game PC chuyên nghiệp không?",
+        "options": [
+          "Hoàn toàn được, chỉ cần chọn phím W, A, S, D trong danh sách thả xuống của khối sự kiện bấm phím",
+          "Chỉ dùng được phím số",
+          "Không được, Scratch chỉ nhận 4 phím mũi tên",
+          "Phải lập trình bằng Python mới dùng được"
+        ]
+      },
+      {
+        "id": 17,
+        "question": "Khối cảm biến '<chuột được nhấn ?>' (mouse down?) kiểm tra điều gì?",
+        "options": [
+          "Kiểm tra con chuột máy tính có bị hỏng không",
+          "Tự động bấm chuột thay cho người dùng",
+          "Kiểm tra xem người chơi có đang giữ nút chuột trái hay không",
+          "Kiểm tra pin của chuột"
+        ]
+      },
+      {
+        "id": 7,
+        "question": "Khối lệnh dưới đây được kích hoạt khi nào?",
+        "block_code": "when this sprite clicked\nplay sound [Meow v] until done",
+        "options": [
+          "Khi nhấp chuột vào phông nền",
+          "Khi nhấn phím cách trên bàn phím",
+          "Khi người dùng nhấp chuột trực tiếp vào hình dáng chú mèo trên sân khấu",
+          "Khi bấm nút cờ xanh"
+        ]
+      }
+    ]
+  },
+  "homework": {
+    "practice_homework": [
+      {
+        "level": "Cơ bản tại nhà",
+        "title": "Hệ thống điều khiển 4 hướng chuẩn",
+        "task": "Lập trình đầy đủ 4 sự kiện bàn phím cho nhân vật: phím mũi tên Lên (y tăng 10), phím mũi tên Xuống (y giảm 10), mũi tên Phải (x tăng 10), mũi tên Trái (x giảm 10).",
+        "hint": "Tạo 4 nhánh kịch bản riêng biệt bắt đầu bằng khối \"khi bấm phím [mũi tên...]\"."
+      },
+      {
+        "level": "Nâng cao tại nhà",
+        "title": "Nhân vật bám đuổi con trỏ chuột",
+        "task": "Lập trình cho một chú cá hoặc chú mèo luôn hướng đầu về phía con trỏ chuột và di chuyển 4 bước về hướng đó mỗi khi người dùng di chuyển chuột trên sân khấu.",
+        "hint": "Sử dụng khối \"hướng về phía [con trỏ chuột]\" và khối \"di chuyển 4 bước\" đặt trong vòng lặp liên tục."
+      }
+    ],
+    "quiz_homework": [
+      {
+        "id": 3,
+        "question": "Để nhân vật luôn hướng đầu về vị trí con trỏ chuột của người dùng, ta sử dụng khối lệnh nào?",
+        "options": [
+          "đi tới [vị trí ngẫu nhiên]",
+          "đặt hướng bằng 90",
+          "hướng về phía [con trỏ chuột]",
+          "lướt tới điểm x y"
+        ]
+      },
+      {
+        "id": 19,
+        "question": "Nếu muốn nhân vật đi bám theo con trỏ chuột liên tục suốt thời gian chơi, khối \"đi tới [con trỏ chuột v]\" phải đặt ở đâu?",
+        "options": [
+          "Đặt bên trong vòng lặp \"liên tục\" (forever)",
+          "Đặt ngoài mọi vòng lặp",
+          "Đặt sau khối \"dừng lại tất cả\"",
+          "Đặt ở tab Âm thanh"
+        ]
+      },
+      {
+        "id": 9,
+        "question": "Khối cảm biến hình elip \"tọa độ x của chuột\" (mouse x) cho biết giá trị gì?",
+        "options": [
+          "Tên nhân vật hiện tại",
+          "Vị trí hoành độ x hiện tại của con trỏ chuột trên sân khấu",
+          "Số lần bấm chuột",
+          "Tốc độ chạy của máy tính"
+        ]
+      },
+      {
+        "id": 13,
+        "question": "Em có thể chọn phím chữ cái W, A, S, D trong khối \"khi bấm phím [...]\" để điều khiển nhân vật di chuyển không?",
+        "options": [
+          "Không, chỉ có phím mũi tên",
+          "Chỉ hỗ trợ phím Enter",
+          "Chỉ hỗ trợ phím Esc",
+          "Có, Scratch hỗ trợ phím cách, mũi tên, chữ cái A–Z và số 0–9"
+        ]
+      },
+      {
+        "id": 11,
+        "question": "Khối lệnh \"đi tới [con trỏ chuột v]\" khác khối \"hướng về phía [con trỏ chuột v]\" ở điểm nào?",
+        "options": [
+          "\"hướng về phía\" ẩn nhân vật",
+          "\"đi tới\" di chuyển vị trí nhân vật trùng con trỏ chuột; \"hướng về phía\" chỉ xoay hướng nhìn về phía chuột",
+          "Hai khối giống hệt nhau",
+          "Cả hai đều không dùng được với chuột"
+        ]
+      },
+      {
+        "id": 7,
+        "question": "Nhóm lệnh Cảm biến (Sensing) trong Scratch có màu sắc đặc trưng nào?",
+        "options": [
+          "Màu hồng tím",
+          "Màu xanh lá cây",
+          "Màu vàng đậm",
+          "Màu xanh lơ / xanh ngọc (#5CB1D6)"
+        ]
+      },
+      {
+        "id": 10,
+        "question": "Kịch bản dưới đây tạo hiệu ứng gì cho thanh đỡ / giỏ hứng trong trò chơi?",
+        "options": [
+          "Thanh đỡ đứng yên một chỗ",
+          "Thanh đỡ luôn trượt ngang đi theo con trỏ chuột tại độ cao y cố định",
+          "Thanh đỡ bay lên trên cùng",
+          "Thanh đỡ biến mất"
+        ],
+        "block_code": "when green flag clicked\nset y to (-140)\nforever\nset x to (mouse x)\nend"
+      },
+      {
+        "id": 1,
+        "question": "Khối lệnh 'khi bấm phím [phím cách]' thuộc nhóm lệnh nào?",
+        "options": [
+          "Chuyển động (Motion)",
+          "Cảm biến (Sensing)",
+          "Sự kiện (Events)",
+          "Điều khiển (Control)"
+        ]
+      },
+      {
+        "id": 16,
+        "question": "Sự khác nhau giữa khối Sự kiện \"khi bấm phím [space v]\" và khối Cảm biến \"<phím [space v] được bấm?>\" là gì?",
+        "options": [
+          "Khối Sự kiện có màu xanh lơ",
+          "Không có sự khác nhau",
+          "Khối Cảm biến mở đầu kịch bản độc lập",
+          "Khối Sự kiện có đầu vòm cung để mở đầu kịch bản; khối Cảm biến có 2 đầu nhọn hình lục giác để đặt vào điều kiện"
+        ]
+      },
+      {
+        "id": 6,
+        "question": "Để nhân vật đi sang bên trái khi nhấn phím Mũi tên trái, ta đặt hướng bằng bao nhiêu độ?",
+        "options": [
+          "0 độ",
+          "90 độ",
+          "180 độ",
+          "-90 độ"
+        ]
+      },
+      {
+        "id": 4,
+        "question": "Kịch bản dưới đây điều khiển nhân vật di chuyển về hướng nào khi người chơi nhấn phím Mũi tên lên?",
+        "options": [
+          "Đi thẳng lên phía trên (hướng 0 độ) 10 bước",
+          "Sang phải 10 bước",
+          "Đi xuống dưới 10 bước",
+          "Sang trái 10 bước"
+        ],
+        "block_code": "when [up arrow v] key pressed\npoint in direction (0)\nmove (10) steps"
+      },
+      {
+        "id": 15,
+        "question": "Kịch bản dưới đây phản hồi thế nào khi nhấn phím Space?",
+        "options": [
+          "Chú mèo nói \"Nhảy lên!\" trong 1 giây",
+          "Chú mèo đổi phông nền",
+          "Chú mèo quay 180 độ",
+          "Chú mèo dừng chương trình"
+        ],
+        "block_code": "when [space v] key pressed\nsay [Nhảy lên!] for (1) secs"
+      },
+      {
+        "id": 17,
+        "question": "Vì sao khi lập trình nhân vật đi 4 hướng trái–phải, người ta thường đặt \"đặt kiểu xoay [trái - phải v]\"?",
+        "options": [
+          "Để phóng to nhân vật",
+          "Để khi rẽ sang trái nhân vật không bị lộn ngược chân lên trời",
+          "Để nhân vật đi nhanh hơn gấp 10 lần",
+          "Để tắt âm thanh"
+        ]
+      },
+      {
+        "id": 2,
+        "question": "Khối cảm biến hình lục giác '<phím [mũi tên lên] được bấm?>' trả về kết quả gì?",
+        "options": [
+          "Tọa độ của phím",
+          "Số lần bấm phím",
+          "Đúng (True) nếu người dùng đang nhấn phím đó, ngược lại trả về Sai (False)",
+          "Tên của phím"
+        ]
+      },
+      {
+        "id": 5,
+        "question": "Để điều khiển nhân vật đi xuống dưới khi nhấn phím Mũi tên xuống, khối đặt hướng cần nhập giá trị bao nhiêu độ?",
+        "options": [
+          "90 độ",
+          "0 độ",
+          "180 độ",
+          "-90 độ"
+        ]
+      },
+      {
+        "id": 12,
+        "question": "Nếu người dùng KHÔNG giữ nút chuột trái, khối cảm biến \"<chuột được nhấn ?> (mouse down?)\" trả về giá trị nào?",
+        "options": [
+          "Sai (False)",
+          "Đúng (True)",
+          "Không trả về gì",
+          "100"
+        ]
+      },
+      {
+        "id": 18,
+        "question": "Để phát âm thanh Pop mỗi khi bấm vào nhân vật, em chọn khối mở đầu nào?",
+        "options": [
+          "Khi phông nền đổi",
+          "Khi bấm vào nhân vật này (when this sprite clicked)",
+          "Khi bấm vào lá cờ xanh",
+          "Khi bấm phím mũi tên lên"
+        ]
+      },
+      {
+        "id": 14,
+        "question": "Khối cảm biến \"khoảng cách tới [con trỏ chuột v]\" trả về đại lượng gì?",
+        "options": [
+          "Màu sắc tại vị trí chuột",
+          "Khoảng cách tính theo số bước từ tâm nhân vật đến con trỏ chuột",
+          "Thời gian chạy chương trình",
+          "Số phím đang bấm"
+        ]
+      },
+      {
+        "id": 8,
+        "question": "Khối sự kiện \"khi bấm vào nhân vật này\" (when this sprite clicked) được kích hoạt khi nào?",
+        "options": [
+          "Khi người dùng nhấn phím Khoảng trắng",
+          "Khi nhân vật chạm mép sân khấu",
+          "Khi người dùng nhấp chuột trực tiếp lên nhân vật đó trên sân khấu",
+          "Khi vừa mở Scratch"
+        ],
+        "block_code": "when this sprite clicked\nplay sound [Meow v] until done"
+      },
+      {
+        "id": 20,
+        "question": "Khi kết hợp cả 2 lệnh dưới đây trong vòng lặp \"liên tục\", nhân vật sẽ làm gì?",
+        "options": [
+          "Vừa xoay mặt nhìn về phía con trỏ chuột vừa di chuyển tới gần chuột 5 bước mỗi nhịp",
+          "Biến mất ngay lập tức",
+          "Đi lùi ra xa con trỏ chuột",
+          "Đứng yên tại chỗ"
+        ],
+        "block_code": "when green flag clicked\nforever\npoint towards [mouse-pointer v]\nmove (5) steps\nend"
+      }
+    ]
+  }
+}

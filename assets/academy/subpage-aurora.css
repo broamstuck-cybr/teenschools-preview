@@ -1,0 +1,1332 @@
+@import url('./codefronts-buttons.css');
+@import url('./pinui-theme-switch.css');
+@import url('./subpage-study.css');
+
+/* TeenSchools Đợt 2 — Unified Aurora-Pearl & Velvet-Obsidian Subpage Theme
+ * Mirrors Homepage (Đợt 1) visual language, fforum3 3D liquid-glass bevel depth,
+ * frosted pearl navbar, bespoke Notification Bell, editorial 3D TeenSchools footer,
+ * and floating back-to-top ring — while keeping 100% of existing Tailwind/Chart.js/form contrast intact.
+ */
+
+:root {
+  --aurora-cyan: #45eeff;
+  --aurora-sky: #88caff;
+  --aurora-cream: #fff1df;
+  --aurora-rose: #38bdf8;
+  --aurora-orchid: #60a5fa;
+  --aurora-gold: #ffcf69;
+  --aurora-ink: #0f172a;
+  --aurora-muted: #475569;
+  --aurora-obs: #0b1020;
+  --aurora-obs-2: #121a33;
+  --aurora-obs-line: rgba(56, 189, 248, 0.16);
+  --script: "Dancing Script", cursive;
+  --nav-height: 64px;
+  --lg-inset-bevel:
+    inset 0 1px 0 rgba(255, 255, 255, 0.2),
+    inset 1px 0 0 rgba(255, 255, 255, 0.08),
+    inset 0 -1.5px 0 rgba(0, 0, 0, 0.52);
+  --lg-panel-shadow:
+    0 24px 54px -24px rgba(8, 4, 20, 0.68),
+    0 4px 14px rgba(8, 4, 20, 0.34);
+  --lg-pill-bevel:
+    inset 0 1.5px 0 rgba(255, 255, 255, 0.28),
+    inset 0 -2px 0 rgba(0, 0, 0, 0.42),
+    0 10px 24px -10px rgba(8, 4, 20, 0.48);
+  --lg-cta-bevel:
+    inset 0 1.5px 0 rgba(255, 255, 255, 0.38),
+    inset 0 -2px 0 rgba(0, 0, 0, 0.28),
+    0 12px 28px -10px rgba(37, 99, 235, 0.5);
+  --lg-light-pill-bevel:
+    inset 0 1.5px 0 rgba(255, 255, 255, 1),
+    inset 0 -2px 0 rgba(15, 23, 42, 0.08),
+    0 6px 16px -8px rgba(15, 23, 42, 0.18);
+}
+
+/* 1. Unified Velvet-Obsidian Aurora Canvas */
+html.ts-subpage {
+  background-color: #080d1a !important;
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+html.ts-subpage body {
+  overflow-x: clip;
+  font-family: "Be Vietnam Pro", system-ui, -apple-system, sans-serif;
+  color: #f1f5f9;
+  background-color: #080d1a !important;
+  background-image:
+    radial-gradient(ellipse 68% 48% at 10% 4%, rgba(69, 238, 255, 0.13), transparent 60%),
+    radial-gradient(ellipse 58% 46% at 88% 8%, rgba(56, 189, 248, 0.15), transparent 62%),
+    radial-gradient(ellipse 54% 48% at 78% 58%, rgba(14, 165, 233, 0.09), transparent 62%),
+    radial-gradient(ellipse 56% 52% at 18% 82%, rgba(136, 202, 255, 0.09), transparent 64%),
+    linear-gradient(180deg, #0b1020 0%, #080d1a 48%, #0c1224 100%) !important;
+  background-attachment: fixed !important;
+}
+
+html.ts-subpage main h1,
+html.ts-subpage main h2,
+html.ts-subpage main h3,
+html.ts-subpage header.tech-grid-bg h1,
+html.ts-subpage header.tech-grid-bg h2 {
+  font-family: "Montserrat", "Be Vietnam Pro", system-ui, sans-serif;
+  letter-spacing: -0.02em;
+}
+
+html.ts-subpage main .tech-grid-bg,
+html.ts-subpage header.tech-grid-bg,
+html.ts-subpage body.tech-grid-bg {
+  background-color: transparent !important;
+  background-image:
+    radial-gradient(ellipse 68% 48% at 10% 4%, rgba(69, 238, 255, 0.13), transparent 60%),
+    radial-gradient(ellipse 58% 46% at 88% 8%, rgba(56, 189, 248, 0.15), transparent 62%),
+    radial-gradient(ellipse 54% 48% at 78% 58%, rgba(14, 165, 233, 0.09), transparent 62%),
+    linear-gradient(180deg, #0b1020 0%, #080d1a 48%, #0c1224 100%) !important;
+  background-size: auto !important;
+  border-color: rgba(56, 189, 248, 0.14) !important;
+}
+
+/* Keep EduFit sticky bottom action bar sitting cleanly above the interactive Christmas snowbank */
+html.ts-subpage[data-season="christmas"] #stickyBottomActionBar {
+  padding-bottom: 30px !important;
+}
+
+/* Give Founder breadcrumb breathing room beneath the twinkling Christmas fairy lights */
+html.ts-subpage[data-ts-page="founder"] header#mainNavbar + #xmasLights ~ section,
+html.ts-subpage[data-ts-page="founder"] header#mainNavbar + #xmasLights + div {
+  padding-top: 28px;
+}
+
+/* Prevent Register form grid clipping on login.php */
+html.ts-subpage[data-ts-page="login"] #authCardContainer.max-w-xl {
+  max-width: 660px !important;
+}
+html.ts-subpage[data-ts-page="login"] #authCardContainer .card-glass-dark {
+  background: linear-gradient(160deg, rgba(10, 16, 34, 0.92) 0%, rgba(4, 8, 20, 0.96) 100%) !important;
+  border-color: rgba(56, 189, 248, 0.22) !important;
+  box-shadow: var(--lg-inset-bevel), var(--lg-panel-shadow) !important;
+}
+html.ts-subpage[data-ts-page="login"] #registerForm .grid > * {
+  min-width: 0;
+}
+html.ts-subpage[data-ts-page="login"] #registerForm label {
+  white-space: normal;
+  word-break: break-word;
+}
+
+/* 2. Delicate Christmas Fairy Lights */
+html.ts-subpage #xmasLights {
+  position: fixed !important;
+  top: 64px !important;
+  left: 0;
+  right: 0;
+  height: 38px;
+  z-index: 880 !important;
+  pointer-events: none;
+}
+
+/* 3. Frosted Aurora-Pearl Navbar (matches Homepage header#top) */
+html.ts-subpage header#mainNavbar {
+  background: rgba(251, 248, 254, 0.88) !important;
+  backdrop-filter: blur(18px) saturate(150%) !important;
+  -webkit-backdrop-filter: blur(18px) saturate(150%) !important;
+  border-bottom: 1px solid rgba(15, 23, 42, 0.08) !important;
+  box-shadow: 0 10px 30px rgba(8, 4, 20, 0.24) !important;
+  z-index: 900 !important;
+}
+
+html.ts-subpage header#mainNavbar .ts-logo-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+html.ts-subpage header#mainNavbar .ts-logo-wrap .season-mark {
+  position: absolute;
+  top: -10px;
+  left: -9px;
+  width: 26px;
+  height: 26px;
+  transform: rotate(-16deg);
+  pointer-events: none;
+  filter: drop-shadow(0 2px 4px rgba(11, 16, 32, 0.35));
+  z-index: 3;
+}
+
+html.ts-subpage header#mainNavbar .ts-brand-title {
+  color: var(--aurora-ink) !important;
+  font-family: "Montserrat", "Be Vietnam Pro", sans-serif !important;
+  letter-spacing: -0.025em;
+}
+
+html.ts-subpage header#mainNavbar .ts-brand-slogan {
+  color: #1d4ed8 !important;
+}
+
+html.ts-subpage header#mainNavbar nav > a,
+html.ts-subpage header#mainNavbar nav > div > button,
+html.ts-subpage header#mainNavbar nav > div > a,
+html.ts-subpage header#mainNavbar .ts-nav-clean-link {
+  color: var(--aurora-ink) !important;
+  font-weight: 600 !important;
+  padding: 7px 11px;
+  border-radius: 99px;
+  transition: background 0.18s ease, color 0.18s ease;
+}
+
+html.ts-subpage header#mainNavbar nav > a:hover,
+html.ts-subpage header#mainNavbar nav > div > button:hover,
+html.ts-subpage header#mainNavbar nav > div > a:hover,
+html.ts-subpage header#mainNavbar .ts-nav-clean-link:hover {
+  background: rgba(37, 99, 235, 0.1) !important;
+  color: #1e3a8a !important;
+}
+
+html.ts-subpage header#mainNavbar .ts-nav-clean-link.is-active {
+  background: linear-gradient(120deg, rgba(69, 238, 255, 0.18), rgba(56, 189, 248, 0.22)) !important;
+  color: #0f214f !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.85), 0 2px 8px rgba(37, 99, 235, 0.16);
+}
+
+/* Keep mega-menu dropdown panels rich dark obsidian-aurora so existing light text stays sharp */
+html.ts-subpage header#mainNavbar .ts-nav-panel,
+html.ts-subpage header#mainNavbar [id$="Dropdown"] {
+  background: linear-gradient(165deg, rgba(20, 14, 38, 0.97) 0%, rgba(12, 8, 24, 0.98) 100%) !important;
+  backdrop-filter: blur(20px) saturate(140%);
+  -webkit-backdrop-filter: blur(20px) saturate(140%);
+  border: 1px solid rgba(56, 189, 248, 0.24) !important;
+  box-shadow: var(--lg-inset-bevel), var(--lg-panel-shadow) !important;
+  color: #f1f5f9 !important;
+}
+
+/* Login button matches Homepage tactile dark obsidian pill */
+html.ts-subpage header#mainNavbar .ts-login-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 38px;
+  padding: 0 16px !important;
+  border-radius: 99px !important;
+  border: 1px solid rgba(255, 255, 255, 0.22) !important;
+  background: linear-gradient(180deg, #172554 0%, #0b1020 100%) !important;
+  color: #ffffff !important;
+  font-weight: 700 !important;
+  box-shadow: var(--lg-cta-bevel) !important;
+  transition: transform 0.18s cubic-bezier(0.22, 1, 0.36, 1), background 0.2s ease, box-shadow 0.2s ease !important;
+}
+
+html.ts-subpage header#mainNavbar .ts-login-btn:hover {
+  background: linear-gradient(120deg, #1864eb, #1d4ed8 55%, #0284c7) !important;
+  transform: translateY(-1px);
+}
+
+html.ts-subpage header#mainNavbar .ts-login-btn:active {
+  transform: translateY(1px) scale(0.97);
+}
+
+/* Mobile menu button on pearl navbar */
+html.ts-subpage header#mainNavbar #mobileMenuBtn {
+  color: var(--aurora-ink) !important;
+  background: linear-gradient(180deg, #ffffff 0%, #f1f5f9 100%) !important;
+  border: 1px solid rgba(15, 23, 42, 0.12) !important;
+  box-shadow: var(--lg-light-pill-bevel) !important;
+}
+
+html.ts-subpage #mobileMenuDropdown {
+  background: linear-gradient(170deg, rgba(19, 13, 36, 0.98) 0%, rgba(11, 7, 22, 0.99) 100%) !important;
+  border-color: rgba(56, 189, 248, 0.22) !important;
+}
+
+/* Notification Bell & Liquid-Glass Popover (shared with Homepage) */
+html.ts-subpage .notif-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+html.ts-subpage .ts-sub-notif-btn {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px solid rgba(15, 23, 42, 0.12);
+  background: linear-gradient(180deg, #ffffff 0%, #f1f5f9 100%);
+  color: var(--aurora-ink);
+  box-shadow: var(--lg-light-pill-bevel);
+  cursor: pointer;
+  transition: transform 0.18s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s;
+}
+
+html.ts-subpage .ts-sub-notif-btn:hover {
+  transform: translateY(-1px);
+  border-color: rgba(37, 99, 235, 0.35);
+}
+
+html.ts-subpage .ts-sub-notif-btn:active {
+  transform: translateY(1px) scale(0.95);
+}
+
+html.ts-subpage .ts-sub-notif-btn i svg {
+  width: 19px;
+  height: 19px;
+  display: block;
+}
+
+html.ts-subpage .notif-badge {
+  position: absolute;
+  top: -3px;
+  right: -3px;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 5px;
+  border-radius: 99px;
+  background: #b91c1c !important;
+  color: #fff !important;
+  border: 2px solid #f8fafc;
+  font-size: 10px;
+  font-weight: 800;
+  line-height: 14px;
+  text-align: center;
+  box-shadow: 0 3px 10px rgba(225, 29, 72, 0.45);
+}
+
+html.ts-subpage .notif-popover {
+  position: fixed;
+  top: calc(var(--nav-height) + 10px);
+  right: max(14px, min(28px, calc(100vw - 348px)));
+  width: min(334px, calc(100vw - 28px));
+  padding: 12px;
+  border-radius: 20px;
+  background: linear-gradient(165deg, rgba(255, 255, 255, 0.97) 0%, rgba(246, 242, 254, 0.95) 100%);
+  backdrop-filter: blur(18px) saturate(140%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  border: 1px solid rgba(255, 255, 255, 0.95);
+  box-shadow: 0 24px 60px -16px rgba(11, 16, 32, 0.42), inset 0 1.5px 0 #fff, 0 0 0 1px rgba(15, 23, 42, 0.08);
+  z-index: 950;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+html.ts-subpage .notif-popover[hidden] {
+  display: none !important;
+}
+
+html.ts-subpage .notif-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2px 6px 6px;
+  border-bottom: 1px solid rgba(15, 23, 42, 0.08);
+}
+
+html.ts-subpage .notif-head strong {
+  font-size: 13.5px;
+  font-weight: 800;
+  color: var(--aurora-ink);
+}
+
+html.ts-subpage .notif-head span {
+  font-size: 11px;
+  font-weight: 700;
+  color: #1d4ed8;
+  background: rgba(37, 99, 235, 0.1);
+  padding: 2px 8px;
+  border-radius: 99px;
+}
+
+html.ts-subpage .notif-item {
+  display: grid;
+  grid-template-columns: 36px minmax(0, 1fr) 16px;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 14px;
+  text-decoration: none;
+  background: linear-gradient(180deg, #ffffff 0%, #f1f5f9 100%);
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  box-shadow: var(--lg-light-pill-bevel);
+  color: var(--aurora-ink);
+  transition: transform 0.18s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s;
+}
+
+html.ts-subpage .notif-item:hover {
+  transform: translateY(-2px);
+  border-color: rgba(37, 99, 235, 0.38);
+}
+
+html.ts-subpage .notif-item > i:first-child {
+  width: 36px;
+  height: 36px;
+  border-radius: 11px;
+  background: rgba(37, 99, 235, 0.09);
+  display: grid;
+  place-items: center;
+}
+
+html.ts-subpage .notif-item > i:first-child svg {
+  width: 22px;
+  height: 22px;
+}
+
+html.ts-subpage .notif-item > div {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+}
+
+html.ts-subpage .notif-item strong {
+  font-size: 13px;
+  font-weight: 780;
+  color: var(--aurora-ink);
+}
+
+html.ts-subpage .notif-item span {
+  font-size: 12px;
+  color: var(--aurora-muted);
+}
+
+html.ts-subpage .notif-go svg {
+  width: 14px;
+  height: 14px;
+  color: #1d4ed8;
+}
+
+/* 4. Tactile fforum3 Liquid-Glass Depth on Subpage Cards, Buttons & Inputs */
+html.ts-subpage main .ts-aurora-card,
+html.ts-subpage section .ts-aurora-card,
+html.ts-subpage .glass-card,
+html.ts-subpage .tech-card,
+html.ts-subpage .rm-card {
+  background-color: rgba(20, 14, 38, 0.86) !important;
+  background-image: linear-gradient(160deg, rgba(28, 20, 52, 0.86) 0%, rgba(14, 10, 28, 0.92) 100%) !important;
+  border-color: rgba(56, 189, 248, 0.16) !important;
+  box-shadow: var(--lg-inset-bevel), var(--lg-panel-shadow) !important;
+  transition: border-color 0.24s ease, transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.24s ease;
+}
+
+html.ts-subpage main .ts-aurora-card:hover,
+html.ts-subpage section .ts-aurora-card:hover,
+html.ts-subpage .glass-card:hover,
+html.ts-subpage .tech-card:hover,
+html.ts-subpage .rm-card:hover {
+  border-color: rgba(136, 202, 255, 0.34) !important;
+  background-image:
+    radial-gradient(280px circle at var(--lg-x, 50%) var(--lg-y, 0%), rgba(56, 189, 248, 0.11), transparent 72%),
+    linear-gradient(160deg, rgba(31, 22, 58, 0.9) 0%, rgba(15, 11, 30, 0.94) 100%) !important;
+}
+
+/* Tactile bevel press feedback on buttons inside main */
+html.ts-subpage main button:not([role="switch"]):not(.cf-like),
+html.ts-subpage main a[class*="rounded-full"][class*="bg-"],
+html.ts-subpage main a[class*="rounded-xl"][class*="bg-gradient"] {
+  transition: transform 0.16s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+html.ts-subpage main button:not([role="switch"]):active,
+html.ts-subpage main a[class*="rounded-full"][class*="bg-"]:active,
+html.ts-subpage main a[class*="rounded-xl"][class*="bg-gradient"]:active {
+  transform: translateY(1px) scale(0.98);
+}
+
+html.ts-subpage main button[type="submit"],
+html.ts-subpage main button[class*="bg-gradient"],
+html.ts-subpage main a[class*="bg-gradient"] {
+  box-shadow: var(--lg-cta-bevel);
+}
+
+/* Refined obsidian frosted inputs/selects/textareas inside main */
+html.ts-subpage main input[type="text"],
+html.ts-subpage main input[type="email"],
+html.ts-subpage main input[type="password"],
+html.ts-subpage main input[type="search"],
+html.ts-subpage main input[type="number"],
+html.ts-subpage main input[type="tel"],
+html.ts-subpage main select,
+html.ts-subpage main textarea {
+  background-color: rgba(11, 8, 22, 0.78) !important;
+  border-color: rgba(56, 189, 248, 0.2) !important;
+  color: #f8fafc !important;
+  box-shadow: inset 0 2px 6px rgba(4, 2, 10, 0.45);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+html.ts-subpage main input:focus,
+html.ts-subpage main select:focus,
+html.ts-subpage main textarea:focus {
+  outline: none !important;
+  border-color: rgba(69, 238, 255, 0.65) !important;
+  box-shadow: 0 0 0 3px rgba(69, 238, 255, 0.16), inset 0 2px 6px rgba(4, 2, 10, 0.35) !important;
+}
+
+/* Login page hero auth panel Aurora accent */
+html.ts-subpage[data-ts-page="login"] main .max-w-md,
+html.ts-subpage[data-ts-page="login"] main .max-w-lg,
+html.ts-subpage[data-ts-page="login"] main .max-w-xl,
+html.ts-subpage[data-ts-page="login"] main .max-w-2xl {
+  position: relative;
+}
+
+/* Non-invasive blur-to-sharp reveal for content images */
+html.ts-subpage img.cf-img-reveal {
+  transition: filter 0.5s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.42s ease;
+}
+
+html.ts-subpage img.cf-img-reveal.is-loading {
+  filter: blur(10px);
+  opacity: 0.72;
+}
+
+/* 5. Unified Editorial Footer (fforum3 AppFooter) + 3D Extruded TeenSchools Signature */
+html.ts-subpage footer.ts-sub-footer {
+  position: relative;
+  z-index: 20;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  color: #f1f5f9;
+}
+
+html.ts-subpage footer.ts-sub-footer .foot-stage {
+  background:
+    radial-gradient(ellipse 64% 48% at 22% 100%, rgba(69, 238, 255, 0.12), transparent 62%),
+    radial-gradient(ellipse 58% 46% at 82% 100%, rgba(14, 165, 233, 0.14), transparent 62%),
+    linear-gradient(180deg, #080d1a 0%, #0f172a 100%) !important;
+  border-top: 1px solid rgba(56, 189, 248, 0.16);
+  padding-top: clamp(44px, 5vw, 72px);
+}
+
+html.ts-subpage footer.ts-sub-footer .foot-wrap {
+  width: min(1240px, calc(100% - 40px));
+  margin-inline: auto;
+}
+
+html.ts-subpage footer.ts-sub-footer .foot-top-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.78fr) minmax(0, 1.52fr);
+  gap: clamp(24px, 3.2vw, 48px);
+  align-items: start;
+  padding-bottom: clamp(28px, 3vw, 44px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+html.ts-subpage footer.ts-sub-footer .foot-manifesto h2 {
+  font-family: "Montserrat", "Be Vietnam Pro", sans-serif;
+  font-size: clamp(26px, 2.8vw, 38px);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -0.04em;
+  color: #fff;
+  margin: 0 0 12px;
+}
+
+html.ts-subpage footer.ts-sub-footer .foot-manifesto h2 em {
+  font-family: var(--script);
+  font-style: normal;
+  font-weight: 600;
+  font-size: 1.16em;
+  background: linear-gradient(110deg, var(--aurora-cyan), var(--aurora-orchid), var(--aurora-rose));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+html.ts-subpage footer.ts-sub-footer .foot-manifesto p {
+  margin: 0 0 22px;
+  max-width: 38ch;
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: #cbd5e1;
+}
+
+html.ts-subpage footer.ts-sub-footer .foot-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+html.ts-subpage footer.ts-sub-footer .ts-cta-solid {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 20px;
+  border-radius: 99px;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  background: linear-gradient(180deg, #172554 0%, #120d21 100%);
+  color: #ffffff;
+  font-size: 13.5px;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: var(--lg-cta-bevel);
+  transition: transform 0.18s cubic-bezier(0.22, 1, 0.36, 1), background 0.2s ease;
+}
+
+html.ts-subpage footer.ts-sub-footer .ts-cta-solid:hover {
+  background: linear-gradient(120deg, #1864eb, #1d4ed8 55%, #0284c7);
+  transform: translateY(-2px);
+}
+
+html.ts-subpage footer.ts-sub-footer .ts-cta-solid i svg {
+  width: 16px;
+  height: 16px;
+  display: block;
+}
+
+html.ts-subpage footer.ts-sub-footer .foot-cols {
+  display: grid;
+  grid-template-columns: minmax(0, 1.32fr) minmax(0, 1fr) minmax(0, 1fr);
+  gap: 16px;
+}
+
+html.ts-subpage footer.ts-sub-footer .foot-col {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+html.ts-subpage footer.ts-sub-footer .foot-col strong {
+  font-size: 11.5px;
+  font-weight: 760;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #94a3b8;
+  margin-bottom: 4px;
+}
+
+html.ts-subpage footer.ts-sub-footer .foot-link-pill {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 12px;
+  border-radius: 14px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.065) 0%, rgba(255, 255, 255, 0.02) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  color: #f1f5f9;
+  font-size: 13px;
+  font-weight: 620;
+  text-decoration: none;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12), inset 0 -1px 0 rgba(0, 0, 0, 0.35);
+  transition: transform 0.18s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s, background 0.2s;
+}
+
+html.ts-subpage footer.ts-sub-footer .foot-link-pill:hover {
+  transform: translateY(-2px);
+  border-color: rgba(136, 202, 255, 0.42);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.12) 0%, rgba(255, 255, 255, 0.04) 100%);
+}
+
+html.ts-subpage footer.ts-sub-footer .foot-link-pill i {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  color: #7dd3fc;
+}
+
+html.ts-subpage[data-theme="light"] :is(.ts-sub-notif-btn i, .notif-item > i:first-child) {
+  color: #1d4ed8;
+}
+
+html.ts-subpage[data-theme="dark"] :is(.ts-sub-notif-btn i, .notif-item > i:first-child) {
+  color: #7dd3fc;
+}
+
+html.ts-subpage footer.ts-sub-footer .foot-link-pill i svg {
+  width: 22px;
+  height: 22px;
+  display: block;
+}
+
+html.ts-subpage footer.ts-sub-footer .foot-link-pill span {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* 3D Extruded Signature */
+html.ts-subpage footer.ts-sub-footer .foot-graffiti {
+  margin-top: clamp(18px, 3vw, 34px);
+  width: 100%;
+  padding-block: clamp(10px, 2vw, 22px) clamp(14px, 2.6vw, 30px);
+  overflow-x: clip;
+}
+
+html.ts-subpage footer.ts-sub-footer .foot-sig {
+  position: relative;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  overflow: visible;
+  text-decoration: none;
+  perspective: 760px;
+  transform-style: preserve-3d;
+  padding: 18px 0 8px;
+}
+
+html.ts-subpage footer.ts-sub-footer .foot-sig-text {
+  position: relative;
+  display: inline-block;
+  padding: 0.05em 0.3em 0.04em;
+  font-family: var(--script);
+  font-size: clamp(3.4rem, 13vw, 11.4rem);
+  font-weight: 700;
+  line-height: 1.04;
+  white-space: nowrap;
+  transform-style: preserve-3d;
+  color: transparent !important;
+  text-shadow: none !important;
+  transform: translateX(-2.8%) rotateX(var(--sig-rx, 18deg)) rotateY(var(--sig-ry, -12deg)) rotateZ(-2.5deg) skewX(-3.5deg);
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html.ts-subpage footer.ts-sub-footer .foot-sig-text::before,
+html.ts-subpage footer.ts-sub-footer .foot-sig-text::after {
+  content: attr(data-text);
+  position: absolute;
+  inset: 0;
+  padding: inherit;
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+html.ts-subpage footer.ts-sub-footer .foot-sig-text::before {
+  color: #1e3a8a !important;
+  transform: translate3d(2px, 3px, -10px);
+  text-shadow:
+    1px 1px 0 #1d4ed8,
+    2px 2px 0 #1e40af,
+    3px 3px 0 #1e3a8a,
+    4px 4px 0 #172554,
+    5px 5px 0 #101b3d,
+    6px 6px 0 #0c1430,
+    7px 8px 0 #080d22,
+    8px 12px 22px rgba(4, 2, 12, 0.9) !important;
+}
+
+html.ts-subpage footer.ts-sub-footer .foot-sig-text::after {
+  background: linear-gradient(108deg, #67f3ff 0%, #ffffff 34%, #7dd3fc 70%, #dbeafe 100%) !important;
+  background-size: 220% 100% !important;
+  background-position: 18% 50%;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  color: transparent !important;
+  transform: translateZ(4px);
+  filter: drop-shadow(0 6px 20px rgba(86, 178, 255, 0.28));
+  transition: background-position 0.75s cubic-bezier(0.22, 1, 0.36, 1), filter 0.35s ease;
+}
+
+html.ts-subpage footer.ts-sub-footer .foot-sig:hover .foot-sig-text::after {
+  background-position: 88% 50%;
+  filter: drop-shadow(0 12px 32px rgba(14, 165, 233, 0.42));
+}
+
+html.ts-subpage footer.ts-sub-footer .foot-sig:active .foot-sig-text {
+  transform: translateX(-2.8%) rotateX(var(--sig-rx, 18deg)) rotateY(var(--sig-ry, -12deg)) rotateZ(-2.5deg) skewX(-3.5deg) translateZ(-12px) translateY(5px) scale(0.96);
+}
+
+html.ts-subpage footer.ts-sub-footer .foot-sig-flourish {
+  width: min(100%, 1440px);
+  height: clamp(34px, 4.6vw, 72px);
+  margin-top: clamp(-1.1rem, -1.6vw, -0.4rem);
+  color: var(--aurora-cyan);
+  overflow: visible;
+  pointer-events: none;
+  opacity: 0.94;
+  padding-inline: 2%;
+  transform: rotateX(var(--sig-rx, 18deg)) rotateY(var(--sig-ry, -12deg)) rotateZ(-1.2deg) translateZ(-4px);
+  transition: color 0.45s ease, transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html.ts-subpage footer.ts-sub-footer .foot-sig:hover .foot-sig-flourish {
+  color: var(--aurora-rose);
+}
+
+html.ts-subpage footer.ts-sub-footer .foot-sig-path {
+  stroke-dasharray: 2200;
+  stroke-dashoffset: 0;
+}
+
+html.ts-subpage footer.ts-sub-footer .foot-sig:hover .foot-sig-path {
+  animation: subSigRedraw 1.1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes subSigRedraw {
+  0% { stroke-dashoffset: 2200; }
+  100% { stroke-dashoffset: 0; }
+}
+
+html.ts-subpage footer.ts-sub-footer .foot-sig-star {
+  transform-origin: 1164px 24px;
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html.ts-subpage footer.ts-sub-footer .foot-sig:hover .foot-sig-star {
+  transform: rotate(180deg) scale(1.35);
+}
+
+html.ts-subpage footer.ts-sub-footer .foot-base {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 0 46px;
+  font-size: 12.5px;
+  color: #94a3b8;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Interactive Heart Counter (.cf-like) */
+html.ts-subpage .cf-like {
+  --like: #fb7185;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 30px;
+  padding: 0 10px 0 8px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: #f1f5f9;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  user-select: none;
+  transition: border-color 0.22s, background 0.22s, color 0.22s;
+}
+
+html.ts-subpage .cf-like:hover {
+  border-color: rgba(251, 113, 133, 0.55);
+  color: #fda4af;
+}
+
+html.ts-subpage .cf-like input {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+html.ts-subpage .cf-like__ico {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  width: 16px;
+  height: 16px;
+}
+
+html.ts-subpage .cf-like__ico svg {
+  width: 16px;
+  height: 16px;
+  transition: transform 0.35s cubic-bezier(0.2, 1.4, 0.4, 1), fill 0.2s, stroke 0.2s;
+}
+
+html.ts-subpage .cf-like__sparks {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+html.ts-subpage .cf-like__spark {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 4px;
+  height: 4px;
+  border-radius: 999px;
+  background: var(--like);
+  opacity: 0;
+  transform: translate(-50%, -50%) rotate(var(--a)) translateY(0) scale(0);
+}
+
+html.ts-subpage .cf-like__spark:nth-child(1) { --a: 0deg; }
+html.ts-subpage .cf-like__spark:nth-child(2) { --a: 45deg; --like: #ffcf69; }
+html.ts-subpage .cf-like__spark:nth-child(3) { --a: 90deg; }
+html.ts-subpage .cf-like__spark:nth-child(4) { --a: 135deg; --like: #7dd3fc; }
+html.ts-subpage .cf-like__spark:nth-child(5) { --a: 180deg; }
+html.ts-subpage .cf-like__spark:nth-child(6) { --a: 225deg; --like: #ffcf69; }
+html.ts-subpage .cf-like__spark:nth-child(7) { --a: 270deg; }
+html.ts-subpage .cf-like__spark:nth-child(8) { --a: 315deg; --like: #7dd3fc; }
+
+html.ts-subpage .cf-like__count {
+  display: inline-block;
+  height: 16px;
+  overflow: hidden;
+  line-height: 16px;
+  font-variant-numeric: tabular-nums;
+}
+
+html.ts-subpage .cf-like__roll {
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html.ts-subpage .cf-like:has(input:checked) {
+  background: rgba(251, 113, 133, 0.18);
+  border-color: rgba(251, 113, 133, 0.65);
+  color: #fda4af;
+}
+
+html.ts-subpage .cf-like:has(input:checked) .cf-like__ico svg {
+  fill: #fb7185;
+  stroke: #fb7185;
+  animation: subHeartPop 0.48s cubic-bezier(0.2, 1.5, 0.4, 1);
+}
+
+html.ts-subpage .cf-like:has(input:checked) .cf-like__spark {
+  animation: subSparkBurst 0.52s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+html.ts-subpage .cf-like:has(input:checked) .cf-like__roll {
+  transform: translateY(-16px);
+}
+
+@keyframes subHeartPop {
+  0% { transform: scale(1); }
+  35% { transform: scale(1.38); }
+  65% { transform: scale(0.92); }
+  100% { transform: scale(1); }
+}
+
+@keyframes subSparkBurst {
+  0% { opacity: 1; transform: translate(-50%, -50%) rotate(var(--a)) translateY(-2px) scale(1); }
+  100% { opacity: 0; transform: translate(-50%, -50%) rotate(var(--a)) translateY(-18px) scale(0.2); }
+}
+
+/* 6. Floating Back-to-Top Ring Button (.ff-btt) */
+html.ts-subpage .ff-btt {
+  --btt-c: 138.23;
+  position: fixed;
+  right: 22px;
+  bottom: 54px;
+  z-index: 60;
+  display: grid;
+  place-items: center;
+  width: 54px;
+  height: 54px;
+  padding: 0;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  background: linear-gradient(180deg, rgba(32, 24, 56, 0.94) 0%, rgba(15, 10, 28, 0.98) 100%);
+  color: #fff;
+  cursor: pointer;
+  box-shadow: var(--lg-pill-bevel);
+  opacity: 0;
+  transform: translateY(10px) scale(0.76);
+  pointer-events: none;
+  transition: opacity 0.24s ease, transform 0.26s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.2s;
+}
+
+html.ts-subpage .ff-btt[data-shown="true"] {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  pointer-events: auto;
+}
+
+html.ts-subpage .ff-btt:hover {
+  transform: translateY(-3px) scale(1.04);
+  border-color: var(--aurora-cyan);
+}
+
+html.ts-subpage .ff-btt:active {
+  transform: scale(0.93);
+}
+
+html.ts-subpage .ff-btt__ringSvg {
+  position: absolute;
+  inset: 2px;
+  width: 48px;
+  height: 48px;
+  transform: rotate(-90deg);
+  pointer-events: none;
+}
+
+html.ts-subpage .ff-btt__track { stroke: rgba(255, 255, 255, 0.14); }
+html.ts-subpage .ff-btt__ring {
+  stroke: var(--aurora-cyan);
+  stroke-dasharray: var(--btt-c);
+  stroke-dashoffset: calc(var(--btt-c) * (1 - var(--btt-p, 0)));
+}
+
+html.ts-subpage .ff-btt__arrow svg {
+  width: 20px;
+  height: 20px;
+  display: block;
+}
+
+/* 7. Responsive Adjustments (Tablet & Mobile 390px) */
+@media (max-width: 1024px) {
+  html.ts-subpage footer.ts-sub-footer .foot-top-grid {
+    grid-template-columns: 1fr;
+  }
+  html.ts-subpage footer.ts-sub-footer .foot-cols {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 680px) {
+  html.ts-subpage footer.ts-sub-footer .foot-cols {
+    grid-template-columns: 1fr;
+  }
+  html.ts-subpage footer.ts-sub-footer .foot-base {
+    flex-direction: column;
+    text-align: center;
+    padding-bottom: 58px;
+  }
+  html.ts-subpage footer.ts-sub-footer .foot-wrap {
+    width: calc(100% - 28px);
+  }
+  html.ts-subpage .ff-btt {
+    right: 14px;
+    bottom: 48px;
+    width: 48px;
+    height: 48px;
+  }
+  html.ts-subpage .ff-btt__ringSvg {
+    width: 42px;
+    height: 42px;
+  }
+}
+
+@media (max-width: 480px) {
+  html.ts-subpage header#mainNavbar .ts-login-btn {
+    padding: 0 11px !important;
+    min-height: 34px;
+    font-size: 12px !important;
+  }
+  html.ts-subpage .ts-sub-notif-btn {
+    width: 34px;
+    height: 34px;
+  }
+  html.ts-subpage header#mainNavbar .ts-logo-wrap .season-mark {
+    width: 22px;
+    height: 22px;
+    top: -8px;
+    left: -7px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.ts-subpage .foot-sig-path { animation: none !important; }
+  html.ts-subpage img.cf-img-reveal { transition: none !important; filter: none !important; opacity: 1 !important; }
+}
+
+/* Safe no-wrap protection on pill/navbar/CTA buttons (leaves multi-line .w-full option cards free to wrap) */
+html.ts-subpage header#mainNavbar a,
+html.ts-subpage header#mainNavbar button,
+html.ts-subpage .ts-login-btn,
+html.ts-subpage .ts-cta-solid,
+html.ts-subpage .foot-link-pill,
+html.ts-subpage .quick-pill,
+html.ts-subpage a.rounded-full:not(.w-full),
+html.ts-subpage button.rounded-full:not(.w-full) {
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+html.ts-subpage #btnOtherBlock {
+  min-width: max-content;
+  padding-inline: 10px;
+}
+
+/* Pin-UI Theme Switch on Subpages */
+html.ts-subpage #pinThemeBtn {
+  position: relative;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+html.ts-subpage #pinThemeBtn svg {
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  transition: transform 0.36s cubic-bezier(0.23, 1, 0.32, 1), opacity 0.28s ease;
+}
+
+html.ts-subpage:not([data-theme="dark"]) #pinThemeBtn .pts-moon { opacity: 1; transform: none; }
+html.ts-subpage:not([data-theme="dark"]) #pinThemeBtn .pts-sun { opacity: 0; transform: rotate(90deg) scale(0.58); }
+html.ts-subpage[data-theme="dark"] #pinThemeBtn .pts-moon { opacity: 0; transform: rotate(-90deg) scale(0.58); }
+html.ts-subpage[data-theme="dark"] #pinThemeBtn .pts-sun { opacity: 1; transform: none; color: #e0f2fe; }
+
+::view-transition-old(root),
+::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
+::view-transition-old(root) { z-index: 1; }
+::view-transition-new(root) { z-index: 9999; }
+
+/* Cohesive Light Mode surface overrides for subpages */
+html.ts-subpage[data-theme="light"],
+html.ts-subpage[data-theme="light"] body {
+  background:
+    radial-gradient(ellipse 68% 48% at 10% 10%, rgba(56, 189, 248, 0.1), transparent 62%),
+    radial-gradient(ellipse 62% 46% at 90% 18%, rgba(37, 99, 235, 0.05), transparent 62%),
+    #f8fbff !important;
+  background-attachment: fixed !important;
+  color: #0f172a !important;
+}
+
+html.ts-subpage[data-theme="light"] main > section,
+html.ts-subpage[data-theme="light"] main .bg-\[\#060d1f\],
+html.ts-subpage[data-theme="light"] main .bg-slate-950,
+html.ts-subpage[data-theme="light"] main .bg-slate-950\/50,
+html.ts-subpage[data-theme="light"] main .bg-slate-950\/60 {
+  background-color: transparent !important;
+}
+
+html.ts-subpage[data-theme="light"] main .ts-aurora-card,
+html.ts-subpage[data-theme="light"] main .card-glass-dark,
+html.ts-subpage[data-theme="light"] main .glass-card,
+html.ts-subpage[data-theme="light"] main .tech-card,
+html.ts-subpage[data-theme="light"] main .rm-card,
+html.ts-subpage[data-theme="light"] main .bg-slate-900,
+html.ts-subpage[data-theme="light"] main .bg-slate-900\/80,
+html.ts-subpage[data-theme="light"] main .bg-slate-900\/70,
+html.ts-subpage[data-theme="light"] main .bg-slate-900\/60,
+html.ts-subpage[data-theme="light"] main .bg-slate-900\/50,
+html.ts-subpage[data-theme="light"] main .bg-slate-800\/60,
+html.ts-subpage[data-theme="light"] main .bg-slate-800\/50 {
+  background: rgba(255, 255, 255, 0.96) !important;
+  background-image: none !important;
+  border-color: rgba(15, 23, 42, 0.1) !important;
+  color: #0f172a !important;
+  box-shadow: 0 12px 30px -18px rgba(15, 23, 42, 0.14) !important;
+}
+
+/* Keep founder portrait crisp and un-obscured + style founder cards cleanly in Light Mode */
+html.ts-subpage[data-ts-page="founder"][data-theme="light"] section .ts-aurora-card,
+html.ts-subpage[data-ts-page="founder"][data-theme="light"] section [class*="bg-slate-900"],
+html.ts-subpage[data-ts-page="founder"][data-theme="light"] section [class*="bg-slate-950"],
+html.ts-subpage[data-ts-page="founder"][data-theme="light"] section [class*="bg-slate-800"] {
+  background: rgba(255, 255, 255, 0.96) !important;
+  background-image: none !important;
+  border-color: rgba(15, 23, 42, 0.1) !important;
+  color: #0f172a !important;
+  box-shadow: 0 12px 30px -18px rgba(15, 23, 42, 0.14) !important;
+}
+
+html.ts-subpage[data-ts-page="founder"][data-theme="light"] section :is(h1, h2, h3, h4, strong, .text-white, .text-slate-100, .text-slate-200) {
+  color: #0f172a !important;
+}
+
+html.ts-subpage[data-ts-page="founder"][data-theme="light"] section :is(p, li, .text-slate-300, .text-slate-400) {
+  color: #334155 !important;
+}
+
+html.ts-subpage[data-ts-page="founder"][data-theme="light"] div:has(> img[src*="founder.png"]) {
+  background: linear-gradient(180deg, #e0f2fe 0%, #bfdbfe 100%) !important;
+  background-image: linear-gradient(180deg, #e0f2fe 0%, #bfdbfe 100%) !important;
+}
+
+html.ts-subpage[data-ts-page="founder"][data-theme="light"] div:has(> img[src*="founder.png"]) > div.absolute.inset-0 {
+  background: linear-gradient(180deg, transparent 58%, rgba(15, 23, 42, 0.22) 100%) !important;
+  background-image: linear-gradient(180deg, transparent 58%, rgba(15, 23, 42, 0.22) 100%) !important;
+  z-index: 1 !important;
+}
+
+html.ts-subpage[data-ts-page="founder"][data-theme="light"] img[src*="founder.png"] {
+  position: relative;
+  z-index: 2 !important;
+  opacity: 1 !important;
+}
+
+html.ts-subpage[data-ts-page="founder"][data-theme="light"] div:has(> img[src*="founder.png"]) > div:not(.inset-0) {
+  background: rgba(15, 23, 42, 0.88) !important;
+  color: #f8fafc !important;
+  z-index: 20 !important;
+}
+
+/* Override ID specificity on /login.php Light Mode auth card */
+html.ts-subpage[data-ts-page="login"][data-theme="light"] #authCardContainer .card-glass-dark {
+  background: rgba(255, 255, 255, 0.97) !important;
+  background-image: none !important;
+  border-color: rgba(15, 23, 42, 0.12) !important;
+  color: #0f172a !important;
+  box-shadow: 0 20px 48px -20px rgba(15, 23, 42, 0.16) !important;
+}
+
+html.ts-subpage[data-theme="light"] main .quick-pill {
+  background: #ffffff !important;
+  border-color: rgba(15, 23, 42, 0.14) !important;
+  color: #1e293b !important;
+}
+
+html.ts-subpage[data-theme="light"] main :is(h1, h2, h3, h4, strong, th, .text-white, .text-slate-100, .text-slate-200) {
+  color: #0f172a !important;
+}
+
+html.ts-subpage[data-theme="light"] main :is(p, td, label, .text-slate-300, .text-slate-400) {
+  color: #334155 !important;
+}
+
+html.ts-subpage[data-theme="light"] main :is(a, button):is(.bg-blue-600, .bg-cyan-600, .bg-emerald-600, .bg-indigo-600, .bg-amber-600, .bg-gradient-to-r, .bg-gradient-to-br),
+html.ts-subpage[data-theme="light"] main :is(a, button):is(.bg-blue-600, .bg-cyan-600, .bg-emerald-600, .bg-indigo-600, .bg-amber-600, .bg-gradient-to-r, .bg-gradient-to-br) * {
+  color: #ffffff !important;
+}
+
+/* Override legacy assets/theme.css cyan links & login pill in Light Mode */
+html.ts-subpage[data-theme="light"] header#mainNavbar {
+  background: rgba(255, 255, 255, 0.94) !important;
+  transition: box-shadow 0.2s ease !important;
+}
+
+html.ts-subpage[data-theme="light"] header#mainNavbar .ts-nav-clean-link,
+html.ts-subpage[data-theme="light"] header#mainNavbar .ts-nav-clean-link > span {
+  color: #0f172a !important;
+}
+
+html.ts-subpage[data-theme="light"] header#mainNavbar .ts-nav-clean-link:hover,
+html.ts-subpage[data-theme="light"] header#mainNavbar .ts-nav-clean-link:hover > span {
+  color: #1d4ed8 !important;
+}
+
+html.ts-subpage[data-theme="light"] header#mainNavbar .ts-login-btn,
+html.ts-subpage[data-theme="light"] header#mainNavbar .ts-login-btn > span {
+  background-color: #1d4ed8 !important;
+  background-image: linear-gradient(135deg, #1d4ed8 0%, #0369a1 100%) !important;
+  color: #ffffff !important;
+}
+
+/* Roadmap Light Mode high-contrast active tabs, trial CTA, amber AI CTA & C1-C4 badges */
+html.ts-subpage[data-theme="light"] .rm-tab-btn.is-active,
+html.ts-subpage[data-theme="light"] .rm-tab-btn.is-active * {
+  background-image: linear-gradient(135deg, #1d4ed8 0%, #0369a1 100%) !important;
+  color: #ffffff !important;
+}
+
+html.ts-subpage[data-theme="light"] main a[class*="bg-emerald-5"],
+html.ts-subpage[data-theme="light"] main a[class*="bg-emerald-6"],
+html.ts-subpage[data-theme="light"] main a[class*="from-emerald-5"] {
+  background: linear-gradient(135deg, #047857 0%, #065f46 100%) !important;
+  background-color: #047857 !important;
+  color: #ffffff !important;
+}
+
+html.ts-subpage[data-theme="light"] main button[class*="from-amber-5"],
+html.ts-subpage[data-theme="light"] main button[class*="from-amber-5"] * {
+  color: #0f172a !important;
+}
+
+html.ts-subpage[data-theme="light"] main .relative > .absolute.-left-12 {
+  color: #ffffff !important;
+}
+html.ts-subpage[data-theme="light"] main .relative > .absolute.-left-12.from-emerald-500 {
+  background: linear-gradient(135deg, #047857 0%, #065f46 100%) !important;
+}
+html.ts-subpage[data-theme="light"] main .relative > .absolute.-left-12.from-amber-400 {
+  color: #0f172a !important;
+}
+
+html.ts-subpage[data-theme="light"] main :is(input, select, textarea) {
+  background: #ffffff !important;
+  border-color: rgba(15, 23, 42, 0.18) !important;
+  color: #0f172a !important;
+}
+
+/* Void Cosmic Backdrop + Ambient 3D Solar System on Subpages (Dark Mode only) */
+html.ts-subpage #voidCosmosCanvas,
+html.ts-subpage #tsSubSolarBackdrop {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  display: none;
+}
+
+html.ts-subpage #voidCosmosCanvas { z-index: 0; }
+html.ts-subpage #tsSubSolarBackdrop { z-index: 1; opacity: 0.34; overflow: hidden; }
+html.ts-subpage #tsSubSolarBackdrop #tsSolar3DMount { width: 100%; height: 100%; }
+
+html.ts-subpage[data-theme="dark"] #voidCosmosCanvas,
+html.ts-subpage[data-theme="dark"] #tsSubSolarBackdrop { display: block; }
+
+html.ts-subpage[data-theme="dark"],
+html.ts-subpage[data-theme="dark"] body {
+  background:
+    radial-gradient(ellipse 72% 48% at 14% 12%, rgba(29, 78, 216, 0.16), transparent 62%),
+    radial-gradient(ellipse 64% 46% at 86% 24%, rgba(6, 182, 212, 0.1), transparent 64%),
+    radial-gradient(ellipse 60% 42% at 50% 82%, rgba(29, 78, 216, 0.1), transparent 66%),
+    #02040a !important;
+  background-attachment: fixed !important;
+  color: #f1f5f9 !important;
+}
+
+html.ts-subpage[data-theme="dark"] main,
+html.ts-subpage[data-theme="dark"] footer.ts-sub-footer {
+  position: relative;
+  z-index: 3;
+}
+
+html.ts-subpage[data-theme="dark"] main > section {
+  background: transparent !important;
+}
+
+html.ts-subpage[data-theme="dark"] header#mainNavbar {
+  background: rgba(6, 10, 22, 0.84) !important;
+  border-bottom: 1px solid rgba(148, 197, 255, 0.16) !important;
+  z-index: 50;
+}
+
+html.ts-subpage[data-theme="dark"] header#mainNavbar a,
+html.ts-subpage[data-theme="dark"] header#mainNavbar button,
+html.ts-subpage[data-theme="dark"] header#mainNavbar span {
+  color: #f1f5f9 !important;
+}
+
+html.ts-subpage[data-theme="dark"] header#mainNavbar .ts-sub-notif-btn {
+  background: rgba(255, 255, 255, 0.08) !important;
+  border-color: rgba(148, 197, 255, 0.18) !important;
+}
+
+html.ts-subpage[data-theme="dark"] #mobileMenuDropdown {
+  background: rgba(6, 10, 22, 0.98) !important;
+  border-color: rgba(148, 197, 255, 0.18) !important;
+}
+
+html.ts-subpage[data-theme="dark"] .ts-aurora-card,
+html.ts-subpage[data-theme="dark"] main .card-glass-dark,
+html.ts-subpage[data-theme="dark"] main .bg-white {
+  background: rgba(10, 16, 34, 0.8) !important;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-color: rgba(148, 197, 255, 0.18) !important;
+  color: #f1f5f9 !important;
+}
+
+html.ts-subpage[data-theme="dark"] main :is(h1, h2, h3, h4, strong, th) {
+  color: #f8fafc !important;
+}
+
+html.ts-subpage[data-theme="dark"] main :is(p, li, td, label, .text-slate-600, .text-slate-500, .text-gray-600, .text-gray-500) {
+  color: #cbd5e1 !important;
+}
+
+html.ts-subpage[data-theme="dark"] main :is(input, select, textarea) {
+  background: rgba(6, 10, 22, 0.78) !important;
+  border-color: rgba(148, 197, 255, 0.22) !important;
+  color: #f8fafc !important;
+}
+
+html.ts-subpage[data-theme="dark"] footer.ts-sub-footer .foot-stage {
+  background: linear-gradient(180deg, rgba(2, 4, 10, 0) 0%, rgba(2, 4, 10, 0.7) 52%, rgba(2, 4, 10, 0.9) 100%) !important;
+}
+
+@media (max-width: 480px) {
+  html.ts-subpage #pinThemeBtn {
+    width: 34px;
+    height: 34px;
+  }
+}

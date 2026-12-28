@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 370" width="100%" height="100%" role="img" aria-label="CẤU TRÚC XÂU KÍ TỰ (STR) &amp; TÍNH BẤT BIẾN (IMMUTABLE)">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1326"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="emGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#059669" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="ambGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="roseGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#e11d48" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="vioGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#334155" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#1e293b" stop-opacity="0.12"/>
+    </linearGradient>
+    <marker id="arrSky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrEm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34d399"/>
+    </marker>
+    <marker id="arrAmb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrRose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#fb7185"/>
+    </marker>
+    <marker id="arrSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+  <rect x="2" y="2" width="896" height="366" rx="18" fill="url(#bgGrad)" stroke="#1e293b" stroke-width="2"/>
+  <rect x="2" y="2" width="896" height="58" rx="18" fill="#111c33"/>
+  <rect x="2" y="42" width="896" height="18" fill="#111c33"/>
+  <line x1="2" y1="60" x2="898" y2="60" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="450" y="29" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="17.5" font-weight="800" fill="#f8fafc" letter-spacing="0.6">CẤU TRÚC XÂU KÍ TỰ (STR) &amp; TÍNH BẤT BIẾN (IMMUTABLE)</text>
+  <text x="450" y="49" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="500" fill="#94a3b8">Xâu kí tự là dãy kí tự Unicode có chỉ số từ 0 đến len(s)-1; KHÔNG thể sửa trực tiếp từng kí tự bên trong</text>
+  
+    <rect x="44" y="76" width="812" height="44" rx="10" fill="#060b16" stroke="#334155" stroke-width="1.4"/>
+    <text x="450" y="104" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="14.5" font-weight="700" fill="#f8fafc">s = &quot;PYTHON&quot;     •     len(s) = 6     •     Xâu rỗng: &quot;&quot;  (len = 0)</text>
+
+    <text x="90" y="148" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="800" fill="#38bdf8">Chỉ số (+)</text>
+    <text x="90" y="193" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="800" fill="#e2e8f0">Kí tự</text>
+    <text x="90" y="238" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#94a3b8">Chỉ số (-)</text>
+    <text x="205" y="148" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="13" font-weight="800" fill="#38bdf8">s[0]</text>
+<rect x="161" y="160" width="88" height="56" rx="10" fill="url(#ambGrad)" stroke="#475569" stroke-width="1.8"/>
+<text x="205" y="196" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="17" font-weight="800" fill="#ffffff">&#x27;P&#x27;</text>
+<text x="205" y="238" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="12.5" font-weight="700" fill="#94a3b8">s[-6]</text>
+<text x="303" y="148" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="13" font-weight="800" fill="#38bdf8">s[1]</text>
+<rect x="259" y="160" width="88" height="56" rx="10" fill="url(#ambGrad)" stroke="#475569" stroke-width="1.8"/>
+<text x="303" y="196" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="17" font-weight="800" fill="#ffffff">&#x27;Y&#x27;</text>
+<text x="303" y="238" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="12.5" font-weight="700" fill="#94a3b8">s[-5]</text>
+<text x="401" y="148" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="13" font-weight="800" fill="#38bdf8">s[2]</text>
+<rect x="357" y="160" width="88" height="56" rx="10" fill="url(#ambGrad)" stroke="#475569" stroke-width="1.8"/>
+<text x="401" y="196" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="17" font-weight="800" fill="#ffffff">&#x27;T&#x27;</text>
+<text x="401" y="238" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="12.5" font-weight="700" fill="#94a3b8">s[-4]</text>
+<text x="499" y="148" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="13" font-weight="800" fill="#38bdf8">s[3]</text>
+<rect x="455" y="160" width="88" height="56" rx="10" fill="url(#ambGrad)" stroke="#475569" stroke-width="1.8"/>
+<text x="499" y="196" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="17" font-weight="800" fill="#ffffff">&#x27;H&#x27;</text>
+<text x="499" y="238" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="12.5" font-weight="700" fill="#94a3b8">s[-3]</text>
+<text x="597" y="148" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="13" font-weight="800" fill="#38bdf8">s[4]</text>
+<rect x="553" y="160" width="88" height="56" rx="10" fill="url(#ambGrad)" stroke="#475569" stroke-width="1.8"/>
+<text x="597" y="196" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="17" font-weight="800" fill="#ffffff">&#x27;O&#x27;</text>
+<text x="597" y="238" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="12.5" font-weight="700" fill="#94a3b8">s[-2]</text>
+<text x="695" y="148" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="13" font-weight="800" fill="#38bdf8">s[5]</text>
+<rect x="651" y="160" width="88" height="56" rx="10" fill="url(#ambGrad)" stroke="#475569" stroke-width="1.8"/>
+<text x="695" y="196" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="17" font-weight="800" fill="#ffffff">&#x27;N&#x27;</text>
+<text x="695" y="238" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="12.5" font-weight="700" fill="#94a3b8">s[-1]</text>
+
+    <rect x="44" y="264" width="396" height="84" rx="12" fill="url(#roseGrad)" stroke="#f43f5e" stroke-width="1.6"/>
+    <text x="242" y="289" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#cbd5e1">✗ XÂU LÀ BẤT BIẾN (IMMUTABLE)</text>
+    <text x="242" y="314" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="13.5" font-weight="700" fill="#ffffff">s[0] = &quot;J&quot;   →   TypeError!</text>
+    <text x="242" y="336" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="500" fill="#cbd5e1">Không cho phép gán đè trực tiếp kí tự s[i]</text>
+
+    <rect x="460" y="264" width="396" height="84" rx="12" fill="url(#emGrad)" stroke="#10b981" stroke-width="1.4"/>
+    <text x="658" y="289" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#7dd3fc">✓ CÁCH TẠO XÂU MỚI HỢP LỆ</text>
+    <text x="658" y="314" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="13.5" font-weight="700" fill="#ffffff">s2 = &quot;J&quot; + s[1:]   →   &quot;JYTHON&quot;</text>
+    <text x="658" y="336" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="500" fill="#cbd5e1">Tạo xâu mới bằng phép nối + hoặc phương thức</text>
+    
+</svg>

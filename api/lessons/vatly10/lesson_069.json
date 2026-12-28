@@ -1,0 +1,360 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 69,
+    "number": 20,
+    "number_label": "Đề số 20",
+    "lesson_type": "mock_exam",
+    "chapter_index": 0,
+    "category": "ÔN TẬP HỌC KỲ 1",
+    "title": "Đề ôn tập Cuối kỳ 1 - Vật lý 10 - Đề số 20",
+    "subtitle": "28 câu chuẩn Bộ GD&ĐT (40% Biết • 30% Hiểu • 30% Vận dụng) — 50 phút",
+    "theory_sections": [],
+    "method_types": [],
+    "sample_exercises": [],
+    "practice_exercises": [],
+    "homework": {
+      "essay_exercises": [],
+      "exam": null
+    },
+    "exam": {
+      "title": "Đề ôn tập Cuối kỳ 1 - Vật lý 10 - Đề số 20",
+      "time_limit_minutes": 50,
+      "mcq_points_per_question": 0.25,
+      "short_points_per_question": 0.25,
+      "mcq_questions": [
+        {
+          "id": 101,
+          "question": "Đo thời gian rơi của một vật ba lần được $1{,}5\\text{ s}$; $1{,}56\\text{ s}$; $1{,}53\\text{ s}$. Giá trị trung bình của phép đo bằng",
+          "options": [
+            "$1{,}53\\text{ s}$.",
+            "$3{,}06\\text{ s}$.",
+            "$0{,}77\\text{ s}$.",
+            "$4{,}59\\text{ s}$."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "question": "Biển báo hình vuông nền xanh lá cây có hình người chạy về phía cánh cửa là biển gì?",
+          "options": [
+            "Biển chỉ dẫn lối thoát hiểm khẩn cấp.",
+            "Biển cấm chạy nhảy trong phòng.",
+            "Biển thi chạy thể dục.",
+            "Biển báo khu vực có điện."
+          ]
+        },
+        {
+          "id": 3,
+          "level": "Nhận biết",
+          "question": "Đo chu vi tam giác $P = a + b + c$ với $\\Delta a = 0,1\\text{ cm}$, $\\Delta b = 0,2\\text{ cm}$, $\\Delta c = 0,1\\text{ cm}$. Sai số tuyệt đối của chu vi $\\Delta P$ là bao nhiêu?",
+          "options": [
+            "$0,02\\text{ cm}$.",
+            "$0,4\\text{ cm}$.",
+            "$0,2\\text{ cm}$.",
+            "$0,1\\text{ cm}$."
+          ]
+        },
+        {
+          "id": 104,
+          "question": "Một hình chữ nhật có hai cạnh được đo với sai số tỉ đối lần lượt là $0{,}5\\%$ và $1{,}2\\%$. Sai số tỉ đối của diện tích bằng",
+          "options": [
+            "$0{,}85\\%$.",
+            "$0{,}7\\%$.",
+            "$0{,}6\\%$.",
+            "$1{,}7\\%$."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 5,
+          "level": "Nhận biết",
+          "question": "Một người đi xe máy từ nhà ra trạm xăng cách $600\\text{ m}$, sau đó quay trở về nhà. Quãng đường và độ lớn độ dịch chuyển trong cả chuyến đi lần lượt là gì?",
+          "options": [
+            "$s = 1200\\text{ m}$ và $d = 1200\\text{ m}$.",
+            "$s = 600\\text{ m}$ và $d = 0\\text{ m}$.",
+            "$s = 0\\text{ m}$ và $d = 1200\\text{ m}$.",
+            "$s = 1200\\text{ m}$ và $d = 0\\text{ m}$."
+          ]
+        },
+        {
+          "id": 6,
+          "level": "Nhận biết",
+          "question": "Hệ quy chiếu trong cơ học bao gồm những yếu tố nào?",
+          "options": [
+            "Vật làm mốc, hệ trục tọa độ gắn với vật mốc và đồng hồ đo thời gian (gốc thời gian).",
+            "Vật làm mốc và đồng hồ đo thời gian đơn thuần.",
+            "Hệ trục tọa độ và thước đo chiều dài.",
+            "Chỉ cần vật làm mốc."
+          ]
+        },
+        {
+          "id": 7,
+          "level": "Nhận biết",
+          "question": "Thiết bị nào sau đây trên xe máy hoặc ô tô hiển thị tốc độ tức thời của phương tiện?",
+          "options": [
+            "Thước đo khoảng cách.",
+            "Tốc kế (đồng hồ đo tốc độ).",
+            "Đồng hồ bấm giây.",
+            "Hệ thống định vị GPS không kết nối mạng."
+          ]
+        },
+        {
+          "id": 8,
+          "level": "Hiểu",
+          "question": "Một máy bay bay ngược chiều gió với tốc độ $500\\text{ km/h}$ so với mặt đất. Biết tốc độ gió so với mặt đất là $50\\text{ km/h}$. Tốc độ của máy bay khi không có gió là:",
+          "options": [
+            "$500\\text{ km/h}$.",
+            "$600\\text{ km/h}$.",
+            "$550\\text{ km/h}$.",
+            "$450\\text{ km/h}$."
+          ]
+        },
+        {
+          "id": 109,
+          "question": "Một vật ném ngang từ độ cao $7{,}2\\text{ m}$, bỏ qua sức cản không khí, lấy $g = 10\\text{ m/s}^2$. Thời gian rơi của vật bằng",
+          "options": [
+            "$1{,}44\\text{ s}$.",
+            "$0{,}72\\text{ s}$.",
+            "$1{,}2\\text{ s}$.",
+            "$2{,}4\\text{ s}$."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "level": "Vận dụng",
+          "question": "Hình vẽ dưới đây là đồ thị độ dịch chuyển – thời gian ($d - t$) của một chiếc xe ô tô chạy trên một đường thẳng. Vận tốc trung bình của xe là",
+          "image": "assets/vatly10/ck1/ck1_dt_90km_2h.png",
+          "options": [
+            "45 km/h.",
+            "90 km/h.",
+            "30 km/h.",
+            "22,5 km/h."
+          ],
+          "id": 10
+        },
+        {
+          "id": 11,
+          "level": "Vận dụng",
+          "question": "Một xe chuyển động thẳng nhanh dần đều với vận tốc đầu 4 m/s và gia tốc 3 m/s². Quãng đường xe đi được trong 5 s đầu tiên là:",
+          "options": [
+            "95 m",
+            "57,5 m",
+            "20 m",
+            "75 m"
+          ]
+        },
+        {
+          "level": "Hiểu",
+          "question": "Một vật rơi tự do không vận tốc đầu từ độ cao $1280\\text{ m}$ xuống mặt đất. Lấy $g = 10\\text{ m/s}^2$. Thời gian để vật rơi chạm đất là",
+          "options": [
+            "15 s.",
+            "51 s.",
+            "16 s.",
+            "10 s."
+          ],
+          "id": 12
+        },
+        {
+          "id": 113,
+          "question": "Một người đi thẳng $120\\text{ m}$ về phía Đông rồi quay lại đi $45\\text{ m}$ về phía Tây. Độ lớn độ dịch chuyển của người đó bằng",
+          "options": [
+            "$120\\text{ m}$.",
+            "$165\\text{ m}$.",
+            "$45\\text{ m}$.",
+            "$75\\text{ m}$."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "level": "Vận dụng",
+          "question": "Từ đỉnh tháp cao $5\\text{ m}$, một vật nhỏ được ném theo phương nằm ngang chạm đất cách chân tháp $10\\text{ m}$ (lấy $g = 10\\text{ m/s}^2$, bỏ qua sức cản không khí). Vận tốc ném vật là",
+          "options": [
+            "$10\\text{ m/s}$.",
+            "$20\\text{ m/s}$.",
+            "$25\\text{ m/s}$.",
+            "$5\\text{ m/s}$."
+          ],
+          "id": 14
+        },
+        {
+          "id": 115,
+          "question": "Một thanh cứng nhẹ có trục quay ở O. Đầu A cách O $0{,}4\\text{ m}$ treo vật nặng $60\\text{ N}$. Để thanh cân bằng nằm ngang, đầu B ở bên kia trục, cách O $0{,}8\\text{ m}$, phải chịu lực hướng xuống, vuông góc với thanh, có độ lớn bằng",
+          "options": [
+            "$19{,}2\\text{ N}$.",
+            "$121\\text{ N}$.",
+            "$60\\text{ N}$.",
+            "$30\\text{ N}$."
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "level": "Nhận biết",
+          "question": "Một hành khách đang đứng trên xe buýt chuyển động thẳng về phía trước như hình vẽ. Khi xe buýt đột ngột phanh gấp để dừng lại, theo quán tính hành khách sẽ có xu hướng",
+          "image": "assets/vatly10/ck1/ck1_svg_xe_buyt_quan_tinh.svg?v=1798279507",
+          "options": [
+            "nghiêng người sang bên trái.",
+            "ngả người về phía sau.",
+            "chúi người về phía trước.",
+            "đứng thẳng yên tại chỗ."
+          ],
+          "id": 16
+        },
+        {
+          "id": 117,
+          "question": "Kéo một thùng khối lượng $25\\text{ kg}$ trên sàn ngang bằng lực ngang $100\\text{ N}$. Hệ số ma sát trượt là $0{,}15$, lấy $g = 10\\text{ m/s}^2$. Gia tốc của thùng có độ lớn bằng",
+          "options": [
+            "$5{,}5\\text{ m/s}^2$.",
+            "$1{,}6\\text{ m/s}^2$.",
+            "$4\\text{ m/s}^2$.",
+            "$2{,}5\\text{ m/s}^2$."
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 118,
+          "question": "Lực $F$ truyền cho vật khối lượng $m_1$ gia tốc $3\\text{ m/s}^2$, truyền cho vật khối lượng $m_2$ gia tốc $6\\text{ m/s}^2$. Nếu lực đó tác dụng lên vật có khối lượng $m_1 + m_2$ thì gia tốc bằng",
+          "options": [
+            "$3{,}3\\text{ m/s}^2$.",
+            "$4{,}6\\text{ m/s}^2$.",
+            "$9\\text{ m/s}^2$.",
+            "$2\\text{ m/s}^2$."
+          ],
+          "level": "Vận dụng"
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 101,
+          "level": "Hiểu",
+          "question": "Nhóm học sinh nghiên cứu xem thời gian rơi của vật phụ thuộc độ cao thế nào:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Chỉ cần thả vật từ một độ cao duy nhất là đủ để kết luận."
+            },
+            {
+              "id": "b",
+              "text": "Mỗi lần thay đổi độ cao cũng nên thay đổi vật rơi."
+            },
+            {
+              "id": "c",
+              "text": "Mỗi độ cao nên đo thời gian nhiều lần rồi lấy trung bình."
+            },
+            {
+              "id": "d",
+              "text": "Nếu số liệu trái với dự đoán thì sửa số liệu cho khớp."
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "level": "Hiểu",
+          "question": "Một xe máy đang chạy trên đường thẳng ngang thì đi qua hai cổng quang điện đặt cách nhau $s = 1,20\\text{ m}$. Đồng hồ đo thời gian hiện số ghi nhận khoảng thời gian xe đi qua hai cổng là $0,15\\text{ s}$.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Tốc độ trung bình của xe trên đoạn giữa hai cổng quang điện là $8\\text{ m/s}$."
+            },
+            {
+              "id": "b",
+              "text": "Nếu dùng chỉ một cổng quang điện kết hợp với tấm chắn sáng rộng $1,2\\text{ cm}$ gắn trên xe, ta đo được gần đúng tốc độ tức thời của xe."
+            },
+            {
+              "id": "c",
+              "text": "Với tốc độ $8\\text{ m/s}$, quy đổi sang đơn vị $\\text{km/h}$ ta được $28,8\\text{ km/h}$."
+            },
+            {
+              "id": "d",
+              "text": "Cổng quang điện hoạt động dựa trên nguyên tắc đo độ dài trực tiếp của đường đi."
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "level": "Vận dụng",
+          "question": "Cho đồ thị độ dịch chuyển – thời gian ($d - t$) của một chất điểm chuyển động thẳng như hình vẽ. Xét tính đúng sai của các nhận định sau:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Trong $0,5\\text{ h}$ đầu tiên, chất điểm chuyển động thẳng đều theo chiều dương với tốc độ $160\\text{ km/h}$."
+            },
+            {
+              "id": "b",
+              "text": "Trong khoảng thời gian từ $t = 3,25\\text{ h}$ đến $t = 4,25\\text{ h}$, chất điểm đứng yên tại vị trí $d = -30\\text{ km}$."
+            },
+            {
+              "id": "c",
+              "text": "Độ dịch chuyển tổng cộng của chất điểm từ $t = 0$ đến $t = 5,5\\text{ h}$ bằng $0\\text{ km}$."
+            },
+            {
+              "id": "d",
+              "text": "Tổng quãng đường chất điểm đi được trong suốt $5,5\\text{ h}$ là $300\\text{ km}$."
+            }
+          ],
+          "image": "assets/vatly10/ck1/ck1_dt_80km_5_5h.jpg"
+        },
+        {
+          "id": 4,
+          "level": "Hiểu",
+          "question": "Cho hai lực đồng quy $\\vec{F}_1$ và $\\vec{F}_2$ có độ lớn lần lượt là $F_1 = 6\\text{ N}$ và $F_2 = 8\\text{ N}$. Xét tính đúng sai của các phát biểu sau:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Tổng hợp hai lực đồng quy tuân theo quy tắc hình bình hành."
+            },
+            {
+              "id": "b",
+              "text": "Nếu độ lớn hợp lực là $10\\text{ N}$ thì góc giữa hai lực bằng $90^\\circ$."
+            },
+            {
+              "id": "c",
+              "text": "Nếu hai lực hợp với nhau góc $180^\\circ$ thì độ lớn hợp lực bằng $2\\text{ N}$."
+            },
+            {
+              "id": "d",
+              "text": "Độ lớn hợp lực của hai lực trên luôn nằm trong khoảng từ $2\\text{ N}$ đến $10\\text{ N}$."
+            }
+          ]
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "level": "Vận dụng",
+          "question": "Trong thí nghiệm đo quãng đường đi được của một vật, kết quả thu được là $s = 125,0 \\pm 1,5\\text{ cm}$. Sai số tỉ đối của phép đo này là bao nhiêu phần trăm?",
+          "id": 1
+        },
+        {
+          "id": 2,
+          "question": "Một ô tô đi thẳng $15\\text{ km}$ về hướng Tây, sau đó rẽ sang hướng Nam đi thẳng tiếp $20\\text{ km}$. Độ lớn độ dịch chuyển của ô tô bằng bao nhiêu kilômét? (Nhập số nguyên)",
+          "unit": "km",
+          "level": "Nhận biết"
+        },
+        {
+          "level": "Vận dụng",
+          "question": "Một người bơi ngược dòng sông với tốc độ riêng so với nước là $2,5\\text{ m/s}$, biết nước sông chảy với tốc độ $1\\text{ m/s}$. Độ lớn vận tốc của người đó so với bờ là bao nhiêu $\\text{m/s}$?",
+          "id": 3
+        },
+        {
+          "level": "Nhận biết",
+          "question": "Khi một vật khối lượng $m$ chỉ chịu tác dụng của lực $F_1$ thì thu được gia tốc $a_1$; khi chịu tác dụng của lực $F_2 = 1,5F_1$ thì thu được gia tốc $a_2$. Tỉ số $a_2 / a_1$ bằng bao nhiêu?",
+          "id": 4
+        },
+        {
+          "id": 105,
+          "question": "Một vật chuyển động thẳng nhanh dần đều với vận tốc đầu $5\\text{ m/s}$ và gia tốc $0{,}5\\text{ m/s}^2$. Vận tốc của vật sau $10\\text{ s}$ bằng bao nhiêu $\\text{m/s}$?",
+          "level": "Hiểu"
+        },
+        {
+          "level": "Hiểu",
+          "question": "Một ô tô khối lượng $m = 1200\\text{ kg}$ đang chạy thẳng trên đường ngang dưới tác dụng của lực kéo không đổi $F = 2400\\text{ N}$ như hình vẽ (bỏ qua mọi lực cản). Độ lớn gia tốc của ô tô là bao nhiêu $\\text{m/s}^2$?",
+          "image": "assets/vatly10/ck1/ck1_svg_oto_dl2.svg?v=1798279507",
+          "id": 6
+        }
+      ]
+    }
+  },
+  "media": null,
+  "pass_score": 7.5
+}

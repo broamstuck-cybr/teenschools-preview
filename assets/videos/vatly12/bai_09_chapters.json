@@ -1,0 +1,52 @@
+{
+  "lesson_id": 9,
+  "title": "Định luật Boyle",
+  "voice": "VieNeu-TTS (Giọng Thầy Kiếm — Clone)",
+  "total_duration": 92.87,
+  "poster": "assets/videos/vatly12/bai_09_poster.png",
+  "vtt": "assets/videos/vatly12/bai_09.vtt",
+  "chapters": [
+    {
+      "index": 1,
+      "start": 0.0,
+      "duration": 5.33,
+      "label": "Intro TeenSchools",
+      "narration": "Chào mừng các em đến với TeenSchools, hệ thống luyện thi theo mục tiêu tám, chín, mười điểm."
+    },
+    {
+      "index": 2,
+      "start": 5.33,
+      "duration": 12.78,
+      "label": "Giới thiệu bài học",
+      "narration": "Trong bài giảng Vật Lý 12 hôm nay, thầy trò chúng ta cùng tìm hiểu Bài 9: Định luật Boyle. Nội dung chính gồm 2 phần: 1. Quá trình đẳng nhiệt và Định luật Boyle; 2. Một số quy đổi áp suất thường gặp."
+    },
+    {
+      "index": 3,
+      "start": 18.11,
+      "duration": 29.39,
+      "label": "1. Quá trình đẳng nhiệt và Định luật Boyle",
+      "narration": "Phần 1: Quá trình đẳng nhiệt và Định luật Boyle. Quá trình đẳng nhiệt là quá trình biến đổi trạng thái của một khối lượng khí xác định trong đó nhiệt độ được giữ không đổi ( T bằng không đổi ). Định luật Boyle: Ở nhiệt độ không đổi, áp suất của một lượng khí xác định tỉ lệ nghịch với thể tích của nó:. p 1 V 1 bằng p 2 V 2, hay, p nhân V bằng hằng số. Trong hệ tọa độ (p trừ V), đường đẳng nhiệt là một nhánh của đường hypebol; đường nào nằm xa gốc tọa độ hơn thì ứng với nhiệt độ T cao hơn."
+    },
+    {
+      "index": 4,
+      "start": 47.5,
+      "duration": 23.42,
+      "label": "2. Một số quy đổi áp suất thường gặp",
+      "narration": "Phần 2: Một số quy đổi áp suất thường gặp. 1 atm bằng 1 phẩy 013 nhân 10 mũ 5 Pa xấp xỉ 10 mũ 5 Pa bằng 760 mmHg bằng 76 cmHg. Cột nước cao 10 m gây áp suất thủy tĩnh đen-ta p bằng rô g h xấp xỉ 1000 nhân 10 nhân 10 bằng 10 mũ 5 Pa xấp xỉ 1 atm."
+    },
+    {
+      "index": 5,
+      "start": 70.92,
+      "duration": 13.9,
+      "label": "Tổng kết & Chặng tiếp theo",
+      "narration": "Như vậy chúng ta vừa hoàn thành phần lý thuyết trọng tâm của Bài 9: Định luật Boyle. Các em hãy bấm đánh dấu hoàn thành chặng Lý thuyết và chuyển sang Chặng 2: Phân dạng và Ví dụ mẫu để luyện giải bài tập cùng TeenSchools nhé!"
+    },
+    {
+      "index": 6,
+      "start": 84.82,
+      "duration": 8.05,
+      "label": "TeenSchools • Luyện thi mục tiêu 8, 9, 10 điểm",
+      "narration": "TeenSchools, hệ thống luyện thi theo mục tiêu tám, chín, mười điểm. Chúc các em học tập thật hiệu quả và chinh phục điểm cao nhất!"
+    }
+  ]
+}

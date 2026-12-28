@@ -1,0 +1,59 @@
+{
+  "lesson_id": 2,
+  "title": "Nội năng. Định luật I của nhiệt động lực học",
+  "voice": "VieNeu-TTS (Giọng Thầy Kiếm — Clone)",
+  "total_duration": 137.48,
+  "poster": "assets/videos/vatly12/bai_02_poster.png",
+  "vtt": "assets/videos/vatly12/bai_02.vtt",
+  "chapters": [
+    {
+      "index": 1,
+      "start": 0.0,
+      "duration": 5.93,
+      "label": "Intro TeenSchools",
+      "narration": "Chào mừng các em đến với TeenSchools, hệ thống luyện thi theo mục tiêu tám, chín, mười điểm."
+    },
+    {
+      "index": 2,
+      "start": 5.93,
+      "duration": 20.13,
+      "label": "Giới thiệu bài học",
+      "narration": "Trong bài giảng Vật Lý 12 hôm nay, thầy trò chúng ta cùng tìm hiểu Bài 2: Nội năng. Định luật I của nhiệt động lực học. Nội dung chính gồm 3 phần: 1. Khái niệm Nội năng ( U ) và hai cách làm biến đổi nội năng; 2. Định luật I của nhiệt động lực học (sách giáo khoa Kết nối tri thức); 3. Áp dụng cho các quá trình đặc biệt."
+    },
+    {
+      "index": 3,
+      "start": 26.06,
+      "duration": 39.38,
+      "label": "1. Khái niệm Nội năng ($U$) và hai cách làm biến đổi nội năng",
+      "narration": "Phần 1: Khái niệm Nội năng ( U ) và hai cách làm biến đổi nội năng. Nội năng của một vật là tổng động năng và thế năng tương tác của các phân tử cấu tạo nên vật. Đơn vị của nội năng là Jun ( J ). Nội năng phụ thuộc vào nhiệt độ T (ảnh hưởng động năng phân tử) và thể tích V (ảnh hưởng khoảng cách và thế năng tương tác). Với khí lí tưởng (bỏ qua tương tác ngoài va chạm), nội năng chỉ gồm tổng động năng phân tử nên chỉ phụ thuộc nhiệt độ T. Có hai cách làm biến đổi nội năng: Thực hiện công (có sự chuyển hóa cơ năng sang nội năng, làm thay đổi hình dạng/thể tích) và Truyền nhiệt (truyền trực tiếp nội năng từ vật nóng sang vật lạnh, phần nhiệt truyền gọi là nhiệt lượng Q )."
+    },
+    {
+      "index": 4,
+      "start": 65.44,
+      "duration": 27.13,
+      "label": "2. Định luật I của nhiệt động lực học (SGK KNTT)",
+      "narration": "Phần 2: Định luật I của nhiệt động lực học (sách giáo khoa Kết nối tri thức). Độ biến thiên nội năng của hệ bằng tổng công và nhiệt lượng mà hệ nhận được:. đen-ta U bằng A cộng Q. Quy ước dấu dương (+):. Q lớn hơn 0 : Hệ nhận nhiệt lượng. A lớn hơn 0 : Hệ nhận công (bị nén, tác động lực ngoài). Quy ước dấu âm (-):. Q nhỏ hơn 0 : Hệ truyền nhiệt ra ngoài. A nhỏ hơn 0 : Hệ thực hiện công (giãn nở đẩy pit-tông)."
+    },
+    {
+      "index": 5,
+      "start": 92.57,
+      "duration": 21.81,
+      "label": "3. Áp dụng cho các quá trình đặc biệt",
+      "narration": "Phần 3: Áp dụng cho các quá trình đặc biệt. Quá trình đẳng tích ( V bằng không đổi ): Hệ không sinh công hay nhận công ( A bằng 0 ) dẫn tới đen-ta U bằng Q. Quá trình đoạn nhiệt ( Q bằng 0 ): Hệ không trao đổi nhiệt dẫn tới đen-ta U bằng A. Quá trình đẳng nhiệt của khí lí tưởng ( T bằng không đổi ): đen-ta U bằng 0 dẫn tới Q bằng âm A."
+    },
+    {
+      "index": 6,
+      "start": 114.38,
+      "duration": 15.56,
+      "label": "Tổng kết & Chặng tiếp theo",
+      "narration": "Như vậy chúng ta vừa hoàn thành phần lý thuyết trọng tâm của Bài 2: Nội năng. Định luật I của nhiệt động lực học. Các em hãy bấm đánh dấu hoàn thành chặng Lý thuyết và chuyển sang Chặng 2: Phân dạng và Ví dụ mẫu để luyện giải bài tập cùng TeenSchools nhé!"
+    },
+    {
+      "index": 7,
+      "start": 129.94,
+      "duration": 7.54,
+      "label": "TeenSchools • Luyện thi mục tiêu 8, 9, 10 điểm",
+      "narration": "TeenSchools, hệ thống luyện thi theo mục tiêu tám, chín, mười điểm. Chúc các em học tập thật hiệu quả và chinh phục điểm cao nhất!"
+    }
+  ]
+}

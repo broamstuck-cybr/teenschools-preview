@@ -1,0 +1,640 @@
+{
+  "status": "success",
+  "game": "NỮ HOÀNG TOÁN HỌC",
+  "mode": 15,
+  "grade": "all",
+  "questions": [
+    {
+      "id": 304,
+      "grade": 12,
+      "level": 1,
+      "topic": "Đường tiệm cận",
+      "question": "Tiệm cận đứng của đồ thị hàm số y = (x + 1) / (x - 2) là đường thẳng:",
+      "options": {
+        "A": "x = 2",
+        "B": "x = -1",
+        "C": "y = 1",
+        "D": "y = 2"
+      },
+      "answer": "A",
+      "explanation": "Mẫu số bằng 0 tại x = 2 (tử số 2 + 1 = 3 ≠ 0). Giới hạn một bên tiến tới vô cùng nên x = 2 là tiệm cận đứng.",
+      "queen_hint": "Nghiệm của mẫu số không trùng với nghiệm tử số chính là phương trình tiệm cận đứng."
+    },
+    {
+      "id": 1001,
+      "grade": 1,
+      "level": 1,
+      "topic": "Số học Lớp 1",
+      "question": "Số lớn nhất có một chữ số trong hệ thập phân là số nào?",
+      "options": {
+        "A": "10",
+        "B": "99",
+        "C": "8",
+        "D": "9"
+      },
+      "answer": "D",
+      "explanation": "Các số có một chữ số gồm từ 0 đến 9. Số lớn nhất trong dãy này chính là số 9.",
+      "queen_hint": "Hãy đếm các chữ số từ 0 đến 9, con số đứng ở vị trí cuối cùng trước số 10 chính là đáp án."
+    },
+    {
+      "id": 203,
+      "grade": 11,
+      "level": 1,
+      "topic": "Dãy số & Cấp số cộng",
+      "question": "Cho cấp số cộng (uₙ) có số hạng đầu u₁ = 3 và công sai d = 2. Số hạng thứ tư u₄ bằng:",
+      "options": {
+        "A": "7",
+        "B": "8",
+        "C": "9",
+        "D": "11"
+      },
+      "answer": "C",
+      "explanation": "Số hạng tổng quát của cấp số cộng: uₙ = u₁ + (n - 1)d. Với n = 4: u₄ = 3 + (4 - 1)·2 = 3 + 6 = 9.",
+      "queen_hint": "Từ số đầu tiên 3, ta cộng thêm 3 lần công sai 2: 3 + 2 + 2 + 2 = 9."
+    },
+    {
+      "id": 308,
+      "grade": 12,
+      "level": 1,
+      "topic": "Hình học Oxyz",
+      "question": "Trong không gian Oxyz, tọa độ của vectơ đơn vị k trên trục Oz là:",
+      "options": {
+        "A": "(1; 1; 1)",
+        "B": "(1; 0; 0)",
+        "C": "(0; 0; 1)",
+        "D": "(0; 1; 0)"
+      },
+      "answer": "C",
+      "explanation": "Các vectơ đơn vị trên hệ trục Oxyz lần lượt là: i = (1; 0; 0) trên Ox, j = (0; 1; 0) trên Oy, và k = (0; 0; 1) trên Oz.",
+      "queen_hint": "Trục cao độ Oz nằm ở vị trí thứ ba nên thành phần thứ ba nhận giá trị 1."
+    },
+    {
+      "id": 204,
+      "grade": 11,
+      "level": 1,
+      "topic": "Cấp số nhân",
+      "question": "Cho cấp số nhân (uₙ) có u₁ = 2 và công bội q = 3. Số hạng thứ ba u₃ bằng:",
+      "options": {
+        "A": "18",
+        "B": "8",
+        "C": "54",
+        "D": "12"
+      },
+      "answer": "A",
+      "explanation": "Số hạng tổng quát của cấp số nhân: uₙ = u₁ · qⁿ⁻¹. Với n = 3: u₃ = 2 · 3³⁻¹ = 2 · 9 = 18.",
+      "queen_hint": "Dãy số nhân liên tiếp với 3: 2 → 6 → 18."
+    },
+    {
+      "id": 119,
+      "grade": 10,
+      "level": 2,
+      "topic": "Xác suất cổ điển",
+      "question": "Gieo đồng thời hai con xúc xắc cân đối. Xác suất để tổng số chấm xuất hiện bằng 7 là:",
+      "options": {
+        "A": "1/12",
+        "B": "7/36",
+        "C": "1/6",
+        "D": "1/36"
+      },
+      "answer": "C",
+      "explanation": "Không gian mẫu có 6 × 6 = 36 phần tử. Các cặp có tổng bằng 7 là: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1) gồm 6 biến cố thuận lợi. P = 6/36 = 1/6.",
+      "queen_hint": "Tổng bằng 7 là tổng có nhiều khả năng xuất hiện nhất trong trò gieo xúc xắc (chính xác có 6 trường hợp)."
+    },
+    {
+      "id": 216,
+      "grade": 11,
+      "level": 2,
+      "topic": "Cấp số nhân lùi vô hạn",
+      "question": "Tổng của cấp số nhân lùi vô hạn: S = 1 + 1/2 + 1/4 + 1/8 + ... có giá trị là:",
+      "options": {
+        "A": "Không hội tụ",
+        "B": "2",
+        "C": "1.5",
+        "D": "3"
+      },
+      "answer": "B",
+      "explanation": "Cấp số nhân có u₁ = 1 và công bội q = 1/2 (|q| < 1). Tổng lùi vô hạn S = u₁ / (1 - q) = 1 / (1 - 1/2) = 1 / (1/2) = 2.",
+      "queen_hint": "Nghịch lý Zeno về Asin và chú rùa: tổng vô số phân nửa quãng đường đúng bằng 2 lần bước đầu tiên."
+    },
+    {
+      "id": 1014,
+      "grade": 3,
+      "level": 2,
+      "topic": "Thứ tự thực hiện phép tính Lớp 3",
+      "question": "Giá trị của biểu thức: 100 - 25 × 2 là:",
+      "options": {
+        "A": "25",
+        "B": "75",
+        "C": "50",
+        "D": "150"
+      },
+      "answer": "C",
+      "explanation": "Thực hiện nhân chia trước, cộng trừ sau: 25 × 2 = 50, sau đó 100 - 50 = 50.",
+      "queen_hint": "Quy tắc vàng: Nhân chia trước, cộng trừ sau!"
+    },
+    {
+      "id": 222,
+      "grade": 11,
+      "level": 2,
+      "topic": "Hàm số liên tục",
+      "question": "Hàm số f(x) liên tục tại điểm x₀ khi và chỉ khi thỏa mãn điều kiện nào sau đây?",
+      "options": {
+        "A": "f(x₀) > 0",
+        "B": "lim(x → x₀) f(x) = 0",
+        "C": "f'(x₀) = 0",
+        "D": "lim(x → x₀) f(x) = f(x₀)"
+      },
+      "answer": "D",
+      "explanation": "Định nghĩa hàm số liên tục: f(x) xác định tại x₀, tồn tại giới hạn khi x → x₀ và giới hạn này bằng đúng giá trị hàm số f(x₀).",
+      "queen_hint": "Đồ thị không bị 'đứt gãy' tại điểm đó nghĩa là giới hạn hai phía trùng với điểm cắm chốt f(x₀)."
+    },
+    {
+      "id": 1013,
+      "grade": 2,
+      "level": 2,
+      "topic": "Tìm x Lớp 2",
+      "question": "Tìm x biết: x + 15 = 42. Giá trị của x là:",
+      "options": {
+        "A": "57",
+        "B": "27",
+        "C": "23",
+        "D": "37"
+      },
+      "answer": "B",
+      "explanation": "Muốn tìm số hạng chưa biết, ta lấy tổng trừ đi số hạng đã biết: x = 42 - 15 = 27.",
+      "queen_hint": "Lấy tổng 42 trừ đi 15 sẽ tìm được x."
+    },
+    {
+      "id": 2019,
+      "grade": 7,
+      "level": 3,
+      "topic": "Giá trị nhỏ nhất Lớp 7/8",
+      "question": "Giá trị nhỏ nhất của biểu thức A = (x - 3)² + 7 đạt được khi x bằng:",
+      "options": {
+        "A": "x = 3",
+        "B": "x = -3",
+        "C": "x = 0",
+        "D": "x = 7"
+      },
+      "answer": "A",
+      "explanation": "Vì (x - 3)² ≥ 0 với mọi x, nên A = (x - 3)² + 7 ≥ 7. Dấu '=' xảy ra khi x - 3 = 0 ⇔ x = 3.",
+      "queen_hint": "Một bình phương luôn không âm (≥ 0), đạt giá trị nhỏ nhất bằng 0 khi phần trong ngoặc bằng 0."
+    },
+    {
+      "id": 1023,
+      "grade": 5,
+      "level": 3,
+      "topic": "Chuyển động ngược chiều Lớp 5",
+      "question": "Hai thành phố A và B cách nhau 120 km. Xe ô tô đi từ A với vận tốc 50 km/h, cùng lúc đó xe máy đi từ B về A với vận tốc 30 km/h. Sau bao lâu hai xe gặp nhau?",
+      "options": {
+        "A": "2,5 giờ",
+        "B": "2 giờ",
+        "C": "1,5 giờ",
+        "D": "1 giờ"
+      },
+      "answer": "C",
+      "explanation": "Tổng vận tốc hai xe = 50 + 30 = 80 km/h. Thời gian gặp nhau = 120 / 80 = 1,5 giờ (1 giờ 30 phút).",
+      "queen_hint": "Hai xe đi ngược chiều gặp nhau: Thời gian = Quãng đường chia cho Tổng vận tốc."
+    },
+    {
+      "id": 329,
+      "grade": 12,
+      "level": 3,
+      "topic": "Bất phương trình mũ & logarit",
+      "question": "Tập nghiệm S của bất phương trình log₂(x - 1) < 3 là khoảng:",
+      "options": {
+        "A": "(-∞; 9)",
+        "B": "(1; 8)",
+        "C": "(1; 9)",
+        "D": "[1; 9)"
+      },
+      "answer": "C",
+      "explanation": "Điều kiện xác định: x - 1 > 0 ⇔ x > 1. Bất phương trình: log₂(x - 1) < 3 ⇔ x - 1 < 2³ = 8 ⇔ x < 9. Kết hợp điều kiện ta được S = (1; 9).",
+      "queen_hint": "Rất nhiều người quên điều kiện xác định x > 1! Nghiệm phải nằm trong khoảng (1; 9)."
+    },
+    {
+      "id": 233,
+      "grade": 11,
+      "level": 3,
+      "topic": "Ứng dụng vật lý của đạo hàm",
+      "question": "Một chất điểm chuyển động có phương trình s(t) = t³ - 3t² + 5 (s tính bằng mét, t tính bằng giây). Gia tốc tức thời của chất điểm tại thời điểm t = 3s bằng:",
+      "options": {
+        "A": "18 m/s²",
+        "B": "12 m/s²",
+        "C": "9 m/s²",
+        "D": "6 m/s²"
+      },
+      "answer": "B",
+      "explanation": "Vận tốc v(t) = s'(t) = 3t² - 6t. Gia tốc a(t) = v'(t) = s''(t) = 6t - 6. Tại t = 3: a(3) = 6·3 - 6 = 18 - 6 = 12 m/s².",
+      "queen_hint": "Gia tốc là đạo hàm cấp hai của quãng đường theo thời gian: a = s''(t)."
+    },
+    {
+      "id": 330,
+      "grade": 12,
+      "level": 3,
+      "topic": "Cực trị hàm số có tham số",
+      "question": "Hàm số y = x³ - 3mx² + 3(m² - 1)x + 2 đạt cực tiểu tại x = 2 khi tham số m bằng:",
+      "options": {
+        "A": "m = 2",
+        "B": "m = 1",
+        "C": "m = -1",
+        "D": "m = 3"
+      },
+      "answer": "B",
+      "explanation": "y' = 3x² - 6mx + 3(m² - 1) = 3(x² - 2mx + m² - 1) = 3(x - m - 1)(x - m + 1). Hai nghiệm là x₁ = m - 1 (cực đại) và x₂ = m + 1 (cực tiểu). Để đạt cực tiểu tại x = 2 thì m + 1 = 2 ⇔ m = 1.",
+      "queen_hint": "Vì hệ số bậc 3 dương nên nghiệm lớn hơn (m + 1) chính là điểm cực tiểu."
+    }
+  ],
+  "backup_pool": {
+    "easy": [
+      {
+        "id": 2002,
+        "grade": 6,
+        "level": 1,
+        "topic": "Số nguyên tố Lớp 6",
+        "question": "Trong các số sau đây, số nào là số nguyên tố?",
+        "options": {
+          "A": "21",
+          "B": "17",
+          "C": "15",
+          "D": "9"
+        },
+        "answer": "B",
+        "explanation": "Số 17 chỉ chia hết cho 1 và chính nó, do đó 17 là số nguyên tố. 9 chia hết cho 3, 15 chia hết cho 5, 21 chia hết cho 3.",
+        "queen_hint": "Số nguyên tố là số tự nhiên lớn hơn 1 và chỉ có duy nhất 2 ước là 1 và chính nó."
+      },
+      {
+        "id": 2007,
+        "grade": 8,
+        "level": 1,
+        "topic": "Tứ giác đặc biệt Lớp 8",
+        "question": "Tứ giác có bốn cạnh bằng nhau là hình gì?",
+        "options": {
+          "A": "Hình bình hành",
+          "B": "Hình thoi",
+          "C": "Hình thang cân",
+          "D": "Hình chữ nhật"
+        },
+        "answer": "B",
+        "explanation": "Định nghĩa: Hình thoi là tứ giác có bốn cạnh bằng nhau.",
+        "queen_hint": "Một tứ giác có cả 4 cạnh đều dài bằng nhau được gọi là hình thoi."
+      },
+      {
+        "id": 2009,
+        "grade": 9,
+        "level": 1,
+        "topic": "Phương trình bậc hai Lớp 9",
+        "question": "Biệt thức Delta (Δ) của phương trình bậc hai ax² + bx + c = 0 (a ≠ 0) được tính theo công thức:",
+        "options": {
+          "A": "Δ = 4ac - b²",
+          "B": "Δ = b² + 4ac",
+          "C": "Δ = b² - 2ac",
+          "D": "Δ = b² - 4ac"
+        },
+        "answer": "D",
+        "explanation": "Biệt thức Delta của tam thức bậc hai là: Δ = b² - 4ac.",
+        "queen_hint": "Bình phương hệ số b trừ đi bốn lần tích a nhân c: b bình phương trừ 4ac."
+      },
+      {
+        "id": 2004,
+        "grade": 7,
+        "level": 1,
+        "topic": "Căn bậc hai số học Lớp 7",
+        "question": "Căn bậc hai số học của số 81 là:",
+        "options": {
+          "A": "9",
+          "B": "81",
+          "C": "±9",
+          "D": "-9"
+        },
+        "answer": "A",
+        "explanation": "Căn bậc hai số học của số a không âm là số x không âm sao cho x² = a. Vì 9 ≥ 0 và 9² = 81 nên √81 = 9.",
+        "queen_hint": "Căn bậc hai số học luôn là một giá trị không âm: 9 × 9 = 81."
+      },
+      {
+        "id": 108,
+        "grade": 10,
+        "level": 1,
+        "topic": "Hệ thức lượng trong tam giác",
+        "question": "Công thức Heron tính diện tích tam giác có nửa chu vi p = (a + b + c) / 2 là:",
+        "options": {
+          "A": "S = √(p(a + b)(b + c)(c + a))",
+          "B": "S = √(p(p - a)(p - b)(p - c))",
+          "C": "S = p(p - a)(p - b)(p - c)",
+          "D": "S = ½ p(p - a)(p - b)(p - c)"
+        },
+        "answer": "B",
+        "explanation": "Công thức Heron lừng danh thời cổ đại cho phép tính diện tích tam giác chỉ dựa vào độ dài ba cạnh: S = √(p(p - a)(p - b)(p - c)).",
+        "queen_hint": "Một tuyệt tác toán học từ nhà thông thái Heron thành Alexandria, chứa căn bậc hai của tích 4 đại lượng."
+      },
+      {
+        "id": 210,
+        "grade": 11,
+        "level": 1,
+        "topic": "Hình học không gian",
+        "question": "Hai đường thẳng phân biệt cùng vuông góc với một mặt phẳng thì chúng có quan hệ gì với nhau?",
+        "options": {
+          "A": "Trùng nhau",
+          "B": "Song song với nhau",
+          "C": "Vuông góc với nhau",
+          "D": "Cắt nhau"
+        },
+        "answer": "B",
+        "explanation": "Theo định lý quan hệ vuông góc - song song trong không gian: Hai đường thẳng phân biệt cùng vuông góc với một mặt phẳng thì song song với nhau.",
+        "queen_hint": "Hãy tưởng tượng hai cây cột cờ dựng thẳng đứng vuông góc với mặt đất phẳng."
+      },
+      {
+        "id": 306,
+        "grade": 12,
+        "level": 1,
+        "topic": "Hàm số mũ & logarit",
+        "question": "Tập xác định D của hàm số y = ln(x - 3) là:",
+        "options": {
+          "A": "(3; +∞)",
+          "B": "[3; +∞)",
+          "C": "ℝ \\ {3}",
+          "D": "(-∞; 3)"
+        },
+        "answer": "A",
+        "explanation": "Điều kiện xác định của hàm logarit: biểu thức dưới dấu logarit phải dương ngặt: x - 3 > 0 ⇔ x > 3. Vậy D = (3; +∞).",
+        "queen_hint": "Không thể lấy logarit của số 0 hoặc số âm, biểu thức bên trong bắt buộc phải lớn hơn 0."
+      },
+      {
+        "id": 309,
+        "grade": 12,
+        "level": 1,
+        "topic": "Hình học Oxyz",
+        "question": "Trong không gian Oxyz, khoảng cách từ điểm M(1; 2; 2) đến gốc tọa độ O(0; 0; 0) bằng:",
+        "options": {
+          "A": "9",
+          "B": "5",
+          "C": "√5",
+          "D": "3"
+        },
+        "answer": "D",
+        "explanation": "OM = √(x² + y² + z²) = √(1² + 2² + 2²) = √(1 + 4 + 4) = √9 = 3.",
+        "queen_hint": "Độ dài đường chéo hình hộp: căn bậc hai của 1 + 4 + 4 = 9, cho kết quả là 3."
+      }
+    ],
+    "medium": [
+      {
+        "id": 321,
+        "grade": 12,
+        "level": 2,
+        "topic": "Khối nón & Diện tích",
+        "question": "Một hình nón có bán kính đáy r = 3 và đường sinh l = 5. Chiều cao h của hình nón bằng:",
+        "options": {
+          "A": "6",
+          "B": "4",
+          "C": "2",
+          "D": "√34"
+        },
+        "answer": "B",
+        "explanation": "Mối quan hệ giữa đường sinh, bán kính và chiều cao hình nón là l² = h² + r² ⇒ h = √(l² - r²) = √(5² - 3²) = √(25 - 9) = √16 = 4.",
+        "queen_hint": "Bộ ba số Pythagoras kinh điển trong thiết diện qua trục của nón: 3 - 4 - 5."
+      },
+      {
+        "id": 215,
+        "grade": 11,
+        "level": 2,
+        "topic": "Giới hạn hàm số",
+        "question": "Giá trị của giới hạn lim(x → 2) [(x² - 4) / (x - 2)] bằng:",
+        "options": {
+          "A": "Vô định",
+          "B": "4",
+          "C": "2",
+          "D": "0"
+        },
+        "answer": "B",
+        "explanation": "Dạng vô định 0/0. Phân tích nhân tử tử số: x² - 4 = (x - 2)(x + 2). Rút gọn với mẫu: lim(x → 2) (x + 2) = 2 + 2 = 4.",
+        "queen_hint": "Dùng hằng đẳng thức hiệu hai bình phương để triệt tiêu nhân tử (x - 2) ở mẫu."
+      },
+      {
+        "id": 2018,
+        "grade": 9,
+        "level": 2,
+        "topic": "Hệ thức lượng trong tam giác vuông Lớp 9",
+        "question": "Tam giác ABC vuông tại A có đường cao AH. Biết BH = 4 cm và CH = 9 cm. Độ dài đường cao AH là:",
+        "options": {
+          "A": "36 cm",
+          "B": "7 cm",
+          "C": "6,5 cm",
+          "D": "6 cm"
+        },
+        "answer": "D",
+        "explanation": "Hệ thức lượng: AH² = BH · CH = 4 · 9 = 36 ⇒ AH = √36 = 6 cm.",
+        "queen_hint": "Bình phương đường cao bằng tích hai hình chiếu trên cạnh huyền: AH² = BH × CH."
+      },
+      {
+        "id": 1017,
+        "grade": 4,
+        "level": 2,
+        "topic": "Trung bình cộng Lớp 4",
+        "question": "Trung bình cộng của ba số 15, 25 và 50 là:",
+        "options": {
+          "A": "35",
+          "B": "90",
+          "C": "45",
+          "D": "30"
+        },
+        "answer": "D",
+        "explanation": "Tổng của ba số là 15 + 25 + 50 = 90. Trung bình cộng = 90 / 3 = 30.",
+        "queen_hint": "Tính tổng của ba số lại rồi chia đều cho 3."
+      },
+      {
+        "id": 115,
+        "grade": 10,
+        "level": 2,
+        "topic": "Hình học tọa độ Oxy",
+        "question": "Đường tròn (C): (x - 2)² + (y + 3)² = 16 có tọa độ tâm I và bán kính R lần lượt là:",
+        "options": {
+          "A": "I(-2; 3) và R = 16",
+          "B": "I(-2; 3) và R = 4",
+          "C": "I(2; -3) và R = 4",
+          "D": "I(2; -3) và R = 16"
+        },
+        "answer": "C",
+        "explanation": "Phương trình chuẩn (x - a)² + (y - b)² = R² cho tâm I(a; b) = (2; -3) và bán kính R = √16 = 4.",
+        "queen_hint": "Hãy chú ý dấu trong ngoặc: (x - 2) cho hoành độ 2, (y + 3) cho tung độ -3, và R = √16."
+      },
+      {
+        "id": 2015,
+        "grade": 8,
+        "level": 2,
+        "topic": "Phân tích đa thức thành nhân tử Lớp 8",
+        "question": "Phân tích đa thức x² - 16 thành nhân tử ta được:",
+        "options": {
+          "A": "(x - 4)(x + 4)",
+          "B": "(x + 4)²",
+          "C": "(x - 4)²",
+          "D": "(x - 8)(x + 8)"
+        },
+        "answer": "A",
+        "explanation": "Hiệu hai bình phương: a² - b² = (a - b)(a + b). Ở đây x² - 16 = x² - 4² = (x - 4)(x + 4).",
+        "queen_hint": "Hằng đẳng thức hiệu hai bình phương: x² - 4² = (x - 4)(x + 4)."
+      },
+      {
+        "id": 2017,
+        "grade": 9,
+        "level": 2,
+        "topic": "Hệ phương trình bậc nhất hai ẩn Lớp 9",
+        "question": "Nghiệm (x; y) của hệ phương trình: { x + y = 7 ; x - y = 3 } là:",
+        "options": {
+          "A": "(4; 3)",
+          "B": "(2; 5)",
+          "C": "(5; 2)",
+          "D": "(6; 1)"
+        },
+        "answer": "C",
+        "explanation": "Cộng hai phương trình vế theo vế: 2x = 10 ⇒ x = 5. Thay vào phương trình đầu: y = 7 - 5 = 2. Vậy nghiệm là (5; 2).",
+        "queen_hint": "Cộng hai phương trình lại sẽ triệt tiêu y, được 2x = 10."
+      },
+      {
+        "id": 312,
+        "grade": 12,
+        "level": 2,
+        "topic": "Giá trị lớn nhất & nhỏ nhất",
+        "question": "Giá trị lớn nhất của hàm số y = -x² + 4x - 1 trên đoạn [0; 3] bằng:",
+        "options": {
+          "A": "2",
+          "B": "4",
+          "C": "3",
+          "D": "-1"
+        },
+        "answer": "C",
+        "explanation": "Đạo hàm y' = -2x + 4 = 0 ⇔ x = 2 ∈ [0; 3]. Tính các giá trị: y(0) = -1, y(2) = -4 + 8 - 1 = 3, y(3) = -9 + 12 - 1 = 2. Vậy giá trị lớn nhất là 3 tại x = 2.",
+        "queen_hint": "Đỉnh của parabol quay bề lõm xuống dưới đạt cực đại tại x = -b/(2a) = 2, cho giá trị là 3."
+      }
+    ],
+    "hard": [
+      {
+        "id": 324,
+        "grade": 12,
+        "level": 3,
+        "topic": "Tích phân từng phần",
+        "question": "Giá trị của tích phân I = ∫₀¹ x · e^x dx bằng:",
+        "options": {
+          "A": "1",
+          "B": "e",
+          "C": "e - 1",
+          "D": "2"
+        },
+        "answer": "A",
+        "explanation": "Đặt u = x ⇒ du = dx; dv = e^x dx ⇒ v = e^x. Ta có I = [x e^x]₀¹ - ∫₀¹ e^x dx = (1·e - 0) - [e^x]₀¹ = e - (e - 1) = 1.",
+        "queen_hint": "Dùng tích phân từng phần với quy tắc 'Nhất lô, nhì đa, tam lượng, tứ mũ'. Kết quả rút gọn kỳ diệu đúng bằng 1."
+      },
+      {
+        "id": 2020,
+        "grade": 8,
+        "level": 3,
+        "topic": "Định lý Thales Lớp 8",
+        "question": "Cho tam giác ABC có đoạn thẳng MN song song với BC (M ∈ AB, N ∈ AC). Biết AM = 3 cm, MB = 6 cm, AN = 4 cm. Độ dài đoạn NC là:",
+        "options": {
+          "A": "12 cm",
+          "B": "8 cm",
+          "C": "6 cm",
+          "D": "10 cm"
+        },
+        "answer": "B",
+        "explanation": "Theo định lý Thales: AM / MB = AN / NC ⇔ 3 / 6 = 4 / NC ⇔ 1/2 = 4 / NC ⇒ NC = 4 × 2 = 8 cm.",
+        "queen_hint": "Tỉ lệ giữa các đoạn thẳng tương ứng: AM / MB = AN / NC. Vì MB gấp đôi AM nên NC cũng gấp đôi AN."
+      },
+      {
+        "id": 229,
+        "grade": 11,
+        "level": 3,
+        "topic": "Đạo hàm cấp cao",
+        "question": "Đạo hàm cấp hai y'' của hàm số y = sin(2x) là:",
+        "options": {
+          "A": "-2 sin(2x)",
+          "B": "-4 sin(2x)",
+          "C": "4 cos(2x)",
+          "D": "-4 cos(2x)"
+        },
+        "answer": "B",
+        "explanation": "Đạo hàm cấp một: y' = 2 cos(2x). Đạo hàm cấp hai: y'' = 2 · (-2 sin(2x)) = -4 sin(2x).",
+        "queen_hint": "Mỗi lần lấy đạo hàm, hệ số 2 bên trong hàm góc lại được nhân thêm ra ngoài."
+      },
+      {
+        "id": 327,
+        "grade": 12,
+        "level": 3,
+        "topic": "Hình học Oxyz - Tích có hướng",
+        "question": "Cho hai vectơ a = (1; 0; 2) và b = (0; 1; -1). Tích có hướng [a, b] có tọa độ là:",
+        "options": {
+          "A": "(2; -1; -1)",
+          "B": "(-2; 1; 1)",
+          "C": "(-2; -1; 1)",
+          "D": "(2; 1; 1)"
+        },
+        "answer": "B",
+        "explanation": "Tọa độ tích có hướng: x = 0·(-1) - 2·1 = -2; y = 2·0 - 1·(-1) = 1; z = 1·1 - 0·0 = 1. Vậy [a, b] = (-2; 1; 1).",
+        "queen_hint": "Định thức các ma trận con cấp 2 theo quy tắc con cá: (-2; 1; 1)."
+      },
+      {
+        "id": 129,
+        "grade": 10,
+        "level": 3,
+        "topic": "Hệ phương trình & Tọa độ",
+        "question": "Số giao điểm của đường thẳng d: y = 2x - 1 và parabol (P): y = x² là:",
+        "options": {
+          "A": "1",
+          "B": "0",
+          "C": "Vô số",
+          "D": "2"
+        },
+        "answer": "A",
+        "explanation": "Phương trình hoành độ giao điểm: x² = 2x - 1 ⇔ x² - 2x + 1 = 0 ⇔ (x - 1)² = 0 ⇔ x = 1. Phương trình có nghiệm kép, do đó đường thẳng tiếp xúc với parabol tại đúng 1 điểm duy nhất (1; 1).",
+        "queen_hint": "Phương trình bậc hai có biệt thức Δ = (-2)² - 4·1·1 = 0, một tiếp tuyến hoàn hảo!"
+      },
+      {
+        "id": 328,
+        "grade": 12,
+        "level": 3,
+        "topic": "Phương trình đường thẳng Oxyz",
+        "question": "Đường thẳng d đi qua điểm M(1; -1; 2) và có VTCP u = (2; 1; -3) có phương trình chính tắc là:",
+        "options": {
+          "A": "(x - 1)/2 = (y + 1)/1 = (z - 2)/(-3)",
+          "B": "(x - 1)/2 = (y - 1)/1 = (z - 2)/3",
+          "C": "(x - 2)/1 = (y - 1)/(-1) = (z + 3)/2",
+          "D": "(x + 1)/2 = (y - 1)/1 = (z + 2)/(-3)"
+        },
+        "answer": "A",
+        "explanation": "Phương trình chính tắc đường thẳng qua M(x₀; y₀; z₀) có VTCP u = (a; b; c): (x - x₀)/a = (y - y₀)/b = (z - z₀)/c. Thay số được (x - 1)/2 = (y + 1)/1 = (z - 2)/(-3).",
+        "queen_hint": "Tọa độ điểm đi qua đổi dấu ở tử số, tọa độ vectơ chỉ phương đặt ở mẫu số."
+      },
+      {
+        "id": 1021,
+        "grade": 3,
+        "level": 3,
+        "topic": "Quy luật dãy số Lớp 3",
+        "question": "Cho dãy số có quy luật: 1, 3, 6, 10, 15, ... Số tiếp theo của dãy số này là:",
+        "options": {
+          "A": "20",
+          "B": "21",
+          "C": "25",
+          "D": "22"
+        },
+        "answer": "B",
+        "explanation": "Khoảng cách giữa các số tăng dần: +2, +3, +4, +5... Vậy số tiếp theo là 15 + 6 = 21.",
+        "queen_hint": "Quan sát bước nhảy: 1 (+2) = 3, 3 (+3) = 6, 6 (+4) = 10, 10 (+5) = 15. Bước nhảy tiếp theo sẽ là cộng thêm 6."
+      },
+      {
+        "id": 223,
+        "grade": 11,
+        "level": 3,
+        "topic": "Xác suất có điều kiện",
+        "question": "Cho hai biến cố A và B có P(B) = 0.5 và P(A ∩ B) = 0.2. Xác suất có điều kiện P(A|B) bằng:",
+        "options": {
+          "A": "0.4",
+          "B": "0.25",
+          "C": "0.1",
+          "D": "0.7"
+        },
+        "answer": "A",
+        "explanation": "Định lý xác suất có điều kiện: P(A|B) = P(A ∩ B) / P(B) = 0.2 / 0.5 = 0.4.",
+        "queen_hint": "Xác suất của A biết rằng B đã xảy ra bằng xác suất đồng thời chia cho xác suất của B."
+      }
+    ]
+  }
+}

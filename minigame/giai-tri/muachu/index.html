@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Mưa Chữ</title>
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; script-src 'self'; worker-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'">
+    <script src="../chung/theme-boot.js"></script>
+    <link rel="icon" href="../chung/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../chung/arcade-leaderboard.css">
+    <link rel="stylesheet" href="../chung/typing-games.css">
+    <link rel="stylesheet" href="../chung/brain-arcade.css">
+    <link rel="stylesheet" href="assets/app.css">
+    <link rel="stylesheet" href="../chung/rieng.css">
+<meta data-osh-rid="01MASDZ2MTBHW8TYGEJ9AQ2EFD" data-osh-rid-cap="ad9b81ca78ad814dce770cf1caf88799c29c309322dcf9b7bd4bfb41bf0e4aca"></head>
+<body class="typing-game">
+<main class="tg-main">
+    <header class="tg-top">
+        <h1>Mưa Chữ</h1>
+        <p class="ba-tagline">Các từ tiếng Việt rơi như mưa. Gõ đúng từ để phá giọt mưa trước khi nó chạm đất!</p>
+        <div class="tg-controls">
+            <div class="tg-segment" role="group" aria-label="Chế độ">
+                <button class="selected" data-mode="ranked" type="button" aria-pressed="true">Một mình</button>
+                <button data-mode="solo" type="button" aria-pressed="false">Solo 1-1</button>
+            </div>
+            <button id="soundButton" class="tg-chip" type="button" aria-pressed="false">Bật tiếng</button>
+        </div>
+    </header>
+    <div id="notice" class="tg-notice" role="status" aria-live="polite" hidden></div>
+
+    <div class="arcade-game-layout tg-layout">
+        <section id="playArea" class="ba-play mc-play" aria-label="Khu vực chơi">
+<section id="roomPanel" class="tg-room" aria-label="Phòng Solo 1-1" hidden>
+    <div class="tg-room-row" data-room-lobby>
+        <button class="tg-primary" type="button" data-room-create>Tạo phòng</button>
+        <label class="tg-visually-hidden" for="roomCode">Mã phòng</label>
+        <input id="roomCode" maxlength="6" placeholder="Mã phòng" autocomplete="off" spellcheck="false" data-room-code>
+        <button type="button" data-room-join>Vào phòng</button>
+    </div>
+    <div class="tg-room-row" data-room-active hidden>
+        <span>Phòng <strong data-room-label></strong></span>
+        <button type="button" data-room-copy>Sao chép lời mời</button>
+        <div class="tg-segment" role="group" aria-label="Thời gian mỗi ván" data-room-duration hidden>
+            <button type="button" data-seconds="60" aria-pressed="false">1 phút</button>
+            <button type="button" data-seconds="180" aria-pressed="false">3 phút</button>
+        </div>
+        <button class="tg-primary" type="button" data-room-ready>Sẵn sàng</button>
+        <button type="button" data-room-leave>Rời phòng</button>
+    </div>
+    <div class="tg-room-players" data-room-players></div>
+    <p class="tg-room-status" role="status" aria-live="polite" data-room-status></p>
+</section>
+            <dl class="ba-hud">
+                <div><dt id="scoreLabelTitle">Điểm</dt><dd id="scoreLabel">0</dd></div>
+                <div><dt id="levelLabelTitle">Từ đúng</dt><dd id="levelLabel">0</dd></div>
+                <div><dt id="livesLabelTitle">Mạng</dt><dd id="livesLabel">0</dd></div>
+                <div class="ba-hud-extra"><dt id="hitsLabelTitle">Chữ cái</dt><dd id="hitsLabel">0</dd></div>
+            </dl>
+            <div id="stage" class="ba-stage mc-stage">
+                <div class="mc-rain" aria-hidden="true"></div>
+                <div id="bolts" class="mc-bolts" aria-hidden="true"></div>
+                <div id="sky" class="mc-sky" aria-hidden="true"></div>
+                <div class="mc-flash" aria-hidden="true"></div>
+                <div class="mc-ground" aria-hidden="true"></div>
+                <div id="banner" class="ba-banner" aria-hidden="true" hidden></div>
+                <div id="overlay" class="ba-overlay">
+                    <div class="ba-overlay-card">
+                        <h2 id="overlayTitle">Sẵn sàng?</h2>
+                        <p id="overlayText"></p>
+                        <dl id="overlayStats" class="ba-stats" hidden></dl>
+                        <p id="saveStatus" class="ba-save" role="status" aria-live="polite"></p>
+                        <button id="startButton" class="tg-primary" type="button">Bắt đầu</button>
+                    </div>
+                </div>
+            </div>
+            <div class="mc-type">
+                <button id="imeButton" class="tg-chip mc-ime" type="button" aria-pressed="false">V</button>
+                <input id="typeInput" class="mc-input" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" maxlength="40" placeholder="Gõ từ đang rơi rồi bấm cách…" aria-label="Ô gõ từ">
+            </div>
+            <div class="ba-controls">
+                <p id="hint" class="ba-hint ba-grow">Gõ đúng từ (có dấu) là giọt mưa vỡ ngay. V: game tự gõ Telex (vieets → viết); E: dùng Unikey của máy.</p>
+                <button id="resignButton" class="tg-chip ba-resign" type="button" hidden>Nhận thua</button>
+                <button id="fullButton" class="tg-chip ba-full" type="button" aria-pressed="false" title="Toàn màn hình" aria-label="Toàn màn hình">⛶</button>
+            </div>
+            <details class="mc-rules">
+                <summary>Luật chơi</summary>
+                <div class="rule-pics">
+                    <figure class="rule-pic">
+                        <img src="assets/luat/1.webp" alt="" width="480" height="320" loading="lazy" decoding="async">
+                        <figcaption><b>1</b>Các từ tiếng Việt rơi xuống như những giọt mưa.</figcaption>
+                    </figure>
+                    <figure class="rule-pic">
+                        <img src="assets/luat/2.webp" alt="" width="480" height="320" loading="lazy" decoding="async">
+                        <figcaption><b>2</b>Gõ đúng từ (có dấu) rồi bấm cách: giọt mưa vỡ, được cộng điểm.</figcaption>
+                    </figure>
+                    <figure class="rule-pic">
+                        <img src="assets/luat/3.webp" alt="" width="480" height="320" loading="lazy" decoding="async">
+                        <figcaption><b>3</b>Từ chạm đất mất 1 mạng, hết 5 mạng là hết ván.</figcaption>
+                    </figure>
+                    <figure class="rule-pic">
+                        <img src="assets/luat/4.webp" alt="" width="480" height="320" loading="lazy" decoding="async">
+                        <figcaption><b>4</b>Mưa nhanh dần theo thời gian, mỗi lần sấm chớp là mưa nặng hạt hơn.</figcaption>
+                    </figure>
+                </div>
+                <ol>
+                    <li>Các từ tiếng Việt rơi từ trên trời xuống. Gõ <b>đúng từ, có dấu</b> vào ô gõ là giọt mưa vỡ.</li>
+                    <li>Từ chạm đất mất 1 mạng; hết 5 mạng là hết ván. Mưa <b>nhanh dần theo thời gian</b>: khoảng 2 phút sau từ rơi nhanh gấp gần 3 lần lúc đầu. Mỗi lần sấm chớp lớn là mưa nặng hạt thêm một bậc.</li>
+                    <li>Điểm mỗi từ = 10 × số chữ cái + thưởng khi phá từ còn ở trên cao.</li>
+                    <li>Nút <b>V</b>: game tự gõ Telex, hãy tắt Unikey. Nút <b>E</b>: game không chuyển dấu, dùng Unikey/bộ gõ của máy.</li>
+                </ol>
+            </details>
+        </section>
+
+        <aside id="topView" class="arcade-ranking tg-ranking" aria-labelledby="rankingTitle">
+            <header class="arcade-ranking-heading"><h2 id="rankingTitle">Kỷ lục của bạn</h2><button data-ranking-refresh type="button" aria-label="Đọc lại kỷ lục">↻</button></header>
+            <p data-ranking-own class="arcade-ranking-own"></p>
+            <div data-ranking-scroll class="arcade-ranking-scroll" tabindex="0" role="region" aria-label="Danh sách kỷ lục"><table><colgroup><col><col><col></colgroup><thead><tr><th scope="col">#</th><th scope="col">Lúc chơi</th><th scope="col">Điểm</th></tr></thead><tbody data-ranking-body></tbody></table></div>
+            <p data-ranking-status class="arcade-ranking-status" role="status" aria-live="polite"></p>
+        </aside>
+    </div>
+</main>
+<script id="gameConfig" type="application/json">{"userId":1,"csrf":"","guest":false}</script>
+<script type="module" src="main.mjs"></script>
+</body>
+</html>

@@ -1,0 +1,891 @@
+{
+  "id": 7,
+  "slug": "kieu-du-lieu-danh-sach-list",
+  "number": "07",
+  "title": "Kiểu dữ liệu Danh sách (list)",
+  "subtitle": "Khởi tạo danh sách [...], hệ chỉ số dương/âm, hàm len(), thay đổi phần tử và duyệt bằng vòng lặp",
+  "category": "CHƯƠNG 3: DANH SÁCH & XÂU KÍ TỰ",
+  "sgk_ref": "SGK Tin học 10 KNTT – Bài 22",
+  "xp": 80,
+  "summary": "Làm chủ cấu trúc dữ liệu danh sách (list): khởi tạo, truy cập bằng chỉ số dương 0..n-1 và chỉ số âm -1..-n, cập nhật phần tử tại chỗ, ghép nối danh sách và duyệt dữ liệu bằng vòng lặp.",
+  "objectives": {
+    "knowledge": [
+      "Hiểu cách khởi tạo danh sách bằng cặp ngoặc vuông `[...]` và đặc tính chứa được nhiều kiểu dữ liệu khác nhau.",
+      "Nắm vững hệ chỉ số dương (`0..len(a)-1`), chỉ số âm (`-1..-len(a)`), tính khả biến (mutable) và lỗi `IndexError`."
+    ],
+    "skills": [
+      "Đọc danh sách số từ bàn phím, duyệt bằng chỉ số và tính toán tổng, trung bình, đảo ngược, thay đổi giá trị phần tử."
+    ],
+    "attitude": [
+      "Hình thành tư duy tổ chức dữ liệu theo tập hợp thay vì khai báo nhiều biến rời rạc."
+    ]
+  },
+  "theory_sections": [
+    {
+      "heading": "1. Khởi tạo danh sách và hệ chỉ số dương – âm",
+      "content": "<p class=\"leading-relaxed\"><strong>Danh sách (<code>list</code>)</strong> là kiểu dữ liệu tập hợp có thứ tự, đặt trong cặp dấu ngoặc vuông <code>[...]</code>, các phần tử cách nhau bởi dấu phẩy. Một danh sách có thể chứa các phần tử thuộc nhiều kiểu khác nhau (<code>int, float, str, bool</code> hoặc thậm chí danh sách lồng nhau).</p><ul class=\"list-disc pl-5 space-y-1.5 text-slate-200 mt-2\"><li><strong>Chỉ số dương:</strong> bắt đầu từ <code>0</code> đến <code>len(a) - 1</code>.</li><li><strong>Chỉ số âm:</strong> đếm ngược từ cuối: <code>a[-1]</code> là phần tử cuối cùng, <code>a[-len(a)]</code> là phần tử đầu tiên.</li><li><strong>Tính khả biến (Mutable):</strong> có thể gán sửa trực tiếp phần tử <code>a[i] = giá_trị_mới</code>.</li></ul><figure class=\"my-4 p-3 rounded-2xl bg-slate-950/90 border border-slate-800/90 text-center\"><img src=\"assets/images/python/hinh_py_b07.svg\" alt=\"Hình 7.1: Cấu trúc bộ nhớ Danh sách (list) và hệ chỉ số dương/âm trong Python\" class=\"mx-auto rounded-xl max-w-full shadow-lg\" loading=\"lazy\"><figcaption class=\"caption-text italic text-slate-400 mt-2\">Hình 7.1: Cấu trúc bộ nhớ Danh sách (list) và hệ chỉ số dương/âm trong Python</figcaption></figure>"
+    },
+    {
+      "heading": "2. Hàm len(), phép ghép (+), lặp (*) và duyệt danh sách",
+      "content": "<ul class=\"list-disc pl-5 space-y-1.5 text-slate-200\"><li><code>len(a)</code> trả về số phần tử hiện có của danh sách <code>a</code>.</li><li>Nối hai danh sách: <code>[1, 2] + [3, 4]</code> → <code>[1, 2, 3, 4]</code>; lặp danh sách: <code>[0] * 5</code> → <code>[0, 0, 0, 0, 0]</code>.</li><li>Đọc 1 dòng số nguyên thành list: <code>a = list(map(int, input().split()))</code>.</li></ul>",
+      "code_sample": "# Nhập danh sách điểm trên 1 dòng và thống kê cơ bản\ndiem = list(map(float, input().split()))\nprint(\"So luong diem:\", len(diem))\nprint(\"Diem dau tien:\", diem[0], \"| Diem cuoi cung:\", diem[-1])\ntong = 0\nfor i in range(len(diem)):\n    tong += diem[i]\nprint(f\"Diem trung binh: {tong / len(diem):.2f}\")",
+      "sample_stdin": "8.0 7.5 9.0 8.5\n",
+      "sample_output": "So luong diem: 4\nDiem dau tien: 8.0 | Diem cuoi cung: 8.5\nDiem trung binh: 8.25"
+    }
+  ],
+  "practice": {
+    "code_samples": [
+      {
+        "title": "Code mẫu 1: Đọc danh sách n số và cập nhật phần tử tại chỗ",
+        "description": "Minh họa duyệt theo chỉ số range(len(a)) để nhân đôi các phần tử trong danh sách.",
+        "code": "a = list(map(int, input().split()))\nfor i in range(len(a)):\n    a[i] *= 2\nprint(*a)",
+        "sample_stdin": "3 5 8 10\n",
+        "output": "6 10 16 20"
+      },
+      {
+        "title": "Code mẫu 2: In danh sách theo thứ tự đảo ngược bằng chỉ số",
+        "description": "Duyệt ngược từ len(a)-1 về 0.",
+        "code": "a = list(map(int, input().split()))\nkq = []\nfor i in range(len(a) - 1, -1, -1):\n    kq.append(a[i])\nprint(*kq)",
+        "sample_stdin": "10 20 30 40 50\n",
+        "output": "50 40 30 20 10"
+      }
+    ],
+    "exercises": [
+      {
+        "id": 1,
+        "level": "Mức 1 (Nhận biết)",
+        "title": "Bài 1: Phần tử đầu, cuối và độ dài danh sách",
+        "description": "Nhập 1 dòng gồm các số nguyên cách nhau bởi dấu cách. In ra 3 dòng: dòng 1 là số lượng phần tử, dòng 2 là phần tử đầu tiên, dòng 3 là phần tử cuối cùng.",
+        "sample_input": "12 7 25 9 18",
+        "sample_output": "5\n12\n18",
+        "starter_code": "a = list(map(int, input().split()))\n# In len(a), a[0] và a[-1]:\n",
+        "hint": "Dùng len(a), a[0], a[-1].",
+        "test_cases": [
+          {
+            "input": "12 7 25 9 18\n",
+            "expected": "5\n12\n18"
+          },
+          {
+            "input": "100\n",
+            "expected": "1\n100\n100"
+          },
+          {
+            "input": "-4 0 9\n",
+            "expected": "3\n-4\n9"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "level": "Mức 2 (Thông hiểu)",
+        "title": "Bài 2: Tổng các phần tử trong danh sách",
+        "description": "Nhập 1 dòng gồm các số nguyên cách nhau bởi dấu cách. Tính và in ra tổng tất cả các phần tử.",
+        "sample_input": "4 8 15 3",
+        "sample_output": "30",
+        "starter_code": "a = list(map(int, input().split()))\n# Tính tổng các phần tử:\n",
+        "hint": "Duyệt vòng lặp cộng dồn vào biến tong.",
+        "test_cases": [
+          {
+            "input": "4 8 15 3\n",
+            "expected": "30"
+          },
+          {
+            "input": "-5 10 -5\n",
+            "expected": "0"
+          },
+          {
+            "input": "7\n",
+            "expected": "7"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "level": "Mức 3 (Vận dụng thấp)",
+        "title": "Bài 3: Đếm số phần tử lớn hơn giá trị X",
+        "description": "Dòng 1 nhập các số nguyên cách nhau bởi dấu cách; dòng 2 nhập số nguyên `X`. Đếm và in ra số phần tử trong danh sách lớn hơn hẳn `X`.",
+        "sample_input": "3 12 7 15 9 20\n10",
+        "sample_output": "3",
+        "starter_code": "a = list(map(int, input().split()))\nx = int(input())\n# Đếm số phần tử > x:\n",
+        "hint": "Khởi tạo dem = 0; duyệt từng phần tử, nếu > x thì dem += 1.",
+        "test_cases": [
+          {
+            "input": "3 12 7 15 9 20\n10\n",
+            "expected": "3"
+          },
+          {
+            "input": "1 2 3\n5\n",
+            "expected": "0"
+          },
+          {
+            "input": "10 10 11\n10\n",
+            "expected": "1"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "level": "Mức 4 (Vận dụng)",
+        "title": "Bài 4: Đổi chỗ phần tử lớn nhất và phần tử đầu tiên",
+        "description": "Nhập danh sách các số nguyên đôi một khác nhau trên 1 dòng. Tìm vị trí phần tử lớn nhất, hoán đổi nó với phần tử đầu tiên `a[0]`, rồi in danh sách sau khi đổi (các số cách nhau 1 dấu cách).",
+        "sample_input": "4 9 2 15 7",
+        "sample_output": "15 9 2 4 7",
+        "starter_code": "a = list(map(int, input().split()))\n# Tìm chỉ số max_idx rồi hoán đổi a[0], a[max_idx]:\n",
+        "hint": "Khởi tạo idx = 0; duyệt i từ 1 đến len(a)-1 cập nhật idx nếu a[i] > a[idx]; sau đó a[0], a[idx] = a[idx], a[0].",
+        "test_cases": [
+          {
+            "input": "4 9 2 15 7\n",
+            "expected": "15 9 2 4 7"
+          },
+          {
+            "input": "20 5 10\n",
+            "expected": "20 5 10"
+          },
+          {
+            "input": "-8 -3 -12\n",
+            "expected": "-3 -8 -12"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "level": "Mức 5 (Vận dụng cao)",
+        "title": "Bài 5: Kiểm tra danh sách có tăng dần chặt hay không",
+        "description": "Nhập 1 dòng các số nguyên. Kiểm tra xem mọi cặp phần tử liên tiếp có thỏa `a[i] < a[i+1]` hay không. Nếu đúng in `TANG DAN`, ngược lại in `KHONG`.",
+        "sample_input": "2 5 9 14 20",
+        "sample_output": "TANG DAN",
+        "starter_code": "a = list(map(int, input().split()))\n# Kiểm tra từng cặp kề nhau a[i] và a[i+1]:\n",
+        "hint": "Dùng cờ ok = True; duyệt i in range(len(a)-1): nếu a[i] >= a[i+1] thì ok = False; break.",
+        "test_cases": [
+          {
+            "input": "2 5 9 14 20\n",
+            "expected": "TANG DAN"
+          },
+          {
+            "input": "2 5 5 10\n",
+            "expected": "KHONG"
+          },
+          {
+            "input": "10 8 12\n",
+            "expected": "KHONG"
+          }
+        ]
+      }
+    ]
+  },
+  "exam": {
+    "mcq_questions": [
+      {
+        "id": 1,
+        "question": "Trong Python, cặp dấu ngoặc nào được dùng để khởi tạo một danh sách (`list`)?",
+        "options": [
+          "Cặp dấu ngoặc nhọn { }",
+          "Cặp dấu ngoặc vuông [ ]",
+          "Cặp dấu < >",
+          "Cặp dấu ngoặc tròn ( )"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 2,
+        "question": "Câu lệnh nào tạo ra một danh sách RỖNG hợp lệ trong Python?",
+        "options": [
+          "a = []",
+          "a = ()",
+          "a = {}",
+          "a = ''"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 3,
+        "question": "Đặc điểm nào ĐÚNG về kiểu dữ liệu các phần tử bên trong một danh sách Python?",
+        "options": [
+          "Các phần tử trong cùng một list có thể thuộc nhiều kiểu dữ liệu khác nhau (int, float, str, bool...)",
+          "Tất cả phần tử bắt buộc phải cùng là số nguyên int",
+          "Danh sách chỉ chứa tối đa 10 phần tử",
+          "Danh sách không thể chứa xâu kí tự"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 4,
+        "question": "Chỉ số (index) dương của phần tử ĐẦU TIÊN trong một danh sách không rỗng luôn là bao nhiêu?",
+        "options": [
+          "len(a)",
+          "-1",
+          "1",
+          "0"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 5,
+        "question": "Cho danh sách `a = [10, 20, 30, 40, 50]`. Giá trị của `a[2]` là bao nhiêu?",
+        "options": [
+          "10",
+          "30",
+          "40",
+          "20"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 6,
+        "question": "Cho danh sách `a = [10, 20, 30, 40, 50]`. Giá trị của `a[-1]` là bao nhiêu?",
+        "options": [
+          "40",
+          "50",
+          "Báo lỗi IndexError",
+          "10"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 7,
+        "question": "Cho danh sách `a = [5, 15, 25, 35]`. Chỉ số dương của phần tử cuối cùng là bao nhiêu?",
+        "options": [
+          "4",
+          "-4",
+          "0",
+          "3 (tức len(a) - 1)"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 8,
+        "question": "Hàm nào dùng để lấy SỐ LƯỢNG PHẦN TỬ (độ dài) của một danh sách `a`?",
+        "options": [
+          "len(a)",
+          "size(a)",
+          "length(a)",
+          "count(a)"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 9,
+        "question": "Cho `a = [2, 4, 6]`. Nếu thực hiện lệnh `a[3]`, Python sẽ báo lỗi gì?",
+        "options": [
+          "ValueError",
+          "IndexError: list index out of range",
+          "SyntaxError",
+          "TypeError"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 10,
+        "question": "Danh sách trong Python có cho phép thay đổi trực tiếp giá trị phần tử bằng lệnh gán như `a[1] = 99` không?",
+        "options": [
+          "Không, sẽ báo TypeError",
+          "Chỉ sửa được phần tử đầu tiên a[0]",
+          "Có, vì list là kiểu dữ liệu khả biến (mutable)",
+          "Chỉ sửa được khi danh sách chỉ chứa số 0"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 11,
+        "question": "Sau khi chạy đoạn mã:\n```python\na = [1, 2, 3]\na[0] = 10\na[-1] = 30\nprint(a)\n```kết quả là gì?",
+        "options": [
+          "[10, 30, 3]",
+          "[1, 10, 30]",
+          "[10, 2, 30]",
+          "[1, 2, 3]"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 12,
+        "question": "Kết quả của phép ghép nối hai danh sách `[1, 2] + [3, 4]` là gì?",
+        "options": [
+          "[[1, 2], [3, 4]]",
+          "[4, 6]",
+          "10",
+          "[1, 2, 3, 4]"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 13,
+        "question": "Kết quả của biểu thức `[0] * 4` trong Python là gì?",
+        "options": [
+          "0",
+          "[4]",
+          "[0, 4]",
+          "[0, 0, 0, 0]"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 14,
+        "question": "Cho `a = [\"An\", \"Binh\", \"Chi\", \"Dung\"]`. Giá trị của `a[-2]` là gì?",
+        "options": [
+          "\"Binh\"",
+          "\"An\"",
+          "\"Dung\"",
+          "\"Chi\""
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 15,
+        "question": "Đoạn mã nào duyệt và in từng phần tử của danh sách `a` theo CHỈ SỐ?",
+        "options": [
+          "for i in range(len(a)):\n    print(a[i])",
+          "for i in range(a):\n    print(i)",
+          "for i in len(a):\n    print(a[i])",
+          "for i = 0 to len(a): print(a[i])"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 16,
+        "question": "Cho `a = [3, 7, 2, 9]`. Giá trị của `a[1] + a[3]` là bao nhiêu?",
+        "options": [
+          "10",
+          "12",
+          "16",
+          "11"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 17,
+        "question": "Cách viết ngắn gọn nhất để đọc một dòng gồm nhiều số nguyên cách nhau bằng dấu cách vào danh sách `a` là gì?",
+        "options": [
+          "a = int(input())",
+          "a = list(map(int, input().split()))",
+          "a = list(input())",
+          "a = [input()]"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 18,
+        "question": "Cho `a = [[1, 2], [3, 4]]` (danh sách lồng nhau). Giá trị của `a[1][0]` là bao nhiêu?",
+        "options": [
+          "4",
+          "1",
+          "3",
+          "2"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 19,
+        "question": "Giá trị của `len([10, [20, 30], 40])` là bao nhiêu?",
+        "options": [
+          "3",
+          "2",
+          "5",
+          "4"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 20,
+        "question": "Cho `a = [2, 5, 8, 11]`. Đoạn mã:\n```python\nfor i in range(len(a)):\n    a[i] *= 2\n```làm thay đổi `a` thành gì?",
+        "options": [
+          "[4, 25, 64, 121]",
+          "[2, 5, 8, 11, 2, 5, 8, 11]",
+          "[4, 10, 16, 22]",
+          "[2, 5, 8, 11]"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 21,
+        "question": "Kết quả của `type([1, 2, 3])` là gì?",
+        "options": [
+          "<class 'list'>",
+          "<class 'str'>",
+          "<class 'tuple'>",
+          "<class 'array'>"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 22,
+        "question": "Cho `a = [10, 20, 30]`. Biểu thức `a[0] + a[-1]` có giá trị bằng bao nhiêu?",
+        "options": [
+          "40",
+          "20",
+          "30",
+          "60"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 23,
+        "question": "Khi muốn truy cập phần tử đầu tiên của danh sách `ds` có 5 phần tử bằng chỉ số ÂM, ta viết gì?",
+        "options": [
+          "ds[-1]",
+          "ds[-5]",
+          "ds[-0]",
+          "ds[-4]"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 24,
+        "question": "Cho `a = [4, 1, 7]`. Lệnh `a[1] = a[0] + a[2]` làm danh sách `a` trở thành gì?",
+        "options": [
+          "[4, 1, 11]",
+          "[11, 1, 7]",
+          "[4, 11, 7]",
+          "[4, 5, 7]"
+        ],
+        "level": "Vận dụng"
+      }
+    ],
+    "true_false_questions": [
+      {
+        "id": 1,
+        "question": "Xét các đặc điểm của kiểu dữ liệu danh sách (`list`) trong Python:",
+        "context": "Xét các đặc điểm của kiểu dữ liệu danh sách (`list`) trong Python:",
+        "items": [
+          {
+            "id": "a",
+            "text": "Danh sách được khởi tạo bằng cặp dấu ngoặc vuông `[...]` và các phần tử ngăn cách bằng dấu phẩy.",
+            "statement": "Danh sách được khởi tạo bằng cặp dấu ngoặc vuông `[...]` và các phần tử ngăn cách bằng dấu phẩy."
+          },
+          {
+            "id": "b",
+            "text": "Chỉ số dương của danh sách có độ dài `n` chạy từ `0` đến `n - 1`.",
+            "statement": "Chỉ số dương của danh sách có độ dài `n` chạy từ `0` đến `n - 1`."
+          },
+          {
+            "id": "c",
+            "text": "Không thể lưu lẫn số nguyên và xâu kí tự trong cùng một danh sách Python.",
+            "statement": "Không thể lưu lẫn số nguyên và xâu kí tự trong cùng một danh sách Python."
+          },
+          {
+            "id": "d",
+            "text": "Truy cập `a[-1]` cho ra phần tử cuối cùng của danh sách không rỗng `a`.",
+            "statement": "Truy cập `a[-1]` cho ra phần tử cuối cùng của danh sách không rỗng `a`."
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "question": "Cho danh sách `diem = [7.5, 8.0, 9.5, 6.0]`:",
+        "context": "Cho danh sách `diem = [7.5, 8.0, 9.5, 6.0]`:",
+        "items": [
+          {
+            "id": "a",
+            "text": "Giá trị `len(diem)` bằng `4`.",
+            "statement": "Giá trị `len(diem)` bằng `4`."
+          },
+          {
+            "id": "b",
+            "text": "Giá trị của `diem[2]` là `8.0`.",
+            "statement": "Giá trị của `diem[2]` là `8.0`."
+          },
+          {
+            "id": "c",
+            "text": "Sau lệnh `diem[-1] = 8.5`, danh sách trở thành `[7.5, 8.0, 9.5, 8.5]`.",
+            "statement": "Sau lệnh `diem[-1] = 8.5`, danh sách trở thành `[7.5, 8.0, 9.5, 8.5]`."
+          },
+          {
+            "id": "d",
+            "text": "Lệnh `print(diem[4])` sẽ in ra `6.0`.",
+            "statement": "Lệnh `print(diem[4])` sẽ in ra `6.0`."
+          }
+        ]
+      }
+    ],
+    "short_answer_questions": [
+      {
+        "id": 1,
+        "question": "Cho `a = [5, 12, 8, 20, 3]`. Giá trị của `a[1] + a[-2]` là bao nhiêu?"
+      },
+      {
+        "id": 2,
+        "question": "Cho `a = [1, 2] * 3 + [9]`. Giá trị của `len(a)` là bao nhiêu?"
+      },
+      {
+        "id": 3,
+        "question": "Cho `a = [4, 7, 10, 13]`. Tổng các phần tử ở chỉ số CHẴN (`a[0] + a[2]`) là bao nhiêu?"
+      },
+      {
+        "id": 4,
+        "question": "Cho `a = [2, 6, 3, 8]`. Sau lệnh `a[0], a[-1] = a[-1], a[0]`, giá trị của `a[0] * a[1]` bằng bao nhiêu?"
+      }
+    ]
+  },
+  "homework": {
+    "essay": [
+      {
+        "id": 1,
+        "title": "Bài 1: Nhân đôi các phần tử ở chỉ số chẵn",
+        "description": "Nhập 1 dòng số nguyên. Nhân đôi tất cả phần tử nằm ở chỉ số chẵn (0, 2, 4...) rồi in ra danh sách mới.",
+        "question": "Nhập 1 dòng số nguyên. Nhân đôi tất cả phần tử nằm ở chỉ số chẵn (0, 2, 4...) rồi in ra danh sách mới.",
+        "sample_input": "1 2 3 4 5\n",
+        "sample_output": "2 2 6 4 10",
+        "hint": "for i in range(0, len(a), 2): a[i] *= 2"
+      },
+      {
+        "id": 2,
+        "title": "Bài 2: Tìm giá trị lớn nhất và nhỏ nhất trong danh sách",
+        "description": "Nhập 1 dòng số nguyên. Không dùng hàm max()/min(), tự duyệt vòng lặp in dòng 1 là giá trị lớn nhất, dòng 2 là giá trị nhỏ nhất.",
+        "question": "Nhập 1 dòng số nguyên. Không dùng hàm max()/min(), tự duyệt vòng lặp in dòng 1 là giá trị lớn nhất, dòng 2 là giá trị nhỏ nhất.",
+        "sample_input": "8 -2 19 4 11\n",
+        "sample_output": "19\n-2",
+        "hint": "Khởi tạo mx = mn = a[0] rồi duyệt cập nhật."
+      },
+      {
+        "id": 3,
+        "title": "Bài 3: Đếm số phần tử lớn hơn trung bình cộng của danh sách",
+        "description": "Nhập 1 dòng số nguyên. Tính trung bình cộng của cả danh sách rồi đếm xem có bao nhiêu phần tử lớn hơn hẳn trung bình cộng đó.",
+        "question": "Nhập 1 dòng số nguyên. Tính trung bình cộng của cả danh sách rồi đếm xem có bao nhiêu phần tử lớn hơn hẳn trung bình cộng đó.",
+        "sample_input": "4 6 8 10\n",
+        "sample_output": "2",
+        "hint": "tb = sum(a) / len(a), rồi đếm các phần tử > tb."
+      }
+    ],
+    "exam": {
+      "mcq_questions": [
+        {
+          "id": 1,
+          "question": "Độ dài của danh sách rỗng `[]` bằng bao nhiêu?",
+          "options": [
+            "1",
+            "-1",
+            "0",
+            "None"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 2,
+          "question": "Cho `a = [100, 200, 300]`. Phần tử `a[0]` có giá trị là gì?",
+          "options": [
+            "0",
+            "100",
+            "200",
+            "300"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 3,
+          "question": "Cho `a = [100, 200, 300]`. Phần tử `a[-3]` có giá trị là gì?",
+          "options": [
+            "300",
+            "200",
+            "100",
+            "Lỗi"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 4,
+          "question": "Biểu thức `[1, 2] * 3` tạo ra danh sách nào?",
+          "options": [
+            "[1, 2, 1, 2, 1, 2]",
+            "[1, 2, 3]",
+            "[3, 6]",
+            "[[1,2],[1,2],[1,2]]"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 5,
+          "question": "Để hoán đổi phần tử đầu và cuối của danh sách `a`, lệnh nào ĐÚNG?",
+          "options": [
+            "a[1], a[len(a)] = a[len(a)], a[1]",
+            "swap(a[0], a[-1])",
+            "a[0], a[-1] = a[-1], a[0]",
+            "a[0] = a[-1]"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 6,
+          "question": "Cho `ds = [\"Toan\", \"Tin\", \"Ly\"]`. Sau lệnh `ds[1] = \"Python\"`, `ds` trở thành gì?",
+          "options": [
+            "[\"Toan\", \"Tin\", \"Python\"]",
+            "Lỗi",
+            "[\"Python\", \"Tin\", \"Ly\"]",
+            "[\"Toan\", \"Python\", \"Ly\"]"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 7,
+          "question": "Đoạn mã nào khởi tạo danh sách gồm 5 số `1`: `[1, 1, 1, 1, 1]`?",
+          "options": [
+            "[1 + 5]",
+            "range(5)",
+            "[1] * 5",
+            "[5] * 1"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 8,
+          "question": "Hàm `list(range(1, 5))` tạo ra danh sách nào?",
+          "options": [
+            "[5]",
+            "[1, 2, 3, 4, 5]",
+            "[0, 1, 2, 3, 4]",
+            "[1, 2, 3, 4]"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 9,
+          "question": "Cho `a = [3, 6, 9, 12]`. Biểu thức `a[len(a) - 2]` bằng bao nhiêu?",
+          "options": [
+            "9",
+            "12",
+            "6",
+            "3"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 10,
+          "question": "Nếu viết `a = [1, 2]; b = [3, 4]; c = a + b` thì `len(c)` bằng mấy?",
+          "options": [
+            "3",
+            "2",
+            "6",
+            "4"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 11,
+          "question": "Cho `a = [5, 10, 15]`. Kết quả của `a[0] + a[1] + a[2]` là bao nhiêu?",
+          "options": [
+            "25",
+            "30",
+            "51015",
+            "15"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 12,
+          "question": "Trong Python, câu lệnh `bool([])` trả về giá trị lôgic nào?",
+          "options": [
+            "False",
+            "None",
+            "0",
+            "True"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 13,
+          "question": "Cho `m = [[10, 20], [30, 40], [50, 60]]`. Giá trị của `m[2][1]` là bao nhiêu?",
+          "options": [
+            "60",
+            "30",
+            "50",
+            "40"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 14,
+          "question": "Cho `a = [2, 4, 6, 8]`. Vòng lặp `for i in range(len(a)-1, -1, -1): print(a[i], end=' ')` in ra gì?",
+          "options": [
+            "6 4 2",
+            "8 6 4 2",
+            "8 6 4",
+            "2 4 6 8"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 15,
+          "question": "Kết quả của `len([[]])` là bao nhiêu?",
+          "options": [
+            "Lỗi",
+            "0",
+            "2",
+            "1"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 16,
+          "question": "Để nhập danh sách gồm `n` số nguyên (mỗi số trên 1 dòng), cách viết nào chuẩn?",
+          "options": [
+            "a = int(input())",
+            "a = [0] * n; input(a)",
+            "for i in n: a[i] = input()",
+            "a = []\nfor i in range(n):\n    a.append(int(input()))"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 17,
+          "question": "Cho `a = [7, 2, 9, 4]`. Chỉ số của phần tử có giá trị `9` là bao nhiêu?",
+          "options": [
+            "3",
+            "0",
+            "2",
+            "1"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 18,
+          "question": "Phép so sánh `[1, 2] == [1, 2]` cho kết quả nào?",
+          "options": [
+            "Lỗi",
+            "True",
+            "False",
+            "1"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 19,
+          "question": "Phép so sánh `[1, 2] == [2, 1]` cho kết quả nào?",
+          "options": [
+            "0",
+            "True",
+            "Lỗi",
+            "False"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 20,
+          "question": "Cho `a = [1, 3, 5]`. Sau lệnh `a[1] += 10`, giá trị của `a` là gì?",
+          "options": [
+            "[10, 3, 5]",
+            "[1, 13, 5]",
+            "[11, 3, 5]",
+            "[1, 3, 15]"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 21,
+          "question": "Giá trị của `list(range(0, 10, 3))` là gì?",
+          "options": [
+            "[0, 3, 6, 9]",
+            "[3, 6, 9]",
+            "[0, 3, 6, 9, 10]",
+            "[0, 3, 6]"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 22,
+          "question": "Khi truy cập chỉ số âm `a[-k]` cho danh sách độ dài `n`, điều kiện hợp lệ là gì?",
+          "options": [
+            "k > n",
+            "1 <= k <= n",
+            "0 <= k <= n",
+            "k < 0"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 23,
+          "question": "Cho `a = [10, 20, 30]`. Lệnh `print(*a)` in ra màn hình gì?",
+          "options": [
+            "10 20 30",
+            "Lỗi cú pháp",
+            "[10, 20, 30]",
+            "10,20,30"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 24,
+          "question": "Tại sao kiểu dữ liệu danh sách (`list`) lại cần thiết khi quản lý điểm của 40 học sinh?",
+          "options": [
+            "Vì danh sách tự động chấm bài cho giáo viên",
+            "Vì Python chỉ cho phép tạo tối đa 5 biến số",
+            "Lưu trọn vẹn 40 điểm trong một biến duy nhất và dễ dàng xử lý bằng vòng lặp thay vì khai báo 40 biến rời rạc",
+            "Vì biến số thường không lưu được số thập phân"
+          ],
+          "level": "Hiểu"
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "question": "Xét danh sách `a = [12, 5, 18, 9, 24]`:",
+          "context": "Xét danh sách `a = [12, 5, 18, 9, 24]`:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Danh sách có 5 phần tử với chỉ số dương từ 0 đến 4.",
+              "statement": "Danh sách có 5 phần tử với chỉ số dương từ 0 đến 4."
+            },
+            {
+              "id": "b",
+              "text": "Phần tử `a[-1]` bằng `24` và `a[-5]` bằng `12`.",
+              "statement": "Phần tử `a[-1]` bằng `24` và `a[-5]` bằng `12`."
+            },
+            {
+              "id": "c",
+              "text": "`a[2] + a[4]` bằng `33`.",
+              "statement": "`a[2] + a[4]` bằng `33`."
+            },
+            {
+              "id": "d",
+              "text": "Lệnh `a[0] = a[0] + 8` làm `a[0]` trở thành `20`.",
+              "statement": "Lệnh `a[0] = a[0] + 8` làm `a[0]` trở thành `20`."
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "question": "Xét hai danh sách `x = [1, 2]` và `y = [3, 4]`:",
+          "context": "Xét hai danh sách `x = [1, 2]` và `y = [3, 4]`:",
+          "items": [
+            {
+              "id": "a",
+              "text": "`x + y` tạo ra danh sách `[1, 2, 3, 4]`.",
+              "statement": "`x + y` tạo ra danh sách `[1, 2, 3, 4]`."
+            },
+            {
+              "id": "b",
+              "text": "`x + y` tạo ra danh sách `[4, 6]` (cộng từng cặp phần tử).",
+              "statement": "`x + y` tạo ra danh sách `[4, 6]` (cộng từng cặp phần tử)."
+            },
+            {
+              "id": "c",
+              "text": "`x * 2` tạo ra danh sách `[1, 2, 1, 2]`.",
+              "statement": "`x * 2` tạo ra danh sách `[1, 2, 1, 2]`."
+            },
+            {
+              "id": "d",
+              "text": "`len(x + y)` bằng `len(x) + len(y)`.",
+              "statement": "`len(x + y)` bằng `len(x) + len(y)`."
+            }
+          ]
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "question": "Cho `a = list(range(2, 11, 2))`. Giá trị của `a[1] + a[-1]` là bao nhiêu?"
+        },
+        {
+          "id": 2,
+          "question": "Cho `a = [3, 6, 9, 12, 15]`. Độ dài `len(a)` nhân với `a[2]` bằng bao nhiêu?"
+        },
+        {
+          "id": 3,
+          "question": "Cho `m = [[2, 4], [6, 8], [10, 12]]`. Giá trị của `m[0][1] + m[2][0]` là bao nhiêu?"
+        },
+        {
+          "id": 4,
+          "question": "Cho `a = [5] * 4`. Tổng tất cả các phần tử của `a` là bao nhiêu?"
+        }
+      ]
+    }
+  }
+}

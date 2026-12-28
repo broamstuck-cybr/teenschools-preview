@@ -1,0 +1,2395 @@
+<!DOCTYPE html>
+<html lang="vi" class="h-full bg-slate-950">
+<head>
+  <script>window.__TS_GH_PAGES__=true;window.__TS_BASE__="/teenschools-preview";</script><script src="/teenschools-preview/assets/academy/gh-pages-shim.js"></script>
+
+  <script src="/teenschools-preview/assets/academy/world-boot.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+    <base href="/"><!-- trang còn được mở ở /scratch/ nên mọi đường dẫn tính từ gốc -->
+    <title>Phòng Thực Hành Scratch 3.0 – Hệ Thống Giáo Dục TeenSchools</title>
+    <meta name="description" content="Môi trường lập trình trực quan Scratch 3.0 độc quyền TeenSchools chuẩn GDPT 2018 với linh vật TeenBot, lưu bài đám mây và nộp bài trực tiếp vào lớp học.">
+    <link rel="icon" href="/teenschools-preview/assets/logo_transparent.png?v=3.0" type="image/png">
+    
+    <!-- Tailwind CSS -->
+    <script>window.tailwind=window.tailwind||{};</script>    <link rel="stylesheet" href="/teenschools-preview/assets/fonts/fonts.css?v=2">
+    
+    <!-- SweetAlert2 cho thông báo & hộp thoại đẹp mắt -->
+    <script src="/teenschools-preview/vendor/sweetalert2/sweetalert2.all.min.js"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Be Vietnam Pro"', 'Inter', 'sans-serif'],
+                        mono: ['"JetBrains Mono"', 'monospace'],
+                        heading: ['"Be Vietnam Pro"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Be Vietnam Pro', sans-serif; }
+        /* Cỡ và tỉ lệ khung do fitEditor() tính theo chỗ trống thật */
+        .editor-iframe {
+            position: absolute;
+            inset: 0 auto auto 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+            background: #111827;
+            transform-origin: 0 0;
+        }
+        #viewTabs.is-on { display: flex; }
+        /* Điện thoại nằm ngang: hai thẻ nằm chung hàng với thanh công cụ để nhường chiều cao */
+        @media (max-height: 480px) and (min-width: 560px) and (pointer: coarse) {
+            #viewTabs.is-on { position: fixed; top: 0; left: 136px; width: 200px; height: 55px; padding: 0; border: 0; align-items: center; z-index: 41; }
+            #viewTabs button { font-size: 12px; }
+            .head-title { display: none !important; }
+            #exerciseTaskTipWidget { top: 62px; }
+            #taskTipBody { max-height: calc(100dvh - 124px); }
+        }
+        body.swal2-height-auto { height: 100dvh !important; } /* hộp thông báo không làm co khung Scratch */
+        /* Custom scrollbar */
+        ::-webkit-scrollbar { width: 6px; height: 6px; }
+        ::-webkit-scrollbar-track { background: #0f172a; }
+        ::-webkit-scrollbar-thumb { background: #334155; border-radius: 9999px; }
+        ::-webkit-scrollbar-thumb:hover { background: #475569; }
+    </style>
+    <style>.ts-ico { width: 1.15em; height: 1.15em; display: inline-block; vertical-align: -0.2em; flex-shrink: 0; }</style>
+<link rel="stylesheet" href="/teenschools-preview/assets/tw/tw-8e85045d30.css"><meta data-osh-rid="01MASDY01624QAE6XKRPG4ZJAZ" data-osh-rid-cap="6b5010fc1d4ea5d3f857bbc49c9c96d9c55d7eb32aa5b9edfcd3d527298ddc34">
+  <link rel="stylesheet" href="/teenschools-preview/assets/academy/fonts.css">
+  <link rel="stylesheet" href="/teenschools-preview/assets/academy/search-card.css">
+  <link rel="stylesheet" href="/teenschools-preview/assets/academy/pinui-theme-switch.css">
+  <link rel="stylesheet" href="/teenschools-preview/assets/academy/swiss-os.css">
+  <link id="tsSubpageArchetypesCss" rel="stylesheet" href="/teenschools-preview/assets/academy/subpage-archetypes.css">
+  <link rel="stylesheet" href="/teenschools-preview/assets/academy/v2-worlds.css">
+  <link rel="stylesheet" href="/teenschools-preview/assets/academy/seasonal-theme.css">
+  <script type="module" src="/teenschools-preview/assets/academy/swiss-shell.js"></script>
+</head>
+<body class="h-dvh flex flex-col overflow-hidden bg-slate-950 text-slate-100 select-none">
+<h1 class="ts-sr-h1" style="position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0">Scratch - lập trình kéo thả</h1>
+
+    <!-- THANH CÔNG CỤ: một hàng, việc chính bên phải, việc ít dùng nằm trong menu "Thêm" -->
+        <header class="h-14 bg-slate-950 border-b border-slate-800 px-2 sm:px-4 flex items-center justify-between gap-2 sm:gap-3 shrink-0 z-40">
+        <div class="flex items-center gap-2 sm:gap-3 min-w-0">
+            <a href="/teenschools-preview/student/dashboard.html" class="inline-flex items-center justify-center gap-1.5 h-9 px-2.5 rounded-lg text-slate-200 hover:text-white hover:bg-slate-800 border border-slate-700 text-xs font-semibold transition whitespace-nowrap" title="Quay lại" aria-label="Quay lại">
+                <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M12 19l-7-7 7-7"/></svg>                <span class="hidden xl:inline">Quay lại</span>
+            </a>
+                        <img src="/teenschools-preview/assets/scratch/characters/teenbot_standing.svg" alt="" class="w-8 h-8 object-contain shrink-0">
+            <div class="head-title hidden sm:block text-sm font-bold text-white truncate">Phòng Scratch</div>
+                    </div>
+
+        <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+            <button type="button" onclick="toggleAiChatbox()" class="inline-flex items-center justify-center gap-1.5 h-9 px-2.5 rounded-lg text-slate-200 hover:text-white hover:bg-slate-800 border border-slate-700 text-xs font-semibold transition whitespace-nowrap" title="Hỏi TeenBot gợi ý khối lệnh" aria-label="Hỏi TeenBot AI">
+                <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/></svg>                <span class="hidden lg:inline">Hỏi TeenBot</span>
+                <span class="hidden lg:inline-flex"><span id="aiChatboxStatusDot" class="w-2 h-2 rounded-full bg-emerald-400"></span></span>
+            </button>
+            <button type="button" onclick="handleOpenProjectsModal()" class="inline-flex items-center justify-center gap-1.5 h-9 px-2.5 rounded-lg text-slate-200 hover:text-white hover:bg-slate-800 border border-slate-700 text-xs font-semibold transition whitespace-nowrap " title="Mở lại dự án đã lưu" aria-label="Dự án của em">
+                <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7v10a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-6l-2-2H5a2 2 0 0 0-2 2z"/></svg>                <span class="hidden md:inline">Dự án của em</span>
+            </button>
+            <button type="button" onclick="handleCloudSaveClick()" class="inline-flex items-center gap-1.5 h-9 px-3 rounded-lg bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold transition whitespace-nowrap" title="Lưu vào Dự án của em">
+                <span class="hidden sm:inline-flex"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><path d="M17 21v-8H7v8"/><path d="M7 3v5h8"/></svg></span>
+                <span>Lưu</span>
+            </button>
+                        <div class="relative">
+                <button type="button" id="moreBtn" onclick="toggleMoreMenu()" class="inline-flex items-center justify-center gap-1.5 h-9 px-2.5 rounded-lg text-slate-200 hover:text-white hover:bg-slate-800 border border-slate-700 text-xs font-semibold transition whitespace-nowrap" title="Thêm" aria-label="Thêm chức năng" aria-haspopup="true" aria-expanded="false" aria-controls="moreMenu">
+                    <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="12" cy="19" r="1"/></svg>                </button>
+                <div id="moreMenu" class="hidden absolute right-0 top-11 w-60 p-1.5 rounded-xl bg-slate-900 border border-slate-700 shadow-2xl z-50">
+                                        <button type="button" onclick="triggerUploadFromComputer()" class="w-full flex items-center gap-2.5 px-3 py-2.5 rounded-lg text-left text-sm text-slate-200 hover:bg-slate-800 hover:text-white transition"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M17 8l-5-5-5 5"/><path d="M12 3v12"/></svg>Tải tệp .sb3 lên</button>
+                    <button type="button" onclick="handleResetToTeenBot()" class="w-full flex items-center gap-2.5 px-3 py-2.5 rounded-lg text-left text-sm text-slate-200 hover:bg-slate-800 hover:text-white transition"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M12 11v6"/><path d="M9 14h6"/></svg>Tạo dự án mới</button>
+                    <button type="button" onclick="toggleFullscreen()" class="w-full flex items-center gap-2.5 px-3 py-2.5 rounded-lg text-left text-sm text-slate-200 hover:bg-slate-800 hover:text-white transition"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M21 8V5a2 2 0 0 0-2-2h-3"/><path d="M3 16v3a2 2 0 0 0 2 2h3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/></svg>Toàn màn hình</button>
+                    <button type="button" onclick="openHelpModal()" class="w-full flex items-center gap-2.5 px-3 py-2.5 rounded-lg text-left text-sm text-slate-200 hover:bg-slate-800 hover:text-white transition"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg>Trợ giúp</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Điện thoại: khung Scratch chia hai thẻ vì không đủ chỗ đặt cạnh nhau -->
+    <div id="viewTabs" class="hidden shrink-0 bg-slate-950 border-b border-slate-800 px-2 py-1.5 gap-1.5" role="group" aria-label="Chọn phần hiển thị">
+        <button type="button" data-view="code" onclick="setEditorView('code')" aria-pressed="true" class="flex-1 h-9 rounded-lg text-sm font-semibold text-slate-300 aria-pressed:bg-slate-700 aria-pressed:text-white">Khối lệnh</button>
+        <button type="button" data-view="stage" onclick="setEditorView('stage')" aria-pressed="false" class="flex-1 h-9 rounded-lg text-sm font-semibold text-slate-300 aria-pressed:bg-slate-700 aria-pressed:text-white">Sân khấu</button>
+    </div>
+
+    
+    <!-- SCRATCH 3.0 / TURBOWARP EMBED FRAME -->
+    <main class="flex-1 w-full h-full relative overflow-hidden bg-slate-950">
+        <iframe 
+            id="scratchFrame"
+            class="editor-iframe"
+            src="/scratch_embed.php?v=1798297288" 
+            allowtransparency="true" 
+            allowfullscreen="true" 
+            allow="fullscreen; camera; microphone; clipboard-read; clipboard-write; autoplay">
+        </iframe>
+    </main>
+
+    <!-- Mời mở lại bài gần nhất -->
+    <div id="resumeBar" class="fixed bottom-10 inset-x-3 mx-auto w-fit z-40 hidden items-center gap-3 px-4 py-3 rounded-xl bg-slate-900 border border-slate-700 shadow-2xl text-sm text-slate-200" role="status">
+        <span class="min-w-0">Bài gần nhất của em: <strong id="resumeTitle" class="text-white"></strong> <span id="resumeTime" class="text-slate-400"></span></span>
+        <button type="button" id="resumeOpen" class="shrink-0 bg-blue-600 hover:bg-blue-700 px-3 py-2 rounded-lg text-white text-xs font-bold">Mở tiếp</button>
+        <button type="button" id="resumeClose" class="shrink-0 px-2 py-2 text-slate-400 hover:text-white text-xs font-bold">Bỏ qua</button>
+    </div>
+
+    <!-- Thanh Chân trang Bản quyền & Trạng thái Scratch -->
+    <footer class="h-[26px] bg-[#090d16] border-t border-slate-800/80 px-3 flex items-center justify-between text-[11px] text-slate-400 font-mono shrink-0 select-none z-20">
+        <div class="flex items-center gap-2 truncate pr-2">
+            <span id="saveStatus" class="shrink-0 text-emerald-400 font-semibold" role="status"></span>
+            <span class="truncate text-slate-400">Dùng <a class="underline" href="https://github.com/TurboWarp" target="_blank" rel="noopener">TurboWarp</a> (<a class="underline" href="/teenschools-preview/assets/scratch/tw/NGUON.txt" target="_blank">GPL-3.0</a>), dựa trên Scratch của Scratch Foundation. TeenSchools không liên kết với hai đơn vị này.</span>
+        </div>
+    </footer>
+
+    <!-- ============================================================== -->
+    <!-- MODAL 1: LƯU BÀI VÀO DỰ ÁN CỦA EM & NỘP VÀO LỚP HỌC           -->
+    <!-- ============================================================== -->
+    <div id="saveProjectModal" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm hidden items-center justify-center p-4">
+        <div class="bg-slate-900 border border-slate-700 rounded-2xl max-w-md w-full p-5 sm:p-6 shadow-2xl space-y-4 animate-in fade-in zoom-in-95 duration-200">
+            <div class="flex items-center justify-between border-b border-slate-800 pb-3">
+                <div class="flex items-center gap-2.5">
+                    <div class="w-8 h-8 rounded-lg bg-blue-500/20 text-blue-400 flex items-center justify-center text-lg">💾</div>
+                    <div>
+                        <h3 class="text-base font-bold text-white">Lưu Vào Dự Án Của Em</h3>
+                        <p class="text-[11px] text-slate-400">Lưu sản phẩm lên đám mây cá nhân để mở lại bất cứ lúc nào</p>
+                    </div>
+                </div>
+                <button onclick="closeSaveModal()" class="text-slate-400 hover:text-white p-1 rounded-lg">✕</button>
+            </div>
+            
+            <form id="saveProjectForm" onsubmit="submitSaveProject(event)" class="space-y-4">
+                <input type="hidden" id="saveProjectId" value="0">
+                <label id="saveAsNewRow" class="hidden items-center gap-2 text-xs text-slate-300 cursor-pointer">
+                    <input type="checkbox" id="saveAsNew" class="w-4 h-4">
+                    <span>Lưu thành bản mới, giữ nguyên bản cũ</span>
+                </label>
+
+                <!-- Tên dự án -->
+                <div>
+                    <label class="block text-xs font-bold text-slate-300 mb-1">
+                        Tên dự án Scratch <span class="text-red-400">*</span>
+                    </label>
+                    <input 
+                        type="text" 
+                        id="saveProjectTitle" 
+                        required 
+                        placeholder="Ví dụ: TeenBot khám phá không gian, Game mê cung..."
+                        class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-white placeholder-slate-500 text-xs sm:text-sm focus:outline-none focus:border-cyan-500 focus:ring-1 focus:ring-cyan-500 transition"
+                    >
+                </div>
+
+                <!-- Tùy chọn nộp bài vào lớp học (Dành cho học sinh) -->
+                                <div class="p-3.5 rounded-xl bg-slate-950/80 border border-slate-800 space-y-2">
+                    <label class="flex items-center justify-between text-xs font-bold text-emerald-400">
+                        <span class="flex items-center gap-1.5">
+                            <span>🎓</span> Nộp trực tiếp vào bài tập lớp học
+                        </span>
+                        <span class="text-[10px] text-slate-400 font-normal">(Tùy chọn)</span>
+                    </label>
+                    <select 
+                        id="saveAssignmentSelect" 
+                        class="w-full px-3 py-2 rounded-lg bg-slate-900 border border-slate-700 text-slate-200 text-xs focus:outline-none focus:border-emerald-500">
+                        <option value="">-- Chỉ lưu vào Dự án của em (Không nộp vào bài tập) --</option>
+                    </select>
+                    <p class="text-[10px] text-slate-400 leading-relaxed">
+                        Hệ thống sẽ tự động lưu vào <strong>Dự án của em</strong> và nộp tệp này cho Thầy/Cô chấm điểm.
+                    </p>
+                </div>
+                
+                <div class="pt-2 flex items-center justify-end gap-2.5">
+                    <button type="button" onclick="closeSaveModal()" class="px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-bold transition">
+                        Hủy bỏ
+                    </button>
+                    <button type="submit" id="btnSubmitSave" class="bg-blue-600 hover:bg-blue-700 px-5 py-2.5 rounded-xl text-white text-xs font-bold shadow-lg transition flex items-center gap-2">
+                        <span id="saveSpinner" class="hidden w-3.5 h-3.5 border-2 border-white/30 border-t-white rounded-full animate-spin"></span>
+                        <span id="saveBtnText">Xác nhận Lưu vào Dự án của em</span>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- ============================================================== -->
+    <!-- MODAL 2: DANH SÁCH DỰ ÁN (CÁ NHÂN & HỌC SINH THEO LỚP)         -->
+    <!-- ============================================================== -->
+    <!-- Input ẩn chọn tệp Scratch từ máy tính -->
+    <input type="file" id="computerFileInput" accept=".sb3,.sb2" class="hidden" onchange="handleFileChosenFromComputer(event)">
+
+    <div id="projectsListModal" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm hidden items-center justify-center p-3 sm:p-4">
+        <div id="projectsModalBox" class="bg-slate-900 border border-slate-700 rounded-2xl max-w-4xl w-full p-4 sm:p-6 shadow-2xl space-y-3 sm:space-y-4 max-h-[90vh] flex flex-col animate-in fade-in zoom-in-95 duration-200 relative">
+            
+            <!-- Overlay Kéo & Thả tệp .sb3 từ máy tính -->
+            <div id="dropZoneOverlay" class="absolute inset-2 z-20 rounded-xl bg-cyan-950/90 border-2 border-dashed border-cyan-400 backdrop-blur-sm hidden flex-col items-center justify-center pointer-events-none transition-all">
+                <span class="text-4xl animate-bounce mb-2">📥</span>
+                <p class="text-sm font-bold text-white">Thả tệp .sb3 vào đây</p>
+                <p class="text-xs text-cyan-300 mt-1">Hệ thống sẽ tự động thêm vào thư viện lưu trữ cá nhân</p>
+            </div>
+
+            <!-- Header Modal -->
+            <div class="flex items-center justify-between border-b border-slate-800 pb-3 shrink-0">
+                <div class="flex items-center gap-2.5">
+                    <div class="w-8 h-8 rounded-lg bg-amber-500/20 text-amber-400 flex items-center justify-center text-lg">📂</div>
+                    <div>
+                        <h3 class="text-base font-bold text-white">
+                            Dự Án Scratch Của Em                        </h3>
+                        <p class="text-[11px] text-slate-400">
+                            Thư viện dự án lưu trữ trên đám mây TeenSchools                        </p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-1.5 sm:gap-2">
+                    <button onclick="closeProjectsModal()" aria-label="Đóng" class="text-slate-400 hover:text-white p-2 rounded-lg">✕</button>
+                </div>
+            </div>
+
+            <!-- THANH CHUYỂN ĐỔI TAB (CHO CẢ GIÁO VIÊN & HỌC SINH) -->
+            <div class="flex items-center gap-2 border-b border-slate-800 pb-2.5 shrink-0 overflow-x-auto">
+                
+                <button type="button" onclick="switchProjectsTab('featured_projects')" id="tabBtnFeaturedProjects" class="px-3.5 py-1.5 rounded-xl font-bold text-xs flex items-center gap-1.5 transition bg-slate-800 hover:bg-slate-700 text-amber-300 border border-amber-500/20 shrink-0">
+                    <span><svg class="ts-ico shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span>
+                    <span>Thư viện tham khảo</span>
+                    <span id="featuredProjectsCountBadge" class="hidden px-1.5 py-0.5 rounded-full bg-amber-950 border border-amber-500/30 text-[10px] text-amber-300">0</span>
+                </button>
+
+                <button type="button" onclick="switchProjectsTab('my_projects')" id="tabBtnMyProjects" style="order:-1" class="px-3.5 py-1.5 rounded-xl font-bold text-xs flex items-center gap-1.5 transition bg-cyan-600 text-white shadow-sm shrink-0">
+                    <span>💾</span>
+                    <span>Dự án của em</span>
+                </button>
+            </div>
+
+            <!-- ============================================================== -->
+            <!-- PHẦN 1: TAB DỰ ÁN HỌC SINH THEO LỚP (DÀNH CHO GIÁO VIÊN)        -->
+            <!-- ============================================================== -->
+            
+            <!-- ============================================================== -->
+            <!-- PHẦN 2: TAB THƯ VIỆN THAM KHẢO TEENSCHOOLS                     -->
+            <!-- ============================================================== -->
+            <div id="tabContentFeaturedProjects" class="flex-1 overflow-hidden flex flex-col space-y-3 min-h-0 hidden">
+                <!-- Thanh tìm kiếm thư viện tham khảo -->
+                <div class="p-3 rounded-xl bg-slate-950/80 border border-amber-500/30 flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 shrink-0">
+                    <div class="flex items-center gap-2 text-xs text-amber-300 font-bold">
+                        <span class="text-base">🌟</span>
+                        <span>Dự Án Lập Trình Mẫu & Xuất Sắc TEENSCHOOLS</span>
+                    </div>
+                    <div class="relative w-full sm:w-64">
+                        <input type="text" id="featuredSearchInput" oninput="debounceFeaturedSearch()" placeholder="Tìm kiếm bài tham khảo..." class="w-full pl-8 pr-3 py-1.5 rounded-xl bg-slate-900 border border-slate-700 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-amber-400 transition">
+                        <span class="absolute left-2.5 top-2 text-slate-500 text-xs">🔎</span>
+                    </div>
+                </div>
+
+                <!-- Danh sách bài tham khảo -->
+                <div id="featuredProjectsListContent" class="flex-1 overflow-y-auto space-y-2.5 pr-1 min-h-[220px]">
+                    <div class="flex items-center justify-center h-48 text-slate-400 text-xs gap-2">
+                        <div class="w-4 h-4 border-2 border-amber-500/30 border-t-amber-500 rounded-full animate-spin"></div>
+                        <span>Đang tải Thư viện tham khảo TeenSchools...</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ============================================================== -->
+            <!-- PHẦN 3: TAB DỰ ÁN CỦA TÔI (HOẶC GIAO DIỆN CÁ NHÂN CỦA HỌC SINH) -->
+            <!-- ============================================================== -->
+            <div id="tabContentMyProjects" class="flex-1 overflow-y-auto space-y-2.5 pr-1 min-h-[220px] ">
+                <div id="projectsListContent" class="space-y-2.5">
+                    <div class="flex items-center justify-center h-48 text-slate-400 text-xs gap-2">
+                        <div class="w-4 h-4 border-2 border-cyan-500/30 border-t-cyan-500 rounded-full animate-spin"></div>
+                        <span>Đang tải danh sách dự án...</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Chân Modal -->
+            <div class="pt-3 border-t border-slate-800 flex flex-wrap items-center justify-between gap-2 shrink-0">
+                <span class="text-[11px] text-slate-400">
+                    Bấm <strong class="text-slate-200">Mở</strong> để đưa bài vào màn hình lập trình.
+                </span>
+                <div class="flex items-center gap-2">
+                    <button type="button" onclick="triggerUploadFromComputer()" class="px-3 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-emerald-400 text-xs font-bold transition flex items-center gap-1">
+                        <span><svg class="ts-ico shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" x2="12" y1="3" y2="15"/></svg> Thêm tệp từ máy</span>
+                    </button>
+                    <button onclick="closeProjectsModal()" class="px-4 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-bold transition">
+                        Đóng
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================== -->
+    <!-- MODAL 3: TRỢ GIÚP & HƯỚNG DẪN LẬP TRÌNH                        -->
+    <!-- ============================================================== -->
+    <div id="helpModal" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm hidden items-center justify-center p-4">
+        <div class="bg-slate-900 border border-slate-700 rounded-2xl max-w-md w-full p-5 sm:p-6 shadow-2xl space-y-4 animate-in fade-in zoom-in-95 duration-200">
+            <div class="flex items-center justify-between border-b border-slate-800 pb-3">
+                <div class="flex items-center gap-2">
+                    <img src="/teenschools-preview/assets/scratch/characters/teenbot_standing.svg?v=1798297288" alt="TeenBot" class="w-6 h-6 object-contain" />
+                    <h3 class="text-base font-bold text-white">Mẹo Lập Trình Scratch TeenSchools</h3>
+                </div>
+                <button onclick="closeHelpModal()" class="text-slate-400 hover:text-white p-1 rounded-lg">✕</button>
+            </div>
+            
+            <div class="space-y-3 text-xs sm:text-sm text-slate-300">
+                <div class="flex items-start gap-3 p-3 rounded-xl bg-slate-950/80 border border-slate-800">
+                    <span class="w-6 h-6 rounded-lg bg-cyan-500/20 text-cyan-400 flex items-center justify-center font-bold text-xs shrink-0">1</span>
+                    <div>
+                        <strong class="text-white">Linh vật TeenBot độc quyền:</strong>
+                        <p class="text-slate-400 text-xs mt-0.5">TeenBot có 5 trang phục sinh động (đứng nghiêm, vẫy tay chào, bước đi 1, bước đi 2 và đội mũ TEENSCHOOLS năng động). Hãy dùng khối lệnh <code>chuyển sang trang phục kế tiếp</code> để tạo hoạt ảnh di chuyển và tương tác vui nhộn!</p>
+                    </div>
+                </div>
+
+                <div class="flex items-start gap-3 p-3 rounded-xl bg-slate-950/80 border border-slate-800">
+                    <span class="w-6 h-6 rounded-lg bg-blue-500/20 text-blue-400 flex items-center justify-center font-bold text-xs shrink-0">2</span>
+                    <div>
+                        <strong class="text-white">Lưu đám mây không lo mất bài:</strong>
+                        <p class="text-slate-400 text-xs mt-0.5">Bấm nút <strong>"Lưu"</strong> ở thanh trên cùng bất cứ lúc nào. Bài làm được lưu an toàn trên hệ thống để bạn mở lại từ bất kỳ máy tính nào.</p>
+                    </div>
+                </div>
+
+                <div class="flex items-start gap-3 p-3 rounded-xl bg-slate-950/80 border border-slate-800">
+                    <span class="w-6 h-6 rounded-lg bg-emerald-500/20 text-emerald-400 flex items-center justify-center font-bold text-xs shrink-0">3</span>
+                    <div>
+                        <strong class="text-white">Nộp bài tập cho Thầy/Cô 1-chạm:</strong>
+                        <p class="text-slate-400 text-xs mt-0.5">Khi lưu bài, chỉ cần chọn nhiệm vụ bài tập trong lớp, hệ thống sẽ tự động nộp bài vào lớp để Thầy/Cô chấm điểm.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-2">
+                <button onclick="closeHelpModal()" class="w-full py-2.5 rounded-xl bg-cyan-600 hover:bg-cyan-500 text-white font-bold text-xs transition">
+                    Đã hiểu, tiếp tục lập trình!
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================== -->
+    <!-- WIDGET CHATBOX AI TEENBOT GỢI Ý GIẢI BÀI (PHÒNG SCRATCH)       -->
+    <!-- ============================================================== -->
+    <div id="aiChatboxWindow" style="z-index: 99999 !important;" class="hidden fixed bottom-16 right-4 w-96 max-w-[calc(100vw-2rem)] h-[550px] max-h-[82vh] rounded-3xl bg-slate-900/95 backdrop-blur-xl border border-amber-500/40 shadow-2xl flex flex-col overflow-hidden transition-all duration-300">
+        <!-- Header -->
+        <div class="px-4 py-3 bg-gradient-to-r from-slate-950 via-slate-900 to-amber-950/80 border-b border-slate-800 flex items-center justify-between select-none">
+            <div class="flex items-center gap-2.5">
+                <div class="w-8 h-8 rounded-xl bg-gradient-to-br from-amber-500/30 to-orange-500/30 border border-amber-400/40 flex items-center justify-center text-lg shadow-inner">
+                    🐱
+                </div>
+                <div>
+                    <div class="flex items-center gap-1.5">
+                        <h3 class="text-xs font-bold text-white font-heading">TeenBot Scratch Tutor</h3>
+                        <span id="aiChatboxBadge" class="px-1.5 py-0.5 rounded text-[9px] font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-300 border border-emerald-500/40">Gợi ý GDPT</span>
+                    </div>
+                    <p class="text-[10px] text-slate-400">Trợ lý tư duy khối lệnh &amp; thuật toán</p>
+                </div>
+            </div>
+            <div class="flex items-center gap-1">
+                <button type="button" onclick="resetAiChat()" class="p-1.5 text-slate-400 hover:text-amber-300 transition text-xs cursor-pointer" title="Làm mới cuộc trò chuyện">
+                    🔄
+                </button>
+                <button type="button" onclick="toggleAiChatbox()" class="p-1.5 text-slate-400 hover:text-white transition text-xs font-bold cursor-pointer" title="Đóng chatbox">
+                    ✕
+                </button>
+            </div>
+        </div>
+
+        <!-- Locked Overlay: Khi Giáo viên bỏ tick 'Cho phép dùng chatbox' -->
+        <div id="aiChatboxLockedOverlay" class="hidden absolute inset-0 top-[57px] z-30 bg-slate-950/95 backdrop-blur-md p-6 flex flex-col items-center justify-center text-center space-y-3.5 select-none">
+            <div class="w-14 h-14 rounded-2xl bg-rose-500/15 text-rose-400 border border-rose-500/40 text-2xl flex items-center justify-center shadow-inner animate-pulse">
+                🔒
+            </div>
+            <h4 class="text-sm font-bold text-white uppercase tracking-wider">Chatbox Đang Bị Khóa</h4>
+            <p class="text-xs text-slate-300 leading-relaxed max-w-[280px]">
+                Thầy/Cô đã tắt tính năng trợ giúp Chatbox cho bài tập này để yêu cầu học sinh tự lập trình khối lệnh độc lập.
+            </p>
+            <div class="p-3 rounded-2xl bg-slate-900/90 border border-slate-800 text-[11px] text-amber-300 flex items-center gap-2 text-left">
+                <span class="text-base shrink-0">💡</span>
+                <span>Hãy tự tin tư duy và sắp xếp các khối lệnh để hoàn thành dự án nhé!</span>
+            </div>
+        </div>
+
+        <!-- Quick prompt chips -->
+        <div id="aiQuickPromptBar" class="px-3 py-2 bg-slate-950/80 border-b border-slate-800/80 flex items-center gap-1.5 overflow-x-auto no-scrollbar text-[11px] shrink-0">
+            <button type="button" onclick="askQuickPromptScratch('blocks')" class="px-2.5 py-1 rounded-lg bg-orange-500/10 hover:bg-orange-500/20 border border-orange-500/30 text-orange-300 text-[11px] font-semibold whitespace-nowrap transition cursor-pointer flex items-center gap-1">
+                <span><svg class="ts-ico shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg></span> <span>Gợi ý khối lệnh</span>
+            </button>
+            <button type="button" onclick="askQuickPromptScratch('groups')" class="px-2.5 py-1 rounded-lg bg-amber-500/10 hover:bg-amber-500/20 border border-amber-500/30 text-amber-300 text-[11px] font-semibold whitespace-nowrap transition cursor-pointer flex items-center gap-1">
+                <span><svg class="ts-ico shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15.39 4.39a1 1 0 0 0 1.68-.474 2.5 2.5 0 1 1 3.014 3.015 1 1 0 0 0-.474 1.68l1.683 1.682a2.414 2.414 0 0 1 0 3.414L19.61 15.39a1 1 0 0 1-1.68-.474 2.5 2.5 0 1 0-3.014 3.015 1 1 0 0 1 .474 1.68l-1.683 1.682a2.414 2.414 0 0 1-3.414 0L8.61 19.61a1 1 0 0 0-1.68.474 2.5 2.5 0 1 1-3.014-3.015 1 1 0 0 0 .474-1.68l-1.683-1.682a2.414 2.414 0 0 1 0-3.414L4.39 8.61a1 1 0 0 1 1.68.474 2.5 2.5 0 1 0 3.014-3.015 1 1 0 0 1-.474-1.68l1.683-1.682a2.414 2.414 0 0 1 3.414 0z"/></svg></span> <span>Nhóm lệnh cần dùng</span>
+            </button>
+            <button type="button" onclick="askQuickPromptScratch('explain')" class="px-2.5 py-1 rounded-lg bg-sky-500/10 hover:bg-sky-500/20 border border-sky-500/30 text-sky-300 text-[11px] font-semibold whitespace-nowrap transition cursor-pointer flex items-center gap-1">
+                <span><svg class="ts-ico shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg></span> <span>Phân tích đề bài</span>
+            </button>
+            <button type="button" onclick="askQuickPromptScratch('motion')" class="px-2.5 py-1 rounded-lg bg-indigo-500/10 hover:bg-indigo-500/20 border border-indigo-500/30 text-indigo-300 text-[11px] font-semibold whitespace-nowrap transition cursor-pointer flex items-center gap-1">
+                <span><svg class="ts-ico shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg></span> <span>Sự kiện &amp; Chuyển động</span>
+            </button>
+            <button type="button" onclick="askQuickPromptScratch('vars')" class="px-2.5 py-1 rounded-lg bg-emerald-500/10 hover:bg-emerald-500/20 border border-emerald-500/30 text-emerald-300 text-[11px] font-semibold whitespace-nowrap transition cursor-pointer flex items-center gap-1">
+                <span><svg class="ts-ico shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 7V4H6l6 8-6 8h12v-3"/></svg></span> <span>Biến số &amp; Phép toán</span>
+            </button>
+        </div>
+
+        <!-- Messages container -->
+        <div id="aiChatMessages" class="flex-1 p-3.5 space-y-3 overflow-y-auto text-xs font-sans">
+            <!-- Messages dynamically populated -->
+        </div>
+
+        <!-- Input bar -->
+        <div id="aiChatInputArea" class="p-2.5 bg-slate-950 border-t border-slate-800/80 shrink-0">
+            <div class="flex items-center gap-2">
+                <textarea id="aiChatInput" rows="1" placeholder="Hỏi TeenBot về cách lập trình khối lệnh Scratch..." class="flex-1 bg-slate-900 border border-slate-700/80 focus:border-amber-500 rounded-xl px-3 py-2 text-xs text-white placeholder-slate-500 resize-none outline-none transition max-h-24"></textarea>
+                <button id="btnAiSend" type="button" onclick="sendAiUserMessageScratch()" class="px-3.5 py-2 rounded-xl bg-gradient-to-r from-orange-600 via-amber-600 to-yellow-500 hover:from-orange-500 hover:to-amber-500 text-slate-950 font-bold text-xs transition flex items-center justify-center shrink-0 shadow-md active:scale-95 cursor-pointer" title="Gửi câu hỏi">
+                    <span>➤</span>
+                </button>
+            </div>
+            <p class="text-[9px] text-slate-500 text-center mt-1">TeenBot tuân thủ quy tắc GDPT 2018: Chỉ gợi ý tư duy khối lệnh, không giải hộ 100% bài.</p>
+        </div>
+    </div>
+
+    <!-- JAVASCRIPT ĐIỀU KHIỂN & ĐỒNG BỘ 2 CHIỀU -->
+    <script>
+        const baseUrl = "";
+        const isLoggedIn = true;
+        const userRole = "student";
+        const apiBaseUrl = 'api_scratch.php';
+        const aiTutorApiUrl = 'api_ai_tutor.php';
+        const defaultSb3Url = 'assets/scratch/teenbot_trong.sb3';
+        const initialClassId = 0;
+        const initialAssignmentId = 0;
+        let currentProjectsTab = (userRole === 'teacher' || userRole === 'admin') ? 'student_projects' : 'my_projects';
+        let teacherClassesLoaded = false;
+        let teacherDebounceTimer = null;
+        
+        let pendingSavePromise = null;
+
+        // ==============================================================
+        // GIỮ BÀI: biết đang mở dự án nào, tự lưu, nhắc khi thoát
+        // ==============================================================
+        const currentProject = { id: 0, title: '' };
+        const resumeKey = "ts_scratch_last_0_0_0_0";
+        const AUTOSAVE_DELAY = 60000;              // tự lưu sau 60 giây kể từ thay đổi chưa lưu
+        const AUTOSAVE_MAX = 15 * 1024 * 1024;     // bài quá nặng: để người dùng tự bấm Lưu
+        let changeCount = 0, savedCount = 0;       // khác nhau = có thay đổi chưa lưu
+        let projectEpoch = 0;                      // tăng mỗi lần chuyển sang dự án khác
+        let pendingOpenId = 0, droppedWork = false, autosaveAfter = 0;
+        let autosaveRunning = Promise.resolve(true);
+
+        const isDirty = () => changeCount !== savedCount;
+        // Giáo viên đang xem bài của học sinh thì không tự tạo bản sao
+        const canAutosave = () => isLoggedIn && (userRole === 'student' || currentProject.id > 0);
+
+        function setSaveStatus(text, warn) {
+            const el = document.getElementById('saveStatus');
+            if (!el) return;
+            el.textContent = text;
+            el.classList.toggle('text-amber-300', !!warn);
+            el.classList.toggle('text-emerald-400', !warn);
+        }
+        function showSaved(time) { if (!isDirty()) setSaveStatus(time ? `Đã lưu ${time}` : 'Đã lưu'); }
+
+        function markDirty() {
+            if (!isDirty()) {
+                autosaveAfter = Date.now() + AUTOSAVE_DELAY;
+                setSaveStatus('Chưa lưu', true);
+                hideResumeBar();
+            }
+            changeCount++;
+        }
+
+        // savedAt: mốc thay đổi đã nằm trong bản vừa lưu; bỏ trống khi vừa mở dự án khác
+        function setCurrentProject(id, title, savedAt) {
+            if (savedAt === undefined) projectEpoch++;
+            currentProject.id = parseInt(id) || 0;
+            currentProject.title = title || '';
+            savedCount = savedAt === undefined ? changeCount : savedAt;
+            if (!isDirty()) setSaveStatus('');
+            if (currentProject.id) {
+                try { localStorage.setItem(resumeKey, currentProject.id); } catch (e) {}
+            }
+        }
+
+        function lessonDraftTitle() {
+            return activeExerciseIdx > 100
+                ? `Bài tập về nhà Bài ${activeLessonId} (Bài ${activeExerciseIdx - 100})`
+                : `Bài thực hành Bài ${activeLessonId} (Mức ${activeExerciseIdx})`;
+        }
+
+        function autosaveNow() {
+            autosaveRunning = autosaveRunning.then(doAutosave, doAutosave);
+            return autosaveRunning;
+        }
+        async function doAutosave() {
+            if (!isDirty()) return true;
+            if (!canAutosave()) return false;
+            const mark = changeCount, epoch = projectEpoch, id = currentProject.id;
+            autosaveAfter = Date.now() + AUTOSAVE_DELAY;
+            try {
+                const blob = dataURLtoBlob((await requestSb3FromFrame()).dataUrl);
+                if (epoch !== projectEpoch) return false; // đã chuyển sang dự án khác giữa chừng
+                if (blob.size > AUTOSAVE_MAX) { setSaveStatus('Bài lớn, em bấm Lưu', true); return false; }
+                const now = new Date(), hai = n => String(n).padStart(2, '0');
+                const title = currentProject.title || (activeLessonId > 0 ? lessonDraftTitle()
+                    : `Bài tự lưu ${hai(now.getDate())}/${hai(now.getMonth() + 1)} ${hai(now.getHours())}:${hai(now.getMinutes())}`);
+                const fd = new FormData();
+                fd.append('autosave', '1');
+                fd.append('project_id', id);
+                fd.append('title', title);
+                fd.append('sb3_file', blob, 'tu_luu.sb3');
+                const res = await (await fetch(`${apiBaseUrl}?action=save`, { method: 'POST', credentials: 'same-origin', body: fd })).json();
+                if (!res.success) throw new Error(res.message || '');
+                if (epoch !== projectEpoch) return true;
+                setCurrentProject(res.project_id, res.title, mark);
+                showSaved(res.saved_at);
+                return true;
+            } catch (e) {
+                if (epoch === projectEpoch) setSaveStatus('Chưa tự lưu được, sẽ thử lại', true);
+                return false;
+            }
+        }
+        setInterval(() => { if (isDirty() && canAutosave() && Date.now() >= autosaveAfter) autosaveNow(); }, 5000);
+        document.addEventListener('visibilitychange', () => { if (document.hidden && isDirty() && canAutosave()) autosaveNow(); });
+        window.addEventListener('beforeunload', (e) => {
+            if (!isLoggedIn || !isDirty()) return;
+            e.preventDefault();
+            e.returnValue = '';
+        });
+
+        // Trước khi mở bài khác: lưu bài đang làm; không lưu được thì hỏi
+        async function keepCurrentWork() {
+            droppedWork = false;
+            if (!isDirty() || (canAutosave() && await autosaveNow())) return true;
+            const ans = await Swal.fire({
+                icon: 'warning',
+                title: 'Bài đang làm chưa được lưu',
+                text: 'Nếu mở bài khác, những thay đổi chưa lưu sẽ mất.',
+                showCancelButton: true,
+                confirmButtonText: 'Vẫn mở bài khác',
+                cancelButtonText: 'Ở lại',
+                confirmButtonColor: '#dc2626',
+                background: '#0f172a',
+                color: '#f8fafc'
+            });
+            if (!ans.isConfirmed) return false;
+            droppedWork = true;
+            projectEpoch++;
+            savedCount = changeCount;
+            return true;
+        }
+
+        function hideResumeBar() {
+            const bar = document.getElementById('resumeBar');
+            if (bar) { bar.classList.add('hidden'); bar.classList.remove('flex'); }
+        }
+        // Mời mở lại bài gần nhất của đúng bài học / bài tập này
+        async function offerResume() {
+            if (!isLoggedIn) return;
+            let lastId = 0;
+            try { lastId = parseInt(localStorage.getItem(resumeKey)) || 0; } catch (e) {}
+            if (!lastId && userRole !== 'student') return;
+            try {
+                const data = await (await fetch(`${apiBaseUrl}?action=list`, { credentials: 'same-origin' })).json();
+                const list = data.projects || [];
+                const p = list.find(x => parseInt(x.id) === lastId)
+                    || (activeLessonId > 0 ? list.find(x => x.title === lessonDraftTitle()) : null)
+                    || (activeLessonId <= 0 && initialAssignmentId > 0 ? list.find(x => parseInt(x.assignment_id) === parseInt(initialAssignmentId)) : null)
+                    || (activeLessonId <= 0 && !initialAssignmentId ? list[0] : null);
+                if (!p || isDirty() || currentProject.id) return;
+                document.getElementById('resumeTitle').textContent = p.title;
+                document.getElementById('resumeTime').textContent = `(${p.updated_at_formatted})`;
+                document.getElementById('resumeOpen').onclick = () => {
+                    hideResumeBar();
+                    loadProjectIntoEditor(`${window.location.origin}${baseUrl}/${p.file_path.replace(/^\//, '')}`, p.title, p.id);
+                };
+                document.getElementById('resumeClose').onclick = hideResumeBar;
+                const bar = document.getElementById('resumeBar');
+                bar.classList.remove('hidden');
+                bar.classList.add('flex');
+            } catch (e) {}
+        }
+
+        // Lắng nghe dữ liệu phản hồi từ iframe Scratch
+        window.addEventListener('message', function(event) {
+            if (event.origin !== window.location.origin || !event.data || !event.data.type) return;
+
+            // Nhận kết quả lấy dữ liệu .sb3
+            if (event.data.type === 'TEENSCHOOLS_GET_SB3_RESULT') {
+                if (pendingSavePromise) {
+                    if (event.data.success) {
+                        pendingSavePromise.resolve(event.data);
+                    } else {
+                        pendingSavePromise.reject(new Error(event.data.message || 'Lỗi trích xuất tệp Scratch.'));
+                    }
+                    pendingSavePromise = null;
+                }
+            }
+
+            if (event.data.type === 'TEENSCHOOLS_PROJECT_CHANGED') { markDirty(); return; }
+            // Mở bài khác bằng menu Tập tin của Scratch: từ đây là dự án mới, không được ghi đè lên dự án cũ
+            if (event.data.type === 'TEENSCHOOLS_PROJECT_REPLACED') { setCurrentProject(0, ''); return; }
+
+            // Nhận thông báo đã nạp dự án thành công
+            if (event.data.type === 'TEENSCHOOLS_LOAD_SB3_RESULT') {
+                if (event.data.success) {
+                    setCurrentProject(pendingOpenId, pendingOpenId ? event.data.title : '');
+                    Swal.fire({
+                        icon: 'success',
+                        title: 'Đã mở dự án thành công!',
+                        text: event.data.title ? `Dự án "${event.data.title}" đã sẵn sàng để bạn tiếp tục lập trình.` : 'Dự án đã sẵn sàng.',
+                        timer: 2000,
+                        showConfirmButton: false,
+                        background: '#0f172a',
+                        color: '#f8fafc'
+                    });
+                } else {
+                    if (droppedWork) { droppedWork = false; markDirty(); }
+                    Swal.fire({
+                        icon: 'error',
+                        title: 'Không thể mở dự án',
+                        text: event.data.message || 'Vui lòng thử lại.',
+                        background: '#0f172a',
+                        color: '#f8fafc'
+                    });
+                }
+            }
+        });
+
+        // Hàm trích xuất file .sb3 từ iframe Scratch thông qua Promise
+        let sb3Queue = Promise.resolve();
+        function requestSb3FromFrame() {
+            // Tự lưu và lưu tay có thể trùng lúc: xếp hàng, không ghi đè yêu cầu của nhau
+            const viec = sb3Queue.then(extractSb3FromFrame, extractSb3FromFrame);
+            sb3Queue = viec.catch(() => {});
+            return viec;
+        }
+        function extractSb3FromFrame() {
+            return new Promise((resolve, reject) => {
+                const iframe = document.getElementById('scratchFrame');
+                if (!iframe || !iframe.contentWindow) {
+                    return reject(new Error('Khung lập trình Scratch không khả dụng.'));
+                }
+                pendingSavePromise = { resolve, reject };
+                iframe.contentWindow.postMessage({ type: 'TEENSCHOOLS_GET_SB3' }, window.location.origin);
+                
+                // Timeout an toàn sau 10 giây
+                setTimeout(() => {
+                    if (pendingSavePromise) {
+                        pendingSavePromise.reject(new Error('Quá thời gian trích xuất dự án. Vui lòng thử lại.'));
+                        pendingSavePromise = null;
+                    }
+                }, 10000);
+            });
+        }
+
+        // Chuyển DataURL (Base64) thành Blob
+        function dataURLtoBlob(dataurl) {
+            const arr = dataurl.split(',');
+            const mime = arr[0].match(/:(.*?);/)[1];
+            const bstr = atob(arr[1]);
+            let n = bstr.length;
+            const u8arr = new Uint8Array(n);
+            while (n--) {
+                u8arr[n] = bstr.charCodeAt(n);
+            }
+            return new Blob([u8arr], { type: mime });
+        }
+
+        // Xử lý khi bấm nút "LƯU VÀO DỰ ÁN CỦA EM"
+        async function handleCloudSaveClick() {
+            if (!isLoggedIn) {
+                Swal.fire({
+                    icon: 'info',
+                    title: 'Đăng nhập để lưu bài',
+                    text: 'Bạn cần đăng nhập tài khoản TeenSchools để lưu trữ dự án lên đám mây và nộp bài.',
+                    showCancelButton: true,
+                    confirmButtonText: 'Đăng nhập ngay',
+                    cancelButtonText: 'Để sau',
+                    confirmButtonColor: '#0284c7',
+                    background: '#0f172a',
+                    color: '#f8fafc'
+                }).then((res) => {
+                    if (res.isConfirmed) {
+                        window.location.href = 'auth/login.php?redirect=' + encodeURIComponent(window.location.pathname + window.location.search);
+                    }
+                });
+                return;
+            }
+
+            // Gợi ý tên dự án theo ngày giờ hiện tại
+            const now = new Date();
+            const dateStr = `${now.getDate().toString().padStart(2, '0')}/${(now.getMonth()+1).toString().padStart(2, '0')} ${now.getHours().toString().padStart(2, '0')}:${now.getMinutes().toString().padStart(2, '0')}`;
+            const titleInput = document.getElementById('saveProjectTitle');
+            titleInput.value = currentProject.title || (activeLessonId > 0 ? lessonDraftTitle() : `Dự án TeenBot (${dateStr})`);
+            const asNewRow = document.getElementById('saveAsNewRow');
+            asNewRow.classList.toggle('hidden', !currentProject.id);
+            asNewRow.classList.toggle('flex', !!currentProject.id);
+            document.getElementById('saveAsNew').checked = false;
+
+            // Nạp danh sách bài tập nếu là học sinh
+            if (userRole === 'student') {
+                loadStudentAssignments();
+            }
+
+            openSaveModal();
+        }
+
+        // Nạp danh sách bài tập cho học sinh chọn nộp
+        async function loadStudentAssignments() {
+            const selectEl = document.getElementById('saveAssignmentSelect');
+            if (!selectEl) return;
+
+            try {
+                const res = await fetch(`${apiBaseUrl}?action=get_assignments`, { credentials: 'same-origin' });
+                const data = await res.json();
+                if (data.success && Array.isArray(data.assignments)) {
+                    selectEl.innerHTML = '<option value="">-- Chỉ lưu dự án (Không nộp vào bài tập) --</option>';
+                    data.assignments.forEach(a => {
+                        const opt = document.createElement('option');
+                        opt.value = a.id;
+                        opt.dataset.classId = a.class_id;
+                        opt.dataset.allowChatbox = (typeof a.allow_chatbox !== 'undefined') ? a.allow_chatbox : 1;
+                        opt.textContent = `[${a.class_name}] ${a.title}`;
+                        if (activeAssignmentId && parseInt(a.id) === parseInt(activeAssignmentId)) {
+                            opt.selected = true;
+                        }
+                        selectEl.appendChild(opt);
+                    });
+
+                    // Lắng nghe sự kiện thay đổi bài tập để cập nhật quyền Chatbox
+                    selectEl.onchange = function() {
+                        const chosenOpt = selectEl.selectedOptions[0];
+                        if (chosenOpt && chosenOpt.value) {
+                            activeAssignmentId = parseInt(chosenOpt.value);
+                            const allowVal = chosenOpt.dataset.allowChatbox;
+                            updateAiChatboxPermission(allowVal !== '0');
+                        } else {
+                            activeAssignmentId = initialAssignmentId || 0;
+                            if (!activeAssignmentId) {
+                                updateAiChatboxPermission(true);
+                            }
+                        }
+                    };
+                }
+            } catch (err) {
+                console.error("Lỗi nạp bài tập:", err);
+            }
+        }
+
+        // Thực hiện gửi dự án lên máy chủ
+        async function submitSaveProject(e) {
+            e.preventDefault();
+            const title = document.getElementById('saveProjectTitle').value.trim();
+            const assignSelect = document.getElementById('saveAssignmentSelect');
+            const assignmentId = assignSelect ? assignSelect.value : '';
+            const classId = assignSelect && assignSelect.selectedOptions[0] ? (assignSelect.selectedOptions[0].dataset.classId || '') : '';
+
+            const spinner = document.getElementById('saveSpinner');
+            const btnText = document.getElementById('saveBtnText');
+            const submitBtn = document.getElementById('btnSubmitSave');
+
+            try {
+                spinner.classList.remove('hidden');
+                btnText.textContent = 'Đang trích xuất dự án...';
+                submitBtn.disabled = true;
+
+                // Chờ lượt tự lưu đang chạy (nếu có) để không tạo hai dự án
+                await autosaveRunning;
+                const saveId = document.getElementById('saveAsNew').checked ? 0 : currentProject.id;
+
+                // 1. Trích xuất file .sb3 từ Scratch
+                const changeMark = changeCount;
+                const frameData = await requestSb3FromFrame();
+                const blob = dataURLtoBlob(frameData.dataUrl);
+
+                btnText.textContent = 'Đang tải lên TeenSchools...';
+
+                // 2. Gửi multipart/form-data lên backend
+                const formData = new FormData();
+                formData.append('title', title);
+                formData.append('project_id', saveId);
+                if (assignmentId) formData.append('assignment_id', assignmentId);
+                if (classId) formData.append('class_id', classId);
+                formData.append('sb3_file', blob, `${title}.sb3`);
+
+                const resp = await fetch(`${apiBaseUrl}?action=save`, {
+                    method: 'POST',
+                    credentials: 'same-origin',
+                    body: formData
+                });
+                const result = await resp.json();
+
+                if (result.success) {
+                    closeSaveModal();
+                    setCurrentProject(result.project_id, result.title, changeMark);
+                    showSaved(result.saved_at);
+                    Swal.fire({
+                        icon: result.submit_error ? 'warning' : 'success',
+                        title: result.submit_error ? 'Đã lưu, nhưng chưa nộp' : (result.submitted ? 'Đã lưu và nộp bài' : 'Đã lưu vào Dự án của em'),
+                        text: result.submit_error || (result.submitted ? 'Thầy/Cô đã nhận được bài của em.' : `Dự án "${result.title}" đã được lưu.`),
+                        showCancelButton: true,
+                        confirmButtonText: '📂 Xem Dự án của em',
+                        cancelButtonText: 'Tiếp tục lập trình',
+                        confirmButtonColor: '#0284c7',
+                        cancelButtonColor: '#334155',
+                        background: '#0f172a',
+                        color: '#f8fafc'
+                    }).then((r) => {
+                        if (r.isConfirmed) {
+                            handleOpenProjectsModal();
+                        }
+                    });
+                } else {
+                    throw new Error(result.message || 'Lỗi khi lưu dự án.');
+                }
+            } catch (err) {
+                Swal.fire({
+                    icon: 'error',
+                    title: 'Lưu bài thất bại',
+                    text: err.message || 'Vui lòng kiểm tra lại kết nối mạng.',
+                    background: '#0f172a',
+                    color: '#f8fafc'
+                });
+            } finally {
+                spinner.classList.add('hidden');
+                btnText.textContent = 'Xác nhận Lưu vào Dự án của em';
+                submitBtn.disabled = false;
+            }
+        }
+
+        // ==============================================================
+        // QUẢN LÝ TAB (BÀI HỌC SINH / THƯ VIỆN THAM KHẢO / DỰ ÁN CỦA TÔI)
+        // ==============================================================
+        let featuredDebounceTimer = null;
+
+        function switchProjectsTab(tabName) {
+            currentProjectsTab = tabName;
+            const btnStudent = document.getElementById('tabBtnStudentProjects');
+            const btnFeatured = document.getElementById('tabBtnFeaturedProjects');
+            const btnMy = document.getElementById('tabBtnMyProjects');
+            const contentStudent = document.getElementById('tabContentStudentProjects');
+            const contentFeatured = document.getElementById('tabContentFeaturedProjects');
+            const contentMy = document.getElementById('tabContentMyProjects');
+
+            // Reset tất cả tab content
+            if (contentStudent) contentStudent.classList.add('hidden');
+            if (contentFeatured) contentFeatured.classList.add('hidden');
+            if (contentMy) contentMy.classList.add('hidden');
+
+            // Reset styles buttons
+            if (btnStudent) btnStudent.className = 'px-3.5 py-1.5 rounded-xl font-bold text-xs flex items-center gap-1.5 transition bg-slate-800 hover:bg-slate-700 text-slate-300 shrink-0';
+            if (btnFeatured) btnFeatured.className = 'px-3.5 py-1.5 rounded-xl font-bold text-xs flex items-center gap-1.5 transition bg-slate-800 hover:bg-slate-700 text-amber-300 border border-amber-500/20 shrink-0';
+            if (btnMy) btnMy.className = 'px-3.5 py-1.5 rounded-xl font-bold text-xs flex items-center gap-1.5 transition bg-slate-800 hover:bg-slate-700 text-slate-300 shrink-0';
+
+            if (tabName === 'student_projects') {
+                if (btnStudent) btnStudent.className = 'px-3.5 py-1.5 rounded-xl font-bold text-xs flex items-center gap-1.5 transition bg-cyan-600 text-white shadow-sm shrink-0';
+                if (contentStudent) contentStudent.classList.remove('hidden');
+
+                if (!teacherClassesLoaded) {
+                    loadTeacherClasses();
+                } else {
+                    loadTeacherStudentProjects();
+                }
+            } else if (tabName === 'featured_projects') {
+                if (btnFeatured) btnFeatured.className = 'px-3.5 py-1.5 rounded-xl font-bold text-xs flex items-center gap-1.5 transition bg-gradient-to-r from-amber-500 to-yellow-500 text-slate-950 font-black shadow-md shadow-amber-500/20 shrink-0';
+                if (contentFeatured) contentFeatured.classList.remove('hidden');
+
+                loadFeaturedProjects();
+            } else {
+                if (btnMy) btnMy.className = 'px-3.5 py-1.5 rounded-xl font-bold text-xs flex items-center gap-1.5 transition bg-cyan-600 text-white shadow-sm shrink-0';
+                if (contentMy) contentMy.classList.remove('hidden');
+
+                loadMyProjects();
+            }
+        }
+
+        // Tải danh sách lớp giáo viên đang dạy
+        async function loadTeacherClasses() {
+            const classSelect = document.getElementById('teacherClassSelect');
+            if (!classSelect) return;
+            classSelect.innerHTML = '<option value="">-- Đang nạp danh sách lớp... --</option>';
+
+            try {
+                const res = await fetch(`${apiBaseUrl}?action=teacher_get_classes`, { credentials: 'same-origin' });
+                const data = await res.json();
+                if (data.success && Array.isArray(data.classes) && data.classes.length > 0) {
+                    teacherClassesLoaded = true;
+                    let html = '';
+                    let hasMatchInitial = false;
+                    data.classes.forEach(c => {
+                        const isSelected = initialClassId && (parseInt(initialClassId) === parseInt(c.id));
+                        if (isSelected) hasMatchInitial = true;
+                        html += `<option value="${c.id}" ${isSelected ? 'selected' : ''}>${escapeHtml(c.name)} (${c.student_count || 0} học sinh)</option>`;
+                    });
+                    classSelect.innerHTML = html;
+                    if (!hasMatchInitial && data.classes.length > 0) {
+                        classSelect.value = data.classes[0].id;
+                    }
+                    onTeacherClassChanged();
+                } else {
+                    classSelect.innerHTML = '<option value="">-- Bạn chưa có lớp học nào --</option>';
+                    const cList = document.getElementById('teacherProjectsListContent');
+                    if (cList) {
+                        cList.innerHTML = `
+                            <div class="flex flex-col items-center justify-center h-48 text-center p-4">
+                                <span class="text-3xl mb-2">🏫</span>
+                                <p class="text-sm font-bold text-slate-300">Chưa có lớp học phụ trách</p>
+                                <p class="text-xs text-slate-500 mt-1">Hãy tạo lớp học và mời học sinh tham gia để theo dõi bài làm của các em.</p>
+                            </div>
+                        `;
+                    }
+                }
+            } catch (err) {
+                classSelect.innerHTML = '<option value="">-- Lỗi nạp lớp học --</option>';
+            }
+        }
+
+        // Khi giáo viên thay đổi lớp học
+        async function onTeacherClassChanged() {
+            const classSelect = document.getElementById('teacherClassSelect');
+            const studentSelect = document.getElementById('teacherStudentSelect');
+            if (!classSelect || !studentSelect) return;
+            const classId = classSelect.value;
+            if (!classId) return;
+
+            studentSelect.innerHTML = '<option value="0">-- Đang tải học sinh... --</option>';
+            try {
+                const res = await fetch(`${apiBaseUrl}?action=teacher_get_students&class_id=${classId}`, { credentials: 'same-origin' });
+                const data = await res.json();
+                if (data.success && Array.isArray(data.students)) {
+                    let html = `<option value="0">-- Tất cả học sinh (${data.students.length}) --</option>`;
+                    data.students.forEach(s => {
+                        const pCount = s.project_count > 0 ? ` (${s.project_count} bài)` : '';
+                        html += `<option value="${s.id}">${escapeHtml(s.name)}${pCount}</option>`;
+                    });
+                    studentSelect.innerHTML = html;
+                } else {
+                    studentSelect.innerHTML = '<option value="0">-- Tất cả học sinh --</option>';
+                }
+            } catch (e) {
+                studentSelect.innerHTML = '<option value="0">-- Tất cả học sinh --</option>';
+            }
+
+            loadTeacherStudentProjects();
+        }
+
+        function onTeacherStudentChanged() {
+            loadTeacherStudentProjects();
+        }
+
+        function debounceTeacherSearch() {
+            clearTimeout(teacherDebounceTimer);
+            teacherDebounceTimer = setTimeout(loadTeacherStudentProjects, 350);
+        }
+
+        // Tải danh sách bài Scratch của học sinh trong lớp
+        async function loadTeacherStudentProjects() {
+            const classSelect = document.getElementById('teacherClassSelect');
+            const studentSelect = document.getElementById('teacherStudentSelect');
+            const searchInput = document.getElementById('teacherSearchInput');
+            const container = document.getElementById('teacherProjectsListContent');
+            const summaryText = document.getElementById('teacherClassSummaryText');
+            const statBadge = document.getElementById('teacherProjectsStatBadge');
+            const tabBadge = document.getElementById('teacherProjectsCountBadge');
+
+            if (!container || !classSelect) return;
+            const classId = classSelect.value;
+            const studentId = studentSelect ? studentSelect.value : 0;
+            const search = searchInput ? searchInput.value.trim() : '';
+
+            if (!classId) {
+                container.innerHTML = `
+                    <div class="flex flex-col items-center justify-center h-48 text-center p-4">
+                        <span class="text-3xl mb-2">🏫</span>
+                        <p class="text-sm font-bold text-slate-300">Vui lòng chọn một lớp học</p>
+                    </div>
+                `;
+                return;
+            }
+
+            container.innerHTML = `
+                <div class="flex items-center justify-center h-48 text-slate-400 text-xs gap-2">
+                    <div class="w-4 h-4 border-2 border-cyan-500/30 border-t-cyan-500 rounded-full animate-spin"></div>
+                    <span>Đang tải danh sách bài làm của học sinh...</span>
+                </div>
+            `;
+
+            try {
+                const url = `${apiBaseUrl}?action=teacher_get_student_projects&class_id=${classId}&student_id=${studentId}&search=${encodeURIComponent(search)}`;
+                const res = await fetch(url, { credentials: 'same-origin' });
+                const data = await res.json();
+
+                if (!data.success) {
+                    container.innerHTML = `
+                        <div class="p-6 text-center text-xs text-amber-300">
+                            <p class="font-bold mb-1">⚠️ ${escapeHtml(data.message || 'Lỗi khi tải danh sách dự án.')}</p>
+                        </div>
+                    `;
+                    return;
+                }
+
+                const projects = data.projects || [];
+                const className = data.class_info ? data.class_info.name : '';
+
+                if (summaryText) {
+                    summaryText.innerHTML = `Lớp: <strong class="text-white">${escapeHtml(className)}</strong> • Tìm thấy: <strong class="text-cyan-300 font-bold">${projects.length}</strong> bài làm của học sinh`;
+                }
+                if (statBadge) {
+                    statBadge.textContent = `${projects.length} bài`;
+                    statBadge.classList.remove('hidden');
+                }
+                if (tabBadge) {
+                    tabBadge.textContent = projects.length;
+                    tabBadge.classList.remove('hidden');
+                }
+
+                if (projects.length === 0) {
+                    container.innerHTML = `
+                        <div class="flex flex-col items-center justify-center h-48 text-center p-4">
+                            <span class="text-3xl mb-2">🎓</span>
+                            <p class="text-sm font-bold text-slate-300">Chưa có dự án nào từ học sinh lớp này</p>
+                            <p class="text-xs text-slate-500 mt-1 max-w-sm">Học sinh trong lớp chưa lưu hoặc chưa nộp dự án Scratch nào vào hệ thống.</p>
+                        </div>
+                    `;
+                    return;
+                }
+
+                let html = '';
+                projects.forEach(p => {
+                    const cleanPath = p.file_path.startsWith('/') ? p.file_path : '/' + p.file_path;
+                    const fullUrl = p.file_path.startsWith('http') ? p.file_path : `${window.location.origin}${baseUrl}${cleanPath}`;
+                    const studentInitial = p.student_name ? p.student_name.trim().charAt(0).toUpperCase() : 'H';
+
+                    html += `
+                        <div class="p-3.5 rounded-xl bg-slate-950/80 border border-slate-800 hover:border-cyan-500/50 transition flex flex-col sm:flex-row sm:items-center justify-between gap-3 group">
+                            <div class="min-w-0 flex-1 flex items-start gap-3">
+                                <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-cyan-600 to-blue-700 text-white font-bold flex items-center justify-center text-sm shadow-sm shrink-0 border border-cyan-400/30">
+                                    ${escapeHtml(studentInitial)}
+                                </div>
+                                <div class="min-w-0 flex-1">
+                                    <div class="flex flex-wrap items-center gap-2">
+                                        <h4 class="text-xs sm:text-sm font-bold text-white group-hover:text-cyan-300 transition truncate">${escapeHtml(p.title)}</h4>
+                                        <span class="text-[10px] font-mono px-1.5 py-0.5 rounded bg-slate-800 text-slate-400 shrink-0">${p.file_size || 'sb3'}</span>
+                                        ${parseInt(p.is_featured) === 1 ? '<span class="px-2 py-0.5 rounded-md bg-amber-500/20 border border-amber-500/40 text-amber-300 text-[10px] font-bold flex items-center gap-1 shrink-0">⭐ THƯ VIỆN THAM KHẢO</span>' : ''}
+                                    </div>
+                                    <div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px] text-slate-400 mt-1">
+                                        <span class="font-semibold text-slate-200 flex items-center gap-1">
+                                            <span>👤</span> ${escapeHtml(p.student_name)}
+                                        </span>
+                                        <span>🕒 ${p.updated_at_formatted || p.updated_at}</span>
+                                        ${p.assignment_title ? `<span class="text-emerald-400 font-medium px-1.5 py-0.5 rounded bg-emerald-950/80 border border-emerald-800/60">📝 ${escapeHtml(p.assignment_title)}</span>` : ''}
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex flex-wrap items-center gap-2 shrink-0 self-end sm:self-center">
+                                <!-- NÚT CHUYỂN VÀO THƯ VIỆN THAM KHẢO CỦA TEENSCHOOLS -->
+                                ${parseInt(p.is_featured) === 1 ? `
+                                    <button onclick="toggleProjectFeatured(${p.id}, 0, ${jsArg(p.title)}, ${jsArg(p.student_name)})" class="px-2.5 py-1.5 rounded-xl bg-gradient-to-r from-amber-500 to-yellow-400 hover:from-amber-400 hover:to-yellow-300 text-slate-950 font-bold text-xs transition flex items-center gap-1 shadow-md shadow-amber-500/20 active:scale-95 shrink-0" title="Đã có trong Thư viện tham khảo TEENSCHOOLS (Bấm để gỡ bỏ)">
+                                        <span></span>
+                                        <span class="hidden md:inline">Đã trong Thư viện</span>
+                                        <span class="md:hidden">Đã lưu</span>
+                                    </button>
+                                ` : `
+                                    <button onclick="toggleProjectFeatured(${p.id}, 1, ${jsArg(p.title)}, ${jsArg(p.student_name)})" class="px-2.5 py-1.5 rounded-xl bg-amber-500/15 hover:bg-amber-500/30 text-amber-300 hover:text-amber-200 border border-amber-500/40 text-xs font-bold transition flex items-center gap-1 shadow-xs active:scale-95 shrink-0" title="Chuyển bài làm xuất sắc này vào Thư viện tham khảo của TEENSCHOOLS">
+                                        <span></span>
+                                        <span class="hidden md:inline">Vào Thư viện tham khảo</span>
+                                        <span class="md:hidden">Tham khảo</span>
+                                    </button>
+                                `}
+
+                                <button onclick="loadProjectIntoEditor(${jsArg(fullUrl)}, ${jsArg(p.title + ' - ' + p.student_name)})" class="bg-blue-600 hover:bg-blue-700 px-3 py-1.5 rounded-xl text-white text-xs font-bold transition flex items-center gap-1.5 shadow-md" title="Mở trực tiếp dự án này vào khung Scratch để xem bài học sinh">
+                                    <span></span>
+                                    <span>Mở & Xem bài</span>
+                                </button>
+                                <a href="${fullUrl}" download="${escapeHtml(p.student_name)}_${escapeHtml(p.title)}.sb3" class="p-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white transition" title="Tải tệp .sb3 của học sinh về máy">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                    `;
+                });
+                container.innerHTML = html;
+            } catch (err) {
+                container.innerHTML = `
+                    <div class="p-4 text-center text-xs text-red-400">
+                        ${escapeHtml(err.message || 'Không thể kết nối đến máy chủ. Vui lòng thử lại.')}
+                    </div>
+                `;
+            }
+        }
+
+        // Tải dự án cá nhân
+        async function loadMyProjects() {
+            const container = document.getElementById('projectsListContent');
+            if (!container) return;
+            container.innerHTML = `
+                <div class="flex items-center justify-center h-48 text-slate-400 text-xs gap-2">
+                    <div class="w-4 h-4 border-2 border-cyan-500/30 border-t-cyan-500 rounded-full animate-spin"></div>
+                    <span>Đang tải danh sách dự án...</span>
+                </div>
+            `;
+
+            try {
+                const res = await fetch(`${apiBaseUrl}?action=list`, { credentials: 'same-origin' });
+                const data = await res.json();
+
+                if (!data.success) {
+                    container.innerHTML = `
+                        <div class="p-6 text-center text-xs text-amber-300">
+                            <p class="font-bold mb-1">⚠️ ${escapeHtml(data.message || 'Không thể lấy danh sách dự án.')}</p>
+                            ${data.message && data.message.includes('đăng nhập') ? '<a href="auth/login.php" class="inline-block mt-3 px-4 py-1.5 rounded-lg bg-cyan-600 text-white font-bold text-xs hover:bg-cyan-500">Đăng nhập ngay</a>' : ''}
+                        </div>
+                    `;
+                    return;
+                }
+
+                if (!Array.isArray(data.projects) || data.projects.length === 0) {
+                    container.innerHTML = `
+                        <div class="flex flex-col items-center justify-center h-48 text-center p-4">
+                            <span class="text-3xl mb-2">📂</span>
+                            <p class="text-sm font-bold text-slate-300">Thư viện chưa có dự án nào</p>
+                            <p class="text-xs text-slate-500 mt-1 max-w-xs leading-relaxed">Hãy tải tệp .sb3 từ máy tính lên hoặc lưu bài lập trình đang làm để xây dựng thư viện lưu trữ cá nhân!</p>
+                            <div class="flex items-center gap-2 mt-3">
+                                <button onclick="triggerUploadFromComputer()" class="px-3.5 py-1.5 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-500 hover:from-emerald-500 hover:to-teal-400 text-white text-xs font-bold transition flex items-center gap-1.5 shadow-sm active:scale-95">
+                                    <span></span>
+                                    <span>Tải tệp .sb3 từ máy lên</span>
+                                </button>
+                                <button onclick="closeProjectsModal(); handleCloudSaveClick();" class="px-3.5 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-bold transition flex items-center gap-1.5 active:scale-95">
+                                    <span></span>
+                                    <span>Lưu bài hiện tại</span>
+                                </button>
+                            </div>
+                        </div>
+                    `;
+                    return;
+                }
+
+                let html = '';
+                data.projects.forEach(p => {
+                    const cleanPath = p.file_path.startsWith('/') ? p.file_path : '/' + p.file_path;
+                    const fullUrl = p.file_path.startsWith('http') ? p.file_path : `${window.location.origin}${baseUrl}${cleanPath}`;
+                    html += `
+                        <div class="p-3.5 rounded-xl bg-slate-950/80 border border-slate-800 hover:border-slate-700 transition flex items-center justify-between gap-3">
+                            <div class="min-w-0 flex-1">
+                                <div class="flex items-center gap-2">
+                                    <h4 class="text-xs sm:text-sm font-bold text-white truncate">${escapeHtml(p.title)}</h4>
+                                    <span class="text-[10px] font-mono px-1.5 py-0.5 rounded bg-slate-800 text-slate-400 shrink-0">${p.file_size || 'sb3'}</span>
+                                </div>
+                                <div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px] text-slate-400 mt-1">
+                                    <span>🕒 ${p.updated_at || p.created_at}</span>
+                                    ${p.class_name ? `<span class="text-cyan-400 font-medium">🏫 ${escapeHtml(p.class_name)}</span>` : ''}
+                                    ${p.assignment_title ? `<span class="text-emerald-400 font-medium">📝 ${escapeHtml(p.assignment_title)}</span>` : ''}
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-1.5 shrink-0">
+                                <button onclick="loadProjectIntoEditor(${jsArg(fullUrl)}, ${jsArg(p.title)}, ${parseInt(p.id)})" class="px-2.5 py-1.5 rounded-lg bg-cyan-600 hover:bg-cyan-500 text-white text-xs font-bold transition flex items-center gap-1" title="Mở dự án này để tiếp tục làm">
+                                    <span>Mở</span>
+                                </button>
+                                <a href="${fullUrl}" download="${escapeHtml(p.title)}.sb3" class="p-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white transition" title="Tải về máy tính">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+                                </a>
+                                <button onclick="deleteCloudProject(${p.id}, ${jsArg(p.title)})" class="p-1.5 rounded-lg bg-slate-800 hover:bg-red-500/20 text-slate-400 hover:text-red-400 transition" title="Xóa dự án">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>
+                                </button>
+                            </div>
+                        </div>
+                    `;
+                });
+                container.innerHTML = html;
+            } catch (err) {
+                container.innerHTML = `
+                    <div class="p-4 text-center text-xs text-red-400">
+                        ${escapeHtml(err.message || 'Không thể kết nối đến máy chủ. Vui lòng thử lại.')}
+                    </div>
+                `;
+            }
+        }
+
+        // ==============================================================
+        // QUẢN LÝ THƯ VIỆN THAM KHẢO CỦA TEENSCHOOLS
+        // ==============================================================
+        // Chuyển vào hoặc gỡ khỏi Thư viện tham khảo TEENSCHOOLS
+        async function toggleProjectFeatured(projectId, setFeatured, title, authorName) {
+            const actionText = setFeatured ? 'chuyển vào' : 'gỡ khỏi';
+            const confirmTitle = setFeatured ? 'Chuyển vào Thư viện tham khảo?' : 'Gỡ khỏi Thư viện tham khảo?';
+            const confirmDesc = setFeatured 
+                ? `Bạn có chắc chắn muốn chuyển bài làm <strong>"${escapeHtml(title)}"</strong> của học sinh <strong>${escapeHtml(authorName || 'này')}</strong> vào <strong>Thư viện tham khảo của TEENSCHOOLS</strong> để toàn trường cùng học tập, tham khảo không?`
+                : `Gỡ bài làm <strong>"${escapeHtml(title)}"</strong> khỏi Thư viện tham khảo của TEENSCHOOLS?`;
+
+            Swal.fire({
+                title: confirmTitle,
+                html: `<p class="text-xs text-slate-300 leading-relaxed">${confirmDesc}</p>`,
+                icon: setFeatured ? 'question' : 'warning',
+                showCancelButton: true,
+                confirmButtonText: setFeatured ? '⭐ Xác nhận chuyển' : 'Gỡ bỏ',
+                cancelButtonText: 'Hủy',
+                confirmButtonColor: setFeatured ? '#f59e0b' : '#ef4444',
+                cancelButtonColor: '#334155',
+                background: '#0f172a',
+                color: '#f8fafc'
+            }).then(async (result) => {
+                if (!result.isConfirmed) return;
+
+                try {
+                    const formData = new FormData();
+                    formData.append('project_id', projectId);
+                    formData.append('is_featured', setFeatured);
+
+                    const res = await fetch(`${apiBaseUrl}?action=toggle_featured`, {
+                        method: 'POST',
+                        credentials: 'same-origin',
+                        body: formData
+                    });
+                    const data = await res.json();
+
+                    if (data.success) {
+                        Swal.fire({
+                            icon: 'success',
+                            title: 'Thành công! 🎉',
+                            text: data.message,
+                            timer: 2000,
+                            showConfirmButton: false,
+                            background: '#0f172a',
+                            color: '#f8fafc'
+                        });
+
+                        // Tải lại danh sách theo tab hiện tại
+                        if (currentProjectsTab === 'student_projects') {
+                            loadTeacherStudentProjects();
+                        } else if (currentProjectsTab === 'featured_projects') {
+                            loadFeaturedProjects();
+                        }
+                    } else {
+                        throw new Error(data.message || 'Lỗi cập nhật trạng thái.');
+                    }
+                } catch (err) {
+                    Swal.fire({
+                        icon: 'error',
+                        title: 'Không thể thực hiện',
+                        text: err.message,
+                        background: '#0f172a',
+                        color: '#f8fafc'
+                    });
+                }
+            });
+        }
+
+        function debounceFeaturedSearch() {
+            clearTimeout(featuredDebounceTimer);
+            featuredDebounceTimer = setTimeout(loadFeaturedProjects, 350);
+        }
+
+        // Tải danh sách bài tham khảo trong Thư viện TEENSCHOOLS
+        async function loadFeaturedProjects() {
+            const container = document.getElementById('featuredProjectsListContent');
+            const searchInput = document.getElementById('featuredSearchInput');
+            if (!container) return;
+            const search = searchInput ? searchInput.value.trim() : '';
+
+            container.innerHTML = `
+                <div class="flex items-center justify-center h-48 text-slate-400 text-xs gap-2">
+                    <div class="w-4 h-4 border-2 border-amber-500/30 border-t-amber-500 rounded-full animate-spin"></div>
+                    <span>Đang tải Thư viện tham khảo TeenSchools...</span>
+                </div>
+            `;
+
+            try {
+                const res = await fetch(`${apiBaseUrl}?action=get_featured_projects&search=${encodeURIComponent(search)}`, { credentials: 'same-origin' });
+                const data = await res.json();
+
+                if (!data.success) {
+                    container.innerHTML = `
+                        <div class="p-6 text-center text-xs text-amber-300">
+                            <p class="font-bold mb-1">⚠️ ${escapeHtml(data.message || 'Lỗi khi tải thư viện tham khảo.')}</p>
+                        </div>
+                    `;
+                    return;
+                }
+
+                const projects = data.projects || [];
+                const tabBadge = document.getElementById('featuredProjectsCountBadge');
+                if (tabBadge) {
+                    tabBadge.textContent = projects.length;
+                    tabBadge.classList.remove('hidden');
+                }
+
+                if (projects.length === 0) {
+                    container.innerHTML = `
+                        <div class="flex flex-col items-center justify-center h-48 text-center p-4">
+                            <span class="text-3xl mb-2">⭐</span>
+                            <p class="text-sm font-bold text-slate-300">Chưa có bài nào trong Thư viện tham khảo</p>
+                            <p class="text-xs text-slate-500 mt-1 max-w-sm">Thầy/Cô hãy chọn các bài làm xuất sắc từ danh sách bài học sinh và bấm "Vào Thư viện tham khảo" để đưa vào đây.</p>
+                        </div>
+                    `;
+                    return;
+                }
+
+                let html = '';
+                projects.forEach(p => {
+                    const cleanPath = p.file_path.startsWith('/') ? p.file_path : '/' + p.file_path;
+                    const fullUrl = p.file_path.startsWith('http') ? p.file_path : `${window.location.origin}${baseUrl}${cleanPath}`;
+                    const authorInitial = p.author_name ? p.author_name.trim().charAt(0).toUpperCase() : 'T';
+
+                    html += `
+                        <div class="p-3.5 rounded-xl bg-slate-950/80 border border-amber-500/30 hover:border-amber-400 transition flex flex-col sm:flex-row sm:items-center justify-between gap-3 group">
+                            <div class="min-w-0 flex-1 flex items-start gap-3">
+                                <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-amber-500 to-yellow-600 text-slate-950 font-black flex items-center justify-center text-sm shadow-md shrink-0 border border-amber-300/40">
+                                    ⭐
+                                </div>
+                                <div class="min-w-0 flex-1">
+                                    <div class="flex flex-wrap items-center gap-2">
+                                        <h4 class="text-xs sm:text-sm font-bold text-white group-hover:text-amber-300 transition truncate">${escapeHtml(p.title)}</h4>
+                                        <span class="text-[10px] font-mono px-1.5 py-0.5 rounded bg-slate-800 text-slate-400 shrink-0">${p.file_size || 'sb3'}</span>
+                                        <span class="px-2 py-0.5 rounded-md bg-amber-500/20 border border-amber-500/40 text-amber-300 text-[10px] font-bold">⭐ THAM KHẢO</span>
+                                    </div>
+                                    <div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px] text-slate-400 mt-1">
+                                        <span class="font-semibold text-slate-200 flex items-center gap-1">
+                                            <span>👤 Tác giả:</span> <strong>${escapeHtml(p.author_name)}</strong>
+                                        </span>
+                                        ${p.class_name ? `<span>🏫 ${escapeHtml(p.class_name)}</span>` : ''}
+                                        ${p.featured_by_name ? `<span class="text-amber-400">✔ Duyệt bởi: ${escapeHtml(p.featured_by_name)}</span>` : ''}
+                                        <span>🕒 ${p.featured_at_formatted || p.updated_at_formatted}</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-2 shrink-0 self-end sm:self-center">
+                                <button onclick="loadProjectIntoEditor(${jsArg(fullUrl)}, ${jsArg(p.title + ' - ' + p.author_name)})" class="px-3 py-1.5 rounded-xl bg-gradient-to-r from-amber-500 to-yellow-500 hover:from-amber-400 hover:to-yellow-400 text-slate-950 text-xs font-bold transition flex items-center gap-1.5 shadow-md shadow-amber-500/20 active:scale-95" title="Nạp trực tiếp bài mẫu vào Scratch để học tập, tham khảo">
+                                    <span></span>
+                                    <span>Mở & Tham khảo</span>
+                                </button>
+                                <a href="${fullUrl}" download="ThamKhao_${escapeHtml(p.author_name)}_${escapeHtml(p.title)}.sb3" class="p-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white transition" title="Tải tệp .sb3 về máy">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+                                </a>
+                                ${(userRole === 'teacher' || userRole === 'admin') ? `
+                                    <button onclick="toggleProjectFeatured(${p.id}, 0, ${jsArg(p.title)}, ${jsArg(p.author_name)})" class="p-2 rounded-xl bg-rose-950/60 hover:bg-rose-900 border border-rose-800/60 text-rose-300 hover:text-white transition" title="Gỡ bài này khỏi Thư viện tham khảo">
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>
+                                    </button>
+                                ` : ''}
+                            </div>
+                        </div>
+                    `;
+                });
+                container.innerHTML = html;
+            } catch (err) {
+                container.innerHTML = `
+                    <div class="p-4 text-center text-xs text-red-400">
+                        ${escapeHtml(err.message || 'Không thể kết nối đến máy chủ. Vui lòng thử lại.')}
+                    </div>
+                `;
+            }
+        }
+
+        // Xử lý mở Modal danh sách dự án
+        function handleOpenProjectsModal() {
+            if (!isLoggedIn) {
+                Swal.fire({
+                    icon: 'info',
+                    title: 'Đăng nhập để xem dự án',
+                    text: 'Vui lòng đăng nhập để xem danh sách các dự án bạn đã lưu.',
+                    background: '#0f172a',
+                    color: '#f8fafc'
+                });
+                return;
+            }
+
+            openProjectsModal();
+            if (userRole === 'teacher' || userRole === 'admin') {
+                switchProjectsTab(currentProjectsTab);
+            } else {
+                loadMyProjects();
+            }
+        }
+
+        // Nạp dự án vào iframe
+        async function loadProjectIntoEditor(url, title, projectId = 0) {
+            closeProjectsModal();
+            if (!(await keepCurrentWork())) return;
+            pendingOpenId = projectId;
+            let fullUrl = url;
+            if (fullUrl && fullUrl.startsWith('/')) {
+                fullUrl = window.location.origin + fullUrl;
+            }
+            // Thêm timestamp để bypass cache
+            fullUrl += (fullUrl.includes('?') ? '&' : '?') + '_ts=' + Date.now();
+            const iframe = document.getElementById('scratchFrame');
+            if (iframe && iframe.contentWindow) {
+                iframe.contentWindow.postMessage({
+                    type: 'TEENSCHOOLS_LOAD_SB3_URL',
+                    url: fullUrl,
+                    title: title
+                }, window.location.origin);
+            }
+        }
+
+        // Xóa dự án trên đám mây
+        async function deleteCloudProject(id, title) {
+            const confirm = await Swal.fire({
+                title: 'Xóa dự án này?',
+                text: `Bạn có chắc chắn muốn xóa dự án "${title}" khỏi đám mây?`,
+                icon: 'warning',
+                showCancelButton: true,
+                confirmButtonColor: '#ef4444',
+                cancelButtonColor: '#334155',
+                confirmButtonText: 'Đồng ý xóa',
+                cancelButtonText: 'Hủy',
+                background: '#0f172a',
+                color: '#f8fafc'
+            });
+
+            if (confirm.isConfirmed) {
+                try {
+                    const fd = new FormData();
+                    fd.append('project_id', id);
+                    const res = await fetch(`${apiBaseUrl}?action=delete`, { method: 'POST', body: fd });
+                    const result = await res.json();
+                    if (result.success) {
+                        // Đang mở chính dự án vừa xóa: lần lưu sau sẽ thành dự án mới
+                        if (parseInt(id) === currentProject.id) setCurrentProject(0, '');
+                        if (result.kept_submission) await Swal.fire({ icon: 'info', title: 'Đã xóa khỏi danh sách', text: result.message, background: '#0f172a', color: '#f8fafc' });
+                        handleOpenProjectsModal();
+                    } else {
+                        Swal.fire({ icon: 'error', title: 'Lỗi', text: result.message, background: '#0f172a', color: '#f8fafc' });
+                    }
+                } catch (e) {
+                    Swal.fire({ icon: 'error', title: 'Lỗi kết nối', text: e.message, background: '#0f172a', color: '#f8fafc' });
+                }
+            }
+        }
+
+        // Làm mới dự án về trạng thái TeenBot ban đầu
+        async function handleResetToTeenBot() {
+            const confirm = await Swal.fire({
+                title: 'Tạo dự án mới?',
+                text: 'Khởi tạo lại dự án với linh vật TeenBot mặc định của TeenSchools.',
+                icon: 'question',
+                showCancelButton: true,
+                confirmButtonColor: '#0284c7',
+                cancelButtonColor: '#334155',
+                confirmButtonText: 'Đồng ý',
+                cancelButtonText: 'Hủy',
+                background: '#0f172a',
+                color: '#f8fafc'
+            });
+
+            if (confirm.isConfirmed) {
+                loadProjectIntoEditor(defaultSb3Url, 'TeenBot Mặc Định');
+            }
+        }
+
+        // Modal Helpers
+        function openSaveModal() {
+            const m = document.getElementById('saveProjectModal');
+            m.classList.remove('hidden');
+            m.classList.add('flex');
+            setTimeout(() => document.getElementById('saveProjectTitle').focus(), 100);
+        }
+        function closeSaveModal() {
+            const m = document.getElementById('saveProjectModal');
+            m.classList.add('hidden');
+            m.classList.remove('flex');
+        }
+
+        function openProjectsModal() {
+            const m = document.getElementById('projectsListModal');
+            m.classList.remove('hidden');
+            m.classList.add('flex');
+        }
+        function closeProjectsModal() {
+            const m = document.getElementById('projectsListModal');
+            m.classList.add('hidden');
+            m.classList.remove('flex');
+        }
+
+        function openHelpModal() {
+            const m = document.getElementById('helpModal');
+            m.classList.remove('hidden');
+            m.classList.add('flex');
+        }
+        function closeHelpModal() {
+            const m = document.getElementById('helpModal');
+            m.classList.add('hidden');
+            m.classList.remove('flex');
+        }
+
+        // ==============================================================
+        // TÍNH NĂNG TẢI TỆP .SB3 TỪ MÁY TÍNH LÊN THƯ VIỆN LƯU TRỮ
+        // ==============================================================
+        function triggerUploadFromComputer() {
+            if (!isLoggedIn) {
+                Swal.fire({
+                    icon: 'info',
+                    title: 'Đăng nhập để tải lên',
+                    text: 'Vui lòng đăng nhập để lưu trữ dự án vào thư viện cá nhân.',
+                    background: '#0f172a',
+                    color: '#f8fafc'
+                });
+                return;
+            }
+            const input = document.getElementById('computerFileInput');
+            if (input) {
+                input.value = ''; // Cho phép chọn lại cùng 1 tệp nếu cần
+                input.click();
+            }
+        }
+
+        function handleFileChosenFromComputer(event) {
+            const file = event.target.files && event.target.files[0];
+            if (!file) return;
+            processUploadSb3File(file);
+        }
+
+        async function processUploadSb3File(file) {
+            if (!isLoggedIn) {
+                Swal.fire({
+                    icon: 'info',
+                    title: 'Đăng nhập để tải lên',
+                    text: 'Vui lòng đăng nhập để lưu trữ dự án vào thư viện cá nhân.',
+                    background: '#0f172a',
+                    color: '#f8fafc'
+                });
+                return;
+            }
+
+            const fileName = file.name;
+            const ext = fileName.split('.').pop().toLowerCase();
+            if (!['sb3', 'sb2', 'sb'].includes(ext)) {
+                Swal.fire({
+                    icon: 'warning',
+                    title: 'Định dạng tệp không hợp lệ',
+                    text: 'Hệ thống chỉ hỗ trợ tệp dự án Scratch có đuôi .sb3 hoặc .sb2.',
+                    background: '#0f172a',
+                    color: '#f8fafc'
+                });
+                return;
+            }
+
+            if (file.size > 50 * 1024 * 1024) {
+                Swal.fire({
+                    icon: 'error',
+                    title: 'Tệp quá lớn',
+                    text: 'Dung lượng tệp tối đa cho phép là 50MB.',
+                    background: '#0f172a',
+                    color: '#f8fafc'
+                });
+                return;
+            }
+
+            // Gợi ý tên dự án đẹp từ tên tệp (bỏ đuôi và gạch dưới)
+            let defaultTitle = fileName.replace(/\.[^/.]+$/, "");
+            defaultTitle = defaultTitle.replace(/[_\-]+/g, ' ').trim();
+            if (!defaultTitle) defaultTitle = 'Dự án Scratch mới';
+
+            const sizeText = (file.size / 1024 < 1024) 
+                ? (file.size / 1024).toFixed(1) + ' KB' 
+                : (file.size / (1024 * 1024)).toFixed(1) + ' MB';
+
+            // Hiển thị hộp thoại xác nhận tên dự án trước khi đưa vào thư viện
+            const { value: projectTitle } = await Swal.fire({
+                title: 'Tải Dự Án Lên Thư Viện',
+                html: `
+                    <div class="text-left text-xs space-y-3 pt-1">
+                        <div class="p-3 rounded-xl bg-slate-950/80 border border-slate-800 flex items-center gap-3">
+                            <span class="text-2xl">📦</span>
+                            <div class="min-w-0 flex-1">
+                                <p class="font-bold text-white truncate">${escapeHtml(fileName)}</p>
+                                <p class="text-[11px] text-cyan-400 mt-0.5">Dung lượng: ${sizeText} • Định dạng: .${ext.toUpperCase()}</p>
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block font-bold text-slate-300 mb-1">Đặt tên dự án lưu vào thư viện:</label>
+                            <input id="swalProjectTitleInput" class="swal2-input !m-0 !w-full !text-xs !bg-slate-950 !border-slate-700 !text-white !rounded-xl" value="${escapeHtml(defaultTitle)}" placeholder="Nhập tên dự án...">
+                        </div>
+                    </div>
+                `,
+                focusConfirm: false,
+                showCancelButton: true,
+                confirmButtonText: '🚀 Tải lên thư viện',
+                cancelButtonText: 'Hủy bỏ',
+                confirmButtonColor: '#059669',
+                cancelButtonColor: '#334155',
+                background: '#0f172a',
+                color: '#f8fafc',
+                preConfirm: () => {
+                    const input = document.getElementById('swalProjectTitleInput');
+                    const val = input ? input.value.trim() : '';
+                    if (!val) {
+                        Swal.showValidationMessage('Vui lòng nhập tên dự án!');
+                        return false;
+                    }
+                    return val;
+                }
+            });
+
+            if (!projectTitle) return;
+
+            // Hiển thị tiến trình
+            Swal.fire({
+                title: 'Đang tải lên...',
+                text: 'Hệ thống đang lưu trữ dự án vào thư viện đám mây của bạn.',
+                background: '#0f172a',
+                color: '#f8fafc',
+                allowOutsideClick: false,
+                didOpen: () => {
+                    Swal.showLoading();
+                }
+            });
+
+            try {
+                const formData = new FormData();
+                formData.append('sb3_file', file);
+                formData.append('title', projectTitle);
+                formData.append('is_upload_from_computer', '1');
+
+                const resp = await fetch(`${apiBaseUrl}?action=upload`, {
+                    method: 'POST',
+                    credentials: 'same-origin',
+                    body: formData
+                });
+                const result = await resp.json();
+
+                if (result.success) {
+                    const cleanPath = result.file_path.startsWith('/') ? result.file_path : '/' + result.file_path;
+                    const fullUrl = result.file_path.startsWith('http') 
+                        ? result.file_path 
+                        : `${window.location.origin}${baseUrl}${cleanPath}`;
+
+                    Swal.fire({
+                        icon: 'success',
+                        title: 'Đã thêm vào thư viện! 🎉',
+                        html: `<p class="text-sm">Dự án <strong>"${escapeHtml(projectTitle)}"</strong> đã được thêm vào thư viện lưu trữ cá nhân.</p>`,
+                        showCancelButton: true,
+                        confirmButtonText: '🚀 Mở bài này ngay',
+                        cancelButtonText: '📂 Xem danh sách thư viện',
+                        confirmButtonColor: '#0284c7',
+                        cancelButtonColor: '#334155',
+                        background: '#0f172a',
+                        color: '#f8fafc'
+                    }).then((ans) => {
+                        if (ans.isConfirmed) {
+                            loadProjectIntoEditor(fullUrl, projectTitle, result.project_id);
+                        } else {
+                            handleOpenProjectsModal();
+                        }
+                    });
+
+                    // Làm mới danh sách ngầm nếu modal đang mở
+                    const pModal = document.getElementById('projectsListModal');
+                    if (pModal && !pModal.classList.contains('hidden')) {
+                        handleOpenProjectsModal();
+                    }
+                } else {
+                    throw new Error(result.message || 'Lỗi khi tải tệp lên máy chủ.');
+                }
+            } catch (err) {
+                Swal.fire({
+                    icon: 'error',
+                    title: 'Tải lên thất bại',
+                    text: err.message || 'Vui lòng kiểm tra lại kết nối.',
+                    background: '#0f172a',
+                    color: '#f8fafc'
+                });
+            }
+        }
+
+        // ==============================================================
+        // HỖ TRỢ KÉO & THẢ (DRAG & DROP) TỆP .SB3 VÀO MODAL
+        // ==============================================================
+        document.addEventListener('DOMContentLoaded', function() {
+            const modalBox = document.getElementById('projectsModalBox');
+            const dropOverlay = document.getElementById('dropZoneOverlay');
+            if (!modalBox || !dropOverlay) return;
+
+            let dragCounter = 0;
+
+            ['dragenter', 'dragover', 'dragleave', 'drop'].forEach(eventName => {
+                modalBox.addEventListener(eventName, function(e) {
+                    e.preventDefault();
+                    e.stopPropagation();
+                }, false);
+            });
+
+            modalBox.addEventListener('dragenter', function(e) {
+                dragCounter++;
+                dropOverlay.classList.remove('hidden');
+                dropOverlay.classList.add('flex');
+            }, false);
+
+            modalBox.addEventListener('dragleave', function(e) {
+                dragCounter--;
+                if (dragCounter <= 0) {
+                    dragCounter = 0;
+                    dropOverlay.classList.add('hidden');
+                    dropOverlay.classList.remove('flex');
+                }
+            }, false);
+
+            modalBox.addEventListener('drop', function(e) {
+                dragCounter = 0;
+                dropOverlay.classList.add('hidden');
+                dropOverlay.classList.remove('flex');
+
+                const dt = e.dataTransfer;
+                const files = dt.files;
+                if (files && files.length > 0) {
+                    processUploadSb3File(files[0]);
+                }
+            }, false);
+
+            // Tự động mở modal dự án học sinh nếu có tham số view_projects=1 trên URL
+            const urlParams = new URLSearchParams(window.location.search);
+            if (urlParams.get('view_projects') === '1' || urlParams.get('tab') === 'students') {
+                setTimeout(() => {
+                    handleOpenProjectsModal();
+                }, 300);
+            }
+        });
+
+        function toggleFullscreen() {
+            if (!document.fullscreenElement) {
+                document.documentElement.requestFullscreen().catch(() => {});
+            } else {
+                if (document.exitFullscreen) {
+                    document.exitFullscreen().catch(() => {});
+                }
+            }
+        }
+
+        // Đưa chuỗi vào lệnh onclick="..." an toàn (tên dự án do học sinh tự đặt)
+        function jsArg(value) {
+            return escapeHtml(JSON.stringify(String(value ?? '')));
+        }
+        function escapeHtml(text) {
+            if (!text) return '';
+            return String(text).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#039;");
+        }
+
+        // ==============================================================
+        // LOGIC CHATBOX AI TEENBOT GỢI Ý GIẢI BÀI (PHÒNG SCRATCH 3.0)
+        // ==============================================================
+        let isAiChatboxOpen = false;
+        let isAiChatboxAllowed = true;
+        let isAiTutorThinking = false;
+        let aiChatHistory = [];
+        let activeAssignmentId = (typeof initialAssignmentId !== 'undefined' && initialAssignmentId) ? parseInt(initialAssignmentId) : 0;
+        let activeAssignmentData = null;
+
+        function toggleAiChatbox() {
+            const win = document.getElementById('aiChatboxWindow');
+            if (!win) return;
+            isAiChatboxOpen = !isAiChatboxOpen;
+            if (isAiChatboxOpen) {
+                win.classList.remove('hidden');
+                win.style.display = 'flex';
+                const msgBox = document.getElementById('aiChatMessages');
+                if (msgBox && msgBox.children.length === 0) {
+                    resetAiChat();
+                }
+                setTimeout(() => {
+                    const input = document.getElementById('aiChatInput');
+                    if (input && isAiChatboxAllowed) input.focus();
+                }, 200);
+            } else {
+                win.classList.add('hidden');
+                win.style.display = 'none';
+            }
+        }
+
+        function updateAiChatboxPermission(allowed) {
+            isAiChatboxAllowed = !!allowed;
+            const overlay = document.getElementById('aiChatboxLockedOverlay');
+            const dot = document.getElementById('aiChatboxStatusDot');
+            const badge = document.getElementById('aiChatboxBadge');
+            const input = document.getElementById('aiChatInput');
+            const btnSend = document.getElementById('btnAiSend');
+            const quickBar = document.getElementById('aiQuickPromptBar');
+
+            if (!isAiChatboxAllowed) {
+                if (overlay) overlay.classList.remove('hidden');
+                if (dot) {
+                    dot.className = 'w-2.5 h-2.5 rounded-full bg-rose-500 shadow-[0_0_8px_#f43f5e]';
+                }
+                if (badge) {
+                    badge.textContent = '🔒 ĐÃ KHÓA';
+                    badge.className = 'px-1.5 py-0.5 rounded text-[9px] font-bold uppercase tracking-wider bg-rose-500/20 text-rose-300 border border-rose-500/40';
+                }
+                if (input) {
+                    input.disabled = true;
+                    input.placeholder = 'Chatbox đã bị Giáo viên khóa cho bài tập này.';
+                }
+                if (btnSend) btnSend.disabled = true;
+                if (quickBar) quickBar.classList.add('opacity-40', 'pointer-events-none');
+            } else {
+                if (overlay) overlay.classList.add('hidden');
+                if (dot) {
+                    dot.className = 'w-2.5 h-2.5 rounded-full bg-emerald-400 shadow-[0_0_8px_#34d399] animate-pulse';
+                }
+                if (badge) {
+                    badge.textContent = 'Gợi ý GDPT';
+                    badge.className = 'px-1.5 py-0.5 rounded text-[9px] font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-300 border border-emerald-500/40';
+                }
+                if (input) {
+                    input.disabled = false;
+                    input.placeholder = 'Hỏi TeenBot về cách lập trình khối lệnh Scratch...';
+                }
+                if (btnSend) btnSend.disabled = false;
+                if (quickBar) quickBar.classList.remove('opacity-40', 'pointer-events-none');
+            }
+        }
+
+        async function loadScratchAssignmentContext(assignId) {
+            try {
+                const res = await fetch(`${apiBaseUrl}?action=get_assignment_info&assignment_id=${assignId}`, { credentials: 'same-origin' });
+                const data = await res.json();
+                if (data.success && data.assignment) {
+                    activeAssignmentId = assignId;
+                    activeAssignmentData = data.assignment;
+                    const allowChatbox = (typeof data.assignment.allow_chatbox !== 'undefined') ? (parseInt(data.assignment.allow_chatbox) === 1) : true;
+                    updateAiChatboxPermission(allowChatbox);
+                }
+            } catch (err) {
+                console.warn("Lỗi tải thông tin bài tập Scratch:", err);
+            }
+        }
+
+        function resetAiChat() {
+            aiChatHistory = [];
+            const msgBox = document.getElementById('aiChatMessages');
+            if (!msgBox) return;
+
+            const welcomeHtml = `
+                <div class="flex items-start gap-2.5">
+                    <div class="w-7 h-7 rounded-xl bg-gradient-to-br from-amber-500/25 to-orange-500/25 border border-amber-400/40 flex items-center justify-center text-sm shrink-0 shadow-inner mt-0.5">
+                        🐱
+                    </div>
+                    <div class="flex-1 rounded-2xl bg-slate-800/90 border border-slate-700/80 p-3 text-slate-200 leading-relaxed shadow-sm">
+                        <p class="font-bold text-amber-300 mb-1 flex items-center gap-1.5 text-xs">
+                            <span>Chào bạn! Mình là TeenBot 🤖</span>
+                        </p>
+                        <p class="text-[12px] text-slate-300">
+                            Mình sẵn sàng hỗ trợ bạn <strong>phân tích bài tập Scratch</strong>, <strong>gợi ý nhóm khối lệnh phù hợp</strong> (Chuyển động, Sự kiện, Điều khiển, Biến số...) và <strong>hướng dẫn tư duy kịch bản cho nhân vật</strong>.
+                        </p>
+                        <div class="mt-2 pt-2 border-t border-slate-700/60 text-[11px] text-slate-400 flex items-center gap-1">
+                            <span>💡</span> <span>Bấm các nút gợi ý nhanh ở trên hoặc gõ câu hỏi bên dưới nhé!</span>
+                        </div>
+                    </div>
+                </div>
+            `;
+            msgBox.innerHTML = welcomeHtml;
+        }
+
+        function askQuickPromptScratch(actionType) {
+            if (!isAiChatboxAllowed) return;
+
+            let promptMsg = '';
+            let displayMsg = '';
+
+            if (actionType === 'blocks') {
+                displayMsg = '💡 Gợi ý thuật toán khối lệnh cho bài tập';
+                promptMsg = 'Hãy gợi ý cách sắp xếp và ghép nối các khối lệnh Scratch theo kịch bản logic để giải quyết bài tập này (không giải hộ toàn bộ, chỉ hướng dẫn tư duy từng bước).';
+            } else if (actionType === 'groups') {
+                displayMsg = '🧩 Bài này nên dùng những nhóm lệnh nào?';
+                promptMsg = 'Trong Scratch 3.0, để hoàn thành bài tập này em nên kết hợp những nhóm khối lệnh nào? (Chuyển động, Hiển thị, Sự kiện, Điều khiển, Cảm biến, Các phép toán, hay Biến số?). Giải thích ngắn gọn vai trò của từng nhóm.';
+            } else if (actionType === 'explain') {
+                displayMsg = '📖 Phân tích yêu cầu đề bài Scratch';
+                promptMsg = 'Hãy tóm tắt và phân tích yêu cầu của bài tập Scratch này: Nhân vật TeenBot cần làm những gì? Sự kiện bắt đầu là gì? Điều kiện kết thúc hoặc ghi điểm ra sao?';
+            } else if (actionType === 'motion') {
+                displayMsg = '⚙️ Gợi ý xử lý Sự kiện & Chuyển động';
+                promptMsg = 'Hướng dẫn em cách kết hợp khối "khi bấm vào lá cờ xanh" với vòng lặp "liên tục" và các khối chuyển động (di chuyển, lướt trong x giây, bật lại nếu chạm cạnh) một cách mượt mà.';
+            } else if (actionType === 'vars') {
+                displayMsg = '🔢 Cách tạo và cập nhật Biến số (Điểm, Thời gian)';
+                promptMsg = 'Hướng dẫn em cách tạo biến số trong Scratch (ví dụ biến Điểm số hoặc Thời gian), cách khởi tạo giá trị ban đầu và cách thay đổi lượng biến số khi xảy ra sự kiện.';
+            }
+
+            sendAiUserMessageScratch(displayMsg, promptMsg);
+        }
+
+        async function sendAiUserMessageScratch(customDisplay, customPrompt) {
+            if (!isAiChatboxAllowed || isAiTutorThinking) return;
+
+            const inputEl = document.getElementById('aiChatInput');
+            const userText = customDisplay || (inputEl ? inputEl.value.trim() : '');
+            const promptToSend = customPrompt || userText;
+
+            if (!userText && !promptToSend) return;
+            if (inputEl && !customDisplay) inputEl.value = '';
+
+            const msgBox = document.getElementById('aiChatMessages');
+            if (!msgBox) return;
+
+            // Thêm tin nhắn của User vào khung chat
+            const userMsgHtml = `
+                <div class="flex items-start justify-end gap-2">
+                    <div class="max-w-[85%] rounded-2xl bg-gradient-to-r from-orange-600 via-amber-600 to-yellow-600 text-white p-3 leading-relaxed shadow-md text-[12px]">
+                        ${escapeHtml(userText)}
+                    </div>
+                    <div class="w-6 h-6 rounded-full bg-amber-500/20 text-amber-300 border border-amber-500/40 flex items-center justify-center text-xs shrink-0 mt-0.5">
+                        🧑‍💻
+                    </div>
+                </div>
+            `;
+            msgBox.insertAdjacentHTML('beforeend', userMsgHtml);
+
+            // Thêm hiệu ứng TeenBot đang suy nghĩ
+            const thinkingId = 'aiThinking_' + Date.now();
+            const thinkingHtml = `
+                <div id="${thinkingId}" class="flex items-start gap-2.5">
+                    <div class="w-7 h-7 rounded-xl bg-gradient-to-br from-amber-500/25 to-orange-500/25 border border-amber-400/40 flex items-center justify-center text-sm shrink-0 shadow-inner mt-0.5">
+                        🤖
+                    </div>
+                    <div class="rounded-2xl bg-slate-800/80 border border-slate-700/80 px-3 py-2 text-slate-300 flex items-center gap-2 text-xs">
+                        <div class="flex items-center gap-1">
+                            <span class="w-1.5 h-1.5 rounded-full bg-amber-400 animate-ping"></span>
+                            <span class="w-1.5 h-1.5 rounded-full bg-orange-400 animate-ping delay-150"></span>
+                            <span class="w-1.5 h-1.5 rounded-full bg-yellow-400 animate-ping delay-300"></span>
+                        </div>
+                        <span class="text-[11px] text-slate-400 italic">TeenBot đang phân tích khối lệnh...</span>
+                    </div>
+                </div>
+            `;
+            msgBox.insertAdjacentHTML('beforeend', thinkingHtml);
+            msgBox.scrollTop = msgBox.scrollHeight;
+
+            isAiTutorThinking = true;
+
+            let taskDesc = '';
+            if (activeAssignmentData && activeAssignmentData.description) {
+                taskDesc = activeAssignmentData.description;
+            }
+
+            try {
+                const response = await fetch(aiTutorApiUrl, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    credentials: 'same-origin',
+                    body: JSON.stringify({
+                        type: 'scratch',
+                        message: promptToSend,
+                        code: 'Môi trường thực hành Scratch 3.0 với linh vật TeenBot (các nhóm lệnh: Chuyển động, Hiển thị, Âm thanh, Sự kiện, Điều khiển, Cảm biến, Phép toán, Biến số).',
+                        assignment_id: activeAssignmentId || 0,
+                        task_description: taskDesc,
+                        chat_history: aiChatHistory.slice(-6)
+                    })
+                });
+
+                const data = await response.json();
+
+                const thinkEl = document.getElementById(thinkingId);
+                if (thinkEl) thinkEl.remove();
+
+                if (data.locked) {
+                    updateAiChatboxPermission(false);
+                    return;
+                }
+
+                if (data.success && data.reply) {
+                    const formattedReply = renderAiMarkdownScratch(data.reply);
+                    const botMsgHtml = `
+                        <div class="flex items-start gap-2.5">
+                            <div class="w-7 h-7 rounded-xl bg-gradient-to-br from-amber-500/25 to-orange-500/25 border border-amber-400/40 flex items-center justify-center text-sm shrink-0 shadow-inner mt-0.5">
+                                🤖
+                            </div>
+                            <div class="flex-1 rounded-2xl bg-slate-800/90 border border-slate-700/80 p-3 text-slate-200 leading-relaxed shadow-sm text-[12px] space-y-1.5">
+                                ${formattedReply}
+                            </div>
+                        </div>
+                    `;
+                    msgBox.insertAdjacentHTML('beforeend', botMsgHtml);
+
+                    aiChatHistory.push({ role: 'user', text: userText });
+                    aiChatHistory.push({ role: 'model', text: data.reply });
+                } else {
+                    const errMsg = data.message || 'TeenBot chưa thể phản hồi lúc này. Vui lòng thử lại!';
+                    const errHtml = `
+                        <div class="flex items-start gap-2.5">
+                            <div class="w-7 h-7 rounded-xl bg-rose-500/20 border border-rose-500/40 flex items-center justify-center text-sm shrink-0 text-rose-400 mt-0.5">
+                                ⚠️
+                            </div>
+                            <div class="rounded-2xl bg-rose-950/40 border border-rose-800/60 p-2.5 text-rose-300 text-xs">
+                                ${escapeHtml(errMsg)}
+                            </div>
+                        </div>
+                    `;
+                    msgBox.insertAdjacentHTML('beforeend', errHtml);
+                }
+            } catch (err) {
+                const thinkEl = document.getElementById(thinkingId);
+                if (thinkEl) thinkEl.remove();
+
+                const netErrHtml = `
+                    <div class="flex items-start gap-2.5">
+                        <div class="w-7 h-7 rounded-xl bg-rose-500/20 border border-rose-500/40 flex items-center justify-center text-sm shrink-0 text-rose-400 mt-0.5">
+                            ⚠️
+                        </div>
+                        <div class="rounded-2xl bg-rose-950/40 border border-rose-800/60 p-2.5 text-rose-300 text-xs">
+                            Không thể kết nối đến máy chủ AI: ${escapeHtml(err.message)}
+                        </div>
+                    </div>
+                `;
+                msgBox.insertAdjacentHTML('beforeend', netErrHtml);
+            } finally {
+                isAiTutorThinking = false;
+                msgBox.scrollTop = msgBox.scrollHeight;
+            }
+        }
+
+        function renderAiMarkdownScratch(raw) {
+            if (!raw) return '';
+            let text = raw;
+
+            // Xử lý block mẫu khối lệnh
+            text = text.replace(/```(?:scratch|blocks)?\s*([\s\S]*?)```/g, function(match, p1) {
+                const escaped = escapeHtml(p1.trim());
+                return `
+                    <div class="my-2 rounded-xl bg-slate-950 border border-amber-500/30 p-2.5 font-mono text-[11px] text-amber-300 overflow-x-auto relative group">
+                        <div class="flex items-center justify-between pb-1 mb-1 border-b border-slate-800/80 text-[10px] text-amber-500/70 select-none">
+                            <span>Khối lệnh Scratch mẫu</span>
+                            <button type="button" onclick="copyAiCode(this)" class="hover:text-amber-200 transition cursor-pointer">Sao chép</button>
+                        </div>
+                        <pre class="whitespace-pre"><code>${escaped}</code></pre>
+                    </div>
+                `;
+            });
+
+            // Inline code `khối lệnh`
+            text = text.replace(/`([^`\n]+)`/g, '<code class="px-1.5 py-0.5 rounded bg-amber-950/60 text-amber-300 font-mono text-[11px] border border-amber-800/50">$1</code>');
+
+            // Bold **text**
+            text = text.replace(/\*\*(.*?)\*\*/g, '<strong class="text-white font-bold">$1</strong>');
+
+            // Italic *text*
+            text = text.replace(/\*([^*\n]+)\*/g, '<em class="text-slate-300 italic">$1</em>');
+
+            // Bullets
+            let lines = text.split('\n');
+            let formattedLines = [];
+            for (let line of lines) {
+                let trimmed = line.trim();
+                if (!trimmed) {
+                    formattedLines.push('<div class="h-1"></div>');
+                    continue;
+                }
+                if (/^[*-]\s+(.*)/.test(trimmed)) {
+                    let bulletContent = trimmed.replace(/^[*-]\s+/, '');
+                    formattedLines.push(`
+                        <div class="flex items-start gap-1.5 my-0.5 text-slate-200">
+                            <span class="text-amber-400 font-bold shrink-0 mt-0.5">•</span>
+                            <div class="flex-1">${bulletContent}</div>
+                        </div>
+                    `);
+                } else if (/^\d+\.\s+(.*)/.test(trimmed)) {
+                    let match = trimmed.match(/^(\d+)\.\s+(.*)/);
+                    formattedLines.push(`
+                        <div class="flex items-start gap-1.5 my-0.5 text-slate-200">
+                            <span class="text-orange-400 font-mono font-bold shrink-0 text-[11px] mt-0.5">${match[1]}.</span>
+                            <div class="flex-1">${match[2]}</div>
+                        </div>
+                    `);
+                } else {
+                    formattedLines.push(`<div>${trimmed}</div>`);
+                }
+            }
+
+            return formattedLines.join('');
+        }
+
+        function copyAiCode(btn) {
+            const pre = btn.closest('.group').querySelector('pre');
+            if (pre) {
+                navigator.clipboard.writeText(pre.innerText).then(() => {
+                    const oldText = btn.textContent;
+                    btn.textContent = 'Đã chép!';
+                    setTimeout(() => btn.textContent = oldText, 1500);
+                });
+            }
+        }
+
+        // Bắt sự kiện phím Enter và tải bài tập ban đầu nếu có
+        document.addEventListener('DOMContentLoaded', () => {
+            const aiInput = document.getElementById('aiChatInput');
+            if (aiInput) {
+                aiInput.addEventListener('keydown', (e) => {
+                    if (e.key === 'Enter' && !e.shiftKey) {
+                        e.preventDefault();
+                        sendAiUserMessageScratch();
+                    }
+                });
+            }
+
+            // Tải thông tin bài tập Scratch nếu có initialAssignmentId
+            if (activeAssignmentId > 0) {
+                loadScratchAssignmentContext(activeAssignmentId);
+            } else {
+                updateAiChatboxPermission(true);
+            }
+
+            // Nếu mở để xem lại bài làm học sinh đã nộp
+            const initialLoadSubPath = "";
+            if (!initialLoadSubPath) {
+                offerResume();
+            } else {
+                // Chờ lõi Scratch mở xong rồi mới nạp bài (máy hoặc mạng chậm vẫn mở được)
+                const waitFrame = setInterval(() => {
+                    const w = document.getElementById('scratchFrame')?.contentWindow;
+                    if (!w || !w.__tsReady) return;
+                    clearInterval(waitFrame);
+                    loadProjectIntoEditor(initialLoadSubPath, 'Bài làm của học sinh');
+                }, 300);
+            }
+        });
+
+        // ========================================================
+        // NỘP BÀI TRỰC TIẾP TỪ IDE SCRATCH VÀO BÀI HỌC GDPT 2018
+        // ========================================================
+        const activeLessonId = 0;
+        const activeExerciseIdx = 1;
+
+        async function handleDirectLessonSubmit() {
+            if (!isLoggedIn) {
+                Swal.fire({
+                    icon: 'info',
+                    title: 'Đăng nhập để nộp bài',
+                    text: 'Em cần đăng nhập tài khoản TeenSchools để nộp bài tập cho Thầy/Cô.',
+                    confirmButtonText: 'Đăng nhập ngay',
+                    showCancelButton: true,
+                    cancelButtonText: 'Để sau',
+                    confirmButtonColor: '#ea580c',
+                    background: '#0f172a',
+                    color: '#f8fafc'
+                }).then((r) => {
+                    if (r.isConfirmed) {
+                        window.location.href = 'auth/login.php?redirect=' + encodeURIComponent(window.location.pathname + window.location.search);
+                    }
+                });
+                return;
+            }
+
+            if (activeLessonId <= 0) {
+                Swal.fire('Thông báo', 'Không xác định được bài học cần nộp. Vui lòng mở từ trang bài học Scratch.', 'warning');
+                return;
+            }
+
+            const { isConfirmed } = await Swal.fire({
+                title: 'Nộp bài lên bài học?',
+                html: `
+                    <div class="text-left text-xs space-y-2">
+                        <p>• <strong>Bài học:</strong> Bài ${activeLessonId}</p>
+                        <p>• <strong>Bài tập thực hành:</strong> Mức ${activeExerciseIdx}</p>
+                        <p class="text-amber-300">Toàn bộ kịch bản khối lệnh Scratch đang làm trên màn hình sẽ được đóng gói thành tệp .sb3 và nộp trực tiếp vào tài khoản của em để Thầy/Cô chấm điểm!</p>
+                    </div>
+                `,
+                icon: 'question',
+                showCancelButton: true,
+                confirmButtonText: '📤 Xác nhận nộp bài',
+                cancelButtonText: 'Để sau',
+                confirmButtonColor: '#ea580c',
+                background: '#0f172a',
+                color: '#f8fafc'
+            });
+
+            if (!isConfirmed) return;
+
+            Swal.fire({
+                title: 'Đang đóng gói & nộp bài...',
+                html: '<p class="text-xs text-slate-400">Hệ thống đang trích xuất dự án Scratch và gửi lên máy chủ, vui lòng đợi trong giây lát...</p>',
+                allowOutsideClick: false,
+                background: '#0f172a',
+                color: '#f8fafc',
+                didOpen: () => Swal.showLoading()
+            });
+
+            try {
+                await autosaveRunning;
+                // 1. Trích xuất file .sb3 từ Scratch iframe GUI
+                const changeMark = changeCount;
+                const frameData = await requestSb3FromFrame();
+                const blob = dataURLtoBlob(frameData.dataUrl);
+
+                // 2. Gửi tệp .sb3 lên api_scratch_lesson.php
+                const formData = new FormData();
+                formData.append('lesson_id', activeLessonId);
+                formData.append('exercise_idx', activeExerciseIdx);
+                const exTitle = (activeExerciseIdx > 100) 
+                    ? `Bài tập về nhà Bài ${activeLessonId} (Bài ${activeExerciseIdx - 100})`
+                    : `Bài thực hành Bài ${activeLessonId} (Mức ${activeExerciseIdx})`;
+                formData.append('project_title', exTitle);
+                if (currentProject.id) formData.append('project_id', currentProject.id);
+                formData.append('sb3_file', blob, `Lesson_${activeLessonId}_Ex_${activeExerciseIdx}.sb3`);
+
+                const resp = await fetch('api_scratch_lesson.php?action=upload_submission_sb3', {
+                    method: 'POST',
+                    body: formData,
+                    credentials: 'same-origin'
+                });
+                const res = await resp.json();
+
+                if (res.success) {
+                    if (res.project_id) setCurrentProject(res.project_id, res.title, changeMark);
+                    showSaved('');
+                    Swal.fire({
+                        icon: 'success',
+                        title: '🎉 Nộp bài thành công!',
+                        html: `
+                            <div class="text-left text-xs space-y-2">
+                                <p class="text-emerald-300 font-bold">${escapeHtml(res.message)}</p>
+                                <p class="text-slate-300">• Tệp dự án đã được lưu an toàn trên máy chủ và cập nhật vào bài tập của em.</p>
+                                <p class="text-slate-400">• Giáo viên có thể mở trực tiếp bài làm này để xem và chấm điểm.</p>
+                            </div>
+                        `,
+                        showCancelButton: true,
+                        confirmButtonText: '⬅️ Quay lại trang Bài học',
+                        cancelButtonText: 'Tiếp tục ở lại IDE',
+                        confirmButtonColor: '#ea580c',
+                        background: '#0f172a',
+                        color: '#f8fafc'
+                    }).then((next) => {
+                        if (next.isConfirmed) {
+                            window.location.href = `hoc_scratch.php?bai=${activeLessonId}#exerciseSection`;
+                        }
+                    });
+                } else {
+                    Swal.fire('Lỗi', res.message || 'Không thể nộp bài.', 'error');
+                }
+            } catch (err) {
+                console.error('Submit error:', err);
+                Swal.fire('Lỗi', 'Không thể kết nối máy chủ hoặc lỗi khi trích xuất dự án Scratch.', 'error');
+            }
+        }
+    
+        // Không truyền gì: đang ẩn thì hiện, đang hiện thì ẩn
+        function toggleExerciseTaskModal(show) {
+            const tip = document.getElementById('exerciseTaskTipWidget');
+            if (!tip) return;
+            if (show === undefined) show = tip.classList.contains('hidden');
+            tip.classList.toggle('hidden', !show);
+            const body = document.getElementById('taskTipBody');
+            if (show && body && body.classList.contains('hidden')) toggleTaskTipCollapse();
+        }
+
+        // MENU "THÊM"
+        function toggleMoreMenu(show) {
+            const menu = document.getElementById('moreMenu');
+            if (show === undefined) show = menu.classList.contains('hidden');
+            menu.classList.toggle('hidden', !show);
+            document.getElementById('moreBtn').setAttribute('aria-expanded', String(show));
+        }
+        document.addEventListener('click', (e) => {
+            if (!e.target.closest('#moreBtn')) toggleMoreMenu(false);
+        });
+        window.addEventListener('blur', () => toggleMoreMenu(false)); // bấm vào khung Scratch
+
+        // KHUNG SCRATCH VỪA MÀN HÌNH
+        // Scratch cần rộng ít nhất 1024px. Máy tính bảng: thu nhỏ cả khung cho vừa.
+        // Điện thoại: tách "Khối lệnh" và "Sân khấu" thành hai thẻ, khung rộng ít nhất 480px.
+        let editorView = 'code';
+        function isPhoneLayout() {
+            return window.innerWidth < 700
+                || (window.matchMedia('(pointer: coarse)').matches && Math.min(screen.width, screen.height) < 600);
+        }
+        function applyEditorView() {
+            const frame = document.getElementById('scratchFrame');
+            try {
+                const root = frame.contentDocument.documentElement;
+                root.classList.toggle('ts-tabs', isPhoneLayout());
+                root.classList.toggle('ts-view-stage', editorView === 'stage');
+                frame.contentWindow.dispatchEvent(new Event('resize'));
+            } catch (err) { /* khung chưa mở xong */ }
+        }
+        function setEditorView(view) {
+            editorView = view;
+            document.querySelectorAll('#viewTabs [data-view]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.view === view)));
+            applyEditorView();
+        }
+        function fitEditor() {
+            const frame = document.getElementById('scratchFrame');
+            const phone = isPhoneLayout();
+            document.getElementById('viewTabs').classList.toggle('is-on', phone);
+            const box = frame.parentElement;
+            let scale = Math.min(1, box.clientWidth / (phone ? 480 : 1024));
+            // Đủ cao để thấy trọn sân khấu; không nhỏ hơn 0.65 kể cả khi bàn phím ảo chiếm chỗ
+            if (phone) scale = Math.min(scale, Math.max(0.65, box.clientHeight / 404));
+            frame.style.width = (box.clientWidth / scale) + 'px';
+            frame.style.height = (box.clientHeight / scale) + 'px';
+            frame.style.transform = scale < 1 ? 'scale(' + scale + ')' : '';
+            applyEditorView();
+        }
+        document.getElementById('scratchFrame').addEventListener('load', applyEditorView);
+        new ResizeObserver(fitEditor).observe(document.getElementById('scratchFrame').parentElement);
+        fitEditor();
+
+        function toggleTaskTipCollapse() {
+            const body = document.getElementById('taskTipBody');
+            const icon = document.getElementById('taskTipCollapseIcon');
+            if (!body) return;
+            if (body.classList.contains('hidden')) {
+                body.classList.remove('hidden');
+                if (icon) icon.textContent = '_';
+            } else {
+                body.classList.add('hidden');
+                if (icon) icon.textContent = '□';
+            }
+        }
+
+        // TÍNH NĂNG KÉO RÊ DI CHUYỂN ĐỀ BÀI THUẬN TIỆN TRÊN MÀN HÌNH
+        (function initDraggableTip() {
+            const card = document.getElementById('exerciseTaskTipWidget');
+            const handle = document.getElementById('taskTipDragHandle');
+            if (!card || !handle) return;
+
+            let isDragging = false;
+            let startX = 0, startY = 0;
+            let initialLeft = 0, initialTop = 0;
+
+            function onPointerDown(e) {
+                if (e.target.closest('button')) return;
+                isDragging = true;
+                const clientX = e.type.startsWith('touch') ? e.touches[0].clientX : e.clientX;
+                const clientY = e.type.startsWith('touch') ? e.touches[0].clientY : e.clientY;
+                startX = clientX;
+                startY = clientY;
+
+                const rect = card.getBoundingClientRect();
+                initialLeft = rect.left;
+                initialTop = rect.top;
+
+                card.style.right = 'auto';
+                card.style.left = initialLeft + 'px';
+                card.style.top = initialTop + 'px';
+
+                document.addEventListener('mousemove', onPointerMove);
+                document.addEventListener('mouseup', onPointerUp);
+                document.addEventListener('touchmove', onPointerMove, { passive: false });
+                document.addEventListener('touchend', onPointerUp);
+            }
+
+            function onPointerMove(e) {
+                if (!isDragging) return;
+                if (e.cancelable) e.preventDefault();
+                const clientX = e.type.startsWith('touch') ? e.touches[0].clientX : e.clientX;
+                const clientY = e.type.startsWith('touch') ? e.touches[0].clientY : e.clientY;
+
+                const deltaX = clientX - startX;
+                const deltaY = clientY - startY;
+
+                const newLeft = Math.max(8, Math.min(window.innerWidth - card.offsetWidth - 8, initialLeft + deltaX));
+                const newTop = Math.max(8, Math.min(window.innerHeight - card.offsetHeight - 8, initialTop + deltaY));
+
+                card.style.left = newLeft + 'px';
+                card.style.top = newTop + 'px';
+            }
+
+            function onPointerUp() {
+                isDragging = false;
+                document.removeEventListener('mousemove', onPointerMove);
+                document.removeEventListener('mouseup', onPointerUp);
+                document.removeEventListener('touchmove', onPointerMove);
+                document.removeEventListener('touchend', onPointerUp);
+            }
+
+            handle.addEventListener('mousedown', onPointerDown);
+            handle.addEventListener('touchstart', onPointerDown, { passive: false });
+        })();
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                toggleMoreMenu(false);
+                const tip = document.getElementById('exerciseTaskTipWidget');
+                if (tip && !tip.classList.contains('hidden')) {
+                    toggleExerciseTaskModal(false);
+                }
+            }
+        });
+</script>
+</body>
+</html>

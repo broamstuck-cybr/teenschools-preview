@@ -1,0 +1,257 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 62,
+    "number": 62,
+    "number_label": "Đề tham khảo 4",
+    "lesson_type": "mock_exam",
+    "semester": 1,
+    "chapter_index": 0,
+    "category": "ÔN TẬP HỌC KỲ 1",
+    "title": "Đề MH4-Phan Châu Trinh 2027",
+    "subtitle": "Trích từ Đề số 4 Hướng dẫn ôn tập CKI Vật lí 11 (2026–2027) • 12 TN (6,0đ) + 2 Đ/S (2,0đ) + 4 TLN (2,0đ) • 45 phút",
+    "theory_sections": [],
+    "method_types": [],
+    "sample_exercises": [],
+    "practice_exercises": [],
+    "exam": {
+      "title": "Đề tham khảo 4 CKI 2026–2027",
+      "time_limit_minutes": 45,
+      "mcq_points_per_question": 0.5,
+      "tf_points_per_question": 1,
+      "short_points_per_question": 0.5,
+      "mcq_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Dao động điều hòa",
+          "question": "Phát biểu nào sau đây <strong>sai</strong> khi nói về dao động điều hòa?",
+          "options": [
+            "Dao động điều hòa là dao động có tính tuần hoàn.",
+            "Biên độ của dao động là giá trị cực đại của li độ.",
+            "Vận tốc biến thiên cùng tần số với li độ.",
+            "Dao động điều hòa có quỹ đạo là đường hình sin."
+          ]
+        },
+        {
+          "id": 102,
+          "level": "Nhận biết",
+          "topic": "Đồ thị dao động điều hòa",
+          "question": "Một vật dao động điều hòa với chu kì $1{,}25\\text{ s}$. Tần số góc của dao động bằng",
+          "options": [
+            "$0{,}8\\pi\\text{ rad/s}$.",
+            "$2{,}5\\pi\\text{ rad/s}$.",
+            "$3{,}2\\pi\\text{ rad/s}$.",
+            "$1{,}6\\pi\\text{ rad/s}$."
+          ]
+        },
+        {
+          "id": 3,
+          "level": "Nhận biết",
+          "topic": "Phương trình dao động điều hòa",
+          "question": "Một vật dao động điều hòa theo phương trình $x = 5\\cos\\left(5\\pi t - \\frac{\\pi}{6}\\right)\\text{ cm}$. Biên độ và pha ban đầu là:",
+          "options": [
+            "$A = -5\\text{ cm},\\ \\varphi = -\\frac{\\pi}{6}$.",
+            "$A = 5\\text{ cm},\\ \\varphi = -\\frac{\\pi}{6}$.",
+            "$A = 5\\text{ cm},\\ \\varphi = \\frac{5\\pi}{6}$.",
+            "$A = 5\\text{ cm},\\ \\varphi = \\frac{\\pi}{3}$."
+          ]
+        },
+        {
+          "id": 4,
+          "level": "Nhận biết",
+          "topic": "Vận tốc cực đại",
+          "question": "Trong dao động điều hòa, giá trị cực đại của vận tốc là:",
+          "options": [
+            "$v_{\\max} = \\omega A$.",
+            "$v_{\\max} = \\omega^2 A$.",
+            "$v_{\\max} = -\\omega A$.",
+            "$v_{\\max} = -\\omega^2 A$."
+          ]
+        },
+        {
+          "id": 5,
+          "level": "Nhận biết",
+          "topic": "Hiện tượng cộng hưởng",
+          "question": "Hiện tượng cộng hưởng xảy ra khi:",
+          "options": [
+            "Tần số lực cưỡng bức bằng tần số riêng của hệ.",
+            "Tần số dao động bằng tần số riêng của hệ.",
+            "Tần số lực cưỡng bức nhỏ hơn tần số riêng của hệ.",
+            "Tần số lực cưỡng bức lớn hơn tần số riêng của hệ."
+          ]
+        },
+        {
+          "id": 6,
+          "level": "Nhận biết",
+          "topic": "Bước sóng",
+          "question": "Khoảng cách giữa hai điểm trên phương truyền sóng gần nhau nhất và dao động cùng pha gọi là:",
+          "options": [
+            "Chu kì.",
+            "Bước sóng.",
+            "Độ lệch pha.",
+            "Vận tốc truyền sóng."
+          ]
+        },
+        {
+          "id": 7,
+          "level": "Hiểu",
+          "topic": "Công thức sóng cơ",
+          "question": "Một sóng cơ học lan truyền với tốc độ $v$, bước sóng $\\lambda$. Chu kì dao động của sóng là:",
+          "options": [
+            "$T = \\frac{v}{\\lambda}$.",
+            "$T = v\\cdot \\lambda$.",
+            "$T = \\frac{\\lambda}{v}$.",
+            "$T = \\frac{2\\pi v}{\\lambda}$."
+          ]
+        },
+        {
+          "id": 8,
+          "level": "Nhận biết",
+          "topic": "Sóng dọc",
+          "question": "Trong sóng cơ, sóng dọc truyền được trong:",
+          "options": [
+            "Rắn, lỏng và chân không.",
+            "Rắn, lỏng, khí.",
+            "Rắn, khí và chân không.",
+            "Lỏng, khí và chân không."
+          ]
+        },
+        {
+          "id": 9,
+          "level": "Hiểu",
+          "topic": "Bản chất quá trình truyền sóng",
+          "question": "Phát biểu nào sau đây <strong>sai</strong> về quá trình truyền sóng:",
+          "options": [
+            "Là quá trình truyền dao động trong môi trường đàn hồi.",
+            "Là quá trình truyền năng lượng.",
+            "Là quá trình truyền pha dao động.",
+            "Là quá trình truyền các phần tử vật chất."
+          ]
+        },
+        {
+          "id": 10,
+          "level": "Hiểu",
+          "topic": "Thang sóng điện từ – Tia hồng ngoại",
+          "question": "Khi nói về tia hồng ngoại, phát biểu nào sau đây <strong>sai</strong>?",
+          "options": [
+            "Có khả năng gây một số phản ứng hóa học.",
+            "Bản chất là sóng điện từ.",
+            "Có bước sóng nhỏ hơn tia X.",
+            "Tác dụng nổi bật là tác dụng nhiệt."
+          ]
+        },
+        {
+          "id": 11,
+          "level": "Nhận biết",
+          "topic": "Giao thoa sóng",
+          "question": "Hai nguồn kết hợp là hai nguồn có:",
+          "options": [
+            "Cùng biên độ.",
+            "Cùng tần số.",
+            "Cùng pha ban đầu.",
+            "Cùng tần số và hiệu số pha không đổi theo thời gian."
+          ]
+        },
+        {
+          "id": 12,
+          "level": "Nhận biết",
+          "topic": "Sóng dừng",
+          "question": "Trong hiện tượng sóng dừng trên dây có hai đầu cố định, khoảng cách giữa hai nút liên tiếp bằng:",
+          "options": [
+            "Một bước sóng.",
+            "Hai bước sóng.",
+            "$\\frac{1}{4}$ bước sóng.",
+            "$\\frac{1}{2}$ bước sóng."
+          ]
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "level": "Hiểu",
+          "topic": "Tổng hợp kiến thức dao động điều hòa",
+          "question": "Khi nói về dao động, nhận định nào đúng/sai?",
+          "items": [
+            {
+              "id": "a",
+              "text": "Dao động điều hòa có li độ biến thiên điều hòa theo thời gian."
+            },
+            {
+              "id": "b",
+              "text": "Trong dao động điều hòa, vận tốc và gia tốc luôn cùng pha với li độ."
+            },
+            {
+              "id": "c",
+              "text": "Cơ năng của con lắc lò xo tỉ lệ với bình phương biên độ."
+            },
+            {
+              "id": "d",
+              "text": "Hiện tượng cộng hưởng xảy ra khi tần số lực cưỡng bức bằng tần số riêng của hệ."
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "level": "Vận dụng",
+          "topic": "Sóng hình sin trên mặt nước",
+          "question": "Một sóng hình sin trên mặt nước có tần số $20\\text{ Hz}$ và tốc độ truyền sóng trong môi trường là $60\\text{ cm/s}$.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Sóng nước mang năng lượng."
+            },
+            {
+              "id": "b",
+              "text": "Bước sóng bằng $3\\text{ cm/s}$."
+            },
+            {
+              "id": "c",
+              "text": "Quãng đường sóng truyền được trong $0{,}2\\text{ s}$ là $24\\text{ cm}$."
+            },
+            {
+              "id": "d",
+              "text": "Cho biên độ sóng là $15\\text{ mm}$. Chọn $t = 0$ là lúc phần tử trong môi trường tại $M$ đang đi qua vị trí cân bằng. Quãng đường mà phần tử sóng tại $M$ đi được trong $0{,}35\\text{ s}$ là $11\\text{ cm}$."
+            }
+          ]
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "level": "Vận dụng",
+          "topic": "Đồ thị li độ – thời gian",
+          "question": "Cho đồ thị của một dao động điều hòa như hình vẽ. Chu kì dao động của vật là bằng bao nhiêu giây?",
+          "image": "assets/vatly11/thamkhao_cki/tk4_p3_c1_dothi_xt.svg?v=1798279507"
+        },
+        {
+          "id": 2,
+          "level": "Vận dụng",
+          "topic": "Chu kì và bước sóng",
+          "question": "Thời gian kể từ khi ngọn sóng thứ nhất đến ngọn sóng thứ sáu đi qua trước mặt một người quan sát là $12\\text{ s}$. Tốc độ truyền sóng là $2\\text{ m/s}$. Bước sóng bằng bao nhiêu mét?"
+        },
+        {
+          "id": 3,
+          "level": "Vận dụng",
+          "topic": "Sóng vô tuyến",
+          "question": "Một sóng vô tuyến có tần số $10^8\\text{ Hz}$ được truyền trong không trung với tốc độ $3\\cdot 10^8\\text{ m/s}$. Bước sóng của sóng đó bằng mấy mét?"
+        },
+        {
+          "id": 4,
+          "level": "Vận dụng",
+          "topic": "Giao thoa ánh sáng Young",
+          "question": "Trong thí nghiệm Y-âng về giao thoa với nguồn sáng đơn sắc, hệ vân trên màn có khoảng vân $i$. Nếu khoảng cách giữa hai khe còn một nửa và khoảng cách từ hai khe đến màn gấp đôi so với ban đầu thì khoảng vân giao thoa trên màn tăng mấy lần?"
+        }
+      ]
+    },
+    "homework": {
+      "essay": [],
+      "exam": null
+    },
+    "_overrides": {
+      "lesson_meta:0": "2026-12-11 09:20:06"
+    }
+  },
+  "media": null,
+  "pass_score": 7.5
+}

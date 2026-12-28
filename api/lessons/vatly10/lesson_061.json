@@ -1,0 +1,360 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 61,
+    "number": 12,
+    "number_label": "Đề số 12",
+    "lesson_type": "mock_exam",
+    "chapter_index": 0,
+    "category": "ÔN TẬP HỌC KỲ 1",
+    "title": "Đề ôn tập Cuối kỳ 1 - Vật lý 10 - Đề số 12",
+    "subtitle": "28 câu chuẩn Bộ GD&ĐT (40% Biết • 30% Hiểu • 30% Vận dụng) — 50 phút",
+    "theory_sections": [],
+    "method_types": [],
+    "sample_exercises": [],
+    "practice_exercises": [],
+    "homework": {
+      "essay_exercises": [],
+      "exam": null
+    },
+    "exam": {
+      "title": "Đề ôn tập Cuối kỳ 1 - Vật lý 10 - Đề số 12",
+      "time_limit_minutes": 50,
+      "mcq_points_per_question": 0.25,
+      "short_points_per_question": 0.25,
+      "mcq_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "question": "Hình tròn nền xanh lam có biểu tượng hình bàn tay mang găng tay màu trắng là loại biển báo gì?",
+          "options": [
+            "Biển báo cấm đeo găng tay.",
+            "Biển cảnh báo chất ăn mòn.",
+            "Biển chỉ dẫn lối thoát hiểm.",
+            "Biển báo bắt buộc thực hiện (phải đeo găng tay bảo hộ)."
+          ]
+        },
+        {
+          "id": 102,
+          "question": "Đường kính một hình tròn được đo với sai số tỉ đối $1{,}5\\%$. Coi $\\pi$ là chính xác. Sai số tỉ đối của diện tích hình tròn bằng",
+          "options": [
+            "$4{,}5\\%$.",
+            "$3\\%$.",
+            "$0{,}75\\%$.",
+            "$1{,}5\\%$."
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 3,
+          "level": "Nhận biết",
+          "question": "Sai số hệ thống của phép đo là gì?",
+          "options": [
+            "Sai số luôn bằng 0 ở mọi lần đo.",
+            "Sai số có quy luật lặp lại do dụng cụ đo bị lệch điểm 0 hoặc chế tạo không chuẩn xác.",
+            "Sai số xuất hiện ngẫu nhiên không có quy luật do giác quan người đo.",
+            "Sai số do người làm thí nghiệm cố tình làm tròn sai."
+          ]
+        },
+        {
+          "id": 104,
+          "question": "Trong trường hợp nào có thể coi Trái Đất là chất điểm?",
+          "options": [
+            "Khi xét sự tự quay của Trái Đất.",
+            "Khi xét thuỷ triều ở hai bán cầu.",
+            "Khi xét một người đi trên mặt đất.",
+            "Khi xét chuyển động của Trái Đất quanh Mặt Trời."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 105,
+          "question": "Trong chuyển động thẳng chậm dần đều, đại lượng nào không đổi?",
+          "options": [
+            "Tốc độ.",
+            "Gia tốc.",
+            "Quãng đường đi trong mỗi giây.",
+            "Vận tốc."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 6,
+          "level": "Hiểu",
+          "question": "Một vận động viên chạy 1 vòng quanh sân vận động có chu vi $400\\text{ m}$. Nhận xét nào sau đây là ĐÚNG?",
+          "options": [
+            "Quãng đường chạy được là $400\\text{ m}$, độ dịch chuyển bằng $0$.",
+            "Quãng đường chạy được là $0\\text{ m}$, độ dịch chuyển bằng $400\\text{ m}$.",
+            "Độ dịch chuyển bằng quãng đường và bằng $400\\text{ m}$.",
+            "Độ dịch chuyển bằng $200\\text{ m}$."
+          ]
+        },
+        {
+          "id": 107,
+          "question": "Công thức cộng vận tốc được viết là",
+          "options": [
+            "$v_{13} = v_{12}\\cdot v_{23}$.",
+            "$\\vec v_{13} = \\vec v_{12} - \\vec v_{23}$.",
+            "$\\vec v_{13} = \\vec v_{12} + \\vec v_{23}$.",
+            "$\\vec v_{12} = \\vec v_{13} + \\vec v_{23}$."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 8,
+          "level": "Vận dụng",
+          "question": "Khi một hành khách ngồi trên toa tàu đang chạy nhìn sang toa tàu bên cạnh thì thấy toa bên cạnh đang chuyển động lùi lại. Thực tế toa bên cạnh có thể:",
+          "options": [
+            "Chắc chắn đang đứng yên tuyệt đối.",
+            "Không thể xác định được gì.",
+            "Đứng yên hoặc chuyển động về phía trước với tốc độ nhỏ hơn tàu của hành khách.",
+            "Chắc chắn đang chạy lùi với tốc độ rất lớn."
+          ]
+        },
+        {
+          "level": "Hiểu",
+          "question": "Một vật chuyển động thẳng có đồ thị độ dịch chuyển – thời gian ($d - t$) như hình vẽ. Vận tốc của vật trong $4\\text{ s}$ đầu tiên bằng",
+          "image": "assets/vatly10/ck1/ck1_svg_dt_3.svg?v=1798279507",
+          "options": [
+            "$9\\text{ m/s}$.",
+            "$3\\text{ m/s}$.",
+            "$12\\text{ m/s}$.",
+            "$6\\text{ m/s}$."
+          ],
+          "id": 9
+        },
+        {
+          "id": 110,
+          "question": "Yếu tố nào quyết định thời gian rơi của vật ném ngang khi bỏ qua sức cản không khí?",
+          "options": [
+            "Khối lượng của vật.",
+            "Độ cao nơi ném và gia tốc rơi tự do.",
+            "Vận tốc ném ban đầu.",
+            "Hình dạng của vật."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 11,
+          "level": "Vận dụng",
+          "question": "Một xe chuyển động thẳng nhanh dần đều với vận tốc đầu 4 m/s và gia tốc 2 m/s². Quãng đường xe đi được trong 6 s đầu tiên là:",
+          "options": [
+            "96 m",
+            "60 m",
+            "24 m",
+            "72 m"
+          ]
+        },
+        {
+          "level": "Vận dụng",
+          "question": "Trong thí nghiệm đo gia tốc rơi tự do với độ cao $s = 0,85\\text{ m}$, thời gian rơi trung bình đo được là $\\bar{t} = 0,42\\text{ s}$. Giá trị $g$ tính được gần nhất với",
+          "options": [
+            "$8,10\\text{ m/s}^2$.",
+            "$14,46\\text{ m/s}^2$.",
+            "$9,64\\text{ m/s}^2$.",
+            "$4,82\\text{ m/s}^2$."
+          ],
+          "id": 12
+        },
+        {
+          "id": 113,
+          "question": "Một người đi thẳng $90\\text{ m}$ về phía Đông rồi quay lại đi $20\\text{ m}$ về phía Tây. Độ lớn độ dịch chuyển của người đó bằng",
+          "options": [
+            "$90\\text{ m}$.",
+            "$110\\text{ m}$.",
+            "$20\\text{ m}$.",
+            "$70\\text{ m}$."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 114,
+          "question": "Hai lực đồng quy vuông góc với nhau có độ lớn $1{,}5\\text{ N}$ và $2\\text{ N}$. Hợp lực của chúng có độ lớn bằng",
+          "options": [
+            "$2\\text{ N}$.",
+            "$2{,}5\\text{ N}$.",
+            "$3{,}5\\text{ N}$.",
+            "$0{,}5\\text{ N}$."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 115,
+          "question": "Lực $F$ truyền cho vật khối lượng $m_1$ gia tốc $2\\text{ m/s}^2$, truyền cho vật khối lượng $m_2$ gia tốc $3\\text{ m/s}^2$. Nếu lực đó tác dụng lên vật có khối lượng $m_1 + m_2$ thì gia tốc bằng",
+          "options": [
+            "$2{,}6\\text{ m/s}^2$.",
+            "$1{,}3\\text{ m/s}^2$.",
+            "$1{,}2\\text{ m/s}^2$.",
+            "$5\\text{ m/s}^2$."
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "level": "Nhận biết",
+          "question": "Phát biểu nào sau đây đúng với nội dung Định luật I Newton?",
+          "options": [
+            "Lực là nguyên nhân duy trì mọi chuyển động của vật.",
+            "Khi chịu tác dụng của các lực cân bằng, vật luôn đứng yên và không thể chuyển động.",
+            "Nếu một vật không chịu tác dụng của lực nào hoặc chịu tác dụng của các lực cân bằng thì vật đứng yên hoặc tiếp tục chuyển động thẳng đều.",
+            "Nếu không có lực tác dụng vào vật thì vật đang chuyển động sẽ dừng lại ngay lập tức."
+          ],
+          "id": 16
+        },
+        {
+          "id": 117,
+          "question": "Một ô tô chạy thẳng đều trên đường ngang. Kết luận đúng về các lực tác dụng lên ô tô là",
+          "options": [
+            "lực kéo nhỏ hơn lực cản.",
+            "lực kéo cân bằng với lực cản.",
+            "lực kéo lớn hơn lực cản.",
+            "không có lực nào tác dụng."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 18,
+          "level": "Nhận biết",
+          "question": "Hai hòn bi A và B va chạm trực diện với nhau. Bi A tác dụng lên bi B một lực có độ lớn 165 N. Theo Định luật 3 Newton, bi B tác dụng ngược lại lên bi A một phản lực có độ lớn:",
+          "options": [
+            "165 N",
+            "0 N",
+            "330 N",
+            "82,5 N"
+          ]
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 101,
+          "level": "Hiểu",
+          "question": "Nhóm học sinh nghiên cứu xem thời gian rơi của vật phụ thuộc độ cao thế nào:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Chỉ cần thả vật từ một độ cao duy nhất là đủ để kết luận."
+            },
+            {
+              "id": "b",
+              "text": "Mỗi lần thay đổi độ cao cũng nên thay đổi vật rơi."
+            },
+            {
+              "id": "c",
+              "text": "Mỗi độ cao chỉ đo một lần vì đo nhiều lần làm tăng sai số."
+            },
+            {
+              "id": "d",
+              "text": "Biểu diễn số liệu bằng đồ thị giúp nhận ra quy luật dễ hơn."
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "level": "Hiểu",
+          "question": "Một chất điểm chuyển động thẳng có đồ thị vận tốc theo thời gian ($v - t$) như hình vẽ:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Trong khoảng thời gian từ $0$ đến $2\\text{ s}$, chất điểm chuyển động thẳng nhanh dần đều."
+            },
+            {
+              "id": "b",
+              "text": "Trong khoảng thời gian từ $7\\text{ s}$ đến $8\\text{ s}$, chất điểm chuyển động thẳng nhanh dần đều."
+            },
+            {
+              "id": "c",
+              "text": "Trong $2\\text{ s}$ đầu tiên, gia tốc của chất điểm có độ lớn là $2,5\\text{ m/s}^2$."
+            },
+            {
+              "id": "d",
+              "text": "Quãng đường chất điểm đi được từ $t = 0$ đến $t = 8\\text{ s}$ là $50\\text{ m}$."
+            }
+          ],
+          "image": "assets/vatly10/ck1/ck1_vt_5ms_8s.jpg"
+        },
+        {
+          "id": 3,
+          "level": "Vận dụng",
+          "question": "Từ đỉnh tháp cao $125\\text{ m}$, một vật được thả rơi tự do không vận tốc đầu tại nơi có $g = 10\\text{ m/s}^2$. Sau khi thả vật $1\\text{ s}$, một vật thứ hai được ném thẳng đứng xuống dưới với vận tốc đầu $v_0$ và hai vật chạm đất cùng lúc.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Tổng thời gian rơi của vật thứ nhất là $5\\text{ s}$."
+            },
+            {
+              "id": "b",
+              "text": "Vận tốc của vật thứ nhất ngay trước khi chạm đất là $50\\text{ m/s}$."
+            },
+            {
+              "id": "c",
+              "text": "Thời gian chuyển động của vật thứ hai là $4\\text{ s}$."
+            },
+            {
+              "id": "d",
+              "text": "Vận tốc ban đầu $v_0$ của vật thứ hai phải bằng $15\\text{ m/s}$."
+            }
+          ]
+        },
+        {
+          "id": 104,
+          "level": "Hiểu",
+          "question": "Hai lực đồng quy có độ lớn $F_1 = 15\\text{ N}$ và $F_2 = 8\\text{ N}$ cùng tác dụng vào một chất điểm:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Hợp lực lớn nhất bằng $23\\text{ N}$ khi hai lực cùng chiều."
+            },
+            {
+              "id": "b",
+              "text": "Hợp lực nhỏ nhất bằng 0 khi hai lực ngược chiều."
+            },
+            {
+              "id": "c",
+              "text": "Khi hai lực vuông góc, hợp lực bằng $17\\text{ N}$."
+            },
+            {
+              "id": "d",
+              "text": "Hợp lực của hai lực này không thể bằng $25\\text{ N}$."
+            }
+          ]
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 101,
+          "question": "Ánh sáng truyền trong chân không với tốc độ $3\\cdot 10^8\\text{ m/s}$. Quãng đường ánh sáng đi được trong $2\\ \\mu\\text{s}$ bằng bao nhiêu $\\text{m}$?",
+          "level": "Hiểu"
+        },
+        {
+          "id": 2,
+          "question": "Một thang máy đi từ tầng trệt (tầng 0) lên tầng 15 cách mặt đất $45\\text{ m}$, sau đó đi xuống tầng hầm cách mặt đất $6\\text{ m}$. Tổng quãng đường thang máy đã đi được là bao nhiêu mét? (Nhập số nguyên)",
+          "unit": "m",
+          "level": "Nhận biết"
+        },
+        {
+          "level": "Vận dụng",
+          "question": "Một người đạp xe quãng đường $2\\text{ km}$ từ nhà đến siêu thị trong $10\\text{ phút}$, rồi tiếp tục đạp từ siêu thị đến công viên dài $1,2\\text{ km}$ trong $6\\text{ phút}$. Tốc độ trung bình trên cả hành trình là bao nhiêu $\\text{km/h}$?",
+          "id": 3
+        },
+        {
+          "level": "Nhận biết",
+          "question": "Trong thí nghiệm đo tốc độ của xe chuyển động thẳng qua hai cổng quang điện đặt cách nhau $s = 0,90\\text{ m}$ như hình vẽ, đồng hồ hiện số hiển thị thời gian $\\Delta t = 0,18\\text{ s}$. Tốc độ trung bình của xe là bao nhiêu $\\text{m/s}$?",
+          "image": "assets/vatly10/ck1/ck1_svg_sa_labv_2.svg?v=1798279507",
+          "id": 4
+        },
+        {
+          "id": 105,
+          "question": "Một ca nô chạy ngược dòng. Tốc độ của ca nô so với nước là $24\\text{ km/h}$, tốc độ dòng nước so với bờ là $4\\text{ km/h}$. Tốc độ của ca nô so với bờ bằng bao nhiêu $\\text{km/h}$?",
+          "level": "Hiểu"
+        },
+        {
+          "level": "Vận dụng",
+          "question": "Hai lực đồng quy $\\vec{F}_1$ và $\\vec{F}_2$ cùng có độ lớn $8\\text{ N}$ và hợp với nhau góc $\\alpha = 60^\\circ$ như hình vẽ. Độ lớn hợp lực bằng bao nhiêu niutơn (làm tròn đến 1 chữ số thập phân)?",
+          "image": "assets/vatly10/ck1/ck1_svg_sa_force_8_8_60.svg?v=1798279507",
+          "id": 6
+        }
+      ]
+    }
+  },
+  "media": null,
+  "pass_score": 7.5
+}

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="325" viewBox="0 0 740 325">
+  <defs>
+    <marker id="arrSky" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="13" refX="12" refY="6.5" orient="auto">
+      <path d="M0,1 L0,12 L14,6.5 z" fill="#38bdf8" />
+    </marker>
+    <marker id="arrGold" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="14" refX="13" refY="7" orient="auto">
+      <path d="M0,1 L0,13 L15,7 z" fill="#fbbf24" />
+    </marker>
+    <marker id="arrRose" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="13" refX="12" refY="6.5" orient="auto">
+      <path d="M0,1 L0,12 L14,6.5 z" fill="#fb7185" />
+    </marker>
+    <marker id="arrEmerald" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="13" refX="12" refY="6.5" orient="auto">
+      <path d="M0,1 L0,12 L14,6.5 z" fill="#34d399" />
+    </marker>
+    <marker id="arrSlate" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="11" refX="10" refY="5.5" orient="auto">
+      <path d="M0,1 L0,10 L12,5.5 z" fill="#cbd5e1" />
+    </marker>
+    <marker id="arrPurple" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="13" refX="12" refY="6.5" orient="auto">
+      <path d="M0,1 L0,12 L14,6.5 z" fill="#c084fc" />
+    </marker>
+    <radialGradient id="gPos" cx="35%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#f87171"/><stop offset="100%" stop-color="#b91c1c"/>
+    </radialGradient>
+    <radialGradient id="gNeg" cx="35%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#60a5fa"/><stop offset="100%" stop-color="#1d4ed8"/>
+    </radialGradient>
+    
+  </defs>
+  <rect x="0" y="0" width="740" height="325" rx="14" fill="#020617" />
+  <text x="370.0" y="28" fill="#7dd3fc" font-size="15" font-family="system-ui, -apple-system, sans-serif" font-weight="900" letter-spacing="1.0" text-anchor="middle">ĐỒ THỊ DAO ĐỘNG ĐIỀU HÒA VÀ ĐỘ LỆCH PHA Δφ</text>
+  <rect x="20" y="46" width="460" height="260" rx="12" fill="#0f172a" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="76" y1="266" x2="76" y2="74" stroke="#cbd5e1" stroke-width="2" marker-end="url(#arrSlate)"/>
+  <line x1="62" y1="172" x2="462" y2="172" stroke="#cbd5e1" stroke-width="2" marker-end="url(#arrSlate)"/>
+  <line x1="76" y1="98" x2="446" y2="98" stroke="#334155" stroke-width="1.2" stroke-dasharray="5 5"/>
+  <line x1="76" y1="246" x2="446" y2="246" stroke="#334155" stroke-width="1.2" stroke-dasharray="5 5"/>
+  <text x="64" y="84" fill="#f8fafc" font-size="14" font-family="Georgia, serif" font-style="italic" font-weight="bold" text-anchor="end">x</text>
+  <text x="458" y="190" fill="#f8fafc" font-size="14" font-family="Georgia, serif" font-style="italic" font-weight="bold">t</text>
+  <text x="68" y="103" fill="#7dd3fc" font-size="12.5" font-weight="800" text-anchor="end">+A</text>
+  <text x="68" y="251" fill="#fb7185" font-size="12.5" font-weight="800" text-anchor="end">-A</text>
+  <!-- Wave 1 (sky) &amp; Wave 2 delayed by pi/2 (amber) -->
+  <path d="M76.0,98.0 L79.1,98.2 L82.2,98.9 L85.2,100.0 L88.3,101.6 L91.4,103.6 L94.5,106.1 L97.6,108.9 L100.7,112.1 L103.8,115.7 L106.8,119.7 L109.9,123.9 L113.0,128.5 L116.1,133.3 L119.2,138.4 L122.2,143.7 L125.3,149.1 L128.4,154.7 L131.5,160.4 L134.6,166.2 L137.7,172.0 L140.8,177.8 L143.8,183.6 L146.9,189.3 L150.0,194.9 L153.1,200.3 L156.2,205.6 L159.2,210.7 L162.3,215.5 L165.4,220.1 L168.5,224.3 L171.6,228.3 L174.7,231.9 L177.8,235.1 L180.8,237.9 L183.9,240.4 L187.0,242.4 L190.1,244.0 L193.2,245.1 L196.2,245.8 L199.3,246.0 L202.4,245.8 L205.5,245.1 L208.6,244.0 L211.7,242.4 L214.8,240.4 L217.8,237.9 L220.9,235.1 L224.0,231.9 L227.1,228.3 L230.2,224.3 L233.2,220.1 L236.3,215.5 L239.4,210.7 L242.5,205.6 L245.6,200.3 L248.7,194.9 L251.8,189.3 L254.8,183.6 L257.9,177.8 L261.0,172.0 L264.1,166.2 L267.2,160.4 L270.2,154.7 L273.3,149.1 L276.4,143.7 L279.5,138.4 L282.6,133.3 L285.7,128.5 L288.8,123.9 L291.8,119.7 L294.9,115.7 L298.0,112.1 L301.1,108.9 L304.2,106.1 L307.2,103.6 L310.3,101.6 L313.4,100.0 L316.5,98.9 L319.6,98.2 L322.7,98.0 L325.8,98.2 L328.8,98.9 L331.9,100.0 L335.0,101.6 L338.1,103.6 L341.2,106.1 L344.2,108.9 L347.3,112.1 L350.4,115.7 L353.5,119.7 L356.6,123.9 L359.7,128.5 L362.8,133.3 L365.8,138.4 L368.9,143.7 L372.0,149.1 L375.1,154.7 L378.2,160.4 L381.2,166.2 L384.3,172.0 L387.4,177.8 L390.5,183.6 L393.6,189.3 L396.7,194.9 L399.8,200.3 L402.8,205.6 L405.9,210.7 L409.0,215.5 L412.1,220.1 L415.2,224.3 L418.2,228.3 L421.3,231.9 L424.4,235.1 L427.5,237.9 L430.6,240.4 L433.7,242.4 L436.8,244.0 L439.8,245.1 L442.9,245.8 L446.0,246.0" fill="none" stroke="#38bdf8" stroke-width="3.4"/>
+  <path d="M76.0,172.0 L79.1,167.6 L82.2,163.2 L85.2,158.9 L88.3,154.6 L91.4,150.5 L94.5,146.5 L97.6,142.6 L100.7,138.9 L103.8,135.5 L106.8,132.2 L109.9,129.2 L113.0,126.5 L116.1,124.0 L119.2,121.9 L122.2,120.0 L125.3,118.5 L128.4,117.3 L131.5,116.5 L134.6,115.9 L137.7,115.8 L140.8,115.9 L143.8,116.5 L146.9,117.3 L150.0,118.5 L153.1,120.0 L156.2,121.9 L159.2,124.0 L162.3,126.5 L165.4,129.2 L168.5,132.2 L171.6,135.5 L174.7,138.9 L177.8,142.6 L180.8,146.5 L183.9,150.5 L187.0,154.6 L190.1,158.9 L193.2,163.2 L196.2,167.6 L199.3,172.0 L202.4,176.4 L205.5,180.8 L208.6,185.1 L211.7,189.4 L214.8,193.5 L217.8,197.5 L220.9,201.4 L224.0,205.1 L227.1,208.5 L230.2,211.8 L233.2,214.8 L236.3,217.5 L239.4,220.0 L242.5,222.1 L245.6,224.0 L248.7,225.5 L251.8,226.7 L254.8,227.5 L257.9,228.1 L261.0,228.2 L264.1,228.1 L267.2,227.5 L270.2,226.7 L273.3,225.5 L276.4,224.0 L279.5,222.1 L282.6,220.0 L285.7,217.5 L288.8,214.8 L291.8,211.8 L294.9,208.5 L298.0,205.1 L301.1,201.4 L304.2,197.5 L307.2,193.5 L310.3,189.4 L313.4,185.1 L316.5,180.8 L319.6,176.4 L322.7,172.0 L325.8,167.6 L328.8,163.2 L331.9,158.9 L335.0,154.6 L338.1,150.5 L341.2,146.5 L344.2,142.6 L347.3,138.9 L350.4,135.5 L353.5,132.2 L356.6,129.2 L359.7,126.5 L362.8,124.0 L365.8,121.9 L368.9,120.0 L372.0,118.5 L375.1,117.3 L378.2,116.5 L381.2,115.9 L384.3,115.8 L387.4,115.9 L390.5,116.5 L393.6,117.3 L396.7,118.5 L399.8,120.0 L402.8,121.9 L405.9,124.0 L409.0,126.5 L412.1,129.2 L415.2,132.2 L418.2,135.5 L421.3,138.9 L424.4,142.6 L427.5,146.5 L430.6,150.5 L433.7,154.6 L436.8,158.9 L439.8,163.2 L442.9,167.6 L446.0,172.0" fill="none" stroke="#fbbf24" stroke-width="3.2" stroke-dasharray="9 5"/>
+  <!-- Delta t marker between peaks -->
+  <line x1="76" y1="88" x2="137.7" y2="88" stroke="#34d399" stroke-width="2.5"/>
+  <text x="106.8" y="83" fill="#6ee7b7" font-size="12.5" font-weight="800" text-anchor="middle">Δt = T/4</text>
+  <!-- Legend -->
+  <line x1="92" y1="286" x2="128" y2="286" stroke="#38bdf8" stroke-width="3.4"/>
+  <text x="136" y="291" fill="#bae6fd" font-size="12.5" font-weight="800">Dao động 1 (sớm pha hơn)</text>
+  <line x1="304" y1="286" x2="340" y2="286" stroke="#fbbf24" stroke-width="3.2" stroke-dasharray="7 4"/>
+  <text x="348" y="291" fill="#fef08a" font-size="12.5" font-weight="800">Dao động 2</text>
+  <!-- Right summary card -->
+  <rect x="496" y="46" width="224" height="260" rx="12" fill="#0f172a" stroke="#38bdf8" stroke-width="1.6"/>
+  <text x="608" y="74" fill="#7dd3fc" font-size="13.5" font-family="system-ui, sans-serif" font-weight="900" text-anchor="middle">ĐỘ LỆCH PHA ĐẶC BIỆT</text>
+  <rect x="512" y="90" width="192" height="48" rx="8" fill="#082f49" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="608" y="110" fill="#e0f2fe" font-size="13" font-weight="800" text-anchor="middle">Δφ = 2π·(Δt / T)</text>
+  <text x="608" y="129" fill="#93c5fd" font-size="12" text-anchor="middle">Với T = 1/f = 2π/ω</text>
+  <text x="514" y="164" fill="#34d399" font-size="13" font-weight="800">• Cùng pha:</text>
+  <text x="526" y="182" fill="#e2e8f0" font-size="12.5" font-family="ui-monospace, monospace">Δφ = 2kπ (k ∈ ℤ)</text>
+  <text x="514" y="208" fill="#fb7185" font-size="13" font-weight="800">• Ngược pha:</text>
+  <text x="526" y="226" fill="#e2e8f0" font-size="12.5" font-family="ui-monospace, monospace">Δφ = (2k + 1)π</text>
+  <text x="514" y="252" fill="#fbbf24" font-size="13" font-weight="800">• Vuông pha:</text>
+  <text x="526" y="270" fill="#e2e8f0" font-size="12.5" font-family="ui-monospace, monospace">Δφ = (2k + 1)π/2</text>
+  <text x="608" y="294" fill="#94a3b8" font-size="11.5" text-anchor="middle">Hình minh họa: Δφ = π/2</text>
+</svg>

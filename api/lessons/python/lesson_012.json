@@ -1,0 +1,871 @@
+{
+  "id": 12,
+  "slug": "tham-so-va-doi-so-cua-ham",
+  "number": "12",
+  "title": "Tham số và đối số của hàm",
+  "subtitle": "Phân biệt tham số & đối số, truyền theo vị trí/tên, tham số mặc định, *args và kiểu bất biến/khả biến",
+  "category": "CHƯƠNG 4: HÀM & PHẠM VI BIẾN",
+  "sgk_ref": "SGK Tin học 10 KNTT – Bài 27",
+  "xp": 85,
+  "summary": "Phân biệt chuẩn xác tham số hình thức và đối số truyền vào, thành thạo truyền đối số theo vị trí, theo tên (keyword), thiết lập tham số mặc định và hiểu cơ chế truyền số vs truyền danh sách vào hàm.",
+  "objectives": {
+    "knowledge": [
+      "Phân biệt được tham số (khai báo trong `def`) và đối số (giá trị truyền vào lúc gọi hàm).",
+      "Hiểu quy tắc khớp số lượng đối số, truyền đối số theo tên, tham số mặc định và `*args`.",
+      "Hiểu sự khác biệt khi truyền kiểu bất biến (`int, str`) và kiểu khả biến (`list`) vào hàm."
+    ],
+    "skills": [
+      "Thiết kế được các hàm linh hoạt có giá trị mặc định và xử lý danh sách an toàn bằng `.copy()` khi cần bảo toàn dữ liệu gốc."
+    ],
+    "attitude": [
+      "Viết giao diện hàm rõ ràng, dễ sử dụng và không gây tác dụng phụ ngoài ý muốn."
+    ]
+  },
+  "theory_sections": [
+    {
+      "heading": "1. Tham số (Parameter) và Đối số (Argument)",
+      "content": "<ul class=\"list-disc pl-5 space-y-1.5 text-slate-200\"><li><strong>Tham số (Parameter):</strong> Biến đại diện cho dữ liệu đầu vào được liệt kê trong dòng định nghĩa <code>def ten_ham(tham_so_1, tham_so_2):</code>.</li><li><strong>Đối số (Argument):</strong> Giá trị hoặc biến thực sự được truyền vào khi thực hiện lời gọi hàm.</li><li><strong>Tham số mặc định:</strong> Cho phép bỏ qua đối số khi gọi (ví dụ <code>giam=0</code>), bắt buộc đặt <strong>sau</strong> các tham số không có giá trị mặc định.</li></ul><figure class=\"my-4 p-3 rounded-2xl bg-slate-950/90 border border-slate-800/90 text-center\"><img src=\"assets/images/python/hinh_py_b12.svg\" alt=\"Hình 12.1: Cơ chế ánh xạ Đối số vào Tham số và Tham số mặc định khi gọi hàm\" class=\"mx-auto rounded-xl max-w-full shadow-lg\" loading=\"lazy\"><figcaption class=\"caption-text italic text-slate-400 mt-2\">Hình 12.1: Cơ chế ánh xạ Đối số vào Tham số và Tham số mặc định khi gọi hàm</figcaption></figure>"
+    },
+    {
+      "heading": "2. Truyền theo vị trí, theo tên và lưu ý với Danh sách (list)",
+      "content": "<ul class=\"list-disc pl-5 space-y-1.5 text-slate-200\"><li><strong>Truyền theo vị trí:</strong> Gán lần lượt từ trái sang phải; <strong>truyền theo tên</strong> (<code>a=10, b=3</code>) không phụ thuộc thứ tự.</li><li><strong>Số lượng tùy ý:</strong> Dùng <code>*args</code> để gom mọi đối số vị trí thành một bộ (tuple).</li><li><strong>Cảnh báo kiểu khả biến (<code>list</code>):</strong> Sửa trực tiếp phần tử của tham số <code>list</code> trong hàm sẽ làm thay đổi luôn danh sách gốc ở ngoài (dùng <code>ds.copy()</code> nếu muốn giữ nguyên bản gốc).</li></ul>",
+      "code_sample": "# Hàm tính hóa đơn có tham số mặc định giảm giá 0%\ndef tinh_hoa_don(so_luong, don_gia, giam_pt=0):\n    tong = so_luong * don_gia\n    return int(tong * (100 - giam_pt) / 100)\n\nprint(\"Gia goc:\", tinh_hoa_don(3, 40000))\nprint(\"Giam 15%:\", tinh_hoa_don(3, 40000, 15))\nprint(\"Truyen theo ten:\", tinh_hoa_don(don_gia=50000, so_luong=2, giam_pt=10))",
+      "sample_output": "Gia goc: 120000\nGiam 15%: 102000\nTruyen theo ten: 90000"
+    }
+  ],
+  "practice": {
+    "code_samples": [
+      {
+        "title": "Code mẫu 1: Hàm lũy thừa có số mũ mặc định là 2",
+        "description": "Minh họa tham số mặc định linh hoạt khi gọi 1 hoặc 2 đối số.",
+        "code": "def luy_thua(co_so, mu=2):\n    return co_so ** mu\n\nprint(\"5^2 =\", luy_thua(5))\nprint(\"2^6 =\", luy_thua(2, 6))",
+        "sample_stdin": "",
+        "output": "5^2 = 25\n2^6 = 64"
+      },
+      {
+        "title": "Code mẫu 2: Hàm nhận số lượng đối số bất kỳ bằng *args",
+        "description": "Tính trung bình cộng cho bao nhiêu điểm cũng được.",
+        "code": "def trung_binh(*diem):\n    return sum(diem) / len(diem)\n\nprint(f\"TB 3 mon: {trung_binh(8, 9, 8.5):.2f}\")\nprint(f\"TB 5 mon: {trung_binh(7, 8, 9, 8, 10):.2f}\")",
+        "sample_stdin": "",
+        "output": "TB 3 mon: 8.50\nTB 5 mon: 8.40"
+      }
+    ],
+    "exercises": [
+      {
+        "id": 1,
+        "level": "Mức 1 (Nhận biết)",
+        "title": "Bài 1: Hàm lũy thừa với số mũ mặc định",
+        "description": "Viết hàm `luy_thua(x, k=2)` trả về $x^k$. Nhập hai số nguyên `x` và `k` trên 2 dòng. In dòng 1 là kết quả `luy_thua(x)` (dùng mặc định), dòng 2 là kết quả `luy_thua(x, k)`.",
+        "sample_input": "3\n4",
+        "sample_output": "9\n81",
+        "starter_code": "def luy_thua(x, k=2):\n    return x ** k\n\nx = int(input())\nk = int(input())\n# Gọi hàm và in 2 dòng:\n",
+        "hint": "Dòng 1 gọi luy_thua(x), dòng 2 gọi luy_thua(x, k).",
+        "test_cases": [
+          {
+            "input": "3\n4\n",
+            "expected": "9\n81"
+          },
+          {
+            "input": "5\n3\n",
+            "expected": "25\n125"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "level": "Mức 2 (Thông hiểu)",
+        "title": "Bài 2: Hàm tính tiền thanh toán có giảm giá mặc định",
+        "description": "Viết hàm `thanh_toan(gia, sl=1, giam=0)` trả về số tiền nguyên `int(gia * sl * (100 - giam) / 100)`. Nhập `gia`, `sl`, `giam` trên 3 dòng. In dòng 1 là mua 1 cái không giảm (`thanh_toan(gia)`), dòng 2 là mua đủ theo dữ liệu nhập (`thanh_toan(gia, sl, giam)`).",
+        "sample_input": "50000\n3\n10",
+        "sample_output": "50000\n135000",
+        "starter_code": "def thanh_toan(gia, sl=1, giam=0):\n    # Viết lệnh return:\n    pass\n\ngia = int(input())\nsl = int(input())\ngiam = int(input())\nprint(thanh_toan(gia))\nprint(thanh_toan(gia, sl, giam))",
+        "hint": "return int(gia * sl * (100 - giam) / 100)",
+        "test_cases": [
+          {
+            "input": "50000\n3\n10\n",
+            "expected": "50000\n135000"
+          },
+          {
+            "input": "20000\n5\n25\n",
+            "expected": "20000\n75000"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "level": "Mức 3 (Vận dụng thấp)",
+        "title": "Bài 3: Hàm tính điểm trung bình có hệ số mặc định",
+        "description": "Viết hàm `diem_tb(toan, van, anh, hs_toan=2, hs_van=2)` trả về `(toan*hs_toan + van*hs_van + anh) / (hs_toan + hs_van + 1)`. Nhập 3 điểm `toan, van, anh` trên 3 dòng. In dòng 1 theo hệ số mặc định (2-2-1), dòng 2 theo hệ số bằng nhau (`hs_toan=1, hs_van=1`), đều làm tròn 2 chữ số thập phân.",
+        "sample_input": "9.0\n7.0\n8.0",
+        "sample_output": "8.00\n8.00",
+        "starter_code": "def diem_tb(toan, van, anh, hs_toan=2, hs_van=2):\n    return (toan * hs_toan + van * hs_van + anh) / (hs_toan + hs_van + 1)\n\nt = float(input())\nv = float(input())\na = float(input())\n# In 2 dòng làm tròn 2 chữ số:\n",
+        "hint": "Gọi diem_tb(t, v, a) và diem_tb(t, v, a, hs_toan=1, hs_van=1).",
+        "test_cases": [
+          {
+            "input": "9.0\n7.0\n8.0\n",
+            "expected": "8.00\n8.00"
+          },
+          {
+            "input": "10\n8\n6\n",
+            "expected": "8.40\n8.00"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "level": "Mức 4 (Vận dụng)",
+        "title": "Bài 4: Hàm lọc danh sách theo ngưỡng có tham số mặc định",
+        "description": "Viết hàm `loc_lon_hon(ds, nguong=0)` trả về danh sách mới gồm các phần tử `> nguong` (không làm thay đổi `ds` gốc). Dòng 1 nhập danh sách số nguyên, dòng 2 nhập `k`. In dòng 1 là các số dương (`loc_lon_hon(a)`), dòng 2 là các số `> k` (`loc_lon_hon(a, k)`), nếu rỗng in `RONG`.",
+        "sample_input": "-3 0 5 12 -1 8 15\n7",
+        "sample_output": "5 12 8 15\n12 8 15",
+        "starter_code": "def loc_lon_hon(ds, nguong=0):\n    return [x for x in ds if x > nguong]\n\na = list(map(int, input().split()))\nk = int(input())\n# Gọi hàm cho 2 trường hợp:\n",
+        "hint": "r1 = loc_lon_hon(a); r2 = loc_lon_hon(a, k); in *r hoặc \"RONG\".",
+        "test_cases": [
+          {
+            "input": "-3 0 5 12 -1 8 15\n7\n",
+            "expected": "5 12 8 15\n12 8 15"
+          },
+          {
+            "input": "-5 -2 0\n1\n",
+            "expected": "RONG\nRONG"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "level": "Mức 5 (Vận dụng cao)",
+        "title": "Bài 5: Hàm thống kê đa đối số (*args)",
+        "description": "Viết hàm `thong_ke(*nums)` trả về đồng thời 3 giá trị `(so_luong, tong, lon_nhat)`. Nhập 1 dòng số nguyên `a`, gọi `thong_ke(*a)` (giải nén danh sách vào `*args`) và in 3 kết quả trên 3 dòng.",
+        "sample_input": "4 11 7 20 8",
+        "sample_output": "5\n50\n20",
+        "starter_code": "def thong_ke(*nums):\n    # Trả về len(nums), sum(nums), max(nums):\n    pass\n\na = list(map(int, input().split()))\n# Gọi thong_ke(*a) và in 3 dòng:\n",
+        "hint": "cnt, total, mx = thong_ke(*a)",
+        "test_cases": [
+          {
+            "input": "4 11 7 20 8\n",
+            "expected": "5\n50\n20"
+          },
+          {
+            "input": "-3 -9 -1\n",
+            "expected": "3\n-13\n-1"
+          }
+        ]
+      }
+    ]
+  },
+  "exam": {
+    "mcq_questions": [
+      {
+        "id": 1,
+        "question": "Trong lập trình Python, sự khác nhau giữa THAM SỐ (parameter) và ĐỐI SỐ (argument) là gì?",
+        "options": [
+          "Tham số chỉ được phép là số nguyên, đối số chỉ là xâu",
+          "Tham số là biến được khai báo trong dòng định nghĩa hàm (`def`); đối số là giá trị/biến thực tế truyền vào khi GỌI hàm",
+          "Đối số nằm trong dòng `def`, tham số nằm trong lời gọi hàm",
+          "Tham số và đối số hoàn toàn khác ngôn ngữ, Python chỉ có đối số"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 2,
+        "question": "Cho hàm `def tinh_tien(so_luong, don_gia):` và lời gọi `tinh_tien(3, 15000)`. Đâu là các ĐỐI SỐ?",
+        "options": [
+          "def",
+          "tinh_tien",
+          "so_luong và don_gia",
+          "3 và 15000"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 3,
+        "question": "Điều gì xảy ra nếu hàm `def cong(a, b): return a + b` được gọi là `cong(5)` (thiếu đối số)?",
+        "options": [
+          "Trả về None",
+          "Báo lỗi TypeError: missing 1 required positional argument: 'b'",
+          "Tự gán b = 0 và trả về 5",
+          "Báo lỗi IndexError"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 4,
+        "question": "Điều gì xảy ra nếu gọi `cong(1, 2, 3)` cho hàm chỉ định nghĩa 2 tham số `def cong(a, b):`?",
+        "options": [
+          "Bỏ qua số 3 và trả về 3",
+          "Báo lỗi SyntaxError",
+          "Tự cộng cả 3 số ra 6",
+          "Báo lỗi TypeError: takes 2 positional arguments but 3 were given"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 5,
+        "question": "Tham số có giá trị mặc định (default parameter) được viết như thế nào trong Python?",
+        "options": [
+          "def chao(ten, loi == \"Xin chao\"): ...",
+          "def chao(loi=\"Xin chao\", ten): ...",
+          "def chao(ten, loi=\"Xin chao\"): ...",
+          "def chao(ten, default loi=\"Xin chao\"): ..."
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 6,
+        "question": "Cho hàm `def luy_thua(x, mu=2): return x ** mu`. Kết quả của `luy_thua(5)` và `luy_thua(5, 3)` lần lượt là bao nhiêu?",
+        "options": [
+          "Báo lỗi thiếu đối số",
+          "10 và 15",
+          "25 và 25",
+          "25 và 125"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 7,
+        "question": "Vì sao định nghĩa `def f(a=1, b):` bị Python báo `SyntaxError`?",
+        "options": [
+          "Vì thiếu lệnh return",
+          "Vì tham số có giá trị mặc định (`a=1`) không được đứng TRƯỚC tham số bắt buộc không có giá trị mặc định (`b`)",
+          "Vì không được đặt tên tham số là a và b",
+          "Vì giá trị mặc định phải lớn hơn 10"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 8,
+        "question": "Cho `def hieu(a, b): return a - b`. Lời gọi truyền đối số theo TÊN (keyword argument) `hieu(b=3, a=10)` trả về bao nhiêu?",
+        "options": [
+          "7",
+          "13",
+          "-7",
+          "Báo lỗi"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 9,
+        "question": "Cho hàm `def sua_so(x): x = 99`. Nếu chạy:\n```python\na = 10\nsua_so(a)\nprint(a)\n```kết quả in ra là gì?",
+        "options": [
+          "10",
+          "None",
+          "109",
+          "99"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 10,
+        "question": "Cho hàm `def them_pt(ds): ds.append(100)`. Nếu chạy:\n```python\na = [1, 2]\nthem_pt(a)\nprint(a)\n```kết quả in ra là gì?",
+        "options": [
+          "[1, 2]",
+          "Báo lỗi",
+          "[100]",
+          "[1, 2, 100]"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 11,
+        "question": "Đoạn mã sau in ra gì?\n```python\ndef tinh(a, b=2, c=3):\n    return a + b * c\nprint(tinh(4, c=5))\n```",
+        "options": [
+          "22",
+          "14",
+          "10",
+          "30"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 12,
+        "question": "Tham số đặc biệt `*args` trong `def tong(*args):` cho phép điều gì?",
+        "options": [
+          "Nhận một số lượng đối số vị trí TÙY Ý (đóng gói thành tuple `args`)",
+          "Chỉ nhận đúng 1 số nguyên",
+          "Nhân tất cả tham số với nhau",
+          "Chỉ nhận chuỗi kí tự"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 13,
+        "question": "Cho `def f(a, b): return a * 10 + b`. So sánh kết quả của `f(2, 5)` và `f(5, 2)`:",
+        "options": [
+          "Cả hai đều bằng 25",
+          "Báo lỗi",
+          "f(2, 5) = 25 còn f(5, 2) = 52 (thứ tự đối số vị trí rất quan trọng)",
+          "Cả hai đều bằng 7"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 14,
+        "question": "Khi kết hợp đối số theo vị trí và đối số theo tên trong cùng một lời gọi hàm, quy tắc nào ĐÚNG?",
+        "options": [
+          "Đối số theo vị trí phải đặt TRƯỚC đối số theo tên (ví dụ `f(10, b=20)`)",
+          "Đặt thứ tự nào cũng được",
+          "Không thể kết hợp hai cách trong cùng một lời gọi",
+          "Đối số theo tên phải đặt trước đối số theo vị trí"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 15,
+        "question": "Cho hàm `def gia_sau_giam(gia, giam=10): return gia * (100 - giam) / 100`. Gọi `gia_sau_giam(200000)` cho kết quả bao nhiêu?",
+        "options": [
+          "200000.0",
+          "180000.0",
+          "190000.0",
+          "20000.0"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 16,
+        "question": "Cho hàm `def in_lap(s, n=3): print(s * n)`. Lời gọi `in_lap(\"A\")` in ra gì?",
+        "options": [
+          "Báo lỗi thiếu đối số",
+          "AAA",
+          "A3",
+          "A"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 17,
+        "question": "Trong hàm có sẵn `print(1, 2, sep=\"-\", end=\"!\")`, hai đối số `sep=\"-\"` và `end=\"!\"` thuộc loại nào?",
+        "options": [
+          "Chú thích",
+          "Biến toàn cục",
+          "Đối số vị trí bắt buộc",
+          "Đối số truyền theo tên (keyword arguments)"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 18,
+        "question": "Cho `def f(x, y): return x / y`. Nếu gọi `f(y=2, x=8)` thì kết quả là gì?",
+        "options": [
+          "4.0",
+          "0.25",
+          "16.0",
+          "Báo lỗi"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 19,
+        "question": "Đoạn mã:\n```python\ndef cong_ds(*nums):\n    return sum(nums)\nprint(cong_ds(2, 4, 6, 8))\n```in ra gì?",
+        "options": [
+          "Báo lỗi",
+          "4",
+          "20",
+          "(2, 4, 6, 8)"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 20,
+        "question": "Nếu muốn truyền một danh sách `a` vào hàm mà KHÔNG muốn hàm làm thay đổi danh sách `a` gốc, ta nên truyền như thế nào?",
+        "options": [
+          "Không thể làm được",
+          "Gán `global a`",
+          "Truyền bản sao `a.copy()` hoặc `a[:]`",
+          "Truyền trực tiếp `a`"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 21,
+        "question": "Cho `def kt(a, b, c=1): return a + b + c`. Lời gọi nào sau đây HỢP LỆ?",
+        "options": [
+          "kt(2, 3), kt(2, 3, 4) và kt(a=2, b=3)",
+          "kt(2)",
+          "Chỉ kt(2, 3, 4)",
+          "kt(2, 3, 4, 5)"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 22,
+        "question": "Trong định nghĩa `def phan_loai(diem, chuan=5.0):`, có mấy tham số bắt buộc và mấy tham số mặc định?",
+        "options": [
+          "0 tham số bắt buộc",
+          "2 tham số bắt buộc",
+          "1 tham số bắt buộc (diem) và 1 tham số mặc định (chuan)",
+          "2 tham số mặc định"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 23,
+        "question": "Cho `def g(a, b): a, b = b, a`. Sau khi chạy `x, y = 1, 2; g(x, y); print(x, y)`, màn hình in gì?",
+        "options": [
+          "2 1",
+          "2 2",
+          "1 2",
+          "1 1"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 24,
+        "question": "Cho `def chao(ten=\"Ban\"): return \"Chao \" + ten`. Lời gọi `chao()` (không truyền đối số) trả về gì?",
+        "options": [
+          "None",
+          "\"Chao \"",
+          "Báo lỗi TypeError",
+          "\"Chao Ban\""
+        ],
+        "level": "Hiểu"
+      }
+    ],
+    "true_false_questions": [
+      {
+        "id": 1,
+        "question": "Xét định nghĩa hàm `def tinh_luong(so_gio, luong_gio=50000, thuong=0): return so_gio * luong_gio + thuong`:",
+        "context": "Xét định nghĩa hàm `def tinh_luong(so_gio, luong_gio=50000, thuong=0): return so_gio * luong_gio + thuong`:",
+        "items": [
+          {
+            "id": "a",
+            "text": "`so_gio`, `luong_gio`, `thuong` là các THAM SỐ của hàm.",
+            "statement": "`so_gio`, `luong_gio`, `thuong` là các THAM SỐ của hàm."
+          },
+          {
+            "id": "b",
+            "text": "Lời gọi `tinh_luong(10)` hợp lệ và trả về `500000`.",
+            "statement": "Lời gọi `tinh_luong(10)` hợp lệ và trả về `500000`."
+          },
+          {
+            "id": "c",
+            "text": "Lời gọi `tinh_luong(10, thuong=100000)` hợp lệ và trả về `600000`.",
+            "statement": "Lời gọi `tinh_luong(10, thuong=100000)` hợp lệ và trả về `600000`."
+          },
+          {
+            "id": "d",
+            "text": "Lời gọi `tinh_luong()` (không có đối số nào) vẫn chạy hợp lệ và trả về `0`.",
+            "statement": "Lời gọi `tinh_luong()` (không có đối số nào) vẫn chạy hợp lệ và trả về `0`."
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "question": "Xét sự truyền đối số là kiểu bất biến (`int`) vs khả biến (`list`) vào hàm:",
+        "context": "Xét sự truyền đối số là kiểu bất biến (`int`) vs khả biến (`list`) vào hàm:",
+        "items": [
+          {
+            "id": "a",
+            "text": "Thay đổi giá trị tham số kiểu `int` hoặc `str` bên trong hàm không làm thay đổi biến gốc bên ngoài.",
+            "statement": "Thay đổi giá trị tham số kiểu `int` hoặc `str` bên trong hàm không làm thay đổi biến gốc bên ngoài."
+          },
+          {
+            "id": "b",
+            "text": "Gọi `ds.append(5)` lên tham số `ds` (là một `list`) bên trong hàm sẽ làm danh sách gốc bên ngoài có thêm số `5`.",
+            "statement": "Gọi `ds.append(5)` lên tham số `ds` (là một `list`) bên trong hàm sẽ làm danh sách gốc bên ngoài có thêm số `5`."
+          },
+          {
+            "id": "c",
+            "text": "Trong một định nghĩa hàm, tham số có giá trị mặc định có thể đứng trước tham số không có giá trị mặc định.",
+            "statement": "Trong một định nghĩa hàm, tham số có giá trị mặc định có thể đứng trước tham số không có giá trị mặc định."
+          },
+          {
+            "id": "d",
+            "text": "Có thể truyền bản sao `a.copy()` nếu muốn hàm xử lý danh sách mà không làm đổi bản gốc.",
+            "statement": "Có thể truyền bản sao `a.copy()` nếu muốn hàm xử lý danh sách mà không làm đổi bản gốc."
+          }
+        ]
+      }
+    ],
+    "short_answer_questions": [
+      {
+        "id": 1,
+        "question": "Cho `def f(a, b=3, c=2): return a * b + c`. Giá trị của `f(4) + f(4, 5)` bằng bao nhiêu?"
+      },
+      {
+        "id": 2,
+        "question": "Cho `def h(x, y): return x * 2 - y`. Giá trị của `h(y=4, x=10)` là bao nhiêu?"
+      },
+      {
+        "id": 3,
+        "question": "Cho `def k(ds): ds.append(10); return sum(ds)`. Với `a = [2, 3]`, giá trị của `k(a) + len(a)` sau khi gọi `k(a)` là bao nhiêu?"
+      },
+      {
+        "id": 4,
+        "question": "Cho `def s(*nums): return len(nums) * sum(nums)`. Giá trị của `s(1, 2, 3)` là bao nhiêu?"
+      }
+    ]
+  },
+  "homework": {
+    "essay": [
+      {
+        "id": 1,
+        "title": "Bài 1: Hàm tính diện tích hình tròn có pi mặc định",
+        "description": "Viết hàm `dt_tron(r, pi=3.14)` trả về `pi * r * r`. Nhập bán kính `r`, in kết quả mặc định và kết quả với `pi=3.14159` (làm tròn 2 chữ số).",
+        "question": "Viết hàm `dt_tron(r, pi=3.14)` trả về `pi * r * r`. Nhập bán kính `r`, in kết quả mặc định và kết quả với `pi=3.14159` (làm tròn 2 chữ số).",
+        "sample_input": "10\n",
+        "sample_output": "314.00\n314.16",
+        "hint": "Gọi dt_tron(r) và dt_tron(r, pi=3.14159)."
+      },
+      {
+        "id": 2,
+        "title": "Bài 2: Hàm sắp xếp danh sách an toàn không làm đổi bản gốc",
+        "description": "Viết hàm `sap_xep_ban_sao(ds, giam=False)` dùng `ds.copy()` để sắp xếp tăng (hoặc giảm nếu `giam=True`). Nhập 1 dòng số nguyên, in danh sách tăng dần và danh sách gốc ban đầu.",
+        "question": "Viết hàm `sap_xep_ban_sao(ds, giam=False)` dùng `ds.copy()` để sắp xếp tăng (hoặc giảm nếu `giam=True`). Nhập 1 dòng số nguyên, in danh sách tăng dần và danh sách gốc ban đầu.",
+        "sample_input": "9 2 7 4\n",
+        "sample_output": "2 4 7 9\n9 2 7 4",
+        "hint": "b = ds.copy(); b.sort(reverse=giam); return b."
+      },
+      {
+        "id": 3,
+        "title": "Bài 3: Hàm ghép họ tên có dấu phân cách tùy chọn",
+        "description": "Viết hàm `ghep_tu(*words, sep=\" \")` trả về `sep.join(words)`. Nhập 1 dòng gồm các từ, gọi `ghep_tu(*w, sep=\"-\")` và in kết quả.",
+        "question": "Viết hàm `ghep_tu(*words, sep=\" \")` trả về `sep.join(words)`. Nhập 1 dòng gồm các từ, gọi `ghep_tu(*w, sep=\"-\")` và in kết quả.",
+        "sample_input": "Hoc Python Co Ban\n",
+        "sample_output": "Hoc-Python-Co-Ban",
+        "hint": "Dùng `return sep.join(words)`."
+      }
+    ],
+    "exam": {
+      "mcq_questions": [
+        {
+          "id": 1,
+          "question": "Trong `def dt(r, pi=3.14): return pi * r * r`, `pi=3.14` được gọi là gì?",
+          "options": [
+            "Hằng số bất biến",
+            "Đối số vị trí",
+            "Biến toàn cục",
+            "Tham số có giá trị mặc định"
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 2,
+          "question": "Lời gọi `dt(10)` với hàm trên trả về kết quả nào?",
+          "options": [
+            "62.8",
+            "314.0",
+            "Lỗi",
+            "31.4"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 3,
+          "question": "Lời gọi `dt(10, 3.1416)` trả về kết quả nào?",
+          "options": [
+            "314.16",
+            "Lỗi thừa đối số",
+            "314.0",
+            "31.416"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 4,
+          "question": "Cho `def tru(a, b): return a - b`. Kết quả của `tru(b=10, a=3)` là bao nhiêu?",
+          "options": [
+            "13",
+            "-7",
+            "7",
+            "Lỗi"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 5,
+          "question": "Định nghĩa hàm nào sau đây BỊ LỖI CÚ PHÁP (SyntaxError)?",
+          "options": [
+            "def f(a=2, b):",
+            "def f(a, b):",
+            "def f(a, b=2):",
+            "def f(a=1, b=2):"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 6,
+          "question": "Lời gọi nào sau đây BỊ LỖI CÚ PHÁP cho `def f(a, b): return a + b`?",
+          "options": [
+            "f(3, b=5)",
+            "f(a=3, 5)",
+            "f(3, 5)",
+            "f(a=3, b=5)"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 7,
+          "question": "Cho `def f(x): x += 1`. Với `n = 5`, gọi `f(n)` rồi `print(n)` in ra gì?",
+          "options": [
+            "None",
+            "1",
+            "5",
+            "6"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 8,
+          "question": "Cho `def f(a): a[0] = 99`. Với `ds = [1, 2]`, gọi `f(ds)` rồi `print(ds)` in ra gì?",
+          "options": [
+            "[99, 2]",
+            "[1, 2]",
+            "[99]",
+            "Lỗi"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 9,
+          "question": "Trong hàm `round(3.14159, 2)`, hai giá trị `3.14159` và `2` là gì?",
+          "options": [
+            "Hai từ khóa",
+            "Hai tham số hình thức",
+            "Hai đối số (arguments)",
+            "Hai tên hàm"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 10,
+          "question": "Cho `def f(a, b=1, c=2): return a + b + c`. Lời gọi `f(5, c=10)` trả về bao nhiêu?",
+          "options": [
+            "15",
+            "8",
+            "17",
+            "16"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 11,
+          "question": "Nếu gọi `f(1, 2, a=3)` cho `def f(a, b):`, Python báo lỗi gì?",
+          "options": [
+            "Trả về 4",
+            "SyntaxError",
+            "Trả về 5",
+            "TypeError: got multiple values for argument 'a'"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 12,
+          "question": "Cho `def lap(ch, n=1): return ch * n`. Kết quả của `lap(\"*\") + lap(\"#\", 3)` là gì?",
+          "options": [
+            "\"*###\"",
+            "\"*#\"",
+            "\"***###\"",
+            "Lỗi"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 13,
+          "question": "Vì sao không nên đặt giá trị mặc định của tham số là một danh sách rỗng `def them(x, ds=[]):`?",
+          "options": [
+            "Vì Python báo SyntaxError",
+            "Vì cùng một đối tượng list rỗng được dùng chung qua nhiều lần gọi hàm gây tích lũy dữ liệu ngoài ý muốn (nên dùng `ds=None`)",
+            "Không có vấn đề gì",
+            "Vì list không làm tham số được"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 14,
+          "question": "Cho `def nhan(*a):` với thân tính tích các phần tử trong `a`. Gọi `nhan(2, 3, 4)` trả về bao nhiêu?",
+          "options": [
+            "2",
+            "24",
+            "9",
+            "(2, 3, 4)"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 15,
+          "question": "Hàm `range(1, 10, 2)` nhận mấy đối số?",
+          "options": [
+            "1 đối số",
+            "2 đối số",
+            "10 đối số",
+            "3 đối số"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 16,
+          "question": "Cho `def tb(toan, van, he_so_toan=2): return (toan * he_so_toan + van) / (he_so_toan + 1)`. Gọi `tb(9, 6)` bằng bao nhiêu?",
+          "options": [
+            "8.0",
+            "6.0",
+            "9.0",
+            "7.5"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 17,
+          "question": "Cho `def f(a, b): return a ** b`. Gọi `f(b=3, a=2)` khác `f(3, 2)` như thế nào?",
+          "options": [
+            "Báo lỗi",
+            "Cả hai bằng 9",
+            "Cả hai bằng 8",
+            "f(b=3, a=2) = 8 còn f(3, 2) = 9"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 18,
+          "question": "Cho `def them_cuoi(ds, x): kq = ds.copy(); kq.append(x); return kq`. Khi gọi `b = them_cuoi(a, 5)`, danh sách `a` gốc thế nào?",
+          "options": [
+            "`a` bị xóa rỗng",
+            "Báo lỗi",
+            "Danh sách `a` gốc hoàn toàn không bị thay đổi",
+            "`a` có thêm số 5"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 19,
+          "question": "Tham số `**kwargs` trong định nghĩa hàm Python dùng để làm gì?",
+          "options": [
+            "Chỉ nhận 2 số nguyên",
+            "Tính lũy thừa",
+            "Xóa đối số",
+            "Nhận tùy ý các đối số truyền theo tên (dạng cặp khóa=giá trị lưu thành dict)"
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 20,
+          "question": "Cho `def g(a, b=10): return a + b`. Gọi `g(g(1), 2)` trả về bao nhiêu?",
+          "options": [
+            "21",
+            "3",
+            "13",
+            "11"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 21,
+          "question": "Khi truyền tên biến `n` vào lời gọi hàm `tinh(n)`, bản chất là ta đang truyền gì?",
+          "options": [
+            "Truyền đối tượng/giá trị mà biến `n` đang lưu giữ vào tham số tương ứng của hàm",
+            "Xóa biến `n` sau khi gọi xong",
+            "Truyền chuỗi tên chữ 'n'",
+            "Bắt buộc tên biến bên ngoài phải giống hệt tên tham số bên trong hàm"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 22,
+          "question": "Cho `def chao(ho, ten): return ho + ' ' + ten`. Lời gọi nào trả về `\"Nguyen An\"`?",
+          "options": [
+            "chao(\"An\", \"Nguyen\")",
+            "chao(\"Nguyen\")",
+            "chao(\"Nguyen\", \"An\") và chao(ten=\"An\", ho=\"Nguyen\")",
+            "chao()"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 23,
+          "question": "Cho `def f(x=1, y=2): return x * y`. Lời gọi `f()` trả về bao nhiêu?",
+          "options": [
+            "None",
+            "2",
+            "0",
+            "Lỗi"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 24,
+          "question": "Ưu điểm của việc dùng tham số mặc định khi thiết kế hàm là gì?",
+          "options": [
+            "Giảm số dòng chú thích",
+            "Ép người dùng luôn phải truyền đủ mọi tham số",
+            "Giúp lời gọi hàm ngắn gọn cho trường hợp thông thường nhưng vẫn linh hoạt tùy biến khi cần",
+            "Bỏ qua kiểu dữ liệu"
+          ],
+          "level": "Hiểu"
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "question": "Xét hàm `def dien_tich_thang(day_lon, day_be, cao=2): return (day_lon + day_be) * cao / 2`:",
+          "context": "Xét hàm `def dien_tich_thang(day_lon, day_be, cao=2): return (day_lon + day_be) * cao / 2`:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Gọi `dien_tich_thang(6, 4)` trả về `10.0`.",
+              "statement": "Gọi `dien_tich_thang(6, 4)` trả về `10.0`."
+            },
+            {
+              "id": "b",
+              "text": "Gọi `dien_tich_thang(6, 4, 5)` trả về `25.0`.",
+              "statement": "Gọi `dien_tich_thang(6, 4, 5)` trả về `25.0`."
+            },
+            {
+              "id": "c",
+              "text": "Gọi `dien_tich_thang(day_be=4, day_lon=6, cao=3)` trả về `15.0`.",
+              "statement": "Gọi `dien_tich_thang(day_be=4, day_lon=6, cao=3)` trả về `15.0`."
+            },
+            {
+              "id": "d",
+              "text": "Gọi `dien_tich_thang(6)` vẫn hợp lệ.",
+              "statement": "Gọi `dien_tich_thang(6)` vẫn hợp lệ."
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "question": "Xét đoạn mã truyền đối số danh sách:\n```python\ndef xoa_cuoi(ds):\n    ds.pop()\na = [10, 20, 30]\nxoa_cuoi(a)\n```",
+          "context": "Xét đoạn mã truyền đối số danh sách:\n```python\ndef xoa_cuoi(ds):\n    ds.pop()\na = [10, 20, 30]\nxoa_cuoi(a)\n```",
+          "items": [
+            {
+              "id": "a",
+              "text": "Sau khi gọi `xoa_cuoi(a)`, danh sách `a` chỉ còn `[10, 20]`.",
+              "statement": "Sau khi gọi `xoa_cuoi(a)`, danh sách `a` chỉ còn `[10, 20]`."
+            },
+            {
+              "id": "b",
+              "text": "Độ dài `len(a)` sau đó bằng `2`.",
+              "statement": "Độ dài `len(a)` sau đó bằng `2`."
+            },
+            {
+              "id": "c",
+              "text": "Nếu gọi `xoa_cuoi(a.copy())` ngay từ đầu thì `a` vẫn giữ nguyên `[10, 20, 30]`.",
+              "statement": "Nếu gọi `xoa_cuoi(a.copy())` ngay từ đầu thì `a` vẫn giữ nguyên `[10, 20, 30]`."
+            },
+            {
+              "id": "d",
+              "text": "Hàm `xoa_cuoi` trả về số `30`.",
+              "statement": "Hàm `xoa_cuoi` trả về số `30`."
+            }
+          ]
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "question": "Cho `def f(a, b=2, c=1): return (a + b) * c`. Giá trị của `f(3) + f(2, c=4)` bằng bao nhiêu?"
+        },
+        {
+          "id": 2,
+          "question": "Cho `def gt_dt(x, y): return x * 3 + y`. Giá trị của `gt_dt(y=5, x=4)` là bao nhiêu?"
+        },
+        {
+          "id": 3,
+          "question": "Cho `def tong(*a): return sum(a)`. Giá trị của `tong(5, 10, 15, 20)` là bao nhiêu?"
+        },
+        {
+          "id": 4,
+          "question": "Cho `def giam_gia(gia, pt=20): return int(gia * (100 - pt) / 100)`. Giá trị `giam_gia(50000)` là bao nhiêu?"
+        }
+      ]
+    }
+  }
+}

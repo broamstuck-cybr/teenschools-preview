@@ -1,0 +1,360 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 62,
+    "number": 13,
+    "number_label": "Đề số 13",
+    "lesson_type": "mock_exam",
+    "chapter_index": 0,
+    "category": "ÔN TẬP HỌC KỲ 1",
+    "title": "Đề ôn tập Cuối kỳ 1 - Vật lý 10 - Đề số 13",
+    "subtitle": "28 câu chuẩn Bộ GD&ĐT (40% Biết • 30% Hiểu • 30% Vận dụng) — 50 phút",
+    "theory_sections": [],
+    "method_types": [],
+    "sample_exercises": [],
+    "practice_exercises": [],
+    "homework": {
+      "essay_exercises": [],
+      "exam": null
+    },
+    "exam": {
+      "title": "Đề ôn tập Cuối kỳ 1 - Vật lý 10 - Đề số 13",
+      "time_limit_minutes": 50,
+      "mcq_points_per_question": 0.25,
+      "short_points_per_question": 0.25,
+      "mcq_questions": [
+        {
+          "level": "Nhận biết",
+          "question": "Hoạt động nào sau đây trong phòng thực hành Vật lí là KHÔNG an toàn?",
+          "options": [
+            "Thổi trực tiếp bằng miệng để tắt ngọn lửa đèn cồn.",
+            "Đeo găng tay cách nhiệt khi làm thí nghiệm với vật có nhiệt độ cao.",
+            "Ngắt nguồn điện trước khi lắp ráp hoặc tháo nối thiết bị điện.",
+            "Để các chất dễ cháy cách xa mạch điện thí nghiệm."
+          ],
+          "id": 1
+        },
+        {
+          "id": 102,
+          "question": "Đo đường kính một viên bi ba lần được $20{,}1\\text{ mm}$; $20{,}7\\text{ mm}$; $20{,}4\\text{ mm}$. Sai số tuyệt đối trung bình của ba lần đo bằng",
+          "options": [
+            "$0{,}2\\text{ mm}$.",
+            "$0{,}3\\text{ mm}$.",
+            "$0{,}1\\text{ mm}$.",
+            "$0{,}6\\text{ mm}$."
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 3,
+          "level": "Nhận biết",
+          "question": "Đại lượng nào sau đây thể hiện mức độ chính xác của một phép đo trực quan nhất?",
+          "options": [
+            "Độ chia nhỏ nhất của thước.",
+            "Số lần thực hiện phép đo.",
+            "Sai số tỉ đối $\\delta A$.",
+            "Giá trị trung bình $\\bar{A}$."
+          ]
+        },
+        {
+          "id": 4,
+          "level": "Nhận biết",
+          "question": "Sai số dụng cụ $\\Delta A_{dc}$ thông thường được quy ước lấy bằng",
+          "options": [
+            "gấp 10 lần độ chia nhỏ nhất.",
+            "luôn luôn bằng 0.",
+            "bằng giá trị trung bình của đại lượng đo.",
+            "nửa độ chia nhỏ nhất hoặc một độ chia nhỏ nhất trên dụng cụ đo."
+          ]
+        },
+        {
+          "id": 5,
+          "level": "Hiểu",
+          "question": "Để xác định vị trí của tàu thuyền trên biển khơi mênh mông, hệ quy chiếu chuẩn quốc tế sử dụng là gì?",
+          "options": [
+            "Kinh độ và vĩ độ địa lí kết hợp máy đo độ cao và thời gian GPS.",
+            "Khoảng cách đến ngọn hải đăng gần nhất bằng mắt thường.",
+            "Màu sắc của nước biển.",
+            "Hướng gió mùa Tây Nam."
+          ]
+        },
+        {
+          "id": 6,
+          "level": "Vận dụng",
+          "question": "Một chiếc xe đồ chơi chuyển động trên sàn nhà: đi sang phải $40\\text{ cm}$, sau đó đi ngược sang trái $40\\text{ cm}$. Tọa độ cuối cùng của xe so với điểm xuất phát là",
+          "options": [
+            "$-40\\text{ cm}$.",
+            "$0\\text{ cm}$.",
+            "$40\\text{ cm}$.",
+            "$80\\text{ cm}$."
+          ]
+        },
+        {
+          "id": 7,
+          "level": "Nhận biết",
+          "question": "Một canô có vận tốc đối với nước là $17\\text{ km/h}$, vận tốc dòng nước là $3\\text{ km/h}$. Nếu canô đi ngược dòng từ B về A cách nhau $40\\text{ km}$ thì thời gian đi hết quãng đường là:",
+          "options": [
+            "$3{,}5\\text{ h}$.",
+            "$4\\text{ h}$.",
+            "$2{,}86\\text{ h}$.",
+            "$2\\text{ h}$."
+          ]
+        },
+        {
+          "id": 108,
+          "question": "Đồ thị độ dịch chuyển – thời gian của một vật là đoạn thẳng nối điểm $(0\\text{ s};\\ 2\\text{ m})$ với điểm $(5\\text{ s};\\ 17\\text{ m})$. Vận tốc của vật bằng",
+          "options": [
+            "$15\\text{ m/s}$.",
+            "$3\\text{ m/s}$.",
+            "$4\\text{ m/s}$.",
+            "$3{,}5\\text{ m/s}$."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 109,
+          "question": "Theo phương thẳng đứng, chuyển động của vật ném ngang (bỏ qua sức cản không khí) là",
+          "options": [
+            "thẳng chậm dần đều.",
+            "đứng yên.",
+            "rơi tự do.",
+            "thẳng đều."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 110,
+          "question": "Trong thí nghiệm đo gia tốc rơi tự do, vật rơi không vận tốc đầu quãng đường $0{,}441\\text{ m}$ trong $0{,}3\\text{ s}$. Gia tốc rơi tự do thu được từ số liệu này bằng",
+          "options": [
+            "$9{,}8\\text{ m/s}^2$.",
+            "$4{,}9\\text{ m/s}^2$.",
+            "$2{,}94\\text{ m/s}^2$.",
+            "$10{,}8\\text{ m/s}^2$."
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "level": "Hiểu",
+          "question": "Cho đồ thị độ dịch chuyển – thời gian ($d - t$) của một người đi xe đạp trên đường thẳng như hình vẽ. Tốc độ của xe đạp trong khoảng thời gian từ $t = 4\\text{ s}$ đến $t = 6\\text{ s}$ bằng",
+          "image": "assets/vatly10/ck1/ck1_svg_dt_1.svg?v=1798279507",
+          "options": [
+            "$15\\text{ m/s}$.",
+            "$0\\text{ m/s}$.",
+            "$5\\text{ m/s}$.",
+            "$10\\text{ m/s}$."
+          ],
+          "id": 11
+        },
+        {
+          "id": 112,
+          "question": "Hai xe xuất phát cùng lúc từ hai điểm cách nhau $150\\text{ km}$, chạy ngược chiều đến gặp nhau với tốc độ không đổi $55\\text{ km/h}$ và $45\\text{ km/h}$. Thời gian từ lúc xuất phát đến lúc gặp nhau bằng",
+          "options": [
+            "$1{,}5\\text{ h}$.",
+            "$3{,}36\\text{ h}$.",
+            "$2{,}75\\text{ h}$.",
+            "$15\\text{ h}$."
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "level": "Nhận biết",
+          "question": "Chuyển động ném ngang (bỏ qua sức cản không khí) là sự tổng hợp của hai chuyển động thành phần vuông góc nhau, gồm",
+          "options": [
+            "chuyển động thẳng đều theo phương ngang và rơi tự do theo phương thẳng đứng.",
+            "rơi tự do theo phương ngang và thẳng đều theo phương thẳng đứng.",
+            "hai chuyển động thẳng đều theo hai phương.",
+            "hai chuyển động nhanh dần đều có gia tốc bằng nhau."
+          ],
+          "id": 13
+        },
+        {
+          "id": 14,
+          "level": "Vận dụng",
+          "question": "Một vật được ném ngang với vận tốc ban đầu $v_0 = 20\\text{ m/s}$ từ độ cao $h = 45\\text{ m}$ ($g = 10\\text{ m/s}^2$, bỏ qua ma sát không khí). Tầm bay xa của vật là:",
+          "options": [
+            "120 m",
+            "60 m",
+            "900 m",
+            "30 m"
+          ]
+        },
+        {
+          "id": 115,
+          "question": "Hai lực đồng quy vuông góc với nhau có độ lớn $5\\text{ N}$ và $12\\text{ N}$. Hợp lực của chúng có độ lớn bằng",
+          "options": [
+            "$13\\text{ N}$.",
+            "$12\\text{ N}$.",
+            "$7\\text{ N}$.",
+            "$17\\text{ N}$."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "level": "Hiểu",
+          "question": "Cho hai lực đồng quy $\\vec{F}_1$ và $\\vec{F}_2$ có cùng độ lớn $F_1 = F_2 = 30\\text{ N}$, góc hợp bởi hai vectơ lực là $120^\\circ$. Độ lớn của hợp lực bằng",
+          "options": [
+            "$30\\sqrt{2}\\text{ N}$.",
+            "$15\\sqrt{3}\\text{ N}$.",
+            "60 N.",
+            "30 N."
+          ],
+          "id": 16
+        },
+        {
+          "id": 117,
+          "question": "Một ngẫu lực gồm hai lực có cùng độ lớn $6\\text{ N}$, khoảng cách giữa hai giá là $20\\text{ cm}$. Moment của ngẫu lực bằng",
+          "options": [
+            "$120\\text{ N·m}$.",
+            "$0{,}6\\text{ N·m}$.",
+            "$1{,}2\\text{ N·m}$.",
+            "$2{,}4\\text{ N·m}$."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 18,
+          "level": "Nhận biết",
+          "question": "Hai hòn bi A và B va chạm trực diện với nhau. Bi A tác dụng lên bi B một lực có độ lớn 185 N. Theo Định luật 3 Newton, bi B tác dụng ngược lại lên bi A một phản lực có độ lớn:",
+          "options": [
+            "92,5 N",
+            "185 N",
+            "0 N",
+            "370 N"
+          ]
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 101,
+          "level": "Nhận biết",
+          "question": "Khi làm việc với hoá chất, nguồn nhiệt và dụng cụ thuỷ tinh:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Có thể đặt chai cồn cạnh ngọn lửa nếu đã đậy nắp."
+            },
+            {
+              "id": "b",
+              "text": "Dụng cụ thuỷ tinh vỡ phải được thu gom bằng chổi và hót rác."
+            },
+            {
+              "id": "c",
+              "text": "Không được ăn uống trong phòng thí nghiệm."
+            },
+            {
+              "id": "d",
+              "text": "Khi đun nóng ống nghiệm, nên hướng miệng ống về phía mình để dễ quan sát."
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "level": "Hiểu",
+          "question": "Một con thuyền chạy qua một con sông rộng $240\\text{ m}$. Vận tốc của thuyền so với nước là $4\\text{ m/s}$ hướng vuông góc với bờ sông; nước chảy xuôi dòng với vận tốc $3\\text{ m/s}$. Xét các phát biểu sau:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Độ lớn vận tốc của thuyền so với bờ sông là $5\\text{ m/s}$."
+            },
+            {
+              "id": "b",
+              "text": "Thời gian thuyền sang tới bờ bên kia là $48\\text{ s}$."
+            },
+            {
+              "id": "c",
+              "text": "Thuyền bị nước cuốn trôi lệch xuống hạ lưu một đoạn $180\\text{ m}$ so với điểm đối diện bên kia bờ."
+            },
+            {
+              "id": "d",
+              "text": "Tổng quãng đường thực tế thuyền đi được so với bờ sông là $300\\text{ m}$."
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "level": "Hiểu",
+          "question": "Lực kế hoặc thiết bị đo gia tốc cho biết một vật khối lượng $m = 4\\text{ kg}$ đang chịu đồng thời hai lực $\\vec{F}_1$ và $\\vec{F}_2$ cùng phương với độ lớn $F_1 = 10\\text{ N}$, $F_2 = 18\\text{ N}$.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Nếu $\\vec{F}_1$ và $\\vec{F}_2$ cùng chiều thì hợp lực có độ lớn $28\\text{ N}$."
+            },
+            {
+              "id": "b",
+              "text": "Nếu $\\vec{F}_1$ và $\\vec{F}_2$ ngược chiều thì gia tốc của vật có độ lớn $2\\text{ m/s}^2$."
+            },
+            {
+              "id": "c",
+              "text": "Hợp lực của hai lực trên có thể đạt độ lớn $6\\text{ N}$ nếu điều chỉnh góc hợp bởi hai lực."
+            },
+            {
+              "id": "d",
+              "text": "Vectơ gia tốc của vật luôn cùng hướng với hợp lực $\\vec{F} = \\vec{F}_1 + \\vec{F}_2$."
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "level": "Vận dụng",
+          "question": "Đồ thị vận tốc – thời gian ($v - t$) của một vật chuyển động thẳng được cho như hình vẽ. Xét các nhận định sau:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Từ $t = 0$ đến $t = 5\\text{ s}$, vật chuyển động thẳng nhanh dần đều."
+            },
+            {
+              "id": "b",
+              "text": "Từ $t = 5\\text{ s}$ đến $t = 10\\text{ s}$, gia tốc của vật bằng $0\\text{ m/s}^2$."
+            },
+            {
+              "id": "c",
+              "text": "Biết trong giai đoạn $BC$ vật đi được $50\\text{ m}$, vận tốc của vật ở giai đoạn này là $5\\text{ m/s}$."
+            },
+            {
+              "id": "d",
+              "text": "Với vận tốc trên đoạn $BC$ bằng $10\\text{ m/s}$, tổng quãng đường vật đi được trong $15\\text{ s}$ là $100\\text{ m}$."
+            }
+          ],
+          "image": "assets/vatly10/ck1/ck1_vt_o_b_c_d_15s.png"
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 101,
+          "question": "Hai đoạn dây có chiều dài $l_1 = 30 \\pm 0{,}2\\text{ cm}$ và $l_2 = 45 \\pm 0{,}3\\text{ cm}$ được nối thẳng với nhau. Sai số tuyệt đối của tổng chiều dài bằng bao nhiêu $\\text{cm}$?",
+          "level": "Hiểu"
+        },
+        {
+          "id": 2,
+          "question": "Một robot di chuyển trên sàn nhà: đi thẳng $12\\text{ m}$ về phía trước, rẽ phải đi $5\\text{ m}$. Khoảng cách từ điểm xuất phát đến vị trí hiện tại của robot bằng bao nhiêu mét? (Nhập số nguyên)",
+          "unit": "m",
+          "level": "Nhận biết"
+        },
+        {
+          "level": "Vận dụng",
+          "question": "Một vật được thả rơi tự do không vận tốc đầu và chạm đất sau $2,4\\text{ s}$ tại nơi có $g = 9,8\\text{ m/s}^2$. Quãng đường vật rơi được trong $0,5\\text{ s}$ cuối trước khi chạm đất là bao nhiêu mét (làm tròn đến 1 chữ số thập phân)?",
+          "id": 3
+        },
+        {
+          "level": "Vận dụng",
+          "question": "Trong thí nghiệm đo gia tốc rơi tự do như hình bên, trụ thép rơi không vận tốc đầu qua quãng đường $s = 0,80\\text{ m}$ với thời gian hiển thị trên đồng hồ là $t = 0,40\\text{ s}$. Gia tốc rơi tự do đo được là bao nhiêu $\\text{m/s}^2$?",
+          "image": "assets/vatly10/ck1/ck1_svg_lab_roi_tu_do.svg?v=1798279507",
+          "id": 4
+        },
+        {
+          "id": 105,
+          "question": "Vật khối lượng $2{,}5\\text{ kg}$ chịu hợp lực có độ lớn $10\\text{ N}$. Gia tốc của vật có độ lớn bằng bao nhiêu $\\text{m/s}^2$?",
+          "level": "Hiểu"
+        },
+        {
+          "level": "Nhận biết",
+          "question": "Một ô tô khối lượng $1500\\text{ kg}$ chạy trên đường ngang chịu lực kéo không đổi $3000\\text{ N}$ (hình vẽ, bỏ qua mọi lực cản). Gia tốc của ô tô bằng bao nhiêu $\\text{m/s}^2$?",
+          "image": "assets/vatly10/ck1/ck1_svg_sa_dl2_3000.svg?v=1798279507",
+          "id": 6
+        }
+      ]
+    }
+  },
+  "media": null,
+  "pass_score": 7.5
+}

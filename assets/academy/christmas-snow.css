@@ -1,0 +1,27 @@
+/* Interactive Claude-Style Christmas Snowbank & Drag-to-Stack Snowman
+ * Auto-activates only when html[data-season="christmas"] (Admin seasonal theme).
+ * Clean modern layout: no wavy navbar strip, no static tab snowbars, no duplicate hero DOM snow.
+ */
+
+html:not([data-season="christmas"]) #xmasSnowCanvas {
+  display: none !important;
+}
+
+/* Hide legacy DOM snow particles during Christmas so only the smooth interactive canvas snow runs */
+html[data-season="christmas"] .hero .season-sky {
+  display: none !important;
+}
+
+/* Full-viewport transparent canvas (always pointer-events: none so links/buttons stay clickable) */
+#xmasSnowCanvas {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 48;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #xmasSnowCanvas { display: none !important; }
+}

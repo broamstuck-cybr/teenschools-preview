@@ -1,0 +1,154 @@
+{
+  "id": 20,
+  "code": "DSA20",
+  "category": "Chương 6: Cây, Đồ thị & Tổng hợp",
+  "title": "Đường đi ngắn nhất (Dijkstra) & Tổng hợp luyện thi",
+  "subtitle": "Kết hợp Đồ thị + `heapq` tìm đường đi ngắn nhất có trọng số không âm trong O((V + E) log V)",
+  "difficulty": "Nâng cao",
+  "visualizer": "dijkstra_graph",
+  "big_o": {
+    "best": "Dijkstra + heapq: O((V + E) log V)",
+    "average": "Không âm trọng số",
+    "worst": "O((V+E) log V)",
+    "space": "O(V + E)"
+  },
+  "objectives": [
+    "Hiểu rõ bản chất cấu trúc dữ liệu / thuật toán: Đường đi ngắn nhất (Dijkstra) & Tổng hợp luyện thi.",
+    "Cài đặt chuẩn bằng Python 3, phân tích độ phức tạp và vận dụng giải bài tập thực chiến."
+  ],
+  "theory_sections": [
+    {
+      "heading": "1. Kiến thức trọng tâm & Cài đặt Python",
+      "content": "**Thuật toán Dijkstra** kết hợp hàng đợi ưu tiên `heapq`:\n1. Khởi tạo `dist[start] = 0`, các đỉnh khác `INF`, đẩy `(0, start)` vào heap.\n2. Mỗi bước lấy đỉnh `(d, u)` có `d` nhỏ nhất; nếu `d > dist[u]` thì bỏ qua (lazy deletion).\n3. Thư giãn các cạnh kề `(u -> v, w)`: nếu `d + w < dist[v]`, cập nhật `dist[v]` và đẩy vào heap."
+    }
+  ],
+  "sample_code": "import heapq\nn, m = map(int, input().split())\nadj = [[] for _ in range(n + 1)]\nfor _ in range(m):\n    u, v, w = map(int, input().split())\n    adj[u].append((v, w))\nINF = 10**18\ndist = [INF] * (n + 1)\ndist[1] = 0\npq = [(0, 1)]\nwhile pq:\n    d, u = heapq.heappop(pq)\n    if d > dist[u]: continue\n    for v, w in adj[u]:\n        if d + w < dist[v]:\n            dist[v] = d + w\n            heapq.heappush(pq, (dist[v], v))\nprint(dist[n] if dist[n] < INF else -1)",
+  "sample_stdin": "4 4\n1 2 2\n2 4 3\n1 3 1\n3 4 10",
+  "exercises": [
+    {
+      "title": "Bài 20.1: Đường đi ngắn nhất từ 1 đến N (Dijkstra)",
+      "level": "Nâng cao",
+      "statement": "Cho đồ thị có hướng gồm N đỉnh (1..N) và M cạnh có trọng số không âm. Tìm độ dài đường đi ngắn nhất từ đỉnh 1 đến đỉnh N (in -1 nếu không đến được).",
+      "input_desc": "Dòng 1: N, M. M dòng sau: u v w.",
+      "output_desc": "Độ dài đường đi ngắn nhất hoặc -1.",
+      "constraints": "Chuẩn Python 3 • Giới hạn 2.5s",
+      "starter_code": "import heapq\nn, m = map(int, input().split())\n",
+      "hints": [
+        "Dùng `pq = [(0, 1)]`, `dist = [10**18] * (n + 1)`, `dist[1] = 0`.",
+        "Nhớ kiểm tra `if d > dist[u]: continue` để không duyệt lại đỉnh cũ."
+      ],
+      "test_cases": [
+        {
+          "input": "4 4\n1 2 2\n2 4 3\n1 3 1\n3 4 10",
+          "expected": "5",
+          "label": "Test mẫu 1",
+          "hidden": false
+        },
+        {
+          "input": "3 1\n1 2 5",
+          "expected": "-1",
+          "label": "Test mẫu 2",
+          "hidden": false
+        },
+        {
+          "input": "3 3\n1 2 1\n2 3 2\n1 3 10",
+          "expected": "3",
+          "label": "Test ẩn 1",
+          "hidden": true
+        },
+        {
+          "input": "1 0",
+          "expected": "0",
+          "label": "Test ẩn 2",
+          "hidden": true
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "mcq_points_per_question": 0.5,
+    "short_points_per_question": 1,
+    "mcq_questions": [
+      {
+        "id": 1,
+        "question": "Trọng tâm kiến thức của bài \"Đường đi ngắn nhất (Dijkstra) & Tổng hợp luyện thi\" gắn với độ phức tạp trung bình nào?",
+        "options": [
+          "Không âm trọng số",
+          "O(N!)",
+          "O(2^(N²))",
+          "O(N⁴)"
+        ],
+        "level": "Biết"
+      },
+      {
+        "id": 2,
+        "question": "Cấu trúc / kỹ thuật chính được nhấn mạnh trong bài \"Đường đi ngắn nhất (Dijkstra) & Tổng hợp luyện thi\" là gì?",
+        "options": [
+          "Dijkstra",
+          "Bubble Sort",
+          "In ấn thuần túy",
+          "Không liên quan thuật toán"
+        ],
+        "level": "Biết"
+      },
+      {
+        "id": 3,
+        "question": "Khi chạy mã Python trên bộ test lớn, yếu tố nào quyết định tránh lỗi TLE?",
+        "options": [
+          "Chọn đúng cấu trúc dữ liệu và thuật toán tối ưu độ phức tạp",
+          "Đặt tên biến ngắn",
+          "Xóa comment",
+          "Viết trên 1 dòng"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 4,
+        "question": "Phát biểu nào đúng nhất về bộ nhớ sử dụng của bài \"Đường đi ngắn nhất (Dijkstra) & Tổng hợp luyện thi\"?",
+        "options": [
+          "O(V + E)",
+          "Luôn là O(2^N)",
+          "Không dùng RAM",
+          "Luôn lớn hơn 10GB"
+        ],
+        "level": "Hiểu"
+      }
+    ],
+    "true_false_questions": [
+      {
+        "id": 1,
+        "question": "Đánh giá đúng/sai về bài \"Đường đi ngắn nhất (Dijkstra) & Tổng hợp luyện thi\":",
+        "items": [
+          {
+            "id": "a",
+            "text": "Có thể cài đặt hiệu quả trực tiếp bằng thư viện chuẩn Python 3.",
+            "statement": "Có thể cài đặt hiệu quả trực tiếp bằng thư viện chuẩn Python 3."
+          },
+          {
+            "id": "b",
+            "text": "Cần phân tích độ phức tạp trước khi code để đảm bảo vượt qua bộ test giới hạn thời gian.",
+            "statement": "Cần phân tích độ phức tạp trước khi code để đảm bảo vượt qua bộ test giới hạn thời gian."
+          },
+          {
+            "id": "c",
+            "text": "Chỉ cần chạy đúng với 1 test mẫu nhỏ là chắc chắn đúng với mọi test biên và test lớn.",
+            "statement": "Chỉ cần chạy đúng với 1 test mẫu nhỏ là chắc chắn đúng với mọi test biên và test lớn."
+          },
+          {
+            "id": "d",
+            "text": "Trực quan hóa từng bước chạy giúp phát hiện lỗi logic nhanh hơn.",
+            "statement": "Trực quan hóa từng bước chạy giúp phát hiện lỗi logic nhanh hơn."
+          }
+        ]
+      }
+    ],
+    "short_answer_questions": [
+      {
+        "id": 1,
+        "question": "Từ khóa tiếng Anh cốt lõi đại diện cho bài học này là gì? (Gợi ý: Dijkstra)",
+        "unit": ""
+      }
+    ]
+  },
+  "homework": "Vận dụng kiến thức bài \"Đường đi ngắn nhất (Dijkstra) & Tổng hợp luyện thi\" để giải thêm 2 bài luyện tập mở rộng trên lớp hoặc đề thi Tin học trẻ tương ứng."
+}

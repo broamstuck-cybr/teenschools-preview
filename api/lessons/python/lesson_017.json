@@ -1,0 +1,874 @@
+{
+  "id": 17,
+  "slug": "on-tap-tong-hop-lap-trinh-python-co-ban",
+  "number": "17",
+  "title": "Ôn tập tổng hợp lập trình Python cơ bản",
+  "subtitle": "Bản đồ kiến thức 5 chương, tổng hợp kĩ năng xử lí dữ liệu – hàm – gỡ lỗi và bài toán tổng kết khóa học",
+  "category": "CHƯƠNG 5: GỠ LỖI, KIỂM THỬ & TỔNG HỢP",
+  "sgk_ref": "SGK Tin học 10 KNTT – Bài 32 (tr. 155)",
+  "xp": 100,
+  "summary": "Hệ thống hóa toàn bộ 17 bài học qua bản đồ 5 chương, củng cố kết nối giữa kiểu dữ liệu, cấu trúc điều khiển, danh sách/xâu, hàm & phạm vi biến, và thực hành 5 bài toán tổng hợp chuẩn đầu ra khóa Python Cơ bản.",
+  "objectives": {
+    "knowledge": [
+      "Hệ thống hóa đầy đủ kiến thức 5 chương: Nền tảng & Vào-Ra, Cấu trúc điều khiển, Danh sách & Xâu, Hàm & Phạm vi biến, Gỡ lỗi & Kiểm thử."
+    ],
+    "skills": [
+      "Vận dụng linh hoạt nhiều kiến thức cùng lúc để giải trọn vẹn các bài toán tổng hợp thực tế đạt 100% test case."
+    ],
+    "attitude": [
+      "Tự tin hoàn thành khóa Python Cơ bản và sẵn sàng tiến lên Python Nâng cao, Thuật toán và AI."
+    ]
+  },
+  "theory_sections": [
+    {
+      "heading": "1. Bản đồ tư duy tổng hợp 5 Chương Khóa học Python Cơ bản",
+      "content": "<p class=\"leading-relaxed\">Chúc mừng bạn đã đi trọn hành trình <strong>17 bài học Lập trình Python Cơ bản</strong>! Hãy cùng nhìn lại bức tranh tổng thể 5 chương để kết nối mọi mảnh ghép kiến thức:</p><figure class=\"my-4 p-3 rounded-2xl bg-slate-950/90 border border-slate-800/90 text-center\"><img src=\"assets/images/python/hinh_py_b17.svg\" alt=\"Hình 17.1: Bản đồ tổng hợp 5 Chương – Khóa học Lập trình Python Cơ bản\" class=\"mx-auto rounded-xl max-w-full shadow-lg\" loading=\"lazy\"><figcaption class=\"caption-text italic text-slate-400 mt-2\">Hình 17.1: Bản đồ tổng hợp 5 Chương – Khóa học Lập trình Python Cơ bản</figcaption></figure>"
+    },
+    {
+      "heading": "2. Bảng tra cứu nhanh cú pháp vàng cần ghi nhớ",
+      "content": "<div class=\"overflow-x-auto\"><table class=\"w-full text-sm text-left\"><thead><tr class=\"bg-slate-900 text-sky-300\"><th>Chủ đề</th><th>Cú pháp cốt lõi</th><th>Điểm cần tránh sai</th></tr></thead><tbody><tr><td>Vào – Ra</td><td><code>int(input())</code>, <code>map(int, input().split())</code></td><td><code>input()</code> luôn trả <code>str</code></td></tr><tr><td>Điều khiển</td><td><code>if/elif/else</code>, <code>for i in range(...)</code>, <code>while</code></td><td>Thiếu <code>:</code>, quên cập nhật biến trong <code>while</code></td></tr><tr><td>List &amp; Str</td><td><code>append/pop/sort</code>, <code>find/split/join</code></td><td><code>str</code> bất biến; <code>a.sort()</code> trả <code>None</code></td></tr><tr><td>Hàm &amp; Scope</td><td><code>def f(a, b=0): return ...</code>, <code>global</code></td><td>Tham số mặc định sau bắt buộc; tránh <code>UnboundLocalError</code></td></tr><tr><td>Kiểm thử</td><td><code>try...except</code>, test biên <code>0, 1, âm, rỗng</code></td><td>Khởi tạo <code>max=a[0]</code>, xóa list bằng tạo list mới</td></tr></tbody></table></div>",
+      "code_sample": "# Tổng hợp 5 chương: Chuẩn hóa dữ liệu & phân tích thống kê nhanh\ndef phan_tich_day(raw):\n    so = []\n    for t in raw.replace(\",\", \" \").split():\n        try:\n            so.append(int(t))\n        except ValueError:\n            pass\n    if not so:\n        return 0, 0, None\n    return len(so), sum(so), max(so)\n\ndem, tong, lon_nhat = phan_tich_day(input())\nprint(f\"Hop le: {dem} | Tong: {tong} | Lon nhat: {lon_nhat}\")",
+      "sample_stdin": "12, abc, -5, 28, err, 15\n",
+      "sample_output": "Hop le: 4 | Tong: 50 | Lon nhat: 28"
+    }
+  ],
+  "practice": {
+    "code_samples": [
+      {
+        "title": "Code mẫu 1: Đếm tần suất từ trong đoạn văn chuẩn hóa",
+        "description": "Kết hợp xử lý xâu (lower, split), danh sách và hàm.",
+        "code": "def dem_tu_khoa(van_ban, tu_khoa):\n    words = van_ban.lower().split()\n    return words.count(tu_khoa.lower())\n\nvb = input()\ntk = input().strip()\nprint(f\"Tu '{tk}' xuat hien {dem_tu_khoa(vb, tk)} lan\")",
+        "sample_stdin": "Hoc Python that vui va Python rat de hoc\npython\n",
+        "output": "Tu 'python' xuat hien 2 lan"
+      },
+      {
+        "title": "Code mẫu 2: Lọc số đối xứng nguyên tố trong danh sách",
+        "description": "Kết hợp 2 hàm độc lập la_snt() và la_doi_xung().",
+        "code": "def la_snt(n):\n    if n < 2: return False\n    for i in range(2, int(n ** 0.5) + 1):\n        if n % i == 0: return False\n    return True\n\ndef la_doi_xung(n):\n    s = str(n)\n    return s == s[::-1]\n\na = list(map(int, input().split()))\nprint(*[x for x in a if la_snt(x) and la_doi_xung(x)])",
+        "sample_stdin": "2 11 13 17 101 121 131 151\n",
+        "output": "2 11 101 131 151"
+      }
+    ],
+    "exercises": [
+      {
+        "id": 1,
+        "level": "Mức 1 (Nhận biết)",
+        "title": "Bài 1: Tổng hợp Vào-Ra & Danh sách — Thống kê cơ bản",
+        "description": "Nhập 1 dòng gồm các số nguyên cách nhau bởi dấu phẩy (ví dụ `4, 9, -2, 15`). Tách các số, tính và in 3 dòng: tổng, giá trị lớn nhất và giá trị nhỏ nhất.",
+        "sample_input": "4, 9, -2, 15",
+        "sample_output": "26\n15\n-2",
+        "starter_code": "s = input()\n# Tách bằng split(\",\"), ép int cho từng phần tử:\n",
+        "hint": "a = [int(x) for x in s.split(\",\")]; in sum(a), max(a), min(a).",
+        "test_cases": [
+          {
+            "input": "4, 9, -2, 15\n",
+            "expected": "26\n15\n-2"
+          },
+          {
+            "input": "-10, -3, -7\n",
+            "expected": "-20\n-3\n-10"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "level": "Mức 2 (Thông hiểu)",
+        "title": "Bài 2: Tổng hợp Xâu & Chuẩn hóa — Tạo tên tài khoản học sinh",
+        "description": "Nhập họ tên đầy đủ của học sinh (có thể lộn xộn hoa/thường và dấu cách) trên dòng 1, năm sinh trên dòng 2. Tạo mã tài khoản theo quy tắc: `tên viết thường + các chữ cái đầu của họ đệm (viết thường) + 2 chữ số cuối năm sinh`. Ví dụ `  Nguyen   Van   An ` sinh `2010` → `annv10`.",
+        "sample_input": "  Nguyen   Van   An \n2010",
+        "sample_output": "annv10",
+        "starter_code": "ho_ten = input()\nnam = input().strip()\n# Tách từ: ten = w[-1].lower(); chu_dau = \"\".join(x[0].lower() for x in w[:-1])\n",
+        "hint": "w = ho_ten.lower().split(); print(w[-1] + \"\".join(x[0] for x in w[:-1]) + nam[-2:])",
+        "test_cases": [
+          {
+            "input": "  Nguyen   Van   An \n2010\n",
+            "expected": "annv10"
+          },
+          {
+            "input": "Tran Thi Mai Linh\n2009\n",
+            "expected": "linhttm09"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "level": "Mức 3 (Vận dụng thấp)",
+        "title": "Bài 3: Tổng hợp Vòng lặp & Hàm — Tìm các số nguyên tố đối xứng",
+        "description": "Nhập 2 số nguyên dương `L` và `R` trên 1 dòng. In tất cả các số trong đoạn `[L, R]` vừa là SỐ NGUYÊN TỐ vừa là SỐ ĐỐI XỨNG (cách nhau 1 dấu cách; nếu không có in `KHONG CO`).",
+        "sample_input": "10 150",
+        "sample_output": "11 101 131",
+        "starter_code": "def la_snt(n):\n    if n < 2: return False\n    for i in range(2, int(n ** 0.5) + 1):\n        if n % i == 0: return False\n    return True\n\nL, R = map(int, input().split())\n# Lọc các số vừa là SNT vừa thỏa str(x) == str(x)[::-1]:\n",
+        "hint": "kq = [x for x in range(L, R + 1) if la_snt(x) and str(x) == str(x)[::-1]]",
+        "test_cases": [
+          {
+            "input": "10 150\n",
+            "expected": "11 101 131"
+          },
+          {
+            "input": "12 100\n",
+            "expected": "KHONG CO"
+          },
+          {
+            "input": "1 12\n",
+            "expected": "2 3 5 7 11"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "level": "Mức 4 (Vận dụng)",
+        "title": "Bài 4: Tổng hợp Gỡ lỗi & Xử lí dữ liệu — Tính điểm trung bình loại bỏ điểm nhiễu",
+        "description": "Nhập 1 dòng chứa các chuỗi điểm lẫn cả dữ liệu rác hoặc điểm ngoài đoạn `[0, 10]` (ví dụ `8.5 abc -2 9.0 12 7.5`). Dùng `try ... except ValueError` lọc lấy các điểm thực hợp lệ nằm trong `[0, 10]`, in dòng 1 là số lượng điểm hợp lệ, dòng 2 là trung bình cộng làm tròn 2 chữ số (nếu không có điểm hợp lệ in `0` và `KHONG CO`).",
+        "sample_input": "8.5 abc -2 9.0 12 7.5",
+        "sample_output": "3\n8.33",
+        "starter_code": "tokens = input().split()\n# Lọc các số thực hợp lệ thỏa 0 <= d <= 10:\n",
+        "hint": "Trong try: d = float(t); nếu 0 <= d <= 10 thì thêm vào ds.",
+        "test_cases": [
+          {
+            "input": "8.5 abc -2 9.0 12 7.5\n",
+            "expected": "3\n8.33"
+          },
+          {
+            "input": "err -5 15\n",
+            "expected": "0\nKHONG CO"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "level": "Mức 5 (Vận dụng cao)",
+        "title": "Bài 5: Tổng kết khóa học — Xếp hạng Top 3 học sinh lớp học",
+        "description": "Dòng 1 nhập `n >= 3`. `n` dòng sau mỗi dòng có dạng `Ho Ten;DiemToan;DiemTin`. Điểm trung bình = `(DiemToan + DiemTin) / 2`. Hãy chuẩn hóa họ tên, sắp xếp học sinh theo điểm trung bình GIẢM DẦN (nếu cùng điểm giữ nguyên thứ tự nhập), và in Top 3 học sinh theo mẫu `1. Ten - XX.XX` (3 dòng).",
+        "sample_input": "4\nnguyen an;8.0;9.0\ntran binh;9.5;9.5\nle chi;7.0;8.0\npham dung;9.0;9.0",
+        "sample_output": "1. Tran Binh - 9.50\n2. Pham Dung - 9.00\n3. Nguyen An - 8.50",
+        "starter_code": "n = int(input())\nds = []\n# Đọc n dòng, tính tb, sắp xếp giảm dần theo tb (sort ổn định của Python giữ thứ tự nhập):\n",
+        "hint": "ds.sort(key=lambda item: item[1], reverse=True); duyệt top 3 in `f\"{i+1}. {ten} - {tb:.2f}\"`.",
+        "test_cases": [
+          {
+            "input": "4\nnguyen an;8.0;9.0\ntran binh;9.5;9.5\nle chi;7.0;8.0\npham dung;9.0;9.0\n",
+            "expected": "1. Tran Binh - 9.50\n2. Pham Dung - 9.00\n3. Nguyen An - 8.50"
+          },
+          {
+            "input": "3\nan;8;8\nbinh;8;8\nchi;9;9\n",
+            "expected": "1. Chi - 9.00\n2. An - 8.00\n3. Binh - 8.00"
+          }
+        ]
+      }
+    ]
+  },
+  "exam": {
+    "mcq_questions": [
+      {
+        "id": 1,
+        "question": "Tổng kết Chương 1: Kết quả của đoạn mã sau khi nhập `12` và `5` là gì?\n```python\na = int(input())\nb = int(input())\nprint(a // b, a % b, sep=\":\")\n```",
+        "options": [
+          "2 2",
+          "12:5",
+          "2:2",
+          "2.4:2"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 2,
+        "question": "Tổng kết Chương 1: Trong các tên biến sau, tên nào HỢP LỆ trong Python?",
+        "options": [
+          "10_tong_diem",
+          "return",
+          "_tong_diem_10",
+          "tong-diem"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 3,
+        "question": "Tổng kết Chương 1: Kiểu dữ liệu trả về của `input()` và của phép chia `/` lần lượt là gì?",
+        "options": [
+          "float và int",
+          "str và float",
+          "int và float",
+          "str và int"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 4,
+        "question": "Tổng kết Chương 2: Cho `x = 12`. Đoạn mã:\n```python\nif x % 4 == 0 and x % 6 == 0:\n    kq = 1\nelif x % 4 == 0:\n    kq = 2\nelse:\n    kq = 3\n```gán giá trị nào cho `kq`?",
+        "options": [
+          "12",
+          "2",
+          "3",
+          "1"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 5,
+        "question": "Tổng kết Chương 2: Vòng lặp `for i in range(10, 1, -3):` gán cho `i` những giá trị nào?",
+        "options": [
+          "10, 7, 4, 1",
+          "10, 7, 4",
+          "10, 8, 6, 4, 2",
+          "1, 4, 7, 10"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 6,
+        "question": "Tổng kết Chương 2: Đoạn mã:\n```python\ns, i = 0, 1\nwhile i <= 5:\n    if i == 3:\n        i += 1\n        continue\n    s += i\n    i += 1\nprint(s)\n```in ra bao nhiêu?",
+        "options": [
+          "12",
+          "3",
+          "6",
+          "15"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 7,
+        "question": "Tổng kết Chương 3: Cho `a = [2, 4, 6, 8, 10]`. Giá trị của `a[1] + a[-2]` là bao nhiêu?",
+        "options": [
+          "14",
+          "16",
+          "12",
+          "10"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 8,
+        "question": "Tổng kết Chương 3: Cho `a = [3, 1, 4]`. Sau hai lệnh `a.append(2)` và `a.sort()`, phần tử `a[1]` là số mấy?",
+        "options": [
+          "1",
+          "2",
+          "4",
+          "3"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 9,
+        "question": "Tổng kết Chương 3: Sự khác biệt cốt lõi giữa `list` và `str` trong Python là gì?",
+        "options": [
+          "`list` không dùng được `len()`",
+          "`list` khả biến (sửa được trực tiếp `a[i] = ...`); `str` bất biến (không gán đè `s[i] = ...` được)",
+          "`str` không dùng được cắt lát `[:]`",
+          "`str` có thể chứa số nguyên còn `list` thì không"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 10,
+        "question": "Tổng kết Chương 3: Kết quả của `\"-\".join(\"  Hoc   Python  \".split())` là xâu nào?",
+        "options": [
+          "\"--Hoc---Python--\"",
+          "\"Hoc Python\"",
+          "[\"Hoc\", \"Python\"]",
+          "\"Hoc-Python\""
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 11,
+        "question": "Tổng kết Chương 3: Giá trị của `\"TeenSchools\".find(\"Code\")` là bao nhiêu?",
+        "options": [
+          "0",
+          "Báo lỗi ValueError",
+          "False",
+          "-1"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 12,
+        "question": "Tổng kết Chương 4: Cho hàm `def f(a, b=3): return a * b + 1`. Giá trị của `f(4) + f(2, 5)` là bao nhiêu?",
+        "options": [
+          "24",
+          "11",
+          "22",
+          "13"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 13,
+        "question": "Tổng kết Chương 4: Đoạn mã:\n```python\nx = 10\ndef doi():\n    x = 50\ndoi()\nprint(x)\n```in ra kết quả nào?",
+        "options": [
+          "50",
+          "Báo lỗi UnboundLocalError",
+          "10",
+          "None"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 14,
+        "question": "Tổng kết Chương 4: Để thay đổi giá trị biến toàn cục `tong` ở bên trong hàm, ta phải khai báo lệnh nào trước khi gán?",
+        "options": [
+          "import tong",
+          "return tong",
+          "global tong",
+          "local tong"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 15,
+        "question": "Tổng kết Chương 4: Một hàm không có lệnh `return` (chỉ có `print`) khi gán `kq = ten_ham()` thì `kq` nhận giá trị nào?",
+        "options": [
+          "\"\"",
+          "None",
+          "0",
+          "True"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 16,
+        "question": "Tổng kết Chương 5: Lệnh `int(\"2026a\")` và lệnh `10 / 0` lần lượt phát sinh cặp mã lỗi nào?",
+        "options": [
+          "ValueError và ZeroDivisionError",
+          "NameError và ZeroDivisionError",
+          "TypeError và ValueError",
+          "SyntaxError và IndexError"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 17,
+        "question": "Tổng kết Chương 5: Lỗi `a = [1, 2, 3]; print(a[3])` và lỗi `\"5\" + 3` lần lượt là cặp mã lỗi nào?",
+        "options": [
+          "SyntaxError và TypeError",
+          "ValueError và NameError",
+          "IndexError và ValueError",
+          "IndexError và TypeError"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 18,
+        "question": "Tổng kết Chương 5: Loại lỗi nào KHÔNG bị trình thông dịch báo đỏ nhưng làm chương trình cho kết quả sai?",
+        "options": [
+          "Lỗi cú pháp (SyntaxError)",
+          "NameError",
+          "IndentationError",
+          "Lỗi lôgic (Logic Error)"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 19,
+        "question": "Tổng kết Chương 5: Để phát hiện lỗi khởi tạo sai `m = 0` trong hàm tìm số lớn nhất, nên chọn test case nào?",
+        "options": [
+          "Danh sách `[0, 5]`",
+          "Danh sách `[10, 20]`",
+          "Danh sách `[1, 2, 3]`",
+          "Danh sách toàn số âm, ví dụ `[-8, -2, -5]`"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 20,
+        "question": "Tổng kết Chương 5: Số `1` khi đưa vào chương trình kiểm tra số nguyên tố phải cho kết quả là gì?",
+        "options": [
+          "1",
+          "False (1 không phải số nguyên tố và không phải hợp số)",
+          "Báo lỗi",
+          "True"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 21,
+        "question": "Đoạn mã tổng hợp sau in ra số nào?\n```python\na = [1, 2, 3, 4, 5]\nprint(sum(x * x for x in a if x % 2 == 1))\n```",
+        "options": [
+          "9",
+          "55",
+          "35",
+          "20"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 22,
+        "question": "Đoạn mã tổng hợp sau in ra chuỗi nào?\n```python\ns = \"tin hoc 10\"\nw = s.split()\nprint(\"\".join(x[0].upper() for x in w))\n```",
+        "options": [
+          "TH1",
+          "T H 1",
+          "tin",
+          "TH10"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 23,
+        "question": "Trong đoạn mã:\n```python\ndef them(ds, x):\n    ds.append(x)\na = [1, 2]\nthem(a, 3)\nprint(len(a))\n```kết quả in ra là bao nhiêu?",
+        "options": [
+          "3",
+          "Báo lỗi",
+          "1",
+          "2"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 24,
+        "question": "Thứ tự nào đúng khi muốn nâng cao năng lực lập trình sau khóa học Python Cơ bản này?",
+        "options": [
+          "Vững nền tảng 5 chương → Luyện giải bài toán thuật toán (đệ quy, từ điển dict, tập hợp set, đọc ghi tệp) → Xây dựng dự án thực tế",
+          "Bỏ qua hàm và gỡ lỗi",
+          "Chỉ học thuộc lòng không gõ code",
+          "Không bao giờ cần dùng vòng lặp"
+        ],
+        "level": "Nhận biết"
+      }
+    ],
+    "true_false_questions": [
+      {
+        "id": 1,
+        "question": "Tổng ôn toàn diện 5 Chương Khóa học Lập trình Python Cơ bản:",
+        "context": "Tổng ôn toàn diện 5 Chương Khóa học Lập trình Python Cơ bản:",
+        "items": [
+          {
+            "id": "a",
+            "text": "Python là ngôn ngữ lập trình bậc cao, thông dịch, có kiểu dữ liệu động và phân biệt chữ hoa/thường.",
+            "statement": "Python là ngôn ngữ lập trình bậc cao, thông dịch, có kiểu dữ liệu động và phân biệt chữ hoa/thường."
+          },
+          {
+            "id": "b",
+            "text": "Cả `list` và `str` đều hỗ trợ chỉ số âm `-1`, hàm `len()` và phép cắt lát `[::-1]`.",
+            "statement": "Cả `list` và `str` đều hỗ trợ chỉ số âm `-1`, hàm `len()` và phép cắt lát `[::-1]`."
+          },
+          {
+            "id": "c",
+            "text": "Biến tạo bên trong thân hàm có phạm vi cục bộ và không truy cập được từ ngoài hàm.",
+            "statement": "Biến tạo bên trong thân hàm có phạm vi cục bộ và không truy cập được từ ngoài hàm."
+          },
+          {
+            "id": "d",
+            "text": "Trong Python, chương trình không có lỗi cú pháp và không có lỗi ngoại lệ thì chắc chắn 100% đúng kết quả.",
+            "statement": "Trong Python, chương trình không có lỗi cú pháp và không có lỗi ngoại lệ thì chắc chắn 100% đúng kết quả."
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "question": "Xét đoạn chương trình tổng hợp xử lí danh sách điểm:\n```python\ndef dem_dat(ds, chuan=7.5):\n    return sum(1 for x in ds if x >= chuan)\n\ndiem = [6.0, 7.5, 8.5, 9.0, 7.0]\nprint(dem_dat(diem))\nprint(dem_dat(diem, 8.0))\n```",
+        "context": "Xét đoạn chương trình tổng hợp xử lí danh sách điểm:\n```python\ndef dem_dat(ds, chuan=7.5):\n    return sum(1 for x in ds if x >= chuan)\n\ndiem = [6.0, 7.5, 8.5, 9.0, 7.0]\nprint(dem_dat(diem))\nprint(dem_dat(diem, 8.0))\n```",
+        "items": [
+          {
+            "id": "a",
+            "text": "Hàm `dem_dat` có 1 tham số bắt buộc (`ds`) và 1 tham số mặc định (`chuan=7.5`).",
+            "statement": "Hàm `dem_dat` có 1 tham số bắt buộc (`ds`) và 1 tham số mặc định (`chuan=7.5`)."
+          },
+          {
+            "id": "b",
+            "text": "Lệnh `print(dem_dat(diem))` in ra kết quả là `3`.",
+            "statement": "Lệnh `print(dem_dat(diem))` in ra kết quả là `3`."
+          },
+          {
+            "id": "c",
+            "text": "Lệnh `print(dem_dat(diem, 8.0))` in ra kết quả là `3`.",
+            "statement": "Lệnh `print(dem_dat(diem, 8.0))` in ra kết quả là `3`."
+          },
+          {
+            "id": "d",
+            "text": "Danh sách `diem` gốc không bị thay đổi sau khi gọi hàm `dem_dat`.",
+            "statement": "Danh sách `diem` gốc không bị thay đổi sau khi gọi hàm `dem_dat`."
+          }
+        ]
+      }
+    ],
+    "short_answer_questions": [
+      {
+        "id": 1,
+        "question": "Kết quả của biểu thức `(17 // 3) ** 2 + (17 % 3)` là bao nhiêu?"
+      },
+      {
+        "id": 2,
+        "question": "Đoạn mã sau in ra bao nhiêu?\n```python\na = [4, 7, 2, 9, 5]\na.sort()\nprint(a[1] + a[-1])\n```"
+      },
+      {
+        "id": 3,
+        "question": "Đoạn mã sau in ra bao nhiêu?\n```python\nx = 4\ndef f(k):\n    global x\n    x += k\nf(3)\nf(5)\nprint(x)\n```"
+      },
+      {
+        "id": 4,
+        "question": "Tổng các số nguyên tố nằm trong danh sách `[1, 2, 4, 5, 9, 11, 15]` bằng bao nhiêu?"
+      }
+    ]
+  },
+  "homework": {
+    "essay": [
+      {
+        "id": 1,
+        "title": "Bài 1: Nén chuỗi cơ bản (Run-Length Encoding)",
+        "description": "Nhập một xâu chỉ gồm chữ cái (ví dụ `aaabbc`). Nén các kí tự giống nhau đứng liền kề thành `kí_tự + số_lần` (`a3b2c1`).",
+        "question": "Nhập một xâu chỉ gồm chữ cái (ví dụ `aaabbc`). Nén các kí tự giống nhau đứng liền kề thành `kí_tự + số_lần` (`a3b2c1`).",
+        "sample_input": "aaabbc\n",
+        "sample_output": "a3b2c1",
+        "hint": "Duyệt xâu, đếm số kí tự giống nhau liên tiếp rồi ghép vào chuỗi kết quả."
+      },
+      {
+        "id": 2,
+        "title": "Bài 2: Tìm đoạn con liên tiếp tăng dần dài nhất",
+        "description": "Nhập danh sách số nguyên trên 1 dòng. Tìm và in ra độ dài của đoạn con liên tiếp tăng dần chặt dài nhất.",
+        "question": "Nhập danh sách số nguyên trên 1 dòng. Tìm và in ra độ dài của đoạn con liên tiếp tăng dần chặt dài nhất.",
+        "sample_input": "1 3 5 2 4 6 8 3\n",
+        "sample_output": "4",
+        "hint": "Duyệt `i` từ 1..len(a)-1: nếu `a[i] > a[i-1]` tăng `cur += 1`, ngược lại `cur = 1`; cập nhật `best = max(best, cur)`."
+      },
+      {
+        "id": 3,
+        "title": "Bài 3: Kiểm tra hai xâu có phải đảo chữ (Anagram) của nhau không",
+        "description": "Nhập 2 xâu trên 2 dòng (chỉ gồm chữ cái/khoảng trắng). Không phân biệt hoa/thường và bỏ khoảng trắng, kiểm tra xem chúng có chứa tập kí tự giống hệt nhau không (`CO` / `KHONG`).",
+        "question": "Nhập 2 xâu trên 2 dòng (chỉ gồm chữ cái/khoảng trắng). Không phân biệt hoa/thường và bỏ khoảng trắng, kiểm tra xem chúng có chứa tập kí tự giống hệt nhau không (`CO` / `KHONG`).",
+        "sample_input": "Listen\nSilent\n",
+        "sample_output": "CO",
+        "hint": "Chuẩn hóa `sorted(s.replace(\" \", \"\").lower())` rồi so sánh hai danh sách kí tự."
+      }
+    ],
+    "exam": {
+      "mcq_questions": [
+        {
+          "id": 1,
+          "question": "Giá trị của `2 ** 3 + 15 // 4 - 10 % 3` là bao nhiêu?",
+          "options": [
+            "10",
+            "9",
+            "11",
+            "12"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 2,
+          "question": "Lệnh `print(\"A\", \"B\", sep=\"-\", end=\"*\"); print(\"C\")` in ra gì?",
+          "options": [
+            "A B*C",
+            "A-B-C",
+            "A-B*\nC",
+            "A-B*C"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 3,
+          "question": "Biểu thức `(8 % 2 == 0) and not (5 > 10)` có giá trị là gì?",
+          "options": [
+            "0",
+            "1",
+            "False",
+            "True"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 4,
+          "question": "Vòng lặp `for i in range(1, 12, 4):` chạy mấy lượt?",
+          "options": [
+            "11 lượt",
+            "2 lượt",
+            "4 lượt",
+            "3 lượt (1, 5, 9)"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 5,
+          "question": "Giá trị của `s` sau `s = 1; i = 1; while i <= 4: s *= i; i += 1` là bao nhiêu?",
+          "options": [
+            "24",
+            "6",
+            "10",
+            "120"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 6,
+          "question": "Cho `a = [10, 20, 30, 40]`. Kết quả của `a[1:3]` là gì?",
+          "options": [
+            "[20, 30, 40]",
+            "[30, 40]",
+            "[20, 30]",
+            "[10, 20]"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 7,
+          "question": "Lệnh nào xóa phần tử cuối danh sách `a` và trả về giá trị đó?",
+          "options": [
+            "a.append()",
+            "a.pop()",
+            "a.sort()",
+            "a.clear()"
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 8,
+          "question": "Cho `s = \"Python\"`. Kết quả `s[::-1][:3]` là gì?",
+          "options": [
+            "\"Pyt\"",
+            "\"hon\"",
+            "\"noh\"",
+            "\"hty\""
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 9,
+          "question": "Lệnh `\"a,b,c\".split(\",\")` trả về kiểu dữ liệu gì?",
+          "options": [
+            "bool",
+            "list",
+            "int",
+            "str"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 10,
+          "question": "Kết quả `\" \".join([\"10\", \"A\", \"1\"])` là gì?",
+          "options": [
+            "11",
+            "\"10A1\"",
+            "\"10 A 1\"",
+            "Lỗi"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 11,
+          "question": "Hàm nào định nghĩa đúng trả về 2 giá trị `(min, max)` của danh sách `a`?",
+          "options": [
+            "def mm(a): return min(a), max(a)",
+            "def mm(a) return min(a)",
+            "function mm(a): return min(a)",
+            "def mm(a): print(min(a))"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 12,
+          "question": "Cho `def f(x, y=2): return x ** y`. Gọi `f(3)` bằng bao nhiêu?",
+          "options": [
+            "6",
+            "9",
+            "Lỗi",
+            "8"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 13,
+          "question": "Cho `a = 5; def f(): a = 9; f(); print(a)`. Kết quả in ra là gì?",
+          "options": [
+            "14",
+            "5",
+            "9",
+            "Lỗi"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 14,
+          "question": "Nếu viết `x = 1; def f(): x = x + 1; f()`, mã lỗi nào xảy ra?",
+          "options": [
+            "UnboundLocalError",
+            "ZeroDivisionError",
+            "IndexError",
+            "SyntaxError"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 15,
+          "question": "Lệnh `\"hello\"[10]` gây ra lỗi nào?",
+          "options": [
+            "TypeError",
+            "ValueError",
+            "NameError",
+            "IndexError"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 16,
+          "question": "Lệnh `float(\"xyz\")` gây ra lỗi nào?",
+          "options": [
+            "IndexError",
+            "ValueError",
+            "TypeError",
+            "SyntaxError"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 17,
+          "question": "Lệnh `\"abc\" + 5` gây ra lỗi nào?",
+          "options": [
+            "NameError",
+            "ZeroDivisionError",
+            "TypeError",
+            "ValueError"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 18,
+          "question": "Số nào là giá trị biên quan trọng khi kiểm thử hàm tính $n!$?",
+          "options": [
+            "n = 5",
+            "n = 6",
+            "n = 7",
+            "n = 0 (vì 0! = 1)"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 19,
+          "question": "Phân tích thừa số nguyên tố của `42` là gì?",
+          "options": [
+            "2 x 21",
+            "3 x 14",
+            "2 x 3 x 7",
+            "6 x 7"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 20,
+          "question": "ƯCLN(30, 45) bằng bao nhiêu?",
+          "options": [
+            "5",
+            "90",
+            "30",
+            "15"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 21,
+          "question": "Cho `s = \"  Abc   Def \"`. Giá trị `len(s.split())` là bao nhiêu?",
+          "options": [
+            "6",
+            "5",
+            "2",
+            "12"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 22,
+          "question": "Trong Python, để giữ an toàn danh sách gốc `a` khi gọi hàm có thao tác sửa list, ta nên truyền gì?",
+          "options": [
+            "len(a)",
+            "a.copy()",
+            "a",
+            "str(a)"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 23,
+          "question": "Cấu trúc `try ... except` giúp xử lí nhóm lỗi nào?",
+          "options": [
+            "Lỗi ngoại lệ khi thực thi (Runtime Exception)",
+            "Lỗi cú pháp SyntaxError",
+            "Lỗi chính tả trong chú thích",
+            "Tất cả lỗi phần cứng"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 24,
+          "question": "Điểm cốt lõi của tư duy lập trình hiện đại là gì?",
+          "options": [
+            "Phân tích bài toán → Chia nhỏ bằng hàm → Viết mã rõ ràng → Kiểm thử chặt chẽ cả các trường hợp biên",
+            "Viết thật nhanh không cần test",
+            "Nhồi mọi lệnh vào 1 khối dài",
+            "Tránh dùng hàm và danh sách"
+          ],
+          "level": "Nhận biết"
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "question": "Kiểm tra nhanh kiến thức tổng hợp Chương 1 → Chương 5:",
+          "context": "Kiểm tra nhanh kiến thức tổng hợp Chương 1 → Chương 5:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Câu lệnh `a, b = b, a` hoán đổi trực tiếp giá trị hai biến không cần biến tạm.",
+              "statement": "Câu lệnh `a, b = b, a` hoán đổi trực tiếp giá trị hai biến không cần biến tạm."
+            },
+            {
+              "id": "b",
+              "text": "Phương thức `a.sort()` làm thay đổi trực tiếp danh sách `a` và trả về `None`.",
+              "statement": "Phương thức `a.sort()` làm thay đổi trực tiếp danh sách `a` và trả về `None`."
+            },
+            {
+              "id": "c",
+              "text": "Toán tử `in` dùng được cho cả kiểm tra phần tử trong `list` lẫn kiểm tra xâu con trong `str`.",
+              "statement": "Toán tử `in` dùng được cho cả kiểm tra phần tử trong `list` lẫn kiểm tra xâu con trong `str`."
+            },
+            {
+              "id": "d",
+              "text": "Tham số mặc định trong hàm Python phải đặt TRƯỚC các tham số bắt buộc.",
+              "statement": "Tham số mặc định trong hàm Python phải đặt TRƯỚC các tham số bắt buộc."
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "question": "Xét đoạn mã tổng hợp:\n```python\ndef tong_chan(ds):\n    return sum(x for x in ds if x % 2 == 0)\n\nraw = \"3, 8, 5, 12, 7, 4\"\na = [int(t) for t in raw.split(\",\")]\nprint(tong_chan(a))\n```",
+          "context": "Xét đoạn mã tổng hợp:\n```python\ndef tong_chan(ds):\n    return sum(x for x in ds if x % 2 == 0)\n\nraw = \"3, 8, 5, 12, 7, 4\"\na = [int(t) for t in raw.split(\",\")]\nprint(tong_chan(a))\n```",
+          "items": [
+            {
+              "id": "a",
+              "text": "Danh sách `a` tạo ra là `[3, 8, 5, 12, 7, 4]`.",
+              "statement": "Danh sách `a` tạo ra là `[3, 8, 5, 12, 7, 4]`."
+            },
+            {
+              "id": "b",
+              "text": "Hàm `tong_chan(a)` trả về `24`.",
+              "statement": "Hàm `tong_chan(a)` trả về `24`."
+            },
+            {
+              "id": "c",
+              "text": "Nếu `raw = \"1, 3, 5\"` thì hàm `tong_chan(a)` trả về `0`.",
+              "statement": "Nếu `raw = \"1, 3, 5\"` thì hàm `tong_chan(a)` trả về `0`."
+            },
+            {
+              "id": "d",
+              "text": "Đoạn mã trên bị lỗi `ValueError` vì sau dấu phẩy có khoảng trắng.",
+              "statement": "Đoạn mã trên bị lỗi `ValueError` vì sau dấu phẩy có khoảng trắng."
+            }
+          ]
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "question": "Cho `s = \"10;20;15;25\"`. Trung bình cộng (số thực/nguyên) của 4 số trong xâu là bao nhiêu?"
+        },
+        {
+          "id": 2,
+          "question": "Cho `def f(n): return n * (n + 1) // 2`. Giá trị `f(8) - f(5)` bằng bao nhiêu?"
+        },
+        {
+          "id": 3,
+          "question": "Số lượng số chia hết cho cả 2 và 3 nằm trong đoạn từ 1 đến 40 là bao nhiêu?"
+        },
+        {
+          "id": 4,
+          "question": "Cho `a = [5, 2, 8, 1, 9]`. Giá trị `max(a) * min(a) + len(a)` là bao nhiêu?"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "success": true,
+  "pass_score": 6,
+  "teacher_custom_theory": null,
+  "teacher_custom_exercises": {
+    "201": {
+      "title": "Chú mèo bước đi đầu tiên",
+      "task": "Kịch bản cơ bản giúp chú mèo tiến thêm 10 bước mỗi khi nhấp vào lá cờ xanh trên sân khấu.",
+      "hint": "Chú mèo Sprite 1 dịch chuyển sang bên phải sân khấu 10 bước một cách dứt khoát.",
+      "updated_at": "2026-11-20 23:20:18"
+    },
+    "202": {
+      "title": "Khởi động và dừng chương trình",
+      "task": "Minh họa cách sử dụng nút Cờ xanh để bắt đầu và khối lệnh Dừng lại để kết thúc kịch bản.",
+      "hint": "Chú mèo trở về chính giữa sân khấu, bước lên 30 bước rồi kết thúc kịch bản.",
+      "updated_at": "2026-11-20 23:20:40"
+    }
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 78,
+    "number": 78,
+    "number_label": "Nguyễn Khuyến 3",
+    "lesson_type": "mock_exam",
+    "semester": 1,
+    "chapter_index": 0,
+    "category": "ÔN TẬP HỌC KỲ 1",
+    "title": "Đề minh họa 3 Nguyễn Khuyến 2026",
+    "subtitle": "Đề minh họa Cuối kỳ 1 — THCS & THPT Nguyễn Khuyến (12 TN × 0,5đ + 2 Đ/S × 1,0đ + 4 TLN × 0,5đ • 45 phút)",
+    "theory_sections": [],
+    "method_types": [],
+    "sample_exercises": [],
+    "practice_exercises": [],
+    "exam": {
+      "title": "Đề minh họa 3 Nguyễn Khuyến 2026",
+      "time_limit_minutes": 45,
+      "mcq_points_per_question": 0.5,
+      "tf_points_per_question": 1,
+      "short_points_per_question": 0.5,
+      "mcq_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Chuyển động ném",
+          "question": "Công thức tính thời gian của vật chuyển động ném ngang là",
+          "options": [
+            "$t = \\sqrt{\\dfrac{h}{2g}}$.",
+            "$t = \\sqrt{2hg}$.",
+            "$t = \\sqrt{\\dfrac{2h}{g}}$.",
+            "$t = \\sqrt{\\dfrac{h}{g}}$."
+          ]
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "topic": "Chuyển động biến đổi. Gia tốc",
+          "question": "Gia tốc là một đại lượng",
+          "options": [
+            "đại số, đặc trưng cho sự biến đổi nhanh hay chậm của chuyển động.",
+            "vectơ, đặc trưng cho sự biến đổi nhanh hay chậm của chuyển động.",
+            "đại số, đặc trưng cho tính không đổi của vận tốc.",
+            "vectơ, đặc trưng cho sự biến đổi nhanh hay chậm của vận tốc."
+          ]
+        },
+        {
+          "id": 3,
+          "level": "Nhận biết",
+          "topic": "Tốc độ và vận tốc",
+          "question": "Tốc độ trung bình là đại lượng",
+          "options": [
+            "đặc trưng cho vị trí của chuyển động.",
+            "đặc trưng cho độ nhanh, chậm của chuyển động.",
+            "đặc trưng cho hướng của chuyển động.",
+            "đặc trưng cho mọi tính chất của chuyển động."
+          ]
+        },
+        {
+          "id": 4,
+          "level": "Nhận biết",
+          "topic": "Làm quen với Vật lí",
+          "question": "Đối tượng nào sau đây <strong>không phải</strong> là đối tượng nghiên cứu của môn Vật lí?",
+          "options": [
+            "Hiện tượng quang hợp.",
+            "Nguyên lí hoạt động của lò vi sóng.",
+            "Tấm pin năng lượng mặt trời.",
+            "Ôtô điện."
+          ]
+        },
+        {
+          "id": 5,
+          "level": "Nhận biết",
+          "topic": "Định luật 3 Newton",
+          "question": "Theo định luật III Newton thì lực và phản lực là cặp lực",
+          "options": [
+            "có cùng điểm đặt.",
+            "cùng phương, cùng chiều và cùng độ lớn.",
+            "cân bằng.",
+            "không cân bằng."
+          ]
+        },
+        {
+          "id": 6,
+          "level": "Nhận biết",
+          "topic": "Sự rơi tự do",
+          "question": "Chuyển động rơi tự do là",
+          "options": [
+            "một chuyển động thẳng chậm dần đều.",
+            "một chuyển động thẳng nhanh dần đều.",
+            "một chuyển động của bất cứ vật nào thả rơi.",
+            "một chuyển động thẳng đều."
+          ]
+        },
+        {
+          "id": 7,
+          "level": "Nhận biết",
+          "topic": "An toàn phòng thực hành",
+          "question": "Chọn đáp án <strong>sai</strong> khi nói về những quy tắc an toàn khi làm việc với phóng xạ.",
+          "options": [
+            "Mang áo phòng hộ và không cần đeo mặt nạ.",
+            "Giảm thời gian tiếp xúc với nguồn phóng xạ.",
+            "Tăng khoảng cách từ ta đến nguồn phóng xạ.",
+            "Đảm bảo che chắn những cơ quan trọng yếu của cơ thể."
+          ]
+        },
+        {
+          "id": 8,
+          "level": "Nhận biết",
+          "topic": "Định luật 2 Newton",
+          "question": "Trong các cách viết công thức của định luật II Newton sau đây, cách viết nào đúng?",
+          "options": [
+            "$\\vec{F} = -m\\vec{a}$.",
+            "$\\vec{F} = m\\vec{a}$.",
+            "$\\vec{F} = ma$.",
+            "$-\\vec{F} = m\\vec{a}$."
+          ]
+        },
+        {
+          "id": 9,
+          "level": "Nhận biết",
+          "topic": "Chuyển động biến đổi đều",
+          "question": "Công thức liên hệ giữa vận tốc, gia tốc và đường đi của chuyển động thẳng biến đổi đều?",
+          "options": [
+            "$v_0^2 - v^2 = as$.",
+            "$v + v_0 = \\sqrt{2as}$.",
+            "$v^2 - v_0^2 = \\sqrt{2as}$.",
+            "$v^2 - v_0^2 = 2as$."
+          ]
+        },
+        {
+          "id": 10,
+          "level": "Nhận biết",
+          "topic": "Độ dịch chuyển và quãng đường",
+          "question": "Độ dịch chuyển của một vật là đại lượng cho biết",
+          "options": [
+            "vị trí và thời gian chuyển động của vật.",
+            "sự nhanh chậm của chuyển động của vật.",
+            "độ dài và hướng sự thay đổi vị trí của vật.",
+            "độ dài quãng đường mà vật đi được."
+          ]
+        },
+        {
+          "id": 11,
+          "level": "Hiểu",
+          "topic": "Trọng lực và lực căng",
+          "question": "Một vật có khối lượng $1{,}5\\text{ kg}$ được treo vào một sợi dây mảnh, không giãn vào một điểm cố định. Lấy $g = 9{,}8\\text{ m/s}^2$. Khi vật cân bằng, lực căng của sợi dây có độ lớn là",
+          "options": [
+            "$1{,}5\\text{ N}$.",
+            "$15\\text{ N}$.",
+            "$14{,}7\\text{ N}$.",
+            "$6{,}5\\text{ N}$."
+          ]
+        },
+        {
+          "id": 12,
+          "level": "Hiểu",
+          "topic": "Đồ thị d - t",
+          "question": "Đường biểu diễn độ dịch chuyển – thời gian của chuyển động thẳng dưới đây, cho biết điều gì?",
+          "options": [
+            "Độ dốc bằng không, vật đứng yên.",
+            "Từ thời điểm độ dốc âm, vật chuyển động theo chiều ngược lại.",
+            "Độ dốc lớn hơn, tốc độ lớn hơn.",
+            "Độ dốc không đổi, tốc độ không đổi."
+          ],
+          "image": "assets/vatly10/cac_truong/nk3_p1_c12_dt.png"
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "level": "Hiểu",
+          "topic": "Đồ thị v - t",
+          "question": "Dựa vào đồ thị $(v - t)$ của vật chuyển động trong hình vẽ dưới đây:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Từ giây thứ $40$ đến giây thứ $80$ vận tốc của chuyển động không đổi."
+            },
+            {
+              "id": "b",
+              "text": "Trong $40\\text{ giây}$ đầu gia tốc của chuyển động là $2\\text{ cm/s}^2$."
+            },
+            {
+              "id": "c",
+              "text": "Từ giây thứ $40$ đến giây thứ $160$ vận tốc của chuyển động luôn giảm."
+            },
+            {
+              "id": "d",
+              "text": "Gia tốc của chuyển động là $1{,}5\\text{ cm/s}^2$ từ giây thứ $80$ đến giây thứ $160$."
+            }
+          ],
+          "image": "assets/vatly10/cac_truong/nk3_p2_c1_vt.png"
+        },
+        {
+          "id": 2,
+          "level": "Vận dụng",
+          "topic": "Đồ thị d - t",
+          "question": "Cho đồ thị $d\\text{-}t$ của $3$ xe ô tô như hình vẽ:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Xe $1$ và xe $2$ chuyển động theo chiều dương."
+            },
+            {
+              "id": "b",
+              "text": "Xe $1$ và xe $3$ gặp nhau tại thời điểm $t = 4\\text{ h}$."
+            },
+            {
+              "id": "c",
+              "text": "Đoạn đường từ $E$ đến $F$, xe $3$ chuyển động với tốc độ $25\\text{ km/h}$."
+            },
+            {
+              "id": "d",
+              "text": "Tốc độ chuyển động của xe $2$ lớn hơn của xe $1$."
+            }
+          ],
+          "image": "assets/vatly10/cac_truong/nk3_p2_c2_dt.png"
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "level": "Hiểu",
+          "topic": "Sai số phép đo",
+          "question": "Một học sinh đo nhiều lần gia tốc rơi tự do, tính được giá trị trung bình $\\bar{g} = 9{,}782\\text{ (m/s}^2)$ và sai số tuyệt đối là $\\Delta g = 0{,}0255\\text{ (m/s}^2)$. Sai số tỉ đối của phép đo là bao nhiêu %? (Kết quả làm tròn đến hai chữ số có nghĩa)"
+        },
+        {
+          "id": 2,
+          "level": "Vận dụng",
+          "topic": "Sự rơi tự do",
+          "question": "Hai bạn Giang và Vân đi chơi ở một tòa nhà cao tầng. Từ tầng $15$ của tòa nhà cách mặt đất $45\\text{ m}$, Giang thả rơi viên bi $A$ thì $1\\text{ s}$ sau thì Vân thả rơi viên bi $B$ ở tầng thấp hơn $10\\text{ m}$. Hai viên bi sẽ chạm đất cách nhau bao nhiêu giây (Kết quả làm tròn đến hai chữ số thập phân)? Lấy $g = 10\\text{ m/s}^2$."
+        },
+        {
+          "id": 3,
+          "level": "Vận dụng",
+          "topic": "Chuyển động ném",
+          "question": "Một viên đạn được bắn theo phương ngang ở độ cao $180\\text{ m}$. Ngay khi chạm đất vận tốc của viên đạn là $v = 100\\text{ m/s}$. Lấy $g = 10\\text{ m/s}^2$. Vận tốc ban đầu ném viên đạn là bao nhiêu $\\text{m/s}$?"
+        },
+        {
+          "id": 4,
+          "level": "Nhận biết",
+          "topic": "Định luật 2 Newton",
+          "question": "Một vật có khối lượng $2\\text{ kg}$ đặt nằm yên trên mặt bàn nằm ngang. Tác dụng lên vật một lực có độ lớn là $14\\text{ N}$, có phương song song với mặt bàn. Cho $g = 10\\text{ m/s}^2$. Bỏ qua mọi ma sát. Độ lớn gia tốc của vật bằng bao nhiêu $\\text{m/s}^2$?"
+        }
+      ]
+    },
+    "homework": {
+      "essay": [],
+      "exam": {
+        "mcq_questions": [],
+        "true_false_questions": [],
+        "short_answer_questions": []
+      }
+    }
+  },
+  "media": null,
+  "pass_score": 7.5
+}

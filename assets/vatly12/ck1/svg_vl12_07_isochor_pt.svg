@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 280" width="560" height="280" style="background:#ffffff;font-family:Segoe UI,Arial,sans-serif;">
+<line x1="75" y1="245" x2="495" y2="245" stroke="#0f172a" stroke-width="2"/>
+<line x1="75" y1="255" x2="75" y2="25" stroke="#0f172a" stroke-width="2"/>
+<polygon points="495,245 486,240 486,250" fill="#0f172a"/>
+<polygon points="75,25 70,34 80,34" fill="#0f172a"/>
+<text x="500" y="249" font-size="13" font-weight="bold" fill="#0f172a">T (K)</text>
+<text x="16" y="30" font-size="13" font-weight="bold" fill="#0f172a">p (atm)</text>
+<line x1="75" y1="245" x2="175" y2="175" stroke="#0284c7" stroke-width="2" stroke-dasharray="5,4"/>
+<line x1="175" y1="175" x2="360" y2="45" stroke="#0284c7" stroke-width="3"/>
+<line x1="75" y1="245" x2="175" y2="205" stroke="#ea580c" stroke-width="2" stroke-dasharray="5,4"/>
+<line x1="175" y1="205" x2="430" y2="103" stroke="#ea580c" stroke-width="3"/>
+<text x="368" y="55" font-size="13" font-weight="bold" fill="#0284c7">V₁</text>
+<text x="438" y="108" font-size="13" font-weight="bold" fill="#ea580c">V₂</text>
+<text x="64" y="262" font-size="12" font-weight="bold" fill="#0f172a">O</text>
+</svg>

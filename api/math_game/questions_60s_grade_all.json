@@ -1,0 +1,640 @@
+{
+  "status": "success",
+  "game": "NỮ HOÀNG TOÁN HỌC",
+  "mode": 15,
+  "grade": "all",
+  "questions": [
+    {
+      "id": 1004,
+      "grade": 2,
+      "level": 1,
+      "topic": "Số liền sau Lớp 2",
+      "question": "Số liền sau của số 99 là số nào?",
+      "options": {
+        "A": "98",
+        "B": "101",
+        "C": "990",
+        "D": "100"
+      },
+      "answer": "D",
+      "explanation": "Số liền sau của một số tự nhiên bằng số đó cộng thêm 1 đơn vị: 99 + 1 = 100.",
+      "queen_hint": "Lấy số 99 cộng thêm 1 đơn vị, ta sẽ bước sang số có 3 chữ số nhỏ nhất."
+    },
+    {
+      "id": 1003,
+      "grade": 2,
+      "level": 1,
+      "topic": "Hình học trực quan Lớp 2",
+      "question": "Hình học nào sau đây có đúng 3 cạnh và 3 đỉnh?",
+      "options": {
+        "A": "Hình tròn",
+        "B": "Hình chữ nhật",
+        "C": "Hình vuông",
+        "D": "Hình tam giác"
+      },
+      "answer": "D",
+      "explanation": "Hình tam giác ('tam' nghĩa là ba) là hình gồm 3 đoạn thẳng khép kín, có 3 cạnh và 3 đỉnh.",
+      "queen_hint": "Chữ 'Tam' trong Hán Việt có nghĩa là số 3 đấy bạn nhỏ!"
+    },
+    {
+      "id": 2005,
+      "grade": 7,
+      "level": 1,
+      "topic": "Tổng ba góc tam giác Lớp 7",
+      "question": "Tổng số đo ba góc trong một tam giác bất kỳ luôn bằng bao nhiêu?",
+      "options": {
+        "A": "270 độ",
+        "B": "90 độ",
+        "C": "360 độ",
+        "D": "180 độ"
+      },
+      "answer": "D",
+      "explanation": "Định lý cơ bản trong hình học Euclid: Tổng ba góc trong bất kỳ tam giác nào luôn bằng 180 độ.",
+      "queen_hint": "Số đo của một góc bẹt (nửa vòng tròn) chính là tổng 3 góc tam giác: 180 độ."
+    },
+    {
+      "id": 102,
+      "grade": 10,
+      "level": 1,
+      "topic": "Mệnh đề toán học",
+      "question": "Mệnh đề phủ định của mệnh đề: '∀x ∈ ℝ, x² + 1 > 0' là mệnh đề nào sau đây?",
+      "options": {
+        "A": "∀x ∈ ℝ, x² + 1 < 0",
+        "B": "∃x ∈ ℝ, x² + 1 < 0",
+        "C": "∀x ∈ ℝ, x² + 1 ≤ 0",
+        "D": "∃x ∈ ℝ, x² + 1 ≤ 0"
+      },
+      "answer": "D",
+      "explanation": "Phủ định của lượng từ 'với mọi' (∀) là 'tồn tại' (∃), và phủ định của bất đẳng thức '>' là '≤'. Vậy mệnh đề phủ định là: ∃x ∈ ℝ, x² + 1 ≤ 0.",
+      "queen_hint": "Để phủ định khẳng định 'tất cả đều đúng', ta chỉ cần chỉ ra 'tồn tại ít nhất một trường hợp không đúng'."
+    },
+    {
+      "id": 107,
+      "grade": 10,
+      "level": 1,
+      "topic": "Hệ thức lượng trong tam giác",
+      "question": "Trong tam giác ABC có bán kính đường tròn ngoại tiếp là R. Định lý sin khẳng định tỉ số a / sin A bằng:",
+      "options": {
+        "A": "R",
+        "B": "4R",
+        "C": "2R",
+        "D": "R / 2"
+      },
+      "answer": "C",
+      "explanation": "Định lý sin phát biểu: a/sin A = b/sin B = c/sin C = 2R, trong đó R là bán kính đường tròn ngoại tiếp tam giác.",
+      "queen_hint": "Tỉ số giữa độ dài một cạnh và sin góc đối diện bằng đúng đường kính của đường tròn ngoại tiếp tam giác đó."
+    },
+    {
+      "id": 213,
+      "grade": 11,
+      "level": 2,
+      "topic": "Ý nghĩa hình học của đạo hàm",
+      "question": "Hệ số góc k của tiếp tuyến với đồ thị hàm số y = x² - 3x + 2 tại điểm có hoành độ x₀ = 2 là:",
+      "options": {
+        "A": "k = 1",
+        "B": "k = -1",
+        "C": "k = 0",
+        "D": "k = 4"
+      },
+      "answer": "A",
+      "explanation": "Đạo hàm y' = 2x - 3. Hệ số góc k = y'(2) = 2(2) - 3 = 4 - 3 = 1.",
+      "queen_hint": "Hệ số góc của tiếp tuyến chính là giá trị của đạo hàm tại điểm tiếp xúc."
+    },
+    {
+      "id": 221,
+      "grade": 11,
+      "level": 2,
+      "topic": "Công thức nhân đôi lượng giác",
+      "question": "Biểu thức cos(2x) bằng biểu thức nào sau đây?",
+      "options": {
+        "A": "cos²(x) - sin²(x)",
+        "B": "2cos(x)",
+        "C": "2sin(x)cos(x)",
+        "D": "cos²(x) + sin²(x)"
+      },
+      "answer": "A",
+      "explanation": "Công thức nhân đôi: cos(2x) = cos²(x) - sin²(x) = 2cos²(x) - 1 = 1 - 2sin²(x).",
+      "queen_hint": "Hãy phân biệt: cos²x + sin²x luôn bằng 1, còn cos²x - sin²x chính là cos 2x."
+    },
+    {
+      "id": 1016,
+      "grade": 4,
+      "level": 2,
+      "topic": "Rút gọn phân số Lớp 4",
+      "question": "Rút gọn phân số 18/24 về phân số tối giản ta được:",
+      "options": {
+        "A": "6/8",
+        "B": "3/4",
+        "C": "2/3",
+        "D": "9/12"
+      },
+      "answer": "B",
+      "explanation": "Chia cả tử và mẫu cho ước chung lớn nhất là 6: 18 : 6 = 3 và 24 : 6 = 4. Vậy phân số tối giản là 3/4.",
+      "queen_hint": "Hãy chia cả tử số và mẫu số cho số 6."
+    },
+    {
+      "id": 1019,
+      "grade": 5,
+      "level": 2,
+      "topic": "Toán chuyển động đều Lớp 5",
+      "question": "Một người đi xe máy với vận tốc 42 km/h trong 2,5 giờ. Quãng đường người đó đi được là:",
+      "options": {
+        "A": "126 km",
+        "B": "84 km",
+        "C": "105 km",
+        "D": "95 km"
+      },
+      "answer": "C",
+      "explanation": "Quãng đường s = v × t = 42 × 2,5 = 105 km.",
+      "queen_hint": "Muốn tính quãng đường, lấy vận tốc nhân với thời gian: s = v × t."
+    },
+    {
+      "id": 322,
+      "grade": 12,
+      "level": 2,
+      "topic": "Đổi cơ số logarit",
+      "question": "Biểu thức log₂(8) có giá trị bằng:",
+      "options": {
+        "A": "2",
+        "B": "8",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "C",
+      "explanation": "Vì 8 = 2³ nên log₂(8) = log₂(2³) = 3.",
+      "queen_hint": "Hỏi 2 nâng lên lũy thừa mấy thì bằng 8? Câu trả lời là 3."
+    },
+    {
+      "id": 2021,
+      "grade": 9,
+      "level": 3,
+      "topic": "Rút gọn biểu thức chứa căn Lớp 9",
+      "question": "Rút gọn biểu thức: P = √(4 + 2√3) - √3. Kết quả là:",
+      "options": {
+        "A": "1 + 2√3",
+        "B": "2",
+        "C": "√3",
+        "D": "1"
+      },
+      "answer": "D",
+      "explanation": "Ta có 4 + 2√3 = (√3 + 1)². Do đó √(4 + 2√3) = |√3 + 1| = √3 + 1. Vậy P = (√3 + 1) - √3 = 1.",
+      "queen_hint": "Biến đổi 4 + 2√3 thành bình phương: (√3 + 1)², khi khai căn sẽ triệt tiêu với -√3."
+    },
+    {
+      "id": 123,
+      "grade": 10,
+      "level": 3,
+      "topic": "Hệ thức lượng trong tam giác",
+      "question": "Tam giác ABC có a = 6, b = 8 và c = 10. Bán kính đường tròn nội tiếp r của tam giác này bằng:",
+      "options": {
+        "A": "4",
+        "B": "2",
+        "C": "3",
+        "D": "1.5"
+      },
+      "answer": "B",
+      "explanation": "Nhận thấy 6² + 8² = 36 + 64 = 100 = 10², tam giác ABC vuông tại A. Diện tích S = ½ · 6 · 8 = 24. Nửa chu vi p = (6 + 8 + 10)/2 = 12. Bán kính nội tiếp r = S / p = 24 / 12 = 2.",
+      "queen_hint": "Đây là tam giác vuông bộ số Pythagoras kinh điển (3-4-5 phóng to gấp 2). Bán kính r = (a + b - c)/2 = (6 + 8 - 10)/2 = 2."
+    },
+    {
+      "id": 325,
+      "grade": 12,
+      "level": 3,
+      "topic": "Thể tích tròn xoay",
+      "question": "Thể tích khối tròn xoay sinh ra khi quay hình phẳng giới hạn bởi đường y = √x, trục Ox và x = 4 quanh trục Ox là:",
+      "options": {
+        "A": "4π",
+        "B": "8",
+        "C": "8π",
+        "D": "16π"
+      },
+      "answer": "C",
+      "explanation": "Công thức V = π ∫₀⁴ y² dx = π ∫₀⁴ (√x)² dx = π ∫₀⁴ x dx = π [x²/2]₀⁴ = π · (16/2) = 8π.",
+      "queen_hint": "Bình phương của √x chính là x. Tích phân của x từ 0 đến 4 bằng 8, nhân thêm hằng số π."
+    },
+    {
+      "id": 334,
+      "grade": 12,
+      "level": 3,
+      "topic": "Toán tối ưu thực tế (GTLN & GTNN)",
+      "question": "Một người nông dân muốn rào một khu vườn hình chữ nhật có một cạnh giáp bờ sông thẳng (không cần rào cạnh này). Biết người đó có 40 mét lưới rào. Diện tích lớn nhất của khu vườn rào được là:",
+      "options": {
+        "A": "400 m²",
+        "B": "150 m²",
+        "C": "200 m²",
+        "D": "100 m²"
+      },
+      "answer": "C",
+      "explanation": "Gọi x là chiều rộng (2 cạnh vuông góc với bờ sông). Chiều dài giáp bờ sông là 40 - 2x. Diện tích S(x) = x(40 - 2x) = -2x² + 40x. Hàm bậc hai đạt cực đại tại x = -40 / (2·(-2)) = 10 m. Khi đó diện tích lớn nhất là S = 10 · (40 - 20) = 200 m².",
+      "queen_hint": "Bài toán tối ưu hóa kinh điển: 2x = 20 m (chiều rộng 10 m) và chiều dài 20 m cho diện tích 200 m²."
+    },
+    {
+      "id": 223,
+      "grade": 11,
+      "level": 3,
+      "topic": "Xác suất có điều kiện",
+      "question": "Cho hai biến cố A và B có P(B) = 0.5 và P(A ∩ B) = 0.2. Xác suất có điều kiện P(A|B) bằng:",
+      "options": {
+        "A": "0.7",
+        "B": "0.25",
+        "C": "0.4",
+        "D": "0.1"
+      },
+      "answer": "C",
+      "explanation": "Định lý xác suất có điều kiện: P(A|B) = P(A ∩ B) / P(B) = 0.2 / 0.5 = 0.4.",
+      "queen_hint": "Xác suất của A biết rằng B đã xảy ra bằng xác suất đồng thời chia cho xác suất của B."
+    }
+  ],
+  "backup_pool": {
+    "easy": [
+      {
+        "id": 111,
+        "grade": 10,
+        "level": 1,
+        "topic": "Thống kê mô tả",
+        "question": "Trung vị (Median) của mẫu số liệu sắp xếp theo thứ tự: 3, 5, 7, 9, 11 là giá trị nào?",
+        "options": {
+          "A": "35",
+          "B": "9",
+          "C": "5",
+          "D": "7"
+        },
+        "answer": "D",
+        "explanation": "Mẫu số liệu có n = 5 phần tử (lẻ), trung vị chính là số đứng ở vị trí chính giữa (vị trí thứ 3), đó là số 7.",
+        "queen_hint": "Số đứng chính giữa chia đôi mẫu số liệu thành hai nửa có số lượng phần tử bằng nhau."
+      },
+      {
+        "id": 105,
+        "grade": 10,
+        "level": 1,
+        "topic": "Hàm số bậc hai",
+        "question": "Trục đối xứng của đồ thị hàm số y = ax² + bx + c (a ≠ 0) là đường thẳng có phương trình:",
+        "options": {
+          "A": "y = -Δ / (4a)",
+          "B": "x = -b / a",
+          "C": "x = -b / (2a)",
+          "D": "x = b / (2a)"
+        },
+        "answer": "C",
+        "explanation": "Trục đối xứng của parabol luôn đi qua đỉnh và vuông góc với trục Ox, có phương trình x = -b / (2a).",
+        "queen_hint": "Đường thẳng này chia đôi parabol thành hai nhánh đối xứng hoàn hảo qua hoành độ của đỉnh."
+      },
+      {
+        "id": 2010,
+        "grade": 9,
+        "level": 1,
+        "topic": "Góc với đường tròn Lớp 9",
+        "question": "Góc nội tiếp chắn nửa đường tròn có số đo bằng bao nhiêu?",
+        "options": {
+          "A": "90 độ",
+          "B": "60 độ",
+          "C": "45 độ",
+          "D": "180 độ"
+        },
+        "answer": "A",
+        "explanation": "Nửa đường tròn có số cung bằng 180°. Góc nội tiếp bằng nửa số đo cung bị chắn: 180° / 2 = 90° (góc vuông).",
+        "queen_hint": "Bất kỳ góc nội tiếp nào nhìn đường kính của đường tròn đều là một góc vuông 90 độ."
+      },
+      {
+        "id": 2008,
+        "grade": 9,
+        "level": 1,
+        "topic": "Căn thức bậc hai Lớp 9",
+        "question": "Biểu thức √(x - 3) có nghĩa khi và chỉ khi x thỏa mãn điều kiện:",
+        "options": {
+          "A": "x < 3",
+          "B": "x > 3",
+          "C": "x ≤ 3",
+          "D": "x ≥ 3"
+        },
+        "answer": "D",
+        "explanation": "Căn thức bậc hai √A xác định khi biểu thức dưới dấu căn không âm: x - 3 ≥ 0 ⇔ x ≥ 3.",
+        "queen_hint": "Biểu thức dưới dấu căn bậc hai bắt buộc phải lớn hơn hoặc bằng 0."
+      },
+      {
+        "id": 2007,
+        "grade": 8,
+        "level": 1,
+        "topic": "Tứ giác đặc biệt Lớp 8",
+        "question": "Tứ giác có bốn cạnh bằng nhau là hình gì?",
+        "options": {
+          "A": "Hình thang cân",
+          "B": "Hình bình hành",
+          "C": "Hình chữ nhật",
+          "D": "Hình thoi"
+        },
+        "answer": "D",
+        "explanation": "Định nghĩa: Hình thoi là tứ giác có bốn cạnh bằng nhau.",
+        "queen_hint": "Một tứ giác có cả 4 cạnh đều dài bằng nhau được gọi là hình thoi."
+      },
+      {
+        "id": 302,
+        "grade": 12,
+        "level": 1,
+        "topic": "Cực trị hàm số",
+        "question": "Cho hàm số f(x) có f'(x₀) = 0 và f''(x₀) < 0. Điểm x₀ là điểm gì của hàm số?",
+        "options": {
+          "A": "Điểm cực tiểu",
+          "B": "Điểm uốn",
+          "C": "Không phải cực trị",
+          "D": "Điểm cực đại"
+        },
+        "answer": "D",
+        "explanation": "Theo quy tắc II tìm cực trị: f'(x₀) = 0 và f''(x₀) < 0 thì x₀ là điểm cực đại của hàm số.",
+        "queen_hint": "Đạo hàm cấp hai âm thể hiện bề lõm quay xuống dưới, đỉnh parabol úp là điểm cực đại."
+      },
+      {
+        "id": 311,
+        "grade": 12,
+        "level": 1,
+        "topic": "Khối tròn xoay",
+        "question": "Thể tích V của khối cầu có bán kính R được tính theo công thức nào sau đây?",
+        "options": {
+          "A": "V = 4 · πR²",
+          "B": "V = 1/3 · πR³",
+          "C": "V = 2 · πR³",
+          "D": "V = 4/3 · πR³"
+        },
+        "answer": "D",
+        "explanation": "Công thức thể tích khối cầu kinh điển của Archimedes: V = ⁴/₃ πR³.",
+        "queen_hint": "Nhà bác học vĩ đại Archimedes đã yêu cầu khắc hình khối cầu nội tiếp hình trụ lên bia mộ của mình!"
+      },
+      {
+        "id": 2004,
+        "grade": 7,
+        "level": 1,
+        "topic": "Căn bậc hai số học Lớp 7",
+        "question": "Căn bậc hai số học của số 81 là:",
+        "options": {
+          "A": "-9",
+          "B": "±9",
+          "C": "81",
+          "D": "9"
+        },
+        "answer": "D",
+        "explanation": "Căn bậc hai số học của số a không âm là số x không âm sao cho x² = a. Vì 9 ≥ 0 và 9² = 81 nên √81 = 9.",
+        "queen_hint": "Căn bậc hai số học luôn là một giá trị không âm: 9 × 9 = 81."
+      }
+    ],
+    "medium": [
+      {
+        "id": 314,
+        "grade": 12,
+        "level": 2,
+        "topic": "Ứng dụng tích phân tính diện tích",
+        "question": "Diện tích hình phẳng giới hạn bởi đồ thị y = x², trục hoành Ox và hai đường thẳng x = 0, x = 3 bằng:",
+        "options": {
+          "A": "9",
+          "B": "3",
+          "C": "18",
+          "D": "27"
+        },
+        "answer": "A",
+        "explanation": "S = ∫₀³ x² dx = [x³/3]₀³ = 27/3 - 0 = 9.",
+        "queen_hint": "Tích phân của x² là x³/3, thế cận 3 vào ta được 3³ / 3 = 9."
+      },
+      {
+        "id": 121,
+        "grade": 10,
+        "level": 2,
+        "topic": "Hình học tọa độ Oxy",
+        "question": "Trong mặt phẳng Oxy, phương trình chính tắc của elip (E) có độ dài trục lớn bằng 10 và độ dài trục bé bằng 6 là:",
+        "options": {
+          "A": "x² / 25 + y² / 9 = 1",
+          "B": "x² / 100 + y² / 36 = 1",
+          "C": "x² / 9 + y² / 25 = 1",
+          "D": "x² / 25 + y² / 16 = 1"
+        },
+        "answer": "A",
+        "explanation": "Ta có 2a = 10 ⇔ a = 5 ⇒ a² = 25. Trục bé 2b = 6 ⇔ b = 3 ⇒ b² = 9. Phương trình elip chính tắc: x²/25 + y²/9 = 1.",
+        "queen_hint": "Nửa trục lớn a = 5, nửa trục bé b = 3. Mẫu số chính là a² và b²."
+      },
+      {
+        "id": 317,
+        "grade": 12,
+        "level": 2,
+        "topic": "Phương trình mũ",
+        "question": "Nghiệm của phương trình 2^(x - 1) = 16 là:",
+        "options": {
+          "A": "x = 5",
+          "B": "x = 3",
+          "C": "x = 4",
+          "D": "x = 6"
+        },
+        "answer": "A",
+        "explanation": "Ta có 16 = 2⁴. Phương trình trở thành 2^(x - 1) = 2⁴ ⇔ x - 1 = 4 ⇔ x = 5.",
+        "queen_hint": "Đưa về cùng cơ số 2: 2⁴ = 16, do đó x - 1 phải bằng 4."
+      },
+      {
+        "id": 2016,
+        "grade": 9,
+        "level": 2,
+        "topic": "Định lý Vi-ét Lớp 9",
+        "question": "Phương trình x² - 7x + 12 = 0 có hai nghiệm x₁ và x₂. Tích x₁ · x₂ bằng:",
+        "options": {
+          "A": "12",
+          "B": "7",
+          "C": "-12",
+          "D": "-7"
+        },
+        "answer": "A",
+        "explanation": "Theo định lý Vi-ét với phương trình ax² + bx + c = 0: x₁ + x₂ = -b/a = 7; x₁ · x₂ = c/a = 12/1 = 12.",
+        "queen_hint": "Tích hai nghiệm x₁ · x₂ bằng hệ số c chia cho hệ số a."
+      },
+      {
+        "id": 217,
+        "grade": 11,
+        "level": 2,
+        "topic": "Đạo hàm hàm hợp",
+        "question": "Đạo hàm của hàm số y = (2x + 1)⁵ là:",
+        "options": {
+          "A": "5(2x + 1)⁴",
+          "B": "2(2x + 1)⁴",
+          "C": "10(2x + 1)⁴",
+          "D": "10x⁴"
+        },
+        "answer": "C",
+        "explanation": "Theo quy tắc đạo hàm hàm hợp [uⁿ]' = n · uⁿ⁻¹ · u'. Ở đây u = 2x + 1 ⇒ u' = 2. Do đó y' = 5(2x + 1)⁴ · 2 = 10(2x + 1)⁴.",
+        "queen_hint": "Đừng quên nhân với đạo hàm của biểu thức bên trong ngoặc đơn (u' = 2)."
+      },
+      {
+        "id": 319,
+        "grade": 12,
+        "level": 2,
+        "topic": "Số phức cơ bản",
+        "question": "Môđun của số phức z = 3 - 4i bằng:",
+        "options": {
+          "A": "5",
+          "B": "1",
+          "C": "7",
+          "D": "25"
+        },
+        "answer": "A",
+        "explanation": "Môđun của số phức z = a + bi là |z| = √(a² + b²) = √(3² + (-4)²) = √(9 + 16) = √25 = 5.",
+        "queen_hint": "Khoảng cách từ điểm biểu diễn (3; -4) đến gốc tọa độ trên mặt phẳng phức theo Pythagoras."
+      },
+      {
+        "id": 117,
+        "grade": 10,
+        "level": 2,
+        "topic": "Đại số tổ hợp",
+        "question": "Từ một nhóm gồm 10 bạn học sinh, có bao nhiêu cách chọn ra một ban cán sự gồm 3 bạn?",
+        "options": {
+          "A": "1000 cách",
+          "B": "120 cách",
+          "C": "30 cách",
+          "D": "720 cách"
+        },
+        "answer": "B",
+        "explanation": "Chọn 3 bạn trong 10 bạn không phân biệt thứ tự là một tổ hợp chập 3 của 10: C₁₀³ = 10! / (3! · 7!) = (10 · 9 · 8) / (3 · 2 · 1) = 120 cách.",
+        "queen_hint": "Khi việc chọn lựa không phân biệt vị trí chức vụ, đó là phép toán tổ hợp C(10, 3)."
+      },
+      {
+        "id": 118,
+        "grade": 10,
+        "level": 2,
+        "topic": "Đại số tổ hợp",
+        "question": "Hệ số của x³ trong khai triển nhị thức Newton (x + 2)⁴ là:",
+        "options": {
+          "A": "4",
+          "B": "24",
+          "C": "16",
+          "D": "8"
+        },
+        "answer": "D",
+        "explanation": "Số hạng chứa x³ trong khai triển (x + 2)⁴ là: C₄¹ · x³ · 2¹ = 4 · 2 · x³ = 8x³. Vậy hệ số là 8.",
+        "queen_hint": "Hệ số gồm tổ hợp C(4, 1) nhân với lũy thừa bậc 1 của 2: 4 × 2 = 8."
+      }
+    ],
+    "hard": [
+      {
+        "id": 1021,
+        "grade": 3,
+        "level": 3,
+        "topic": "Quy luật dãy số Lớp 3",
+        "question": "Cho dãy số có quy luật: 1, 3, 6, 10, 15, ... Số tiếp theo của dãy số này là:",
+        "options": {
+          "A": "20",
+          "B": "21",
+          "C": "25",
+          "D": "22"
+        },
+        "answer": "B",
+        "explanation": "Khoảng cách giữa các số tăng dần: +2, +3, +4, +5... Vậy số tiếp theo là 15 + 6 = 21.",
+        "queen_hint": "Quan sát bước nhảy: 1 (+2) = 3, 3 (+3) = 6, 6 (+4) = 10, 10 (+5) = 15. Bước nhảy tiếp theo sẽ là cộng thêm 6."
+      },
+      {
+        "id": 330,
+        "grade": 12,
+        "level": 3,
+        "topic": "Cực trị hàm số có tham số",
+        "question": "Hàm số y = x³ - 3mx² + 3(m² - 1)x + 2 đạt cực tiểu tại x = 2 khi tham số m bằng:",
+        "options": {
+          "A": "m = 3",
+          "B": "m = 2",
+          "C": "m = -1",
+          "D": "m = 1"
+        },
+        "answer": "D",
+        "explanation": "y' = 3x² - 6mx + 3(m² - 1) = 3(x² - 2mx + m² - 1) = 3(x - m - 1)(x - m + 1). Hai nghiệm là x₁ = m - 1 (cực đại) và x₂ = m + 1 (cực tiểu). Để đạt cực tiểu tại x = 2 thì m + 1 = 2 ⇔ m = 1.",
+        "queen_hint": "Vì hệ số bậc 3 dương nên nghiệm lớn hơn (m + 1) chính là điểm cực tiểu."
+      },
+      {
+        "id": 225,
+        "grade": 11,
+        "level": 3,
+        "topic": "Hình học không gian",
+        "question": "Cho tứ diện đều ABCD cạnh a. Khoảng cách giữa hai đường thẳng chéo nhau AB và CD bằng:",
+        "options": {
+          "A": "a / 2",
+          "B": "a√6 / 3",
+          "C": "a√3 / 2",
+          "D": "a√2 / 2"
+        },
+        "answer": "D",
+        "explanation": "Gọi M, N lần lượt là trung điểm của AB và CD. Đoạn MN là đoạn vuông góc chung của AB và CD. Tam giác MCD cân tại M có MC = MD = a√3/2. Do đó MN = √(MC² - NC²) = √((3a²/4) - (a²/4)) = √(2a²/4) = a√2/2.",
+        "queen_hint": "Đoạn vuông góc chung nối trung điểm của hai cạnh đối diện trong tứ diện đều."
+      },
+      {
+        "id": 228,
+        "grade": 11,
+        "level": 3,
+        "topic": "Dãy số truy hồi",
+        "question": "Cho dãy số (uₙ) xác định bởi u₁ = 1 và uₙ₊₁ = 2uₙ + 1 với mọi n ≥ 1. Công thức số hạng tổng quát uₙ là:",
+        "options": {
+          "A": "uₙ = 2ⁿ⁺¹ - 1",
+          "B": "uₙ = 2ⁿ",
+          "C": "uₙ = 2ⁿ - 1",
+          "D": "uₙ = 2ⁿ⁻¹ + 1"
+        },
+        "answer": "C",
+        "explanation": "Cộng 1 vào hai vế: uₙ₊₁ + 1 = 2(uₙ + 1). Đặt vₙ = uₙ + 1 là CSN có v₁ = 2 và công bội q = 2 ⇒ vₙ = 2ⁿ ⇒ uₙ = 2ⁿ - 1. Thử lại: u₁ = 1, u₂ = 3, u₃ = 7 đúng.",
+        "queen_hint": "Thử vài số hạng đầu: 1, 3, 7, 15... Dễ thấy đều kém lũy thừa của 2 đúng 1 đơn vị."
+      },
+      {
+        "id": 2023,
+        "grade": 9,
+        "level": 3,
+        "topic": "Thể tích khối nón Lớp 9",
+        "question": "Một hình nón có bán kính đáy r = 3 cm và chiều cao h = 4 cm. Thể tích V của khối nón đó là:",
+        "options": {
+          "A": "16π cm³",
+          "B": "36π cm³",
+          "C": "24π cm³",
+          "D": "12π cm³"
+        },
+        "answer": "D",
+        "explanation": "Thể tích khối nón V = 1/3 · π · r² · h = 1/3 · π · 3² · 4 = 1/3 · π · 9 · 4 = 12π cm³.",
+        "queen_hint": "Khối nón có công thức thể tích tương tự hình chóp: V = (1/3) × diện tích đáy × chiều cao."
+      },
+      {
+        "id": 131,
+        "grade": 10,
+        "level": 3,
+        "topic": "Hình học lượng giác",
+        "question": "Nếu tan α = 2 thì giá trị của biểu thức P = (2 sin α + 3 cos α) / (sin α - 2 cos α) bằng:",
+        "options": {
+          "A": "Biểu thức không xác định (mẫu bằng 0)",
+          "B": "7",
+          "C": "5",
+          "D": "-1"
+        },
+        "answer": "A",
+        "explanation": "Chia cả tử và mẫu cho cos α (vì tan α = 2 nên cos α ≠ 0): P = (2 tan α + 3) / (tan α - 2) = (2·2 + 3) / (2 - 2) = 7 / 0 (mẫu bằng 0 không xác định).",
+        "queen_hint": "Hãy chú ý kỹ mẫu số sau khi chia cho cos α: tan α - 2 = 2 - 2 = 0!"
+      },
+      {
+        "id": 233,
+        "grade": 11,
+        "level": 3,
+        "topic": "Ứng dụng vật lý của đạo hàm",
+        "question": "Một chất điểm chuyển động có phương trình s(t) = t³ - 3t² + 5 (s tính bằng mét, t tính bằng giây). Gia tốc tức thời của chất điểm tại thời điểm t = 3s bằng:",
+        "options": {
+          "A": "18 m/s²",
+          "B": "9 m/s²",
+          "C": "6 m/s²",
+          "D": "12 m/s²"
+        },
+        "answer": "D",
+        "explanation": "Vận tốc v(t) = s'(t) = 3t² - 6t. Gia tốc a(t) = v'(t) = s''(t) = 6t - 6. Tại t = 3: a(3) = 6·3 - 6 = 18 - 6 = 12 m/s².",
+        "queen_hint": "Gia tốc là đạo hàm cấp hai của quãng đường theo thời gian: a = s''(t)."
+      },
+      {
+        "id": 129,
+        "grade": 10,
+        "level": 3,
+        "topic": "Hệ phương trình & Tọa độ",
+        "question": "Số giao điểm của đường thẳng d: y = 2x - 1 và parabol (P): y = x² là:",
+        "options": {
+          "A": "2",
+          "B": "Vô số",
+          "C": "1",
+          "D": "0"
+        },
+        "answer": "C",
+        "explanation": "Phương trình hoành độ giao điểm: x² = 2x - 1 ⇔ x² - 2x + 1 = 0 ⇔ (x - 1)² = 0 ⇔ x = 1. Phương trình có nghiệm kép, do đó đường thẳng tiếp xúc với parabol tại đúng 1 điểm duy nhất (1; 1).",
+        "queen_hint": "Phương trình bậc hai có biệt thức Δ = (-2)² - 4·1·1 = 0, một tiếp tuyến hoàn hảo!"
+      }
+    ]
+  }
+}

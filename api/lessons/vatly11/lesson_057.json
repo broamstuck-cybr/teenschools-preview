@@ -1,0 +1,254 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 57,
+    "number": 57,
+    "number_label": "Đề Nguyễn Khuyến 3",
+    "lesson_type": "mock_exam",
+    "semester": 1,
+    "chapter_index": 0,
+    "category": "ÔN TẬP HỌC KỲ 1",
+    "title": "Đề minh họa 3 Nguyễn Khuyến 2027",
+    "subtitle": "Trích từ Đề ôn tập số 3 đề cương CKI Vật lí 11 THCS & THPT Nguyễn Khuyến • 12 TN (6,0đ) + 2 Đ/S (2,0đ) + 4 TLN (2,0đ) • 45 phút",
+    "theory_sections": [],
+    "method_types": [],
+    "sample_exercises": [],
+    "practice_exercises": [],
+    "exam": {
+      "title": "Đề minh họa 3 Nguyễn Khuyến 2027",
+      "time_limit_minutes": 45,
+      "mcq_points_per_question": 0.5,
+      "tf_points_per_question": 1,
+      "short_points_per_question": 0.5,
+      "mcq_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Cộng hưởng cơ",
+          "question": "Có câu chuyện về một đội quân đi đều trên một cây cầu gỗ thì cầu bị gãy. Đó là kết quả của hiện tượng",
+          "options": [
+            "cộng hưởng điện.",
+            "dao động tắt dần.",
+            "dao động duy trì.",
+            "cộng hưởng cơ."
+          ]
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "topic": "Tần số góc con lắc lò xo",
+          "question": "Một con lắc lò xo gồm lò xo nhẹ có độ cứng $k$ và vật nhỏ có khối lượng $m$. Con lắc này dao động điều hòa với tần số góc là",
+          "options": [
+            "$\\omega = 2\\pi\\sqrt{\\dfrac{m}{k}}$.",
+            "$\\omega = 2\\pi\\sqrt{\\dfrac{k}{m}}$.",
+            "$\\omega = \\sqrt{\\dfrac{m}{k}}$.",
+            "$\\omega = \\sqrt{\\dfrac{k}{m}}$."
+          ]
+        },
+        {
+          "id": 3,
+          "level": "Nhận biết",
+          "topic": "Độ lệch pha trên phương truyền sóng",
+          "question": "Một sóng cơ hình sin truyền theo chiều dương của trục $Ox$. Khoảng cách giữa hai điểm gần nhau nhất trên $Ox$ mà phần tử môi trường ở đó dao động ngược pha nhau là",
+          "options": [
+            "hai bước sóng.",
+            "một bước sóng.",
+            "một phần tư bước sóng.",
+            "một nửa bước sóng."
+          ]
+        },
+        {
+          "id": 4,
+          "level": "Nhận biết",
+          "topic": "Giao thoa sóng nước",
+          "question": "Thí nghiệm giao thoa sóng ở mặt nước với hai nguồn kết hợp dao động cùng pha. Sóng do hai nguồn phát ra có bước sóng $\\lambda$. Cực đại giao thoa cách hai nguồn những đoạn $d_1$ và $d_2$ thỏa mãn",
+          "options": [
+            "$d_1 - d_2 = n\\lambda$ với $n = 0, \\pm 1, \\pm 2, \\dots$",
+            "$d_1 - d_2 = (n + 0{,}5)\\lambda$ với $n = 0, \\pm 1, \\pm 2, \\dots$",
+            "$d_1 - d_2 = (n + 0{,}25)\\lambda$ với $n = 0, \\pm 1, \\pm 2, \\dots$",
+            "$d_1 - d_2 = (2n + 0{,}75)\\lambda$ với $n = 0, \\pm 1, \\pm 2, \\dots$"
+          ]
+        },
+        {
+          "id": 5,
+          "level": "Nhận biết",
+          "topic": "Tính chất tia tử ngoại",
+          "question": "Tia tử ngoại <strong>không</strong> có tính chất nào sau đây?",
+          "options": [
+            "Truyền được trong chân không.",
+            "Có tác dụng nhiệt rất mạnh.",
+            "Có khả năng gây ra một số phản ứng hóa học.",
+            "Kích thích sự phát quang của nhiều chất."
+          ]
+        },
+        {
+          "id": 106,
+          "level": "Hiểu",
+          "topic": "Giao thoa ánh sáng Y-âng",
+          "question": "Trong thí nghiệm Young với khoảng vân $2\\text{ mm}$, vân tối thứ $4$ kể từ vân sáng trung tâm cách vân sáng trung tâm bằng",
+          "options": [
+            "$7\\text{ mm}$.",
+            "$8\\text{ mm}$.",
+            "$9\\text{ mm}$.",
+            "$6\\text{ mm}$."
+          ]
+        },
+        {
+          "id": 7,
+          "level": "Nhận biết",
+          "topic": "Ứng dụng tia X",
+          "question": "Sử dụng thiết bị phát tia X để kiểm tra hành lí ở sân bay là dựa vào tính chất nào của tia X?",
+          "options": [
+            "Khả năng đâm xuyên mạnh.",
+            "Gây tác dụng quang điện ngoài.",
+            "Tác dụng sinh lý, hủy diệt tế bào.",
+            "Làm ion hóa không khí."
+          ]
+        },
+        {
+          "id": 8,
+          "level": "Hiểu",
+          "topic": "Độ lệch pha của sóng",
+          "question": "Một sóng cơ hình sin truyền theo chiều dương của trục $Ox$ với bước sóng $\\lambda = 20\\text{ cm}$. $M$ và $N$ là hai phần tử trên $Ox$ có vị trí cân bằng cách nhau một khoảng $\\Delta d = 3\\text{ cm}$. Độ lệch pha dao động giữa hai phần tử này là",
+          "options": [
+            "$\\dfrac{\\pi}{10}$.",
+            "$\\dfrac{3\\pi}{10}$.",
+            "$\\dfrac{3\\pi}{5}$.",
+            "$\\dfrac{7\\pi}{10}$."
+          ]
+        },
+        {
+          "id": 9,
+          "level": "Nhận biết",
+          "topic": "Tia Rơn-ghen và tia tử ngoại",
+          "question": "Khi nói về tia Rơn-ghen và tia tử ngoại, phát biểu nào sau đây <strong>sai</strong>?",
+          "options": [
+            "Tia Rơn-ghen và tia tử ngoại đều có cùng bản chất là sóng điện từ.",
+            "Tần số của tia Rơn-ghen nhỏ hơn tần số của tia tử ngoại.",
+            "Tần số của tia Rơn-ghen lớn hơn tần số của tia tử ngoại.",
+            "Tia Rơn-ghen và tia tử ngoại đều có khả năng gây phát quang một số chất."
+          ]
+        },
+        {
+          "id": 10,
+          "level": "Nhận biết",
+          "topic": "Thang sóng điện từ",
+          "question": "Trong chân không, các bức xạ có bước sóng tăng dần theo thứ tự <strong>đúng</strong> là",
+          "options": [
+            "Ánh sáng nhìn thấy, tia tử ngoại, tia X, tia gamma, sóng vô tuyến và tia hồng ngoại.",
+            "Sóng vô tuyến, tia hồng ngoại, ánh sáng nhìn thấy, tia tử ngoại, tia X và tia gamma.",
+            "Tia gamma, tia X, tia tử ngoại, ánh sáng nhìn thấy, tia hồng ngoại và sóng vô tuyến.",
+            "Tia hồng ngoại, ánh sáng nhìn thấy, tia tử ngoại, tia X, tia gamma và sóng vô tuyến."
+          ]
+        },
+        {
+          "id": 11,
+          "level": "Nhận biết",
+          "topic": "Giao thoa sóng nước",
+          "question": "Thí nghiệm giao thoa sóng ở mặt nước với hai nguồn kết hợp dao động cùng pha. Sóng do hai nguồn phát ra có bước sóng $\\lambda$. Các điểm cách hai nguồn những đoạn $d_1$ và $d_2$ thỏa mãn $d_1 - d_2 = \\left(n + \\dfrac{1}{2}\\right)\\lambda$, $n = 0, \\pm 1, \\pm 2, \\dots$ sẽ dao động với biên độ",
+          "options": [
+            "cực đại.",
+            "cực tiểu.",
+            "gấp $4$ lần biên độ của nguồn sóng.",
+            "bằng biên độ của nguồn sóng."
+          ]
+        },
+        {
+          "id": 12,
+          "level": "Hiểu",
+          "topic": "Đo bước sóng bằng giao thoa Y-âng",
+          "question": "Dùng thí nghiệm Y-âng về giao thoa ánh sáng để đo bước sóng của một ánh sáng đơn sắc với khoảng cách giữa hai khe hẹp là $a$ và khoảng cách giữa mặt phẳng chứa hai khe đến màn quan sát là $D$. Nếu khoảng cách giữa hai vân sáng liên tiếp đo được trên màn là $L$ thì bước sóng ánh sáng do nguồn phát ra được tính bằng công thức",
+          "options": [
+            "$\\lambda = \\dfrac{La}{D}$.",
+            "$\\lambda = \\dfrac{Da}{L}$.",
+            "$\\lambda = \\dfrac{D}{La}$.",
+            "$\\lambda = \\dfrac{L}{Da}$."
+          ]
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "level": "Hiểu",
+          "topic": "Sóng trên mặt nước",
+          "question": "Một bạn học sinh đang câu cá trên hồ nước. Khi có sóng đi qua, bạn quan sát thấy phao gắn ở cần câu cá nhô lên cao $6$ lần trong $3\\text{ s}$. Biết tốc độ truyền sóng là $0{,}5\\text{ m/s}$. Xét tính đúng, sai của các phát biểu sau:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Khoảng cách giữa hai đỉnh sóng liên tiếp là $0{,}25\\text{ m}$."
+            },
+            {
+              "id": "b",
+              "text": "Sóng mà bạn học sinh quan sát trên mặt hồ nước là sóng dọc."
+            },
+            {
+              "id": "c",
+              "text": "Trong quá trình truyền sóng, phao chỉ nhấp nhô tại chỗ, suy ra các phân tử nước chỉ dao động tại chỗ chứ không lan truyền."
+            },
+            {
+              "id": "d",
+              "text": "Quá trình truyền sóng là quá trình truyền năng lượng."
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "level": "Vận dụng",
+          "topic": "Thí nghiệm sóng dừng trên dây MN",
+          "question": "Hình dưới là thí nghiệm tạo sóng dừng trên sợi dây $MN$ dài $50\\text{ cm}$. Đầu $M$ của dây gắn vào nguồn sóng có tần số $27\\text{ Hz}$, $M$ được coi là một nút sóng. Đầu $N$ của dây gắn vào một điểm cố định. Trên dây đang có sóng dừng. Xét tính đúng, sai của các phát biểu sau:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Tốc độ truyền sóng trên dây $MN$ bằng $13{,}5\\text{ m/s}$."
+            },
+            {
+              "id": "b",
+              "text": "Kể cả hai đầu dây $M, N$ trên dây có $3$ nút sóng."
+            },
+            {
+              "id": "c",
+              "text": "Để trên dây $MN$ có $3$ bó sóng thì phải tăng tần số của nguồn sóng thêm $13{,}5\\text{ Hz}$."
+            },
+            {
+              "id": "d",
+              "text": "Chiều dài dây $MN$ bằng $2$ lần bước sóng."
+            }
+          ],
+          "image": "assets/vatly11/nguyenkhuyen/nk3_p2_c2_songdung_mn.svg?v=1798279507"
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "level": "Hiểu",
+          "topic": "Bước sóng điện từ",
+          "question": "Sóng điện từ của kênh VOV5 hệ phát thanh đối ngoại có tần số $105{,}5\\text{ MHz}$, lan truyền trong không khí với tốc độ $3\\cdot 10^8\\text{ m/s}$. Bước sóng của sóng này là bao nhiêu mét? (làm tròn kết quả đến chữ số thập phân thứ hai)."
+        },
+        {
+          "id": 2,
+          "level": "Vận dụng",
+          "topic": "Số cực đại giao thoa trên đường tròn",
+          "question": "Thí nghiệm giao thoa sóng ở mặt nước với hai nguồn kết hợp đặt tại hai điểm $A$ và $B$ dao động cùng pha với tần số $10\\text{ Hz}$. Biết $AB = 20\\text{ cm}$ và tốc độ truyền sóng ở mặt nước là $30\\text{ cm/s}$. Xét đường tròn đường kính $AB$ ở mặt nước, số điểm cực đại giao thoa trên đường tròn này là bao nhiêu?"
+        },
+        {
+          "id": 3,
+          "level": "Hiểu",
+          "topic": "Phương trình sóng cơ",
+          "question": "Một sóng cơ học lan truyền trong một môi trường vật chất, tại một điểm cách nguồn một đoạn $x\\text{ (m)}$ có phương trình dao động $u = 3\\cos(t - x)\\text{ cm}$, $t$ tính bằng $\\text{s}$. Tốc độ truyền sóng trong môi trường đó có giá trị là bao nhiêu $\\text{m/s}$?"
+        },
+        {
+          "id": 4,
+          "level": "Hiểu",
+          "topic": "Quãng đường dao động con lắc đơn",
+          "question": "Một con lắc đơn dao động theo phương trình $s = 4\\cos\\left(2\\pi t - \\dfrac{\\pi}{6}\\right)\\text{ cm}$ ($t$ tính bằng giây). Quãng đường mà con lắc này đi được trong $0{,}5\\text{ s}$ đầu tiên là bao nhiêu $\\text{cm}$?"
+        }
+      ]
+    },
+    "homework": {
+      "essay": [],
+      "exam": null
+    }
+  },
+  "media": null,
+  "pass_score": 7.5
+}

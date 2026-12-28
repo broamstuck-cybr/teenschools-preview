@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <linearGradient id="musicGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ec4899"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+  <circle cx="50" cy="50" r="46" fill="url(#musicGrad)"/>
+  <circle cx="50" cy="50" r="42" fill="none" stroke="#ffffff" stroke-width="2" stroke-dasharray="3 2" opacity="0.6"/>
+  <!-- Music Notes -->
+  <path d="M42 48 L42 30 C42 30 54 26 62 29 L62 45" fill="none" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <polygon points="42,32 62,31 62,37 42,38" fill="#fef08a"/>
+  <ellipse cx="37" cy="48" rx="6" ry="4.5" transform="rotate(-20 37 48)" fill="#ffffff"/>
+  <ellipse cx="57" cy="45" rx="6" ry="4.5" transform="rotate(-20 57 45)" fill="#ffffff"/>
+  <text x="50" y="85" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="9" fill="#ffffff" letter-spacing="0.5">ÂM NHẠC</text>
+</svg>

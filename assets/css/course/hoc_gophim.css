@@ -1,0 +1,300 @@
+
+        :root {
+            --cs-bg: #070d1b;
+            --cs-surface: #0f172a;
+            --cs-surface-2: #111c33;
+            --cs-border: #1e293b;
+            --cs-border-strong: #334155;
+            --cs-text: #f1f5f9;
+            --cs-body: #cbd5e1;
+            --cs-muted: #94a3b8;
+            --cs-accent: #38bdf8;
+            --cs-accent-solid: #0284c7;
+            --cs-accent-soft: rgba(56, 189, 248, 0.14);
+            --cs-green: #10b981;
+            --cs-green-soft: rgba(16, 185, 129, 0.16);
+            --cs-amber: #f59e0b;
+            --cs-amber-soft: rgba(245, 158, 11, 0.15);
+            --cs-shadow: 0 12px 32px rgba(2, 6, 23, 0.45);
+        }
+        html.theme-light {
+            --cs-bg: #f4f8fd;
+            --cs-surface: #ffffff;
+            --cs-surface-2: #f6faff;
+            --cs-border: #dbe9f5;
+            --cs-border-strong: #b9d6ee;
+            --cs-text: #0e2036;
+            --cs-body: #33465e;
+            --cs-muted: #51647b;
+            --cs-accent: #0072bc;
+            --cs-accent-solid: #0072bc;
+            --cs-accent-soft: rgba(0, 114, 188, 0.10);
+            --cs-green: #15803d;
+            --cs-green-soft: #dcfce7;
+            --cs-amber: #b45309;
+            --cs-amber-soft: #fef3c7;
+            --cs-shadow: 0 10px 28px rgba(10, 50, 100, 0.07);
+        }
+        body {
+            font-family: 'Be Vietnam Pro', 'Inter', sans-serif;
+            background-color: var(--cs-bg);
+            color: var(--cs-text);
+            max-width: 100%;
+            overflow-x: clip;
+        }
+        .cs-card {
+            background-color: var(--cs-surface);
+            border: 1px solid var(--cs-border);
+            box-shadow: var(--cs-shadow);
+        }
+        .cs-card-soft {
+            background-color: var(--cs-surface-2);
+            border: 1px solid var(--cs-border);
+        }
+        .cs-text { color: var(--cs-text); }
+        .cs-body { color: var(--cs-body); }
+        .cs-muted { color: var(--cs-muted); }
+        .cs-accent { color: var(--cs-accent); }
+        .cs-divider { border-color: var(--cs-border); }
+
+        .cs-rail-item {
+            position: relative;
+            border: 1px solid transparent;
+            transition: background-color 0.18s ease, border-color 0.18s ease;
+        }
+        .cs-rail-item:hover:not([data-locked="true"]) {
+            background-color: var(--cs-accent-soft);
+        }
+        .cs-rail-item.is-active {
+            border-color: var(--os-border-strong);
+            background-color: var(--cs-accent-soft);
+        }
+
+        .cs-step-btn {
+            border: 1.5px solid var(--cs-border);
+            background: var(--cs-surface);
+            color: var(--cs-body);
+            transition: transform 0.18s ease;
+        }
+        .cs-step-btn:hover {
+            border-color: var(--cs-accent);
+            color: var(--cs-text);
+        }
+        .cs-step-btn.is-active {
+            border-color: var(--cs-accent-solid);
+            background: var(--cs-accent-soft);
+            color: var(--cs-accent);
+            font-weight: 800;
+        }
+
+        .cs-btn-primary {
+            background: linear-gradient(135deg, #0072bc 0%, #0a63a8 100%);
+            color: #ffffff !important;
+            border: 0;
+            box-shadow: 0 8px 22px rgba(0, 114, 188, 0.28);
+            transition: transform 0.15s ease, box-shadow 0.2s ease;
+        }
+        .cs-btn-primary:hover {
+            background: linear-gradient(135deg, #0a63a8 0%, #004f8b 100%);
+            box-shadow: 0 12px 28px rgba(0, 114, 188, 0.38);
+            transform: translateY(-1px);
+        }
+        .cs-btn-primary * { color: #ffffff !important; }
+
+        .cs-btn-outline {
+            background: var(--cs-surface);
+            color: var(--cs-text);
+            border: 1.5px solid var(--cs-border-strong);
+            transition: transform 0.15s ease;
+        }
+        .cs-btn-outline:hover {
+            border-color: var(--cs-accent);
+            color: var(--cs-accent);
+        }
+
+        .cs-chk {
+            width: 22px;
+            height: 22px;
+            border-radius: 9999px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 11px;
+            font-weight: 800;
+            flex-shrink: 0;
+        }
+        .cs-chk-done {
+            background-color: #16a34a;
+            color: #ffffff !important;
+            border: 1.5px solid #16a34a;
+        }
+        .cs-chk-active {
+            background-color: var(--cs-accent-soft);
+            color: var(--cs-accent);
+            border: 2px solid var(--cs-accent-solid);
+        }
+        .cs-chk-locked {
+            background-color: var(--cs-surface-2);
+            color: var(--cs-muted);
+            border: 1.5px dashed var(--cs-border-strong);
+        }
+
+        /* Thin scrollbar */
+        .cs-scroll::-webkit-scrollbar { width: 6px; height: 6px; }
+        .cs-scroll::-webkit-scrollbar-track { background: transparent; }
+        .cs-scroll::-webkit-scrollbar-thumb { background: rgba(148,163,184,0.35); border-radius: 999px; }
+
+        /* Mobile slide-over drawer */
+        @media (max-width: 1023px) {
+            #learnerSidebar {
+                position: fixed;
+                top: 0;
+                bottom: 0;
+                left: 0;
+                width: min(88vw, 340px);
+                z-index: 9995;
+                transform: translateX(-105%);
+                transition: transform 0.25s ease;
+                border-radius: 0 !important;
+                max-height: 100dvh !important;
+            }
+            #learnerSidebar.is-open {
+                transform: translateX(0);
+            }
+        }
+        @media (min-width: 1024px) {
+            #learnerSidebar.is-collapsed {
+                display: none !important;
+            }
+        }
+
+        /* Phím ảo Virtual Keyboard (Light & Dark friendly) */
+        .v-key {
+            height: 44px;
+            min-width: 40px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 8px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 13px;
+            font-weight: 700;
+            background: rgba(30, 41, 59, 0.9);
+            color: #cbd5e1;
+            border: 1px solid rgba(71, 85, 105, 0.45);
+            box-shadow: 0 3px 0 rgba(15, 23, 42, 0.9), 0 2px 5px rgba(0,0,0,0.35);
+            transition: transform 0.1s ease;
+            user-select: none;
+        }
+        html.theme-light .v-key {
+            background: #ffffff;
+            color: #1e293b;
+            border: 1px solid #cbd5e1;
+            box-shadow: 0 3px 0 #cbd5e1, 0 2px 4px rgba(15,23,42,0.08);
+        }
+        .v-key.key-active {
+            border-color: #38bdf8 !important;
+            background: rgba(14, 165, 233, 0.35) !important;
+            color: #ffffff !important;
+            box-shadow: 0 0 16px rgba(56, 189, 248, 0.8), 0 3px 0 rgba(2, 132, 199, 1) !important;
+            transform: translateY(-2px);
+            animation: pulse-glow 1.2s infinite alternate;
+        }
+        html.theme-light .v-key.key-active {
+            background: #0284c7 !important;
+            color: #ffffff !important;
+            border-color: #0369a1 !important;
+        }
+        .v-key.key-correct {
+            border-color: #10b981 !important;
+            background: rgba(16, 185, 129, 0.3) !important;
+            color: #a7f3d0 !important;
+        }
+        .v-key.key-wrong {
+            border-color: #f43f5e !important;
+            background: rgba(244, 63, 94, 0.3) !important;
+            color: #fecdd3 !important;
+            animation: shake 0.2s ease-in-out;
+        }
+
+        /* Màu phân bố ngón tay */
+        .finger-pinky-left   { border-bottom: 3px solid #ec4899 !important; }
+        .finger-ring-left    { border-bottom: 3px solid #8b5cf6 !important; }
+        .finger-middle-left  { border-bottom: 3px solid #3b82f6 !important; }
+        .finger-index-left   { border-bottom: 3px solid #06b6d4 !important; }
+        .finger-thumb        { border-bottom: 3px solid #10b981 !important; }
+        .finger-index-right  { border-bottom: 3px solid #f59e0b !important; }
+        .finger-middle-right { border-bottom: 3px solid #f97316 !important; }
+        .finger-ring-right   { border-bottom: 3px solid #ef4444 !important; }
+        .finger-pinky-right  { border-bottom: 3px solid #d946ef !important; }
+
+        @keyframes pulse-glow {
+            from { box-shadow: 0 0 10px rgba(56, 189, 248, 0.55), 0 3px 0 rgba(2, 132, 199, 1); }
+            to { box-shadow: 0 0 22px rgba(56, 189, 248, 1), 0 3px 0 rgba(2, 132, 199, 1); }
+        }
+        @keyframes shake {
+            0%, 100% { transform: translateX(0); }
+            25% { transform: translateX(-4px); }
+            75% { transform: translateX(4px); }
+        }
+
+        /* Ký tự trong khung văn bản gõ */
+        .char-correct {
+            color: #34d399 !important;
+            background: rgba(16, 185, 129, 0.16);
+            border-radius: 2px;
+        }
+        html.theme-light .char-correct {
+            color: #047857 !important;
+            background: #dcfce7;
+        }
+        .char-wrong {
+            color: #fb7185 !important;
+            background: rgba(244, 63, 94, 0.25);
+            text-decoration: underline;
+            border-radius: 2px;
+        }
+        html.theme-light .char-wrong {
+            color: #be123c !important;
+            background: #ffe4e6;
+        }
+        .char-composing {
+            color: #38bdf8 !important;
+            background: rgba(56, 189, 248, 0.2);
+            border-bottom: 2px dashed #38bdf8;
+            border-radius: 2px;
+        }
+        html.theme-light .char-composing {
+            color: #0369a1 !important;
+            background: #e0f2fe;
+        }
+        .char-current {
+            background: rgba(245, 158, 11, 0.35);
+            color: #ffffff !important;
+            border-bottom: 3px solid #f59e0b;
+            border-radius: 2px;
+            animation: cursor-blink 0.9s infinite;
+        }
+        html.theme-light .char-current {
+            background: #fef3c7;
+            color: #0e2036 !important;
+            border-bottom: 3px solid #d97706;
+        }
+        .char-pending {
+            color: #64748b;
+        }
+        @keyframes cursor-blink {
+            0%, 100% { border-bottom-color: #f59e0b; }
+            50% { border-bottom-color: transparent; }
+        }
+
+        /* Đảm bảo độ tương phản ở Light Mode cho các block nội dung */
+        html.theme-light #typingTextContainer {
+            background-color: #f8fafc !important;
+            border-color: #cbd5e1 !important;
+        }
+        html.theme-light #virtualKeyboardShell {
+            background-color: #eef4fb !important;
+            border-color: #cbd5e1 !important;
+        }
+    

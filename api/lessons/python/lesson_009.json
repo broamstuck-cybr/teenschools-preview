@@ -1,0 +1,887 @@
+{
+  "id": 9,
+  "slug": "kieu-du-lieu-xau-ki-tu-str",
+  "number": "09",
+  "title": "Kiểu dữ liệu Xâu kí tự (str)",
+  "subtitle": "Xâu Unicode, chỉ số kí tự, tính bất biến (immutable), cắt lát, duyệt và phân loại kí tự",
+  "category": "CHƯƠNG 3: DANH SÁCH & XÂU KÍ TỰ",
+  "sgk_ref": "SGK Tin học 10 KNTT – Bài 24",
+  "xp": 80,
+  "summary": "Hiểu sâu cấu trúc xâu kí tự Unicode trong Python, hệ chỉ số 0..len(s)-1, bản chất bất biến (immutable), kĩ thuật cắt lát/đảo xâu và duyệt phân loại kí tự (chữ hoa, thường, chữ số).",
+  "objectives": {
+    "knowledge": [
+      "Hiểu xâu kí tự là dãy kí tự Unicode; kí tự đơn là xâu độ dài 1; xâu rỗng `\"\"` có độ dài 0.",
+      "Nắm vững tính bất biến (immutable) của xâu trong Python và sự khác biệt với `list`."
+    ],
+    "skills": [
+      "Truy cập, cắt lát, đảo ngược xâu (`s[::-1]`), duyệt kí tự bằng vòng lặp `for` và phân loại kí tự (`isdigit`, `isalpha`, `isupper`, `islower`)."
+    ],
+    "attitude": [
+      "Cẩn thận với khoảng trắng và phân biệt chữ hoa/thường khi xử lý dữ liệu văn bản."
+    ]
+  },
+  "theory_sections": [
+    {
+      "heading": "1. Xâu kí tự Unicode, chỉ số và tính Bất biến (Immutable)",
+      "content": "<p class=\"leading-relaxed\"><strong>Xâu kí tự (<code>str</code>)</strong> là dãy các kí tự Unicode đặt trong cặp nháy đơn <code>'...'</code> hoặc nháy kép <code>\"...\"</code>. Python đánh chỉ số từng kí tự từ <code>0</code> đến <code>len(s) - 1</code> (và chỉ số âm từ <code>-1</code> ngược về đầu).</p><p class=\"leading-relaxed mt-2\"><strong>Điểm khác biệt cốt lõi so với <code>list</code>:</strong> Xâu kí tự có tính <strong>bất biến (immutable)</strong> — không thể gán đè trực tiếp <code>s[i] = ...</code>; muốn thay đổi phải tạo xâu mới.</p><figure class=\"my-4 p-3 rounded-2xl bg-slate-950/90 border border-slate-800/90 text-center\"><img src=\"assets/images/python/hinh_py_b09.svg\" alt=\"Hình 9.1: Cấu trúc chỉ số của Xâu kí tự (str) và tính bất biến (Immutable)\" class=\"mx-auto rounded-xl max-w-full shadow-lg\" loading=\"lazy\"><figcaption class=\"caption-text italic text-slate-400 mt-2\">Hình 9.1: Cấu trúc chỉ số của Xâu kí tự (str) và tính bất biến (Immutable)</figcaption></figure>"
+    },
+    {
+      "heading": "2. Duyệt xâu, cắt lát và kiểm tra loại kí tự",
+      "content": "<ul class=\"list-disc pl-5 space-y-1.5 text-slate-200\"><li><strong>Duyệt kí tự:</strong> <code>for c in s:</code> hoặc duyệt theo chỉ số <code>for i in range(len(s)):</code>.</li><li><strong>Cắt lát & đảo xâu:</strong> <code>s[start:stop]</code>; đảo ngược toàn bộ xâu: <code>s[::-1]</code>.</li><li><strong>Phân loại kí tự:</strong> <code>c.isdigit()</code> (chữ số), <code>c.isalpha()</code> (chữ cái), <code>c.isupper()</code> (in hoa), <code>c.islower()</code> (chữ thường).</li></ul>",
+      "code_sample": "# Thống kê số chữ hoa, chữ thường và chữ số trong xâu\ns = input()\nhoa = thuong = so = 0\nfor c in s:\n    if c.isupper(): hoa += 1\n    elif c.islower(): thuong += 1\n    elif c.isdigit(): so += 1\nprint(f\"Hoa: {hoa} | Thuong: {thuong} | Chu so: {so}\")\nprint(\"Dao nguoc:\", s[::-1])",
+      "sample_stdin": "Python10A1\n",
+      "sample_output": "Hoa: 2 | Thuong: 5 | Chu so: 3\nDao nguoc: 1A01nohtyP"
+    }
+  ],
+  "practice": {
+    "code_samples": [
+      {
+        "title": "Code mẫu 1: Kiểm tra xâu đối xứng (Palindrome)",
+        "description": "So sánh xâu gốc (chuyển thường) với xâu đảo ngược s[::-1].",
+        "code": "s = input().strip()\nif s == s[::-1]:\n    print(s, \"la xau doi xung\")\nelse:\n    print(s, \"khong doi xung\")",
+        "sample_stdin": "radar\n",
+        "output": "radar la xau doi xung"
+      },
+      {
+        "title": "Code mẫu 2: Trích lọc các chữ số trong xâu và tính tổng",
+        "description": "Duyệt từng kí tự kiểm tra isdigit() rồi ép int() cộng dồn.",
+        "code": "s = input()\ntong = 0\nfor c in s:\n    if c.isdigit():\n        tong += int(c)\nprint(\"Tong cac chu so:\", tong)",
+        "sample_stdin": "Lop 10A2 nam 2026\n",
+        "output": "Tong cac chu so: 13"
+      }
+    ],
+    "exercises": [
+      {
+        "id": 1,
+        "level": "Mức 1 (Nhận biết)",
+        "title": "Bài 1: Độ dài và đảo ngược xâu kí tự",
+        "description": "Nhập một xâu kí tự `s`. In dòng 1 là độ dài của `s`, dòng 2 là xâu `s` sau khi đảo ngược.",
+        "sample_input": "Python",
+        "sample_output": "6\nnohtyP",
+        "starter_code": "s = input()\n# In độ dài và xâu đảo ngược:\n",
+        "hint": "Dùng len(s) và s[::-1].",
+        "test_cases": [
+          {
+            "input": "Python\n",
+            "expected": "6\nnohtyP"
+          },
+          {
+            "input": "12345\n",
+            "expected": "5\n54321"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "level": "Mức 2 (Thông hiểu)",
+        "title": "Bài 2: Đếm số kí tự chữ hoa và chữ thường",
+        "description": "Nhập một xâu `s`. In ra 2 dòng: dòng 1 là số kí tự chữ cái IN HOA, dòng 2 là số kí tự chữ cái thường.",
+        "sample_input": "TinHoc 10A",
+        "sample_output": "3\n4",
+        "starter_code": "s = input()\n# Đếm c.isupper() và c.islower():\n",
+        "hint": "Duyệt từng kí tự c in s.",
+        "test_cases": [
+          {
+            "input": "TinHoc 10A\n",
+            "expected": "3\n4"
+          },
+          {
+            "input": "PYTHON\n",
+            "expected": "6\n0"
+          },
+          {
+            "input": "12345\n",
+            "expected": "0\n0"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "level": "Mức 3 (Vận dụng thấp)",
+        "title": "Bài 3: Kiểm tra xâu đối xứng (không phân biệt hoa thường)",
+        "description": "Nhập một xâu `s` (không chứa dấu cách). Kiểm tra xem khi không phân biệt chữ hoa/thường thì `s` có đối xứng hay không. In `DOI XUNG` hoặc `KHONG`.",
+        "sample_input": "Radar",
+        "sample_output": "DOI XUNG",
+        "starter_code": "s = input().strip()\n# Chuyển về chữ thường bằng s.lower() rồi so sánh với đảo ngược:\n",
+        "hint": "t = s.lower(); so sánh t == t[::-1].",
+        "test_cases": [
+          {
+            "input": "Radar\n",
+            "expected": "DOI XUNG"
+          },
+          {
+            "input": "AbBa\n",
+            "expected": "DOI XUNG"
+          },
+          {
+            "input": "Python\n",
+            "expected": "KHONG"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "level": "Mức 4 (Vận dụng)",
+        "title": "Bài 4: Tính tổng tất cả chữ số ẩn trong xâu",
+        "description": "Nhập một xâu `s` chứa lẫn chữ cái và chữ số. Tính và in ra tổng giá trị của tất cả các chữ số (0–9) xuất hiện trong `s`.",
+        "sample_input": "a2b5c8d1",
+        "sample_output": "16",
+        "starter_code": "s = input()\n# Duyệt c in s, nếu c.isdigit() thì cộng int(c):\n",
+        "hint": "Khởi tạo tong = 0; cộng int(c) khi c.isdigit().",
+        "test_cases": [
+          {
+            "input": "a2b5c8d1\n",
+            "expected": "16"
+          },
+          {
+            "input": "KhongCoSo\n",
+            "expected": "0"
+          },
+          {
+            "input": "2026\n",
+            "expected": "10"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "level": "Mức 5 (Vận dụng cao)",
+        "title": "Bài 5: Đếm số nguyên âm tiếng Anh và trích lọc nguyên âm",
+        "description": "Nhập một xâu `s`. Đếm số lượng kí tự nguyên âm tiếng Anh (`a, e, i, o, u`, không phân biệt hoa/thường) và in ra 2 dòng: dòng 1 là số lượng nguyên âm, dòng 2 là xâu gồm các nguyên âm đó theo đúng thứ tự xuất hiện (nếu không có in `KHONG CO`).",
+        "sample_input": "Hello Python",
+        "sample_output": "3\neoo",
+        "starter_code": "s = input()\n# Duyệt s và kiểm tra c.lower() in \"aeiou\":\n",
+        "hint": "Tạo xâu kq = \"\"; nếu c.lower() in \"aeiou\": kq += c.",
+        "test_cases": [
+          {
+            "input": "Hello Python\n",
+            "expected": "3\neoo"
+          },
+          {
+            "input": "AeiOu\n",
+            "expected": "5\nAeiOu"
+          },
+          {
+            "input": "rhythm\n",
+            "expected": "0\nKHONG CO"
+          }
+        ]
+      }
+    ]
+  },
+  "exam": {
+    "mcq_questions": [
+      {
+        "id": 1,
+        "question": "Xâu kí tự (`str`) trong Python là gì?",
+        "options": [
+          "Một dãy các kí tự Unicode đặt trong cặp dấu nháy đơn hoặc nháy kép",
+          "Một danh sách các số nguyên",
+          "Một kiểu dữ liệu chỉ nhận True hoặc False",
+          "Chỉ bao gồm các chữ số từ 0 đến 9"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 2,
+        "question": "Xâu rỗng trong Python có độ dài bằng bao nhiêu và được viết như thế nào?",
+        "options": [
+          "Độ dài bằng -1",
+          "Độ dài bằng 1, viết là \" \"",
+          "Độ dài bằng 0, viết là \"\" hoặc ''",
+          "Viết là []"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 3,
+        "question": "Cho `s = \"Python 10\"`. Giá trị của `len(s)` là bao nhiêu?",
+        "options": [
+          "7",
+          "9",
+          "8",
+          "10"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 4,
+        "question": "Cho `s = \"Tin hoc\"`. Giá trị của `s[0]` và `s[-1]` lần lượt là gì?",
+        "options": [
+          "'T' và 'c'",
+          "'Tin' và 'hoc'",
+          "'T' và 'h'",
+          "'i' và 'c'"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 5,
+        "question": "Tính chất BẤT BIẾN (immutable) của xâu kí tự trong Python có nghĩa là gì?",
+        "options": [
+          "Không thể duyệt xâu bằng vòng lặp for",
+          "Không thể thay đổi trực tiếp từng kí tự bên trong xâu bằng lệnh gán `s[i] = ...`",
+          "Không thể dùng hàm len(s)",
+          "Không thể gán biến `s` sang một xâu hoàn toàn mới"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 6,
+        "question": "Cho `s = \"Python\"`. Khi chạy câu lệnh `s[0] = \"J\"`, điều gì xảy ra?",
+        "options": [
+          "Báo lỗi TypeError vì xâu kí tự là bất biến",
+          "s đổi thành \"Jython\"",
+          "s trở thành xâu rỗng",
+          "s đổi thành \"JPython\""
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 7,
+        "question": "Cho `s = \"TeenSchools\"`. Phép cắt lát `s[0:4]` trả về xâu nào?",
+        "options": [
+          "\"TeenS\"",
+          "\"eenS\"",
+          "\"Schools\"",
+          "\"Teen\""
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 8,
+        "question": "Cho `s = \"ABCDE\"`. Phép cắt lát `s[::-1]` trả về kết quả nào?",
+        "options": [
+          "\"EDCBA\"",
+          "\"DCBA\"",
+          "\"E\"",
+          "\"ABCDE\""
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 9,
+        "question": "Đoạn mã nào duyệt và đếm số lượng kí tự `'a'` (chữ thường) trong xâu `s`?",
+        "options": [
+          "dem = 0\nfor ch in s:\n    if ch == 'a':\n        dem += 1",
+          "dem = s / 'a'",
+          "for ch in range(s): dem += 1",
+          "for i in s: dem = i == 'a'"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 10,
+        "question": "Trong Python, một kí tự đơn lẻ như `'A'` có kiểu dữ liệu là gì?",
+        "options": [
+          "Kiểu `char` riêng biệt",
+          "Kiểu `list`",
+          "Kiểu `int`",
+          "Xâu kí tự (`str`) có độ dài bằng 1"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 11,
+        "question": "Cho `s = \"TinHoc10\"`. Kí tự `s[3]` là kí tự nào?",
+        "options": [
+          "'o'",
+          "'i'",
+          "'H'",
+          "'n'"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 12,
+        "question": "Hàm nào trong Python trả về mã Unicode (số nguyên) của một kí tự đơn (ví dụ `'A'` → `65`)?",
+        "options": [
+          "code()",
+          "chr()",
+          "ascii()",
+          "ord()"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 13,
+        "question": "Hàm `chr(66)` trong Python trả về kí tự nào?",
+        "options": [
+          "'B'",
+          "'C'",
+          "66",
+          "'A'"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 14,
+        "question": "Phép so sánh hai xâu `\"abc\" < \"abd\"` trong Python dựa trên nguyên tắc nào và trả về gì?",
+        "options": [
+          "So sánh theo độ dài xâu → False",
+          "So sánh lần lượt từng cặp kí tự theo thứ tự từ điển (mã Unicode) → True",
+          "Báo lỗi vì không so sánh được xâu",
+          "Luôn trả về False"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 15,
+        "question": "Phương thức `ch.isdigit()` trả về `True` khi nào?",
+        "options": [
+          "Khi tất cả kí tự trong xâu `ch` đều là chữ số (0–9)",
+          "Khi `ch` là chữ cái in hoa",
+          "Khi `ch` chứa khoảng trắng",
+          "Khi `ch` là xâu rỗng"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 16,
+        "question": "Phương thức `ch.isupper()` dùng để kiểm tra điều gì?",
+        "options": [
+          "Xóa chữ viết hoa",
+          "Kiểm tra kí tự / xâu chữ cái có đang viết IN HOA hay không",
+          "Đổi xâu sang chữ in hoa",
+          "Đếm số chữ số"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 17,
+        "question": "Kết quả của biểu thức `\"Py\" + \"thon\" * 2` là gì?",
+        "options": [
+          "\"PythonPython\"",
+          "Báo lỗi",
+          "\"Pythonthon\"",
+          "\"Py2thon\""
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 18,
+        "question": "Cho `s = \"0123456789\"`. Giá trị của `s[2:8:2]` là gì?",
+        "options": [
+          "\"1357\"",
+          "\"246\"",
+          "\"02468\"",
+          "\"2468\""
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 19,
+        "question": "Để kiểm tra xâu `s` có phải XÂU ĐỐI XỨNG (Palindrome, ví dụ `\"madam\"`, `\"radar\"`) hay không, biểu thức ngắn nhất là gì?",
+        "options": [
+          "s != s[::-1]",
+          "s == s[0]",
+          "len(s) % 2 == 0",
+          "s == s[::-1]"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 20,
+        "question": "Nếu truy cập `s[len(s)]` với `s = \"Hello\"`, Python sẽ báo lỗi gì?",
+        "options": [
+          "In ra kí tự 'o'",
+          "TypeError",
+          "IndexError: string index out of range",
+          "NameError"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 21,
+        "question": "So sánh điểm giống nhau giữa `list` và `str` trong Python:",
+        "options": [
+          "Cả hai đều cho phép sửa trực tiếp phần tử tại chỗ s[i] = ...",
+          "Cả hai đều chỉ lưu được số nguyên",
+          "Cả hai đều có phương thức append()",
+          "Cả hai đều có thứ tự, dùng được len(), chỉ số dương/âm, cắt lát [:] và duyệt bằng for"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 22,
+        "question": "Cho `s = \"Tin 10\"`. Vòng lặp:\n```python\ndem = 0\nfor c in s:\n    if c.isdigit():\n        dem += 1\n```cho `dem` bằng bao nhiêu?",
+        "options": [
+          "6",
+          "1",
+          "3",
+          "2"
+        ],
+        "level": "Vận dụng"
+      },
+      {
+        "id": 23,
+        "question": "Xâu nhiều dòng trong Python thường được bọc trong cặp dấu nào?",
+        "options": [
+          "Hai dấu ngoặc vuông [[...]]",
+          "Dấu # ở cuối dòng",
+          "Ba dấu nháy kép \"\"\"...\"\"\" hoặc ba dấu nháy đơn '''...'''",
+          "Cặp ngoặc nhọn {{{...}}}"
+        ],
+        "level": "Nhận biết"
+      },
+      {
+        "id": 24,
+        "question": "Cho `s = \"Lap trinh\"`. Biểu thức `s[4:]` trả về xâu nào?",
+        "options": [
+          "\" trinh\"",
+          "\"trinh\"",
+          "\"rinh\"",
+          "\"Lap \""
+        ],
+        "level": "Hiểu"
+      }
+    ],
+    "true_false_questions": [
+      {
+        "id": 1,
+        "question": "Xét tính chất của xâu kí tự (`str`) trong Python:",
+        "context": "Xét tính chất của xâu kí tự (`str`) trong Python:",
+        "items": [
+          {
+            "id": "a",
+            "text": "Xâu `\"\"` là xâu rỗng có độ dài bằng 0, khác với xâu `\" \"` có độ dài bằng 1.",
+            "statement": "Xâu `\"\"` là xâu rỗng có độ dài bằng 0, khác với xâu `\" \"` có độ dài bằng 1."
+          },
+          {
+            "id": "b",
+            "text": "Xâu kí tự trong Python là bất biến: lệnh `s[1] = 'a'` sẽ báo lỗi `TypeError`.",
+            "statement": "Xâu kí tự trong Python là bất biến: lệnh `s[1] = 'a'` sẽ báo lỗi `TypeError`."
+          },
+          {
+            "id": "c",
+            "text": "Chỉ số của kí tự cuối cùng trong xâu `s` khác rỗng là `len(s)`.",
+            "statement": "Chỉ số của kí tự cuối cùng trong xâu `s` khác rỗng là `len(s)`."
+          },
+          {
+            "id": "d",
+            "text": "Có thể duyệt lần lượt từng kí tự trong `s` bằng `for ch in s:` hoặc `for i in range(len(s)):`.",
+            "statement": "Có thể duyệt lần lượt từng kí tự trong `s` bằng `for ch in s:` hoặc `for i in range(len(s)):`."
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "question": "Cho xâu `s = \"Python2026\"`:",
+        "context": "Cho xâu `s = \"Python2026\"`:",
+        "items": [
+          {
+            "id": "a",
+            "text": "Giá trị của `len(s)` bằng `10`.",
+            "statement": "Giá trị của `len(s)` bằng `10`."
+          },
+          {
+            "id": "b",
+            "text": "Giá trị của `s[:6]` là `\"Python\"` và `s[6:]` là `\"2026\"`.",
+            "statement": "Giá trị của `s[:6]` là `\"Python\"` và `s[6:]` là `\"2026\"`."
+          },
+          {
+            "id": "c",
+            "text": "Số lượng kí tự chữ số (`c.isdigit()`) trong `s` là `6`.",
+            "statement": "Số lượng kí tự chữ số (`c.isdigit()`) trong `s` là `6`."
+          },
+          {
+            "id": "d",
+            "text": "Giá trị của `s[-4:]` là `\"2026\"`.",
+            "statement": "Giá trị của `s[-4:]` là `\"2026\"`."
+          }
+        ]
+      }
+    ],
+    "short_answer_questions": [
+      {
+        "id": 1,
+        "question": "Cho xâu `s = \"Hoc Python vui!\"`. Độ dài `len(s)` bằng bao nhiêu (tính cả khoảng trắng và dấu chấm than)?"
+      },
+      {
+        "id": 2,
+        "question": "Cho `s = \"a1b23c456\"`. Có bao nhiêu kí tự chữ số trong xâu `s`?"
+      },
+      {
+        "id": 3,
+        "question": "Cho `s = \"PYTHON\"`. Kết quả của `ord(s[0]) - ord('A')` là bao nhiêu? (Biết thứ tự P là chữ cái thứ 16: A=0, B=1, ..., P=?)"
+      },
+      {
+        "id": 4,
+        "question": "Cho `s = \"12345\"`. Giá trị số nguyên của `int(s[1:4])` là bao nhiêu?"
+      }
+    ]
+  },
+  "homework": {
+    "essay": [
+      {
+        "id": 1,
+        "title": "Bài 1: Xóa toàn bộ chữ số khỏi xâu",
+        "description": "Nhập xâu `s`. Tạo và in xâu mới sau khi đã loại bỏ mọi kí tự chữ số.",
+        "question": "Nhập xâu `s`. Tạo và in xâu mới sau khi đã loại bỏ mọi kí tự chữ số.",
+        "sample_input": "Py2026thon10!\n",
+        "sample_output": "Python!",
+        "hint": "Ghép các kí tự thỏa `not c.isdigit()` vào xâu mới."
+      },
+      {
+        "id": 2,
+        "title": "Bài 2: Đổi chữ hoa thành thường và thường thành hoa",
+        "description": "Nhập xâu `s`. Tự viết vòng lặp đổi từng chữ hoa thành thường, chữ thường thành hoa (tương đương `swapcase()`).",
+        "question": "Nhập xâu `s`. Tự viết vòng lặp đổi từng chữ hoa thành thường, chữ thường thành hoa (tương đương `swapcase()`).",
+        "sample_input": "TinHoc 10A\n",
+        "sample_output": "tINhOC 10a",
+        "hint": "Dùng c.lower() nếu c.isupper(), ngược lại c.upper()."
+      },
+      {
+        "id": 3,
+        "title": "Bài 3: Kiểm tra mật khẩu mạnh cơ bản",
+        "description": "Mật khẩu mạnh cần dài >= 8 kí tự, có ít nhất 1 chữ hoa, 1 chữ thường và 1 chữ số. Nhập mật khẩu `pw`, in `MANH` hoặc `YEU`.",
+        "question": "Mật khẩu mạnh cần dài >= 8 kí tự, có ít nhất 1 chữ hoa, 1 chữ thường và 1 chữ số. Nhập mật khẩu `pw`, in `MANH` hoặc `YEU`.",
+        "sample_input": "Python2026\n",
+        "sample_output": "MANH",
+        "hint": "Kiểm tra len(pw)>=8 và dùng 3 cờ has_up, has_low, has_dig."
+      }
+    ],
+    "exam": {
+      "mcq_questions": [
+        {
+          "id": 1,
+          "question": "Giá trị của `len(\"  \")` (hai dấu cách) là bao nhiêu?",
+          "options": [
+            "2",
+            "Lỗi",
+            "1",
+            "0"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 2,
+          "question": "Cho `s = \"Hello\"`. Giá trị của `s[-2]` là gì?",
+          "options": [
+            "'o'",
+            "'H'",
+            "'e'",
+            "'l'"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 3,
+          "question": "Cho `s = \"Vietnam\"`. Biểu thức `s[0] + s[-1]` cho ra kết quả nào?",
+          "options": [
+            "\"am\"",
+            "Lỗi",
+            "\"Vi\"",
+            "\"Vm\""
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 4,
+          "question": "Để đổi chữ cái đầu của `s = \"python\"` thành in hoa (`\"Python\"`), cách viết nào ĐÚNG?",
+          "options": [
+            "s.append(\"P\")",
+            "s = \"P\" + s[1:]",
+            "s[0] = \"P\"",
+            "s[0] == \"P\""
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 5,
+          "question": "Phương thức `c.isalpha()` trả về `True` khi nào?",
+          "options": [
+            "Khi c là dấu cách",
+            "Khi kí tự c là chữ cái",
+            "Khi c là dấu chấm",
+            "Khi c là chữ số"
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 6,
+          "question": "Phương thức `c.islower()` trả về `True` cho kí tự nào sau đây?",
+          "options": [
+            "'K'",
+            "'5'",
+            "'k'",
+            "' '"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 7,
+          "question": "Giá trị của `\"ab\" * 3` là gì?",
+          "options": [
+            "\"a3b3\"",
+            "Lỗi",
+            "\"ababab\"",
+            "\"ab3\""
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 8,
+          "question": "Cho `s = \"abcdef\"`. Lát cắt `s[1:5]` cho ra xâu nào?",
+          "options": [
+            "\"abcd\"",
+            "\"bcdef\"",
+            "\"bcde\"",
+            "\"cde\""
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 9,
+          "question": "Cho `s = \"abcdef\"`. Lát cắt `s[::2]` cho ra xâu nào?",
+          "options": [
+            "\"ace\"",
+            "\"abc\"",
+            "\"bdf\"",
+            "\"def\""
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 10,
+          "question": "Phép so sánh `\"A\" < \"a\"` trong Python trả về giá trị nào?",
+          "options": [
+            "False",
+            "0",
+            "Lỗi",
+            "True (vì mã ASCII của 'A' là 65 < 'a' là 97)"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 11,
+          "question": "Cho `s = \"2026\"`. Kết quả của `s.isdigit()` là gì?",
+          "options": [
+            "2026",
+            "4",
+            "True",
+            "False"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 12,
+          "question": "Cho `s = \"20.26\"`. Kết quả của `s.isdigit()` là gì?",
+          "options": [
+            "False (vì chứa dấu chấm '.')",
+            "True",
+            "Lỗi",
+            "5"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 13,
+          "question": "Đoạn mã nào đếm số kí tự IN HOA trong xâu `s`?",
+          "options": [
+            "s.upper()",
+            "s.isdigit()",
+            "len(s)",
+            "sum(1 for c in s if c.isupper())"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 14,
+          "question": "Xâu nào sau đây là XÂU ĐỐI XỨNG (Palindrome)?",
+          "options": [
+            "\"tin10\"",
+            "\"python\"",
+            "\"level\"",
+            "\"hello\""
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 15,
+          "question": "Cho `s = \"\"`. Giá trị của `bool(s)` là gì?",
+          "options": [
+            "Lỗi",
+            "0",
+            "True",
+            "False"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 16,
+          "question": "Cho `s = \"A\\nB\"`. Độ dài `len(s)` bằng bao nhiêu?",
+          "options": [
+            "2",
+            "1",
+            "3 (gồm 'A', kí tự xuống dòng '\\n', và 'B')",
+            "4"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 17,
+          "question": "Cho `s = \"Tin\"`. Sau `s = s + \" hoc\"`, `s` có giá trị gì? Điều này có mâu thuẫn với tính bất biến không?",
+          "options": [
+            "\"Tin hoc\"; không mâu thuẫn vì Python tạo xâu mới và gán biến s trỏ tới xâu mới đó",
+            "\"Tin\"",
+            "Báo lỗi TypeError",
+            "\"Tinhoc\""
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 18,
+          "question": "Biểu thức `s[-3:]` với `s = \"Programming\"` trả về xâu nào?",
+          "options": [
+            "\"ing\"",
+            "\"g\"",
+            "\"Pro\"",
+            "\"min\""
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 19,
+          "question": "Hàm `ord('a')` có giá trị bao nhiêu trong bảng ASCII/Unicode?",
+          "options": [
+            "32",
+            "97",
+            "48",
+            "65"
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 20,
+          "question": "Cho `s = \"1a2b3c\"`. Tổng các chữ số xuất hiện trong xâu `s` là bao nhiêu?",
+          "options": [
+            "123",
+            "6",
+            "0",
+            "3"
+          ],
+          "level": "Vận dụng"
+        },
+        {
+          "id": 21,
+          "question": "Kí tự khoảng trắng `' '` có mã ASCII là bao nhiêu?",
+          "options": [
+            "10",
+            "32",
+            "0",
+            "65"
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 22,
+          "question": "Cho `s = \"ab\"`. Lệnh `s[5:10]` (cắt lát ngoài biên) sẽ xảy ra điều gì?",
+          "options": [
+            "Trả về xâu rỗng \"\" (cắt lát trong Python không báo IndexError)",
+            "Báo lỗi IndexError",
+            "Trả về \"ab\"",
+            "Báo lỗi ValueError"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 23,
+          "question": "Cho `s = \"hello\"`. Lệnh `list(s)` tạo ra danh sách nào?",
+          "options": [
+            "[5]",
+            "['h', 'e', 'l', 'l', 'o']",
+            "Lỗi",
+            "['hello']"
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 24,
+          "question": "Trong bài toán đếm số nguyên âm tiếng Anh trong xâu `s`, ta nên kiểm tra điều kiện nào cho kí tự `c`?",
+          "options": [
+            "c > \"a\"",
+            "c.isdigit()",
+            "c == \"aeiou\"",
+            "c.lower() in \"aeiou\""
+          ],
+          "level": "Vận dụng"
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "question": "Xét các biểu thức trên xâu `s = \"TinHoc2026\"`:",
+          "context": "Xét các biểu thức trên xâu `s = \"TinHoc2026\"`:",
+          "items": [
+            {
+              "id": "a",
+              "text": "`s[0]` là `'T'` và `s[3]` là `'H'`.",
+              "statement": "`s[0]` là `'T'` và `s[3]` là `'H'`."
+            },
+            {
+              "id": "b",
+              "text": "`s[3:6]` là `\"Hoc\"`.",
+              "statement": "`s[3:6]` là `\"Hoc\"`."
+            },
+            {
+              "id": "c",
+              "text": "`s[::-1]` bắt đầu bằng kí tự `'2'`.",
+              "statement": "`s[::-1]` bắt đầu bằng kí tự `'2'`."
+            },
+            {
+              "id": "d",
+              "text": "Có đúng 2 chữ cái viết IN HOA trong xâu `s`.",
+              "statement": "Có đúng 2 chữ cái viết IN HOA trong xâu `s`."
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "question": "So sánh `list` và `str` trong Python:",
+          "context": "So sánh `list` và `str` trong Python:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Cả `list` và `str` đều dùng được hàm `len()` và chỉ số âm `-1`.",
+              "statement": "Cả `list` và `str` đều dùng được hàm `len()` và chỉ số âm `-1`."
+            },
+            {
+              "id": "b",
+              "text": "Cả `list` và `str` đều hỗ trợ gán trực tiếp phần tử bằng chỉ số `x[0] = ...`.",
+              "statement": "Cả `list` và `str` đều hỗ trợ gán trực tiếp phần tử bằng chỉ số `x[0] = ...`."
+            },
+            {
+              "id": "c",
+              "text": "Toán tử `+` và `*` đều dùng được cho cả `list` và `str`.",
+              "statement": "Toán tử `+` và `*` đều dùng được cho cả `list` và `str`."
+            },
+            {
+              "id": "d",
+              "text": "Hàm `list(\"ABC\")` trả về `['A', 'B', 'C']`.",
+              "statement": "Hàm `list(\"ABC\")` trả về `['A', 'B', 'C']`."
+            }
+          ]
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "question": "Cho `s = \"A1B2C3D4\"`. Tổng tất cả các chữ số trong xâu `s` bằng bao nhiêu?"
+        },
+        {
+          "id": 2,
+          "question": "Cho `s = \"TeenSchools\"`. Độ dài của lát cắt `s[4:]` là bao nhiêu?"
+        },
+        {
+          "id": 3,
+          "question": "Cho `s = \"AbCdEfG\"`. Có bao nhiêu kí tự chữ IN HOA trong `s`?"
+        },
+        {
+          "id": 4,
+          "question": "Số mã ASCII của kí tự `'0'` là 48. Vậy `ord('9') - ord('0')` bằng bao nhiêu?"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 74,
+    "number": 74,
+    "number_label": "Trần Phú 1",
+    "lesson_type": "mock_exam",
+    "semester": 1,
+    "chapter_index": 0,
+    "category": "ÔN TẬP HỌC KỲ 1",
+    "title": "Đề minh họa 1 Trần Phú 2026",
+    "subtitle": "Đề minh họa Cuối kỳ 1 — THPT Trần Phú (12 TN × 0,5đ + 2 Đ/S × 1,0đ + 4 TLN × 0,5đ • 45 phút)",
+    "theory_sections": [],
+    "method_types": [],
+    "sample_exercises": [],
+    "practice_exercises": [],
+    "exam": {
+      "title": "Đề minh họa 1 Trần Phú 2026",
+      "time_limit_minutes": 45,
+      "mcq_points_per_question": 0.5,
+      "tf_points_per_question": 1,
+      "short_points_per_question": 0.5,
+      "mcq_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Làm quen với Vật lí",
+          "question": "Thành tựu nghiên cứu nào sau đây của Vật lí được coi là có vai trò quan trọng trong việc mở đầu cho cuộc cách mạng công nghiệp lần thứ nhất vào giữa thế kỉ XVIII?",
+          "options": [
+            "Nghiên cứu về thuyết tương đối.",
+            "Nghiên cứu về nhiệt động lực học.",
+            "Nghiên cứu về lực vạn vật hấp dẫn.",
+            "Nghiên cứu về cảm ứng điện từ."
+          ]
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "topic": "Tốc độ và vận tốc",
+          "question": "Chọn đáp án đúng. Số chỉ của tốc kế trên đầu xe máy là $50\\text{ km/h}$ cho biết",
+          "options": [
+            "tốc độ tức thời của xe máy.",
+            "tốc độ trung bình của xe máy.",
+            "vận tốc tức thời của xe máy.",
+            "vận tốc trung bình của xe máy."
+          ]
+        },
+        {
+          "id": 3,
+          "level": "Nhận biết",
+          "topic": "Độ dịch chuyển và quãng đường",
+          "question": "Độ dịch chuyển và quãng đường đi được của vật có độ lớn bằng nhau khi vật",
+          "options": [
+            "chuyển động thẳng và không đổi chiều.",
+            "chuyển động tròn.",
+            "chuyển động thẳng và chỉ đổi chiều $2$ lần.",
+            "chuyển động thẳng và chỉ đổi chiều $1$ lần."
+          ]
+        },
+        {
+          "id": 4,
+          "level": "Nhận biết",
+          "topic": "Chuyển động biến đổi. Gia tốc",
+          "question": "Gia tốc trong chuyển động thẳng biến đổi đều được tính theo công thức",
+          "options": [
+            "$a = \\dfrac{v - v_0}{t - t_0}$.",
+            "$a = \\dfrac{v + v_0}{t + t_0}$.",
+            "$a = \\dfrac{v^2 + v_0^2}{t - t_0}$.",
+            "$a = \\dfrac{v^2 - v_0^2}{t - t_0}$."
+          ]
+        },
+        {
+          "id": 5,
+          "level": "Hiểu",
+          "topic": "Chuyển động biến đổi đều",
+          "question": "Một xe máy chuyển động thẳng nhanh dần đều có vận tốc $v$ và gia tốc $a$. Nếu chọn chiều dương là chiều chuyển động của xe, nhận xét nào sau đây là đúng?",
+          "options": [
+            "$a < 0, v > 0$.",
+            "$a > 0, v < 0$.",
+            "$a > 0, v > 0$.",
+            "$a < 0, v < 0$."
+          ]
+        },
+        {
+          "id": 6,
+          "level": "Nhận biết",
+          "topic": "Chuyển động ném",
+          "question": "Một vật được ném ngang với tốc độ ban đầu $v_0$ ở độ cao $h$. Bỏ qua sức cản không khí. Tầm xa của vật được tính bằng công thức nào sau đây?",
+          "options": [
+            "$2v_0\\sqrt{\\dfrac{h}{g}}$.",
+            "$\\sqrt{\\dfrac{2hv_0}{g}}$.",
+            "$\\dfrac{2v_0 h}{g}$.",
+            "$v_0\\sqrt{\\dfrac{2h}{g}}$."
+          ]
+        },
+        {
+          "id": 7,
+          "level": "Nhận biết",
+          "topic": "Sự rơi tự do",
+          "question": "Chuyển động rơi tự do có đặc điểm là chuyển động",
+          "options": [
+            "chậm dần.",
+            "có gia tốc thay đổi đều.",
+            "thẳng đều.",
+            "có phương thẳng đứng."
+          ]
+        },
+        {
+          "id": 8,
+          "level": "Nhận biết",
+          "topic": "Định luật 1 Newton",
+          "question": "Đại lượng đặc trưng cho mức quán tính của một vật là",
+          "options": [
+            "khối lượng.",
+            "trọng lượng.",
+            "vận tốc.",
+            "lực."
+          ]
+        },
+        {
+          "id": 9,
+          "level": "Nhận biết",
+          "topic": "Định luật 1 Newton",
+          "question": "Phát biểu nào sau đây về chuyển động của vật phù hợp với định luật I Newton?",
+          "options": [
+            "Khi chịu tác dụng của hai lực cân bằng thì vật chuyển động nhanh dần đều.",
+            "Khi chịu tác dụng của hai lực cân bằng thì vật đứng yên hoặc chuyển động thẳng đều.",
+            "Khi chịu tác dụng của hai lực cân bằng thì vật chuyển động chậm dần đều.",
+            "Khi chịu tác dụng của một lực không đổi thì vật đứng yên hoặc chuyển động thẳng đều."
+          ]
+        },
+        {
+          "id": 10,
+          "level": "Nhận biết",
+          "topic": "Định luật 2 Newton",
+          "question": "Một vật khối lượng $m$ chịu tác dụng của hợp lực $\\vec{F}$ thì gia tốc của vật được xác định bởi biểu thức",
+          "options": [
+            "$a = F\\cdot m$.",
+            "$a = \\dfrac{F}{m}$.",
+            "$\\vec{a} = \\vec{F}\\cdot m$.",
+            "$\\vec{a} = \\dfrac{\\vec{F}}{m}$."
+          ]
+        },
+        {
+          "id": 11,
+          "level": "Nhận biết",
+          "topic": "Định luật 3 Newton",
+          "question": "Chọn câu đúng. Cặp \"lực và phản lực\" trong định luật III Niutơn",
+          "options": [
+            "tác dụng vào cùng một vật.",
+            "bằng nhau về độ lớn nhưng không cùng giá.",
+            "không bằng nhau về độ lớn.",
+            "tác dụng vào hai vật khác nhau."
+          ]
+        },
+        {
+          "id": 12,
+          "level": "Nhận biết",
+          "topic": "Lực ma sát",
+          "question": "Hệ số ma sát trượt phụ thuộc vào",
+          "options": [
+            "diện tích các mặt tiếp xúc.",
+            "áp lực của vật lên mặt tiếp xúc.",
+            "tốc độ chuyển động của vật.",
+            "vật liệu và tình trạng của hai mặt tiếp xúc."
+          ]
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "level": "Hiểu",
+          "topic": "Đồ thị d - t",
+          "question": "Một chất điểm chuyển động có đồ thị cho như hình.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Tốc độ trung bình của vật trong $4\\text{ h}$ chuyển động là $15\\text{ km/h}$."
+            },
+            {
+              "id": "b",
+              "text": "Vận tốc chuyển động của vật trong $2\\text{ giờ}$ đầu tiên là $15\\text{ km/h}$."
+            },
+            {
+              "id": "c",
+              "text": "Từ $0\\text{–}4\\text{ h}$ độ dịch chuyển của vật là $4\\text{ km}$."
+            },
+            {
+              "id": "d",
+              "text": "Vật chuyển động thẳng nhanh dần đều theo chiều dương trong khoảng thời gian $0\\text{–}2\\text{ h}$."
+            }
+          ],
+          "image": "assets/vatly10/cac_truong/trp1_p2_c1_dt.png"
+        },
+        {
+          "id": 2,
+          "level": "Hiểu",
+          "topic": "Tổng hợp và phân tích lực",
+          "question": "Cho hai lực đồng quy có độ lớn $F_1 = 6\\text{ N}$ và $F_2 = 8\\text{ N}$. Xét tính đúng/sai của các phát biểu sau:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Nếu lực tổng hợp $F$ có độ lớn là $10\\text{ N}$ thì góc hợp bởi vectơ $\\vec{F}$ và vectơ $\\vec{F}_1$ có giá trị $90^\\circ$."
+            },
+            {
+              "id": "b",
+              "text": "Nếu hai lực hợp với nhau góc $180^\\circ$ thì độ lớn tổng hợp lực bằng $2\\text{ N}$."
+            },
+            {
+              "id": "c",
+              "text": "Tổng hợp hai lực tuân theo quy tắc hình bình hành."
+            },
+            {
+              "id": "d",
+              "text": "Độ lớn hợp hai lực nằm trong khoảng $2\\text{ N}$ đến $10\\text{ N}$."
+            }
+          ]
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "level": "Hiểu",
+          "topic": "Sai số phép đo",
+          "question": "Một bánh xe có bán kính là $R = 10{,}0 \\pm 0{,}5\\text{ cm}$. Sai số tương đối của chu vi bánh xe là bao nhiêu phần trăm?"
+        },
+        {
+          "id": 2,
+          "level": "Hiểu",
+          "topic": "Chuyển động ném",
+          "question": "Nếu bỏ qua sức cản của không khí, một vật được ném từ mặt đất sẽ đạt tầm xa cực đại khi góc giữa vận tốc ban đầu và phương nằm ngang bằng bao nhiêu độ?"
+        },
+        {
+          "id": 3,
+          "level": "Hiểu",
+          "topic": "Định luật 2 Newton",
+          "question": "Một quả bóng đang nằm yên trên mặt đất thì bị một cầu thủ đá bằng một lực $13{,}5\\text{ N}$ và bóng thu được gia tốc $6{,}5\\text{ m/s}^2$. Bỏ qua mọi ma sát. Khối lượng của bóng là bao nhiêu kg? (làm tròn đến hàng phần mười)"
+        },
+        {
+          "id": 4,
+          "level": "Vận dụng",
+          "topic": "Định luật 2 Newton",
+          "question": "Lần lượt tác dụng một lực có độ lớn không đổi $F$ lên vật $1$ có khối lượng $m_1$ và vật $2$ có khối lượng $m_2$ thì thấy gia tốc của hai vật có độ lớn lần lượt là $5\\text{ m/s}^2$ và $10\\text{ m/s}^2$. Hỏi nếu tác dụng lực này lên vật $3$ có khối lượng $m_3 = m_1 - m_2$ thì độ lớn gia tốc của vật $3$ bằng bao nhiêu $\\text{m/s}^2$?"
+        }
+      ]
+    },
+    "homework": {
+      "essay": [],
+      "exam": {
+        "mcq_questions": [],
+        "true_false_questions": [],
+        "short_answer_questions": []
+      }
+    }
+  },
+  "media": null,
+  "pass_score": 7.5
+}

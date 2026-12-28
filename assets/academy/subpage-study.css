@@ -1,0 +1,781 @@
+/* TeenSchools Study-First Subpage Design System (Đợt 3 & 4 — All 29 Subpages)
+ * Strict 60-30-10 Dual-Theme Color Theory (Pearl Sky Light / Void Obsidian Dark)
+ * Authentic Pin-UI 3D Press Chips (ported lip geometry from shadcn-labs/pin-ui chips.css)
+ * Focus Mode, Reading Progress Hairline, Global Ctrl+K Search Card, Archetype-Safe Overrides
+ * Zero storytelling bloat, zero purple/pink AI slop, protected code blocks & canvases.
+ */
+
+:root {
+  --ts-surface-light: #ffffff;
+  --ts-surface-light-2: #f1f5f9;
+  --ts-border-light: rgba(15, 23, 42, 0.1);
+  --ts-ink-light: #0f172a;
+  --ts-muted-light: #334155;
+  --ts-cobalt: #1d4ed8;
+  --ts-cobalt-deep: #1e40af;
+  --ts-sky: #0369a1;
+  --ts-surface-dark: rgba(10, 16, 34, 0.88);
+  --ts-surface-dark-2: rgba(15, 23, 42, 0.78);
+  --ts-border-dark: rgba(148, 197, 255, 0.18);
+  --ts-ink-dark: #f8fafc;
+  --ts-muted-dark: #cbd5e1;
+  --ts-ice: #7dd3fc;
+}
+
+/* 1. Reading Progress Hairline (Lesson / Exam / Hub) */
+#tsReadBar {
+  position: fixed;
+  top: var(--nav-height, 64px);
+  left: 0;
+  right: 0;
+  height: 2.5px;
+  z-index: 895;
+  pointer-events: none;
+  transform-origin: 0 50%;
+  transform: scaleX(var(--read-p, 0));
+  background: linear-gradient(90deg, #1d4ed8 0%, #38bdf8 100%);
+  opacity: 0.92;
+  will-change: transform;
+}
+
+html.ts-subpage[data-theme="dark"] #tsReadBar {
+  background: linear-gradient(90deg, #2563eb 0%, #7dd3fc 100%);
+  box-shadow: 0 0 10px rgba(56, 189, 248, 0.45);
+}
+
+/* 2. Study Tool Icon Buttons (Search Ctrl+K, Focus Mode Alt+F, Home in Games) */
+.ts-sub-tool-btn {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  padding: 0;
+  border-radius: 11px;
+  border: 1px solid rgba(15, 23, 42, 0.12);
+  background: #ffffff;
+  color: #1d4ed8;
+  cursor: pointer;
+  flex-shrink: 0;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.95), 0 2px 6px rgba(15, 23, 42, 0.08);
+  transition: transform 0.16s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+}
+
+.ts-sub-tool-btn:hover {
+  transform: translateY(-1px);
+  border-color: rgba(29, 78, 216, 0.36);
+  background: #eff6ff;
+}
+
+.ts-sub-tool-btn:active {
+  transform: translateY(1px) scale(0.95);
+}
+
+.ts-sub-tool-btn svg {
+  width: 18px;
+  height: 18px;
+  display: block;
+}
+
+.ts-sub-tool-btn[aria-pressed="true"] {
+  background: linear-gradient(135deg, #1d4ed8 0%, #0369a1 100%) !important;
+  border-color: transparent !important;
+  color: #ffffff !important;
+  box-shadow: 0 6px 16px -6px rgba(29, 78, 216, 0.55);
+}
+
+html.ts-subpage[data-theme="dark"] .ts-sub-tool-btn {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(148, 197, 255, 0.2);
+  color: #7dd3fc;
+  box-shadow: none;
+}
+
+html.ts-subpage[data-theme="dark"] .ts-sub-tool-btn:hover {
+  background: rgba(56, 189, 248, 0.16);
+  border-color: rgba(125, 211, 252, 0.45);
+  color: #f8fafc;
+}
+
+/* Compact tools strip injected into standalone game headers */
+.ts-game-tools {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: auto;
+  flex-shrink: 0;
+  z-index: 60;
+}
+
+/* 3. Focus Study Mode (zero visual distraction while studying) */
+html.ts-subpage[data-focus="on"] #xmasLights,
+html.ts-subpage[data-focus="on"] #xmasSnowCanvas,
+html.ts-subpage[data-focus="on"] .pet-dock,
+html.ts-subpage[data-focus="on"] #voidCosmosCanvas,
+html.ts-subpage[data-focus="on"] footer.ts-sub-footer {
+  display: none !important;
+}
+
+/* 4. Authentic Pin-UI Extruded 3D Press Chips (ported lip geometry from chips.css) */
+html.ts-subpage :is(.rm-pill, .rm-pill-gold, .ts-study-chip) {
+  --lift: 2.5px;
+  --lip-color: rgba(15, 23, 42, 0.16);
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border-radius: 12px !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.72),
+    0 var(--lift) 0 0 var(--lip-color),
+    0 calc(var(--lift) + 5px) 12px -5px rgba(15, 23, 42, 0.18);
+  transition: transform 0.14s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.14s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+html.ts-subpage :is(.rm-pill, .rm-pill-gold, .ts-study-chip):active {
+  transform: translateY(2px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.4),
+    0 0.5px 0 0 var(--lip-color);
+}
+
+html.ts-subpage[data-theme="dark"] :is(.rm-pill, .rm-pill-gold, .ts-study-chip) {
+  --lip-color: rgba(2, 6, 23, 0.85);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.14),
+    0 var(--lift) 0 0 var(--lip-color),
+    0 calc(var(--lift) + 6px) 14px -6px rgba(0, 0, 0, 0.52);
+}
+
+html.ts-subpage[data-theme="light"] .rm-pill:not(.is-active) {
+  background: #f1f5f9 !important;
+  border-color: rgba(15, 23, 42, 0.14) !important;
+  color: #1e293b !important;
+}
+
+html.ts-subpage[data-theme="light"] .rm-pill.is-active {
+  --lip-color: #1e3a8a;
+  background: linear-gradient(135deg, #1d4ed8 0%, #0369a1 100%) !important;
+  border-color: transparent !important;
+  color: #ffffff !important;
+}
+
+html.ts-subpage[data-theme="light"] .rm-pill-gold:not(.is-active) {
+  background: #fef3c7 !important;
+  border-color: rgba(180, 83, 9, 0.28) !important;
+  color: #78350f !important;
+}
+
+html.ts-subpage[data-theme="light"] .rm-pill-gold.is-active {
+  --lip-color: #78350f;
+  background: #b45309 !important;
+  border-color: transparent !important;
+  color: #ffffff !important;
+}
+
+/* 5. Pin-UI Global Search Card (dialog#subQuickSearch) */
+dialog#subQuickSearch {
+  --psearch-card: #ffffff;
+  --psearch-card-ring: rgba(15, 23, 42, 0.1);
+  --psearch-card-shadow: 0 28px 70px -24px rgba(15, 23, 42, 0.34), 0 4px 12px rgba(15, 23, 42, 0.08);
+  --psearch-panel: #f8fafc;
+  --psearch-text: #0f172a;
+  --psearch-muted: #475569;
+  --psearch-faint: #475569;
+  --psearch-placeholder: #64748b;
+  --psearch-divider: rgba(15, 23, 42, 0.09);
+  --psearch-sheet: #e2e8f0;
+  --psearch-btn: #e2e8f0;
+  --psearch-btn-hover: #cbd5e1;
+  --psearch-btn-fg: #0f172a;
+  --psearch-accent: #1d4ed8;
+  --psearch-kbd-bg: rgba(15, 23, 42, 0.06);
+  --psearch-kbd-border: rgba(15, 23, 42, 0.14);
+
+  width: min(620px, 94vw);
+  max-height: 84svh;
+  margin: auto;
+  padding: 0;
+  border: 1px solid var(--psearch-card-ring);
+  border-radius: 22px;
+  background: var(--psearch-card);
+  color: var(--psearch-text);
+  box-shadow: var(--psearch-card-shadow);
+  overflow: hidden;
+  font-family: "Be Vietnam Pro", system-ui, sans-serif;
+}
+
+html.ts-subpage[data-theme="dark"] dialog#subQuickSearch {
+  --psearch-card: #091024;
+  --psearch-card-ring: rgba(56, 189, 248, 0.28);
+  --psearch-card-shadow: 0 32px 84px -20px rgba(0, 0, 0, 0.85);
+  --psearch-panel: #0d1630;
+  --psearch-text: #f8fafc;
+  --psearch-muted: #cbd5e1;
+  --psearch-faint: #94a3b8;
+  --psearch-placeholder: #94a3b8;
+  --psearch-divider: rgba(148, 197, 255, 0.16);
+  --psearch-sheet: rgba(56, 189, 248, 0.14);
+  --psearch-btn: rgba(255, 255, 255, 0.1);
+  --psearch-btn-hover: rgba(255, 255, 255, 0.18);
+  --psearch-btn-fg: #f8fafc;
+  --psearch-accent: #7dd3fc;
+  --psearch-kbd-bg: rgba(255, 255, 255, 0.08);
+  --psearch-kbd-border: rgba(148, 197, 255, 0.22);
+}
+
+dialog#subQuickSearch::backdrop {
+  background: rgba(2, 6, 23, 0.62);
+  backdrop-filter: blur(8px);
+}
+
+dialog#subQuickSearch .psearch__input {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  border: 0 !important;
+  background: transparent !important;
+  color: var(--psearch-text) !important;
+  font: 500 15.5px/1.4 "Be Vietnam Pro", system-ui, sans-serif;
+  outline: none !important;
+  box-shadow: none !important;
+  padding: 0;
+}
+
+dialog#subQuickSearch .psearch__input::-webkit-search-cancel-button,
+dialog#subQuickSearch .psearch__input::-webkit-search-decoration {
+  -webkit-appearance: none;
+  appearance: none;
+  display: none;
+}
+
+dialog#subQuickSearch .psearch__input::placeholder {
+  color: var(--psearch-placeholder);
+  opacity: 1;
+}
+
+dialog#subQuickSearch .psearch__chip:not([aria-pressed="true"]) {
+  background: #f1f5f9;
+  border-color: rgba(15, 23, 42, 0.1);
+  color: #1e293b;
+}
+
+html.ts-subpage[data-theme="dark"] dialog#subQuickSearch .psearch__chip:not([aria-pressed="true"]) {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(148, 197, 255, 0.16);
+  color: #e2e8f0;
+}
+
+dialog#subQuickSearch .psearch__chip[aria-pressed="true"] {
+  background: linear-gradient(135deg, #1d4ed8 0%, #0369a1 100%) !important;
+  border-color: transparent !important;
+  color: #ffffff !important;
+}
+
+dialog#subQuickSearch .psearch__chip[aria-pressed="true"] .psearch__count {
+  background: rgba(255, 255, 255, 0.24) !important;
+  color: #ffffff !important;
+}
+
+#subSearchResults {
+  height: min(52svh, 400px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 4px;
+}
+
+#subSearchResults a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 11px 14px;
+  border-radius: 12px;
+  color: var(--psearch-text);
+  font-size: 14px;
+  font-weight: 560;
+  text-decoration: none;
+  transition: background-color 0.15s ease;
+}
+
+#subSearchResults a:hover,
+#subSearchResults a.is-kbd-active {
+  background: var(--psearch-sheet);
+  outline: none;
+}
+
+#subSearchResults .res-main {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+#subSearchResults .res-cat {
+  color: var(--psearch-accent);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+#subSearchResults .res-title {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+#subSearchResults a::after {
+  content: "→";
+  color: var(--psearch-faint);
+  font-size: 14px;
+  flex: none;
+}
+
+/* 6. Offline Wi-Fi Modal (identical design to Homepage) */
+dialog#tsOfflineModal {
+  width: min(390px, calc(100vw - 24px));
+  margin: auto;
+  text-align: center;
+  padding: 24px 22px 20px;
+  border-radius: 22px;
+  background: #ffffff;
+  color: #0f172a;
+  border: 1px solid rgba(15, 23, 42, 0.12);
+  box-shadow: 0 28px 70px -24px rgba(15, 23, 42, 0.34);
+}
+
+html.ts-subpage[data-theme="dark"] dialog#tsOfflineModal {
+  background: rgba(9, 16, 36, 0.96);
+  color: #f8fafc;
+  border-color: rgba(56, 189, 248, 0.28);
+}
+
+dialog#tsOfflineModal::backdrop {
+  background: rgba(2, 6, 23, 0.62);
+  backdrop-filter: blur(8px);
+}
+
+dialog#tsOfflineModal .offline-art svg {
+  width: 164px;
+  height: 108px;
+  margin: 0 auto 10px;
+  display: block;
+}
+
+dialog#tsOfflineModal h2 {
+  font-size: 20px;
+  font-weight: 800;
+  margin: 0 0 8px;
+}
+
+dialog#tsOfflineModal .offline-desc {
+  font-size: 13.5px;
+  line-height: 1.55;
+  opacity: 0.82;
+  margin: 0 0 18px;
+}
+
+dialog#tsOfflineModal .offline-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+dialog#tsOfflineModal .ts-off-btn {
+  padding: 9px 16px;
+  border-radius: 99px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+dialog#tsOfflineModal .ts-off-primary {
+  background: linear-gradient(135deg, #1d4ed8, #0369a1);
+  color: #ffffff;
+  border: 0;
+}
+
+dialog#tsOfflineModal .ts-off-ghost {
+  background: #f1f5f9;
+  color: #0f172a;
+  border: 1px solid rgba(15, 23, 42, 0.14);
+}
+
+html.ts-subpage[data-theme="dark"] dialog#tsOfflineModal .ts-off-ghost {
+  background: rgba(255, 255, 255, 0.08);
+  color: #f8fafc;
+  border-color: rgba(148, 197, 255, 0.22);
+}
+
+#tsOnlineToast {
+  position: fixed;
+  left: 50%;
+  bottom: 24px;
+  transform: translateX(-50%);
+  z-index: 9999;
+  padding: 10px 18px;
+  border-radius: 99px;
+  background: #0f172a;
+  color: #f0f9ff;
+  border: 1px solid rgba(56, 189, 248, 0.45);
+  box-shadow: 0 12px 30px rgba(2, 6, 18, 0.45);
+  font-size: 13px;
+  font-weight: 680;
+  white-space: nowrap;
+}
+
+/* 7. Comprehensive Light Mode Study-First Surface System (Lessons, Exams, Docs, Labs, Games) */
+html.ts-subpage[data-theme="light"] main aside,
+html.ts-subpage[data-theme="light"] body:not([data-ts-kind="lab"]) main :is(.bg-slate-900, .bg-slate-900\/95, .bg-slate-900\/90, .bg-slate-900\/85, .bg-slate-900\/80, .bg-slate-900\/75, .bg-slate-900\/70, .bg-slate-900\/60, .bg-slate-900\/50, .bg-slate-900\/40, .bg-slate-950\/95, .bg-slate-950\/90, .bg-slate-950\/85, .bg-slate-950\/80, .bg-slate-950\/75, .bg-slate-950\/70, .bg-slate-800, .bg-slate-800\/90, .bg-slate-800\/80, .bg-slate-800\/70, .bg-slate-800\/60, .bg-slate-800\/50) {
+  background-color: rgba(255, 255, 255, 0.96) !important;
+  border-color: rgba(15, 23, 42, 0.1) !important;
+  color: #0f172a !important;
+}
+
+/* Top hero banners outside <main> in Light Mode */
+html.ts-subpage[data-theme="light"] body > section,
+html.ts-subpage[data-theme="light"] body > header:not(#mainNavbar) {
+  background-color: rgba(248, 251, 255, 0.96) !important;
+  background-image: none !important;
+  border-color: rgba(15, 23, 42, 0.08) !important;
+  color: #0f172a !important;
+}
+
+html.ts-subpage[data-theme="light"] body > header:not(#mainNavbar) :is(h1, h2, h3, strong, .text-white, .text-slate-100, .text-slate-200) {
+  color: #0f172a !important;
+}
+
+html.ts-subpage[data-theme="light"] body > header:not(#mainNavbar) :is(p, .text-slate-300, .text-slate-400) {
+  color: #334155 !important;
+}
+
+html.ts-subpage[data-theme="light"] body > header:not(#mainNavbar) button[class*="emerald"],
+html.ts-subpage[data-theme="light"] body > header:not(#mainNavbar) button[class*="emerald"] *,
+html.ts-subpage[data-theme="light"] body > header:not(#mainNavbar) button[class*="from-emerald"],
+html.ts-subpage[data-theme="light"] body > header:not(#mainNavbar) button[class*="from-emerald"] * {
+  background-color: #047857 !important;
+  background-image: linear-gradient(135deg, #047857 0%, #065f46 100%) !important;
+  color: #ffffff !important;
+}
+
+html.ts-subpage[data-theme="light"] main :is(.text-slate-300, .text-slate-400, .text-slate-500, .text-gray-300, .text-gray-400) {
+  color: #334155 !important;
+}
+
+html.ts-subpage[data-theme="light"] main :is(h1, h2, h3, h4, h5, strong, th, .text-white, .text-slate-100, .text-slate-200) {
+  color: #0f172a !important;
+}
+
+html.ts-subpage[data-theme="light"] main :is(table, thead, tbody, tr, th, td) {
+  border-color: rgba(15, 23, 42, 0.1) !important;
+}
+
+html.ts-subpage[data-theme="light"] main thead th {
+  background-color: #f1f5f9 !important;
+  color: #0f172a !important;
+}
+
+/* Protect dark code editors, preformatted code blocks & consoles in Light Mode */
+html.ts-subpage[data-theme="light"] pre,
+html.ts-subpage[data-theme="light"] pre *,
+html.ts-subpage[data-theme="light"] .monaco-editor,
+html.ts-subpage[data-theme="light"] .cm-editor,
+html.ts-subpage[data-theme="light"] .ace_editor,
+html.ts-subpage[data-theme="light"] .code-editor,
+html.ts-subpage[data-theme="light"] textarea.font-mono,
+html.ts-subpage[data-theme="light"] #codeOutput,
+html.ts-subpage[data-theme="light"] #consoleOutput {
+  background-color: #0b1120 !important;
+  color: #e2e8f0 !important;
+  border-color: rgba(148, 197, 255, 0.22) !important;
+}
+
+html.ts-subpage[data-theme="light"] main :is(p, li, td) > code {
+  background-color: #e0f2fe !important;
+  color: #0c4a6e !important;
+  padding: 1px 6px;
+  border-radius: 6px;
+}
+
+/* Preserve solid action button text contrast inside Light Mode main */
+html.ts-subpage[data-theme="light"] main :is(a, button):is(.bg-blue-600, .bg-blue-700, .bg-indigo-600, .bg-sky-600, .bg-sky-700, .bg-cyan-600, .bg-cyan-700, .bg-emerald-600, .bg-emerald-700, .bg-red-600, .bg-rose-600, .bg-amber-700, .bg-gradient-to-r, .bg-gradient-to-br),
+html.ts-subpage[data-theme="light"] main :is(a, button):is(.bg-blue-600, .bg-blue-700, .bg-indigo-600, .bg-sky-600, .bg-sky-700, .bg-cyan-600, .bg-cyan-700, .bg-emerald-600, .bg-emerald-700, .bg-red-600, .bg-rose-600, .bg-amber-700, .bg-gradient-to-r, .bg-gradient-to-br) * {
+  color: #ffffff !important;
+}
+
+/* Protect interactive canvases, WebGL Solar System, Scratch stage & game boards from Light overrides */
+html.ts-subpage[data-ts-kind="lab"] #tsSolar3DMount,
+html.ts-subpage[data-ts-kind="lab"] canvas,
+html.ts-subpage[data-ts-kind="game"] canvas {
+  background-color: transparent !important;
+}
+
+/* Dark Mode study-first readability on standalone headers & tables */
+html.ts-subpage[data-theme="dark"] body > header:not(#mainNavbar) {
+  background-color: rgba(6, 10, 22, 0.9) !important;
+  border-color: rgba(148, 197, 255, 0.16) !important;
+}
+
+html.ts-subpage[data-theme="dark"] main thead th {
+  background-color: rgba(15, 23, 42, 0.85) !important;
+  color: #f8fafc !important;
+}
+
+html.ts-subpage[data-theme="dark"] main :is(p, li, td) > code {
+  background-color: rgba(56, 189, 248, 0.16) !important;
+  color: #bae6fd !important;
+  padding: 1px 6px;
+  border-radius: 6px;
+}
+
+/* Study-first crisp scrollbars on lesson sidebars & content */
+html.ts-subpage aside {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(148, 163, 184, 0.4) transparent;
+}
+
+/* Keep sticky bottom bars readable in Light & Dark modes */
+html.ts-subpage[data-theme="light"] #stickyBottomActionBar {
+  background: rgba(255, 255, 255, 0.96) !important;
+  border-top: 1px solid rgba(15, 23, 42, 0.1) !important;
+  color: #0f172a !important;
+}
+
+html.ts-subpage[data-theme="dark"] #stickyBottomActionBar {
+  background: rgba(6, 10, 22, 0.94) !important;
+  border-top: 1px solid rgba(148, 197, 255, 0.16) !important;
+  color: #f1f5f9 !important;
+}
+
+/* 8. Universal Study-Page Contrast Hardening (Lessons, Labs, Exams, Games) */
+html.ts-subpage[data-theme="light"],
+html.ts-subpage[data-theme="light"].theme-light,
+html.ts-subpage[data-theme="light"] body {
+  --cs-accent: #035a9c !important;
+  --cs-accent-solid: #035a9c !important;
+  --cs-surface: #ffffff !important;
+  --cs-surface-2: #f8fafc !important;
+  --mp-accent: #035a9c !important;
+  --mp-accent-solid: #035a9c !important;
+  --ts-blue: #035a9c !important;
+}
+
+html.ts-subpage[data-theme="light"] .cs-card-soft {
+  background-color: #f8fafc !important;
+  background-image: none !important;
+  border-color: rgba(15, 23, 42, 0.12) !important;
+  color: #0f172a !important;
+}
+
+html.ts-subpage[data-theme="light"] :is(.cs-chk-active, .home-filter-btn, .mp-grade-btn, .mp-btn-outline, [class*="bg-sky-500/1"], [class*="bg-blue-500/1"], span[class*="px-2.5"][class*="py-0.5"]) {
+  color: #075985 !important;
+}
+
+/* Override dark gradient resume/hero cards inside Light Mode lessons */
+html.ts-subpage[data-theme="light"] :is(#resumePanel, .cs-resume, [class*="cs-hero"] > div:has(#heroPercentText), [class*="cs-hero"] .rounded-2xl, div:has(> #resumeLessonTitle), div:has(> div > #resumeLessonTitle), div:has(> #heroPercentText), div:has(> div > #heroPercentText), div:has(> div > #heroLessonsDone)) {
+  background-color: #ffffff !important;
+  background-image: none !important;
+  border-color: rgba(15, 23, 42, 0.12) !important;
+  color: #0f172a !important;
+}
+
+html.ts-subpage[data-theme="light"] :is(.cs-muted, #resumeStepText, #homeResumeStepText) {
+  color: #334155 !important;
+}
+
+html.ts-subpage[data-theme="light"] :is(#resumeLessonTitle, #homeResumeLessonTitle, #heroPercentText, #heroLessonsDone, #heroStepsDone, #heroAvgExam) {
+  color: #0f172a !important;
+}
+
+html.ts-subpage[data-theme="light"] :is(#heroCheckpoint) {
+  color: #92400e !important;
+}
+
+html.ts-subpage[data-theme="light"] #resumeLabel,
+html.ts-subpage[data-theme="light"] #homeResumeLabel {
+  color: #0369a1 !important;
+}
+
+html.ts-subpage[data-theme="light"] :is(.cs-btn-primary, .mp-btn-primary, #tsTabBtnOrbit, #tabAllTime, .mode-btn.is-active, .cat-btn.is-active, #tsSolar3DFullDock button.is-active),
+html.ts-subpage[data-theme="light"] :is(.cs-btn-primary, .mp-btn-primary, #tsTabBtnOrbit, #tabAllTime, .mode-btn.is-active, .cat-btn.is-active, #tsSolar3DFullDock button.is-active) * {
+  background-color: #1d4ed8 !important;
+  background-image: linear-gradient(135deg, #1d4ed8 0%, #0369a1 100%) !important;
+  color: #ffffff !important;
+  border-color: transparent !important;
+}
+
+/* typing game light-mode active pills & focus overlay badge */
+html.ts-subpage[data-theme="light"] #focusOverlay .w-16.h-16,
+html.ts-subpage[data-theme="light"] button.mode-btn[class*="bg-indigo"],
+html.ts-subpage[data-theme="light"] button.cat-btn[class*="bg-indigo"],
+html.ts-subpage[data-theme="light"] button#tabAllTime[class*="bg-indigo"],
+html.ts-subpage[data-theme="light"] button#tabAllTime[class*="bg-sky"] {
+  background-color: #1d4ed8 !important;
+  background-image: linear-gradient(135deg, #1d4ed8 0%, #0369a1 100%) !important;
+  color: #ffffff !important;
+}
+
+/* typing game dark-mode untyped characters (crisp >= 5.2:1 contrast) */
+html.ts-subpage[data-theme="dark"] #typingTextContainer .char.char-untyped {
+  color: #94a3b8 !important;
+}
+
+/* Arena status badges & green CTA button in Light Mode */
+html.ts-subpage[data-theme="light"] span.inline-flex.items-center[class*="bg-slate-"],
+html.ts-subpage[data-theme="light"] span.inline-flex.items-center[class*="bg-zinc-"] {
+  background-color: #e2e8f0 !important;
+  color: #0f172a !important;
+}
+
+html.ts-subpage[data-theme="light"] button[class*="bg-emerald-"],
+html.ts-subpage[data-theme="light"] button[class*="from-emerald-"],
+html.ts-subpage[data-theme="light"] button[class*="bg-emerald-"] *,
+html.ts-subpage[data-theme="light"] button[class*="from-emerald-"] * {
+  background-color: #047857 !important;
+  background-image: linear-gradient(135deg, #047857 0%, #065f46 100%) !important;
+  color: #ffffff !important;
+}
+
+html.ts-subpage :is(.cs-chk-done) {
+  background-color: #15803d !important;
+  color: #ffffff !important;
+}
+
+html.ts-subpage[data-theme="light"] span[class*="text-emerald-5"],
+html.ts-subpage[data-theme="light"] span[class*="bg-emerald-500/1"],
+html.ts-subpage[data-theme="light"] span[style*="color:#10b981"],
+html.ts-subpage[data-theme="light"] span[style*="color: #10b981"] {
+  color: #047857 !important;
+}
+
+html.ts-subpage[data-theme="light"] span[class*="bg-amber-4"],
+html.ts-subpage[data-theme="light"] span[class*="bg-amber-5"],
+html.ts-subpage[data-theme="light"] main :is(a, button):is(.bg-blue-600, .bg-blue-700, .bg-indigo-600, .bg-sky-600, .bg-sky-700, .bg-cyan-600, .bg-cyan-700, .bg-emerald-600, .bg-emerald-700, .bg-red-600, .bg-rose-600, .bg-amber-700, .bg-gradient-to-r, .bg-gradient-to-br) span[class*="bg-amber-4"],
+html.ts-subpage[data-theme="light"] main :is(a, button):is(.bg-blue-600, .bg-blue-700, .bg-indigo-600, .bg-sky-600, .bg-sky-700, .bg-cyan-600, .bg-cyan-700, .bg-emerald-600, .bg-emerald-700, .bg-red-600, .bg-rose-600, .bg-amber-700, .bg-gradient-to-r, .bg-gradient-to-br) span[class*="bg-amber-5"] {
+  color: #0f172a !important;
+}
+
+html.ts-subpage[data-theme="light"] .cs-chk:not(.cs-chk-done) {
+  color: #075985 !important;
+}
+
+html.ts-subpage[data-theme="dark"] span.text-slate-600 {
+  color: #94a3b8 !important;
+}
+
+/* Compact 390px mobile navbar across ALL 29 subpages (zero overflow, single clean line) */
+@media (max-width: 1520px) and (min-width: 1024px) {
+  html.ts-subpage header#mainNavbar > div {
+    padding-inline: 16px !important;
+    gap: 10px !important;
+  }
+  html.ts-subpage header#mainNavbar nav {
+    gap: 2px !important;
+  }
+  html.ts-subpage header#mainNavbar nav > a,
+  html.ts-subpage header#mainNavbar nav > div > button,
+  html.ts-subpage header#mainNavbar nav > div > a,
+  html.ts-subpage header#mainNavbar .ts-nav-clean-link {
+    padding: 6px 8px !important;
+    font-size: 13px !important;
+    white-space: nowrap !important;
+  }
+  html.ts-subpage header#mainNavbar .ts-brand-slogan {
+    display: none !important;
+  }
+  html.ts-subpage header#mainNavbar .ts-login-btn {
+    padding: 0 13px !important;
+    font-size: 13px !important;
+    white-space: nowrap !important;
+    flex-shrink: 0 !important;
+  }
+}
+
+/* Keep Dark Mode theme switch button matched with game header tools */
+html.ts-subpage[data-theme="dark"] #pinThemeBtn {
+  background: rgba(255, 255, 255, 0.08) !important;
+  border-color: rgba(148, 197, 255, 0.22) !important;
+  color: #e0f2fe !important;
+  box-shadow: none !important;
+}
+
+html.ts-subpage[data-theme="dark"] #pinThemeBtn:hover {
+  background: rgba(56, 189, 248, 0.16) !important;
+  border-color: rgba(125, 211, 252, 0.45) !important;
+  color: #f8fafc !important;
+}
+
+/* Keep document filter tabs un-squished on tai_lieu.php */
+html.ts-subpage main form a.cat-tab {
+  flex: 0 0 auto !important;
+  white-space: nowrap !important;
+}
+
+/* Visible grey track stroke for circular progress ring in Light Mode */
+html.ts-subpage[data-theme="light"] svg:has(#heroProgressCircle) > circle:first-child {
+  stroke: #cbd5e1 !important;
+}
+
+@media (max-width: 640px) {
+  html.ts-subpage div[class*="border-emerald-400/35"] .flex.flex-wrap {
+    gap: 6px !important;
+    min-width: 0;
+  }
+  html.ts-subpage div[class*="border-emerald-400/35"] :is(span, a, div) {
+    max-width: 100%;
+    white-space: normal !important;
+    overflow-wrap: anywhere;
+  }
+}
+
+@media (max-width: 480px) {
+  html.ts-subpage header#mainNavbar > div {
+    padding-inline: 8px !important;
+    gap: 4px !important;
+  }
+  html.ts-subpage header#mainNavbar > div > div:last-child,
+  html.ts-subpage header#mainNavbar .flex.items-center.gap-2 {
+    gap: 4px !important;
+  }
+  html.ts-subpage header#mainNavbar .ts-brand-title {
+    font-size: 11.5px !important;
+    letter-spacing: -0.03em;
+    white-space: nowrap !important;
+    overflow: visible !important;
+  }
+  html.ts-subpage header#mainNavbar .ts-brand-sub,
+  html.ts-subpage header#mainNavbar .ts-brand-tagline,
+  html.ts-subpage header#mainNavbar .ts-brand-slogan,
+  html.ts-subpage header#mainNavbar #subFocusBtn,
+  html.ts-subpage header#mainNavbar .ts-sub-notif-btn {
+    display: none !important;
+  }
+  html.ts-subpage .ts-sub-tool-btn,
+  html.ts-subpage header#mainNavbar #pinThemeBtn {
+    width: 30px !important;
+    height: 30px !important;
+  }
+  html.ts-subpage header#mainNavbar .ts-login-btn {
+    padding: 0 8px !important;
+    min-height: 30px !important;
+    font-size: 11px !important;
+    white-space: nowrap !important;
+  }
+  html.ts-subpage header#mainNavbar img {
+    width: 26px !important;
+    height: 26px !important;
+  }
+  html.ts-subpage .ts-game-tools .ts-sub-tool-btn {
+    width: 32px !important;
+    height: 32px !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.ts-subpage :is(.rm-pill, .rm-pill-gold, .ts-study-chip, .ts-sub-tool-btn) {
+    transition: none !important;
+  }
+}

@@ -1,0 +1,291 @@
+/* Authentic CodeFronts Tactile Button & Micro-Interaction Suite
+ * Ported directly from SOURCEOFKNOWLEDGFORAI/sources/codefronts:
+ *   1. plasma-pill.md       (@property conic-gradient rotating cobalt-cyan border ring)
+ *   2. css-shine-sweep-hover-button.md (diagonal specular gloss sweep + spring press)
+ *   3. solar-flare.md       (--mx/--my cursor-following spotlight across button groups)
+ *   4. pulse-reactor.md     (click shockwave ring burst)
+ *   5. css-next-prev-arrow-button-hover.md (arrow recoil & directional icon slide)
+ * Palette strictly locked to 60-30-10 Royal Cobalt (#1D4ED8 / #2563EB) + Sky Cyan (#06B6D4 / #38BDF8).
+ */
+
+@property --cf-ring-a {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 0deg;
+}
+
+@keyframes cfPlasmaSpin {
+  to { --cf-ring-a: 360deg; }
+}
+
+@keyframes cfShineSweep {
+  0% { transform: translateX(-140%) skewX(-18deg); opacity: 0; }
+  18% { opacity: 1; }
+  100% { transform: translateX(340%) skewX(-18deg); opacity: 0; }
+}
+
+@keyframes cfShockwaveRing {
+  0% {
+    transform: translate(-50%, -50%) scale(0.2);
+    opacity: 0.72;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(2.8);
+    opacity: 0;
+  }
+}
+
+/* 1. Specular Diagonal Shine Sweep + Spring Lift/Press (ab-08) */
+.pill,
+.ts-cta-solid,
+.atrium-cta,
+.maya-contact-link,
+#btnSubmitConsult,
+header#top .tools .login,
+.ts-login-btn,
+.honors-panel .honors-foot .pill,
+.atrium-cta-ghost {
+  position: relative !important;
+  overflow: hidden !important;
+  isolation: isolate;
+  transition:
+    transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1),
+    box-shadow 0.26s ease,
+    border-color 0.24s ease,
+    filter 0.2s ease,
+    background-color 0.24s ease !important;
+}
+
+.pill::before,
+.ts-cta-solid::before,
+.atrium-cta::before,
+.maya-contact-link::before,
+#btnSubmitConsult::before,
+header#top .tools .login::before,
+.ts-login-btn::before {
+  content: "";
+  position: absolute;
+  top: -15%;
+  left: -25%;
+  width: 52%;
+  height: 130%;
+  background: linear-gradient(
+    105deg,
+    transparent 24%,
+    rgba(255, 255, 255, 0.42) 50%,
+    transparent 76%
+  );
+  transform: translateX(-140%) skewX(-18deg);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.pill:hover,
+.ts-cta-solid:hover,
+.atrium-cta:hover,
+.maya-contact-link:hover,
+#btnSubmitConsult:hover,
+header#top .tools .login:hover,
+.ts-login-btn:hover,
+.atrium-cta-ghost:hover {
+  transform: translateY(-2px) scale(1.015);
+}
+
+.pill:hover::before,
+.ts-cta-solid:hover::before,
+.atrium-cta:hover::before,
+.maya-contact-link:hover::before,
+#btnSubmitConsult:hover::before,
+header#top .tools .login:hover::before,
+.ts-login-btn:hover::before {
+  animation: cfShineSweep 0.62s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.pill:active,
+.ts-cta-solid:active,
+.atrium-cta:active,
+.maya-contact-link:active,
+#btnSubmitConsult:active,
+header#top .tools .login:active,
+.ts-login-btn:active,
+.atrium-cta-ghost:active {
+  transform: translateY(1px) scale(0.96) !important;
+  transition-duration: 0.1s !important;
+}
+
+/* Smooth SVG arrow glide inside buttons (ab-19) */
+.pill svg,
+.ts-cta-solid svg,
+.atrium-cta svg,
+.maya-contact-link svg,
+#btnSubmitConsult svg,
+.text-action svg {
+  transition: transform 0.26s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.pill:hover svg,
+.ts-cta-solid:hover svg,
+.atrium-cta:hover svg,
+.maya-contact-link:hover svg,
+#btnSubmitConsult:hover svg,
+.text-action:hover svg {
+  transform: translateX(3px);
+}
+
+/* 2. Rotating Conic Plasma Ring Border (btn-23) — legacy homepage hook only */
+.hero .pill.sun {
+  border: 1.5px solid transparent !important;
+  color: #ffffff !important;
+  background-image:
+    linear-gradient(135deg, #1d4ed8 0%, #0369a1 100%),
+    conic-gradient(from var(--cf-ring-a), #1d4ed8, #38bdf8, #06b6d4, #60a5fa, #1d4ed8) !important;
+  background-origin: padding-box, border-box !important;
+  background-clip: padding-box, border-box !important;
+  animation: cfPlasmaSpin 4.2s linear infinite;
+  box-shadow: 0 10px 26px -10px rgba(37, 99, 235, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.28) !important;
+}
+
+.hero .pill.sun:hover {
+  box-shadow: 0 14px 34px -8px rgba(56, 189, 248, 0.72), inset 0 1px 0 rgba(255, 255, 255, 0.42) !important;
+}
+
+/* 3. Solar-Flare Cursor-Following Group Spotlight (btn-25) */
+#levels button,
+#honorsFilters button,
+#coinScoreSeg button,
+#coinTrySeg button,
+#bwuChips button,
+.folio-links a,
+.quick-grid a {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  transition:
+    transform 0.24s cubic-bezier(0.34, 1.56, 0.64, 1),
+    border-color 0.22s ease,
+    box-shadow 0.24s ease,
+    background-color 0.22s ease,
+    color 0.2s ease !important;
+}
+
+#levels button::after,
+#honorsFilters button::after,
+#coinScoreSeg button::after,
+#coinTrySeg button::after,
+#bwuChips button::after,
+.folio-links a::after,
+.quick-grid a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: radial-gradient(
+    140px circle at var(--mx, 50%) var(--my, 50%),
+    rgba(56, 189, 248, 0.28),
+    rgba(37, 99, 235, 0.1) 48%,
+    transparent 74%
+  );
+  opacity: 0;
+  transition: opacity 0.28s ease;
+  pointer-events: none;
+}
+
+#levels:hover button::after,
+#honorsFilters:hover button::after,
+#coinScoreSeg:hover button::after,
+#coinTrySeg:hover button::after,
+#bwuChips:hover button::after,
+.folio-links:hover a::after,
+.quick-grid:hover a::after {
+  opacity: 1;
+}
+
+#levels button:active,
+#honorsFilters button:active,
+#coinScoreSeg button:active,
+#coinTrySeg button:active,
+#bwuChips button:active,
+.folio-links a:active,
+.quick-grid a:active {
+  transform: scale(0.95);
+}
+
+/* 4. Directional Arrow Recoil & Round Icon Spring (ab-19) */
+.maya-btns button,
+header#top .tools .round,
+.ts-sub-notif-btn,
+.ff-btt {
+  transition:
+    transform 0.26s cubic-bezier(0.34, 1.56, 0.64, 1),
+    border-color 0.2s ease,
+    box-shadow 0.22s ease,
+    background-color 0.2s ease !important;
+}
+
+header#top .tools .round:hover,
+.ts-sub-notif-btn:hover,
+.ff-btt:hover {
+  transform: translateY(-2px) scale(1.06);
+  box-shadow: 0 8px 20px -6px rgba(37, 99, 235, 0.36);
+}
+
+header#top .tools .round:active,
+.ts-sub-notif-btn:active,
+.maya-btns button:active,
+.ff-btt:active {
+  transform: scale(0.92) !important;
+}
+
+.maya-btns button:first-child:hover {
+  transform: translateX(-3px) scale(1.06);
+}
+
+.maya-btns button:last-child:hover {
+  transform: translateX(3px) scale(1.06);
+}
+
+/* 5. Click Shockwave Ripple (btn-24) */
+.cf-shockwave {
+  position: absolute;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  border: 2px solid rgba(125, 211, 252, 0.85);
+  background: radial-gradient(circle, rgba(56, 189, 248, 0.28) 0%, transparent 65%);
+  pointer-events: none;
+  z-index: 2;
+  animation: cfShockwaveRing 0.56s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Course cards subtle tactile hover in #cac-cap-hoc */
+#cac-cap-hoc #courses a {
+  transition:
+    transform 0.24s cubic-bezier(0.34, 1.56, 0.64, 1),
+    border-color 0.2s ease,
+    box-shadow 0.22s ease !important;
+}
+
+#cac-cap-hoc #courses a:hover {
+  transform: translateY(-2px);
+  border-color: rgba(56, 189, 248, 0.5) !important;
+  box-shadow: 0 8px 20px -10px rgba(37, 99, 235, 0.36) !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero .pill.sun,
+  #levels button[aria-pressed="true"],
+  #honorsFilters button[aria-pressed="true"],
+  #bwuChips button[aria-pressed="true"] {
+    animation: none !important;
+  }
+  .pill::before,
+  .ts-cta-solid::before,
+  .atrium-cta::before,
+  .maya-contact-link::before,
+  #btnSubmitConsult::before,
+  header#top .tools .login::before,
+  .ts-login-btn::before,
+  .cf-shockwave {
+    display: none !important;
+  }
+}

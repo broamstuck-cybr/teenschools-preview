@@ -1,0 +1,385 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 40,
+    "number": 9,
+    "number_label": "Đề số 09",
+    "lesson_type": "mock_exam",
+    "chapter_index": 0,
+    "category": "ÔN TẬP HỌC KỲ 1",
+    "title": "Đề ôn tập Cuối kỳ 1 - Vật lý 11 - Đề số 09",
+    "subtitle": "28 câu chuẩn Bộ GD&ĐT (40% Biết • 30% Hiểu • 30% Vận dụng) — 50 phút",
+    "theory_sections": [],
+    "method_types": [],
+    "sample_exercises": [],
+    "practice_exercises": [],
+    "homework": {
+      "essay_exercises": [],
+      "exam": null
+    },
+    "exam": {
+      "title": "Đề ôn tập Cuối kỳ 1 - Vật lý 11 - Đề số 09",
+      "time_limit_minutes": 50,
+      "mcq_points_per_question": 0.25,
+      "short_points_per_question": 0.25,
+      "mcq_questions": [
+        {
+          "id": 101,
+          "level": "Hiểu",
+          "topic": "Dao động điều hòa",
+          "question": "Nếu biên độ dao động điều hòa của một vật tăng gấp đôi, tần số không đổi thì chu kì dao động",
+          "options": [
+            "tăng gấp đôi.",
+            "giảm còn một nửa.",
+            "tăng gấp bốn.",
+            "không đổi."
+          ]
+        },
+        {
+          "id": 102,
+          "level": "Nhận biết",
+          "topic": "Mô tả DĐĐH",
+          "question": "Hệ thức liên hệ giữa tần số góc và tần số của dao động điều hòa là",
+          "options": [
+            "$\\omega = 2\\pi f$.",
+            "$\\omega = \\dfrac{2\\pi}{f}$.",
+            "$\\omega = \\dfrac{f}{2\\pi}$.",
+            "$\\omega = \\pi f$."
+          ]
+        },
+        {
+          "id": 103,
+          "level": "Vận dụng",
+          "topic": "Mô tả DĐĐH",
+          "question": "Hai vật dao động điều hòa cùng chu kì $2{,}4\\text{ s}$. Vật thứ nhất đạt li độ cực đại sớm hơn vật thứ hai gần nhất $0{,}2\\text{ s}$. Độ lệch pha của hai dao động bằng",
+          "options": [
+            "$15^\\circ$.",
+            "$30^\\circ$.",
+            "$90^\\circ$.",
+            "$60^\\circ$."
+          ]
+        },
+        {
+          "id": 104,
+          "level": "Nhận biết",
+          "topic": "Vận tốc & Gia tốc",
+          "question": "Một vật dao động điều hòa với biên độ $5\\text{ cm}$ và tần số góc $15\\text{ rad/s}$. Tốc độ cực đại của vật bằng",
+          "options": [
+            "$1125\\text{ cm/s}$.",
+            "$20\\text{ cm/s}$.",
+            "$75\\text{ cm/s}$.",
+            "$37{,}5\\text{ cm/s}$."
+          ]
+        },
+        {
+          "id": 105,
+          "level": "Nhận biết",
+          "topic": "Bài tập DĐĐH",
+          "question": "Thời gian ngắn nhất để vật dao động điều hòa đi từ biên này sang biên kia bằng",
+          "options": [
+            "một chu kì.",
+            "một phần tư chu kì.",
+            "một phần tám chu kì.",
+            "nửa chu kì."
+          ]
+        },
+        {
+          "id": 106,
+          "level": "Hiểu",
+          "topic": "Động năng & Thế năng",
+          "question": "Một con lắc lò xo có độ cứng $20\\text{ N/m}$ dao động điều hòa với biên độ $4\\text{ cm}$. Cơ năng của con lắc bằng",
+          "options": [
+            "$16\\text{ mJ}$.",
+            "$32\\text{ mJ}$.",
+            "$40\\text{ mJ}$.",
+            "$8\\text{ mJ}$."
+          ]
+        },
+        {
+          "id": 107,
+          "level": "Vận dụng",
+          "topic": "Tắt dần & Cộng hưởng",
+          "question": "Một con lắc dao động tắt dần có cơ năng ban đầu $2\\text{ J}$. Khi biên độ chỉ còn $90\\%$ biên độ ban đầu thì phần cơ năng đã chuyển thành nhiệt bằng",
+          "options": [
+            "$0{,}2\\text{ J}$.",
+            "$0{,}38\\text{ J}$.",
+            "$1{,}62\\text{ J}$.",
+            "$1{,}8\\text{ J}$."
+          ]
+        },
+        {
+          "id": 8,
+          "level": "Nhận biết",
+          "topic": "Đề cương Nguyễn Khuyến",
+          "question": "Dao động cưỡng bức ổn định có chu kì bằng",
+          "options": [
+            "trung bình cộng chu kì dao động riêng của hệ và chu kì của ngoại lực cưỡng bức.",
+            "hiệu chu kì ngoại lực cưỡng bức và chu kì dao động riêng của hệ.",
+            "chu kì dao động riêng của hệ.",
+            "chu kì dao động của ngoại lực cưỡng bức."
+          ]
+        },
+        {
+          "id": 109,
+          "level": "Vận dụng",
+          "topic": "Năng lượng DĐĐH",
+          "question": "Một con lắc lò xo dao động điều hòa với chu kì $2{,}4\\text{ s}$. Khoảng thời gian giữa hai lần liên tiếp động năng bằng thế năng bằng",
+          "options": [
+            "$1{,}2\\text{ s}$.",
+            "$0{,}3\\text{ s}$.",
+            "$0{,}6\\text{ s}$.",
+            "$2{,}4\\text{ s}$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 110,
+          "level": "Hiểu",
+          "topic": "Mô tả sóng",
+          "question": "Sóng truyền trên mặt nước với tốc độ $48\\text{ cm/s}$, tần số $15\\text{ Hz}$. Bước sóng bằng",
+          "options": [
+            "$720\\text{ cm}$.",
+            "$0{,}31\\text{ cm}$.",
+            "$6{,}4\\text{ cm}$.",
+            "$3{,}2\\text{ cm}$."
+          ]
+        },
+        {
+          "id": 11,
+          "level": "Vận dụng",
+          "topic": "Mô tả sóng",
+          "question": "Một sóng truyền trên mặt nước có phương trình $u=2.\\cos\\left(5\\pi.t-\\dfrac{\\pi}{3}.x\\right)\\left(cm\\right)$ , trong đó thời gian t tính bằng giây, khoảng cách x tính bằng mét. Sóng tạo ra trên bề mặt nước những vòng tròn sóng. Khoảng cách từ vòng tròn sóng thứ ba đến vòng tròn sóng thứ bảy trên cùng một phương truyền sóng là",
+          "options": [
+            "30 m.",
+            "8 m.",
+            "24 m.",
+            "12 m."
+          ]
+        },
+        {
+          "id": 112,
+          "level": "Nhận biết",
+          "topic": "Sóng ngang & Sóng dọc",
+          "question": "Sóng cơ không truyền được trong",
+          "options": [
+            "chân không.",
+            "chất rắn.",
+            "chất lỏng.",
+            "chất khí."
+          ]
+        },
+        {
+          "id": 113,
+          "level": "Nhận biết",
+          "topic": "Sóng ngang & Sóng dọc",
+          "question": "Trong $4\\text{ s}$, sóng âm truyền năng lượng $6\\text{ J}$ qua một diện tích $3\\text{ m}^2$ vuông góc với phương truyền sóng. Cường độ âm tại đó bằng",
+          "options": [
+            "$1{,}5\\text{ W/m}^2$.",
+            "$0{,}5\\text{ W/m}^2$.",
+            "$2\\text{ W/m}^2$.",
+            "$4{,}5\\text{ W/m}^2$."
+          ]
+        },
+        {
+          "id": 114,
+          "level": "Nhận biết",
+          "topic": "Thực hành sóng âm",
+          "question": "Sau khi đọc được chu kì $T$ của tín hiệu trên dao động kí, tần số của âm được tính bằng",
+          "options": [
+            "$f = T$.",
+            "$f = 2\\pi T$.",
+            "$f = \\dfrac{1}{T}$.",
+            "$f = \\dfrac{2\\pi}{T}$."
+          ]
+        },
+        {
+          "level": "Nhận biết",
+          "question": "Trong thang sóng điện từ sắp xếp theo chiều tăng dần của bước sóng như hình vẽ, hai vùng bức xạ ở các ô đánh dấu **A** và **B** lần lượt là",
+          "image": "assets/vatly11/ck1/c2_image37.png",
+          "options": [
+            "Vi sóng và tia tử ngoại.",
+            "Tia tử ngoại và sóng vô tuyến.",
+            "Tia tử ngoại và tia hồng ngoại.",
+            "Tia hồng ngoại và tia tử ngoại."
+          ],
+          "id": 15
+        },
+        {
+          "id": 16,
+          "level": "Hiểu",
+          "topic": "Sóng dừng",
+          "question": "Một sợi dây đàn hồi dài $\\ell = 1{,}2\\text{ m}$ có hai đầu cố định đang có sóng dừng ổn định với $4$ bụng sóng. Biết tốc độ truyền sóng trên dây là $v = 12\\text{ m/s}$. Tần số dao động của sóng là:",
+          "options": [
+            "$10\\text{ Hz}$.",
+            "$20\\text{ Hz}$.",
+            "$40\\text{ Hz}$.",
+            "$5\\text{ Hz}$."
+          ]
+        },
+        {
+          "id": 117,
+          "level": "Hiểu",
+          "topic": "Giao thoa sóng",
+          "question": "Trong thí nghiệm giao thoa ánh sáng với khoảng vân $1{,}6\\text{ mm}$, vân sáng bậc $3$ cách vân sáng trung tâm bằng",
+          "options": [
+            "$4\\text{ mm}$.",
+            "$5{,}6\\text{ mm}$.",
+            "$3{,}2\\text{ mm}$.",
+            "$4{,}8\\text{ mm}$."
+          ]
+        },
+        {
+          "id": 18,
+          "level": "Vận dụng",
+          "topic": "Đo tốc độ truyền âm",
+          "question": "Thực hiện thí nghiệm đo tốc độ truyền âm trong không khí với tần số $f=\\left(700\\pm1\\right) Hz$ , thu được chiều dài bước sóng là $\\lambda=\\left(49,2\\pm0,5\\right) cm$ . Sai số tỉ đối của tốc độ truyền âm xấp xỉ",
+          "options": [
+            "12.",
+            "0,012.",
+            "0,12.",
+            "1,2."
+          ]
+        }
+      ],
+      "true_false_questions": [
+        {
+          "level": "Hiểu",
+          "question": "Khi thiết kế cầu đi bộ, kĩ sư khảo sát đường cong cộng hưởng biên độ dao động $A$ theo tần số ngoại lực $f$ trong hai điều kiện lực cản môi trường khác nhau như hình vẽ. Xét các nhận định sau:",
+          "image": "assets/vatly11/ck1/svg_vl11_04_resonance.svg?v=1798279507",
+          "items": [
+            {
+              "id": "a",
+              "text": "Tần số dao động riêng của nhịp cầu là $2{,}0\\text{ Hz}$."
+            },
+            {
+              "id": "b",
+              "text": "Nếu tần số bước chân là $1{,}2\\text{ Hz}$ thì biên độ rung lớn hơn khi là $2{,}8\\text{ Hz}$."
+            },
+            {
+              "id": "c",
+              "text": "Lắp bộ giảm chấn làm tăng lực cản sẽ giảm mạnh biên độ cực đại khi xảy ra cộng hưởng."
+            },
+            {
+              "id": "d",
+              "text": "Để tránh cộng hưởng nguy hiểm, các đoàn bộ hành không nên bước đều đúng tần số $2{,}0\\text{ Hz}$."
+            }
+          ],
+          "id": 1
+        },
+        {
+          "level": "Vận dụng",
+          "question": "Đồ thị bên biểu diễn sự phụ thuộc của động năng $W_\\text{đ}$ (đường đỏ) và thế năng $W_t$ (đường xanh) theo li độ $x$ của một con lắc lò xo có khối lượng vật nặng $m = 500\\text{ g}$. Xét các khẳng định sau:",
+          "image": "assets/vatly11/ck1/svg_vl11_03_energy.svg?v=1798279507",
+          "items": [
+            {
+              "id": "a",
+              "text": "Cơ năng dao động của con lắc bằng $0{,}16\\text{ J}$."
+            },
+            {
+              "id": "b",
+              "text": "Độ cứng của lò xo bằng $100\\text{ N/m}$."
+            },
+            {
+              "id": "c",
+              "text": "Tốc độ cực đại của vật nặng đạt $0{,}8\\text{ m/s}$."
+            },
+            {
+              "id": "d",
+              "text": "Khi vật có li độ $x = 2\\text{ cm}$ thì động năng bằng $3$ lần thế năng."
+            }
+          ],
+          "id": 2
+        },
+        {
+          "id": 103,
+          "level": "Hiểu",
+          "topic": "Bài tập tổng hợp sóng",
+          "question": "Trên sợi dây dài $90\\text{ cm}$, hai đầu cố định, có sóng dừng với $5$ bụng sóng. Tần số dao động là $20\\text{ Hz}$.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Trên dây có $6$ nút sóng, kể cả hai đầu."
+            },
+            {
+              "id": "b",
+              "text": "Tốc độ truyền sóng trên dây là $7{,}2\\text{ m/s}$."
+            },
+            {
+              "id": "c",
+              "text": "Các điểm nằm trên cùng một bó sóng dao động cùng pha."
+            },
+            {
+              "id": "d",
+              "text": "Tại nút sóng, sóng tới và sóng phản xạ cùng pha nhau."
+            }
+          ]
+        },
+        {
+          "id": 104,
+          "level": "Nhận biết",
+          "topic": "Đo tốc độ truyền âm",
+          "question": "Một sóng truyền theo chiều dương trục Ox có phương trình $u = 5\\cos\\left(20\\pi t - \\dfrac{2\\pi x}{20}\\right)$ ($u$, $x$ tính bằng cm, $t$ tính bằng s).",
+          "items": [
+            {
+              "id": "a",
+              "text": "Tần số của sóng là $10\\text{ Hz}$."
+            },
+            {
+              "id": "b",
+              "text": "Tốc độ truyền sóng là $200\\text{ cm/s}$."
+            },
+            {
+              "id": "c",
+              "text": "Hai điểm trên Ox cách nhau $5\\text{ cm}$ dao động vuông pha."
+            },
+            {
+              "id": "d",
+              "text": "Tốc độ dao động cực đại của một phần tử luôn bằng tốc độ truyền sóng."
+            }
+          ]
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 101,
+          "level": "Hiểu",
+          "topic": "Mô tả DĐĐH",
+          "question": "Một vật dao động điều hòa đi từ vị trí cân bằng đến vị trí biên gần nhất hết khoảng thời gian ngắn nhất $0{,}1\\text{ s}$. Chu kì dao động của vật bằng bao nhiêu $\\text{s}$?"
+        },
+        {
+          "id": 102,
+          "level": "Nhận biết",
+          "topic": "Dao động điều hòa",
+          "question": "Một vật dao động điều hòa trên quỹ đạo là đoạn thẳng dài $22\\text{ cm}$. Biên độ dao động của vật bằng bao nhiêu $\\text{cm}$?",
+          "image": ""
+        },
+        {
+          "id": 3,
+          "level": "Vận dụng",
+          "topic": "Động năng & Thế năng",
+          "question": "Một con lắc lò xo có độ cứng $k = 50\\text{ N/m}$ dao động điều hòa theo phương ngang với biên độ $A = 10\\text{ cm}$. Chọn mốc thế năng tại vị trí cân bằng. Khi vật có li độ $x = 6\\text{ cm}$, động năng của con lắc bằng bao nhiêu Jun (làm tròn đến hai chữ số thập phân sau dấu phẩy)?"
+        },
+        {
+          "id": 104,
+          "level": "Vận dụng",
+          "topic": "Thực hành sóng âm",
+          "question": "Một sóng có tần số $100\\text{ Hz}$ truyền với tốc độ $340\\text{ m/s}$. Khoảng cách giữa hai điểm gần nhau nhất trên cùng phương truyền sóng dao động ngược pha bằng bao nhiêu $\\text{m}$?"
+        },
+        {
+          "id": 105,
+          "level": "Nhận biết",
+          "topic": "Bài tập tổng hợp sóng",
+          "question": "Hai nguồn kết hợp cùng pha trên mặt nước tạo sóng có bước sóng $5\\text{ cm}$. Khoảng cách giữa hai điểm dao động với biên độ cực đại liên tiếp trên đoạn nối hai nguồn bằng bao nhiêu $\\text{cm}$?"
+        },
+        {
+          "id": 106,
+          "level": "Hiểu",
+          "topic": "Đo tốc độ truyền âm",
+          "question": "Trong thí nghiệm đo tốc độ truyền âm bằng ống cộng hưởng, hai vị trí liên tiếp của pit-tông cho âm to nhất ứng với cột khí dài $18\\text{ cm}$ và $50\\text{ cm}$. Bước sóng của âm bằng bao nhiêu $\\text{cm}$?"
+        }
+      ]
+    }
+  },
+  "media": null,
+  "pass_score": 7.5
+}

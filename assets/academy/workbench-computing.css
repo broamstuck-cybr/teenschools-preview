@@ -1,0 +1,99 @@
+/* Code, memory and output share one compact debugger surface. */
+.wc-trace, .wc-flight { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(104px, 1fr) }
+.wc-editor {
+  --wc-night: #122336;
+  --wc-text: #e4f0fb;
+  --wc-num: #ffcb79;
+  --wc-keyword: #77e3d6;
+  --wc-faint: #abc0d6;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: var(--wc-night);
+  color: var(--wc-text);
+  font: 500 clamp(12px, 1.3vw, 16px)/1.65 var(--os-font-mono);
+  padding: 14px 0;
+  counter-reset: line;
+}
+.wc-file { display: flex; justify-content: space-between; margin: 0 1.4em 12px; color: var(--wc-faint); font-size: .9em }
+.wc-source > div { white-space: pre-wrap; padding-inline: 12px 4px; counter-increment: line }
+.wc-source > div::before { display: inline-block; width: 2em; content: counter(line); color: var(--wc-faint) }
+.wc-source .wc-current { background: color-mix(in srgb, var(--wc-keyword) 14%, var(--wc-night)) }
+.wc-source .wc-current::before { color: var(--wc-num); font-weight: 800 }
+.wc-source b { color: var(--wc-num) }
+.wc-source i { color: var(--wc-keyword); font-style: normal }
+.wc-log { padding: 16px; display: grid; gap: 8px; grid-template-rows: auto 1fr auto auto; font-size: 13px }
+.wc-log table, .wc-log output, .wc-array { font: 600 15px/1.45 var(--os-font-mono); color: var(--wb-accent) }
+.wc-log table { width: 100%; align-self: start; min-height: 3em; text-align: left }
+.wc-log td { text-align: right }
+.wc-log output { white-space: pre-wrap }
+.wc-array { display: flex; grid-column: 1/-1; justify-content: center; gap: 6px; padding: 8px }
+.wc-array span {
+  flex: 0 1 64px;
+  text-align: center;
+  border-radius: 10px;
+  background: var(--wb-paper);
+  color: var(--wb-ink);
+  padding: 4px 0;
+}
+.wc-array small { display: block; font-weight: 400; font-size: 11px }
+.wc-array .wc-out { background: transparent; text-decoration: line-through }
+.wc-array .wc-hit { outline: 2px solid var(--wb-accent) }
+@media (min-width: 700px) {
+  .wc-trace:has(.wc-array) .wc-editor { grid-row: span 2 }
+  .wc-trace .wc-array { grid-column: 2; align-self: end; padding: 8px 16px 16px }
+}
+.wc-modes button[aria-pressed="true"] { outline: 2px solid var(--wb-accent); outline-offset: 2px }
+
+/* The move and turn blocks nest inside the loop. */
+.wc-flight { grid-template-columns: 1fr 1fr; align-items: center; justify-items: center; padding: 12px 8px }
+.wc-blocks {
+  --wc-motion: #205ab3;
+  --wc-loop: #944509;
+  --wc-flag: #176442;
+  --wc-light: #fdfaf3;
+  color: var(--wc-light);
+  font: 700 clamp(12px, 1.3vw, 15px)/1.55 var(--os-font-sans);
+}
+.wc-blocks div { padding: 8px 12px; width: fit-content; border-radius: 8px }
+.wc-blocks .wc-start { background: var(--wc-flag); border-radius: 20px 20px 8px 8px }
+.wc-blocks .wc-repeat { background: var(--wc-loop); padding-right: 0; padding-bottom: 12px }
+.wc-blocks .wc-move, .wc-blocks .wc-turn { background: var(--wc-motion); width: 100% }
+.wc-blocks .wc-move { margin-top: 6px }
+.wc-blocks b { background: var(--wc-light); color: var(--wc-motion); padding: 2px 6px; border-radius: 8px }
+.wc-blocks .wc-active { outline: 2px solid var(--wc-light); outline-offset: -3px }
+.wc-plane { width: 100%; text-align: center }
+.wc-plane svg { width: min(100%, 200px); margin: auto; display: block }
+.wc-plane output { display: block; color: var(--wb-accent) }
+
+.wc-drill { padding: clamp(12px, 2vw, 24px) }
+.wc-metrics { display: flex; justify-content: space-between; font-size: 13px; color: var(--wb-muted) }
+.wc-metrics strong { display: block; color: var(--wb-accent); font: 700 clamp(17px, 2vw, 26px)/1.6 var(--os-font-mono) }
+.wc-copy { font: 500 clamp(17px, 2vw, 23px)/1.55 var(--os-font-sans); margin-top: 12px }
+.wc-copy .wc-ok { color: var(--wb-accent); background: var(--wb-paper) }
+.wc-copy .wc-error { color: var(--wb-alt); text-decoration: underline wavy }
+.wc-copy .wc-caret { color: var(--wb-paper); background: var(--wb-ink) }
+input.wc-input {
+  min-height: 50px;
+  width: 100%;
+  min-width: 0;
+  font-size: 18px;
+  color: var(--wb-ink);
+  background: var(--wb-paper);
+  border: 1px solid var(--wb-muted);
+  border-radius: 12px;
+  padding: 8px 12px;
+}
+.wc-input::placeholder { color: var(--wb-muted); opacity: 1 }
+@media (max-width: 600px) {
+  .wc-editor { font-size: 11px; padding: 10px 0 }
+  .wc-file { margin-bottom: 5px }
+  .wc-source > div { padding-left: 6px }
+  .wc-source > div::before { width: 1.5em }
+  .wc-log { padding: 10px; font-size: 12px }
+  .wc-log table, .wc-log output { font-size: 13px }
+  .wc-blocks div { padding: 7px }
+  .wc-metrics { font-size: 11px }
+  .wc-modes.wb-controls { gap: 8px }
+  .wc-modes.wb-controls button { padding-inline: 10px; font-size: 13px }
+}

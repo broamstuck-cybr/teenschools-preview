@@ -1,0 +1,154 @@
+{
+  "id": 16,
+  "code": "DSA16",
+  "category": "Chương 5: Quy hoạch động (DP)",
+  "title": "Quy hoạch động 1 chiều (1D DP)",
+  "subtitle": "Xác định trạng thái `dp[i]`, công thức chuyển trạng thái: Bậc thang, Trộm nhà, Dãy con tăng dài nhất (LIS)",
+  "difficulty": "Trung bình",
+  "visualizer": "dp_1d",
+  "big_o": {
+    "best": "Bậc thang / House Robber: O(N)",
+    "average": "LIS cơ bản: O(N²)",
+    "worst": "LIS + bisect: O(N log N)",
+    "space": "O(N)"
+  },
+  "objectives": [
+    "Hiểu rõ bản chất cấu trúc dữ liệu / thuật toán: Quy hoạch động 1 chiều (1D DP).",
+    "Cài đặt chuẩn bằng Python 3, phân tích độ phức tạp và vận dụng giải bài tập thực chiến."
+  ],
+  "theory_sections": [
+    {
+      "heading": "1. Kiến thức trọng tâm & Cài đặt Python",
+      "content": "Quy hoạch động (Dynamic Programming) giải bài toán lớn bằng cách lưu kết quả bài toán con vào bảng `dp[]` theo 3 bước vàng:\n1. Định nghĩa ý nghĩa `dp[i]`.\n2. Viết công thức chuyển trạng thái từ các trạng thái trước.\n3. Khởi tạo giá trị cơ sở (Base case)."
+    }
+  ],
+  "sample_code": "# Dãy con tăng nghiêm ngặt dài nhất (LIS) trong O(N log N)\nfrom bisect import bisect_left\nn = int(input())\na = list(map(int, input().split()))\ntails = []\nfor x in a:\n    pos = bisect_left(tails, x)\n    if pos == len(tails): tails.append(x)\n    else: tails[pos] = x\nprint(len(tails))",
+  "sample_stdin": "6\n10 9 2 5 3 7",
+  "exercises": [
+    {
+      "title": "Bài 16.1: Dãy con tăng nghiêm ngặt dài nhất (LIS)",
+      "level": "Trung bình",
+      "statement": "Cho dãy N số nguyên. Tìm độ dài dãy con tăng nghiêm ngặt (không nhất thiết liên tiếp) dài nhất.",
+      "input_desc": "Dòng 1: N. Dòng 2: N số nguyên.",
+      "output_desc": "Độ dài LIS.",
+      "constraints": "Chuẩn Python 3 • Giới hạn 2.5s",
+      "starter_code": "from bisect import bisect_left\nn = int(input())\na = list(map(int, input().split()))\n",
+      "hints": [
+        "Cách O(N²): `dp[i] = max(dp[j] + 1)` với `j < i` và `a[j] < a[i]`.",
+        "Cách O(N log N): duy trì mảng `tails` và thay thế tại `bisect_left(tails, x)`."
+      ],
+      "test_cases": [
+        {
+          "input": "6\n10 9 2 5 3 7",
+          "expected": "3",
+          "label": "Test mẫu 1",
+          "hidden": false
+        },
+        {
+          "input": "5\n1 2 3 4 5",
+          "expected": "5",
+          "label": "Test mẫu 2",
+          "hidden": false
+        },
+        {
+          "input": "4\n5 4 3 2",
+          "expected": "1",
+          "label": "Test ẩn 1",
+          "hidden": true
+        },
+        {
+          "input": "8\n3 1 5 2 6 4 9 7",
+          "expected": "4",
+          "label": "Test ẩn 2",
+          "hidden": true
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "mcq_points_per_question": 0.5,
+    "short_points_per_question": 1,
+    "mcq_questions": [
+      {
+        "id": 1,
+        "question": "Trọng tâm kiến thức của bài \"Quy hoạch động 1 chiều (1D DP)\" gắn với độ phức tạp trung bình nào?",
+        "options": [
+          "LIS cơ bản: O(N²)",
+          "O(N!)",
+          "O(2^(N²))",
+          "O(N⁴)"
+        ],
+        "level": "Biết"
+      },
+      {
+        "id": 2,
+        "question": "Cấu trúc / kỹ thuật chính được nhấn mạnh trong bài \"Quy hoạch động 1 chiều (1D DP)\" là gì?",
+        "options": [
+          "DP",
+          "Bubble Sort",
+          "In ấn thuần túy",
+          "Không liên quan thuật toán"
+        ],
+        "level": "Biết"
+      },
+      {
+        "id": 3,
+        "question": "Khi chạy mã Python trên bộ test lớn, yếu tố nào quyết định tránh lỗi TLE?",
+        "options": [
+          "Chọn đúng cấu trúc dữ liệu và thuật toán tối ưu độ phức tạp",
+          "Đặt tên biến ngắn",
+          "Xóa comment",
+          "Viết trên 1 dòng"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 4,
+        "question": "Phát biểu nào đúng nhất về bộ nhớ sử dụng của bài \"Quy hoạch động 1 chiều (1D DP)\"?",
+        "options": [
+          "O(N)",
+          "Luôn là O(2^N)",
+          "Không dùng RAM",
+          "Luôn lớn hơn 10GB"
+        ],
+        "level": "Hiểu"
+      }
+    ],
+    "true_false_questions": [
+      {
+        "id": 1,
+        "question": "Đánh giá đúng/sai về bài \"Quy hoạch động 1 chiều (1D DP)\":",
+        "items": [
+          {
+            "id": "a",
+            "text": "Có thể cài đặt hiệu quả trực tiếp bằng thư viện chuẩn Python 3.",
+            "statement": "Có thể cài đặt hiệu quả trực tiếp bằng thư viện chuẩn Python 3."
+          },
+          {
+            "id": "b",
+            "text": "Cần phân tích độ phức tạp trước khi code để đảm bảo vượt qua bộ test giới hạn thời gian.",
+            "statement": "Cần phân tích độ phức tạp trước khi code để đảm bảo vượt qua bộ test giới hạn thời gian."
+          },
+          {
+            "id": "c",
+            "text": "Chỉ cần chạy đúng với 1 test mẫu nhỏ là chắc chắn đúng với mọi test biên và test lớn.",
+            "statement": "Chỉ cần chạy đúng với 1 test mẫu nhỏ là chắc chắn đúng với mọi test biên và test lớn."
+          },
+          {
+            "id": "d",
+            "text": "Trực quan hóa từng bước chạy giúp phát hiện lỗi logic nhanh hơn.",
+            "statement": "Trực quan hóa từng bước chạy giúp phát hiện lỗi logic nhanh hơn."
+          }
+        ]
+      }
+    ],
+    "short_answer_questions": [
+      {
+        "id": 1,
+        "question": "Từ khóa tiếng Anh cốt lõi đại diện cho bài học này là gì? (Gợi ý: DP)",
+        "unit": ""
+      }
+    ]
+  },
+  "homework": "Vận dụng kiến thức bài \"Quy hoạch động 1 chiều (1D DP)\" để giải thêm 2 bài luyện tập mở rộng trên lớp hoặc đề thi Tin học trẻ tương ứng."
+}

@@ -1,0 +1,247 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 53,
+    "number": 53,
+    "number_label": "Đề Thái Phiên 2",
+    "lesson_type": "mock_exam",
+    "semester": 1,
+    "chapter_index": 0,
+    "category": "ÔN TẬP HỌC KỲ 1",
+    "title": "Đề minh họa 2 Thái Phiên 2027",
+    "subtitle": "Trích từ Đề số 2 đề cương CKI Vật lí 11 THPT Thái Phiên • 12 TN (6,0đ) + 2 Đ/S (2,0đ) + 4 TLN (2,0đ) • 45 phút",
+    "theory_sections": [],
+    "method_types": [],
+    "sample_exercises": [],
+    "practice_exercises": [],
+    "exam": {
+      "title": "Đề minh họa 2 Thái Phiên 2027",
+      "time_limit_minutes": 45,
+      "mcq_points_per_question": 0.5,
+      "tf_points_per_question": 1,
+      "short_points_per_question": 0.5,
+      "mcq_questions": [
+        {
+          "id": 1,
+          "question": ": Một chất điểm dao động điều hòa theo phương trình $x = 8\\cos\\left(\\frac{2\\pi t}{3} + \\pi\\right)\\text{ mm}$. Biên độ dao động của chất điểm là\n\n",
+          "options": [
+            "$8\\text{ cm}$.",
+            "$\\frac{2\\pi}{3}\\text{ cm}$.",
+            " $0{,}8\\text{ cm}$.",
+            "$\\frac{2\\pi}{3}\\text{ mm}$."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 2,
+          "question": "Phương trình li độ của một vật dao động điều hoà có dạng $x = A\\cos(\\omega t + \\varphi)$. Phương trình vận tốc của vật là",
+          "options": [
+            "$v = \\omega A\\cos(\\omega t + \\varphi)$.",
+            "$v = \\omega A\\sin(\\omega t + \\varphi)$.",
+            "$v = -\\omega A\\cos(\\omega t + \\varphi)$.",
+            "$v = -\\omega A\\sin(\\omega t + \\varphi)$."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 3,
+          "question": "Chọn câu sai khi so sánh pha của các đại lượng trong dao động điều hòa?",
+          "options": [
+            "li độ và gia tốc ngược pha nhau.",
+            "li độ chậm pha hơn vận tốc góc $\\frac{\\pi}{2}$.",
+            "gia tốc nhanh pha hơn vận tốc góc $\\frac{\\pi}{2}$.",
+            "gia tốc chậm pha hơn vận tốc góc $\\frac{\\pi}{2}$."
+          ],
+          "level": "Hiểu"
+        },
+        {
+          "id": 4,
+          "question": "Nhận định nào sau đây sai khi nói về dao động cơ học tắt dần?",
+          "options": [
+            "Trong dao động tắt dần, cơ năng giảm dần theo thời gian.",
+            "Dao động tắt dần là dao động có biên độ giảm dần theo thời gian.",
+            "Lực ma sát càng lớn thì dao động tắt càng nhanh.",
+            "Dao động tắt dần có động năng giảm dần còn thế năng biến thiên điều hòa."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 5,
+          "question": "Phát biểu nào sau đây về đại lượng đặc trưng của sóng cơ không đúng?",
+          "options": [
+            "Chu kì của sóng bằng chu kì dao động của các phần tử dao động.",
+            "Tần số của sóng bằng tần số dao động của các phần tử dao động.",
+            "Tốc độ của sóng bằng tốc độ dao động của các phần tử dao động.",
+            "Bước sóng là quãng đường sóng truyền đi được trong một chu kì."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 6,
+          "question": "Một sóng cơ lan truyền với tần số $f$ và tốc độ truyền sóng $v$. Bước sóng của sóng này được tính bằng công thức",
+          "options": [
+            "$\\lambda = \\frac{1}{v}$.",
+            "$\\lambda = \\frac{1}{f}$.",
+            "$\\lambda = v\\cdot f$.",
+            "$\\lambda = \\frac{v}{f}$."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 7,
+          "question": "Cho mũi nhọn $S$ chạm vào mặt nước đang yên lặng và dao động theo phương thẳng đứng để tạo sóng ngang trên mặt nước thì khi có sóng truyền tới",
+          "options": [
+            "các phần tử nước vẫn đứng yên.",
+            "miếng xốp trên mặt nước dao động xung quanh vị trí cân bằng theo phương ngang.",
+            "các phần tử nước dao động theo phương vuông góc với phương truyền sóng.",
+            "miếng xốp trên mặt nước sẽ bị đẩy đi xa theo chiều truyền sóng."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 8,
+          "question": "Một vệ tinh thông tin nhận sóng truyền hình từ đài phát rồi phát lại tức thời tín hiệu đó về Trái Đất. Loại sóng được sử dụng trong quá trình thu phát của vệ tinh này là",
+          "options": [
+            "bức xạ tử ngoại.",
+            "sóng vô tuyến.",
+            "ánh sáng nhìn thấy.",
+            "bức xạ hồng ngoại."
+          ],
+          "level": "Nhận biết",
+          "image": "assets/vatly11/thaiphien/de2_p1_c8_vetinh.jpg"
+        },
+        {
+          "id": 9,
+          "question": "Trong công nghiệp cơ khí, để dò tìm vết nứt trên bề mặt kim loại người ta dựa vào tính chất nào sau đây của tia tử ngoại?",
+          "options": [
+            "Tác dụng lên phim ảnh.",
+            "Làm ion hóa không khí.",
+            "Kích thích phát quang nhiều chất.",
+            "Kích thích nhiều phản ứng hóa học."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 10,
+          "question": "Trong thí nghiệm giao thoa sóng mặt nước như hình bên có các bộ phận sau: mặt gương phẳng (1), mặt nước (2), màn chiếu (3). Hình ảnh giao thoa sóng có thể quan sát ở",
+          "options": [
+            "(2), (3).",
+            "(1), (3).",
+            "(1).",
+            "(1), (2)."
+          ],
+          "level": "Hiểu",
+          "image": "assets/vatly11/thaiphien/de2_p1_c10_giaothoa.png"
+        },
+        {
+          "id": 11,
+          "question": "Trong thí nghiệm Y-âng về giao thoa ánh sáng, hai khe được chiếu bằng ánh sáng đơn sắc. Nếu tại điểm $M$ trên màn quan sát là vân tối thì hiệu đường đi của ánh sáng từ hai khe $S_1, S_2$ đến $M$ bằng",
+          "options": [
+            "$k\\lambda$.",
+            "$\\left(k + \\frac{1}{2}\\right)\\lambda$.",
+            "$\\left(2k + \\frac{1}{2}\\right)\\lambda$.",
+            "$\\frac{k\\lambda}{2}$."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 12,
+          "question": "Một học sinh tiến hành làm thí nghiệm về sóng dừng, kết quả thu được như hình dưới đây. Số bước sóng trên dây là",
+          "options": [
+            "$3$.",
+            "$8$.",
+            "$12$.",
+            "$6$."
+          ],
+          "level": "Hiểu",
+          "image": "assets/vatly11/thaiphien/de2_p1_c12_songdung.png"
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "question": "Một vật dao động điều hòa có đồ thị li độ theo thời gian như hình bên. Lấy $\\pi^2 = 10$.",
+          "context": "Một vật dao động điều hòa có đồ thị li độ theo thời gian như hình bên. Lấy $\\pi^2 = 10$.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Biên độ của vật bằng $0{,}4\\text{ m}$.",
+              "statement": "Biên độ của vật bằng $0{,}4\\text{ m}$."
+            },
+            {
+              "id": "b",
+              "text": "Chu kì dao động $1\\text{ s}$.",
+              "statement": "Chu kì dao động $1\\text{ s}$."
+            },
+            {
+              "id": "c",
+              "text": "Từ $t = \\frac{1}{6}\\text{ s}$ đến $t = \\frac{1}{3}\\text{ s}$ động năng chuyển hoá thành thế năng.",
+              "statement": "Từ $t = \\frac{1}{6}\\text{ s}$ đến $t = \\frac{1}{3}\\text{ s}$ động năng chuyển hoá thành thế năng."
+            },
+            {
+              "id": "d",
+              "text": "Phương trình li độ của vật $x = 4\\cos\\left(2\\pi t + \\frac{\\pi}{2}\\right)$.",
+              "statement": "Phương trình li độ của vật $x = 4\\cos\\left(2\\pi t + \\frac{\\pi}{2}\\right)$."
+            }
+          ],
+          "image": "assets/vatly11/thaiphien/de2_p2_c1_dothi_xt.jpg"
+        },
+        {
+          "id": 2,
+          "question": "Màn hình dao động kí điện tử ghi nhận xung tín hiệu âm tần có hình dạng như hình. Biết mỗi ô ngang trên màn hình ứng thời gian $0{,}5\\text{ ms}$.",
+          "context": "Màn hình dao động kí điện tử ghi nhận xung tín hiệu âm tần có hình dạng như hình. Biết mỗi ô ngang trên màn hình ứng thời gian $0{,}5\\text{ ms}$.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Sóng từ nguồn đến là dạng sóng hình sin.",
+              "statement": "Sóng từ nguồn đến là dạng sóng hình sin."
+            },
+            {
+              "id": "b",
+              "text": "Chu kì dao động của sóng âm tần này là $2\\text{ ms}$.",
+              "statement": "Chu kì dao động của sóng âm tần này là $2\\text{ ms}$."
+            },
+            {
+              "id": "c",
+              "text": "Tần số của sóng âm tần này là $400\\text{ Hz}$.",
+              "statement": "Tần số của sóng âm tần này là $400\\text{ Hz}$."
+            },
+            {
+              "id": "d",
+              "text": "Biết tốc độ truyền âm trong không khí là $340\\text{ m/s}$. Bước sóng của sóng âm này là $0{,}85\\text{ m}$.",
+              "statement": "Biết tốc độ truyền âm trong không khí là $340\\text{ m/s}$. Bước sóng của sóng âm này là $0{,}85\\text{ m}$."
+            }
+          ],
+          "image": "assets/vatly11/thaiphien/de2_p2_c2_daodongki.jpg"
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "question": "Một vật dao động điều hòa có phương trình $x = 8\\cos\\left(\\pi t - \\frac{\\pi}{3}\\right)\\text{ (cm)}$. Lấy $\\pi^2 = 10$. Gia tốc của vật tại thời điểm $t = 1\\text{ s}$ bằng bao nhiêu $\\text{cm/s}^2$?"
+        },
+        {
+          "id": 2,
+          "question": "Một con lắc lò xo dao động điều hòa với biên độ $8\\text{ cm}$. Biết lò xo có độ cứng $36\\text{ N/m}$ và vật nhỏ có khối lượng $100\\text{ g}$. Cơ năng của con lắc bằng bao nhiêu $\\text{mJ}$? (Kết quả làm tròn đến chữ số hàng đơn vị)"
+        },
+        {
+          "id": 3,
+          "question": "Trong thí nghiệm Y-âng về giao thoa với ánh sáng đơn sắc, khoảng cách giữa hai khe là $0{,}15\\text{ mm}$, khoảng cách giữa mặt phẳng chứa $2$ khe và màn quan sát là $1{,}5\\text{ m}$. Khoảng cách giữa $7$ vân sáng liên tiếp là $36\\text{ mm}$. Bước sóng của ánh sáng dùng trong thí nghiệm này là bao nhiêu $\\mu\\text{m}$? (Kết quả làm tròn đến chữ số hàng phần mười)"
+        },
+        {
+          "id": 4,
+          "question": "Trên một sợi dây đàn hồi dài $1{,}6\\text{ m}$, hai đầu cố định, đang có sóng dừng. Biết tần số của sóng là $20\\text{ Hz}$, tốc độ truyền sóng trên dây là $4\\text{ m/s}$. Số bụng sóng trên dây bằng bao nhiêu?"
+        }
+      ]
+    },
+    "homework": {
+      "essay": [],
+      "exam": null
+    },
+    "_overrides": {
+      "exam:0": "2026-12-11 20:07:14"
+    }
+  },
+  "media": null,
+  "pass_score": 7.5
+}

@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Cờ Tướng</title>
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; script-src 'self'; worker-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'">
+    <script src="../chung/theme-boot.js"></script>
+    <link rel="icon" href="../chung/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../chung/arcade-leaderboard.css">
+    <link rel="stylesheet" href="../chung/typing-games.css">
+    <link rel="stylesheet" href="../chung/brain-arcade.css">
+    <link rel="stylesheet" href="../chung/board-game.css">
+    <link rel="stylesheet" href="../chung/board-guide.css">
+    <link rel="stylesheet" href="assets/app.css">
+    <link rel="stylesheet" href="../chung/rieng.css">
+<meta data-osh-rid="01MASDZ2GJJSTGQ9RQJCHNE6DD" data-osh-rid-cap="a7776a65432f12eff45506a24d926f718d9b05a8387b0a88fc20ea9b0ad09bd1"></head>
+<body class="typing-game">
+<main class="tg-main">
+    <header class="tg-top">
+        <h1>Cờ Tướng</h1>
+        <p class="ba-tagline">Bàn 9 × 10 · quân cờ chữ Hán truyền thống · chiếu bí tướng đối phương là thắng</p>
+        <div class="tg-controls">
+            <div class="tg-segment" role="group" aria-label="Chế độ">
+                <button class="selected" data-mode="ranked" type="button" aria-pressed="true">Leo tháp</button>
+                <button data-mode="solo" type="button" aria-pressed="false">Solo 1-1</button>
+            </div>
+            <button class="tg-chip lg-open" type="button" data-guide-open aria-haspopup="dialog">📖 Luật chơi</button>
+            <button id="soundButton" class="tg-chip" type="button" aria-pressed="false">Bật tiếng</button>
+        </div>
+    </header>
+    <div id="notice" class="tg-notice" role="status" aria-live="polite" hidden></div>
+
+    <div class="arcade-game-layout tg-layout">
+        <section id="playArea" class="ba-play cr-play" aria-label="Khu vực chơi">
+            <div id="pickPanel" class="cr-panel">
+                <div class="cr-ladder-head">
+                    <p class="cr-lead"><b>Leo tháp:</b> hạ lần lượt 10 đối thủ, thua ở đâu dừng ở đó. Hạ được Trùm cuối thì đấu tiếp Trùm cuối để cộng thêm điểm. Leo tới đâu mở khoá tới đó.</p>
+                    <p class="cr-ladder-score"><b id="ladderScore">0</b><small>điểm lượt này</small></p>
+                </div>
+                <ol id="botList" class="cr-bots"></ol>
+                <div class="cr-ladder-go">
+                    <button id="ladderButton" class="tg-primary" type="button">▶ Bắt đầu leo tháp</button>
+                    <p id="ladderText" class="cr-ladder-text"></p>
+                </div>
+                <p id="myStats" class="cr-stats"></p>
+            </div>
+
+            <div id="soloPanel" class="cr-panel" hidden>
+                <div class="cr-solo-kids" aria-hidden="true"><i class="cr-kid cr-kid-x"></i><b>VS</b><i class="cr-kid cr-kid-o"></i></div>
+                <div id="soloIdle" class="cr-solo-actions">
+                    <button id="quickButton" class="tg-primary" type="button">⚡ Ghép nhanh</button>
+                    <button id="createButton" class="tg-chip" type="button">Tạo phòng riêng</button>
+                    <form id="joinForm" class="cr-join">
+                        <input id="joinCode" inputmode="numeric" pattern="\d{4}" maxlength="4" placeholder="Mã 4 số" aria-label="Mã phòng" autocomplete="off">
+                        <button class="tg-chip" type="submit">Vào phòng</button>
+                    </form>
+                </div>
+                <div id="soloWait" class="cr-solo-wait" hidden>
+                    <p id="waitText">Đang chờ đối thủ…</p>
+                    <p id="waitCode" class="cr-code"></p>
+                    <button id="cancelRoom" class="tg-chip" type="button">Hủy phòng</button>
+                </div>
+                <p class="cr-lead">Mỗi nước 30 giây, bốc thăm ai đi trước. Solo không tính vào kỷ lục.</p>
+            </div>
+
+            <div id="gameView" class="cr-game" hidden>
+                <div class="cr-players">
+                    <div id="player1" class="cr-player" data-side="1"><span class="cr-face"></span><span class="cr-who"><b class="cr-name"></b><small class="cr-tag"></small></span><span class="cr-time"><i></i></span></div>
+                    <div class="cr-vs" id="turnText"></div>
+                    <div class="cr-player-wrap">
+                        <div id="player2" class="cr-player" data-side="2" aria-haspopup="menu" aria-expanded="false"><span class="cr-face"></span><span class="cr-who"><b class="cr-name"></b><small class="cr-tag"></small></span><span class="cr-caret" aria-hidden="true">▾</span><span class="cr-time"><i></i></span></div>
+                        <div id="botMenu" class="cr-botmenu" role="menu" aria-label="Chọn đối thủ" hidden>
+                            <p class="cr-botmenu-head"><b>Chọn đối thủ</b> <small>leo tới đâu mở khoá tới đó</small></p>
+                            <ol id="botMenuList" class="cr-botmenu-list"></ol>
+                            <p id="menuText" class="cr-botmenu-text"></p>
+                        </div>
+                    </div>
+                </div>
+                <div id="stage" class="ba-stage cr-stage">
+                    <canvas id="board" class="cr-board" role="grid" aria-label="Bàn cờ tướng 9 × 10"></canvas>
+                    <div id="banner" class="ba-banner" aria-hidden="true" hidden></div>
+                </div>
+                <div class="ba-controls">
+                    <p id="hint" class="ba-hint ba-grow">Bấm vào ô trống để đặt quân.</p>
+                    <div id="resultBar" class="cr-resultbar ba-grow" role="status" aria-live="polite" hidden>
+                        <i id="resultArt" class="cr-result-art" aria-hidden="true"></i>
+                        <span class="cr-result-text"><b id="resultTitle"></b> <span id="resultText"></span> <small id="saveStatus"></small></span>
+                        <span class="cr-result-actions">
+                            <button id="retryButton" class="cr-link" type="button" hidden>↻ Chơi lại</button>
+                            <button id="againButton" class="cr-link" type="button">↻ Đấu lại</button>
+                            <button id="backButton" class="cr-link" type="button">Đổi đối thủ</button>
+                        </span>
+                    </div>
+                    <button id="resignButton" class="tg-chip ba-resign" type="button">Nhận thua</button>
+                    <button id="fullButton" class="tg-chip ba-full" type="button" aria-pressed="false" title="Toàn màn hình" aria-label="Toàn màn hình">⛶</button>
+                </div>
+            </div>
+            <section class="lg-rules" aria-labelledby="lgRulesTitle">
+                <div class="lg-rules-head">
+                    <h2 id="lgRulesTitle">Luật chơi Cờ Tướng có hình minh hoạ</h2>
+                    <button class="tg-chip" type="button" data-guide-open="banco">Đọc từ đầu ›</button>
+                </div>
+                <ol class="lg-cards">
+                    <li><button class="lg-card" type="button" data-guide-open="banco"><img src="assets/luat/banco.webp" alt="" width="720" height="480" loading="lazy" decoding="async"><span><b>1. Bàn cờ, sông và cung</b><small>9 × 10 đường, quân đặt trên giao điểm</small></span></button></li>
+                    <li><button class="lg-card" type="button" data-guide-open="tuong"><img src="assets/luat/tuong.webp" alt="" width="720" height="480" loading="lazy" decoding="async"><span><b>2. Tướng</b><small>1 bước ngang, dọc, không ra khỏi cung</small></span></button></li>
+                    <li><button class="lg-card" type="button" data-guide-open="si"><img src="assets/luat/si.webp" alt="" width="720" height="480" loading="lazy" decoding="async"><span><b>3. Sĩ</b><small>1 bước chéo trong cung</small></span></button></li>
+                    <li><button class="lg-card" type="button" data-guide-open="tuongvoi"><img src="assets/luat/tuongvoi.webp" alt="" width="720" height="480" loading="lazy" decoding="async"><span><b>4. Tượng</b><small>Chéo 2 bước, bị cản mắt, không qua sông</small></span></button></li>
+                    <li><button class="lg-card" type="button" data-guide-open="ma"><img src="assets/luat/ma.webp" alt="" width="720" height="480" loading="lazy" decoding="async"><span><b>5. Mã</b><small>1 thẳng + 1 chéo, bị cản chân</small></span></button></li>
+                    <li><button class="lg-card" type="button" data-guide-open="xe"><img src="assets/luat/xe.webp" alt="" width="720" height="480" loading="lazy" decoding="async"><span><b>6. Xe</b><small>Đi thẳng bao xa cũng được</small></span></button></li>
+                    <li><button class="lg-card" type="button" data-guide-open="phao"><img src="assets/luat/phao.webp" alt="" width="720" height="480" loading="lazy" decoding="async"><span><b>7. Pháo</b><small>Đi như Xe, ăn phải nhảy qua 1 ngòi</small></span></button></li>
+                    <li><button class="lg-card" type="button" data-guide-open="tot"><img src="assets/luat/tot.webp" alt="" width="720" height="480" loading="lazy" decoding="async"><span><b>8. Tốt</b><small>Tiến 1 bước, qua sông được đi ngang</small></span></button></li>
+                    <li><button class="lg-card" type="button" data-guide-open="lomat"><img src="assets/luat/lomat.webp" alt="" width="720" height="480" loading="lazy" decoding="async"><span><b>9. Lộ mặt tướng</b><small>Hai Tướng không được nhìn thẳng nhau</small></span></button></li>
+                    <li><button class="lg-card" type="button" data-guide-open="chieubi"><img src="assets/luat/chieubi.webp" alt="" width="720" height="480" loading="lazy" decoding="async"><span><b>10. Chiếu, chiếu bí và hết nước</b><small>Bí hay hết nước đi đều là thua</small></span></button></li>
+                    <li><button class="lg-card" type="button" data-guide-open="hoa"><img src="assets/luat/hoa.webp" alt="" width="720" height="480" loading="lazy" decoding="async"><span><b>11. Hòa cờ</b><small>Lặp thế 3 lần, 60 nước không ăn quân</small></span></button></li>
+                    <li><button class="lg-card" type="button" data-guide-open="leothap"><img src="assets/luat/leothap.webp" alt="" width="720" height="480" loading="lazy" decoding="async"><span><b>12. Leo tháp và tính điểm</b><small>Hạ lần lượt 10 đối thủ, thua là dừng</small></span></button></li>
+                </ol>
+            </section>
+            <dialog id="guide" class="lg-dialog" aria-labelledby="guideTitle" data-kind="xiangqi" data-game="cotuong">
+                <div class="lg-shell">
+                    <header class="lg-head">
+                        <h2 id="guideTitle">📖 Luật chơi Cờ Tướng</h2>
+                        <button class="lg-x" type="button" data-guide-close aria-label="Đóng bảng luật">✕</button>
+                    </header>
+                    <nav class="lg-nav" aria-label="Các phần của luật chơi">
+                        <ol>
+                            <li><button type="button" data-guide-go="banco" aria-current="false"><i>1</i><span>Bàn cờ, sông và cung</span></button></li>
+                            <li><button type="button" data-guide-go="tuong" aria-current="false"><i>2</i><span>Tướng</span></button></li>
+                            <li><button type="button" data-guide-go="si" aria-current="false"><i>3</i><span>Sĩ</span></button></li>
+                            <li><button type="button" data-guide-go="tuongvoi" aria-current="false"><i>4</i><span>Tượng</span></button></li>
+                            <li><button type="button" data-guide-go="ma" aria-current="false"><i>5</i><span>Mã</span></button></li>
+                            <li><button type="button" data-guide-go="xe" aria-current="false"><i>6</i><span>Xe</span></button></li>
+                            <li><button type="button" data-guide-go="phao" aria-current="false"><i>7</i><span>Pháo</span></button></li>
+                            <li><button type="button" data-guide-go="tot" aria-current="false"><i>8</i><span>Tốt</span></button></li>
+                            <li><button type="button" data-guide-go="lomat" aria-current="false"><i>9</i><span>Lộ mặt tướng</span></button></li>
+                            <li><button type="button" data-guide-go="chieubi" aria-current="false"><i>10</i><span>Chiếu, chiếu bí và hết nước</span></button></li>
+                            <li><button type="button" data-guide-go="hoa" aria-current="false"><i>11</i><span>Hòa cờ</span></button></li>
+                            <li><button type="button" data-guide-go="leothap" aria-current="false"><i>12</i><span>Leo tháp và tính điểm</span></button></li>
+                        </ol>
+                    </nav>
+                    <div class="lg-pages" tabindex="-1">
+                        <article class="lg-page" data-chap="banco" aria-labelledby="lg-t-banco" hidden>
+                            <div class="lg-top">
+                                <figure class="lg-art"><img src="assets/luat/banco.webp" alt="Tranh minh hoạ: Bàn cờ, sông và cung" width="720" height="480" loading="lazy" decoding="async"></figure>
+                                <div class="lg-text">
+                                    <p class="lg-step">Phần 1 / 12</p>
+                                    <h3 id="lg-t-banco">Bàn cờ, sông và cung</h3>
+                                    <p>Bàn cờ có <b>9 đường dọc × 10 đường ngang</b>; quân đặt trên <b>giao điểm</b> chứ không đặt trong ô.</p><ul><li><b>Sông</b> (Sở hà – Hán giới) chia đôi bàn. <b>Cung</b> là khu 3 × 3 giao điểm có đường chéo chữ X ở mỗi đầu bàn.</li><li>Mỗi bên 16 quân: 1 Tướng, 2 Sĩ, 2 Tượng, 2 Mã, 2 Xe, 2 Pháo, 5 Tốt. Chữ Hán trên quân Đỏ và quân Đen hơi khác nhau nhưng cách đi giống nhau.</li><li><b>Đỏ đi trước</b>; trang bốc thăm ai cầm Đỏ. Quân của bạn luôn ở phía dưới.</li><li><b>Ăn quân:</b> đi vào giao điểm có quân đối phương thì quân đó bị nhấc ra.</li><li>Mục tiêu: <b>chiếu bí</b> Tướng đối phương. Cách đi trên trang: bấm quân của mình rồi bấm chấm xanh.</li></ul>
+                                </div>
+                            </div>
+                            <div class="lg-figs">
+                                <figure class="lg-fig"><canvas data-fig="{&quot;p&quot;:&quot;Ra1 Hb1 Ec1 Ad1 Ke1 Af1 Eg1 Hh1 Ri1 Cb3 Ch3 Pa4 Pc4 Pe4 Pg4 Pi4 ra10 hb10 ec10 ad10 ke10 af10 eg10 hh10 ri10 cb8 ch8 pa7 pc7 pe7 pg7 pi7&quot;}" role="img" aria-label="Thế cờ ban đầu: Đỏ ở dưới, Đen ở trên, sông ở giữa, hai cung có chữ X ở hai đầu."></canvas><figcaption>Thế cờ ban đầu: Đỏ ở dưới, Đen ở trên, sông ở giữa, hai cung có chữ X ở hai đầu.</figcaption></figure>
+                                <figure class="lg-fig is-wide"><canvas data-fig="{&quot;legend&quot;:&quot;K A E H R C P&quot;,&quot;names&quot;:[&quot;Tướng&quot;,&quot;Sĩ&quot;,&quot;Tượng&quot;,&quot;Mã&quot;,&quot;Xe&quot;,&quot;Pháo&quot;,&quot;Tốt&quot;]}" role="img" aria-label="Quân Đỏ: 帥 仕 相 傌 俥 炮 兵."></canvas><figcaption>Quân Đỏ: 帥 仕 相 傌 俥 炮 兵.</figcaption></figure>
+                                <figure class="lg-fig is-wide"><canvas data-fig="{&quot;legend&quot;:&quot;k a e h r c p&quot;,&quot;names&quot;:[&quot;Tướng&quot;,&quot;Sĩ&quot;,&quot;Tượng&quot;,&quot;Mã&quot;,&quot;Xe&quot;,&quot;Pháo&quot;,&quot;Tốt&quot;]}" role="img" aria-label="Quân Đen: 將 士 象 馬 車 砲 卒."></canvas><figcaption>Quân Đen: 將 士 象 馬 車 砲 卒.</figcaption></figure>
+                            </div>
+                        </article>
+                        <article class="lg-page" data-chap="tuong" aria-labelledby="lg-t-tuong" hidden>
+                            <div class="lg-top">
+                                <figure class="lg-art"><img src="assets/luat/tuong.webp" alt="Tranh minh hoạ: Tướng" width="720" height="480" loading="lazy" decoding="async"></figure>
+                                <div class="lg-text">
+                                    <p class="lg-step">Phần 2 / 12</p>
+                                    <h3 id="lg-t-tuong">Tướng</h3>
+                                    <p>Tướng (帥 / 將) đi <b>1 bước ngang hoặc dọc</b> theo đường kẻ và <b>không được ra khỏi cung</b>. Tướng không đi chéo.</p><ul><li>Mất Tướng là thua, nên không được đi nước để Tướng mình bị chiếu.</li><li>Hai Tướng không được đối mặt nhau (phần 9).</li></ul>
+                                </div>
+                            </div>
+                            <div class="lg-figs">
+                                <figure class="lg-fig"><canvas data-fig="{&quot;p&quot;:&quot;Ke2&quot;,&quot;dot&quot;:&quot;d2 f2 e1 e3&quot;}" role="img" aria-label="Tướng ở tâm cung đi được 4 hướng."></canvas><figcaption>Tướng ở tâm cung đi được 4 hướng.</figcaption></figure>
+                                <figure class="lg-fig"><canvas data-fig="{&quot;p&quot;:&quot;Kd1&quot;,&quot;dot&quot;:&quot;e1 d2&quot;,&quot;no&quot;:&quot;c1&quot;}" role="img" aria-label="Ở góc cung, Tướng chỉ còn 2 đường; bước ra ngoài cung (✕) là không được."></canvas><figcaption>Ở góc cung, Tướng chỉ còn 2 đường; bước ra ngoài cung (✕) là không được.</figcaption></figure>
+                            </div>
+                        </article>
+                        <article class="lg-page" data-chap="si" aria-labelledby="lg-t-si" hidden>
+                            <div class="lg-top">
+                                <figure class="lg-art"><img src="assets/luat/si.webp" alt="Tranh minh hoạ: Sĩ" width="720" height="480" loading="lazy" decoding="async"></figure>
+                                <div class="lg-text">
+                                    <p class="lg-step">Phần 3 / 12</p>
+                                    <h3 id="lg-t-si">Sĩ</h3>
+                                    <p>Sĩ (仕 / 士) đi <b>1 bước chéo</b> theo đường chữ X trong cung và không ra khỏi cung.</p><ul><li>Vì vậy Sĩ chỉ đứng được 5 điểm: 4 góc cung và tâm cung. Sĩ là "vệ sĩ" giữ Tướng.</li></ul>
+                                </div>
+                            </div>
+                            <div class="lg-figs">
+                                <figure class="lg-fig"><canvas data-fig="{&quot;p&quot;:&quot;Ae2&quot;,&quot;hl&quot;:&quot;d1 f1 d3 f3&quot;,&quot;dot&quot;:&quot;d1 f1 d3 f3&quot;}" role="img" aria-label="Sĩ ở tâm cung đi được 4 góc. Sĩ chỉ đứng được tâm cung và 4 góc (vàng)."></canvas><figcaption>Sĩ ở tâm cung đi được 4 góc. Sĩ chỉ đứng được tâm cung và 4 góc (vàng).</figcaption></figure>
+                            </div>
+                        </article>
+                        <article class="lg-page" data-chap="tuongvoi" aria-labelledby="lg-t-tuongvoi" hidden>
+                            <div class="lg-top">
+                                <figure class="lg-art"><img src="assets/luat/tuongvoi.webp" alt="Tranh minh hoạ: Tượng" width="720" height="480" loading="lazy" decoding="async"></figure>
+                                <div class="lg-text">
+                                    <p class="lg-step">Phần 4 / 12</p>
+                                    <h3 id="lg-t-tuongvoi">Tượng</h3>
+                                    <p>Tượng (相 / 象) đi <b>chéo đúng 2 bước</b>, tức là đi theo đường chéo của một hình vuông 2 × 2 (hình chữ 田).</p><ul><li>Nếu điểm ở giữa đường đi (gọi là <b>mắt tượng</b>) có quân bất kỳ thì Tượng không đi được hướng đó.</li><li>Tượng <b>không được qua sông</b>: chỉ đi trong phần bàn của mình để giữ nhà, nên chỉ đứng được 7 điểm.</li></ul>
+                                </div>
+                            </div>
+                            <div class="lg-figs">
+                                <figure class="lg-fig"><canvas data-fig="{&quot;p&quot;:&quot;Ee3 cf4&quot;,&quot;dot&quot;:&quot;c1 g1 c5&quot;,&quot;no&quot;:&quot;g5&quot;,&quot;hl&quot;:&quot;f4&quot;}" role="img" aria-label="Tượng đi được 3 chấm xanh. Có Pháo đen đứng ở mắt tượng (vàng) nên hướng phía trên bên phải bị chặn (✕)."></canvas><figcaption>Tượng đi được 3 chấm xanh. Có Pháo đen đứng ở mắt tượng (vàng) nên hướng phía trên bên phải bị chặn (✕).</figcaption></figure>
+                                <figure class="lg-fig"><canvas data-fig="{&quot;p&quot;:&quot;Ec5&quot;,&quot;hl&quot;:&quot;c1 g1 a3 e3 i3 c5 g5&quot;,&quot;dot&quot;:&quot;a3 e3&quot;,&quot;no&quot;:&quot;a7 e7&quot;}" role="img" aria-label="Tượng chỉ đứng được 7 điểm (vàng) bên phía mình. Tượng ở bờ sông không qua sông được (✕)."></canvas><figcaption>Tượng chỉ đứng được 7 điểm (vàng) bên phía mình. Tượng ở bờ sông không qua sông được (✕).</figcaption></figure>
+                            </div>
+                        </article>
+                        <article class="lg-page" data-chap="ma" aria-labelledby="lg-t-ma" hidden>
+                            <div class="lg-top">
+                                <figure class="lg-art"><img src="assets/luat/ma.webp" alt="Tranh minh hoạ: Mã" width="720" height="480" loading="lazy" decoding="async"></figure>
+                                <div class="lg-text">
+                                    <p class="lg-step">Phần 5 / 12</p>
+                                    <h3 id="lg-t-ma">Mã</h3>
+                                    <p>Mã (傌 / 馬) đi <b>1 bước thẳng rồi 1 bước chéo</b> ra phía ngoài, giống đường chéo của hình chữ nhật 1 × 2 (hình chữ 日).</p><ul><li><b>Cản chân Mã:</b> nếu ngay điểm sát Mã theo hướng đi thẳng có quân bất kỳ thì Mã không đi được 2 điểm phía đó.</li><li>Khác cờ vua: Mã cờ tướng <b>không nhảy qua</b> được quân đứng chắn chân.</li></ul>
+                                </div>
+                            </div>
+                            <div class="lg-figs">
+                                <figure class="lg-fig"><canvas data-fig="{&quot;p&quot;:&quot;He5&quot;,&quot;dot&quot;:&quot;d7 f7 d3 f3 c6 c4 g6 g4&quot;,&quot;ar&quot;:&quot;e5-e6-f7&quot;}" role="img" aria-label="Mã có 8 điểm đi được. Mũi tên: 1 bước thẳng lên rồi 1 bước chéo sang phải."></canvas><figcaption>Mã có 8 điểm đi được. Mũi tên: 1 bước thẳng lên rồi 1 bước chéo sang phải.</figcaption></figure>
+                                <figure class="lg-fig"><canvas data-fig="{&quot;p&quot;:&quot;He5 pe6&quot;,&quot;dot&quot;:&quot;d3 f3 c6 c4 g6 g4&quot;,&quot;no&quot;:&quot;d7 f7&quot;,&quot;hl&quot;:&quot;e6&quot;}" role="img" aria-label="Tốt đen đứng sát ngay phía trên Mã (chân Mã, vàng) nên Mã không nhảy lên 2 điểm ✕ được."></canvas><figcaption>Tốt đen đứng sát ngay phía trên Mã (chân Mã, vàng) nên Mã không nhảy lên 2 điểm ✕ được.</figcaption></figure>
+                            </div>
+                        </article>
+                        <article class="lg-page" data-chap="xe" aria-labelledby="lg-t-xe" hidden>
+                            <div class="lg-top">
+                                <figure class="lg-art"><img src="assets/luat/xe.webp" alt="Tranh minh hoạ: Xe" width="720" height="480" loading="lazy" decoding="async"></figure>
+                                <div class="lg-text">
+                                    <p class="lg-step">Phần 6 / 12</p>
+                                    <h3 id="lg-t-xe">Xe</h3>
+                                    <p>Xe (俥 / 車) đi <b>thẳng ngang hoặc dọc, bao xa cũng được</b>, không nhảy qua quân. Xe là quân mạnh nhất bàn cờ tướng.</p><ul><li>Gặp quân đối phương thì ăn được và dừng tại đó; gặp quân mình thì dừng trước.</li></ul>
+                                </div>
+                            </div>
+                            <div class="lg-figs">
+                                <figure class="lg-fig"><canvas data-fig="{&quot;p&quot;:&quot;Rc5 hc8 Cg5&quot;,&quot;dot&quot;:&quot;c6 c7 c4 c3 c2 c1 b5 a5 d5 e5 f5&quot;,&quot;cap&quot;:&quot;c8&quot;}" role="img" aria-label="Xe đỏ ăn được Mã đen phía trên (vòng đỏ); Pháo đỏ của mình chắn bên phải."></canvas><figcaption>Xe đỏ ăn được Mã đen phía trên (vòng đỏ); Pháo đỏ của mình chắn bên phải.</figcaption></figure>
+                            </div>
+                        </article>
+                        <article class="lg-page" data-chap="phao" aria-labelledby="lg-t-phao" hidden>
+                            <div class="lg-top">
+                                <figure class="lg-art"><img src="assets/luat/phao.webp" alt="Tranh minh hoạ: Pháo" width="720" height="480" loading="lazy" decoding="async"></figure>
+                                <div class="lg-text">
+                                    <p class="lg-step">Phần 7 / 12</p>
+                                    <h3 id="lg-t-phao">Pháo</h3>
+                                    <p>Pháo (炮 / 砲) <b>khi di chuyển</b> đi giống Xe: thẳng ngang, dọc, bao xa cũng được, không nhảy qua quân.</p><ul><li><b>Khi ăn quân</b>, Pháo phải nhảy qua <b>đúng 1 quân</b> (của bên nào cũng được) gọi là <b>ngòi</b>, rồi ăn quân đối phương đầu tiên phía sau ngòi.</li><li>Không có ngòi, hoặc có từ 2 quân chắn trở lên, thì Pháo không ăn được.</li></ul>
+                                </div>
+                            </div>
+                            <div class="lg-figs">
+                                <figure class="lg-fig"><canvas data-fig="{&quot;p&quot;:&quot;Cc2 Pc4 hc7 rh2&quot;,&quot;dot&quot;:&quot;c3 c1 b2 a2 d2 e2 f2 g2&quot;,&quot;hl&quot;:&quot;c4&quot;,&quot;cap&quot;:&quot;c7&quot;,&quot;no&quot;:&quot;h2&quot;}" role="img" aria-label="Pháo đỏ ăn được Mã đen nhờ nhảy qua đúng 1 quân (Tốt, vàng). Xe đen cùng hàng không có ngòi nên Pháo không ăn được (✕)."></canvas><figcaption>Pháo đỏ ăn được Mã đen nhờ nhảy qua đúng 1 quân (Tốt, vàng). Xe đen cùng hàng không có ngòi nên Pháo không ăn được (✕).</figcaption></figure>
+                            </div>
+                        </article>
+                        <article class="lg-page" data-chap="tot" aria-labelledby="lg-t-tot" hidden>
+                            <div class="lg-top">
+                                <figure class="lg-art"><img src="assets/luat/tot.webp" alt="Tranh minh hoạ: Tốt" width="720" height="480" loading="lazy" decoding="async"></figure>
+                                <div class="lg-text">
+                                    <p class="lg-step">Phần 8 / 12</p>
+                                    <h3 id="lg-t-tot">Tốt</h3>
+                                    <p>Tốt (兵 / 卒) đi <b>1 bước</b> và <b>không bao giờ đi lùi</b>.</p><ul><li><b>Chưa qua sông:</b> chỉ được tiến thẳng 1 bước.</li><li><b>Đã qua sông:</b> được tiến thẳng hoặc đi ngang sang trái, phải 1 bước.</li><li>Tốt cờ tướng không phong cấp; tới hàng cuối thì chỉ còn đi ngang.</li></ul>
+                                </div>
+                            </div>
+                            <div class="lg-figs">
+                                <figure class="lg-fig"><canvas data-fig="{&quot;p&quot;:&quot;Pc4 Pg6 Pb10&quot;,&quot;dot&quot;:&quot;c5 g7 f6 h6 a10 c10&quot;}" role="img" aria-label="Tốt chưa qua sông (bên trái) chỉ tiến; Tốt đã qua sông được tiến hoặc sang ngang; Tốt ở hàng cuối chỉ đi ngang."></canvas><figcaption>Tốt chưa qua sông (bên trái) chỉ tiến; Tốt đã qua sông được tiến hoặc sang ngang; Tốt ở hàng cuối chỉ đi ngang.</figcaption></figure>
+                            </div>
+                        </article>
+                        <article class="lg-page" data-chap="lomat" aria-labelledby="lg-t-lomat" hidden>
+                            <div class="lg-top">
+                                <figure class="lg-art"><img src="assets/luat/lomat.webp" alt="Tranh minh hoạ: Lộ mặt tướng" width="720" height="480" loading="lazy" decoding="async"></figure>
+                                <div class="lg-text">
+                                    <p class="lg-step">Phần 9 / 12</p>
+                                    <h3 id="lg-t-lomat">Lộ mặt tướng</h3>
+                                    <p><b>Luật lộ mặt tướng:</b> hai Tướng <b>không được đứng đối mặt</b> nhau trên cùng một đường dọc mà ở giữa không có quân nào chắn.</p><ul><li>Không được đi nước tạo ra thế đó: không đưa Tướng ra đường dọc trống đối diện Tướng kia, cũng không rút quân đang đứng chắn giữa hai Tướng.</li><li>Mẹo: nhờ luật này, Tướng của mình cũng "khoá" được cả một đường dọc, giúp các quân khác chiếu bí (xem phần 10).</li></ul>
+                                </div>
+                            </div>
+                            <div class="lg-figs">
+                                <figure class="lg-fig"><canvas data-fig="{&quot;p&quot;:&quot;Kd2 ke9&quot;,&quot;dot&quot;:&quot;d1 d3&quot;,&quot;no&quot;:&quot;e2&quot;,&quot;bad&quot;:&quot;e3-e8&quot;}" role="img" aria-label="Tướng đỏ không được sang đường giữa (✕) vì sẽ đối mặt Tướng đen mà không có quân chắn (vạch đỏ)."></canvas><figcaption>Tướng đỏ không được sang đường giữa (✕) vì sẽ đối mặt Tướng đen mà không có quân chắn (vạch đỏ).</figcaption></figure>
+                            </div>
+                        </article>
+                        <article class="lg-page" data-chap="chieubi" aria-labelledby="lg-t-chieubi" hidden>
+                            <div class="lg-top">
+                                <figure class="lg-art"><img src="assets/luat/chieubi.webp" alt="Tranh minh hoạ: Chiếu, chiếu bí và hết nước" width="720" height="480" loading="lazy" decoding="async"></figure>
+                                <div class="lg-text">
+                                    <p class="lg-step">Phần 10 / 12</p>
+                                    <h3 id="lg-t-chieubi">Chiếu, chiếu bí và hết nước</h3>
+                                    <p><b>Chiếu tướng:</b> một quân đang tấn công Tướng. Bên bị chiếu phải thoát ngay: chạy Tướng, chặn đường chiếu, hoặc ăn quân đang chiếu. Không được đi nước làm Tướng mình bị chiếu.</p><ul><li><b>Chiếu bí:</b> bị chiếu mà không còn cách thoát → <b>thua</b>.</li><li><b>Hết nước đi:</b> đến lượt mà không còn nước hợp lệ nào, dù không bị chiếu, cũng là <b>thua</b>. Đây là điểm khác cờ vua.</li><li>Trên bàn, Tướng đang bị chiếu có vầng sáng đỏ.</li></ul>
+                                </div>
+                            </div>
+                            <div class="lg-figs">
+                                <figure class="lg-fig"><canvas data-fig="{&quot;p&quot;:&quot;kd10 Ke1 Rd5&quot;,&quot;chk&quot;:&quot;d10&quot;,&quot;no&quot;:&quot;e10 d9&quot;}" role="img" aria-label="Xe đỏ chiếu theo đường dọc. Tướng đen không xuống được vì vẫn trên đường Xe, không sang ngang được vì sẽ lộ mặt Tướng đỏ → chiếu bí."></canvas><figcaption>Xe đỏ chiếu theo đường dọc. Tướng đen không xuống được vì vẫn trên đường Xe, không sang ngang được vì sẽ lộ mặt Tướng đỏ → chiếu bí.</figcaption></figure>
+                                <figure class="lg-fig"><canvas data-fig="{&quot;p&quot;:&quot;kd10 Ke1 Pc9&quot;,&quot;no&quot;:&quot;e10 d9&quot;}" role="img" aria-label="Đen đến lượt, không bị chiếu nhưng không còn nước đi nào → Đen THUA (cờ vua thì thế này là hòa)."></canvas><figcaption>Đen đến lượt, không bị chiếu nhưng không còn nước đi nào → Đen THUA (cờ vua thì thế này là hòa).</figcaption></figure>
+                            </div>
+                        </article>
+                        <article class="lg-page" data-chap="hoa" aria-labelledby="lg-t-hoa" hidden>
+                            <div class="lg-top">
+                                <figure class="lg-art"><img src="assets/luat/hoa.webp" alt="Tranh minh hoạ: Hòa cờ" width="720" height="480" loading="lazy" decoding="async"></figure>
+                                <div class="lg-text">
+                                    <p class="lg-step">Phần 11 / 12</p>
+                                    <h3 id="lg-t-hoa">Hòa cờ</h3>
+                                    <p>Ván cờ <b>hòa</b> khi:</p><ul><li>Cùng một thế cờ lặp lại <b>3 lần</b> (ví dụ hai bên cứ đi qua đi lại).</li><li><b>60 nước</b> liền mỗi bên không ai ăn được quân nào.</li><li>Ván kéo dài quá 200 nước mỗi bên.</li></ul><p>Khi leo tháp, hòa thì đấu lại đúng cấp đó. Muốn thắng thì phải tìm cách phá thế, đừng đi lặp mãi.</p>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="lg-page" data-chap="leothap" aria-labelledby="lg-t-leothap" hidden>
+                            <div class="lg-top">
+                                <figure class="lg-art"><img src="assets/luat/leothap.webp" alt="Tranh minh hoạ: Leo tháp và tính điểm" width="720" height="480" loading="lazy" decoding="async"></figure>
+                                <div class="lg-text">
+                                    <p class="lg-step">Phần 12 / 12</p>
+                                    <h3 id="lg-t-leothap">Leo tháp và tính điểm</h3>
+                                    <p><b>Leo tháp:</b> bạn đấu lần lượt 10 đối thủ máy từ cấp 1 (Nghé Con) tới cấp 10 (Lân Đại Tướng, Trùm cuối). Máy không dùng AI hay mạng, chỉ tính nước bằng thuật toán nên càng lên cao càng khó.</p><ul><li><b>Thắng</b> thì lên cấp tiếp theo. <b>Thua</b> (kể cả bấm Nhận thua hoặc hết giờ) là lượt leo kết thúc. <b>Hòa</b> thì đấu lại đúng cấp đó.</li><li><b>Điểm:</b> thắng đối thủ cấp n được n × 100 điểm; leo hết tháp được 5.500 điểm. Hạ xong Trùm cuối thì đấu tiếp Trùm cuối, mỗi lần thắng thêm <b>+1.000</b>.</li><li><b>Mở khoá:</b> cấp cao nhất bạn từng leo tới được mở khoá mãi. Lượt sau có thể bấm vào thẻ đối thủ đã mở để bắt đầu từ cấp đó. Điểm chỉ tính các trận thắng trong lượt đang leo.</li><li>Khung đối thủ bên phải là menu chọn đối thủ. Thua ở cấp n &gt; 1 sẽ có nút <b>↻ Chơi lại cấp n</b> ngay dưới bàn cờ.</li><li><b>Đồng hồ:</b> đấu máy mỗi nước 60 giây, Solo 1-1 mỗi nước 30 giây; hết giờ là thua. Rời trang hay mở bảng luật giữa ván thì đồng hồ vẫn chạy.</li><li>Kỷ lục lưu trên máy này theo lượt leo có điểm cao nhất. Solo 1-1 không tính điểm.</li></ul>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                    <footer class="lg-foot">
+                        <button class="tg-chip" type="button" data-guide-prev>‹ Phần trước</button>
+                        <span class="lg-count" aria-live="polite"></span>
+                        <button class="tg-primary" type="button" data-guide-next>Phần tiếp ›</button>
+                    </footer>
+                </div>
+            </dialog>
+        </section>
+
+        <aside id="topView" class="arcade-ranking tg-ranking" aria-labelledby="rankingTitle">
+            <header class="arcade-ranking-heading"><h2 id="rankingTitle">Kỷ lục leo tháp</h2><button data-ranking-refresh type="button" aria-label="Đọc lại kỷ lục">↻</button></header>
+            <p data-ranking-own class="arcade-ranking-own"></p>
+            <div data-ranking-scroll class="arcade-ranking-scroll" tabindex="0" role="region" aria-label="Danh sách kỷ lục"><table><colgroup><col><col><col></colgroup><thead><tr><th scope="col">#</th><th scope="col">Lúc chơi</th><th scope="col">Điểm</th></tr></thead><tbody data-ranking-body></tbody></table></div>
+            <p data-ranking-status class="arcade-ranking-status" role="status" aria-live="polite"></p>
+        </aside>
+    </div>
+</main>
+<script id="gameConfig" type="application/json">{"game":"cotuong","userId":1,"csrf":"","guest":false,"bots":{"1":"Nghé Con","2":"Vịt Nón Lá","3":"Chuột Áo Dài","4":"Gà Trống","5":"Lợn Đông Hồ","6":"Cóc Trạng Nguyên","7":"Trâu Lực Điền","8":"Cá Chép Hoá Rồng","9":"Phượng Hoàng","10":"Lân Đại Tướng"},"art":{"bot":"assets/chibi/bot.webp","nen":"assets/chibi/nen.webp","hs":"../chung/co/hs.webp","quan":"../chung/co/ket-qua.webp","pieces":"assets/chibi/quan.webp"}}</script>
+<script type="module" src="main.mjs"></script>
+</body>
+</html>

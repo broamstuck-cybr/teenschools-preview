@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 370" width="100%" height="100%" role="img" aria-label="PHÂN BIỆT THAM SỐ (PARAMETER) &amp; ĐỐI SỐ (ARGUMENT) KHI GỌI HÀM">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1326"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="emGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#059669" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="ambGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="roseGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#e11d48" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="vioGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#334155" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#1e293b" stop-opacity="0.12"/>
+    </linearGradient>
+    <marker id="arrSky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrEm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34d399"/>
+    </marker>
+    <marker id="arrAmb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrRose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#fb7185"/>
+    </marker>
+    <marker id="arrSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+  <rect x="2" y="2" width="896" height="366" rx="18" fill="url(#bgGrad)" stroke="#1e293b" stroke-width="2"/>
+  <rect x="2" y="2" width="896" height="58" rx="18" fill="#111c33"/>
+  <rect x="2" y="42" width="896" height="18" fill="#111c33"/>
+  <line x1="2" y1="60" x2="898" y2="60" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="450" y="29" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="17.5" font-weight="800" fill="#f8fafc" letter-spacing="0.6">PHÂN BIỆT THAM SỐ (PARAMETER) &amp; ĐỐI SỐ (ARGUMENT) KHI GỌI HÀM</text>
+  <text x="450" y="49" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="500" fill="#94a3b8">Khi gọi hàm, các đối số được truyền lần lượt vào các tham số tương ứng theo vị trí hoặc tên</text>
+  
+    <!-- Definition Box -->
+    <rect x="48" y="80" width="804" height="88" rx="12" fill="#060b16" stroke="#38bdf8" stroke-width="1.6"/>
+    <text x="108" y="102" text-anchor="start" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="800" fill="#38bdf8">ĐỊNH NGHĨA:</text>
+    <text x="450" y="128" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="15.5" font-weight="800" fill="#f8fafc">def  tinh_tien(  so_luong ,   don_gia ,   giam = 0  ):</text>
+    <rect x="348" y="139" width="104" height="22" rx="6" fill="url(#skyGrad)" stroke="#38bdf8" stroke-width="1.2"/>
+    <text x="400" y="154" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="800" fill="#7dd3fc">Tham số 1</text>
+    <rect x="486" y="139" width="98" height="22" rx="6" fill="url(#skyGrad)" stroke="#38bdf8" stroke-width="1.2"/>
+    <text x="535" y="154" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="800" fill="#7dd3fc">Tham số 2</text>
+    <rect x="614" y="139" width="118" height="22" rx="6" fill="url(#ambGrad)" stroke="#475569" stroke-width="1.2"/>
+    <text x="673" y="154" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="800" fill="#cbd5e1">Tham số mặc định</text>
+
+    <!-- Mapping arrows -->
+    <line x1="400" y1="222" x2="400" y2="166" stroke="#38bdf8" stroke-width="2.4" marker-end="url(#arrSky)"/>
+    <line x1="535" y1="222" x2="535" y2="166" stroke="#38bdf8" stroke-width="2.4" marker-end="url(#arrSky)"/>
+    <line x1="673" y1="222" x2="673" y2="166" stroke="#e2e8f0" stroke-width="2.4" marker-end="url(#arrAmb)"/>
+
+    <!-- Call Box -->
+    <rect x="48" y="226" width="804" height="62" rx="12" fill="#0d162a" stroke="#334155" stroke-width="1.6"/>
+    <text x="108" y="248" text-anchor="start" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="800" fill="#38bdf8">LỜI GỌI HÀM:</text>
+    <text x="450" y="266" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="15.5" font-weight="800" fill="#e2e8f0">tong = tinh_tien(     3    ,    25000  ,    5000     )</text>
+
+    <!-- Bottom Notes -->
+    <rect x="48" y="304" width="256" height="46" rx="8" fill="#091326" stroke="#334155" stroke-width="1.2"/>
+    <text x="176" y="331" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#bae6fd">Đối số: giá trị thực truyền vào</text>
+
+    <rect x="322" y="304" width="256" height="46" rx="8" fill="#091326" stroke="#334155" stroke-width="1.2"/>
+    <text x="450" y="331" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#cbd5e1">Bỏ qua giam → tự lấy mặc định 0</text>
+
+    <rect x="596" y="304" width="256" height="46" rx="8" fill="#091326" stroke="#334155" stroke-width="1.2"/>
+    <text x="724" y="331" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#cbd5e1">Thiếu/thừa đối số → TypeError</text>
+    
+</svg>

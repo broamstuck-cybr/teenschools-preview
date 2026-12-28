@@ -1,0 +1,534 @@
+{
+  "id": 7,
+  "grade": "",
+  "source": "Tin học 5 - KNTT (Chủ đề F - Bài 11)",
+  "category": "Chương 3: Biến, Sự kiện & Dự án Game",
+  "title": "Cấu trúc lặp trong Scratch (Lặp số lần & Lặp liên tục)",
+  "subtitle": "Khám phá khối lặp lại [n] lần và vòng lặp vĩnh cửu liên tục hình chữ C",
+  "objectives": {
+    "knowledge": [
+      "Hiểu được khái niệm cấu trúc lặp trong lập trình và lợi ích giúp rút gọn đoạn mã lặp đi lặp lại.",
+      "Phân biệt rõ hai khối lệnh lặp cơ bản: \"lặp lại [n] lần\" (biết trước số lần) và \"liên tục\" (lặp vô hạn).",
+      "Nhận biết cấu trúc khối lệnh hình chữ C ôm lấy các khối lệnh cần lặp lại bên trong miệng nó."
+    ],
+    "skills": [
+      "Sử dụng khối lệnh lặp lại [n] lần để vẽ các hình học đều (hình vuông, tam giác) hoặc thực hiện hoạt động đếm.",
+      "Áp dụng vòng lặp liên tục để tạo chuyển động tuần hoàn không ngừng cho nhân vật trò chơi.",
+      "Tối ưu hóa mã nguồn, tránh việc ghép thủ công hàng chục khối lệnh giống hệt nhau."
+    ],
+    "attitude": [
+      "Hình thành tư duy thuật toán tối ưu, tìm quy luật lặp trong tự nhiên và cuộc sống.",
+      "Rèn luyện sự chặt chẽ, tư duy trừu tượng hóa vấn đề phức tạp.",
+      "Cảm thấy hào hứng khi thấy nhân vật tự động thực hiện các hành động tuần hoàn nhịp nhàng."
+    ]
+  },
+  "theory_sections": [
+    {
+      "title": "1. Khối lệnh Lặp lại số lần biết trước (Repeat)",
+      "content": "Khi một hành động cần thực hiện đúng một số lần nhất định, ta dùng khối lệnh \"lặp lại (...) lần\" trong nhóm Điều khiển (màu cam):\n- Ô tròn màu trắng cho phép nhập số lần lặp (ví dụ 4 lần, 10 lần).\n- Tất cả các khối lệnh đặt bên trong miệng chữ C sẽ được thực hiện tuần tự, sau đó quay lại đầu cho đến khi đủ số lần thì thoát ra chạy lệnh phía dưới.",
+      "code_sample": "when green flag clicked\nrepeat (10)\nmove (10) steps\nwait (0.1) secs\nend"
+    },
+    {
+      "title": "2. Khối lệnh Liên tục (Forever - Vòng lặp vô hạn)",
+      "content": "Khối lệnh \"liên tục\" (Forever) dùng để lặp lại một chuỗi hành động không bao giờ dừng lại (cho đến khi người dùng bấm nút Đỏ hoặc gặp lệnh Dừng lại tất cả):\n- Khối này có hình chữ C nhưng đáy bằng phẳng không có khấc lồi bên dưới, bởi vì chương trình sẽ không bao giờ thoát khỏi vòng lặp này trong điều kiện bình thường.\n- Rất hữu ích để tạo nhân vật tuần tra, rơi chướng ngại vật hoặc kiểm tra phím liên tục trong game.",
+      "code_sample": "when green flag clicked\nforever\nmove (5) steps\nif on edge, bounce\nend"
+    }
+  ],
+  "practice": {
+    "code_samples": [
+      {
+        "title": "Mã nguồn minh họa 1: Đi bộ liên tục qua lại",
+        "description": "Chú mèo liên tục bước đi, vung chân đổi trang phục và chạm cạnh thì bật lại.",
+        "code": "when green flag clicked\nforever\nmove (10) steps\nnext costume\nwait (0.1) secs\nif on edge, bounce\nend",
+        "output": "Chú mèo đi lại vung chân liên tục qua lại trên sân khấu như đang đi dạo ngoài trời."
+      },
+      {
+        "title": "Mã nguồn minh họa 2: Đi tuần tra 4 cạnh hình vuông",
+        "description": "Sử dụng vòng lặp 4 lần để đi thẳng và rẽ phải 90 độ tạo thành quỹ đạo hình vuông.",
+        "code": "when green flag clicked\nrepeat (4)\nmove (60) steps\nwait (0.5) secs\nturn right (90) degrees\nend",
+        "output": "Chú mèo đi đúng 4 cạnh của một hình vuông đều đặn rồi dừng lại."
+      }
+    ],
+    "exercises": [
+      {
+        "level": "Mức 1 (Dễ)",
+        "title": "Rút gọn kịch bản bước đi bằng vòng lặp",
+        "task": "Thay vì ghép 10 khối lệnh di chuyển 10 bước, hãy dùng khối lệnh \"lặp lại (10) lần\" ôm lấy khối \"di chuyển (10) bước\" và \"đợi (0.1) giây\".",
+        "hint": "Kéo khối di chuyển đặt vào bên trong miệng chữ C của khối lặp lại."
+      },
+      {
+        "level": "Mức 2 (Trung bình)",
+        "title": "Tạo chuyển động tuần tra liên tục",
+        "task": "Lập trình cho chú mèo liên tục di chuyển 8 bước, đổi trang phục, đợi 0.1 giây và bật lại nếu chạm cạnh.",
+        "hint": "Dùng khối \"liên tục\" ôm 4 khối lệnh trên."
+      },
+      {
+        "level": "Mức 3 (Vận dụng)",
+        "title": "Lập trình ngôi sao nhấp nháy phát sáng",
+        "task": "Chọn nhân vật Ngôi sao (Star). Lập trình cho ngôi sao lặp lại 5 lần: phóng to kích thước thêm 20%, đợi 0.3 giây, rồi thu nhỏ lại 20%.",
+        "hint": "Sử dụng khối \"thay đổi kích thước một lượng ()\" trong nhóm Hiển thị."
+      }
+    ]
+  },
+  "exam": {
+    "title": "Kiểm tra kết thúc Cấu trúc lặp trong Scratch (Lặp số lần & Lặp liên tục)",
+    "duration_minutes": 15,
+    "pass_score": 7.5,
+    "checkpoint_points": 10,
+    "questions": [
+      {
+        "id": 6,
+        "question": "Kịch bản dưới đây vẽ hình vuông. Số lần lặp và góc xoay là bao nhiêu?",
+        "block_code": "when green flag clicked\npen down\nrepeat (4)\nmove (100) steps\nturn right (90) degrees\nend",
+        "options": [
+          "Lặp lại 3 lần, xoay 120 độ",
+          "Lặp lại 4 lần, mỗi lần xoay phải 90 độ (360 / 4 = 90 độ)",
+          "Lặp lại 5 lần, xoay 72 độ",
+          "Lặp lại 6 lần, xoay 60 độ"
+        ]
+      },
+      {
+        "id": 20,
+        "question": "Quan sát 4 kịch bản. Kịch bản nào làm nhân vật xoay tròn liên tục tại chỗ 360 độ?",
+        "scripts_grid": [
+          "when green flag clicked\nforever\nturn right (15) degrees\nwait (0.1) secs\nend",
+          "when green flag clicked\nmove (10) steps\nend",
+          "when green flag clicked\nhide\nend",
+          "turn right (15) degrees"
+        ],
+        "options": [
+          "Kịch bản 2",
+          "Kịch bản 4",
+          "Kịch bản 3",
+          "Kịch bản 1"
+        ],
+        "block_html": "<div class=\"grid grid-cols-1 sm:grid-cols-2 gap-3 my-1 w-full\"><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 1</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nforever\nturn right (15) degrees\nend</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 2</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nturn right (15) degrees</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 3</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nforever\nmove (10) steps\nif on edge, bounce\nend</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 4</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nrepeat (4)\nmove (50) steps\nend</pre></div></div></div>"
+      },
+      {
+        "id": 4,
+        "question": "Kịch bản dưới đây vẽ hình học gì trên sân khấu?",
+        "block_code": "when green flag clicked\nerase all\npen down\nset pen color to [#3b82f6]\nrepeat (6)\nmove (100) steps\nturn right (60) degrees\nend",
+        "options": [
+          "Hình tam giác đều",
+          "Hình tứ giác (hình vuông)",
+          "Hình ngũ giác đều",
+          "Hình lục giác đều (6 cạnh bằng nhau)"
+        ]
+      },
+      {
+        "id": 2,
+        "question": "Khối lệnh 'lặp lại (10) lần' có đặc điểm thực thi như thế nào?",
+        "block_code": "repeat (10)\nmove (10) steps\nend",
+        "options": [
+          "Chỉ thực hiện 1 lần duy nhất",
+          "Thực hiện các khối lệnh bên trong đúng 10 lần rồi tự động dừng vòng lặp chuyển sang lệnh tiếp theo",
+          "Thực hiện mãi mãi không bao giờ dừng",
+          "Không thực hiện lần nào"
+        ]
+      },
+      {
+        "id": 9,
+        "question": "Kịch bản dưới đây vẽ hình ngôi sao 5 cánh. Góc xoay mỗi lần là bao nhiêu độ?",
+        "block_code": "when green flag clicked\npen down\nrepeat (5)\nmove (100) steps\nturn right (144) degrees\nend",
+        "options": [
+          "72 độ",
+          "144 độ (vì 720 / 5 = 144 độ)",
+          "60 độ",
+          "120 độ"
+        ]
+      },
+      {
+        "id": 3,
+        "question": "Khối lệnh 'liên tục' (forever) có đặc điểm thực thi như thế nào?",
+        "block_code": "forever\nmove (5) steps\nif on edge, bounce\nend",
+        "options": [
+          "Chỉ chạy đúng 10 lần",
+          "Lặp đi lặp lại các lệnh bên trong vô hạn lần cho đến khi bấm nút Đỏ hoặc có lệnh dừng",
+          "Chỉ chạy đúng 1 lần",
+          "Chạy trong 1 phút rồi dừng"
+        ]
+      },
+      {
+        "id": 13,
+        "question": "Khối lệnh 'đặt bút' (pen down) trong nhóm Bút vẽ có tác dụng gì?",
+        "options": [
+          "Xóa nét vẽ",
+          "Đổi màu bút",
+          "Tắt phần mềm",
+          "Hạ ngòi bút xuống mặt sân khấu để khi nhân vật di chuyển sẽ để lại nét vẽ"
+        ]
+      },
+      {
+        "id": 16,
+        "question": "Quan sát 4 kịch bản. Kịch bản nào làm nhân vật chớp tắt liên tục (hiện 0.5 giây rồi ẩn 0.5 giây lặp mãi mãi)?",
+        "scripts_grid": [
+          "when green flag clicked\nforever\nshow\nwait (0.5) secs\nhide\nwait (0.5) secs\nend",
+          "when green flag clicked\nshow\nhide",
+          "when green flag clicked\nforever\nmove (10) steps\nend",
+          "forever\nshow\nend"
+        ],
+        "options": [
+          "Kịch bản 2",
+          "Kịch bản 3",
+          "Kịch bản 4",
+          "Kịch bản 1"
+        ],
+        "block_html": "<div class=\"grid grid-cols-1 sm:grid-cols-2 gap-3 my-1 w-full\"><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 1</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nshow\nwait (0.5) secs\nhide</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 2</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nforever\nhide\nend</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 3</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nrepeat (2)\nnext costume\nend</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 4</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nforever\nshow\nwait (0.5) secs\nhide\nwait (0.5) secs\nend</pre></div></div></div>"
+      },
+      {
+        "id": 17,
+        "question": "Vòng lặp ngoài chạy 3 lần, bên trong chứa vòng lặp con chạy 4 lần. Câu lệnh trong cùng sẽ được thực hiện bao nhiêu lần?",
+        "options": [
+          "1 lần",
+          "7 lần (3 + 4 = 7)",
+          "12 lần (3 x 4 = 12)",
+          "34 lần"
+        ]
+      },
+      {
+        "id": 5,
+        "question": "Kịch bản dưới đây vẽ hình tam giác đều. Góc xoay của mỗi đỉnh bằng bao nhiêu độ?",
+        "block_code": "when green flag clicked\npen down\nrepeat (3)\nmove (100) steps\nturn right (120) degrees\nend",
+        "options": [
+          "180 độ",
+          "60 độ",
+          "90 độ",
+          "120 độ (vì 360 / 3 = 120 độ)"
+        ]
+      },
+      {
+        "id": 14,
+        "question": "Khối lệnh 'nhấc bút' (pen up) có tác dụng gì?",
+        "options": [
+          "Nâng ngòi bút lên để khi nhân vật di chuyển không để lại nét vẽ trên sân khấu",
+          "Hạ bút xuống",
+          "Đổi kích thước nét vẽ",
+          "Xóa toàn bộ màn hình"
+        ]
+      },
+      {
+        "id": 10,
+        "question": "Quan sát 4 kịch bản. Kịch bản nào vẽ đúng một hình tròn (lặp 36 lần, mỗi lần tiến 10 bước và xoay 10 độ)?",
+        "scripts_grid": [
+          "when green flag clicked\npen down\nrepeat (36) times\nmove (10) steps\nturn right (10) degrees\nend",
+          "when green flag clicked\nrepeat (10) times\nmove (10) steps\nend",
+          "when green flag clicked\nmove (100) steps",
+          "pen down\nmove (10) steps"
+        ],
+        "options": [
+          "Kịch bản 2",
+          "Kịch bản 4",
+          "Kịch bản 3",
+          "Kịch bản 1"
+        ],
+        "block_html": "<div class=\"grid grid-cols-1 sm:grid-cols-2 gap-3 my-1 w-full\"><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 1</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nerase all\npen down\nrepeat (4)\nmove (100) steps\nturn right (90) degrees\nend</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 2</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nerase all\npen down\nrepeat (3)\nmove (100) steps\nturn right (120) degrees\nend</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 3</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nerase all\npen down\nrepeat (36)\nmove (10) steps\nturn right (10) degrees\nend</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 4</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\npen up\nrepeat (36)\nmove (10) steps\nend</pre></div></div></div>"
+      },
+      {
+        "id": 1,
+        "question": "Cấu trúc lặp (Loop) trong lập trình có tác dụng chính là gì?",
+        "options": [
+          "Tăng kích thước tệp dự án",
+          "Làm tắt màn hình máy tính",
+          "Đổi tên nhân vật",
+          "Tự động thực hiện lặp đi lặp lại một nhóm câu lệnh mà không cần phải viết lại nhiều lần thủ công"
+        ]
+      },
+      {
+        "id": 7,
+        "question": "Công thức tính góc xoay ngoài khi vẽ đa giác đều N cạnh trong Scratch là gì?",
+        "options": [
+          "Góc xoay = 360 / N (độ)",
+          "Góc xoay = 100 + N",
+          "Góc xoay = 180 * N",
+          "Góc xoay = N * N"
+        ]
+      },
+      {
+        "id": 19,
+        "question": "Biểu tượng mũi tên vòng tròn nhỏ ở góc dưới khối lệnh 'lặp lại' biểu thị điều gì?",
+        "options": [
+          "Biểu thị lệnh chỉ dùng được một lần",
+          "Biểu thị luồng điều khiển sẽ quay ngược trở lại đầu khối để tiếp tục lần lặp tiếp theo",
+          "Biểu thị nút bấm dừng lại",
+          "Biểu thị khối lệnh đang bị lỗi"
+        ]
+      },
+      {
+        "id": 12,
+        "question": "Nhóm lệnh Bút vẽ (Pen) trong Scratch 3.0 có màu sắc đặc trưng nào?",
+        "options": [
+          "Màu xanh lục đậm (#0FBD8C)",
+          "Màu xanh lam",
+          "Màu hồng tím",
+          "Màu vàng cam"
+        ]
+      },
+      {
+        "id": 8,
+        "question": "Kịch bản dưới đây vẽ hình ngũ giác đều (5 cạnh). Góc xoay là bao nhiêu độ?",
+        "block_code": "when green flag clicked\npen down\nrepeat (5)\nmove (100) steps\nturn right (72) degrees\nend",
+        "options": [
+          "90 độ",
+          "72 độ (vì 360 / 5 = 72 độ)",
+          "60 độ",
+          "108 độ"
+        ]
+      },
+      {
+        "id": 15,
+        "question": "Khối lệnh 'xóa tất cả' (erase all) trong nhóm Bút vẽ có tác dụng gì?",
+        "options": [
+          "Xóa sạch toàn bộ các nét vẽ hiện có trên sân khấu đưa sân khấu về trạng thái sạch sẽ",
+          "Xóa nhân vật",
+          "Xóa tệp dự án trên máy",
+          "Xóa kịch bản lập trình"
+        ]
+      },
+      {
+        "id": 18,
+        "question": "Vòng lặp 'lặp lại cho đến khi <điều kiện>' sẽ dừng lại khi nào?",
+        "options": [
+          "Dừng lại ngay khi điều kiện kiểm tra trở thành Đúng (True)",
+          "Không bao giờ dừng lại",
+          "Dừng lại sau 10 giây bất kể điều kiện",
+          "Dừng lại khi điều kiện bị Sai"
+        ]
+      },
+      {
+        "id": 11,
+        "question": "Sau khi thực hiện kịch bản dưới đây, chú mèo đã di chuyển được tổng cộng bao nhiêu bước?",
+        "block_code": "when green flag clicked\nrepeat (8)\nmove (5) steps\nend",
+        "options": [
+          "5 bước",
+          "13 bước",
+          "40 bước (8 x 5 = 40)",
+          "80 bước"
+        ]
+      }
+    ]
+  },
+  "homework": {
+    "practice_homework": [
+      {
+        "level": "Cơ bản tại nhà",
+        "title": "Vẽ hình vuông bằng Bút vẽ (Pen)",
+        "task": "Thêm tiện ích mở rộng Bút vẽ (Pen). Lập trình xóa tất cả nét vẽ cũ, đặt bút xuống, sau đó dùng vòng lặp \"lặp lại 4 lần\" để nhân vật di chuyển 100 bước và quay phải 90 độ, tạo thành hình vuông.",
+        "hint": "Góc quay của hình vuông là 360 / 4 = 90 độ. Dùng khối \"đặt bút\", \"lặp lại 4 lần [di chuyển 100, xoay 90]\"."
+      },
+      {
+        "level": "Nâng cao tại nhà",
+        "title": "Quả bóng nảy vô tận",
+        "task": "Thêm nhân vật quả bóng (Ball). Khi bấm cờ xanh, đặt bóng hướng về góc 45 độ, sau đó đặt trong vòng lặp \"liên tục\" (forever): di chuyển 12 bước và bật lại nếu chạm rìa.",
+        "hint": "Khối \"hướng về phía 45\" giúp bóng bay chéo, khối \"liên tục\" giúp bóng chuyển động không ngừng."
+      }
+    ],
+    "quiz_homework": [
+      {
+        "id": 5,
+        "question": "Công thức tổng quát tính góc xoay ngoài để vẽ hình đa giác đều N cạnh bằng Scratch là gì?",
+        "options": [
+          "90 x N",
+          "360 x N",
+          "180 / N",
+          "360 / N"
+        ]
+      },
+      {
+        "id": 9,
+        "question": "Vòng lặp bên ngoài lặp 4 lần, bên trong chứa vòng lặp con lặp 5 lần. Câu lệnh trong cùng chạy bao nhiêu lần?",
+        "options": [
+          "20 lần",
+          "9 lần",
+          "45 lần",
+          "15 lần"
+        ]
+      },
+      {
+        "id": 19,
+        "question": "Để vẽ xấp xỉ một đường tròn mịn trong Scratch, ta có thể dùng vòng lặp nào?",
+        "options": [
+          "Lặp 36 lần: di chuyển 10 bước và xoay phải 10 độ (36 x 10 = 360 độ)",
+          "Chỉ dùng 1 lệnh di chuyển 100 bước",
+          "Lặp 3 lần: di chuyển 100 bước và xoay 120 độ",
+          "Lặp 4 lần: di chuyển 50 bước và xoay 90 độ"
+        ]
+      },
+      {
+        "id": 18,
+        "question": "Biểu tượng mũi tên uốn vòng lên ở góc dưới bên phải khối vòng lặp mang ý nghĩa gì?",
+        "options": [
+          "Xóa khối lệnh",
+          "Quay ngược luồng thực hiện lên đầu khối để chạy lượt lặp tiếp theo",
+          "Đổi hướng nhân vật sang trái",
+          "Lưu bài về máy"
+        ]
+      },
+      {
+        "id": 12,
+        "question": "Khối lệnh nào giúp xóa sạch toàn bộ nét vẽ cũ trên sân khấu trước khi bắt đầu vẽ hình mới?",
+        "options": [
+          "pen up",
+          "erase all (Xóa tất cả)",
+          "stop all",
+          "hide"
+        ]
+      },
+      {
+        "id": 6,
+        "question": "Kịch bản dưới đây vẽ được hình gì trên sân khấu?",
+        "options": [
+          "Hình vuông",
+          "Hình ngũ giác đều (5 cạnh bằng nhau)",
+          "Hình tam giác đều",
+          "Hình tròn"
+        ],
+        "block_code": "when green flag clicked\npen down\nrepeat (5)\nmove (80) steps\nturn right (72) degrees\nend"
+      },
+      {
+        "id": 13,
+        "question": "Để thêm nhóm lệnh Bút vẽ (Pen) chưa hiện sẵn trên thanh nhóm lệnh Scratch 3.0, em bấm vào đâu?",
+        "options": [
+          "Quả địa cầu",
+          "Tab Âm thanh",
+          "Nút \"Thêm phần mở rộng\" ở góc dưới cùng bên trái",
+          "Nút Cờ xanh"
+        ]
+      },
+      {
+        "id": 2,
+        "question": "Vòng lặp 'liên tục' (forever) trong Scratch sẽ dừng lại khi nào?",
+        "options": [
+          "Dừng sau 100 lần lặp",
+          "Dừng sau 1 phút",
+          "Chỉ dừng khi gặp khối 'dừng lại tất cả' hoặc người dùng bấm nút đỏ",
+          "Dừng khi hết pin"
+        ]
+      },
+      {
+        "id": 7,
+        "question": "Để vẽ hình lục giác đều (6 cạnh), số lần lặp và góc xoay tương ứng là bao nhiêu?",
+        "options": [
+          "Lặp 8 lần, xoay 45 độ",
+          "Lặp 6 lần, xoay 60 độ",
+          "Lặp 5 lần, xoay 60 độ",
+          "Lặp 6 lần, xoay 90 độ"
+        ]
+      },
+      {
+        "id": 8,
+        "question": "Sau khi chạy kịch bản dưới đây, tổng quãng đường chú mèo đi được là bao nhiêu bước?",
+        "options": [
+          "50 bước",
+          "60 bước",
+          "15 bước",
+          "100 bước"
+        ],
+        "block_code": "when green flag clicked\nrepeat (6)\nmove (10) steps\nend"
+      },
+      {
+        "id": 1,
+        "question": "Cấu trúc lặp 'lặp lại (10) lần' thực hiện công việc gì?",
+        "options": [
+          "Không lặp lần nào",
+          "Lặp mãi mãi không dừng",
+          "Lặp lại các khối lệnh bên trong đúng 10 lần rồi dừng lại chuyển sang lệnh sau",
+          "Lặp 1 lần duy nhất"
+        ],
+        "block_svg": "<svg width=\"210\" height=\"88\" viewBox=\"0 0 210 88\" class=\"scratch-block-svg\" style=\"display:inline-block; filter:drop-shadow(0 3px 6px rgba(0,0,0,0.35));\"><path d=\"M 0,4 A 4,4 0 0,1 4,0 L 32,0 L 36,4 L 48,4 L 52,0 L 196,0 A 4,4 0 0,1 200,4 L 200,32 A 4,4 0 0,1 196,36 L 52,36 L 48,40 L 36,40 L 32,36 L 16,36 L 16,56 L 32,56 L 36,60 L 48,60 L 52,56 L 196,56 A 4,4 0 0,1 200,60 L 200,80 A 4,4 0 0,1 196,84 L 4,84 A 4,4 0 0,1 0,80 Z\" fill=\"#FFAB19\" stroke=\"#CF8B17\" stroke-width=\"1.2\"/><text x=\"14\" y=\"23\" fill=\"#FFFFFF\" font-family=\"sans-serif\" font-weight=\"bold\" font-size=\"12\">lặp lại</text><rect x=\"58\" y=\"8\" width=\"30\" height=\"20\" rx=\"10\" fill=\"#FFFFFF\"/><text x=\"73\" y=\"22\" fill=\"#111827\" font-family=\"sans-serif\" font-weight=\"bold\" font-size=\"11\" text-anchor=\"middle\">10</text><text x=\"96\" y=\"23\" fill=\"#FFFFFF\" font-family=\"sans-serif\" font-weight=\"bold\" font-size=\"12\">lần</text><g transform=\"translate(16, 36)\"><path d=\"M 0,4 A 4,4 0 0,1 4,0 L 32,0 L 36,4 L 48,4 L 52,0 L 175,0 A 4,4 0 0,1 179,4 L 179,24 A 4,4 0 0,1 175,28 L 4,28 A 4,4 0 0,1 0,24 Z\" fill=\"#4C97FF\" stroke=\"#3373CC\" stroke-width=\"1.2\"/><text x=\"14\" y=\"19\" fill=\"#FFFFFF\" font-family=\"sans-serif\" font-weight=\"bold\" font-size=\"11\">di chuyển 10 bước</text></g></svg>"
+      },
+      {
+        "id": 3,
+        "question": "Để vẽ một hình tam giác đều có 3 cạnh bằng nhau, nhân vật cần lặp lại 3 lần di chuyển và quay một góc bao nhiêu độ?",
+        "options": [
+          "120 độ (vì 360 / 3 = 120)",
+          "60 độ",
+          "90 độ",
+          "180 độ"
+        ]
+      },
+      {
+        "id": 16,
+        "question": "Vòng lặp \"lặp lại cho đến khi <điều kiện>\" (repeat until) dừng lại khi nào?",
+        "options": [
+          "Ngay khi vừa bắt đầu",
+          "Khi chạy đúng 10 lần",
+          "Khi điều kiện kiểm tra trở thành Đúng (True)",
+          "Không bao giờ dừng"
+        ]
+      },
+      {
+        "id": 4,
+        "question": "Để vẽ một hình vuông (4 cạnh bằng nhau), nhân vật cần lặp 4 lần và mỗi lần xoay một góc bao nhiêu độ?",
+        "options": [
+          "120 độ",
+          "60 độ",
+          "45 độ",
+          "90 độ"
+        ],
+        "block_code": "when green flag clicked\npen down\nrepeat (4)\nmove (100) steps\nturn right (90) degrees\nend"
+      },
+      {
+        "id": 14,
+        "question": "Nhóm lệnh Bút vẽ (Pen) có màu sắc đặc trưng là gì?",
+        "options": [
+          "Màu tím",
+          "Màu xanh dương",
+          "Màu xanh lục đậm (#0FBD8C)",
+          "Màu vàng"
+        ]
+      },
+      {
+        "id": 11,
+        "question": "Khối lệnh \"nhấc bút\" (pen up) được dùng khi nào?",
+        "options": [
+          "Khi muốn phóng to nét bút",
+          "Khi muốn dừng chương trình",
+          "Khi muốn di chuyển nhân vật sang vị trí mới mà không kéo theo đường vẽ nối liền",
+          "Khi muốn xóa màn hình"
+        ]
+      },
+      {
+        "id": 15,
+        "question": "Kịch bản dưới đây vẽ được hình nào khi hoàn tất?",
+        "options": [
+          "Hình vuông",
+          "Hình tam giác",
+          "Đường thẳng",
+          "Hình ngôi sao 5 cánh"
+        ],
+        "block_code": "when green flag clicked\npen down\nrepeat (5)\nmove (100) steps\nturn right (144) degrees\nend"
+      },
+      {
+        "id": 17,
+        "question": "Điểm khác nhau giữa phần đáy của khối \"liên tục\" (forever) và khối \"lặp lại (10)\" (repeat) là gì?",
+        "options": [
+          "Khối \"lặp lại (10)\" không chứa được khối lệnh bên trong",
+          "Cả hai đều có đáy phẳng",
+          "Khối \"liên tục\" ghép thêm lệnh dưới đáy bình thường",
+          "Khối \"liên tục\" có đáy phẳng không ghép thêm lệnh phía dưới được, còn khối \"lặp lại (10)\" có khấc ghép tiếp"
+        ]
+      },
+      {
+        "id": 20,
+        "question": "Kịch bản dưới đây điều khiển quả bóng di chuyển như thế nào?",
+        "options": [
+          "Chỉ đứng yên ở tâm sân khấu",
+          "Bay liên tục khắp sân khấu và tự bật dội lại mỗi khi chạm cạnh",
+          "Ẩn quả bóng mãi mãi",
+          "Di chuyển 5 bước rồi dừng hẳn"
+        ],
+        "block_code": "when green flag clicked\nforever\nmove (5) steps\nif on edge, bounce\nend"
+      },
+      {
+        "id": 10,
+        "question": "Trong nhóm lệnh Bút vẽ (Pen), khối lệnh \"đặt bút\" (pen down) có tác dụng gì?",
+        "options": [
+          "Đổi màu nền",
+          "Nâng bút lên không vẽ nữa",
+          "Hạ ngòi bút xuống để nhân vật để lại đường vẽ khi di chuyển",
+          "Xóa hết nét vẽ cũ"
+        ]
+      }
+    ]
+  }
+}

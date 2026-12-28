@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <linearGradient id="lawGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4338ca"/>
+      <stop offset="100%" stop-color="#312e81"/>
+    </linearGradient>
+  </defs>
+  <circle cx="50" cy="50" r="46" fill="url(#lawGrad)"/>
+  <circle cx="50" cy="50" r="42" fill="none" stroke="#ffffff" stroke-width="2" stroke-dasharray="3 2" opacity="0.6"/>
+  <!-- Scales of Justice -->
+  <line x1="50" y1="26" x2="50" y2="66" stroke="#facc15" stroke-width="3" stroke-linecap="round"/>
+  <line x1="30" y1="36" x2="70" y2="36" stroke="#facc15" stroke-width="3" stroke-linecap="round"/>
+  <!-- Left Pan -->
+  <line x1="30" y1="36" x2="22" y2="52" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="30" y1="36" x2="38" y2="52" stroke="#ffffff" stroke-width="1.5"/>
+  <path d="M20 52 Q30 60 40 52 Z" fill="#ffffff"/>
+  <!-- Right Pan -->
+  <line x1="70" y1="36" x2="62" y2="52" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="70" y1="36" x2="78" y2="52" stroke="#ffffff" stroke-width="1.5"/>
+  <path d="M60 52 Q70 60 80 52 Z" fill="#ffffff"/>
+  <!-- Base -->
+  <rect x="42" y="65" width="16" height="4" rx="2" fill="#facc15"/>
+  <text x="50" y="85" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="9" fill="#ffffff" letter-spacing="0.5">LUẬT PHÁP</text>
+</svg>

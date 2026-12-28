@@ -1,0 +1,882 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 14,
+    "number": 14,
+    "number_label": "Bài 14",
+    "lesson_type": "lesson",
+    "chapter_index": 2,
+    "slug": "bai-14-vatly12",
+    "category": "CHƯƠNG II: KHÍ LÍ TƯỞNG",
+    "title": "Bài tập về đồ thị chất khí",
+    "subtitle": "Nhận diện đường đẳng quá trình, chuyển đổi đồ thị chu trình trên các hệ (p–V), (V–T), (p–T) (SGK KNTT — Chủ đề 7)",
+    "theory_sections": [
+      {
+        "heading": "1. Bảng đối chiếu hình dạng các đẳng quá trình trên ba hệ trục",
+        "content": "<div class=\"p-4 rounded-xl bg-slate-950/75 border border-slate-800 space-y-2.5\">\n<div class=\"overflow-x-auto\"><table class=\"w-full text-xs sm:text-sm border-collapse border border-slate-700\">\n<thead><tr class=\"bg-slate-900 text-sky-300\"><th class=\"border border-slate-700 p-2\">Quá trình</th><th class=\"border border-slate-700 p-2\">Hệ $(p - V)$</th><th class=\"border border-slate-700 p-2\">Hệ $(V - T)$</th><th class=\"border border-slate-700 p-2\">Hệ $(p - T)$</th></tr></thead>\n<tbody>\n<tr><td class=\"border border-slate-700 p-2 font-bold\">Đẳng nhiệt ($T=\\text{const}$)</td><td class=\"border border-slate-700 p-2\">Hypebol</td><td class=\"border border-slate-700 p-2\">Thẳng $\\perp OT$</td><td class=\"border border-slate-700 p-2\">Thẳng $\\perp OT$</td></tr>\n<tr><td class=\"border border-slate-700 p-2 font-bold\">Đẳng áp ($p=\\text{const}$)</td><td class=\"border border-slate-700 p-2\">Thẳng $\\perp Op$</td><td class=\"border border-slate-700 p-2\">Thẳng qua gốc $O$</td><td class=\"border border-slate-700 p-2\">Thẳng $\\perp Op$</td></tr>\n<tr><td class=\"border border-slate-700 p-2 font-bold\">Đẳng tích ($V=\\text{const}$)</td><td class=\"border border-slate-700 p-2\">Thẳng $\\perp OV$</td><td class=\"border border-slate-700 p-2\">Thẳng $\\perp OV$</td><td class=\"border border-slate-700 p-2\">Thẳng qua gốc $O$</td></tr>\n</tbody></table></div></div>"
+      },
+      {
+        "heading": "2. Phương pháp so sánh thông số và vẽ chuyển hệ trục",
+        "content": "<div class=\"p-4 rounded-xl bg-slate-950/75 border border-slate-800 space-y-2.5\">\n<ul class=\"list-disc pl-5 space-y-1\">\n<li>Muốn biết trên một đoạn thẳng bất kỳ thì thông số thứ ba tăng hay giảm, kẻ hai <strong>đường đẳng quá trình chuẩn</strong> đi qua điểm đầu và điểm cuối (ví dụ trên $(p-T)$ kẻ hai tia xuất phát từ gốc $O$: tia nào nằm <em>cao hơn/dốc hơn</em> có thể tích $V$ nhỏ hơn).</li>\n<li>Công khí thực hiện trên đồ thị $(p - V)$ có độ lớn bằng <strong>diện tích phần giới hạn</strong> dưới đường biểu diễn và trục $OV$: giãn nở ($V_2 > V_1$) sinh công $A < 0$, nén ($V_2 < V_1$) nhận công $A > 0$.</li>\n</ul></div>"
+      }
+    ],
+    "method_types": [
+      {
+        "id": 1,
+        "type_number": 1,
+        "type_title": "Dạng 1: Đọc thông số cực đại, cực tiểu của $(p, V, T)$ trong chu trình",
+        "method_html": "<ul class='list-disc pl-5 space-y-1'><li>Xác định chính xác từng đoạn quá trình $(1)\\to(2)\\to(3)\\to(1)$.</li><li>Áp dụng các tỉ lệ đẳng nhiệt / đẳng áp / đẳng tích để tìm tọa độ đỉnh còn thiếu, từ đó so sánh $T_{\\max}, V_{\\max}, p_{\\max}$.</li></ul>",
+        "example": {
+          "title": "Ví dụ 1",
+          "badge": "Hiểu",
+          "question": "Một khối khí thực hiện chu trình $1 \\to 2 \\to 3 \\to 1$: $(1)\\to(2)$ đẳng tích tăng áp suất từ $p_1 = 1\\text{ atm}$ ($T_1 = 300\\text{ K}, V_1 = 2\\text{ lít}$) lên $p_2 = 2\\text{ atm}$; $(2)\\to(3)$ đẳng áp giãn tới $V_3 = 4\\text{ lít}$; $(3)\\to(1)$ đẳng nhiệt? Kiểm tra xem $(3)$ và $(1)$ có cùng $T$ không và tính $T_3$!",
+          "solution": "<p>Từ $(1)\\to(2)$ đẳng tích: $\\frac{T_2}{300} = \\frac{2}{1} \\Rightarrow T_2 = 600\\text{ K}$ ($V_2 = 2\\text{ lít}$).<br>Từ $(2)\\to(3)$ đẳng áp: $\\frac{T_3}{T_2} = \\frac{V_3}{V_2} = \\frac{4}{2} = 2 \\Rightarrow T_3 = 1200\\text{ K}$ ($p_3 = 2\\text{ atm}, V_3 = 4\\text{ lít}$).<br>Vì $T_3 = 1200\\text{ K} \\neq T_1 = 300\\text{ K}$ nên quá trình $(3)\\to(1)$ là quá trình nén tổng quát (vì $p_3V_3 = 8 > p_1V_1 = 2$), không phải đẳng nhiệt.</p>"
+        }
+      },
+      {
+        "id": 2,
+        "type_number": 2,
+        "type_title": "Dạng 2: Tính công khí thực hiện từ diện tích đồ thị $(p - V)$",
+        "method_html": "<ul class='list-disc pl-5 space-y-1'><li>Với hình chữ nhật hoặc hình thang trên đồ thị $(p - V)$, công $|A|$ đúng bằng diện tích hình đó (đổi $p \\to \\text{Pa}$, $V \\to \\text{m}^3$).</li></ul>",
+        "example": {
+          "title": "Ví dụ 2",
+          "badge": "Vận dụng",
+          "question": "Khí lí tưởng giãn nở đẳng áp ở áp suất $2\\times 10^5\\text{ Pa}$ từ thể tích $2\\text{ lít}$ lên $5\\text{ lít}$, sau đó làm lạnh đẳng tích để áp suất giảm xuống $10^5\\text{ Pa}$. Tính tổng công khí nhận vào trong hai quá trình này.",
+          "solution": "<p>Giai đoạn 1 (đẳng áp, $V$ tăng): $A_1 = -p \\Delta V = -2\\times 10^5 \\cdot (5 - 2)\\times 10^{-3} = -600\\text{ J}$.<br>Giai đoạn 2 (đẳng tích): $A_2 = 0$. Tổng công khí nhận $A = -600\\text{ J}$ (khí thực hiện công $600\\text{ J}$).</p>"
+        }
+      }
+    ],
+    "sample_exercises": [
+      {
+        "title": "Ví dụ 1",
+        "badge": "Hiểu",
+        "question": "Một khối khí thực hiện chu trình $1 \\to 2 \\to 3 \\to 1$: $(1)\\to(2)$ đẳng tích tăng áp suất từ $p_1 = 1\\text{ atm}$ ($T_1 = 300\\text{ K}, V_1 = 2\\text{ lít}$) lên $p_2 = 2\\text{ atm}$; $(2)\\to(3)$ đẳng áp giãn tới $V_3 = 4\\text{ lít}$; $(3)\\to(1)$ đẳng nhiệt? Kiểm tra xem $(3)$ và $(1)$ có cùng $T$ không và tính $T_3$!",
+        "solution": "<p>Từ $(1)\\to(2)$ đẳng tích: $\\frac{T_2}{300} = \\frac{2}{1} \\Rightarrow T_2 = 600\\text{ K}$ ($V_2 = 2\\text{ lít}$).<br>Từ $(2)\\to(3)$ đẳng áp: $\\frac{T_3}{T_2} = \\frac{V_3}{V_2} = \\frac{4}{2} = 2 \\Rightarrow T_3 = 1200\\text{ K}$ ($p_3 = 2\\text{ atm}, V_3 = 4\\text{ lít}$).<br>Vì $T_3 = 1200\\text{ K} \\neq T_1 = 300\\text{ K}$ nên quá trình $(3)\\to(1)$ là quá trình nén tổng quát (vì $p_3V_3 = 8 > p_1V_1 = 2$), không phải đẳng nhiệt.</p>"
+      },
+      {
+        "title": "Ví dụ 2",
+        "badge": "Vận dụng",
+        "question": "Khí lí tưởng giãn nở đẳng áp ở áp suất $2\\times 10^5\\text{ Pa}$ từ thể tích $2\\text{ lít}$ lên $5\\text{ lít}$, sau đó làm lạnh đẳng tích để áp suất giảm xuống $10^5\\text{ Pa}$. Tính tổng công khí nhận vào trong hai quá trình này.",
+        "solution": "<p>Giai đoạn 1 (đẳng áp, $V$ tăng): $A_1 = -p \\Delta V = -2\\times 10^5 \\cdot (5 - 2)\\times 10^{-3} = -600\\text{ J}$.<br>Giai đoạn 2 (đẳng tích): $A_2 = 0$. Tổng công khí nhận $A = -600\\text{ J}$ (khí thực hiện công $600\\text{ J}$).</p>"
+      }
+    ],
+    "practice_exercises": [
+      {
+        "id": 1,
+        "type_number": 1,
+        "level": "Hiểu",
+        "title": "Bài 1: Xác định chiều biến đổi thể tích trên đồ thị $(p - T)$",
+        "description": "Trên đồ thị $(p - T)$, trạng thái $(1)$ có $p_1 = 2\\text{ atm}, T_1 = 300\\text{ K}$ và trạng thái $(2)$ có $p_2 = 3\\text{ atm}, T_2 = 600\\text{ K}$. Hỏi khi biến đổi từ $(1) \\to (2)$, thể tích $V$ tăng hay giảm mấy lần?",
+        "hint": "So sánh độ dốc p/T hoặc dùng V2/V1 = (p1/p2).(T2/T1)."
+      },
+      {
+        "id": 2,
+        "type_number": 2,
+        "level": "Vận dụng",
+        "title": "Bài 2: Chu trình hình chữ nhật trên $(p - V)$",
+        "description": "Một lượng khí thực hiện chu trình kín $(1)\\to(2)\\to(3)\\to(4)\\to(1)$ là hình chữ nhật trên $(p - V)$ theo chiều kim đồng hồ, giới hạn bởi $p_1 = 10^5\\text{ Pa}$, $p_2 = 3\\times 10^5\\text{ Pa}$ và $V_1 = 1\\text{ lít}$, $V_2 = 4\\text{ lít}$. Tính công khí sinh ra trong cả chu trình.",
+        "hint": "Diện tích hình chữ nhật = Δp . ΔV."
+      }
+    ],
+    "exam": {
+      "title": "Bài kiểm tra kết thúc Bài 14: Bài tập về đồ thị chất khí (28 câu — 50 phút)",
+      "time_limit_minutes": 50,
+      "mcq_points_per_question": 0.25,
+      "tf_points_per_question": 1,
+      "short_points_per_question": 0.25,
+      "mcq_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Bài tập đồ thị chất khí",
+          "question": "Hình không biểu diễn quá trình đẳng nhiệt là",
+          "options": [
+            "hình 3",
+            "hình 4",
+            "hình 2",
+            "hình 1"
+          ],
+          "image": "assets/vatly12/v12c2_1d9d16_98a8e31390.png"
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "topic": "Bài tập đồ thị chất khí",
+          "question": "Trong đồ thị (V,T), đường đẳng áp của khí lý tưởng khi áp suất giảm sẽ",
+          "options": [
+            "có hệ số góc tăng (dịch chuyển lên trên, gần trục $OV$ hơn).",
+            "có hệ số góc giảm (dịch chuyển xuống dưới, gần trục $OT$ hơn).",
+            "không thay đổi vị trí.",
+            "trở thành đường song song với trục $OT$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 3,
+          "level": "Nhận biết",
+          "topic": "Bài tập đồ thị chất khí",
+          "question": "Trong đồ thị (p,V), nếu nhiệt độ tăng, đường đẳng nhiệt sẽ",
+          "options": [
+            "dịch chuyển ra xa gốc tọa độ.",
+            "dịch chuyển lại gần gốc tọa độ.",
+            "không thay đổi vị trí.",
+            "cắt trục hoành $OV$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 4,
+          "level": "Nhận biết",
+          "topic": "Bài tập đồ thị chất khí",
+          "question": "Trong đồ thị (p,V), nếu nhiệt độ giảm, đường đẳng nhiệt sẽ",
+          "options": [
+            "dịch chuyển ra xa gốc tọa độ.",
+            "dịch chuyển lại gần gốc tọa độ.",
+            "không thay đổi vị trí.",
+            "song song với trục $Op$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 5,
+          "level": "Nhận biết",
+          "topic": "Bài tập đồ thị chất khí",
+          "question": "Trong đồ thị (p,V), đường đẳng nhiệt của khí lý tưởng là",
+          "options": [
+            "đường thẳng ngang",
+            "đường thẳng dốc xuống",
+            "đường cong giảm",
+            "đường cong tăng"
+          ],
+          "image": ""
+        },
+        {
+          "id": 6,
+          "level": "Nhận biết",
+          "topic": "Bài tập đồ thị chất khí",
+          "question": "Một khối khí thay đổi trạng thái như đồ thị biểu diễn. Sự biến đổi khí trên trải qua hai quá trình là",
+          "options": [
+            "nung nóng đẳng tích rồi nén đẳng nhiệt.",
+            "nung nóng đẳng áp rồi dãn đẳng nhiệt.",
+            "nung nóng đẳng áp rồi nén đẳng nhiệt.",
+            "nung nóng đẳng tích rồi dãn đẳng nhiệt."
+          ],
+          "image": "assets/vatly12/v12c2_1d9d16_9944315982.png"
+        },
+        {
+          "id": 7,
+          "level": "Hiểu",
+          "topic": "Bài tập khí lí tưởng",
+          "question": "Khối lượng riêng của một chất khí bằng 6. 10$^{-2}$ kg/m$^{3}$, vận tốc căn quân phương của chúng là 500 m/s. Áp suất mà khí đó tác dụng lên thành bình là",
+          "options": [
+            "12 Pa.",
+            "$5\\cdot 10^{3}\\text{ Pa}$.",
+            "12 N/m$^{2}$.",
+            "10$^{3}$ Pa."
+          ],
+          "image": ""
+        },
+        {
+          "id": 8,
+          "level": "Hiểu",
+          "topic": "Định luật Boyle",
+          "question": "Một khối khí lý tưởng xác định có áp suất 2 atm được làm tăng áp suất đến 8 atm ở nhiệt độ không đổi thì thể tích biến đổi một lượng 6 lít. Thể tích ban đầu của khối khí đó là bao nhiêu?",
+          "options": [
+            "4 lít",
+            "6 lít",
+            "8 lít",
+            "12 lít"
+          ],
+          "image": ""
+        },
+        {
+          "id": 9,
+          "level": "Hiểu",
+          "topic": "Định luật Boyle",
+          "question": "Trong hệ tọa độ (p, V), đường đẳng nhiệt là:",
+          "options": [
+            "Đường thẳng",
+            "Đường cong hyperbol",
+            "Đường parabol",
+            "Đường tròn"
+          ],
+          "image": ""
+        },
+        {
+          "id": 10,
+          "level": "Hiểu",
+          "topic": "Định luật Boyle",
+          "question": "Một khối khí lí tưởng ở nhiệt độ không đổi có áp suất $p_1 = 2\\text{ atm}$ và thể tích $V_1 = 5\\text{ lít}$. Nếu thể tích khí tăng lên thành $V_2 = 10\\text{ lít}$ thì áp suất mới của khối khí là:",
+          "options": [
+            "$1\\text{ atm}$.",
+            "$4\\text{ atm}$.",
+            "$0{,}5\\text{ atm}$.",
+            "$2\\text{ atm}$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 11,
+          "level": "Hiểu",
+          "topic": "Định luật Boyle",
+          "question": "Định luật Boyle mô tả mối quan hệ giữa áp suất và thể tích của một lượng khí khi nhiệt độ:",
+          "options": [
+            "Không đổi",
+            "Tăng",
+            "Giảm",
+            "Thay đổi"
+          ],
+          "image": ""
+        },
+        {
+          "id": 12,
+          "level": "Hiểu",
+          "topic": "Định luật Boyle",
+          "question": "Một lượng khí có thể tích 15m$^{3}$ và áp suất 1atm, người ta nén đẳng nhiệt khí tới áp suất 2,5atm. Thể tích của khí nén là",
+          "options": [
+            "5m$^{3}$.",
+            "4,68m$^{3}$.",
+            "6m$^{3}$.",
+            "3,35m$^{3}$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 13,
+          "level": "Vận dụng",
+          "topic": "Bài tập đồ thị chất khí",
+          "question": "Trong đồ thị (p, V), khí lý tưởng trải qua một chu trình bao gồm ba quá trình liên tiếp:\nĐẳng nhiệt từ điểm A với trạng thái ( $p_{A},V_{A}$ ) đến điểm B với trạng thái ( $p_{B},V_{B}$ ).\nĐẳng áp từ điểm B với trạng thái ( $p_{B},V_{B}$ ) đến điểm C với trạng thái ( $p_{C},V_{C}$ ).\nĐẳng tích từ điểm C với trạng thái ( $p_{C},V_{C}$ ) trở lại điểm A với trạng thái ( $p_{A},V_{A}$ ).\nNếu nhiệt độ ở trạng thái A và B cao hơn ở trạng thái C ($T_A = T_B > T_C$), mối quan hệ đúng là",
+          "options": [
+            "Điểm B có thể tích lớn hơn điểm A, và điểm C có thể tích nhỏ hơn điểm B",
+            "Điểm B có thể tích nhỏ hơn điểm A, và điểm C có thể tích lớn hơn điểm B",
+            "Điểm B có thể tích bằng điểm A, và điểm C có thể tích bằng điểm B",
+            "Điểm B có thể tích lớn hơn điểm A, và điểm C có thể tích bằng điểm B"
+          ],
+          "image": ""
+        },
+        {
+          "id": 14,
+          "level": "Vận dụng",
+          "topic": "Bài tập đồ thị chất khí",
+          "question": "Hai quá trình biến đổi khí liên tiếp được cho trên hình vẽ. Mô tả đúng về 2 quá trình đó là",
+          "options": [
+            "nung nóng đẳng áp sau đó dãn đẳng nhiệt",
+            "nung nóng đẳng tích sau đó dãn đẳng áp.",
+            "nung nóng đẳng áp sau đó nén đẳng nhiệt",
+            "nung nóng đẳng tích sau đó nén đẳng áp"
+          ],
+          "image": "assets/vatly12/v12c2_1d9d16_e21dfe2f0d.png"
+        },
+        {
+          "id": 15,
+          "level": "Vận dụng",
+          "topic": "Bài tập đồ thị chất khí",
+          "question": "Trên đồ thị $(V, T)$ của cùng một lượng khí lí tưởng, xét hai đường đẳng áp ứng với áp suất $p_1$ và $p_2$ (với $p_2 > p_1$). Vị trí tương đối của hai đường đẳng áp là:",
+          "options": [
+            "đường đẳng áp P2 nằm trên đường đẳng áp P1",
+            "đường đẳng áp P2 nằm dưới đường đẳng áp P1",
+            "đường đẳng áp P2 và P1 trùng nhau",
+            "đường đẳng áp P2 nằm về phía bên trái đường đẳng áp P1"
+          ],
+          "image": ""
+        },
+        {
+          "id": 16,
+          "level": "Vận dụng",
+          "topic": "Bài tập đồ thị chất khí",
+          "question": "Trong đồ thị (V,T), đường đẳng áp của khí lý tưởng là",
+          "options": [
+            "đường thẳng ngang",
+            "đường thẳng dốc lên",
+            "đường cong giảm",
+            "đường cong tăng"
+          ],
+          "image": ""
+        },
+        {
+          "id": 17,
+          "level": "Hiểu",
+          "topic": "Bài tập đồ thị chất khí",
+          "question": "Trong hệ toạ độ $(p - T)$ với $T$ là nhiệt độ tuyệt đối, đoạn thẳng có đường kéo dài đi qua gốc toạ độ biểu diễn quá trình",
+          "options": [
+            "đẳng nhiệt.",
+            "đẳng áp.",
+            "bất kì, không đẳng quá trình nào.",
+            "đẳng tích."
+          ],
+          "image": ""
+        },
+        {
+          "id": 18,
+          "level": "Vận dụng",
+          "topic": "Bài tập đồ thị chất khí",
+          "question": "Trên đồ thị $(V - T)$, một lượng khí lí tưởng biến đổi đẳng áp từ trạng thái có $V_1 = 2\\text{ L}$, $T_1 = 300\\text{ K}$ đến trạng thái có $V_2 = 3\\text{ L}$. Nhiệt độ $T_2$ là",
+          "options": [
+            "$450\\text{ K}$.",
+            "$600\\text{ K}$.",
+            "$200\\text{ K}$.",
+            "$400\\text{ K}$."
+          ],
+          "image": ""
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Bài tập đồ thị chất khí",
+          "question": "Có 1g khí Heli thực hiện một chu trình 1-2-3-4-1 được biểu diễn trên giãn đồ V-T.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Quá trình 4 đến 1 là quá trình đẳng tích."
+            },
+            {
+              "id": "b",
+              "text": "Chu trình có 2 quá trình đẳng nhiệt, 01 quá trình đẳng tích và 1 quá trình đẳng áp."
+            },
+            {
+              "id": "c",
+              "text": "Nếu cho $R=0,082\\frac{atm.l}{mol.K}$ thì áp suất tại trạng thái 1 là 12,3 atm"
+            },
+            {
+              "id": "d",
+              "text": "Thể tích của trạng thái 4 là 2 lít"
+            }
+          ],
+          "image": ""
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "topic": "Định luật Boyle",
+          "question": "Một quả bóng có dung tích 2,5 lít. Người ta bơm 45 lần không khí ở áp suất 10$^{5}$ Pa vào bóng. Mỗi lần bơm được 125 cm$^{3}$ không khí. Coi quả bóng trước khi bơm không có không khí và trong khi bơm nhiệt độ không khí không thay đổi.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Định luật Boyle được áp dụng cho quá trình biến đổi trạng thái này."
+            },
+            {
+              "id": "b",
+              "text": "Sau 45 lần bơm thể tích không khí người ta đã đưa vào quả bóng là 5565 cm$^{3}$."
+            },
+            {
+              "id": "c",
+              "text": "Sau khi bơm cả thể tích và áp suất không khí trong quả bóng đều thay đổi."
+            },
+            {
+              "id": "d",
+              "text": "Sau 45 lần bơm , áp suất cuối cùng của khối khí là 2,6. 10$^{5}$ Pa"
+            }
+          ],
+          "image": "assets/vatly12/v12c2_efa946_28363887f6.jpg"
+        },
+        {
+          "id": 3,
+          "level": "Hiểu",
+          "topic": "Quá trình đẳng tích",
+          "question": "Hãy xem xét một chai nước ngọt đóng kín. Khi chai nước ngọt được đặt trong tủ lạnh, nhiệt độ của nó giảm đi. Hãy nhận định đúng sai cho các khẳng định sau đây liên quan đến quá trình đẳng tích này:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Áp suất trong chai giảm khi nhiệt độ giảm."
+            },
+            {
+              "id": "b",
+              "text": "Thể tích của chai thay đổi khi nhiệt độ thay đổi."
+            },
+            {
+              "id": "c",
+              "text": "Số mol khí CO2 hòa tan trong nước ngọt giảm khi nhiệt độ giảm."
+            },
+            {
+              "id": "d",
+              "text": "Quá trình này có thể được coi là một quá trình đẳng tích."
+            }
+          ],
+          "image": ""
+        },
+        {
+          "id": 4,
+          "level": "Vận dụng",
+          "topic": "Bài tập khí lí tưởng",
+          "question": "Trong một nhà máy điều chế khí oxi và chiết sang các bình , người ta bơm khí oxi ở điều kiện chuẩn vào một bình có thể tích 5000 lít. Sau 30 phút thì bình chứa đầy khí ở nhiệt độ 24°C và áp suất 765 mmHg. Coi quá trình bơm diễn ra một cách đều đặn.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Ở điều kiện tiêu chuẩn ta có áp suất $760 mmHg$ và thể tích là $4m^{3}.$"
+            },
+            {
+              "id": "b",
+              "text": "Khối lượng riêng của khí trong bình sau khi bơm được xác định bởi biểu thức $\\rho_{2}=\\frac{\\rho_{1}T_{1}p_{2}}{T_{2}p_{1}}$."
+            },
+            {
+              "id": "c",
+              "text": "Khối lượng khí bơm vào bình sau nửa giờ là $4{,}96779\\text{ kg}$."
+            },
+            {
+              "id": "d",
+              "text": "Khối lượng khí bơm vào bình sau mỗi giây là $3{,}3154\\cdot 10^{-3}\\text{ kg}$."
+            }
+          ],
+          "image": "assets/vatly12/v12c2_5a647d_e84e32bc2a.png"
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "level": "Nhận biết",
+          "topic": "Bài tập đồ thị chất khí",
+          "question": "Cho đồ thị biến đổi trạng thái của một lượng khí lí tưởng từ 1 đến 2. Hỏi nhiệt độ T$_{2}$ bằng bao nhiêu khi nhiệt độ T$_{1}$ =300K?",
+          "image": "assets/vatly12/svg/l14_sa1_pv.svg?v=1798279507"
+        },
+        {
+          "id": 2,
+          "level": "Nhận biết",
+          "topic": "Bài tập đồ thị chất khí",
+          "question": "Dựa vào đồ thị $p - V$ (1 $\\to$ 2 đẳng nhiệt ở $T_1 = 300\\text{ K}$ với $p_1 = 1\\text{ atm}, V_1 = 2\\text{ lít}$; 2 $\\to$ 3 đẳng áp ở $p_2 = 2\\text{ atm}$ tới $V_3 = 1{,}5\\text{ lít}$), hãy tính nhiệt độ $T_3$ tại trạng thái 3 theo đơn vị Kelvin (K).",
+          "image": "assets/vatly12/svg/l14_sa2_pv.svg?v=1798279507"
+        },
+        {
+          "id": 3,
+          "level": "Hiểu",
+          "topic": "Bài tập đồ thị chất khí",
+          "question": "Một lượng khí lí tưởng biến đổi đẳng áp ở áp suất $p = 1\\text{ atm}$ từ trạng thái 1 có thể tích $V_1 = 1{,}5\\text{ m}^3$, nhiệt độ $T_1 = 300\\text{ K}$ sang trạng thái 3 có nhiệt độ $T_3 = 440\\text{ K}$. Tính thể tích $V_3$ theo đơn vị $\\text{m}^3$ (làm tròn đến 1 chữ số sau dấu phẩy thập phân).",
+          "image": ""
+        },
+        {
+          "id": 4,
+          "level": "Hiểu",
+          "topic": "Mô hình động học chất khí",
+          "question": "Một bình kín chứa $11{,}61\\cdot 10^{23}$ phân tử khí Nitrogen ($M = 28\\text{ g/mol}$, $N_A = 6{,}02\\cdot 10^{23}\\text{ mol}^{-1}$). Khối lượng khí Nitrogen trong bình là bao nhiêu gam (làm tròn đến phần nguyên)?",
+          "image": ""
+        },
+        {
+          "id": 5,
+          "level": "Vận dụng",
+          "topic": "Bài tập đồ thị chất khí",
+          "question": "Một mol khí lí tưởng thực hiện chu trình 1 – 2 – 3 – 4\n(Hình vẽ). Biết V$_{3}$ = 5 lít\nTích số $V_{2}.V_{4}$ là bao nhiêu?",
+          "image": "assets/vatly12/v12c2_1d9d16_25da12eb0b.png"
+        },
+        {
+          "id": 6,
+          "level": "Vận dụng",
+          "topic": "Bài tập đồ thị chất khí",
+          "question": "Một khối khí thực hiện 2 quá trình như hình vẽ. Cho p$_{o}$= 10$^{5}$ Pa, T$_{o}$ = 300K và $V_{1}=1 lít.$ Nhiệt độ tại trạng thái 4 bao nhiêu độ C?",
+          "image": "assets/vatly12/v12c2_1d9d16_d0d3a88737.png"
+        }
+      ]
+    },
+    "homework": {
+      "essay": [
+        {
+          "title": "Bài tập về nhà 1",
+          "description": "Trên đồ thị $(V - T)$, hai đường đẳng áp $(p_1)$ và $(p_2)$ đều đi qua gốc tọa độ $O$, đường $(p_1)$ nằm phía trên (dốc hơn) đường $(p_2)$. So sánh hai áp suất $p_1$ và $p_2$.",
+          "hint": "Kẻ T = const: đường nằm trên có V lớn hơn => áp suất nhỏ hơn."
+        },
+        {
+          "title": "Bài tập về nhà 2",
+          "description": "Một chu trình trên đồ thị $(p-V)$ gồm $(1)\\to(2)$ đẳng tích tăng $p$ từ $p_0$ lên $3p_0$ ở $V_0$; $(2)\\to(3)$ đẳng áp giãn ra $2V_0$; $(3)\\to(4)$ đẳng tích giảm $p$ xuống $p_0$; $(4)\\to(1)$ đẳng áp về $V_0$. Tính công sinh ra theo $p_0 V_0$.",
+          "hint": "Hình chữ nhật cạnh 2p0 và V0."
+        }
+      ],
+      "exam": {
+        "title": "BTVN Trắc nghiệm mở rộng — Bài 14: Bài tập về đồ thị chất khí (28 câu — 50 phút)",
+        "time_limit_minutes": 50,
+        "mcq_points_per_question": 0.25,
+        "tf_points_per_question": 1,
+        "short_points_per_question": 0.25,
+        "mcq_questions": [
+          {
+            "id": 1,
+            "level": "Nhận biết",
+            "topic": "Bài tập đồ thị chất khí",
+            "question": "Hai quá trình biến đổi khí liên tiếp cho như hình vẽ. Mô tả đúng về hai quá trình là",
+            "options": [
+              "nung nóng đẳng tích sau đó dãn đẳng áp.",
+              "nung nóng đẳng tích sau đó nén đẳng áp.",
+              "nung nóng đẳng áp sau đó dãn đẳng nhiệt.",
+              "nung nóng đẳng áp sau đó nén đẳng nhiệt."
+            ],
+            "image": "assets/vatly12/v12c2_1d9d16_b36c9a4df8.png"
+          },
+          {
+            "id": 2,
+            "level": "Nhận biết",
+            "topic": "Bài tập đồ thị chất khí",
+            "question": "Đồ thị không phải là đường đẳng nhiệt là",
+            "options": [
+              "hình 1",
+              "hình 3",
+              "hình 2",
+              "hình 4 Hình 2 là đẳng áp"
+            ],
+            "image": "assets/vatly12/v12c2_1d9d16_1f90a93a4f.png"
+          },
+          {
+            "id": 3,
+            "level": "Nhận biết",
+            "topic": "Bài tập đồ thị chất khí",
+            "question": "Trong đồ thị (p,T), nếu thể tích giảm, đường đẳng tích sẽ",
+            "options": [
+              "di chuyển lên trên",
+              "di chuyển xuống dưới",
+              "di chuyển về phía bên trái",
+              "di chuyển về phía bên phải"
+            ],
+            "image": ""
+          },
+          {
+            "id": 4,
+            "level": "Nhận biết",
+            "topic": "Bài tập đồ thị chất khí",
+            "question": "Trong đồ thị (p,T), nếu thể tích tăng, đường đẳng tích sẽ",
+            "options": [
+              "di chuyển lên trên",
+              "di chuyển xuống dưới",
+              "di chuyển về phía bên trái",
+              "di chuyển về phía bên phải"
+            ],
+            "image": ""
+          },
+          {
+            "id": 5,
+            "level": "Nhận biết",
+            "topic": "Bài tập đồ thị chất khí",
+            "question": "Trong đồ thị (p, V), khí lý tưởng chuyển từ trạng thái ( $p_{1},V_{1}$ ) sang trạng thái ( $p_{2},V_{2}$ ) rồi sang trạng thái (p3, V3). Quá trình từ (p1, V1) sang (p2, V2) là đẳng nhiệt ở nhiệt độ T1, và từ (p2, V2) sang (p3, V3) là đẳng nhiệt ở nhiệt độ T2. Nếu T1 > T2, mối quan hệ đúng là",
+            "options": [
+              "đường đẳng nhiệt T1 nằm trên đường đẳng nhiệt T2",
+              "đường đẳng nhiệt T1 nằm dưới đường đẳng nhiệt T2",
+              "đường đẳng nhiệt T1 và T2 trùng nhau",
+              "đường đẳng nhiệt T1 nằm về phía bên trái đường đẳng nhiệt T2"
+            ],
+            "image": ""
+          },
+          {
+            "id": 6,
+            "level": "Nhận biết",
+            "topic": "Bài tập đồ thị chất khí",
+            "question": "Trong đồ thị (V,T), nếu áp suất giảm, đường đẳng áp sẽ",
+            "options": [
+              "di chuyển lên trên",
+              "di chuyển xuống dưới",
+              "di chuyển về phía bên trái",
+              "di chuyển về phía bên phải"
+            ],
+            "image": ""
+          },
+          {
+            "id": 7,
+            "level": "Nhận biết",
+            "topic": "Bài tập đồ thị chất khí",
+            "question": "Cho đồ thị biến đổi trạng thái của một khối khí lí tưởng xác định, từ trạng thái 1 đến trạng thái 2. Đồ thị của hình tương ứng với đồ thị bên biểu diễn đúng quá trình biến đổi trạng thái của khối khí này là",
+            "options": [
+              "Hình 4.",
+              "Hình 3.",
+              "Hình 1.",
+              "Hình 2."
+            ],
+            "image": "assets/vatly12/v12c2_1d9d16_87512e8b86.png"
+          },
+          {
+            "id": 8,
+            "level": "Hiểu",
+            "topic": "Phương trình trạng thái KLT",
+            "question": "Xét một khối khí lí tưởng xác định. Khi thể tích khối khí giảm một nửa, thì mật độ phân tử khí",
+            "options": [
+              "vẫn không đổi.",
+              "giảm còn một nửa.",
+              "tăng gấp đôi.",
+              "tăng gấp bốn lần."
+            ],
+            "image": ""
+          },
+          {
+            "id": 9,
+            "level": "Hiểu",
+            "topic": "Phương trình trạng thái KLT",
+            "question": "Một khối khí có thể tích giảm và nhiệt độ tăng thì áp suất của khối khí sẽ",
+            "options": [
+              "không đổi.",
+              "tăng.",
+              "giảm.",
+              "giảm tới giá trị nhỏ nhất rồi tăng."
+            ],
+            "image": ""
+          },
+          {
+            "id": 10,
+            "level": "Hiểu",
+            "topic": "Bài tập khí lí tưởng",
+            "question": "Trong các quá trình biến đổi trạng thái của một khối lượng khí nhất định, quá trình nào là đẳng áp?",
+            "options": [
+              "Tích của áp suất và thể tích không đổi.",
+              "Thể tích tỉ lệ thuận với nhiệt độ tuyệt đối.",
+              "Thể tích tỉ lệ nghịch với áp suất.",
+              "Nhiệt độ tỉ lệ thuận với áp suất."
+            ],
+            "image": ""
+          },
+          {
+            "id": 11,
+            "level": "Hiểu",
+            "topic": "Phương trình trạng thái KLT",
+            "question": "Có bao nhiêu mol khí nitơ trong một bình kín có dung tích 0,75 lít ở 26 $^{o}$C và ở áp suất 760 mmHg. Biết R = 0,082 atm.lít/mol.K.",
+            "options": [
+              "0,02mol.",
+              "0,03mol.",
+              "0,04mol.",
+              "0,05mol."
+            ],
+            "image": ""
+          },
+          {
+            "id": 12,
+            "level": "Hiểu",
+            "topic": "Mô hình động học chất khí",
+            "question": "Với một lượng khí không đổi, áp suất của khí càng lớn thì thể tích của khí sẽ có xu hướng",
+            "options": [
+              "giảm đi",
+              "tăng lên",
+              "không thay đổi",
+              "thay đổi không đáng kể"
+            ],
+            "image": ""
+          },
+          {
+            "id": 13,
+            "level": "Hiểu",
+            "topic": "Phương trình trạng thái KLT",
+            "question": "Một bình chứa một chất khí được nén ở nhiệt độ 27 $^{o}$C và áp suất 40 atm. Nếu nhiệt độ trong bình giảm xuống 12 $^{o}$C và một nửa lượng khí thoát ra khỏi bình thì áp suất khí sẽ bằng",
+            "options": [
+              "40 atm",
+              "19 atm",
+              "38 atm",
+              "17,8 atm"
+            ],
+            "image": ""
+          },
+          {
+            "id": 14,
+            "level": "Vận dụng",
+            "topic": "Bài tập đồ thị chất khí",
+            "question": "Đồ thị biểu diễn đúng định luật Boyle đối với lượng khí xác định ở hai nhiệt độ khác nhau với T$_{2}$ > T$_{1}$?",
+            "options": [
+              "hình 3",
+              "hình 4",
+              "hình 2",
+              "hình 1"
+            ],
+            "image": "assets/vatly12/v12c2_1d9d16_c74beb491f.png"
+          },
+          {
+            "id": 15,
+            "level": "Vận dụng",
+            "topic": "Bài tập đồ thị chất khí",
+            "question": "Một khối khí thay đổi trạng thái như đồ thị biểu diễn ở hình vẽ câu hỏi trên. Trạng thái cuối cùng của khí (3) có các thông số trạng thái là:",
+            "options": [
+              "p$_{0}$; 2V$_{0}$; T$_{0}$",
+              "p$_{0}$; V$_{0}$; 2T$_{0}$",
+              "p$_{0}$; 2V$_{0}$; 2T$_{0}$",
+              "2p$_{0}$; 2V$_{0}$; 2T$_{0}$"
+            ],
+            "image": "assets/vatly12/v12c2_1d9d16_5853de6963.png"
+          },
+          {
+            "id": 16,
+            "level": "Vận dụng",
+            "topic": "Bài tập đồ thị chất khí",
+            "question": "Trong đồ thị (V, T), khí lý tưởng chuyển từ trạng thái (V1, T1) sang trạng thái (V2, T2) rồi sang trạng thái (V3, T3). Biết rằng quá trình từ (V1, T1) sang (V2, T2) là đẳng áp và từ (V2, T2) sang (V3, T3) là đẳng tích. Biểu thức đúng là",
+            "options": [
+              "V1/T1 = V2/T2 và p2/T2 = p3/T3",
+              "V1/T1 = V2/T2 và p2 = p3",
+              "V1/T1 = V2/T2 và V2/p2 = V3/p3",
+              "V1/p1 = V2/p2 và V2 = V3"
+            ],
+            "image": ""
+          },
+          {
+            "id": 17,
+            "level": "Vận dụng",
+            "topic": "Bài tập đồ thị chất khí",
+            "question": "Trong đồ thị (V,T), nếu áp suất tăng, đường đẳng áp sẽ",
+            "options": [
+              "di chuyển lên trên",
+              "di chuyển xuống dưới",
+              "di chuyển về phía bên trái",
+              "di chuyển về phía bên phải"
+            ],
+            "image": ""
+          },
+          {
+            "id": 18,
+            "level": "Vận dụng",
+            "topic": "Bài tập đồ thị chất khí",
+            "question": "Trong đồ thị (p, V), khí lý tưởng chuyển từ trạng thái $\\left(p_{1},V_{1}\\right)$ sang trạng thái (p2, V2) rồi sang trạng thái ( $p_{3},V_{3}$ ). Biết rằng quá trình từ $\\left(p_{1},V_{1}\\right)$ sang ( $p_{2},V_{2}$ ) là đẳng nhiệt và từ ( $p_{2},V_{2}$ ) sang ( $p_{3},V_{3}$ ) là đẳng áp. Biểu thức đúng là",
+            "options": [
+              "$p_{1},V_{1}=p_{2},V_{2}vàV_{2}/T_{2}=V_{3}/T_{3}$",
+              "$p_{1},V_{1}=p_{2},V_{2}vàp_{2}V_{2}=p_{3}V_{3}$",
+              "$p_{1},V_{1}=p_{3}V_{3}vàV_{1}/T_{1}=V_{3}/T_{3}$",
+              "$p_{1},V_{1}=p_{2},V_{2}vàp_{2}V_{3}=p_{3}V_{2}$"
+            ],
+            "image": ""
+          }
+        ],
+        "true_false_questions": [
+          {
+            "id": 1,
+            "level": "Nhận biết",
+            "topic": "Bài tập khí lí tưởng",
+            "question": "Một chiếc xe tải vượt qua sa mạc Sahara. Chuyến đi bắt đầu vào sáng sớm khi nhiệt độ là 3,0°C. Thể tích khí chứa trong mỗi lốp xe là 1,50 m³ và áp suất trong các lốp xe là 3,42. 10$^{5}$ Pa. Coi khí trong lốp xe có nhiệt độ như ngoài trời, không thoát ra ngoài và thể tích lốp không thay đổi. Đến giữa trưa, nhiệt độ tăng lên đến 42°C.",
+            "items": [
+              {
+                "id": "a",
+                "text": "Các phân tử khí trong lốp xe chuyển động liên tục và va chạm với thành lốp xe gây ra áp suất lên thành lốp."
+              },
+              {
+                "id": "b",
+                "text": "Sáng sớm, trong mỗi lốp xe có 194 mol khí."
+              },
+              {
+                "id": "c",
+                "text": "Khi đến giữa trưa, áp suất trong lốp là 4,2.10$^{5}$ Pa."
+              },
+              {
+                "id": "d",
+                "text": "Từ sáng sớm cho đến giữa trưa, độ tăng động năng tịnh tiến trung bình của một phân tử không khí là 7,3.10$^{-21}$J."
+              }
+            ],
+            "image": "assets/vatly12/v12c2_5a647d_b7d7f6e7e0.jpg"
+          },
+          {
+            "id": 2,
+            "level": "Nhận biết",
+            "topic": "Bài tập khí lí tưởng",
+            "question": "Một lốp ô tô được bơm căng không khí ở 27,0 °C. Áp suất ban đầu của khí ở áp suất khí quyển bình thường là 1,013.10$^{5}$ Pa. Trong quá trình bơm, không khí vào trong lốp bị nén lại và giảm 80,0% thể tích ban đầu (khi không khí còn ở bên ngoài lốp), nhiệt độ khí trong lốp tăng lên đến 40,0 °C.",
+            "items": [
+              {
+                "id": "a",
+                "text": "Tỉ số giữa thể tích khí sau khi đưa vào trong lốp và thể tích khí khi ở ngoài lốp là 0,3."
+              },
+              {
+                "id": "b",
+                "text": "Áp suất khí trong lốp là 4,25.10$^{5}$ Pa."
+              },
+              {
+                "id": "c",
+                "text": "Sau khi ô tô chạy ở tốc độ cao, nhiệt độ không khí trong lốp tăng đến 75,0 °C và thể tích khí bên trong lốp tăng bằng 102% thể tích khi lốp ở 40,0 °C. Áp suất mới của khí trong lốp là 4,76.10$^{5}$ Pa."
+              },
+              {
+                "id": "d",
+                "text": "Biết phần lốp tiếp xúc với mặt đường có dạng hình chữ nhật, diện tích 205 cm$^{2}$. Áp lực lốp xe lên mặt đường cỡ 2000 N."
+              }
+            ],
+            "image": "assets/vatly12/v12c2_5a647d_f3028ab201.jpg"
+          },
+          {
+            "id": 3,
+            "level": "Hiểu",
+            "topic": "Bài tập khí lí tưởng",
+            "question": "Quả bóng thời tiết hay còn gọi là bóng thám không, là một công cụ quan trọng trong việc thu thập dữ liệu khí tượng phục vụ dự báo thời tiết.",
+            "items": [
+              {
+                "id": "a",
+                "text": "Bóng thường được bơm khí hiếm nhẹ hơn không khí, nhờ đó có thể bay lên các tầng không khí khác nhau để thu thập thông tin về nhiệt độ, độ ẩm, áp suất, tốc độ gió…"
+              },
+              {
+                "id": "b",
+                "text": "Bóng thám không thường chỉ bay tới độ cao khoảng 30km đến 40km là bị vỡ do áp suất trong bóng lớn hơn áp suất không khí bên ngoài, chênh lệch này vượt giới hạn của bóng."
+              },
+              {
+                "id": "c",
+                "text": "Một quả bóng thời tiết được thả vào không gian, khí trong nó có thể tích 15,8 m$^{3}$ và áp suất ban đầu bằng 105 000 Pa và nhiệt độ là 27 °C. Quả bóng thời tiết sẽ bị nổ ở áp suất 27640 Pa, thể tích tăng tới 39,5 m$^{3}$và tại đó, nhiệt độ của khí gần bằng - 70$^{0}$C."
+              },
+              {
+                "id": "d",
+                "text": "Người ta muốn chế tạo một bóng thám không có thể tăng bán kính lên tới 15 m, khi bay ở tầng khí quyển có áp suất 0,3.10$^{5}$ Pa và nhiệt độ 200 K. Bóng được bơm ở áp suất 1,02.10$^{5}$ Pa và nhiệt độ 300 K. Khi vừa bơm xong bán kính của bóng là 10,4m."
+              }
+            ],
+            "image": "assets/vatly12/v12c2_5a647d_403853b407.png"
+          },
+          {
+            "id": 4,
+            "level": "Vận dụng",
+            "topic": "Định luật Boyle",
+            "question": "Một quả bóng da có dung tích 2,0 lít chứa không khí ở áp suất 8.10$^{5}$ Pa . Người ta bơm không khí ở áp suất 10$^{5}$Pa vào bóng. Mỗi lần bơm được 160cm$^{3}$ không khí.",
+            "items": [
+              {
+                "id": "a",
+                "text": "Thể tích của không khí trong quả bóng sau 40 lần bơm là 10 lít"
+              },
+              {
+                "id": "b",
+                "text": "Trong thời gian bơm, nhiệt độ của không khí không đổi nên có thể áp dụng định luật Boyle"
+              },
+              {
+                "id": "c",
+                "text": "Áp suất của không khí trong quả bóng sau 40 lần bơm là 2,8.10$^{5}$ Pa"
+              },
+              {
+                "id": "d",
+                "text": "Để bơm không khí có áp suất 4.10$^{5}$ Pa vào bóng thì cần phải bơm 30 lần"
+              }
+            ],
+            "image": "assets/vatly12/v12c2_efa946_5df21f38b2.png"
+          }
+        ],
+        "short_answer_questions": [
+          {
+            "id": 101,
+            "level": "Nhận biết",
+            "topic": "Phương trình trạng thái KLT",
+            "question": "Lấy $R = 8{,}31\\text{ J/(mol}\\cdot\\text{K)}$. Áp suất của $2\\text{ mol}$ khí lí tưởng ở $300\\text{ K}$ trong bình dung tích $25$ lít bằng bao nhiêu $\\text{kPa}$?",
+            "image": ""
+          },
+          {
+            "id": 102,
+            "level": "Nhận biết",
+            "topic": "Mô hình động học chất khí",
+            "question": "Khối lượng mol của khí nitrogen là $28\\text{ g/mol}$. Khối lượng của $0{,}25\\text{ mol}$ khí nitrogen bằng bao nhiêu $\\text{g}$?",
+            "image": ""
+          },
+          {
+            "id": 103,
+            "level": "Hiểu",
+            "topic": "Bài tập khí lí tưởng",
+            "question": "Một chất khí có khối lượng riêng $0{,}9\\text{ kg/m}^3$, trung bình của bình phương tốc độ phân tử là $2\\cdot 10^5\\text{ m}^2/\\text{s}^2$. Áp suất của khí bằng bao nhiêu $\\text{kPa}$?",
+            "image": ""
+          },
+          {
+            "id": 104,
+            "level": "Hiểu",
+            "topic": "Mô hình động học chất khí",
+            "question": "Trong một bình kín có $3{,}01\\cdot 10^{23}$ phân tử khí, lấy $N_A = 6{,}02\\cdot 10^{23}\\text{ mol}^{-1}$. Số mol khí trong bình bằng bao nhiêu $\\text{mol}$?",
+            "image": ""
+          },
+          {
+            "id": 105,
+            "level": "Vận dụng",
+            "topic": "Quá trình đẳng tích",
+            "question": "Bình kín chứa khí ở $27\\,^\\circ\\text{C}$ và áp suất $1{,}5\\text{ atm}$. Van an toàn mở khi áp suất đạt $3{,}5\\text{ atm}$. Van bắt đầu mở khi nhiệt độ khí bằng bao nhiêu $^\\circ\\text{C}$?",
+            "image": ""
+          },
+          {
+            "id": 106,
+            "level": "Vận dụng",
+            "topic": "Phương trình trạng thái KLT",
+            "question": "Khí trong xilanh có áp suất $1\\text{ atm}$, thể tích $4$ lít, nhiệt độ $300\\text{ K}$. Khi áp suất là $2{,}5\\text{ atm}$ và nhiệt độ $360\\text{ K}$ thì thể tích khí bằng bao nhiêu lít?",
+            "image": ""
+          }
+        ]
+      }
+    }
+  },
+  "media": {
+    "video_url": "assets/videos/vatly12/bai_14.mp4",
+    "video_title": "Video Bài giảng Lý thuyết — Bài 14: Bài tập về đồ thị chất khí",
+    "duration_min": 2,
+    "is_ai_video": true,
+    "video_visible": true
+  },
+  "pass_score": 7.5
+}

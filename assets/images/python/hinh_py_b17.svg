@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 370" width="100%" height="100%" role="img" aria-label="BẢN ĐỒ TỔNG HỢP 5 CHƯƠNG — KHÓA HỌC LẬP TRÌNH PYTHON CƠ BẢN">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1326"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="emGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#059669" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="ambGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="roseGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#e11d48" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="vioGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#334155" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#1e293b" stop-opacity="0.12"/>
+    </linearGradient>
+    <marker id="arrSky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrEm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34d399"/>
+    </marker>
+    <marker id="arrAmb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrRose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#fb7185"/>
+    </marker>
+    <marker id="arrSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+  <rect x="2" y="2" width="896" height="366" rx="18" fill="url(#bgGrad)" stroke="#1e293b" stroke-width="2"/>
+  <rect x="2" y="2" width="896" height="58" rx="18" fill="#111c33"/>
+  <rect x="2" y="42" width="896" height="18" fill="#111c33"/>
+  <line x1="2" y1="60" x2="898" y2="60" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="450" y="29" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="17.5" font-weight="800" fill="#f8fafc" letter-spacing="0.6">BẢN ĐỒ TỔNG HỢP 5 CHƯƠNG — KHÓA HỌC LẬP TRÌNH PYTHON CƠ BẢN</text>
+  <text x="450" y="49" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="500" fill="#94a3b8">Hệ thống hóa trọn vẹn 17 bài học từ cú pháp nền tảng đến tư duy hàm, gỡ lỗi và giải quyết bài toán thực tế</text>
+  
+    <!-- Central hub -->
+    <rect x="330" y="172" width="240" height="74" rx="16" fill="url(#skyGrad)" stroke="#38bdf8" stroke-width="2.2"/>
+    <text x="450" y="204" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="800" fill="#ffffff">PYTHON CƠ BẢN</text>
+    <text x="450" y="228" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#7dd3fc">17 Bài học • 5 Chương</text>
+
+    <!-- Chapter 1 (Top Left) -->
+    <rect x="28" y="76" width="258" height="80" rx="12" fill="#0d162a" stroke="#334155" stroke-width="1.6"/>
+    <text x="157" y="100" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="800" fill="#38bdf8">CHƯƠNG 1 (Bài 01 – 03)</text>
+    <text x="157" y="122" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#f8fafc">Nền tảng, Biến, Lệnh gán</text>
+    <text x="157" y="142" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="11" font-weight="600" fill="#94a3b8">int, float, str, bool • input/print</text>
+    <line x1="286" y1="134" x2="344" y2="172" stroke="#38bdf8" stroke-width="2.2" marker-end="url(#arrSky)"/>
+
+    <!-- Chapter 2 (Top Right) -->
+    <rect x="614" y="76" width="258" height="80" rx="12" fill="#0d162a" stroke="#334155" stroke-width="1.6"/>
+    <text x="743" y="100" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="800" fill="#38bdf8">CHƯƠNG 2 (Bài 04 – 06)</text>
+    <text x="743" y="122" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#f8fafc">Cấu trúc điều khiển</text>
+    <text x="743" y="142" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="12" font-weight="600" fill="#94a3b8">if-elif-else • for range() • while</text>
+    <line x1="614" y1="134" x2="556" y2="172" stroke="#38bdf8" stroke-width="2.2" marker-end="url(#arrSky)"/>
+
+    <!-- Chapter 3 (Bottom Left) -->
+    <rect x="28" y="266" width="258" height="82" rx="12" fill="#0d162a" stroke="#334155" stroke-width="1.6"/>
+    <text x="157" y="290" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="800" fill="#38bdf8">CHƯƠNG 3 (Bài 07 – 10)</text>
+    <text x="157" y="312" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#f8fafc">Danh sách &amp; Xâu kí tự</text>
+    <text x="157" y="332" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="10.5" font-weight="600" fill="#94a3b8">list, append, pop • str, find, split, join</text>
+    <line x1="286" y1="286" x2="344" y2="246" stroke="#38bdf8" stroke-width="2.2" marker-end="url(#arrSky)"/>
+
+    <!-- Chapter 4 (Bottom Center) -->
+    <rect x="316" y="276" width="268" height="72" rx="12" fill="#0d162a" stroke="#334155" stroke-width="1.6"/>
+    <text x="450" y="300" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="800" fill="#38bdf8">CHƯƠNG 4 (Bài 11 – 13)</text>
+    <text x="450" y="321" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#f8fafc">Hàm, Tham số &amp; Phạm vi biến</text>
+    <text x="450" y="339" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="11" font-weight="600" fill="#94a3b8">def, return • local / global</text>
+    <line x1="450" y1="276" x2="450" y2="250" stroke="#94a3b8" stroke-width="2.2" marker-end="url(#arrSlate)"/>
+
+    <!-- Chapter 5 (Bottom Right) -->
+    <rect x="614" y="266" width="258" height="82" rx="12" fill="#0d162a" stroke="#334155" stroke-width="1.6"/>
+    <text x="743" y="290" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="800" fill="#38bdf8">CHƯƠNG 5 (Bài 14 – 17)</text>
+    <text x="743" y="312" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#f8fafc">Gỡ lỗi, Kiểm thử &amp; Tổng hợp</text>
+    <text x="743" y="332" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="12.5" font-weight="600" fill="#94a3b8">Syntax / Runtime / Logic • Debug</text>
+    <line x1="614" y1="286" x2="556" y2="246" stroke="#38bdf8" stroke-width="2.2" marker-end="url(#arrSky)"/>
+    
+</svg>

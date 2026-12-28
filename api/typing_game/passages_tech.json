@@ -1,0 +1,36 @@
+{
+  "status": "success",
+  "category": "tech",
+  "passages": [
+    {
+      "id": "tech_4",
+      "title": "Cấu Trúc Dữ Liệu & Giải Thuật",
+      "category": "tech",
+      "text": "Cấu trúc dữ liệu và giải thuật là nền móng của khoa học máy tính. Tối ưu hóa độ phức tạp thời gian và không gian giúp hệ thống xử lý hàng tỷ giao dịch mượt mà trong nháy mắt."
+    },
+    {
+      "id": "tech_3",
+      "title": "Bảo Mật & An Toàn Số",
+      "category": "tech",
+      "text": "Trong không gian mạng kết nối toàn cầu, an toàn thông tin và bảo mật dữ liệu là ưu tiên hàng đầu. Một lập trình viên giỏi luôn đặt sự tin cậy và quyền riêng tư của người dùng lên trên hết."
+    },
+    {
+      "id": "tech_2",
+      "title": "Nghệ Thuật Lập Trình",
+      "category": "tech",
+      "text": "Lập trình không chỉ là việc gõ các dòng mã lệnh, mà là nghệ thuật biến những ý tưởng trừu tượng thành sản phẩm hữu ích giải quyết bài toán thực tế của hàng triệu người dùng."
+    },
+    {
+      "id": "tech_5",
+      "title": "Điện Toán Đám Mây",
+      "category": "tech",
+      "text": "Điện toán đám mây cho phép truy cập tài nguyên máy tính linh hoạt mọi lúc mọi nơi. Khả năng mở rộng quy mô tức thì giúp các startup công nghệ tăng tốc đột phá không giới hạn."
+    },
+    {
+      "id": "tech_1",
+      "title": "Trí Tuệ Nhân Tạo & Tương Lai",
+      "category": "tech",
+      "text": "Trí tuệ nhân tạo đang tái định hình mọi lĩnh vực từ y tế, giáo dục đến kỹ thuật phần mềm. Nắm vững tư duy thuật toán và lập trình sẽ là chìa khóa vàng giúp thế hệ trẻ kiến tạo tương lai số."
+    }
+  ]
+}

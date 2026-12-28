@@ -1,0 +1,543 @@
+{
+  "id": 10,
+  "grade": "",
+  "source": "Tin học 5 - KNTT (Chủ đề F - Bài 14)",
+  "category": "Chương 3: Biến, Sự kiện & Dự án Game",
+  "title": "Dự án thực hành sáng tạo: Lập trình trò chơi hoàn chỉnh",
+  "subtitle": "Tích hợp toàn diện: Điều khiển, Vòng lặp, Rẽ nhánh, Biến số, Âm thanh và Hiệu ứng kết thúc game",
+  "objectives": {
+    "knowledge": [
+      "Tổng hợp và vận dụng toàn diện kiến thức Scratch từ lớp 3 đến lớp 5 vào một sản phẩm thực tế.",
+      "Nắm được quy trình 4 bước thiết kế dự án: Ý tưởng -> Thiết kế kịch bản -> Lập trình khối lệnh -> Kiểm thử & Tối ưu.",
+      "Hiểu cách phối hợp hoạt động nhịp nhàng giữa nhiều nhân vật trên sân khấu bằng thông điệp (Broadcast)."
+    ],
+    "skills": [
+      "Xây dựng được một trò chơi tương tác hoàn chỉnh (ví dụ: Hứng táo rơi / Mèo bắt chuột / Né thiên thạch).",
+      "Lập trình màn hình Bắt đầu (Start), quá trình Chơi (Play) và kết thúc Thắng/Thua (Game Over).",
+      "Tìm và sửa các lỗi logic phát sinh trong quá trình vận hành trò chơi phức tạp."
+    ],
+    "attitude": [
+      "Tự tin vào năng lực sáng tạo công nghệ và làm chủ sản phẩm số của bản thân.",
+      "Phát huy tinh thần chia sẻ dự án, tiếp thu góp ý để hoàn thiện sản phẩm ngày càng tốt hơn.",
+      "Nuôi dưỡng niềm đam mê trở thành nhà phát triển phần mềm và công nghệ tương lai."
+    ]
+  },
+  "theory_sections": [
+    {
+      "title": "1. Cấu trúc một dự án trò chơi hoàn chỉnh trong Scratch",
+      "content": "Một trò chơi chuyên nghiệp trong Scratch bao gồm 3 phần chính:\n1. Khởi tạo (Init): Thiết lập phông nền bắt đầu, đặt lại điểm số về 0, đưa nhân vật về vị trí ban đầu.\n2. Vòng lặp chính của Game (Main Loop): Liên tục nhận thao tác của người chơi, cập nhật vị trí chướng ngại vật/vật phẩm, kiểm tra va chạm.\n3. Kết thúc trò chơi (Game Over / Victory): Kiểm tra điều kiện thắng (đủ điểm) hoặc thua (hết máu, hết thời gian) để hiện bảng kết quả.",
+      "code_sample": "when green flag clicked\ngo to x: (0) y: (-140)\nforever\nset x to (mouse x)\nend"
+    },
+    {
+      "title": "2. Lập trình quả táo rơi ngẫu nhiên từ trên trời",
+      "content": "Để vật thể rơi liên tục một cách bất ngờ, ta sử dụng khối phép toán \"lấy ngẫu nhiên từ () đến ()\":\n- Đưa quả táo lên đỉnh sân khấu: y = 160, x = lấy ngẫu nhiên từ -200 đến 200.\n- Cho táo rơi xuống: Vòng lặp lặp lại cho đến khi y < -160, mỗi lần thay đổi y một lượng -5.\n- Khi rơi tới đáy hoặc chạm vào giỏ: Tự động trở về đỉnh để bắt đầu lượt rơi mới.",
+      "code_sample": "when green flag clicked\nchange [Điểm v] by (1)\nplay sound [Chomp v] until done"
+    }
+  ],
+  "practice": {
+    "code_samples": [
+      {
+        "title": "Mã nguồn minh họa 1: Chiếc giỏ di chuyển theo chuột",
+        "description": "Chiếc giỏ ở đáy sân khấu bám theo tọa độ chuột x của người chơi cực nhạy.",
+        "code": "when green flag clicked\ngo to x: (0) y: (-140)\nforever\nset x to (mouse x)\nend",
+        "output": "Chiếc giỏ liên tục trượt ngang theo con trỏ chuột của người chơi ở đáy màn hình."
+      },
+      {
+        "title": "Mã nguồn minh họa 2: Ăn táo ghi điểm và phát âm thanh",
+        "description": "Khi táo chạm giỏ, tăng 1 điểm, phát âm thanh Chomp rồi trở lại đỉnh.",
+        "code": "when green flag clicked\nchange [Điểm v] by (1)\nplay sound [Chomp v] until done\ngo to x: (pick random (-200) to (200)) y: (160)",
+        "output": "Mỗi khi hứng trúng táo, điểm tăng lên 1, tiếng nhai giòn vang lên và quả táo mới xuất hiện."
+      }
+    ],
+    "exercises": [
+      {
+        "level": "Mức 1 (Dễ)",
+        "title": "Lập trình thanh đỡ / giỏ hứng di chuyển",
+        "task": "Thêm nhân vật Bát/Giỏ (Bowl). Lập trình để giỏ luôn nằm ở y = -140 và di chuyển theo chuột hoặc phím mũi tên trái/phải.",
+        "hint": "Dùng vòng lặp liên tục chứa lệnh \"đặt x bằng (tọa độ x của con trỏ chuột)\"."
+      },
+      {
+        "level": "Mức 2 (Trung bình)",
+        "title": "Lập trình quả táo rơi từ trên đỉnh sân khấu",
+        "task": "Thêm nhân vật Quả táo (Apple). Lập trình cho táo xuất hiện ở y = 160 với x ngẫu nhiên, liên tục giảm y để rơi xuống.",
+        "hint": "Dùng khối \"thay đổi y một lượng (-7)\" bên trong vòng lặp."
+      },
+      {
+        "level": "Mức 3 (Vận dụng)",
+        "title": "Hoàn thiện trò chơi Hứng táo 10 điểm chiến thắng",
+        "task": "Kết hợp giỏ và quả táo: Khi táo chạm giỏ -> tăng 1 điểm, phát âm thanh và xuất hiện lại trên đỉnh. Nếu điểm đạt 10 thì hiện chữ \"CHIẾN THẮNG!\" và dừng trò chơi.",
+        "hint": "Kiểm tra va chạm bằng khối cảm biến \"đang chạm [Bowl v]?\", điều kiện thắng bằng khối Nếu [Điểm] >= 10."
+      }
+    ]
+  },
+  "exam": {
+    "title": "Kiểm tra kết thúc Dự án thực hành sáng tạo: Lập trình trò chơi hoàn chỉnh",
+    "duration_minutes": 15,
+    "pass_score": 7.5,
+    "checkpoint_points": 10,
+    "questions": [
+      {
+        "id": 18,
+        "question": "Việc chia sẻ dự án Scratch lên cộng đồng Scratch trực tuyến mang lại lợi ích gì cho học sinh?",
+        "options": [
+          "Tự động giải các bài tập toán trên lớp",
+          "Giúp giao lưu, nhận phản hồi góp ý từ bạn bè quốc tế và học hỏi các kỹ thuật lập trình sáng tạo mới",
+          "Không có lợi ích gì",
+          "Kiếm tiền trực tiếp trên mạng"
+        ]
+      },
+      {
+        "id": 10,
+        "question": "Khối lệnh 'xóa bản sao này' (delete this clone) có tác dụng gì?",
+        "options": [
+          "Hủy bỏ và giải phóng bản sao đó khi đã hoàn thành nhiệm vụ để tránh làm nặng bộ nhớ máy tính",
+          "Dừng chương trình",
+          "Xóa nhân vật gốc ban đầu",
+          "Xóa toàn bộ kịch bản"
+        ]
+      },
+      {
+        "id": 2,
+        "question": "Kịch bản dưới đây làm thanh đỡ / giỏ hứng của người chơi di chuyển như thế nào?",
+        "block_code": "when green flag clicked\nforever\nset x to (mouse x)\nend",
+        "options": [
+          "Thanh đỡ đứng yên bất động",
+          "Thanh đỡ chỉ di chuyển trượt ngang theo tọa độ con trỏ chuột trái phải trên màn hình",
+          "Thanh đỡ quay tròn tại chỗ",
+          "Thanh đỡ bay tự do khắp sân khấu"
+        ]
+      },
+      {
+        "id": 16,
+        "question": "Quan sát 4 kịch bản. Kịch bản nào quản lý thời gian đếm ngược 30 giây: nếu hết giờ mà chưa đủ điểm thì báo Game Over?",
+        "scripts_grid": [
+          "when green flag clicked\nset [Thời gian v] to (30)\nrepeat (30) times\nwait (1) secs\nchange [Thời gian v] by (-1)\nend\nsay [Game Over!] for (2) secs\nstop [all]",
+          "when green flag clicked\nset [Thời gian v] to (30)",
+          "when green flag clicked\nstop [all]",
+          "change [Thời gian v] by (-1)"
+        ],
+        "options": [
+          "Kịch bản 2",
+          "Kịch bản 4",
+          "Kịch bản 1",
+          "Kịch bản 3"
+        ],
+        "block_html": "<div class=\"grid grid-cols-1 sm:grid-cols-2 gap-3 my-1 w-full\"><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 1</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nset [Thời gian v] to (30)\nrepeat (30)\nwait (1) secs\nchange [Thời gian v] by (-1)\nend\nif &lt;(Điểm) &lt; (10)&gt; then\nsay [Game Over!] for (2) secs\nstop [all v]\nend</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 2</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nset [Thời gian v] to (30)\nsay [Game Over!] for (2) secs</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 3</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nrepeat (10)\nchange [Điểm v] by (1)\nend</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 4</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nforever\nchange [Thời gian v] by (1)\nend</pre></div></div></div>"
+      },
+      {
+        "id": 6,
+        "question": "Khối lệnh 'tạo bản sao của [bản thân tôi v]' (create clone of myself) thuộc nhóm lệnh nào?",
+        "options": [
+          "Nhóm Chuyển động - màu xanh",
+          "Nhóm Sự kiện - màu vàng",
+          "Nhóm Hiển thị - màu tím",
+          "Nhóm Điều khiển (Control) - màu cam"
+        ]
+      },
+      {
+        "id": 4,
+        "question": "Để quả táo rơi thẳng từ trên đỉnh màn hình xuống dưới đáy, ta dùng khối lệnh nào lặp lại liên tục?",
+        "options": [
+          "Khối 'đặt hướng bằng 90'",
+          "Khối 'thay đổi y một lượng (-5)'",
+          "Khối 'thay đổi x một lượng (5)'",
+          "Khối 'thay đổi y một lượng (5)'"
+        ]
+      },
+      {
+        "id": 19,
+        "question": "Kịch bản dưới đây có vai trò gì trước khi bắt đầu một màn chơi mới?",
+        "block_code": "when green flag clicked\nset size to (100) %\ngo to x: (0) y: (-140)\nset [Điểm v] to (0)\nshow",
+        "options": [
+          "Khởi tạo lại trạng thái ban đầu chuẩn (Reset game) cho nhân vật: vị trí, kích thước, điểm số và hiển thị",
+          "Tắt phần mềm Scratch",
+          "Chuyển sang bài kiểm tra mới",
+          "Xóa nhân vật khỏi sân khấu"
+        ]
+      },
+      {
+        "id": 9,
+        "question": "Quan sát 4 kịch bản. Kịch bản nào tăng dần độ khó của trò chơi: khi Điểm > 10 thì tốc độ rơi tăng nhanh hơn?",
+        "scripts_grid": [
+          "when green flag clicked\nforever\nif <(Điểm) > (10)> then\nchange y by (-10)\nend\nend",
+          "when green flag clicked\nset [Điểm v] to (0)",
+          "when green flag clicked\nmove (10) steps",
+          "change y by (-5)"
+        ],
+        "options": [
+          "Kịch bản 4",
+          "Kịch bản 1",
+          "Kịch bản 3",
+          "Kịch bản 2"
+        ],
+        "block_html": "<div class=\"grid grid-cols-1 sm:grid-cols-2 gap-3 my-1 w-full\"><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 1</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nforever\nchange y by (-5)\nend</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 2</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nif &lt;(Điểm) &gt; (10)&gt; then\nstop [all v]\nend</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 3</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nforever\nif &lt;(Điểm) &gt; (10)&gt; then\nchange y by (-10)\nelse\nchange y by (-5)\nend\nend</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 4</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nforever\nset [Điểm v] to (0)\nend</pre></div></div></div>"
+      },
+      {
+        "id": 20,
+        "question": "Quan sát 4 kịch bản. Kịch bản nào điều khiển chú khủng long / chú mèo nhảy lên khi bấm phím Space rồi rơi lại mặt đất?",
+        "scripts_grid": [
+          "when [space v] key pressed\nrepeat (10) times\nchange y by (10)\nend\nrepeat (10) times\nchange y by (-10)\nend",
+          "when [space v] key pressed\nchange y by (10)",
+          "when [space v] key pressed\nchange y by (-10)",
+          "change y by (10)"
+        ],
+        "options": [
+          "Kịch bản 1",
+          "Kịch bản 4",
+          "Kịch bản 3",
+          "Kịch bản 2"
+        ],
+        "block_html": "<div class=\"grid grid-cols-1 sm:grid-cols-2 gap-3 my-1 w-full\"><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 1</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when [space v] key pressed\nrepeat (10)\nchange y by (10)\nend</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 2</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when [space v] key pressed\nrepeat (10)\nchange y by (10)\nend\nrepeat (10)\nchange y by (-10)\nend</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 3</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when [space v] key pressed\nrepeat (10)\nchange x by (10)\nend</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 4</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\ngo to x: (0) y: (-140)</pre></div></div></div>"
+      },
+      {
+        "id": 17,
+        "question": "Để kiểm tra điều kiện người chơi chiến thắng (Điểm >= 10 VÀ Thời gian > 0), ta dùng khối phép toán logic nào?",
+        "options": [
+          "Khối phép toán '() hoặc ()' (OR)",
+          "Khối phép toán 'không phải ()' (NOT)",
+          "Khối phép toán '() và ()' (AND)",
+          "Khối phép toán cộng '+'"
+        ]
+      },
+      {
+        "id": 7,
+        "question": "Khối Sự kiện 'khi tôi bắt đầu là một bản sao' (when I start as a clone) được kích hoạt khi nào?",
+        "options": [
+          "Kích hoạt khi người dùng bấm phím cách",
+          "Kích hoạt khi tắt phần mềm",
+          "Kích hoạt khi bấm cờ xanh",
+          "Kích hoạt ngay khi một bản sao mới của nhân vật được sinh ra trên sân khấu"
+        ]
+      },
+      {
+        "id": 3,
+        "question": "Kịch bản dưới đây tạo vị trí xuất hiện ban đầu cho quả táo rơi như thế nào?",
+        "block_code": "when green flag clicked\ngo to x: (pick random (-200) to (200)) y: (160)",
+        "options": [
+          "Xuất hiện ở dưới đáy màn hình",
+          "Xuất hiện ở độ cao trên đỉnh màn hình (y = 160) với vị trí ngang ngẫu nhiên từ -200 đến 200 bước",
+          "Xuất hiện ở chính giữa sân khấu",
+          "Xuất hiện ở ngoài màn hình máy tính"
+        ]
+      },
+      {
+        "id": 12,
+        "question": "Khối lệnh 'khi nhận [Chiến thắng! v]' (when I receive message) thuộc nhóm lệnh nào?",
+        "options": [
+          "Nhóm Điều khiển - màu cam",
+          "Nhóm Hiển thị - màu tím",
+          "Nhóm Sự kiện (Events) - màu vàng",
+          "Nhóm Âm thanh - màu hồng tím"
+        ]
+      },
+      {
+        "id": 8,
+        "question": "Ưu điểm lớn nhất của việc sử dụng Bản sao (Clones) trong trò chơi hứng hoa quả hoặc bắn bóng là gì?",
+        "options": [
+          "Không cần lập trình câu lệnh nào",
+          "Làm cho hình vẽ đẹp hơn",
+          "Tự động tăng điểm số cho người chơi",
+          "Có thể tạo ra hàng chục, hàng trăm vật thể rơi liên tục mà không cần tạo thủ công hàng chục nhân vật trong dự án"
+        ]
+      },
+      {
+        "id": 11,
+        "question": "Khối lệnh 'phát tin [Chiến thắng! v]' (broadcast message) dùng để làm gì trong dự án game?",
+        "options": [
+          "Gửi thông điệp sự kiện tới tất cả các nhân vật khác trong dự án để chúng cùng đồng loạt phản ứng",
+          "Gửi thư điện tử cho bạn bè",
+          "In văn bản ra máy in",
+          "Tắt loa máy tính"
+        ]
+      },
+      {
+        "id": 13,
+        "question": "Quan sát 4 kịch bản. Kịch bản nào xử lý hiệu ứng khi nhận tin nhắn 'Chiến thắng!': đổi phông nền, hiện nhân vật chúc mừng và phát nhạc Victory?",
+        "scripts_grid": [
+          "when green flag clicked\nswitch backdrop to [Victory v]\nsay [You Win!] for (2) secs\nstart sound [Win v]",
+          "when green flag clicked\nhide",
+          "when green flag clicked\nmove (10) steps",
+          "stop [all]"
+        ],
+        "options": [
+          "Kịch bản 4",
+          "Kịch bản 1",
+          "Kịch bản 2",
+          "Kịch bản 3"
+        ],
+        "block_html": "<div class=\"grid grid-cols-1 sm:grid-cols-2 gap-3 my-1 w-full\"><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 1</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nhide\nstop all sounds</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 2</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when I receive [Chiến thắng! v]\nhide\nstop [all v]</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 3</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when [space v] key pressed\nmove (10) steps</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 4</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when I receive [Chiến thắng! v]\nswitch backdrop to [Party v]\nshow\nstart sound [Victory v]</pre></div></div></div>"
+      },
+      {
+        "id": 15,
+        "question": "Giai đoạn 'Thiết kế ý tưởng và xây dựng thuật toán' nên được thực hiện vào lúc nào khi làm game?",
+        "options": [
+          "Sau khi đã làm xong toàn bộ game",
+          "Không cần thiết kế bao giờ",
+          "Trước khi bắt tay vào kéo thả các khối lệnh trên máy tính",
+          "Lúc chuẩn bị nộp bài cho giáo viên"
+        ]
+      },
+      {
+        "id": 14,
+        "question": "Khi trò chơi kết thúc (Game Over), ta dùng khối lệnh nào dưới đây để ngắt ngay toàn bộ hoạt động của dự án?",
+        "block_code": "stop [all v]",
+        "options": [
+          "Khối 'di chuyển 10 bước'",
+          "Khối 'ẩn'",
+          "Khối 'dừng lại [tất cả]' (stop all)",
+          "Khối 'trang phục kế tiếp'"
+        ]
+      },
+      {
+        "id": 1,
+        "question": "Một dự án trò chơi hoàn chỉnh trong Scratch thường cần những thành phần cốt lõi nào?",
+        "options": [
+          "Nhân vật người chơi, vật phẩm mục tiêu, chướng ngại vật/kẻ địch, hệ thống tính điểm & thời gian, âm thanh, điều kiện thắng/thua",
+          "Chỉ cần tệp âm thanh không cần hình ảnh",
+          "Chỉ cần một khối lệnh di chuyển",
+          "Chỉ cần duy nhất một hình nền trắng"
+        ]
+      },
+      {
+        "id": 5,
+        "question": "Quan sát 4 kịch bản. Kịch bản nào lập trình hoàn chỉnh cho quả táo rơi: rơi xuống liên tục, nếu chạm giỏ hứng thì tăng 1 điểm và nhảy lại về đỉnh?",
+        "scripts_grid": [
+          "when green flag clicked\nforever\nchange y by (-5)\nif <touching [Basket v] ?> then\nchange [Điểm v] by (1)\ngo to x: (0) y: (160)\nend\nend",
+          "when green flag clicked\nchange y by (-5)",
+          "when green flag clicked\nforever\nmove (10) steps\nend",
+          "if <touching [Basket v] ?> then\nchange [Điểm v] by (1)\nend"
+        ],
+        "options": [
+          "Kịch bản 1",
+          "Kịch bản 2",
+          "Kịch bản 3",
+          "Kịch bản 4"
+        ],
+        "block_html": "<div class=\"grid grid-cols-1 sm:grid-cols-2 gap-3 my-1 w-full\"><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 1</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nforever\nchange y by (5)\nend</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 2</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nforever\nchange y by (-5)\nif &lt;touching [Bowl v] ?&gt; then\nchange [Điểm v] by (1)\ngo to x: (pick random (-200) to (200)) y: (160)\nend\nend</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 3</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\ngo to x: (0) y: (160)\nstop [all v]</pre></div></div><div class=\"p-3 rounded-xl bg-slate-900/95 border border-slate-700/80 space-y-2 flex flex-col\"><div class=\"text-xs font-extrabold font-mono text-amber-300 flex items-center gap-1.5\"><span class=\"px-2 py-0.5 rounded bg-amber-500/15 border border-amber-400/35\">Kịch bản 4</span></div><div class=\"scratch-block-display !min-w-0 w-full flex-1\"><pre class=\"scratchblocks\">when green flag clicked\nforever\nif &lt;touching [Bowl v] ?&gt; then\nchange [Điểm v] by (-1)\nend\nend</pre></div></div></div>"
+      }
+    ]
+  },
+  "homework": {
+    "practice_homework": [
+      {
+        "level": "Cơ bản tại nhà",
+        "title": "Trò chơi Hứng táo rơi (Catcher Game)",
+        "task": "Lập trình hoàn chỉnh trò chơi: Quả táo rơi từ trên đỉnh màn hình (y: 180) xuống đáy. Người chơi điều khiển giỏ/bát qua trái/phải để hứng. Hứng được táo cộng 1 điểm, rơi xuống sàn thì trừ 1 mạng.",
+        "hint": "Táo xuất hiện ngẫu nhiên tọa độ x (-200 đến 200), y: 180 và liên tục giảm y (-5 đến -10). Kiểm tra va chạm với giỏ để cộng điểm."
+      },
+      {
+        "level": "Nâng cao tại nhà",
+        "title": "Mê cung thám hiểm (Maze Adventure)",
+        "task": "Vẽ một mê cung có điểm xuất phát và kho báu ở đích đến. Lập trình điều khiển nhân vật bằng phím mũi tên. Nếu nhân vật chạm vào tường mê cung sẽ bị giật lùi về điểm xuất phát ban đầu.",
+        "hint": "Sử dụng khối cảm biến \"đang chạm màu [màu của tường mê cung]?\" thì đưa nhân vật về tọa độ ban đầu (x0, y0)."
+      }
+    ],
+    "quiz_homework": [
+      {
+        "id": 20,
+        "question": "Sau khi hoàn thiện trò chơi và lưu tệp .sb3, việc kiểm thử (Test) lại toàn bộ trò chơi giúp ích gì?",
+        "options": [
+          "Không có tác dụng gì",
+          "Phát hiện sớm lỗi va chạm, lỗi điểm số hoặc kẹt màn hình để kịp thời sửa cho mượt mà",
+          "Làm mất hết khối lệnh",
+          "Xóa tài khoản"
+        ]
+      },
+      {
+        "id": 4,
+        "question": "Để một quả táo xuất hiện ở mép trên màn hình (y = 160) tại vị trí ngang ngẫu nhiên từ -200 đến 200, ta dùng lệnh nào?",
+        "options": [
+          "đi tới điểm x: (lấy số ngẫu nhiên từ -200 đến 200) y: (160)",
+          "thay đổi x một lượng 200",
+          "đi tới điểm x: (0) y: (160)",
+          "đặt hướng bằng 180"
+        ],
+        "block_code": "go to x: (pick random (-200) to (200)) y: (160)"
+      },
+      {
+        "id": 2,
+        "question": "Khối lệnh 'phát tin [Thông điệp 1]' (broadcast) dùng để làm gì giữa các nhân vật?",
+        "options": [
+          "Lưu dự án lên máy chủ",
+          "Gửi tín hiệu thông báo cho các nhân vật khác cùng biết để kích hoạt hành động",
+          "In văn bản lên màn hình",
+          "Phát ra âm thanh lớn"
+        ]
+      },
+      {
+        "id": 19,
+        "question": "Trong game nhảy tránh chướng ngại vật (như Khủng long nhảy), kịch bản nào giúp nhân vật nhảy lên rồi đáp xuống đúng mặt đất?",
+        "options": [
+          "Chỉ lặp 10 lần thay đổi y (+10)",
+          "Lặp 10 lần thay đổi y một lượng (+10), sau đó lặp 10 lần thay đổi y một lượng (-10)",
+          "Thay đổi x một lượng (+100)",
+          "Xoay 180 độ"
+        ]
+      },
+      {
+        "id": 5,
+        "question": "Để vật phẩm rơi thẳng từ trên xuống dưới sân khấu, bên trong vòng lặp liên tục ta đặt lệnh nào?",
+        "options": [
+          "thay đổi y một lượng (-5)",
+          "thay đổi y một lượng (5)",
+          "thay đổi x một lượng (5)",
+          "xoay phải 15 độ"
+        ]
+      },
+      {
+        "id": 8,
+        "question": "Khi lập trình hành vi riêng cho từng bản sao vừa được sinh ra, ta phải bắt đầu bằng khối Sự kiện/Điều khiển nào?",
+        "options": [
+          "Khi bấm phím Space",
+          "Khi bấm vào nhân vật này",
+          "Khi bấm vào lá cờ xanh",
+          "Khi tôi bắt đầu là một bản sao (when I start as a clone)"
+        ],
+        "block_code": "when I start as a clone\nforever\nchange y by (-5)\nend"
+      },
+      {
+        "id": 12,
+        "question": "Nếu trò chơi có nhân vật chính, vật phẩm thưởng và chướng ngại vật, bước đầu tiên trước khi kéo thả code nên là gì?",
+        "options": [
+          "Tắt màn hình sân khấu",
+          "Xóa hết nhân vật",
+          "Lên ý tưởng, luật chơi, điều kiện thắng/thua và phác thảo thuật toán rõ ràng",
+          "Kéo ngẫu nhiên thật nhiều khối lệnh rồi sửa dần"
+        ]
+      },
+      {
+        "id": 13,
+        "question": "Để làm game có nhiều cấp độ khó dần (ví dụ đạt Điểm >= 20 thì táo rơi nhanh hơn), ta dùng cấu trúc nào?",
+        "options": [
+          "Dùng khối \"dừng lại tất cả\"",
+          "Chỉ dùng 1 khối \"nói\"",
+          "Cấu trúc rẽ nhánh \"nếu... thì... nếu không thì...\" kiểm tra biến Điểm bên trong vòng lặp rơi",
+          "Xóa biến Điểm đi"
+        ],
+        "block_code": "if <(Điểm) > (19)> then\nchange y by (-9)\nelse\nchange y by (-5)\nend"
+      },
+      {
+        "id": 16,
+        "question": "Kịch bản dưới đây thường chạy lúc vừa bấm Cờ xanh nhằm mục đích gì?",
+        "options": [
+          "Phát nhạc chiến thắng ngay khi chưa chơi",
+          "Khởi tạo Reset vị trí, kích thước, điểm số về trạng thái ban đầu của ván mới",
+          "Xóa hết trang phục",
+          "Kết thúc trò chơi ngay lập tức"
+        ],
+        "block_code": "when green flag clicked\nset size to (100) %\ngo to x: (0) y: (-140)\nset [Điểm v] to (0)\nshow"
+      },
+      {
+        "id": 11,
+        "question": "Khi một nhân vật phát tin [Game Over v], các nhân vật khác dùng khối nào để lắng nghe và phản ứng?",
+        "options": [
+          "khi bấm phím bất kỳ",
+          "khi bấm vào cờ xanh",
+          "tạo bản sao",
+          "khi nhận [Game Over v] (when I receive)"
+        ]
+      },
+      {
+        "id": 7,
+        "question": "Ưu điểm của việc dùng Bản sao (Clone) trong game hứng hoa quả hay bắn thiên thạch là gì?",
+        "options": [
+          "Tạo được hàng chục vật thể rơi cùng lúc mà không phải nhân đôi thủ công nhiều nhân vật giống nhau",
+          "Chỉ tạo được tối đa 1 vật phẩm",
+          "Làm máy tính chậm đi",
+          "Không cần dùng vòng lặp"
+        ]
+      },
+      {
+        "id": 14,
+        "question": "Khi trò chơi kết thúc (Game Over), khối lệnh nào giúp ngắt ngay mọi vòng lặp đang chạy của toàn bộ nhân vật?",
+        "options": [
+          "ẩn (hide)",
+          "dừng lại [tất cả v] (stop all)",
+          "nhấc bút",
+          "đợi 1 giây"
+        ],
+        "block_code": "stop [all v]"
+      },
+      {
+        "id": 18,
+        "question": "Nếu nhân vật bị vướng lỗi \"bị ẩn mất tiêu ở ván chơi sau\" dù đã bấm Cờ xanh, nguyên nhân phổ biến nhất là gì?",
+        "options": [
+          "Do biến Điểm bằng 0",
+          "Do ván trước đã gọi lệnh \"ẩn\" (hide) nhưng đầu ván mới quên đặt lệnh \"hiện\" (show) sau Cờ xanh",
+          "Do có âm thanh Meow",
+          "Do màn hình bị tắt"
+        ]
+      },
+      {
+        "id": 9,
+        "question": "Khối lệnh \"xóa bản sao này\" (delete this clone) cần được gọi khi nào?",
+        "options": [
+          "Ngay khi vừa bấm Cờ xanh",
+          "Trước khi tạo bản sao",
+          "Không bao giờ cần gọi",
+          "Khi bản sao đã hoàn thành nhiệm vụ (chạm giỏ hoặc rơi chạm đáy) để giải phóng bộ nhớ"
+        ]
+      },
+      {
+        "id": 6,
+        "question": "Khối lệnh \"tạo bản sao của [bản thân tôi v]\" (create clone of myself) nằm ở nhóm lệnh nào?",
+        "options": [
+          "Điều khiển (Control)",
+          "Biến số (Variables)",
+          "Cảm biến (Sensing)",
+          "Chuyển động (Motion)"
+        ]
+      },
+      {
+        "id": 10,
+        "question": "Sự khác nhau giữa \"phát tin [X]\" (broadcast) và \"phát tin [X] và đợi\" (broadcast and wait) là gì?",
+        "options": [
+          "\"phát tin\" làm tắt tiếng",
+          "\"phát tin và đợi\" chờ các kịch bản nhận tin chạy xong mới đi tiếp; \"phát tin\" gửi xong chạy tiếp ngay",
+          "\"phát tin và đợi\" xóa hết biến số",
+          "Không có gì khác nhau"
+        ]
+      },
+      {
+        "id": 17,
+        "question": "Để kiểm tra đồng thời người chơi THẮNG khi đạt Điểm >= 10 VÀ Thời gian > 0, ta dùng phép toán logic nào?",
+        "options": [
+          "không phải (NOT)",
+          "chia lấy dư (mod)",
+          "và (AND)",
+          "hoặc (OR)"
+        ]
+      },
+      {
+        "id": 1,
+        "question": "Trong một trò chơi Scratch hoàn chỉnh, cơ chế 'Game Loop' (Vòng lặp trò chơi) thường được xây dựng bằng khối lệnh nào?",
+        "options": [
+          "Khối 'liên tục' (forever) kết hợp các khối kiểm tra điều kiện va chạm và di chuyển",
+          "Khối 'đợi 1 giây'",
+          "Khối 'lặp lại 1 lần'",
+          "Khối 'ẩn đi'"
+        ]
+      },
+      {
+        "id": 3,
+        "question": "Điều kiện để quyết định người chơi Chiến Thắng (Win) trong trò chơi hứng táo thường là gì?",
+        "options": [
+          "Khi hết thời gian",
+          "Khi biến [Điểm số] đạt đến một mốc quy định (ví dụ >= 20 điểm)",
+          "Khi tắt máy",
+          "Khi bấm cờ xanh"
+        ]
+      },
+      {
+        "id": 15,
+        "question": "Trong trò chơi có màn hình Chào mừng -> Chơi game -> Kết thúc, ta nên quản lý chuyển cảnh bằng cách nào?",
+        "options": [
+          "Tạo 3 dự án riêng biệt không liên kết với nhau",
+          "Chỉ dùng 1 khối \"đợi 10 giây\"",
+          "Bắt người chơi tự mở tab mới",
+          "Thay đổi phông nền (backdrop) kết hợp phát tin nhắn (broadcast) ẩn/hiện các nhân vật phù hợp"
+        ]
+      }
+    ]
+  }
+}

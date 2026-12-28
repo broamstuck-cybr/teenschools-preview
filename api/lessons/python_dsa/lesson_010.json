@@ -1,0 +1,155 @@
+{
+  "id": 10,
+  "code": "DSA10",
+  "category": "Chương 3: CTDL Tuyến tính & Ưu tiên",
+  "title": "Hàng đợi (Queue & `collections.deque`)",
+  "subtitle": "Nguyên tắc FIFO (Vào trước – Ra trước) và cửa sổ trượt tìm Max/Min trong O(N)",
+  "difficulty": "Cơ bản",
+  "visualizer": "queue_fifo",
+  "big_o": {
+    "best": "O(1) append/popleft",
+    "average": "O(N)",
+    "worst": "O(N)",
+    "space": "O(N)"
+  },
+  "objectives": [
+    "Hiểu rõ bản chất cấu trúc dữ liệu / thuật toán: Hàng đợi (Queue & `collections.deque`).",
+    "Cài đặt chuẩn bằng Python 3, phân tích độ phức tạp và vận dụng giải bài tập thực chiến."
+  ],
+  "theory_sections": [
+    {
+      "heading": "1. Kiến thức trọng tâm & Cài đặt Python",
+      "content": "Hàng đợi hoạt động theo **FIFO (First In, First Out)**. Trong Python **KHÔNG dùng `list.pop(0)`** (tốn O(N)) mà bắt buộc dùng **`collections.deque`** với `q.append(x)` và `q.popleft()` đều đạt **O(1)**!"
+    }
+  ],
+  "sample_code": "from collections import deque\nn, k = map(int, input().split())\na = list(map(int, input().split()))\ndq = deque()\nres = []\nfor i, x in enumerate(a):\n    while dq and a[dq[-1]] <= x: dq.pop()\n    dq.append(i)\n    if dq[0] <= i - k: dq.popleft()\n    if i >= k - 1: res.append(a[dq[0]])\nprint(*res)",
+  "sample_stdin": "6 3\n1 3 -1 -3 5 3",
+  "exercises": [
+    {
+      "title": "Bài 10.1: Giá trị lớn nhất trong mỗi cửa sổ độ dài K",
+      "level": "Cơ bản",
+      "statement": "Cho dãy N số nguyên và số K. Với mỗi đoạn K phần tử liên tiếp, tìm giá trị lớn nhất của đoạn đó trong O(N) dùng `deque`.",
+      "input_desc": "Dòng 1: N, K. Dòng 2: N số nguyên.",
+      "output_desc": "N - K + 1 số nguyên là giá trị lớn nhất từng cửa sổ.",
+      "constraints": "Chuẩn Python 3 • Giới hạn 2.5s",
+      "starter_code": "from collections import deque\nn, k = map(int, input().split())\na = list(map(int, input().split()))\n",
+      "hints": [
+        "Lưu CHỈ SỐ trong `deque` giảm dần theo giá trị `a[i]`.",
+        "Loại bỏ cuối deque các chỉ số có giá trị ≤ a[i]; loại đầu deque nếu đã trượt ra ngoài cửa sổ `<= i - k`.",
+        "Đầu deque `a[dq[0]]` luôn là max của cửa sổ hiện tại!"
+      ],
+      "test_cases": [
+        {
+          "input": "6 3\n1 3 -1 -3 5 3",
+          "expected": "3 3 5 5",
+          "label": "Test mẫu 1",
+          "hidden": false
+        },
+        {
+          "input": "4 2\n4 3 2 1",
+          "expected": "4 3 2",
+          "label": "Test mẫu 2",
+          "hidden": false
+        },
+        {
+          "input": "3 1\n7 2 9",
+          "expected": "7 2 9",
+          "label": "Test ẩn 1",
+          "hidden": true
+        },
+        {
+          "input": "3 3\n1 5 2",
+          "expected": "5",
+          "label": "Test ẩn 2",
+          "hidden": true
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "mcq_points_per_question": 0.5,
+    "short_points_per_question": 1,
+    "mcq_questions": [
+      {
+        "id": 1,
+        "question": "Trọng tâm kiến thức của bài \"Hàng đợi (Queue & `collections.deque`)\" gắn với độ phức tạp trung bình nào?",
+        "options": [
+          "O(N)",
+          "O(N!)",
+          "O(2^(N²))",
+          "O(N⁴)"
+        ],
+        "level": "Biết"
+      },
+      {
+        "id": 2,
+        "question": "Cấu trúc / kỹ thuật chính được nhấn mạnh trong bài \"Hàng đợi (Queue & `collections.deque`)\" là gì?",
+        "options": [
+          "FIFO",
+          "Bubble Sort",
+          "In ấn thuần túy",
+          "Không liên quan thuật toán"
+        ],
+        "level": "Biết"
+      },
+      {
+        "id": 3,
+        "question": "Khi chạy mã Python trên bộ test lớn, yếu tố nào quyết định tránh lỗi TLE?",
+        "options": [
+          "Chọn đúng cấu trúc dữ liệu và thuật toán tối ưu độ phức tạp",
+          "Đặt tên biến ngắn",
+          "Xóa comment",
+          "Viết trên 1 dòng"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 4,
+        "question": "Phát biểu nào đúng nhất về bộ nhớ sử dụng của bài \"Hàng đợi (Queue & `collections.deque`)\"?",
+        "options": [
+          "O(N)",
+          "Luôn là O(2^N)",
+          "Không dùng RAM",
+          "Luôn lớn hơn 10GB"
+        ],
+        "level": "Hiểu"
+      }
+    ],
+    "true_false_questions": [
+      {
+        "id": 1,
+        "question": "Đánh giá đúng/sai về bài \"Hàng đợi (Queue & `collections.deque`)\":",
+        "items": [
+          {
+            "id": "a",
+            "text": "Có thể cài đặt hiệu quả trực tiếp bằng thư viện chuẩn Python 3.",
+            "statement": "Có thể cài đặt hiệu quả trực tiếp bằng thư viện chuẩn Python 3."
+          },
+          {
+            "id": "b",
+            "text": "Cần phân tích độ phức tạp trước khi code để đảm bảo vượt qua bộ test giới hạn thời gian.",
+            "statement": "Cần phân tích độ phức tạp trước khi code để đảm bảo vượt qua bộ test giới hạn thời gian."
+          },
+          {
+            "id": "c",
+            "text": "Chỉ cần chạy đúng với 1 test mẫu nhỏ là chắc chắn đúng với mọi test biên và test lớn.",
+            "statement": "Chỉ cần chạy đúng với 1 test mẫu nhỏ là chắc chắn đúng với mọi test biên và test lớn."
+          },
+          {
+            "id": "d",
+            "text": "Trực quan hóa từng bước chạy giúp phát hiện lỗi logic nhanh hơn.",
+            "statement": "Trực quan hóa từng bước chạy giúp phát hiện lỗi logic nhanh hơn."
+          }
+        ]
+      }
+    ],
+    "short_answer_questions": [
+      {
+        "id": 1,
+        "question": "Từ khóa tiếng Anh cốt lõi đại diện cho bài học này là gì? (Gợi ý: FIFO)",
+        "unit": ""
+      }
+    ]
+  },
+  "homework": "Vận dụng kiến thức bài \"Hàng đợi (Queue & `collections.deque`)\" để giải thêm 2 bài luyện tập mở rộng trên lớp hoặc đề thi Tin học trẻ tương ứng."
+}

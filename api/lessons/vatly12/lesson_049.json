@@ -1,0 +1,403 @@
+{
+  "success": true,
+  "lesson": {
+    "id": 49,
+    "number": 10,
+    "number_label": "Đề số 10",
+    "lesson_type": "mock_exam",
+    "chapter_index": 0,
+    "category": "BỘ ĐỀ ÔN TẬP CUỐI KỲ 1",
+    "title": "Đề ôn tập Cuối kỳ 1 - Vật lý 12 - Đề số 10",
+    "subtitle": "28 câu chuẩn Bộ GD&ĐT (50% Chương I • 50% Chương II) — 50 phút",
+    "theory_sections": [],
+    "method_types": [],
+    "sample_exercises": [],
+    "practice_exercises": [],
+    "homework": {
+      "essay_exercises": [],
+      "exam": null
+    },
+    "exam": {
+      "title": "Đề ôn tập Cuối kỳ 1 - Vật lý 12 - Đề số 10",
+      "time_limit_minutes": 50,
+      "mcq_points_per_question": 0.25,
+      "short_points_per_question": 0.25,
+      "mcq_questions": [
+        {
+          "id": 101,
+          "level": "Nhận biết",
+          "topic": "Cấu trúc của chất. Sự chuyển thể",
+          "question": "Quá trình chuyển từ thể khí sang thể lỏng gọi là",
+          "options": [
+            "nóng chảy.",
+            "đông đặc.",
+            "ngưng tụ.",
+            "thăng hoa."
+          ],
+          "image": ""
+        },
+        {
+          "id": 102,
+          "level": "Hiểu",
+          "topic": "Nhiệt độ & Thang nhiệt độ",
+          "question": "Nhiệt độ ngoài trời là $15\\,^\\circ\\text{C}$. Nhiệt độ này theo thang Fahrenheit bằng",
+          "options": [
+            "$27\\,^\\circ\\text{F}$.",
+            "$47\\,^\\circ\\text{F}$.",
+            "$84{,}6\\,^\\circ\\text{F}$.",
+            "$59\\,^\\circ\\text{F}$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 103,
+          "question": "Nhiệt dung riêng của nước là $4200\\text{ J/(kg}\\cdot\\text{K)}$. Nhiệt lượng cần để đun $0{,}5\\text{ kg}$ nước từ $30\\,^\\circ\\text{C}$ lên $100\\,^\\circ\\text{C}$ bằng",
+          "options": [
+            "$147\\text{ kJ}$.",
+            "$210\\text{ kJ}$.",
+            "$588\\text{ kJ}$.",
+            "$273\\text{ kJ}$."
+          ],
+          "level": "Nhận biết"
+        },
+        {
+          "id": 104,
+          "level": "Hiểu",
+          "topic": "Nhiệt nóng chảy riêng",
+          "question": "Một lò điện công suất có ích $668\\text{ W}$ làm nóng chảy nước đá ở $0\\,^\\circ\\text{C}$, nhiệt nóng chảy riêng $334\\text{ kJ/kg}$. Khối lượng nước đá tan trong $50\\text{ s}$ bằng",
+          "options": [
+            "$50\\text{ g}$.",
+            "$100\\text{ g}$.",
+            "$10\\text{ g}$.",
+            "$200\\text{ g}$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 105,
+          "question": "Nhiệt nóng chảy riêng của nước đá là $3{,}34\\cdot 10^5\\text{ J/kg}$. Nhiệt lượng cần để làm nóng chảy hoàn toàn $2{,}5\\text{ kg}$ nước đá ở $0\\,^\\circ\\text{C}$ bằng",
+          "options": [
+            "$83{,}5\\text{ kJ}$.",
+            "$135\\text{ kJ}$.",
+            "$835\\text{ kJ}$.",
+            "$1670\\text{ kJ}$."
+          ],
+          "image": "",
+          "level": "Nhận biết"
+        },
+        {
+          "id": 106,
+          "level": "Vận dụng",
+          "topic": "Nhiệt hóa hơi riêng",
+          "question": "Biết nhiệt dung riêng của nước là $4{,}2\\text{ kJ/(kg}\\cdot\\text{K)}$, nhiệt hóa hơi riêng $2260\\text{ kJ/kg}$. Nhiệt lượng cần để $0{,}5\\text{ kg}$ nước ở $25\\,^\\circ\\text{C}$ hóa hơi hoàn toàn ở $100\\,^\\circ\\text{C}$ bằng",
+          "options": [
+            "$1130\\text{ kJ}$.",
+            "$1183\\text{ kJ}$.",
+            "$158\\text{ kJ}$.",
+            "$1287{,}5\\text{ kJ}$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 107,
+          "level": "Nhận biết",
+          "topic": "Mô hình động học chất khí",
+          "question": "Biết $N_A = 6{,}02\\cdot 10^{23}\\text{ mol}^{-1}$. Số phân tử trong $2\\text{ mol}$ khí bằng",
+          "options": [
+            "$12{,}04\\cdot 10^{23}\\text{ phân tử}$.",
+            "$3{,}11\\cdot 10^{23}\\text{ phân tử}$.",
+            "$120\\cdot 10^{23}\\text{ phân tử}$.",
+            "$6{,}02\\cdot 10^{23}\\text{ phân tử}$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 108,
+          "level": "Hiểu",
+          "topic": "Bài tập đồ thị chất khí",
+          "question": "Trong hệ tọa độ $(p, V)$, với cùng một lượng khí, đường đẳng nhiệt ở nhiệt độ cao hơn nằm",
+          "options": [
+            "gần gốc tọa độ hơn.",
+            "xa gốc tọa độ hơn.",
+            "trùng với đường ở nhiệt độ thấp.",
+            "dọc theo trục $V$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 109,
+          "level": "Vận dụng",
+          "topic": "Định luật Boyle",
+          "question": "Mỗi lần bơm đưa được $200\\text{ cm}^3$ không khí ở áp suất $1\\text{ atm}$ vào quả bóng ban đầu rỗng. Bóng có thể tích $2$ lít khi áp suất đạt $1{,}5\\text{ atm}$, nhiệt độ không đổi. Số lần bơm bằng",
+          "options": [
+            "$10\\text{ lần}$.",
+            "$30\\text{ lần}$.",
+            "$15\\text{ lần}$.",
+            "$8\\text{ lần}$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 110,
+          "level": "Nhận biết",
+          "topic": "Định luật Charles",
+          "question": "Một lượng khí có thể tích $4$ lít ở nhiệt độ $300\\text{ K}$ được nung nóng đẳng áp đến $450\\text{ K}$. Thể tích của khí khi đó bằng",
+          "options": [
+            "$2{,}67\\text{ lít}$.",
+            "$2\\text{ lít}$.",
+            "$12\\text{ lít}$.",
+            "$6\\text{ lít}$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 111,
+          "level": "Hiểu",
+          "topic": "Quá trình đẳng tích",
+          "question": "Lốp xe chứa khí ở $27\\,^\\circ\\text{C}$, áp suất $4\\text{ atm}$. Khi xe chạy, khí trong lốp nóng lên đến $42\\,^\\circ\\text{C}$, thể tích lốp không đổi. Áp suất khí trong lốp bằng",
+          "options": [
+            "$4{,}2\\text{ atm}$.",
+            "$6{,}22\\text{ atm}$.",
+            "$3{,}81\\text{ atm}$.",
+            "$5\\text{ atm}$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 12,
+          "level": "Nhận biết",
+          "topic": "Phương trình trạng thái KLT",
+          "question": "Trong phòng thí nghiệm người ta điều chế được 0,4 lít khí $H_{2}$ ở nhiệt độ 27 °C và áp suất 1 atm. Hỏi thể tích của lượng khí trên ở áp suất 0,5 atm và nhiệt độ 17 °C bằng bao nhiêu?",
+          "options": [
+            "0,5 lít.",
+            "1,27 lít.",
+            "0,77 lít.",
+            "0,83 lít."
+          ],
+          "image": ""
+        },
+        {
+          "id": 113,
+          "level": "Vận dụng",
+          "topic": "Phương trình trạng thái KLT",
+          "question": "Khí trong xilanh có áp suất $1\\text{ atm}$, thể tích $6$ lít, nhiệt độ $300\\text{ K}$. Khi áp suất là $2{,}5\\text{ atm}$ và nhiệt độ $450\\text{ K}$ thì thể tích khí bằng",
+          "options": [
+            "$2{,}4\\text{ lít}$.",
+            "$3{,}6\\text{ lít}$.",
+            "$22{,}5\\text{ lít}$.",
+            "$1{,}6\\text{ lít}$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 114,
+          "level": "Nhận biết",
+          "topic": "Áp suất khí theo MĐHPT",
+          "question": "Va chạm của các phân tử khí lí tưởng với thành bình được coi là va chạm",
+          "options": [
+            "mềm.",
+            "làm phân tử dừng lại.",
+            "hoàn toàn đàn hồi.",
+            "làm phân tử mất hết động năng."
+          ],
+          "image": ""
+        },
+        {
+          "id": 115,
+          "level": "Vận dụng",
+          "topic": "Bài tập đồ thị chất khí",
+          "question": "Khối khí ở $1{,}5\\text{ atm}$, $4$ lít, $300\\text{ K}$ được nung nóng đẳng áp đến $600\\text{ K}$ rồi nén đẳng nhiệt về thể tích $2$ lít. Áp suất cuối của khối khí bằng",
+          "options": [
+            "$3\\text{ atm}$.",
+            "$0{,}75\\text{ atm}$.",
+            "$12\\text{ atm}$.",
+            "$6\\text{ atm}$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 116,
+          "level": "Hiểu",
+          "topic": "Định luật Charles",
+          "question": "Nung nóng đẳng áp $1{,}5$ lít khí từ $27\\,^\\circ\\text{C}$ đến $227\\,^\\circ\\text{C}$. Thể tích của khí khi đó bằng",
+          "options": [
+            "$2{,}5\\text{ lít}$.",
+            "$12{,}61\\text{ lít}$.",
+            "$0{,}9\\text{ lít}$.",
+            "$4\\text{ lít}$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 17,
+          "level": "Vận dụng",
+          "topic": "Cấu trúc của chất. Sự chuyển thể",
+          "question": "Khí trong lốp xe ở $27\\ ^\\circ\\text{C}$ có áp suất $2{,}0\\text{ bar}$. Khi xe chạy, nhiệt độ khí tăng đến $57\\ ^\\circ\\text{C}$, coi thể tích lốp không đổi. Áp suất khí khi đó là",
+          "options": [
+            "$2{,}2\\text{ bar}$.",
+            "$2{,}6\\text{ bar}$.",
+            "$4{,}2\\text{ bar}$.",
+            "$1{,}8\\text{ bar}$."
+          ],
+          "image": ""
+        },
+        {
+          "id": 18,
+          "level": "Hiểu",
+          "topic": "Cấu trúc của chất. Sự chuyển thể",
+          "question": "Khi ra mồ hôi rồi đứng trước quạt, ta cảm thấy mát vì",
+          "options": [
+            "mồ hôi ngưng tụ và toả nhiệt ra môi trường.",
+            "mồ hôi bay hơi nhanh hơn và thu nhiệt từ cơ thể.",
+            "quạt làm giảm nhiệt độ của không khí trong phòng.",
+            "gió làm giảm nhiệt dung riêng của cơ thể."
+          ],
+          "image": ""
+        }
+      ],
+      "true_false_questions": [
+        {
+          "id": 101,
+          "level": "Vận dụng",
+          "topic": "Nội năng & Định luật I NĐLH",
+          "question": "Một khối khí trong xilanh nhận nhiệt lượng $700\\text{ J}$ và dãn nở đẳng áp ở áp suất $10^5\\text{ Pa}$, thể tích tăng từ $1$ lít đến $5$ lít.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Khí nhận công $400\\text{ J}$ từ môi trường."
+            },
+            {
+              "id": "b",
+              "text": "Nội năng của khí tăng $1100\\text{ J}$."
+            },
+            {
+              "id": "c",
+              "text": "Theo quy ước $\\Delta U = A+Q$ thì $Q > 0$."
+            },
+            {
+              "id": "d",
+              "text": "Nhiệt độ của khí giảm trong quá trình này."
+            }
+          ],
+          "image": ""
+        },
+        {
+          "level": "Hiểu",
+          "question": "Dựa vào sơ đồ đối chiếu giữa thang nhiệt độ Celsius và thang nhiệt độ Kelvin ở áp suất tiêu chuẩn $1\\text{ atm}$ như hình vẽ, xét tính đúng/sai của các phát biểu sau:",
+          "image": "assets/vatly12/ck1/svg_vl12_02_kelvin_scale.svg?v=1798279507",
+          "items": [
+            {
+              "id": "a",
+              "text": "Nhiệt độ sôi của nước ở áp suất tiêu chuẩn trên thang Kelvin là $373\\text{ K}$."
+            },
+            {
+              "id": "b",
+              "text": "Một khoảng chênh lệch nhiệt độ $\\Delta t = 20^{\\circ}\\text{C}$ tương ứng với $\\Delta T = 293\\text{ K}$."
+            },
+            {
+              "id": "c",
+              "text": "Thân nhiệt người bình thường $37^{\\circ}\\text{C}$ tương ứng với $310\\text{ K}$ (lấy $0^{\\circ}\\text{C} = 273\\text{ K}$)."
+            },
+            {
+              "id": "d",
+              "text": "Trên thang Kelvin, không tồn tại giá trị nhiệt độ âm."
+            }
+          ],
+          "id": 2
+        },
+        {
+          "level": "Hiểu",
+          "question": "Nhiệt dung riêng của đồng là $c_1 = 380\\text{ J/(kg.K)}$ và của nhôm là $c_2 = 880\\text{ J/(kg.K)}$. Cung cấp cùng một nhiệt lượng $Q = 17{,}6\\text{ kJ}$ cho hai thỏi đồng và nhôm có cùng khối lượng $m = 1\\text{ kg}$ đang ở $20^{\\circ}\\text{C}$. Xét các khẳng định sau:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Nhiệt lượng cần để $1\\text{ kg}$ nhôm tăng thêm $1\\text{ K}$ là $880\\text{ J}$."
+            },
+            {
+              "id": "b",
+              "text": "Sau khi nhận cùng nhiệt lượng $17{,}6\\text{ kJ}$, nhiệt độ của thỏi nhôm cao hơn thỏi đồng."
+            },
+            {
+              "id": "c",
+              "text": "Thỏi nhôm nóng lên đến đúng $40^{\\circ}\\text{C}$."
+            },
+            {
+              "id": "d",
+              "text": "Nếu cho thỏi đồng chạm vào thỏi nhôm trong bình cách nhiệt ngay sau đó, nhiệt lượng truyền từ đồng sang nhôm."
+            }
+          ],
+          "id": 3
+        },
+        {
+          "id": 104,
+          "level": "Nhận biết",
+          "topic": "Áp suất khí theo MĐHPT",
+          "question": "Một bình kín chứa khí lí tưởng ở nhiệt độ $200\\text{ K}$. Tăng nhiệt độ của khí lên $2$ lần. Lấy hằng số Boltzmann $1{,}38\\cdot 10^{-23}\\text{ J/K}$.",
+          "items": [
+            {
+              "id": "a",
+              "text": "Động năng tịnh tiến trung bình của phân tử lúc đầu là $4{,}14\\cdot 10^{-21}\\text{ J}$."
+            },
+            {
+              "id": "b",
+              "text": "Động năng tịnh tiến trung bình của phân tử tăng $2$ lần."
+            },
+            {
+              "id": "c",
+              "text": "Áp suất của khí không đổi."
+            },
+            {
+              "id": "d",
+              "text": "Mật độ phân tử khí trong bình không đổi."
+            }
+          ],
+          "image": ""
+        }
+      ],
+      "short_answer_questions": [
+        {
+          "id": 1,
+          "level": "Hiểu",
+          "topic": "Nhiệt nóng chảy riêng",
+          "question": "Biết đồng có nhiệt độ nóng chảy $1084^\\circ\\text{C}$ và nhiệt nóng chảy riêng $\\lambda = 1{,}8\\cdot 10^5\\text{ J/kg}$. Tính nhiệt lượng ( theo đơn vị MJ lấy đến số thập phân thứ 2) cần cung cấp để làm nóng chảy hoàn toàn 2kg đồng ở 20°C. Biết nhiệt dung riêng của đồng là 380 J/kg.K",
+          "image": "assets/vatly12/v12c1_66adb8_2b40197641.jpg"
+        },
+        {
+          "id": 102,
+          "level": "Vận dụng",
+          "topic": "Nhiệt hóa hơi riêng",
+          "question": "Một ấm điện có công suất có ích $1130\\text{ W}$ đang đun nước sôi ở $100\\,^\\circ\\text{C}$, $L = 2{,}26\\cdot 10^6\\text{ J/kg}$. Khối lượng nước hóa hơi trong $2$ phút bằng bao nhiêu $\\text{g}$?",
+          "image": ""
+        },
+        {
+          "id": 103,
+          "level": "Nhận biết",
+          "topic": "Định luật Boyle",
+          "question": "Một lượng khí có thể tích $8$ lít ở áp suất $1\\text{ atm}$ được nén đẳng nhiệt đến thể tích $5$ lít. Áp suất của khí khi đó bằng bao nhiêu $\\text{atm}$?",
+          "image": ""
+        },
+        {
+          "id": 104,
+          "level": "Hiểu",
+          "topic": "Định luật Charles",
+          "question": "Ở áp suất không đổi, khối khí có thể tích $5$ lít ở $320\\text{ K}$. Khi thể tích là $7$ lít thì nhiệt độ của khí bằng bao nhiêu $\\text{K}$?",
+          "image": ""
+        },
+        {
+          "id": 105,
+          "question": "Bọt khí từ đáy hồ sâu $5\\text{ m}$ nổi lên mặt nước, nhiệt độ không đổi. Lấy áp suất khí quyển $10^5\\text{ Pa}$, $\\rho g = 10^4\\text{ N/m}^3$. Tỉ số giữa thể tích bọt khí ở mặt nước và ở đáy hồ bằng bao nhiêu?",
+          "level": "Vận dụng"
+        },
+        {
+          "id": 106,
+          "level": "Nhận biết",
+          "topic": "Quá trình đẳng tích",
+          "question": "Một bình kín chứa khí ở $250\\text{ K}$, áp suất $200\\text{ kPa}$. Khi nhiệt độ là $375\\text{ K}$ thì áp suất của khí bằng bao nhiêu $\\text{kPa}$?",
+          "image": ""
+        }
+      ]
+    }
+  },
+  "media": null,
+  "pass_score": 7.5
+}

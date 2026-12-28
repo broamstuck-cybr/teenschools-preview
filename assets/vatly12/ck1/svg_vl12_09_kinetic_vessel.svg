@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 275" width="560" height="275" style="background:#ffffff;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="120" y="55" width="320" height="170" rx="14" fill="#f0f9ff" stroke="#0284c7" stroke-width="3"/>
+<circle cx="175" cy="110" r="6" fill="#0284c7"/>
+<line x1="175" y1="110" x2="203" y2="94" stroke="#dc2626" stroke-width="2"/>
+<circle cx="240" cy="165" r="6" fill="#0284c7"/>
+<line x1="240" y1="165" x2="216" y2="145" stroke="#dc2626" stroke-width="2"/>
+<circle cx="305" cy="95" r="6" fill="#0284c7"/>
+<line x1="305" y1="95" x2="327" y2="117" stroke="#dc2626" stroke-width="2"/>
+<circle cx="370" cy="150" r="6" fill="#0284c7"/>
+<line x1="370" y1="150" x2="344" y2="168" stroke="#dc2626" stroke-width="2"/>
+<circle cx="215" cy="190" r="6" fill="#0284c7"/>
+<line x1="215" y1="190" x2="241" y2="180" stroke="#dc2626" stroke-width="2"/>
+<circle cx="345" cy="195" r="6" fill="#0284c7"/>
+<line x1="345" y1="195" x2="365" y2="173" stroke="#dc2626" stroke-width="2"/>
+<circle cx="270" cy="130" r="6" fill="#0284c7"/>
+<line x1="270" y1="130" x2="250" y2="154" stroke="#dc2626" stroke-width="2"/>
+<text x="280" y="38" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#0f172a">Bình kín chứa khí lí tưởng: V = 8,31 lít; p = 3·10⁵ Pa; T = 300 K</text>
+<text x="280" y="255" text-anchor="middle" font-size="12" fill="#334155">Các phân tử khí chuyển động nhiệt hỗn loạn, va chạm vào thành bình gây ra áp suất p</text>
+</svg>

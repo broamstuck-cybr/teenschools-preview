@@ -1,0 +1,52 @@
+{
+  "lesson_id": 13,
+  "title": "Áp suất khí theo mô hình động học phân tử",
+  "voice": "VieNeu-TTS (Giọng Thầy Kiếm — Clone)",
+  "total_duration": 122.64,
+  "poster": "assets/videos/vatly12/bai_13_poster.png",
+  "vtt": "assets/videos/vatly12/bai_13.vtt",
+  "chapters": [
+    {
+      "index": 1,
+      "start": 0.0,
+      "duration": 5.9,
+      "label": "Intro TeenSchools",
+      "narration": "Chào mừng các em đến với TeenSchools, hệ thống luyện thi theo mục tiêu tám, chín, mười điểm."
+    },
+    {
+      "index": 2,
+      "start": 5.9,
+      "duration": 16.97,
+      "label": "Giới thiệu bài học",
+      "narration": "Trong bài giảng Vật Lý 12 hôm nay, thầy trò chúng ta cùng tìm hiểu Bài 13: Áp suất khí theo mô hình động học phân tử. Nội dung chính gồm 2 phần: 1. Biểu thức áp suất chất khí theo mô hình động học phân tử; 2. Động năng tịnh tiến trung bình và Hằng số Boltzmann ( k )."
+    },
+    {
+      "index": 3,
+      "start": 22.87,
+      "duration": 39.04,
+      "label": "1. Biểu thức áp suất chất khí theo mô hình động học phân tử",
+      "narration": "Phần 1: Biểu thức áp suất chất khí theo mô hình động học phân tử. Gọi muy bằng N chia cho V là mật độ phân tử, m không là khối lượng một phân tử, v bình phương trung bình là trung bình của bình phương tốc độ chuyển động nhiệt, E đ trung bình bằng 1 chia cho 2 m không v bình phương trung bình là động năng tịnh tiến trung bình của một phân tử:. p bằng 1 chia cho 3 muy m không v bình phương trung bình bằng 2 chia cho 3 muy E đ trung bình bằng 1 chia cho 3 rô v bình phương trung bình. Suy ra tốc độ căn quân phương (rms): v rms bằng căn bậc hai của v bình phương trung bình bằng căn bậc hai của 3p chia cho rô."
+    },
+    {
+      "index": 4,
+      "start": 61.91,
+      "duration": 38.7,
+      "label": "2. Động năng tịnh tiến trung bình và Hằng số Boltzmann ($k$)",
+      "narration": "Phần 2: Động năng tịnh tiến trung bình và Hằng số Boltzmann ( k ). Kết hợp phương trình Clapeyron pV bằng NkT với p bằng 2 chia cho 3 muy E đ trung bình :. E đ trung bình bằng 3 chia cho 2 k T, với k bằng R chia cho N A bằng 1 phẩy 38 nhân 10 mũ trừ 23 J/K. v rms bằng căn bậc hai của 3kT chia cho m không bằng căn bậc hai của 3RT chia cho M, p bằng muy k T. 💡 Kết luận sâu sắc: Nhiệt độ tuyệt đối T là thước đo trực tiếp động năng tịnh tiến trung bình của các phân tử khí ( E đ trung bình tỉ lệ thuận với T ). Khí nhẹ ( M nhỏ) có v rms lớn hơn khí nặng ở cùng nhiệt độ."
+    },
+    {
+      "index": 5,
+      "start": 100.61,
+      "duration": 14.58,
+      "label": "Tổng kết & Chặng tiếp theo",
+      "narration": "Như vậy chúng ta vừa hoàn thành phần lý thuyết trọng tâm của Bài 13: Áp suất khí theo mô hình động học phân tử. Các em hãy bấm đánh dấu hoàn thành chặng Lý thuyết và chuyển sang Chặng 2: Phân dạng và Ví dụ mẫu để luyện giải bài tập cùng TeenSchools nhé!"
+    },
+    {
+      "index": 6,
+      "start": 115.19,
+      "duration": 7.45,
+      "label": "TeenSchools • Luyện thi mục tiêu 8, 9, 10 điểm",
+      "narration": "TeenSchools, hệ thống luyện thi theo mục tiêu tám, chín, mười điểm. Chúc các em học tập thật hiệu quả và chinh phục điểm cao nhất!"
+    }
+  ]
+}

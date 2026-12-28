@@ -1,0 +1,154 @@
+{
+  "id": 13,
+  "code": "DSA13",
+  "category": "Chương 4: Đệ quy, Quay lui & Tham lam",
+  "title": "Đệ quy (Recursion) & Ghi nhớ (Memoization)",
+  "subtitle": "Thiết lập điều kiện dừng, công thức truy hồi và tăng tốc từ O(2^N) xuống O(N) bằng `@lru_cache`",
+  "difficulty": "Cơ bản",
+  "visualizer": "recursion_tree",
+  "big_o": {
+    "best": "Không nhớ: O(2^N)",
+    "average": "Có Memoization: O(N)",
+    "worst": "O(N)",
+    "space": "O(N)"
+  },
+  "objectives": [
+    "Hiểu rõ bản chất cấu trúc dữ liệu / thuật toán: Đệ quy (Recursion) & Ghi nhớ (Memoization).",
+    "Cài đặt chuẩn bằng Python 3, phân tích độ phức tạp và vận dụng giải bài tập thực chiến."
+  ],
+  "theory_sections": [
+    {
+      "heading": "1. Kiến thức trọng tâm & Cài đặt Python",
+      "content": "Đệ quy tự gọi lại chính nó trên bài toán con nhỏ hơn, luôn cần **điều kiện dừng (Base Case)**.\nKhi các bài toán con lặp lại nhiều lần (như Fibonacci), thêm `@lru_cache(None)` từ `functools` lưu kết quả đã tính giúp giảm từ **O(2^N)** xuống **O(N)**!"
+    }
+  ],
+  "sample_code": "from functools import lru_cache\nimport sys\nsys.setrecursionlimit(20000)\n@lru_cache(None)\ndef fib(n):\n    if n <= 1: return n\n    return fib(n - 1) + fib(n - 2)\nprint(fib(int(input())))",
+  "sample_stdin": "50",
+  "exercises": [
+    {
+      "title": "Bài 13.1: Số Fibonacci thứ N (mod 10⁹+7)",
+      "level": "Cơ bản",
+      "statement": "Tính số Fibonacci thứ N (F(0)=0, F(1)=1, F(n)=F(n-1)+F(n-2)) chia lấy dư cho 10⁹+7 với N ≤ 1000.",
+      "input_desc": "Một số nguyên N (0 ≤ N ≤ 1000).",
+      "output_desc": "F(N) mod (10⁹+7).",
+      "constraints": "Chuẩn Python 3 • Giới hạn 2.5s",
+      "starter_code": "from functools import lru_cache\nMOD = 10**9 + 7\nn = int(input())\n",
+      "hints": [
+        "Dùng `@lru_cache(None)` hoặc vòng lặp `a, b = 0, 1`.",
+        "Nhớ lấy `% MOD` ở mỗi phép cộng."
+      ],
+      "test_cases": [
+        {
+          "input": "10",
+          "expected": "55",
+          "label": "Test mẫu 1",
+          "hidden": false
+        },
+        {
+          "input": "0",
+          "expected": "0",
+          "label": "Test mẫu 2",
+          "hidden": false
+        },
+        {
+          "input": "50",
+          "expected": "586268941",
+          "label": "Test ẩn 1",
+          "hidden": true
+        },
+        {
+          "input": "100",
+          "expected": "687995182",
+          "label": "Test ẩn 2",
+          "hidden": true
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "mcq_points_per_question": 0.5,
+    "short_points_per_question": 1,
+    "mcq_questions": [
+      {
+        "id": 1,
+        "question": "Trọng tâm kiến thức của bài \"Đệ quy (Recursion) & Ghi nhớ (Memoization)\" gắn với độ phức tạp trung bình nào?",
+        "options": [
+          "Có Memoization: O(N)",
+          "O(N!)",
+          "O(2^(N²))",
+          "O(N⁴)"
+        ],
+        "level": "Biết"
+      },
+      {
+        "id": 2,
+        "question": "Cấu trúc / kỹ thuật chính được nhấn mạnh trong bài \"Đệ quy (Recursion) & Ghi nhớ (Memoization)\" là gì?",
+        "options": [
+          "Memoization",
+          "Bubble Sort",
+          "In ấn thuần túy",
+          "Không liên quan thuật toán"
+        ],
+        "level": "Biết"
+      },
+      {
+        "id": 3,
+        "question": "Khi chạy mã Python trên bộ test lớn, yếu tố nào quyết định tránh lỗi TLE?",
+        "options": [
+          "Chọn đúng cấu trúc dữ liệu và thuật toán tối ưu độ phức tạp",
+          "Đặt tên biến ngắn",
+          "Xóa comment",
+          "Viết trên 1 dòng"
+        ],
+        "level": "Hiểu"
+      },
+      {
+        "id": 4,
+        "question": "Phát biểu nào đúng nhất về bộ nhớ sử dụng của bài \"Đệ quy (Recursion) & Ghi nhớ (Memoization)\"?",
+        "options": [
+          "O(N)",
+          "Luôn là O(2^N)",
+          "Không dùng RAM",
+          "Luôn lớn hơn 10GB"
+        ],
+        "level": "Hiểu"
+      }
+    ],
+    "true_false_questions": [
+      {
+        "id": 1,
+        "question": "Đánh giá đúng/sai về bài \"Đệ quy (Recursion) & Ghi nhớ (Memoization)\":",
+        "items": [
+          {
+            "id": "a",
+            "text": "Có thể cài đặt hiệu quả trực tiếp bằng thư viện chuẩn Python 3.",
+            "statement": "Có thể cài đặt hiệu quả trực tiếp bằng thư viện chuẩn Python 3."
+          },
+          {
+            "id": "b",
+            "text": "Cần phân tích độ phức tạp trước khi code để đảm bảo vượt qua bộ test giới hạn thời gian.",
+            "statement": "Cần phân tích độ phức tạp trước khi code để đảm bảo vượt qua bộ test giới hạn thời gian."
+          },
+          {
+            "id": "c",
+            "text": "Chỉ cần chạy đúng với 1 test mẫu nhỏ là chắc chắn đúng với mọi test biên và test lớn.",
+            "statement": "Chỉ cần chạy đúng với 1 test mẫu nhỏ là chắc chắn đúng với mọi test biên và test lớn."
+          },
+          {
+            "id": "d",
+            "text": "Trực quan hóa từng bước chạy giúp phát hiện lỗi logic nhanh hơn.",
+            "statement": "Trực quan hóa từng bước chạy giúp phát hiện lỗi logic nhanh hơn."
+          }
+        ]
+      }
+    ],
+    "short_answer_questions": [
+      {
+        "id": 1,
+        "question": "Từ khóa tiếng Anh cốt lõi đại diện cho bài học này là gì? (Gợi ý: Memoization)",
+        "unit": ""
+      }
+    ]
+  },
+  "homework": "Vận dụng kiến thức bài \"Đệ quy (Recursion) & Ghi nhớ (Memoization)\" để giải thêm 2 bài luyện tập mở rộng trên lớp hoặc đề thi Tin học trẻ tương ứng."
+}
