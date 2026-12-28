@@ -904,7 +904,7 @@
 
             if (typeof Swal === 'undefined') {
                 var swalScript = document.createElement('script');
-                swalScript.src = '/vendor/sweetalert2/sweetalert2.all.min.js';
+                swalScript.src = '/teenschools-preview/vendor/sweetalert2/sweetalert2.all.min.js';
                 swalScript.onload = showNoticeModal;
                 swalScript.onerror = function() { window.location.href = loginUrl; };
                 document.head.appendChild(swalScript);
