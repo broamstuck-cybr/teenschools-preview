@@ -781,7 +781,7 @@ function showOverview() {
     document.getElementById('viewLesson').classList.add('hidden');
     document.getElementById('breadcrumbChain').textContent = 'CTDL & THUẬT TOÁN PYTHON › Tổng quan khóa học';
     renderSidebarTreeAndOverview();
-    window.history.replaceState({}, '', 'hoc_python_dsa.php');
+    window.history.replaceState({}, '', '/teenschools-preview/hoc_python_dsa.html');
     scrollToCourseTop(true);
 }
 
@@ -799,7 +799,7 @@ function openLesson(id, step = 'theory') {
         Swal.fire({ icon: 'info', title: 'Bài học đang khóa', text: `Em hãy đạt chuẩn Bài ${id - 1} để mở khóa Bài ${id} nhé!`, background: '#0f172a', color: '#f8fafc' });
         return;
     }
-    if (window.TSGuestTrial && !window.TSGuestTrial.checkAndTrack('python_dsa', id, 'hoc_python_dsa.php?bai=' + id)) {
+    if (window.TSGuestTrial && !window.TSGuestTrial.checkAndTrack('python_dsa', id, '/teenschools-preview/hoc_python_dsa.html?bai=' + id)) {
         return;
     }
 

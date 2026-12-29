@@ -116,7 +116,7 @@ export async function enhanceLibrary(page) {
         poster.src = '/' + poster.getAttribute('src')
         poster.style.removeProperty('display')
       }
-      for (const link of main.querySelectorAll('a[href^="vatly_doisong.php"]')) link.href = '/teenschools-preview/vatly_doisong.html' + link.search
+      for (const link of main.querySelectorAll('a[href^="/teenschools-preview/vatly_doisong.html"]')) link.href = '/teenschools-preview/vatly_doisong.html' + link.search
     }
   } else {
     const form = tabs.closest('form')
@@ -136,7 +136,7 @@ export async function enhanceLibrary(page) {
 
 function fixFileLinks() {
   if (!location.pathname.startsWith('/pages/')) return
-  for (const link of document.querySelectorAll('.lib-index a[href^="download_document.php"]')) {
+  for (const link of document.querySelectorAll('.lib-index a[href^="/teenschools-preview/download_document.html"]')) {
     link.href = '/teenschools-preview/download_document.html' + link.search
   }
   for (const link of document.querySelectorAll('.lib-index a[href*="?cat="]')) link.href = '/teenschools-preview/tai_lieu.html' + link.search

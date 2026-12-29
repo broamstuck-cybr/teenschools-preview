@@ -842,7 +842,7 @@ loadStats();
 render();
 (async () => {
     try {
-        const result = await fetch('api.php?action=state', { credentials: 'same-origin', cache: 'no-store' }).then(r => r.json());
+        const result = await fetch('/teenschools-preview/api.html?action=state', { credentials: 'same-origin', cache: 'no-store' }).then(r => r.json());
         if (result.ok && 'ladder' in result) { state.ladder = result.ladder; state.unlocked = result.unlocked || 1; renderLadder(); }
         if (result.ok && result.game && result.game.status !== 'done') {
             state.mode = result.game.mode === 'bot' ? 'ranked' : 'solo';

@@ -432,7 +432,7 @@
             }
             return;
         }
-        if (window.TSGuestTrial && !window.TSGuestTrial.checkAndTrack('toan10', lid, 'hoc_toan10_online.php?bai=' + lid + (step ? '&step=' + encodeURIComponent(step) : ''))) {
+        if (window.TSGuestTrial && !window.TSGuestTrial.checkAndTrack('toan10', lid, '/teenschools-preview/hoc_toan10_online.html?bai=' + lid + (step ? '&step=' + encodeURIComponent(step) : ''))) {
             return;
         }
         stopQuizTimer();
@@ -481,7 +481,7 @@
             try { d = JSON.parse(rawText); } catch (je) { throw new Error('Phản hồi dữ liệu không hợp lệ từ máy chủ.'); }
             if (!d || !d.success) {
                 if (d && d.guest_limit_reached && window.TSGuestTrial) {
-                    window.TSGuestTrial.openModal(d.redirect_url || ('hoc_toan10_online.php?bai=' + lid));
+                    window.TSGuestTrial.openModal(d.redirect_url || ('/teenschools-preview/hoc_toan10_online.html?bai=' + lid));
                     showCourseHome();
                     return null;
                 }

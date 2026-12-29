@@ -687,7 +687,7 @@
                         container.innerHTML = `
                             <div class="p-8 text-center text-slate-400 text-xs space-y-2">
                                 <p>Em chưa có dự án Scratch nào được lưu trên đám mây.</p>
-                                <a href="scratch.php" target="_blank" class="inline-block px-3 py-1.5 rounded-lg bg-orange-600 text-white font-bold text-xs mt-2">
+                                <a href="/teenschools-preview/scratch.html" target="_blank" class="inline-block px-3 py-1.5 rounded-lg bg-orange-600 text-white font-bold text-xs mt-2">
                                     Mở Scratch IDE để làm bài ngay
                                 </a>
                             </div>
@@ -1572,7 +1572,7 @@
                 });
                 return;
             }
-            if (window.TSGuestTrial && !window.TSGuestTrial.checkAndTrack('scratch', lessonId, 'hoc_scratch.php?bai=' + lessonId)) {
+            if (window.TSGuestTrial && !window.TSGuestTrial.checkAndTrack('scratch', lessonId, '/teenschools-preview/hoc_scratch.html?bai=' + lessonId)) {
                 return;
             }
             currentView = 'learn';
@@ -2387,7 +2387,7 @@
                                             Chấm bài
                                         </button>
                                         ${(s.code_content && s.code_content.includes('.sb3')) ? `
-                                            <a href="scratch.php?load_submission=1&lesson=${s.lesson_id}&ex=${s.exercise_idx}&student_id=${s.user_id}" target="_blank" class="px-2 py-1 rounded bg-cyan-700 hover:bg-cyan-600 text-white font-bold text-[11px] transition flex items-center gap-1" title="Mở trực tiếp bài làm của học sinh trong Scratch IDE để xem khối lệnh và chạy thử">
+                                            <a href="/teenschools-preview/scratch.html?load_submission=1&lesson=${s.lesson_id}&ex=${s.exercise_idx}&student_id=${s.user_id}" target="_blank" class="px-2 py-1 rounded bg-cyan-700 hover:bg-cyan-600 text-white font-bold text-[11px] transition flex items-center gap-1" title="Mở trực tiếp bài làm của học sinh trong Scratch IDE để xem khối lệnh và chạy thử">
                                                 <span>Mở IDE</span>
                                             </a>
                                         ` : ''}
@@ -2414,7 +2414,7 @@
                         </div>
                         ${(sub.code_content && sub.code_content.includes('.sb3')) ? `
                             <div class="pt-1">
-                                <a href="scratch.php?load_submission=1&lesson=${sub.lesson_id}&ex=${sub.exercise_idx}&student_id=${sub.user_id}" target="_blank" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-cyan-600 hover:bg-cyan-500 text-white font-bold text-xs shadow">
+                                <a href="/teenschools-preview/scratch.html?load_submission=1&lesson=${sub.lesson_id}&ex=${sub.exercise_idx}&student_id=${sub.user_id}" target="_blank" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-cyan-600 hover:bg-cyan-500 text-white font-bold text-xs shadow">
                                     <span>Mở xem trực tiếp bài làm trên Scratch IDE</span>
                                 </a>
                             </div>

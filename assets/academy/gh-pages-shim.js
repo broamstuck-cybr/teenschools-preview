@@ -139,6 +139,19 @@
     return origFetch(input, init)
   }
 
+  // Rewrite root-relative Web Worker URLs (e.g. Pyodide judge worker) under BASE.
+  if (typeof window.Worker === 'function') {
+    const OrigWorker = window.Worker
+    window.Worker = function (scriptURL, options) {
+      let next = scriptURL
+      if (typeof scriptURL === 'string' && BASE && /^\/(assets|vendor|api)\//.test(scriptURL)) {
+        next = BASE + scriptURL
+      }
+      return new OrigWorker(next, options)
+    }
+    window.Worker.prototype = OrigWorker.prototype
+  }
+
   // Safely rewrite dynamic .php links clicked after JS hydration.
   document.addEventListener('click', e => {
     const a = e.target.closest?.('a[href]')

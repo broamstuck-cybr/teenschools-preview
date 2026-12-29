@@ -784,7 +784,7 @@
                 });
                 return;
             }
-            if (window.TSGuestTrial && !window.TSGuestTrial.checkAndTrack('typing', lessonId, 'hoc_gophim.php?bai=' + lessonId)) {
+            if (window.TSGuestTrial && !window.TSGuestTrial.checkAndTrack('typing', lessonId, '/teenschools-preview/hoc_gophim.html?bai=' + lessonId)) {
                 return;
             }
 

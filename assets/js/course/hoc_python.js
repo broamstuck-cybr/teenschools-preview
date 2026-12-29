@@ -1149,7 +1149,7 @@ self.onmessage = async (ev) => {
         async function switchLesson(lessonId) {
             const lid = parseInt(lessonId, 10);
             if (!ALL_LESSONS[lid]) return;
-            if (window.TSGuestTrial && !window.TSGuestTrial.checkAndTrack('python', lid, 'hoc_python.php?bai=' + lid)) {
+            if (window.TSGuestTrial && !window.TSGuestTrial.checkAndTrack('python', lid, '/teenschools-preview/hoc_python.html?bai=' + lid)) {
                 return;
             }
             activeLessonId = lid;

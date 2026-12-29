@@ -7,7 +7,9 @@ import { createThemeSwitch } from './pinui-theme-switch-engine.js'
 import { mountSubpageCraft } from './subpage-craft.js'
 
 const root = document.documentElement
-const isHome = !!(location.pathname === '/' || location.pathname.endsWith('/teenschools-preview/index.html'))
+const _tsBase = (window.__TS_BASE__ || '').replace(/\/$/, '')
+const _tsPath = _tsBase && location.pathname.startsWith(_tsBase) ? location.pathname.slice(_tsBase.length) : location.pathname
+const isHome = !!(!_tsPath || _tsPath === '/' || /\/index\.(?:php|html?)$/i.test(_tsPath))
 const file = root.dataset.tsPage + '.php'
 
 const PAGE_GROUPS = [
@@ -189,9 +191,9 @@ function activeNavKey() {
   if (/^hoc_|^course_detail/.test(file)) return 'hoc-tap'
   if (/^luyen|^take_exam|^start_target_exam|^bang_vang|^dangkyltdh/.test(file)) return 'luyen-thi'
   if (/^tai_lieu|^download_document/.test(file)) return 'docs'
-  if (file === 'roadmap.php') return 'roadmap'
+  if (file === '/teenschools-preview/roadmap.html') return 'roadmap'
   if (/^edufit/.test(file)) return 'edufit'
-  if (kind === 'lab' || kind === 'game' || file === 'giai_tri.php' || file === 'vatly_doisong.php') return 'phong-lab'
+  if (kind === 'lab' || kind === 'game' || file === '/teenschools-preview/giai_tri.html' || file === '/teenschools-preview/vatly_doisong.html') return 'phong-lab'
   return ''
 }
 
@@ -936,7 +938,7 @@ function buildOfflineUI() {
 }
 
 function resolveWaveTheme(f) {
-  if (f === 'index.php' || isHome) return 'home'
+  if (f === '/teenschools-preview/index.html' || isHome) return 'home'
   if (/vatly|mophong|lab_vatly|he_mat_troi/.test(f)) return 'physics'
   if (/toan10|luyentoan|luyen_thi|dangkyltdh/.test(f)) return 'math'
   if (/hoahoc/.test(f)) return 'chem'
@@ -1075,7 +1077,7 @@ function decorateExamCard(card) {
 }
 
 function mountTrackCVisuals() {
-  if (file === 'tai_lieu.php') {
+  if (file === '/teenschools-preview/tai_lieu.html') {
     const runDocs = () => {
       const grid = document.getElementById('docsGridView')
       if (!grid) return
@@ -1091,7 +1093,7 @@ function mountTrackCVisuals() {
     setTimeout(() => { runDocs(); attachDocs() }, 400)
   }
 
-  if (file === 'luyen_thi.php') {
+  if (file === '/teenschools-preview/luyen_thi.html') {
     let rafId = 0
     const runExams = () => {
       rafId = 0
@@ -1107,7 +1109,7 @@ function mountTrackCVisuals() {
 
 // Home-matched Editorial Footer (3 link columns + calligraphic TeenSchools signature)
 function mountSubFooter() {
-  if (isHome || kind === 'lab' || file === 'take_exam.php' || document.querySelector('.ts-os-subfooter')) return
+  if (isHome || kind === 'lab' || file === '/teenschools-preview/take_exam.html' || document.querySelector('.ts-os-subfooter')) return
   const f = document.createElement('footer')
   f.className = 'ts-os-subfooter'
   f.innerHTML = `
@@ -1237,7 +1239,7 @@ function mountInlineTrialChip() {
     return m ? m[1].replace(/\s+/g, '') : '0/3'
   }
   const enrollLink = banner.querySelector('a[onclick*="openCourseEnrollModal"], a[href*="dangkyltdh"]')
-  const loginLink = banner.querySelector('a[href*="login.php"]')
+  const loginLink = banner.querySelector('a[href*="/teenschools-preview/login.html"]')
   const courseLabel = activeMeta?.label || 'khóa học này'
 
   const wrap = document.createElement('div')

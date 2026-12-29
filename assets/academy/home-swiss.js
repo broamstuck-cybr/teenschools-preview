@@ -91,8 +91,8 @@ const LEARNING = {
   ],
   thpt: [
     ['physics', 'Vật lý THPT', [['Lớp 10 · 32 bài', '/teenschools-preview/hoc_vatly10_online.html'], ['Lớp 11 · 34 bài', '/teenschools-preview/hoc_vatly11_online.html'], ['Lớp 12 · 37 bài', '/teenschools-preview/hoc_vatly12_online.html']]],
-    ['maths', 'Toán học', [['Lớp 10 · 12 bài', '/teenschools-preview/hoc_toan10_online.html'], ...grades('luyentoan.php?grade=').slice(1)]],
-    ['flask', 'Hóa học', grades('hoc_hoahoc_online.php?grade=')],
+    ['maths', 'Toán học', [['Lớp 10 · 12 bài', '/teenschools-preview/hoc_toan10_online.html'], ...grades('/teenschools-preview/luyentoan.html?grade=').slice(1)]],
+    ['flask', 'Hóa học', grades('/teenschools-preview/hoc_hoahoc_online.html?grade=')],
     ['code', 'Lập trình', [['Python cơ bản', '/teenschools-preview/hoc_python.html'], ['Python DSA', '/teenschools-preview/hoc_python_dsa.html'], ['Scratch 3.0', '/teenschools-preview/hoc_scratch.html']]],
   ],
 }

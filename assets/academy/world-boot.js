@@ -2,8 +2,10 @@
 (function () {
   window.__tsContentProtectionActive = true
   window.__tsDisableCaptureLock = true
-  const page = location.pathname.toLowerCase().split('/').filter(Boolean).pop()
-    ?.split('__')[0].replace(/\.php$/, '')
+  const base = (window.__TS_BASE__ || '').replace(/\/$/, '')
+  const rawPath = base && location.pathname.startsWith(base) ? location.pathname.slice(base.length) : location.pathname
+  const page = rawPath.toLowerCase().split('/').filter(Boolean).pop()
+    ?.split('__')[0].replace(/\.(?:php|html?)$/i, '')
   if (!page || page === 'index') return
   // WHY: Synchronous boot shield prevents unstyled legacy markup flash before deferred stylesheets load.
   if (!document.getElementById('tsBootShield')) {

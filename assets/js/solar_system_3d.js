@@ -65,7 +65,7 @@ const PLANET_SPECS = [
         hud: 'Sao Kim · 0,72 AU · Chu kỳ: 225 ngày (nghịch hành) · g = 8,87 m/s²',
         ecoName: 'Toán học', ecoIcon: 'sigma', ecoColor: '#f472b6',
         ecoDesc: 'Luyện thi Toán THPT 10–11–12 theo mục tiêu điểm số & phản hồi AI tức thì.',
-        ecoCta: 'Vào luyện Toán', ecoUrl: 'luyentoan.php?grade=12', ecoNavType: 'toan'
+        ecoCta: 'Vào luyện Toán', ecoUrl: '/teenschools-preview/luyentoan.html?grade=12', ecoNavType: 'toan'
     },
     {
         id: 'earth', name: 'Trái Đất', icon: 'globe',
@@ -74,7 +74,7 @@ const PLANET_SPECS = [
         hud: 'Trái Đất · 1,00 AU · Chu kỳ: 365,25 ngày · g = 9,81 m/s²',
         ecoName: 'Vật lý', ecoIcon: 'zap', ecoColor: '#38bdf8',
         ecoDesc: 'Vật lý & Đời sống · Mô phỏng trực quan 3D, học online & luyện thi THPT.',
-        ecoCta: 'Vào học Vật lý', ecoUrl: 'hoc_vatly12_online.php', ecoNavType: 'vatly'
+        ecoCta: 'Vào học Vật lý', ecoUrl: '/teenschools-preview/hoc_vatly12_online.html', ecoNavType: 'vatly'
     },
     {
         id: 'mars', name: 'Sao Hỏa', icon: 'orbit',
@@ -83,7 +83,7 @@ const PLANET_SPECS = [
         hud: 'Sao Hỏa · 1,52 AU · Chu kỳ: 1,88 năm · g = 3,72 m/s²',
         ecoName: 'Tin học', ecoIcon: 'code', ecoColor: '#818cf8',
         ecoDesc: 'Phòng khảo thí Tin học THPT, Gõ phím chuẩn 10 ngón & kỹ năng số thực chiến.',
-        ecoCta: 'Vào luyện Tin học', ecoUrl: 'luyen_thi.php', ecoNavType: 'tinhoc'
+        ecoCta: 'Vào luyện Tin học', ecoUrl: '/teenschools-preview/luyen_thi.html', ecoNavType: 'tinhoc'
     },
     {
         id: 'jupiter', name: 'Sao Mộc', icon: 'orbit',
@@ -92,7 +92,7 @@ const PLANET_SPECS = [
         hud: 'Sao Mộc · 5,20 AU · Chu kỳ: 11,86 năm · g = 24,79 m/s² (Lớn nhất)',
         ecoName: 'Python', ecoIcon: 'terminal', ecoColor: '#34d399',
         ecoDesc: 'Python cơ bản 5 chương · 17 bài thực hành chạy trực tiếp Pyodide trên trình duyệt.',
-        ecoCta: 'Vào học Python', ecoUrl: 'hoc_python.php', ecoNavType: 'python'
+        ecoCta: 'Vào học Python', ecoUrl: '/teenschools-preview/hoc_python.html', ecoNavType: 'python'
     },
     {
         id: 'saturn', name: 'Sao Thổ', icon: 'orbit',
@@ -101,7 +101,7 @@ const PLANET_SPECS = [
         hud: 'Sao Thổ · 9,58 AU · Chu kỳ: 29,46 năm · Vành đai băng nghiêng 26,7°',
         ecoName: 'Thuật toán', ecoIcon: 'cpu', ecoColor: '#22d3ee',
         ecoDesc: 'Cấu trúc dữ liệu & Thuật toán Python · 20 bài học · 33 bài tập Auto-Judge tự chấm.',
-        ecoCta: 'Vào học Thuật toán', ecoUrl: 'hoc_python_dsa.php', ecoNavType: 'python_dsa'
+        ecoCta: 'Vào học Thuật toán', ecoUrl: '/teenschools-preview/hoc_python_dsa.html', ecoNavType: 'python_dsa'
     },
     {
         id: 'uranus', name: 'Sao Thiên Vương', icon: 'orbit',
@@ -119,7 +119,7 @@ const PLANET_SPECS = [
         hud: 'Sao Hải Vương · 30,0 AU · Chu kỳ: 164,8 năm · Tự quay 16h06p · Gió > 2.000 km/h',
         ecoName: 'Giải trí', ecoIcon: 'gamepad', ecoColor: '#fbbf24',
         ecoDesc: 'Học qua trò chơi & giải trí trí tuệ: Đấu trường Vật lý, Nữ hoàng Toán học & Vua Bàn Phím.',
-        ecoCta: 'Vào khu Giải trí', ecoUrl: 'dau_truong_vat_ly.php', ecoNavType: 'game'
+        ecoCta: 'Vào khu Giải trí', ecoUrl: '/teenschools-preview/dau_truong_vat_ly.html', ecoNavType: 'game'
     }
 ];
 

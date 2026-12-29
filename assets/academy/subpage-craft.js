@@ -10,8 +10,8 @@ import { mountLessonTheater } from './lesson-theater.js'
 import { attachDiagramGuardian, attachFormulaBreakdowns } from './lesson-diagrams.js'
 
 const root = document.documentElement
-const file = root.dataset.tsPage ? root.dataset.tsPage + '.php' : 'index.php'
-const isHome = file === 'index.php' || location.pathname === '/'
+const file = root.dataset.tsPage ? root.dataset.tsPage + '.php' : '/teenschools-preview/index.html'
+const isHome = file === '/teenschools-preview/index.html' || location.pathname === '/'
 
 function resolveArchetype(f) {
   if (/^founder\.php$/.test(f)) return 'founder'
@@ -225,7 +225,7 @@ function polishSubpageChrome(arch) {
     })
   }
 
-  if (arch === 'enroll' && file === 'dangkyltdh.php') {
+  if (arch === 'enroll' && file === '/teenschools-preview/dangkyltdh.html') {
     if (!document.querySelector('.ts-archive-ribbon')) {
       const mini = [...document.querySelectorAll('main .grid')].find(g => {
         const t = g.textContent || ''
@@ -241,7 +241,7 @@ function polishSubpageChrome(arch) {
     }
   }
 
-  if (file === 'luyentoan.php') {
+  if (file === '/teenschools-preview/luyentoan.html') {
     // Collapse the 3 empty-icon filler cards under heading so exams sit higher
     const filler = [...document.querySelectorAll('main .grid')].find(g => {
       const t = (g.textContent || '').toLowerCase()

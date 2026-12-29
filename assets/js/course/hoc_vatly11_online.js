@@ -942,7 +942,7 @@
             }
             return;
         }
-        if (window.TSGuestTrial && !window.TSGuestTrial.checkAndTrack('vatly11', lid, 'hoc_vatly11_online.php?bai=' + lid + (step ? '&step=' + encodeURIComponent(step) : ''))) {
+        if (window.TSGuestTrial && !window.TSGuestTrial.checkAndTrack('vatly11', lid, '/teenschools-preview/hoc_vatly11_online.html?bai=' + lid + (step ? '&step=' + encodeURIComponent(step) : ''))) {
             return;
         }
         stopQuizTimer();
@@ -1002,7 +1002,7 @@
             try { data = JSON.parse(rawText); } catch (je) { throw new Error('Phản hồi dữ liệu không hợp lệ từ máy chủ.'); }
             if (!data || !data.success) {
                 if (data && data.guest_limit_reached && window.TSGuestTrial) {
-                    window.TSGuestTrial.openModal(data.redirect_url || ('hoc_vatly11_online.php?bai=' + lid));
+                    window.TSGuestTrial.openModal(data.redirect_url || ('/teenschools-preview/hoc_vatly11_online.html?bai=' + lid));
                     showCourseHome();
                     return null;
                 }

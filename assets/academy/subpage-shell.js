@@ -464,7 +464,7 @@ if (!window.__tsSubpageShell) {
   const mountLogoMarkAndSeasons = () => {
     const header = document.getElementById('mainNavbar')
     if (header) {
-      const logoImg = header.querySelector('a[href*="index.php"] img, a[title*="Trang chủ"] img')
+      const logoImg = header.querySelector('a[href*="/teenschools-preview/index.html"] img, a[title*="Trang chủ"] img')
       if (logoImg && !logoImg.parentElement?.classList.contains('logo-mark')) {
         const wrap = document.createElement('span')
         wrap.className = 'logo-mark ts-logo-wrap'

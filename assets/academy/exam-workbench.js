@@ -211,7 +211,7 @@ async function examRanking(id, start) {
   const body = dialog('Xếp hạng đề thi')
   body.innerHTML = '<p role="status">Đang tải kết quả…</p>'
   try {
-    const res = await fetch('/teenschools-preview/teenschools-preview/api/exam_leaderboard.html?exam_id=' + id)
+    const res = await fetch('/teenschools-preview/api/exam_leaderboard.html?exam_id=' + id)
     const {exam, stats, leaderboard, current_user_rank: user} = await res.json()
     const rows = leaderboard.map(r => ({rank: r.rank, name: r.student_name, score: r.score_text}))
     body.innerHTML = `<h3>${escape(exam.title)}</h3>
@@ -369,7 +369,7 @@ function workbench() {
   let view = catalog ? 'grid' : 'list'
   try { view = localStorage.getItem(viewKey) || view } catch {}
   let grade = params.get('grade') || '0'
-  if (!catalog) main.previousElementSibling?.querySelector('a[href="luyen_thi.php"]')?.closest('body > div')?.remove()
+  if (!catalog) main.previousElementSibling?.querySelector('a[href="/teenschools-preview/luyen_thi.html"]')?.closest('body > div')?.remove()
   main.className = 'wb wb-exams'
   main.innerHTML = `
     <div class="wb-line wb-head">
