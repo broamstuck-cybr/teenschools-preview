@@ -144,8 +144,9 @@
     const OrigWorker = window.Worker
     window.Worker = function (scriptURL, options) {
       let next = scriptURL
-      if (typeof scriptURL === 'string' && BASE && /^\/(assets|vendor|api)\//.test(scriptURL)) {
-        next = BASE + scriptURL
+      if (typeof scriptURL === 'string' && BASE) {
+        if (/^\/(assets|vendor|api)\//.test(scriptURL)) next = BASE + scriptURL
+        else if (/^(assets|vendor|api)\//.test(scriptURL)) next = `${BASE}/${scriptURL}`
       }
       return new OrigWorker(next, options)
     }
